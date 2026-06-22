@@ -3,17 +3,18 @@ import { useLevelProgress } from '@/hooks/useLevelProgress'
 
 interface SidebarProps {
   activeLevel: JLPTLevel
+  className?: string
   onSelectLevel: (level: JLPTLevel) => void
 }
 
 const ringRadius = 18
 const ringCircumference = 2 * Math.PI * ringRadius
 
-export function Sidebar({ activeLevel, onSelectLevel }: SidebarProps) {
+export function Sidebar({ activeLevel, className = '', onSelectLevel }: SidebarProps) {
   const levels = useLevelProgress()
 
   return (
-    <aside className="w-full border-b border-slate-800 bg-slate-950/80 p-4 text-slate-100 backdrop-blur lg:min-h-screen lg:w-80 lg:border-b-0 lg:border-r lg:p-6">
+    <aside className={`w-full bg-slate-950/90 text-slate-100 backdrop-blur ${className}`}>
       <div className="flex items-center justify-between gap-4 lg:block">
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.24em] text-jp-red">Nihongo Flow</p>
@@ -24,7 +25,7 @@ export function Sidebar({ activeLevel, onSelectLevel }: SidebarProps) {
         </div>
       </div>
 
-      <nav aria-label="JLPT levels" className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
+      <nav aria-label="JLPT levels" className="mt-6 grid gap-3">
         {levels.map((level) => {
           const isActive = level.level === activeLevel
           const ringOffset = ringCircumference * (1 - level.percentComplete / 100)

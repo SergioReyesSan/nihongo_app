@@ -4,11 +4,11 @@
 
 ## Current Progress Snapshot
 
-- **Overall status:** Phase 2.1 Sidebar complete; Phase 2.1 DashboardLayout ready to start.
+- **Overall status:** Phase 2.1 structural layout complete; Phase 2.2 MatrixText ready to start.
 - **Completed setup:** Vite React TypeScript scaffold, npm dependencies, Tailwind CSS, dark-first baseline UI, TypeScript aliases, learning type definitions, persisted Zustand user store, and `@hello-pangea/dnd` dependency.
 - **Validation:** `npm run build` and `npm run lint` pass successfully.
 - **Repository status:** Local git repository initialized for the AGENTS task-to-commit workflow.
-- **Next pending task:** Phase 2.1 `<DashboardLayout />`.
+- **Next pending task:** Phase 2.2 `<MatrixText line={lineData} />`.
 
 ---
 
@@ -34,7 +34,7 @@
 
 ### [2.1] Core Structural Layout
 - [x] **`<Sidebar />` Component:** Implement level selectors (N5 through N1) featuring dynamic progress ring indicators showing % completion.
-- [ ] **`<DashboardLayout />`:** Create a standard dashboard layout with a responsive drawer menu for mobile execution.
+- [x] **`<DashboardLayout />`:** Create a standard dashboard layout with a responsive drawer menu for mobile execution.
 
 ### [2.2] Core Presentation Engines
 - [ ] **`<MatrixText line={lineData} />`:**
