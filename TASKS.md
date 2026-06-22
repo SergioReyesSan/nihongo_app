@@ -8,7 +8,7 @@
 - **Completed setup:** Vite React TypeScript scaffold, npm dependencies, Tailwind CSS, dark-first baseline UI, TypeScript aliases, learning type definitions, persisted Zustand user store, and `@hello-pangea/dnd` dependency.
 - **Validation:** `npm run build` and `npm run lint` pass successfully.
 - **Repository status:** Local git repository initialized for the AGENTS task-to-commit workflow.
-- **Next pending task:** Phase 3 Lesson N5-11: Locations and Directions (場所と方向) content population.
+- **Next pending task:** Phase 3 Lesson N5-12: Colors and Descriptions (色と形容詞) content population.
 
 ---
 
@@ -86,7 +86,7 @@
 - [x] **Lesson N5-08: Family and People (家族と人々)**
 - [x] **Lesson N5-09: Weather and Seasons (天気と季節)**
 - [x] **Lesson N5-10: Hobbies and Interests (趣味と興味)**
-- [ ] **Lesson N5-11: Locations and Directions (場所と方向)**
+- [x] **Lesson N5-11: Locations and Directions (場所と方向)**
 - [ ] **Lesson N5-12: Colors and Descriptions (色と形容詞)**
 
 ### 🟨 LEVEL N4: Conversational Continuity & Travel Agency
