@@ -72,9 +72,29 @@ export interface DialogueSimulatorActivity extends Activity {
   nodes: DialogueNode[]
 }
 
+export interface MultipleChoiceOption {
+  id: string
+  choice: MatrixLine
+  isCorrect: boolean
+  feedback: string
+}
+
+export interface MultipleChoiceActivity extends Activity {
+  type: 'multiple_choice'
+  listeningCue?: MatrixLine
+  options: MultipleChoiceOption[]
+}
+
+export interface LessonGrammarDetail {
+  pattern: string
+  meaning: string
+  example: MatrixLine
+}
+
 export type LessonActivity =
   | Activity
   | DialogueSimulatorActivity
+  | MultipleChoiceActivity
   | ParticleSniperActivity
   | SentenceBuilderActivity
 
@@ -82,7 +102,12 @@ export interface Lesson {
   id: string
   level: JLPTLevel
   title: string
+  canDoStatements?: string[]
+  culturalNotes?: string[]
+  grammarDetails?: LessonGrammarDetail[]
   grammarPoints?: string[]
+  practiceLines?: MatrixLine[]
+  scenario?: string
   vocabulary: MatrixLine[]
   activities: LessonActivity[]
 }

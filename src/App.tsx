@@ -24,7 +24,7 @@ function App() {
   const levelProgress = useLevelProgress()
   const activeTrack = levelTracks.find((track) => track.level === activeLevel) ?? levelTracks[0]
   const activeProgress = levelProgress.find((track) => track.level === activeLevel) ?? levelProgress[0]
-  const featuredLesson = n5Lessons[0]
+  const featuredLesson = n5Lessons[n5Lessons.length - 1]
 
   return (
     <DashboardLayout activeLevel={activeLevel} onSelectLevel={setActiveLevel}>
@@ -82,6 +82,7 @@ function App() {
               <h3 className="mt-2 text-2xl font-semibold text-paper-light">
                 {featuredLesson.id} {featuredLesson.title}
               </h3>
+              {featuredLesson.scenario ? <p className="mt-3 max-w-3xl text-sm leading-6 text-slate-300">{featuredLesson.scenario}</p> : null}
             </div>
             <div className="flex flex-wrap gap-2">
               {featuredLesson.grammarPoints?.map((grammarPoint) => (
@@ -104,6 +105,48 @@ function App() {
                 <p className="mt-2 text-xs uppercase tracking-[0.14em] text-slate-500">{entry.english}</p>
               </article>
             ))}
+          </div>
+
+          <div className="mt-5 grid gap-4 lg:grid-cols-3">
+            <div className="rounded-lg border border-slate-800 bg-slate-950 p-4">
+              <p className="text-xs uppercase tracking-[0.18em] text-slate-500">Can Do</p>
+              <div className="mt-3 grid gap-2 text-sm leading-6 text-slate-300">
+                {featuredLesson.canDoStatements?.map((statement) => <p key={statement}>{statement}</p>)}
+              </div>
+            </div>
+
+            <div className="rounded-lg border border-slate-800 bg-slate-950 p-4">
+              <p className="text-xs uppercase tracking-[0.18em] text-slate-500">Grammar Context</p>
+              <div className="mt-3 grid gap-3">
+                {featuredLesson.grammarDetails?.map((grammarDetail) => (
+                  <article key={grammarDetail.pattern}>
+                    <p className="text-sm font-semibold text-paper-light">{grammarDetail.pattern}</p>
+                    <p className="mt-1 text-sm leading-6 text-slate-400">{grammarDetail.meaning}</p>
+                    <p className="mt-2 text-sm text-slate-300">{grammarDetail.example.romaji}</p>
+                  </article>
+                ))}
+              </div>
+            </div>
+
+            <div className="rounded-lg border border-slate-800 bg-slate-950 p-4">
+              <p className="text-xs uppercase tracking-[0.18em] text-slate-500">Cultural Notes</p>
+              <div className="mt-3 grid gap-2 text-sm leading-6 text-slate-300">
+                {featuredLesson.culturalNotes?.map((note) => <p key={note}>{note}</p>)}
+              </div>
+            </div>
+          </div>
+
+          <div className="mt-5 rounded-lg border border-slate-800 bg-slate-950 p-4">
+            <p className="text-xs uppercase tracking-[0.18em] text-slate-500">Practice Lines</p>
+            <div className="mt-3 grid gap-3 md:grid-cols-3">
+              {featuredLesson.practiceLines?.map((line) => (
+                <article className="rounded-lg border border-slate-800 bg-slate-900/50 p-3" key={line.kanji}>
+                  <p className="text-base font-semibold text-paper-light">{line.kanji}</p>
+                  <p className="mt-1 text-sm text-slate-400">{line.romaji}</p>
+                  <p className="mt-2 text-xs uppercase tracking-[0.14em] text-slate-500">{line.english}</p>
+                </article>
+              ))}
+            </div>
           </div>
         </section>
 

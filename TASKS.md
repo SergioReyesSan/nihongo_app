@@ -4,11 +4,11 @@
 
 ## Current Progress Snapshot
 
-- **Overall status:** Phase 3 Lesson N5-01 content complete; Lesson N5-02 ready to start.
+- **Overall status:** Phase 3 Lesson N5-02 content complete; Lesson N5-03 ready to start.
 - **Completed setup:** Vite React TypeScript scaffold, npm dependencies, Tailwind CSS, dark-first baseline UI, TypeScript aliases, learning type definitions, persisted Zustand user store, and `@hello-pangea/dnd` dependency.
 - **Validation:** `npm run build` and `npm run lint` pass successfully.
 - **Repository status:** Local git repository initialized for the AGENTS task-to-commit workflow.
-- **Next pending task:** Phase 3 Lesson N5-02 Checkout at the Convenience Store content population.
+- **Next pending task:** Phase 3 Lesson N5-03 Ordering at a Coffee Shop content population.
 
 ---
 
@@ -65,7 +65,7 @@
     - *Vocabulary:* 私, 名前, 出身, 会社員, 学生, よろしく
     - *Grammar:* `～は～です` (X is Y), `～も` (also)
     - *Activity:* Build the sentence "I am an international student" using shuffled blocks.
-- [ ] **Lesson N5-02: Checkout at the Convenience Store (コンビニのレジ)**
+- [x] **Lesson N5-02: Checkout at the Convenience Store (コンビニのレジ)**
     - *Vocabulary:* 袋, 温め, ポイントカード, お会計, 電子マネー
     - *Grammar:* `～をお願いします` (Please give me...), `～は大丈夫です` (No thank you / It's fine)
     - *Activity:* Audio matching to choose the correct response when asked if you want your bento heated up.
