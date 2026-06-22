@@ -10,6 +10,73 @@ Nihongo Flow is an interactive, state-driven React application designed to take 
 - **State Management:** Zustand (Lightweight, hook-based state management to handle user profiles, streaks, and active quiz sessions without global re-render bottlenecks).
 - **Drag-and-Drop:** `@hello-pangea/dnd` or native HTML5 Drag and Drop API for Duolingo-style word block snapping.
 
+## Run the App Locally
+
+Run all commands from the app directory:
+
+```bash
+cd /home/sergioreyessanchez/projects/nihogo_app
+```
+
+Install dependencies once:
+
+```bash
+npm install
+```
+
+Start the Vite development server:
+
+```bash
+npm run dev -- --host 127.0.0.1
+```
+
+Open the local app in your browser:
+
+```text
+http://127.0.0.1:5173/
+```
+
+If Vite reports that port `5173` is already in use, use the alternate local URL shown in the terminal output.
+
+## Verify Before Testing
+
+Run the production build and lint checks:
+
+```bash
+npm run build
+npm run lint
+npm run validate:curriculum
+```
+
+The curriculum validator loads the TypeScript lesson registry through Vite and checks that every JLPT level has at least 20 activities, every language object includes non-empty `kanji`, `hiragana`, `romaji`, and `english` fields, and activity references such as sentence-builder tokens and dialogue branches are valid.
+
+To test the production build locally:
+
+```bash
+npm run build
+npm run preview -- --host 127.0.0.1
+```
+
+Then open the preview URL printed by Vite, usually:
+
+```text
+http://127.0.0.1:4173/
+```
+
+## Current Test Surface
+
+The dashboard currently includes:
+
+- JLPT level navigation with progress rings.
+- A registry-backed curriculum lesson preview with scenario context, grammar notes, cultural notes, vocabulary, and practice lines.
+- Interactive `SentenceBuilder`, `ParticleSniper`, and `DialogueSimulator` modules.
+- A reading matrix with Kanji, Hiragana/Furigana, Romaji, and English layers.
+- N5 through N1 curriculum data with at least 20 activities per level.
+
+## Curriculum Authoring Guide
+
+Use `docs/LESSON_DESIGN_REFERENCE.md` before creating or editing lessons. It defines the isolated lesson-file contract, required language schema, activity-design rules, JLPT level guardrails, and verification checklist.
+
 ## System Components
 
 ### 1. The Dynamic Matrix Rendering Engine (`<MatrixText />`)
@@ -19,7 +86,45 @@ A specialized presentation component that takes custom structured JSON data and 
 - **Mid-Low Layer:** Romaji transliteration with accent markers for absolute pronunciation clarity.
 - **Bottom Layer:** Natural English contextual translations.
 
-### 2. Gamified Practice Engines
+All curriculum content that represents Japanese language text must use this complete four-field structure:
+
+```typescript
+{
+   kanji: '会社に戻ります。',
+   hiragana: 'かいしゃにもどります。',
+   romaji: 'kaisha ni modorimasu.',
+   english: 'I am returning to the office.',
+}
+```
+
+### 2. Curriculum Registry
+
+Lesson data is centralized through `src/data/lessonRegistry.ts`, which exports helpers for retrieving lessons and activities by JLPT level and for validating the curriculum. Level tracks derive their lesson IDs from this registry so new lesson modules can be added without duplicating IDs in navigation metadata.
+
+Curriculum files are organized by level under `src/data/lessons/`:
+
+```text
+src/data/lessons/
+   index.ts
+   n5/
+      index.ts
+      N5-01-SelfIntroductions.ts
+      N5-02-CheckoutExchange.ts
+   n4/
+      index.ts
+      N4-01-TableReservations.ts
+```
+
+Each lesson lives in its own file and exports one complete `Lesson` object. A lesson file owns its description, scenario, can-do statements, grammar details, vocabulary, practice lines, and every activity for that lesson. Level folders only use `index.ts` files to export ordered lesson arrays, and the root `src/data/lessons/index.ts` re-exports every JLPT level for the registry.
+
+To add a lesson:
+
+1. Read `docs/LESSON_DESIGN_REFERENCE.md` and create a new lesson file in the matching level folder, using the existing lesson files as the pattern.
+2. Keep all lesson-specific content and activities inside that lesson file.
+3. Export the new lesson from that level's `index.ts` and include it in the level array.
+4. Run `npm run build`, `npm run lint`, and `npm run validate:curriculum`.
+
+### 3. Gamified Practice Engines
 - **`<SentenceBuilder />` (Duolingo Style):** Maps text tokens into draggable blocks. Tracks array indices to match target syntax trees.
 - **`<ParticleSniper />`:** Injects dropdown or multi-choice inline buttons inside a running paragraph to test context-specific Japanese grammar particles (`は`, `が`, `を`, `に`, `で`).
 - **`<DialogueSimulator />`:** A branching narrative interface allowing intermediate and advanced students to select conversational paths during real-world simulations.

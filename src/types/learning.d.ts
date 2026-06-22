@@ -5,6 +5,7 @@ export type ActivityType =
   | 'particle_sniper'
   | 'multiple_choice'
   | 'dialogue_branch'
+  | 'reading_matrix'
 
 export interface MatrixLine {
   kanji: string
@@ -85,6 +86,19 @@ export interface MultipleChoiceActivity extends Activity {
   options: MultipleChoiceOption[]
 }
 
+export interface ReadingMatrixQuestion {
+  id: string
+  line: MatrixLine
+  prompt: string
+  options: MultipleChoiceOption[]
+}
+
+export interface ReadingMatrixActivity extends Activity {
+  type: 'reading_matrix'
+  passage: MatrixLine[]
+  questions: ReadingMatrixQuestion[]
+}
+
 export interface LessonGrammarDetail {
   pattern: string
   meaning: string
@@ -92,10 +106,10 @@ export interface LessonGrammarDetail {
 }
 
 export type LessonActivity =
-  | Activity
   | DialogueSimulatorActivity
   | MultipleChoiceActivity
   | ParticleSniperActivity
+  | ReadingMatrixActivity
   | SentenceBuilderActivity
 
 export interface Lesson {

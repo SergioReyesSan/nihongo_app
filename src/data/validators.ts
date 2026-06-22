@@ -1,0 +1,173 @@
+import type {
+  DialogueSimulatorActivity,
+  Lesson,
+  LessonActivity,
+  MatrixLine,
+  MultipleChoiceActivity,
+  ParticleSniperActivity,
+  ReadingMatrixActivity,
+  SentenceBuilderActivity,
+} from '@/types/learning'
+
+export interface ValidationResult {
+  errors: string[]
+  warnings: string[]
+}
+
+const matrixFields: Array<keyof MatrixLine> = ['kanji', 'hiragana', 'romaji', 'english']
+
+function validateMatrixLine(line: MatrixLine, path: string, errors: string[]) {
+  matrixFields.forEach((field) => {
+    if (!line[field]?.trim()) {
+      errors.push(`${path}.${field} must be a non-empty string`)
+    }
+  })
+}
+
+function validateMultipleChoice(activity: MultipleChoiceActivity, path: string, errors: string[]) {
+  if (activity.listeningCue) {
+    validateMatrixLine(activity.listeningCue, `${path}.listeningCue`, errors)
+  }
+
+  const correctOptions = activity.options.filter((option) => option.isCorrect)
+  if (correctOptions.length !== 1) {
+    errors.push(`${path}.options must contain exactly one correct answer`)
+  }
+
+  activity.options.forEach((option, optionIndex) => {
+    validateMatrixLine(option.choice, `${path}.options[${optionIndex}].choice`, errors)
+  })
+}
+
+function validateSentenceBuilder(activity: SentenceBuilderActivity, path: string, errors: string[]) {
+  validateMatrixLine(activity.target, `${path}.target`, errors)
+
+  const tokenIds = new Set(activity.tokens.map((token) => token.id))
+  activity.tokens.forEach((token, tokenIndex) => {
+    validateMatrixLine(token.line, `${path}.tokens[${tokenIndex}].line`, errors)
+  })
+
+  activity.solutionTokenIds.forEach((tokenId) => {
+    if (!tokenIds.has(tokenId)) {
+      errors.push(`${path}.solutionTokenIds references missing token ${tokenId}`)
+    }
+  })
+}
+
+function validateParticleSniper(activity: ParticleSniperActivity, path: string, errors: string[]) {
+  validateMatrixLine(activity.target, `${path}.target`, errors)
+  validateMatrixLine(activity.beforeGap, `${path}.beforeGap`, errors)
+  validateMatrixLine(activity.afterGap, `${path}.afterGap`, errors)
+
+  const correctChoices = activity.choices.filter((choice) => choice.isCorrect)
+  if (correctChoices.length !== 1) {
+    errors.push(`${path}.choices must contain exactly one correct answer`)
+  }
+}
+
+function validateDialogue(activity: DialogueSimulatorActivity, path: string, errors: string[]) {
+  const nodeIds = new Set(activity.nodes.map((node) => node.id))
+  if (!nodeIds.has(activity.openingNodeId)) {
+    errors.push(`${path}.openingNodeId references missing node ${activity.openingNodeId}`)
+  }
+
+  activity.nodes.forEach((node, nodeIndex) => {
+    validateMatrixLine(node.line, `${path}.nodes[${nodeIndex}].line`, errors)
+
+    node.choices.forEach((choice, choiceIndex) => {
+      validateMatrixLine(choice.response, `${path}.nodes[${nodeIndex}].choices[${choiceIndex}].response`, errors)
+      if (choice.nextNodeId && !nodeIds.has(choice.nextNodeId)) {
+        errors.push(`${path}.nodes[${nodeIndex}].choices[${choiceIndex}].nextNodeId references missing node ${choice.nextNodeId}`)
+      }
+    })
+  })
+}
+
+function validateReadingMatrix(activity: ReadingMatrixActivity, path: string, errors: string[]) {
+  activity.passage.forEach((line, lineIndex) => {
+    validateMatrixLine(line, `${path}.passage[${lineIndex}]`, errors)
+  })
+
+  activity.questions.forEach((question, questionIndex) => {
+    validateMatrixLine(question.line, `${path}.questions[${questionIndex}].line`, errors)
+    validateMultipleChoice(
+      {
+        id: question.id,
+        type: 'multiple_choice',
+        prompt: question.prompt,
+        options: question.options,
+      },
+      `${path}.questions[${questionIndex}]`,
+      errors,
+    )
+  })
+}
+
+function validateActivity(activity: LessonActivity, path: string, errors: string[]) {
+  if (!activity.id.trim()) {
+    errors.push(`${path}.id must be a non-empty string`)
+  }
+
+  if (!activity.prompt.trim()) {
+    errors.push(`${path}.prompt must be a non-empty string`)
+  }
+
+  switch (activity.type) {
+    case 'dialogue_branch':
+      validateDialogue(activity, path, errors)
+      break
+    case 'multiple_choice':
+      validateMultipleChoice(activity, path, errors)
+      break
+    case 'particle_sniper':
+      validateParticleSniper(activity, path, errors)
+      break
+    case 'reading_matrix':
+      validateReadingMatrix(activity, path, errors)
+      break
+    case 'sentence_builder':
+      validateSentenceBuilder(activity, path, errors)
+      break
+  }
+}
+
+export function validateLessons(lessons: Lesson[], minimumActivitiesPerLevel = 20): ValidationResult {
+  const errors: string[] = []
+  const warnings: string[] = []
+  const activityIds = new Set<string>()
+  const activityCountsByLevel = new Map<string, number>()
+
+  lessons.forEach((lesson, lessonIndex) => {
+    const lessonPath = `lessons[${lessonIndex}](${lesson.id})`
+    activityCountsByLevel.set(lesson.level, (activityCountsByLevel.get(lesson.level) ?? 0) + lesson.activities.length)
+
+    lesson.vocabulary.forEach((entry, entryIndex) => {
+      validateMatrixLine(entry, `${lessonPath}.vocabulary[${entryIndex}]`, errors)
+    })
+
+    lesson.practiceLines?.forEach((line, lineIndex) => {
+      validateMatrixLine(line, `${lessonPath}.practiceLines[${lineIndex}]`, errors)
+    })
+
+    lesson.grammarDetails?.forEach((grammarDetail, grammarIndex) => {
+      validateMatrixLine(grammarDetail.example, `${lessonPath}.grammarDetails[${grammarIndex}].example`, errors)
+    })
+
+    lesson.activities.forEach((activity, activityIndex) => {
+      if (activityIds.has(activity.id)) {
+        errors.push(`Duplicate activity id ${activity.id}`)
+      }
+      activityIds.add(activity.id)
+      validateActivity(activity, `${lessonPath}.activities[${activityIndex}]`, errors)
+    })
+  })
+
+  ;(['N5', 'N4', 'N3', 'N2', 'N1'] as const).forEach((level) => {
+    const count = activityCountsByLevel.get(level) ?? 0
+    if (count < minimumActivitiesPerLevel) {
+      warnings.push(`${level} has ${count} activities; target minimum is ${minimumActivitiesPerLevel}`)
+    }
+  })
+
+  return { errors, warnings }
+}

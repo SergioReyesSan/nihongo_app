@@ -17,6 +17,11 @@ Whenever an agent modifies any system file, it must perform the following atomic
 
 ## 🗃️ Codebase & Language Content Integrity
 
+### 0. Lesson Design Reference
+- Before creating, editing, reviewing, or validating lesson content, agents must consult `docs/LESSON_DESIGN_REFERENCE.md`.
+- Lesson-specific description, grammar, vocabulary, practice lines, and activities must remain inside the individual lesson file under `src/data/lessons/<level>/`.
+- Do not create per-level lesson-content `shared.ts` modules or move lesson activities into shared curriculum files.
+
 ### 1. Component State Separation
 - Agents must separate render loops from system state variables. Use custom, modular hooks or data selectors linked to the central Zustand store (`src/store/useUserStore.ts`).
 - Avoid using unstable key strings (like random loop indexes) when mapping over reading arrays; use the unique entry hash code or lesson word id tracking parameters.

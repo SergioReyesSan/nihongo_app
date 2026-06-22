@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import type { ParticleSniperActivity, ParticleSniperChoice } from '@/types/learning'
 
 interface ParticleSniperProps {
@@ -19,6 +19,10 @@ function getFeedbackState(choice?: ParticleSniperChoice): FeedbackState {
 export function ParticleSniper({ activity, className = '' }: ParticleSniperProps) {
   const [selectedChoice, setSelectedChoice] = useState<ParticleSniperChoice>()
   const feedbackState = getFeedbackState(selectedChoice)
+
+  useEffect(() => {
+    setSelectedChoice(undefined)
+  }, [activity.id])
 
   const gapClasses = {
     idle: 'border-slate-700 bg-slate-950 text-slate-500',

@@ -9,7 +9,7 @@ export function useLevelProgress() {
       completedLessonIds.includes(lessonId),
     ).length
     const totalLessons = track.lessonIds.length
-    const percentComplete = Math.round((completedLessons / totalLessons) * 100)
+    const percentComplete = totalLessons > 0 ? Math.round((completedLessons / totalLessons) * 100) : 0
 
     return {
       ...track,

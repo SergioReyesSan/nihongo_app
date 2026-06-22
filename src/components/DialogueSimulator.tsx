@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import type { DialogueChoice, DialogueNode, DialogueSimulatorActivity } from '@/types/learning'
 
 interface DialogueSimulatorProps {
@@ -33,6 +33,11 @@ export function DialogueSimulator({ activity, className = '' }: DialogueSimulato
   const nodesById = useMemo(() => new Map(activity.nodes.map((node) => [node.id, node])), [activity.nodes])
   const [currentNodeId, setCurrentNodeId] = useState(activity.openingNodeId)
   const [turns, setTurns] = useState<DialogueTurn[]>([])
+
+  useEffect(() => {
+    setCurrentNodeId(activity.openingNodeId)
+    setTurns([])
+  }, [activity.id, activity.openingNodeId])
 
   const currentNode = nodesById.get(currentNodeId) ?? activity.nodes[0]
   const totalScore = sumScore(turns)
