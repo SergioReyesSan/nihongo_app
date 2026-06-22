@@ -31,6 +31,21 @@ export interface SentenceBuilderActivity extends Activity {
   solutionTokenIds: string[]
 }
 
+export interface ParticleSniperChoice {
+  particle: string
+  romaji: string
+  isCorrect: boolean
+  explanation: string
+}
+
+export interface ParticleSniperActivity extends Activity {
+  type: 'particle_sniper'
+  target: MatrixLine
+  beforeGap: MatrixLine
+  afterGap: MatrixLine
+  choices: ParticleSniperChoice[]
+}
+
 export interface Lesson {
   id: string
   level: JLPTLevel

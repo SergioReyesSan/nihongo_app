@@ -4,11 +4,11 @@
 
 ## Current Progress Snapshot
 
-- **Overall status:** Phase 2.3 SentenceBuilder complete; Phase 2.3 ParticleSniper ready to start.
+- **Overall status:** Phase 2.3 ParticleSniper complete; Phase 2.3 DialogueSimulator ready to start.
 - **Completed setup:** Vite React TypeScript scaffold, npm dependencies, Tailwind CSS, dark-first baseline UI, TypeScript aliases, learning type definitions, persisted Zustand user store, and `@hello-pangea/dnd` dependency.
 - **Validation:** `npm run build` and `npm run lint` pass successfully.
 - **Repository status:** Local git repository initialized for the AGENTS task-to-commit workflow.
-- **Next pending task:** Phase 2.3 `<ParticleSniper activity={data} />`.
+- **Next pending task:** Phase 2.3 `<DialogueSimulator activity={data} />`.
 
 ---
 
@@ -47,9 +47,9 @@
     - [x] Write logic to shuffle tokens upon lesson initialization.
     - [x] Implement active array tracking for selected tokens.
     - [x] Add an evaluation trigger that runs string matching or structural checks against the definitive solution array.
-- [ ] **`<ParticleSniper activity={data} />`:**
-    - [ ] Build inline layout structure that renders an input gap inside sentences.
-    - [ ] Add visual feedback states (green flash for correct particle selection, red flash with explanation window for incorrect choices).
+- [x] **`<ParticleSniper activity={data} />`:**
+    - [x] Build inline layout structure that renders an input gap inside sentences.
+    - [x] Add visual feedback states (green flash for correct particle selection, red flash with explanation window for incorrect choices).
 - [ ] **`<DialogueSimulator activity={data} />`:**
     - [ ] Build a state machine to move down branching dialogue nodes based on user button selection.
     - [ ] Append score modifiers to choices (e.g., Picked formal speech in business setting = +10 XP; picked rude option = Lose 1 Heart).
