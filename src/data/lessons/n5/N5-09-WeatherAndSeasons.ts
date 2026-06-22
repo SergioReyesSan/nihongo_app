@@ -51,43 +51,43 @@ export const N5_09_Lesson: Lesson = {
     {
       kanji: '寒い',
       hiragana: 'さむい',
-      romji: 'samui',
+      romaji: 'samui',
       english: 'cold',
     },
     {
       kanji: '雨',
       hiragana: 'あめ',
-      romji: 'ame',
+      romaji: 'ame',
       english: 'rain',
     },
     {
       kanji: '雪',
       hiragana: 'ゆき',
-      romji: 'yuki',
+      romaji: 'yuki',
       english: 'snow',
     },
     {
       kanji: '春',
       hiragana: 'はる',
-      romji: 'haru',
+      romaji: 'haru',
       english: 'spring',
     },
     {
       kanji: '夏',
       hiragana: 'なつ',
-      romji: 'natsu',
+      romaji: 'natsu',
       english: 'summer',
     },
     {
       kanji: '秋',
       hiragana: 'あき',
-      romji: 'aki',
+      romaji: 'aki',
       english: 'autumn',
     },
     {
       kanji: '冬',
       hiragana: 'ふゆ',
-      romji: 'fuyu',
+      romaji: 'fuyu',
       english: 'winter',
     },
   ],
@@ -116,7 +116,7 @@ export const N5_09_Lesson: Lesson = {
           choice: {
             kanji: '春',
             hiragana: 'はる',
-            romji: 'haru',
+            romaji: 'haru',
             english: 'spring',
           },
           isCorrect: true,
@@ -127,7 +127,7 @@ export const N5_09_Lesson: Lesson = {
           choice: {
             kanji: '夏',
             hiragana: 'なつ',
-            romji: 'natsu',
+            romaji: 'natsu',
             english: 'summer',
           },
           isCorrect: false,
@@ -138,7 +138,7 @@ export const N5_09_Lesson: Lesson = {
           choice: {
             kanji: '冬',
             hiragana: 'ふゆ',
-            romji: 'fuyu',
+            romaji: 'fuyu',
             english: 'winter',
           },
           isCorrect: false,
@@ -153,7 +153,7 @@ export const N5_09_Lesson: Lesson = {
       target: {
         kanji: '今日は暑いです。',
         hiragana: 'きょうはあついです。',
-        romji: 'kyou wa atsui desu.',
+        romaji: 'kyou wa atsui desu.',
         english: 'It is hot today.',
       },
       tokens: [
@@ -162,7 +162,7 @@ export const N5_09_Lesson: Lesson = {
           line: {
             kanji: '今日は',
             hiragana: 'きょうは',
-            romji: 'kyou wa',
+            romaji: 'kyou wa',
             english: 'today is',
           },
         },
@@ -171,7 +171,7 @@ export const N5_09_Lesson: Lesson = {
           line: {
             kanji: '暑いです。',
             hiragana: 'あついです。',
-            romji: 'atsui desu.',
+            romaji: 'atsui desu.',
             english: 'is hot.',
           },
         },
@@ -180,7 +180,7 @@ export const N5_09_Lesson: Lesson = {
           line: {
             kanji: '寒いです。',
             hiragana: 'さむいです。',
-            romji: 'samui desu.',
+            romaji: 'samui desu.',
             english: 'is cold.',
           },
         },
@@ -194,37 +194,37 @@ export const N5_09_Lesson: Lesson = {
       target: {
         kanji: '雨が降ります。',
         hiragana: 'あめがふります。',
-        romji: 'ame ga furimasu.',
+        romaji: 'ame ga furimasu.',
         english: 'It rains.',
       },
       beforeGap: {
         kanji: '雨',
         hiragana: 'あめ',
-        romji: 'ame',
+        romaji: 'ame',
         english: 'rain',
       },
       afterGap: {
         kanji: '降ります。',
         hiragana: 'ふります。',
-        romji: 'furimasu.',
+        romaji: 'furimasu.',
         english: 'falls',
       },
       choices: [
         {
           particle: 'が',
-          romji: 'ga',
+          romaji: 'ga',
           isCorrect: true,
           explanation: 'が marks the subject of the natural phenomenon.',
         },
         {
           particle: 'を',
-          romji: 'o',
+          romaji: 'o',
           isCorrect: false,
           explanation: 'を is for direct objects.',
         },
         {
           particle: 'に',
-          romji: 'ni',
+          romaji: 'ni',
           isCorrect: false,
           explanation: 'に marks time or location.',
         },
@@ -240,7 +240,7 @@ export const N5_09_Lesson: Lesson = {
           choice: {
             kanji: '雪が降っています。',
             hiragana: 'ゆきがふっています。',
-            romji: 'yuki ga futte imasu.',
+            romaji: 'yuki ga futte imasu.',
             english: 'It is snowing.',
           },
           isCorrect: true,
@@ -251,7 +251,7 @@ export const N5_09_Lesson: Lesson = {
           choice: {
             kanji: '雨が降っています。',
             hiragana: 'あめがふっています。',
-            romji: 'ame ga futte imasu.',
+            romaji: 'ame ga futte imasu.',
             english: 'It is raining.',
           },
           isCorrect: false,
@@ -262,7 +262,7 @@ export const N5_09_Lesson: Lesson = {
           choice: {
             kanji: '暑いです。',
             hiragana: 'あついです。',
-            romji: 'atsui desu.',
+            romaji: 'atsui desu.',
             english: 'It is hot.',
           },
           isCorrect: false,
