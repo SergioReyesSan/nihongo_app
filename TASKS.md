@@ -8,7 +8,7 @@
 - **Completed setup:** Vite React TypeScript scaffold, npm dependencies, Tailwind CSS, dark-first baseline UI, TypeScript aliases, learning type definitions, persisted Zustand user store, and `@hello-pangea/dnd` dependency.
 - **Validation:** `npm run build` and `npm run lint` pass successfully.
 - **Repository status:** Local git repository initialized for the AGENTS task-to-commit workflow.
-- **Next pending task:** Phase 3 Lesson N4-02: Checking Into a Hotel/Ryokan (ホテルの受付) content population.
+- **Next pending task:** Phase 3 Lesson N4-04: Apparel Shopping & Fitting Rooms (服屋での買い物) content population.
 
 ---
 
@@ -96,11 +96,11 @@
     - *Vocabulary:* 予約, 席, 飲み放題, 禁煙, 喫煙, 何名様
     - *Grammar:* `～てから` (After doing...), `～のとき` (When...)
     - *Activity:* Fill out a sample reservation UI card based on an audio description from a clerk.
-- [ ] **Lesson N4-02: Checking Into a Hotel/Ryokan (ホテルの受付)**
+- [x] **Lesson N4-02: Checking Into a Hotel/Ryokan (ホテルの受付)**
     - *Vocabulary:* 鍵, 朝食, チェックイン, 荷物, 預ける, 大浴場
     - *Grammar:* `～てもいいですか` (May I...?), `～てはいけません` (Must not...)
     - *Activity:* Dialogue branching path: Ask the receptionist to hold your luggage until check-in time.
-- [ ] **Lesson N4-03: Reporting Lost Property at Stations (駅の忘れ物センター)**
+- [x] **Lesson N4-03: Reporting Lost Property at Stations (駅の忘れ物センター)**
     - *Vocabulary:* 忘れ物, 財布, 色, 形, 置き忘れる, 路線
     - *Grammar:* `～てしまいました` (Regrettable completion), `～ています` (State of being)
     - *Activity:* Build descriptions of a lost bag (color, material, contents) using the Sentence Builder.

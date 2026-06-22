@@ -146,60 +146,6 @@ export const N4_02_Lesson: Lesson = {
       ]
     },
     {
-      "id": "n4-lost-wallet-state-builder",
-      "type": "sentence_builder",
-      "prompt": "Build: I unfortunately left my black wallet on the train.",
-      "target": {
-        "kanji": "黒い財布を電車に置き忘れてしまいました。",
-        "hiragana": "くろいさいふをでんしゃにおきわすれてしまいました。",
-        "romaji": "kuroi saifu o densha ni okiwasurete shimaimashita.",
-        "english": "I unfortunately left my black wallet on the train."
-      },
-      "tokens": [
-        {
-          "id": "n4-lost-wallet-state-1",
-          "line": {
-            "kanji": "黒い財布を",
-            "hiragana": "くろいさいふを",
-            "romaji": "kuroi saifu o",
-            "english": "black wallet"
-          }
-        },
-        {
-          "id": "n4-lost-wallet-state-2",
-          "line": {
-            "kanji": "電車に",
-            "hiragana": "でんしゃに",
-            "romaji": "densha ni",
-            "english": "on the train"
-          }
-        },
-        {
-          "id": "n4-lost-wallet-state-3",
-          "line": {
-            "kanji": "置き忘れてしまいました。",
-            "hiragana": "おきわすれてしまいました。",
-            "romaji": "okiwasurete shimaimashita.",
-            "english": "unfortunately left behind"
-          }
-        },
-        {
-          "id": "n4-lost-wallet-state-x",
-          "line": {
-            "kanji": "電車を",
-            "hiragana": "でんしゃを",
-            "romaji": "densha o",
-            "english": "the train as object"
-          }
-        }
-      ],
-      "solutionTokenIds": [
-        "n4-lost-wallet-state-1",
-        "n4-lost-wallet-state-2",
-        "n4-lost-wallet-state-3"
-      ]
-    },
-    {
       "id": "n4-luggage-o-particle",
       "type": "particle_sniper",
       "prompt": "Choose the particle for leaving luggage.",
@@ -285,6 +231,77 @@ export const N4_02_Lesson: Lesson = {
           },
           "isCorrect": false,
           "feedback": "This keeps the grammar but swaps in the wrong noun."
+        }
+      ]
+    },
+    {
+      "id": "n4-hotel-luggage-dialogue",
+      "type": "dialogue_branch",
+      "openingNodeId": "n4-dialogue-node-1",
+      "nodes": [
+        {
+          "id": "n4-dialogue-node-1",
+          "speaker": "Receptionist",
+          "line": {
+            "kanji": "いらっしゃいませ。チェックインですか？",
+            "hiragana": "いらっしゃいませ。ちぇっくいんですか？",
+            "romaji": "irasshaimase. chekkuin desu ka?",
+            "english": "Welcome. Are you checking in?"
+          },
+          "choices": [
+            {
+              "id": "n4-dialogue-choice-correct",
+              "response": {
+                "kanji": "はい。チェックインの前に荷物を預けてもいいですか。",
+                "hiragana": "はい。ちぇっくいんのまえににもつをあずけてもいいですか。",
+                "romaji": "hai. chekkuin no mae ni nimotsu o azuketemo ii desu ka.",
+                "english": "Yes. May I leave my luggage before check-in?"
+              },
+              "nextNodeId": "n4-dialogue-node-2",
+              "feedback": "Perfectly polite!",
+              "scoreModifier": {
+                "xp": 15,
+                "hearts": 0
+              }
+            },
+            {
+              "id": "n4-dialogue-choice-wrong",
+              "response": {
+                "kanji": "荷物を預けてはいけませんか。",
+                "hiragana": "にもつをあずけてはいけませんか。",
+                "romaji": "nimotsu o azukete wa ikemasen ka.",
+                "english": "Must I not leave my luggage?"
+              },
+              "nextNodeId": "n4-dialogue-node-3",
+              "feedback": "That sounds a bit strange in this context.",
+              "scoreModifier": {
+                "xp": 0,
+                "hearts": -1
+              }
+            }
+          ]
+        },
+        {
+          "id": "n4-dialogue-node-2",
+          "speaker": "Receptionist",
+          "line": {
+            "kanji": "はい、かしこまりました。お預かりします。",
+            "hiragana": "はい、かしこまりました。おあずかりします。",
+            "romaji": "hai, kashikomarimashita. oazukari shimasu.",
+            "english": "Yes, certainly. We will hold it for you."
+          },
+          "choices": []
+        },
+        {
+          "id": "n4-dialogue-node-3",
+          "speaker": "Receptionist",
+          "line": {
+            "kanji": "すみません、よくわかりません。",
+            "hiragana": "すみません、よくわかりません。",
+            "romaji": "sumimasen, yoku wakarimasen.",
+            "english": "I'm sorry, I don't quite understand."
+          },
+          "choices": []
         }
       ]
     }
