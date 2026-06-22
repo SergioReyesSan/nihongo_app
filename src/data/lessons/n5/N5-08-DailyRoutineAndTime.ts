@@ -1,7 +1,7 @@
 import type { Lesson } from '@/types/learning';
 
-export const N5_07_Lesson: Lesson = {
-  id: 'N5-07',
+export const N5_08_Lesson: Lesson = {
+  id: 'N5-08',
   level: 'N5',
   title: 'Daily Routine & Time (日常の習慣と時間)',
   scenario: 'Learning how to talk about daily schedules, telling time, and using time particles.',
@@ -113,7 +113,7 @@ export const N5_07_Lesson: Lesson = {
   ],
   activities: [
     {
-      id: 'n5-07-routine-builder',
+      id: 'n5-08-routine-builder',
       type: 'sentence_builder',
       prompt: 'Build: I wake up at 7 o’clock every day.',
       target: {
@@ -163,7 +163,7 @@ export const N5_07_Lesson: Lesson = {
       solutionTokenIds: ['t1', 't2', 't3'],
     },
     {
-      id: 'n5-07-time-choice',
+      id: 'n5-08-time-choice',
       type: 'multiple_choice',
       prompt: 'How do you say "It is 9 o’clock"?',
       options: [
@@ -203,7 +203,7 @@ export const N5_07_Lesson: Lesson = {
       ],
     },
     {
-      id: 'n5-07-time-particle',
+      id: 'n5-08-time-particle',
       type: 'particle_sniper',
       prompt: 'Choose the particle for a specific time.',
       target: {
@@ -246,7 +246,7 @@ export const N5_07_Lesson: Lesson = {
       ],
     },
     {
-      id: 'n5-07-study-range',
+      id: 'n5-08-study-range',
       type: 'sentence_builder',
       prompt: 'Build: I study from 9:00 to 11:00.',
       target: {

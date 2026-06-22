@@ -1,7 +1,7 @@
 import type { Lesson } from '@/types/learning';
 
-export const N5_12_Lesson: Lesson = {
-  id: 'N5-12',
+export const N5_101_Lesson: Lesson = {
+  id: 'N5-101',
   level: 'N5',
   title: 'Colors and Descriptions (色と形容詞)',
   scenario: 'Describing objects by their color and basic qualities.',
@@ -101,7 +101,7 @@ export const N5_12_Lesson: Lesson = {
   ],
   activities: [
     {
-      id: 'n5-12-color-choice',
+      id: 'n5-101-color-choice',
       type: 'multiple_choice',
       prompt: 'How do you say "blue" in Japanese?',
       options: [
@@ -141,7 +141,7 @@ export const N5_12_Lesson: Lesson = {
       ],
     },
     {
-      id: 'n5-12-old-book-builder',
+      id: 'n5-101-old-book-builder',
       type: 'sentence_builder',
       prompt: 'Build: This book is old.',
       target: {
@@ -182,7 +182,7 @@ export const N5_12_Lesson: Lesson = {
       solutionTokenIds: ['t1', 't2'],
     },
     {
-      id: 'n5-12-car-color-particle',
+      id: 'n5-101-car-color-particle',
       type: 'particle_sniper',
       prompt: 'Choose the particle for color description.',
       target: {
@@ -225,7 +225,7 @@ export const N5_12_Lesson: Lesson = {
       ],
     },
     {
-      id: 'n5-12-big-small-choice',
+      id: 'n5-101-big-small-choice',
       type: 'multiple_choice',
       prompt: 'Choose the word for "big".',
       options: [

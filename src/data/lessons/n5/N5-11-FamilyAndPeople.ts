@@ -1,7 +1,7 @@
 import type { Lesson } from '@/types/learning';
 
-export const N5_08_Lesson: Lesson = {
-  id: 'N5-08',
+export const N5_11_Lesson: Lesson = {
+  id: 'N5-11',
   level: 'N5',
   title: 'Family and People (家族と人々)',
   scenario: 'Learning how to introduce family members and talk about people using appropriate terms.',
@@ -101,7 +101,7 @@ export const N5_08_Lesson: Lesson = {
   ],
   activities: [
     {
-      id: 'n5-08-brother-builder',
+      id: 'n5-11-brother-builder',
       type: 'sentence_builder',
       prompt: 'Build: My older brother is a student.',
       target: {
@@ -142,7 +142,7 @@ export const N5_08_Lesson: Lesson = {
       solutionTokenIds: ['t1', 't2'],
     },
     {
-      id: 'n5-08-parents-choice',
+      id: 'n5-11-parents-choice',
       type: 'multiple_choice',
       prompt: 'How do you say "parents" in Japanese?',
       options: [
@@ -182,7 +182,7 @@ export const N5_08_Lesson: Lesson = {
       ],
     },
     {
-      id: 'n5-08-sister-particle',
+      id: 'n5-11-sister-particle',
       type: 'particle_sniper',
       prompt: 'Choose the particle for existence of a person.',
       target: {
@@ -225,7 +225,7 @@ export const N5_08_Lesson: Lesson = {
       ],
     },
     {
-      id: 'n5-08-mother-builder',
+      id: 'n5-11-mother-builder',
       type: 'sentence_builder',
       prompt: 'Build: My mother is a teacher.',
       target: {

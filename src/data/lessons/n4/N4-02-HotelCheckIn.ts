@@ -237,6 +237,7 @@ export const N4_02_Lesson: Lesson = {
     {
       "id": "n4-hotel-luggage-dialogue",
       "type": "dialogue_branch",
+      "prompt": "Dialogue: Ask to leave your luggage before check-in.",
       "openingNodeId": "n4-dialogue-node-1",
       "nodes": [
         {

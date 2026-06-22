@@ -1,7 +1,7 @@
 import type { Lesson } from '@/types/learning';
 
-export const N5_11_Lesson: Lesson = {
-  id: 'N5-11',
+export const N5_35_Lesson: Lesson = {
+  id: 'N5-35',
   level: 'N5',
   title: 'Locations and Directions (場所と方向)',
   scenario: 'Asking for and understanding directions to various places.',
@@ -107,7 +107,7 @@ export const N5_11_Lesson: Lesson = {
   ],
   activities: [
     {
-      id: 'n5-11-direction-choice',
+      id: 'n5-35-direction-choice',
       type: 'multiple_choice',
       prompt: 'How do you say "right" in Japanese?',
       options: [
@@ -147,7 +147,7 @@ export const N5_11_Lesson: Lesson = {
       ],
     },
     {
-      id: 'n5-11-location-builder',
+      id: 'n5-35-location-builder',
       type: 'sentence_builder',
       prompt: 'Build: The restroom is over there.',
       target: {
@@ -197,7 +197,7 @@ export const N5_11_Lesson: Lesson = {
       solutionTokenIds: ['t1', 't2', 't3'],
     },
     {
-      id: 'n5-11-direction-particle',
+      id: 'n5-35-direction-particle',
       type: 'particle_sniper',
       prompt: 'Choose the particle for direction.',
       target: {
@@ -240,7 +240,7 @@ export const N5_11_Lesson: Lesson = {
       ],
     },
     {
-      id: 'n5-11-where-choice',
+      id: 'n5-35-where-choice',
       type: 'multiple_choice',
       prompt: 'How do you ask "Where is it?"',
       listeningCue: {

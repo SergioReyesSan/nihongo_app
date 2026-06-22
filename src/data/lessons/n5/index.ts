@@ -4,12 +4,13 @@ import { N5_03_Lesson } from './N5-03-CoffeeShopOrdering'
 import { N5_04_Lesson } from './N5-04-RestaurantBilling'
 import { N5_05_Lesson } from './N5-05-TrainNavigation'
 import { N5_06_Lesson } from './N5-06-NumbersAndCounters'
-import { N5_07_Lesson } from './N5-07-DailyRoutineAndTime'
-import { N5_08_Lesson } from './N5-08-FamilyAndPeople'
-import { N5_09_Lesson } from './N5-09-WeatherAndSeasons'
-import { N5_10_Lesson } from './N5-10-HobbiesAndInterests'
-import { N5_11_Lesson } from './N5-11-LocationsAndDirections'
-import { N5_12_Lesson } from './N5-12-ColorsAndDescriptions'
+import { N5_07_Lesson } from './N5-07-BasicPoliteRequests'
+import { N5_08_Lesson } from './N5-08-DailyRoutineAndTime'
+import { N5_11_Lesson } from './N5-11-FamilyAndPeople'
+import { N5_35_Lesson } from './N5-35-StoreLocations'
+import { N5_46_Lesson } from './N5-46-WeatherToday'
+import { N5_51_Lesson } from './N5-51-Hobbies'
+import { N5_101_Lesson } from './N5-101-ColorsAndDescriptions'
 import type { Lesson } from '@/types/learning'
 
 export const n5Lessons: Lesson[] = [
@@ -21,10 +22,11 @@ export const n5Lessons: Lesson[] = [
   N5_06_Lesson,
   N5_07_Lesson,
   N5_08_Lesson,
-  N5_09_Lesson,
-  N5_10_Lesson,
   N5_11_Lesson,
-  N5_12_Lesson,
+  N5_35_Lesson,
+  N5_46_Lesson,
+  N5_51_Lesson,
+  N5_101_Lesson,
 ]
 
 export { N5_01_Lesson } from './N5-01-SelfIntroductions'
@@ -33,9 +35,10 @@ export { N5_03_Lesson } from './N5-03-CoffeeShopOrdering'
 export { N5_04_Lesson } from './N5-04-RestaurantBilling'
 export { N5_05_Lesson } from './N5-05-TrainNavigation'
 export { N5_06_Lesson } from './N5-06-NumbersAndCounters'
-export { N5_07_Lesson } from './N5-07-DailyRoutineAndTime'
-export { N5_08_Lesson } from './N5-08-FamilyAndPeople'
-export { N5_09_Lesson } from './N5-09-WeatherAndSeasons'
-export { N5_10_Lesson } from './N5-10-HobbiesAndInterests'
-export { N5_11_Lesson } from './N5-11-LocationsAndDirections'
-export { N5_12_Lesson } from './N5-12-ColorsAndDescriptions'
+export { N5_07_Lesson } from './N5-07-BasicPoliteRequests'
+export { N5_08_Lesson } from './N5-08-DailyRoutineAndTime'
+export { N5_11_Lesson } from './N5-11-FamilyAndPeople'
+export { N5_35_Lesson } from './N5-35-StoreLocations'
+export { N5_46_Lesson } from './N5-46-WeatherToday'
+export { N5_51_Lesson } from './N5-51-Hobbies'
+export { N5_101_Lesson } from './N5-101-ColorsAndDescriptions'

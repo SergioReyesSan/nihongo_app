@@ -1,7 +1,7 @@
 import type { Lesson } from '@/types/learning';
 
-export const N5_10_Lesson: Lesson = {
-  id: 'N5-10',
+export const N5_51_Lesson: Lesson = {
+  id: 'N5-51',
   level: 'N5',
   title: 'Hobbies and Interests (趣味と興味)',
   scenario: 'Talking about what you like to do in your free time and your hobbies.',
@@ -101,7 +101,7 @@ export const N5_10_Lesson: Lesson = {
   ],
   activities: [
     {
-      id: 'n5-10-hobby-choice',
+      id: 'n5-51-hobby-choice',
       type: 'multiple_choice',
       prompt: 'How do you say "I like music"?',
       options: [
@@ -141,7 +141,7 @@ export const N5_10_Lesson: Lesson = {
       ],
     },
     {
-      id: 'n5-10-hobby-builder',
+      id: 'n5-51-hobby-builder',
       type: 'sentence_builder',
       prompt: 'Build: My hobby is travel.',
       target: {
@@ -191,7 +191,7 @@ export const N5_10_Lesson: Lesson = {
       solutionTokenIds: ['t1', 't2', 't3'],
     },
     {
-      id: 'n5-10-like-particle',
+      id: 'n5-51-like-particle',
       type: 'particle_sniper',
       prompt: 'Choose the particle for expressing likes.',
       target: {
@@ -234,7 +234,7 @@ export const N5_10_Lesson: Lesson = {
       ],
     },
     {
-      id: 'n5-10-hobby-listening',
+      id: 'n5-51-hobby-listening',
       type: 'multiple_choice',
       prompt: 'Choose the natural answer to "What is your hobby?".',
       listeningCue: {

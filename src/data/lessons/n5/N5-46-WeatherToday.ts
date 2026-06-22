@@ -1,7 +1,7 @@
 import type { Lesson } from '@/types/learning';
 
-export const N5_09_Lesson: Lesson = {
-  id: 'N5-09',
+export const N5_46_Lesson: Lesson = {
+  id: 'N5-46',
   level: 'N5',
   title: 'Weather and Seasons (天気と季節)',
   scenario: 'Learning to describe the weather and the four seasons in Japan.',
@@ -107,7 +107,7 @@ export const N5_09_Lesson: Lesson = {
   ],
   activities: [
     {
-      id: 'n5-09-season-choice',
+      id: 'n5-46-season-choice',
       type: 'multiple_choice',
       prompt: 'Which season is "Spring"?',
       options: [
@@ -147,7 +147,7 @@ export const N5_09_Lesson: Lesson = {
       ],
     },
     {
-      id: 'n5-09-weather-builder',
+      id: 'n5-46-weather-builder',
       type: 'sentence_builder',
       prompt: 'Build: It is hot today.',
       target: {
@@ -188,7 +188,7 @@ export const N5_09_Lesson: Lesson = {
       solutionTokenIds: ['t1', 't2'],
     },
     {
-      id: 'n5-09-rain-particle',
+      id: 'n5-46-rain-particle',
       type: 'particle_sniper',
       prompt: 'Choose the particle for precipitation.',
       target: {
@@ -231,7 +231,7 @@ export const N5_09_Lesson: Lesson = {
       ],
     },
     {
-      id: 'n5-09-snow-choice',
+      id: 'n5-46-snow-choice',
       type: 'multiple_choice',
       prompt: 'How do you say "It is snowing"?',
       options: [
