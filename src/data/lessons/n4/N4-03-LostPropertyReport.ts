@@ -86,111 +86,57 @@ export const N4_03_Lesson: Lesson = {
   ],
   "activities": [
     {
-      "id": "n4-try-size-builder",
+      "id": "n4-lost-bag-description-builder",
       "type": "sentence_builder",
-      "prompt": "Build: I will try on the smaller size.",
+      "prompt": "Build: I left my black bag on the train.",
       "target": {
-        "kanji": "小さいサイズを試着してみます。",
-        "hiragana": "ちいさいさいずをしちゃくしてみます。",
-        "romaji": "chiisai saizu o shichaku shite mimasu.",
-        "english": "I will try on the smaller size."
+        "kanji": "黒いバッグを電車に置き忘れました。",
+        "hiragana": "くろいばっぐをでんしゃにおきわすれました。",
+        "romaji": "kuroi baggu o densha ni okiwasuremashita.",
+        "english": "I left my black bag on the train."
       },
       "tokens": [
         {
-          "id": "n4-try-size-1",
+          "id": "n4-lost-bag-1",
           "line": {
-            "kanji": "小さいサイズを",
-            "hiragana": "ちいさいさいずを",
-            "romaji": "chiisai saizu o",
-            "english": "the smaller size"
+            "kanji": "黒いバッグを",
+            "hiragana": "くろいばっぐを",
+            "romaji": "kuroi baggu o",
+            "english": "black bag"
           }
         },
         {
-          "id": "n4-try-size-2",
+          "id": "n4-lost-bag-2",
           "line": {
-            "kanji": "試着して",
-            "hiragana": "しちゃくして",
-            "romaji": "shichaku shite",
-            "english": "try on"
+            "kanji": "電車に",
+            "hiragana": "でんしゃに",
+            "romaji": "densha ni",
+            "english": "on the train"
           }
         },
         {
-          "id": "n4-try-size-3",
+          "id": "n4-lost-bag-3",
           "line": {
-            "kanji": "みます。",
-            "hiragana": "みます。",
-            "romaji": "mimasu.",
-            "english": "try doing"
+            "kanji": "置き忘れました。",
+            "hiragana": "おきわすれました。",
+            "romaji": "okiwasuremashita.",
+            "english": "left behind"
           }
         },
         {
-          "id": "n4-try-size-x",
+          "id": "n4-lost-bag-x",
           "line": {
-            "kanji": "試着しています。",
-            "hiragana": "しちゃくしています。",
-            "romaji": "shichaku shite imasu.",
-            "english": "am trying on"
+            "kanji": "電車を",
+            "hiragana": "でんしゃを",
+            "romaji": "densha o",
+            "english": "the train as object"
           }
         }
       ],
       "solutionTokenIds": [
-        "n4-try-size-1",
-        "n4-try-size-2",
-        "n4-try-size-3"
-      ]
-    },
-    {
-      "id": "n4-better-color-builder",
-      "type": "sentence_builder",
-      "prompt": "Build: It is better to look at another color.",
-      "target": {
-        "kanji": "色違いを見たほうがいいです。",
-        "hiragana": "いろちがいをみたほうがいいです。",
-        "romaji": "irochigai o mita ho ga ii desu.",
-        "english": "It is better to look at another color."
-      },
-      "tokens": [
-        {
-          "id": "n4-better-color-1",
-          "line": {
-            "kanji": "色違いを",
-            "hiragana": "いろちがいを",
-            "romaji": "irochigai o",
-            "english": "another color"
-          }
-        },
-        {
-          "id": "n4-better-color-2",
-          "line": {
-            "kanji": "見たほうが",
-            "hiragana": "みたほうが",
-            "romaji": "mita ho ga",
-            "english": "looking is better"
-          }
-        },
-        {
-          "id": "n4-better-color-3",
-          "line": {
-            "kanji": "いいです。",
-            "hiragana": "いいです。",
-            "romaji": "ii desu.",
-            "english": "is good"
-          }
-        },
-        {
-          "id": "n4-better-color-x",
-          "line": {
-            "kanji": "見るときが",
-            "hiragana": "みるときが",
-            "romaji": "miru toki ga",
-            "english": "when looking"
-          }
-        }
-      ],
-      "solutionTokenIds": [
-        "n4-better-color-1",
-        "n4-better-color-2",
-        "n4-better-color-3"
+        "n4-lost-bag-1",
+        "n4-lost-bag-2",
+        "n4-lost-bag-3"
       ]
     },
     {
