@@ -1,8 +1,10 @@
 import { useState } from 'react'
 import { DashboardLayout } from '@/components/DashboardLayout'
 import { MatrixText } from '@/components/MatrixText'
+import { ProgressBar } from '@/components/ProgressBar'
 import { levelTracks } from '@/data/levelTracks'
 import { dashboardReadingSamples } from '@/data/readingSamples'
+import { useLevelProgress } from '@/hooks/useLevelProgress'
 import { useUserStore } from '@/store/useUserStore'
 import type { JLPTLevel } from '@/types/learning'
 
@@ -12,7 +14,9 @@ function App() {
   const [showRomaji, setShowRomaji] = useState(false)
   const totalXp = useUserStore((state) => state.totalXp)
   const dailyLoginStreak = useUserStore((state) => state.dailyLoginStreak)
+  const levelProgress = useLevelProgress()
   const activeTrack = levelTracks.find((track) => track.level === activeLevel) ?? levelTracks[0]
+  const activeProgress = levelProgress.find((track) => track.level === activeLevel) ?? levelProgress[0]
 
   return (
     <DashboardLayout activeLevel={activeLevel} onSelectLevel={setActiveLevel}>
@@ -50,9 +54,18 @@ function App() {
           </article>
           <article className="rounded-lg border border-slate-800 bg-slate-950/60 p-5">
             <p className="text-xs uppercase tracking-[0.18em] text-slate-400">Next Build</p>
-            <p className="mt-3 text-xl font-semibold text-paper-light">Matrix Text</p>
+            <p className="mt-3 text-xl font-semibold text-paper-light">Sentence Builder</p>
           </article>
         </div>
+
+        <section className="mt-8 rounded-lg border border-slate-800 bg-slate-950/60 p-5">
+          <ProgressBar
+            currentLabel={`${activeTrack.level} ${activeTrack.focus} Deck`}
+            label="Active Quiz Progress"
+            max={activeProgress.totalLessons}
+            value={activeProgress.completedLessons}
+          />
+        </section>
 
         <section className="mt-8">
           <div className="flex flex-col gap-4 border-b border-slate-800 pb-4 sm:flex-row sm:items-end sm:justify-between">

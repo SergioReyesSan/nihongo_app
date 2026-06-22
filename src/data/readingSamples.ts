@@ -13,4 +13,10 @@ export const dashboardReadingSamples: MatrixLine[] = [
     romaji: 'tennai de atatakai ocha o nomimasu.',
     english: 'I drink warm tea inside the shop.',
   },
+  {
+    kanji: '会社に戻ります。',
+    hiragana: 'かいしゃにもどります。',
+    romaji: 'kaisha ni modorimasu.',
+    english: 'I am returning to the office.',
+  },
 ]
