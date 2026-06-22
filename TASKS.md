@@ -4,11 +4,11 @@
 
 ## Current Progress Snapshot
 
-- **Overall status:** Phase 3 Lesson N5-02 content complete; Lesson N5-03 ready to start.
+- **Overall status:** Phase 3 Lesson N5-03 content complete; Lesson N5-04 ready to start.
 - **Completed setup:** Vite React TypeScript scaffold, npm dependencies, Tailwind CSS, dark-first baseline UI, TypeScript aliases, learning type definitions, persisted Zustand user store, and `@hello-pangea/dnd` dependency.
 - **Validation:** `npm run build` and `npm run lint` pass successfully.
 - **Repository status:** Local git repository initialized for the AGENTS task-to-commit workflow.
-- **Next pending task:** Phase 3 Lesson N5-03 Ordering at a Coffee Shop content population.
+- **Next pending task:** Phase 3 Lesson N5-04 Dining at a Restaurant content population.
 
 ---
 
@@ -69,7 +69,7 @@
     - *Vocabulary:* 袋, 温め, ポイントカード, お会計, 電子マネー
     - *Grammar:* `～をお願いします` (Please give me...), `～は大丈夫です` (No thank you / It's fine)
     - *Activity:* Audio matching to choose the correct response when asked if you want your bento heated up.
-- [ ] **Lesson N5-03: Ordering at a Coffee Shop (喫茶店)**
+- [x] **Lesson N5-03: Ordering at a Coffee Shop (喫茶店)**
     - *Vocabulary:* ホット, アイス, サイズ, 店内, 持ち帰り
     - *Grammar:* `～で` (Location of action / Means of execution)
     - *Activity:* Interactive matrix reading to select between dining in or taking out.
