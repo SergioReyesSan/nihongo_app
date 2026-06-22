@@ -4,11 +4,11 @@
 
 ## Current Progress Snapshot
 
-- **Overall status:** Phase 2.3 ParticleSniper complete; Phase 2.3 DialogueSimulator ready to start.
+- **Overall status:** Phase 2.3 DialogueSimulator complete; Phase 3 N5 curriculum ready to start.
 - **Completed setup:** Vite React TypeScript scaffold, npm dependencies, Tailwind CSS, dark-first baseline UI, TypeScript aliases, learning type definitions, persisted Zustand user store, and `@hello-pangea/dnd` dependency.
 - **Validation:** `npm run build` and `npm run lint` pass successfully.
 - **Repository status:** Local git repository initialized for the AGENTS task-to-commit workflow.
-- **Next pending task:** Phase 2.3 `<DialogueSimulator activity={data} />`.
+- **Next pending task:** Phase 3 Lesson N5-01 Self-Introductions content population.
 
 ---
 
@@ -50,9 +50,9 @@
 - [x] **`<ParticleSniper activity={data} />`:**
     - [x] Build inline layout structure that renders an input gap inside sentences.
     - [x] Add visual feedback states (green flash for correct particle selection, red flash with explanation window for incorrect choices).
-- [ ] **`<DialogueSimulator activity={data} />`:**
-    - [ ] Build a state machine to move down branching dialogue nodes based on user button selection.
-    - [ ] Append score modifiers to choices (e.g., Picked formal speech in business setting = +10 XP; picked rude option = Lose 1 Heart).
+- [x] **`<DialogueSimulator activity={data} />`:**
+    - [x] Build a state machine to move down branching dialogue nodes based on user button selection.
+    - [x] Append score modifiers to choices (e.g., Picked formal speech in business setting = +10 XP; picked rude option = Lose 1 Heart).
 
 ---
 

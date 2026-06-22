@@ -1,9 +1,11 @@
 import { useState } from 'react'
 import { DashboardLayout } from '@/components/DashboardLayout'
+import { DialogueSimulator } from '@/components/DialogueSimulator'
 import { MatrixText } from '@/components/MatrixText'
 import { ParticleSniper } from '@/components/ParticleSniper'
 import { ProgressBar } from '@/components/ProgressBar'
 import { SentenceBuilder } from '@/components/SentenceBuilder'
+import { dashboardDialogueActivity } from '@/data/dialogueActivities'
 import { levelTracks } from '@/data/levelTracks'
 import { dashboardParticleSniperActivity } from '@/data/particleSniperActivities'
 import { dashboardReadingSamples } from '@/data/readingSamples'
@@ -58,7 +60,7 @@ function App() {
           </article>
           <article className="rounded-lg border border-slate-800 bg-slate-950/60 p-5">
             <p className="text-xs uppercase tracking-[0.18em] text-slate-400">Next Build</p>
-            <p className="mt-3 text-xl font-semibold text-paper-light">Dialogue Simulator</p>
+            <p className="mt-3 text-xl font-semibold text-paper-light">N5 Curriculum</p>
           </article>
         </div>
 
@@ -73,7 +75,9 @@ function App() {
 
         <SentenceBuilder activity={dashboardSentenceBuilderActivity} className="mt-8" />
 
-  <ParticleSniper activity={dashboardParticleSniperActivity} className="mt-8" />
+    <ParticleSniper activity={dashboardParticleSniperActivity} className="mt-8" />
+
+    <DialogueSimulator activity={dashboardDialogueActivity} className="mt-8" />
 
         <section className="mt-8">
           <div className="flex flex-col gap-4 border-b border-slate-800 pb-4 sm:flex-row sm:items-end sm:justify-between">

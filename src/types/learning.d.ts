@@ -46,6 +46,32 @@ export interface ParticleSniperActivity extends Activity {
   choices: ParticleSniperChoice[]
 }
 
+export interface DialogueScoreModifier {
+  hearts: number
+  xp: number
+}
+
+export interface DialogueChoice {
+  id: string
+  feedback: string
+  nextNodeId?: string
+  response: MatrixLine
+  scoreModifier: DialogueScoreModifier
+}
+
+export interface DialogueNode {
+  id: string
+  speaker: string
+  line: MatrixLine
+  choices: DialogueChoice[]
+}
+
+export interface DialogueSimulatorActivity extends Activity {
+  type: 'dialogue_branch'
+  openingNodeId: string
+  nodes: DialogueNode[]
+}
+
 export interface Lesson {
   id: string
   level: JLPTLevel
