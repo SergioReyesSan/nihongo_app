@@ -4,11 +4,11 @@
 
 ## Current Progress Snapshot
 
-- **Overall status:** Phase 2.2 ProgressBar complete; Phase 2.3 SentenceBuilder ready to start.
+- **Overall status:** Phase 2.3 SentenceBuilder complete; Phase 2.3 ParticleSniper ready to start.
 - **Completed setup:** Vite React TypeScript scaffold, npm dependencies, Tailwind CSS, dark-first baseline UI, TypeScript aliases, learning type definitions, persisted Zustand user store, and `@hello-pangea/dnd` dependency.
 - **Validation:** `npm run build` and `npm run lint` pass successfully.
 - **Repository status:** Local git repository initialized for the AGENTS task-to-commit workflow.
-- **Next pending task:** Phase 2.3 `<SentenceBuilder activity={data} />`.
+- **Next pending task:** Phase 2.3 `<ParticleSniper activity={data} />`.
 
 ---
 
@@ -43,10 +43,10 @@
 - [x] **`<ProgressBar />`:** Animated, fluid CSS transition bar tracking current progress through an active quiz deck.
 
 ### [2.3] Interactive Activity Core Modules
-- [ ] **`<SentenceBuilder activity={data} />`:**
-    - [ ] Write logic to shuffle tokens upon lesson initialization.
-    - [ ] Implement active array tracking for selected tokens.
-    - [ ] Add an evaluation trigger that runs string matching or structural checks against the definitive solution array.
+- [x] **`<SentenceBuilder activity={data} />`:**
+    - [x] Write logic to shuffle tokens upon lesson initialization.
+    - [x] Implement active array tracking for selected tokens.
+    - [x] Add an evaluation trigger that runs string matching or structural checks against the definitive solution array.
 - [ ] **`<ParticleSniper activity={data} />`:**
     - [ ] Build inline layout structure that renders an input gap inside sentences.
     - [ ] Add visual feedback states (green flash for correct particle selection, red flash with explanation window for incorrect choices).

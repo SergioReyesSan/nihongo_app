@@ -19,6 +19,18 @@ export interface Activity {
   prompt: string
 }
 
+export interface SentenceBuilderToken {
+  id: string
+  line: MatrixLine
+}
+
+export interface SentenceBuilderActivity extends Activity {
+  type: 'sentence_builder'
+  target: MatrixLine
+  tokens: SentenceBuilderToken[]
+  solutionTokenIds: string[]
+}
+
 export interface Lesson {
   id: string
   level: JLPTLevel
