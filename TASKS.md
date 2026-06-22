@@ -85,6 +85,9 @@
 - [x] **Lesson N5-07: Daily Routine & Time (日常の習慣と時間)**
 - [x] **Lesson N5-08: Family and People (家族と人々)**
 - [x] **Lesson N5-09: Weather and Seasons (天気と季節)**
+- [ ] **Lesson N5-10: Hobbies and Interests (趣味と興味)**
+- [ ] **Lesson N5-11: Locations and Directions (場所と方向)**
+- [ ] **Lesson N5-12: Colors and Descriptions (色と形容詞)**
 
 ### 🟨 LEVEL N4: Conversational Continuity & Travel Agency
 *Activity Profile: 40% Sentence Builder, 30% Particle Sniper, 30% Multiple Choice*
