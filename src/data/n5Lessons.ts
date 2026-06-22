@@ -145,6 +145,53 @@ export const n5CoffeeShopMatrixActivity: MultipleChoiceActivity = {
   ],
 }
 
+export const n5RestaurantBillActivity: MultipleChoiceActivity = {
+  id: 'n5-04-restaurant-bill-request',
+  type: 'multiple_choice',
+  prompt: 'Choose the polite phrase to ask the server for the bill.',
+  listeningCue: {
+    kanji: 'お会計をお願いします。',
+    hiragana: 'おかいけいをおねがいします。',
+    romaji: 'okaikei o onegai shimasu.',
+    english: 'The bill, please.',
+  },
+  options: [
+    {
+      id: 'bill-please',
+      choice: {
+        kanji: 'お会計をお願いします。',
+        hiragana: 'おかいけいをおねがいします。',
+        romaji: 'okaikei o onegai shimasu.',
+        english: 'The bill, please.',
+      },
+      isCorrect: true,
+      feedback: 'Correct. This is a natural restaurant phrase for asking to pay.',
+    },
+    {
+      id: 'water-please',
+      choice: {
+        kanji: '水をください。',
+        hiragana: 'みずをください。',
+        romaji: 'mizu o kudasai.',
+        english: 'Water, please.',
+      },
+      isCorrect: false,
+      feedback: 'This is polite, but it asks for water rather than the bill.',
+    },
+    {
+      id: 'two-please',
+      choice: {
+        kanji: '二つください。',
+        hiragana: 'ふたつください。',
+        romaji: 'futatsu kudasai.',
+        english: 'Two, please.',
+      },
+      isCorrect: false,
+      feedback: 'This uses a useful counter pattern, but it does not request checkout.',
+    },
+  ],
+}
+
 export const n5Lessons: Lesson[] = [
   {
     id: 'N5-01',
@@ -427,5 +474,104 @@ export const n5Lessons: Lesson[] = [
       },
     ],
     activities: [n5CoffeeShopMatrixActivity],
+  },
+  {
+    id: 'N5-04',
+    level: 'N5',
+    title: 'Dining at a Restaurant (飲食店での注文)',
+    scenario:
+      'A learner sits down at a casual restaurant, asks for a menu or water, orders simple quantities, and politely requests the bill at the end.',
+    canDoStatements: [
+      'Ask for common restaurant items using ～をください.',
+      'Use ひとつ and ふたつ to order one or two items without needing item-specific counters.',
+      'Recognize お会計 as the keyword for paying at the end of a meal.',
+    ],
+    culturalNotes: [
+      'At many casual restaurants, saying お会計をお願いします is enough to signal that you are ready to pay.',
+      'ください is direct but polite for simple requests like water, menus, or small items.',
+      'Generic counters ひとつ and ふたつ are beginner-friendly and widely understood for ordering food.',
+    ],
+    grammarDetails: [
+      {
+        pattern: '～をください',
+        meaning: 'Politely asks for an item.',
+        example: {
+          kanji: 'メニューをください。',
+          hiragana: 'めにゅーをください。',
+          romaji: 'menyu o kudasai.',
+          english: 'A menu, please.',
+        },
+      },
+      {
+        pattern: 'ひとつ / ふたつ',
+        meaning: 'General counters for one item and two items.',
+        example: {
+          kanji: 'これを二つください。',
+          hiragana: 'これをふたつください。',
+          romaji: 'kore o futatsu kudasai.',
+          english: 'Two of these, please.',
+        },
+      },
+    ],
+    grammarPoints: ['～をください', 'ひとつ / ふたつ'],
+    vocabulary: [
+      {
+        kanji: 'メニュー',
+        hiragana: 'めにゅー',
+        romaji: 'menyu',
+        english: 'menu',
+      },
+      {
+        kanji: '水',
+        hiragana: 'みず',
+        romaji: 'mizu',
+        english: 'water',
+      },
+      {
+        kanji: 'お会計',
+        hiragana: 'おかいけい',
+        romaji: 'okaikei',
+        english: 'bill; checkout',
+      },
+      {
+        kanji: 'これ',
+        hiragana: 'これ',
+        romaji: 'kore',
+        english: 'this',
+      },
+      {
+        kanji: '一つ',
+        hiragana: 'ひとつ',
+        romaji: 'hitotsu',
+        english: 'one item',
+      },
+      {
+        kanji: '二つ',
+        hiragana: 'ふたつ',
+        romaji: 'futatsu',
+        english: 'two items',
+      },
+    ],
+    practiceLines: [
+      {
+        kanji: 'メニューをください。',
+        hiragana: 'めにゅーをください。',
+        romaji: 'menyu o kudasai.',
+        english: 'A menu, please.',
+      },
+      {
+        kanji: '水を一つください。',
+        hiragana: 'みずをひとつください。',
+        romaji: 'mizu o hitotsu kudasai.',
+        english: 'One water, please.',
+      },
+      {
+        kanji: 'お会計をお願いします。',
+        hiragana: 'おかいけいをおねがいします。',
+        romaji: 'okaikei o onegai shimasu.',
+        english: 'The bill, please.',
+      },
+    ],
+    activities: [n5RestaurantBillActivity],
   },
 ]

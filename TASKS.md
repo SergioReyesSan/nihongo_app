@@ -4,11 +4,11 @@
 
 ## Current Progress Snapshot
 
-- **Overall status:** Phase 3 Lesson N5-03 content complete; Lesson N5-04 ready to start.
+- **Overall status:** Phase 3 Lesson N5-04 content complete; Lesson N5-05 ready to start.
 - **Completed setup:** Vite React TypeScript scaffold, npm dependencies, Tailwind CSS, dark-first baseline UI, TypeScript aliases, learning type definitions, persisted Zustand user store, and `@hello-pangea/dnd` dependency.
 - **Validation:** `npm run build` and `npm run lint` pass successfully.
 - **Repository status:** Local git repository initialized for the AGENTS task-to-commit workflow.
-- **Next pending task:** Phase 3 Lesson N5-04 Dining at a Restaurant content population.
+- **Next pending task:** Phase 3 Lesson N5-05 Navigating Train Infrastructure content population.
 
 ---
 
@@ -73,7 +73,7 @@
     - *Vocabulary:* ホット, アイス, サイズ, 店内, 持ち帰り
     - *Grammar:* `～で` (Location of action / Means of execution)
     - *Activity:* Interactive matrix reading to select between dining in or taking out.
-- [ ] **Lesson N5-04: Dining at a Restaurant (飲食店での注文)**
+- [x] **Lesson N5-04: Dining at a Restaurant (飲食店での注文)**
     - *Vocabulary:* メニュー, 水, お勘定, これ, 一つ, 二つ
     - *Grammar:* `～をください` (Please give me...), Counters (`ひとつ`, `ふたつ`)
     - *Activity:* Multiple choice testing to flag down a waiter and request the bill.
