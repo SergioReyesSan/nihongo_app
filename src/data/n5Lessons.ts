@@ -192,6 +192,53 @@ export const n5RestaurantBillActivity: MultipleChoiceActivity = {
   ],
 }
 
+export const n5TrainSignActivity: MultipleChoiceActivity = {
+  id: 'n5-05-train-platform-sign',
+  type: 'multiple_choice',
+  prompt: 'Choose the sign that matches a train going to Shinjuku on platform three.',
+  listeningCue: {
+    kanji: '新宿行きは三番線です。',
+    hiragana: 'しんじゅくいきはさんばんせんです。',
+    romaji: 'Shinjuku iki wa san-bansen desu.',
+    english: 'The train bound for Shinjuku is on platform three.',
+  },
+  options: [
+    {
+      id: 'platform-three-shinjuku',
+      choice: {
+        kanji: '三番線 新宿行き',
+        hiragana: 'さんばんせん しんじゅくいき',
+        romaji: 'san-bansen Shinjuku iki',
+        english: 'Platform three, bound for Shinjuku',
+      },
+      isCorrect: true,
+      feedback: 'Correct. 三番線 gives the platform and 新宿行き gives the destination.',
+    },
+    {
+      id: 'platform-two-rapid',
+      choice: {
+        kanji: '二番線 快速',
+        hiragana: 'にばんせん かいそく',
+        romaji: 'ni-bansen kaisoku',
+        english: 'Platform two, rapid train',
+      },
+      isCorrect: false,
+      feedback: 'This shows a platform and train type, but not platform three or the Shinjuku destination.',
+    },
+    {
+      id: 'gate-only',
+      choice: {
+        kanji: '改札口はこちらです。',
+        hiragana: 'かいさつぐちはこちらです。',
+        romaji: 'kaisatsuguchi wa kochira desu.',
+        english: 'The ticket gate is this way.',
+      },
+      isCorrect: false,
+      feedback: 'This helps you find the gate, but it does not answer which platform the train uses.',
+    },
+  ],
+}
+
 export const n5Lessons: Lesson[] = [
   {
     id: 'N5-01',
@@ -573,5 +620,104 @@ export const n5Lessons: Lesson[] = [
       },
     ],
     activities: [n5RestaurantBillActivity],
+  },
+  {
+    id: 'N5-05',
+    level: 'N5',
+    title: 'Navigating Train Infrastructure (駅と電車)',
+    scenario:
+      'A learner enters a station, buys a ticket, finds the ticket gate, checks the platform number, and confirms whether a train goes to the intended destination.',
+    canDoStatements: [
+      'Ask where station facilities are using ～はどこですか.',
+      'Ask whether a train goes to a destination using ～に行きますか.',
+      'Read simple platform, destination, local, and rapid train signs.',
+    ],
+    culturalNotes: [
+      '行き after a place name means “bound for,” which is essential on train signs.',
+      '各駅停車 stops at every station, while 快速 skips some stations and can surprise beginners.',
+      '番線 identifies the platform track number; it is often announced quickly after the destination.',
+    ],
+    grammarDetails: [
+      {
+        pattern: '～はどこですか',
+        meaning: 'Asks where a place or facility is.',
+        example: {
+          kanji: '改札口はどこですか。',
+          hiragana: 'かいさつぐちはどこですか。',
+          romaji: 'kaisatsuguchi wa doko desu ka.',
+          english: 'Where is the ticket gate?',
+        },
+      },
+      {
+        pattern: '～に行きますか',
+        meaning: 'Asks whether something goes to a destination.',
+        example: {
+          kanji: 'この電車は新宿に行きますか。',
+          hiragana: 'このでんしゃはしんじゅくにいきますか。',
+          romaji: 'kono densha wa Shinjuku ni ikimasu ka.',
+          english: 'Does this train go to Shinjuku?',
+        },
+      },
+    ],
+    grammarPoints: ['～はどこですか', '～に行きますか'],
+    vocabulary: [
+      {
+        kanji: '切符',
+        hiragana: 'きっぷ',
+        romaji: 'kippu',
+        english: 'ticket',
+      },
+      {
+        kanji: '改札口',
+        hiragana: 'かいさつぐち',
+        romaji: 'kaisatsuguchi',
+        english: 'ticket gate',
+      },
+      {
+        kanji: '何番線',
+        hiragana: 'なんばんせん',
+        romaji: 'nan-bansen',
+        english: 'which platform',
+      },
+      {
+        kanji: '行き',
+        hiragana: 'いき',
+        romaji: 'iki',
+        english: 'bound for',
+      },
+      {
+        kanji: '各駅停車',
+        hiragana: 'かくえきていしゃ',
+        romaji: 'kakueki-teisha',
+        english: 'local train',
+      },
+      {
+        kanji: '快速',
+        hiragana: 'かいそく',
+        romaji: 'kaisoku',
+        english: 'rapid train',
+      },
+    ],
+    practiceLines: [
+      {
+        kanji: '切符を買います。',
+        hiragana: 'きっぷをかいます。',
+        romaji: 'kippu o kaimasu.',
+        english: 'I buy a ticket.',
+      },
+      {
+        kanji: '改札口はどこですか。',
+        hiragana: 'かいさつぐちはどこですか。',
+        romaji: 'kaisatsuguchi wa doko desu ka.',
+        english: 'Where is the ticket gate?',
+      },
+      {
+        kanji: '快速は新宿に行きますか。',
+        hiragana: 'かいそくはしんじゅくにいきますか。',
+        romaji: 'kaisoku wa Shinjuku ni ikimasu ka.',
+        english: 'Does the rapid train go to Shinjuku?',
+      },
+    ],
+    activities: [n5TrainSignActivity],
   },
 ]

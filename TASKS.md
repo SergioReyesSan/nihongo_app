@@ -4,11 +4,11 @@
 
 ## Current Progress Snapshot
 
-- **Overall status:** Phase 3 Lesson N5-04 content complete; Lesson N5-05 ready to start.
+- **Overall status:** Phase 3 N5 curriculum content complete; Phase 3 N4 curriculum ready to start.
 - **Completed setup:** Vite React TypeScript scaffold, npm dependencies, Tailwind CSS, dark-first baseline UI, TypeScript aliases, learning type definitions, persisted Zustand user store, and `@hello-pangea/dnd` dependency.
 - **Validation:** `npm run build` and `npm run lint` pass successfully.
 - **Repository status:** Local git repository initialized for the AGENTS task-to-commit workflow.
-- **Next pending task:** Phase 3 Lesson N5-05 Navigating Train Infrastructure content population.
+- **Next pending task:** Phase 3 Lesson N4-01 Table Reservations & Group Dining content population.
 
 ---
 
@@ -77,7 +77,7 @@
     - *Vocabulary:* メニュー, 水, お勘定, これ, 一つ, 二つ
     - *Grammar:* `～をください` (Please give me...), Counters (`ひとつ`, `ふたつ`)
     - *Activity:* Multiple choice testing to flag down a waiter and request the bill.
-- [ ] **Lesson N5-05: Navigating Train Infrastructure (駅と電車)**
+- [x] **Lesson N5-05: Navigating Train Infrastructure (駅と電車)**
     - *Vocabulary:* 切符, 改札口, 何番線, 行き, 各駅停車, 快速
     - *Grammar:* `～はどこですか` (Where is...?), `～に行きますか` (Does it go to...?)
     - *Activity:* Map-reading quiz to match spoken track announcements to digital sign representations.
