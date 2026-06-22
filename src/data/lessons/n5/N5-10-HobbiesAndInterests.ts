@@ -45,43 +45,43 @@ export const N5_10_Lesson: Lesson = {
     {
       kanji: '好き',
       hiragana: 'すき',
-      romji: 'suki',
+      romaji: 'suki',
       english: 'like',
     },
     {
       kanji: '音楽',
       hiragana: 'おんがく',
-      romji: 'ongaku',
+      romaji: 'ongaku',
       english: 'music',
     },
     {
       kanji: '映画',
       hiragana: 'えいが',
-      romji: 'eiga',
+      romaji: 'eiga',
       english: 'movie',
     },
     {
       kanji: '読書',
       hiragana: 'どくしょ',
-      romji: 'dokusho',
+      romaji: 'dokusho',
       english: 'reading',
     },
     {
       kanji: '旅行',
       hiragana: 'りょこう',
-      romji: 'ryokou',
+      romaji: 'ryokou',
       english: 'travel',
     },
     {
       kanji: 'スポーツ',
       hiragana: 'すぽーつ',
-      romji: 'supootsu',
+      romaji: 'supootsu',
       english: 'sports',
     },
     {
       kanji: '料理',
       hiragana: 'りょうり',
-      romji: 'ryouri',
+      romaji: 'ryouri',
       english: 'cooking',
     },
   ],
@@ -110,7 +110,7 @@ export const N5_10_Lesson: Lesson = {
           choice: {
             kanji: '音楽が好きです。',
             hiragana: 'おんがくがすきです。',
-            romji: 'ongaku ga suki desu.',
+            romaji: 'ongaku ga suki desu.',
             english: 'I like music.',
           },
           isCorrect: true,
@@ -121,7 +121,7 @@ export const N5_10_Lesson: Lesson = {
           choice: {
             kanji: '音楽をします。',
             hiragana: 'おんがくをします。',
-            romji: 'ongaku o shimasu.',
+            romaji: 'ongaku o shimasu.',
             english: 'I do music.',
           },
           isCorrect: false,
@@ -132,7 +132,7 @@ export const N5_10_Lesson: Lesson = {
           choice: {
             kanji: '音楽がです。',
             hiragana: 'おんがくがです。',
-            romji: 'ongaku ga desu.',
+            romaji: 'ongaku ga desu.',
             english: 'Music is...',
           },
           isCorrect: false,
@@ -147,7 +147,7 @@ export const N5_10_Lesson: Lesson = {
       target: {
         kanji: '私の趣味は旅行です。',
         hiragana: 'わたしのしゅみはりょこうです。',
-        romji: 'watashi no shumi wa ryokou desu.',
+        romaji: 'watashi no shumi wa ryokou desu.',
         english: 'My hobby is travel.',
       },
       tokens: [
@@ -156,7 +156,7 @@ export const N5_10_Lesson: Lesson = {
           line: {
             kanji: '私の',
             hiragana: 'わたしの',
-            romji: 'watashi no',
+            romaji: 'watashi no',
             english: 'my',
           },
         },
@@ -165,7 +165,7 @@ export const N5_10_Lesson: Lesson = {
           line: {
             kanji: '趣味は',
             hiragana: 'しゅみは',
-            romji: 'shumi wa',
+            romaji: 'shumi wa',
             english: 'hobby is',
           },
         },
@@ -174,7 +174,7 @@ export const N5_10_Lesson: Lesson = {
           line: {
             kanji: '旅行です。',
             hiragana: 'りょこうです。',
-            romji: 'ryokou desu.',
+            romaji: 'ryokou desu.',
             english: 'travel.',
           },
         },
@@ -183,7 +183,7 @@ export const N5_10_Lesson: Lesson = {
           line: {
             kanji: '料理です。',
             hiragana: 'りょうりです。',
-            romji: 'ryouri desu.',
+            romaji: 'ryouri desu.',
             english: 'cooking.',
           },
         },
@@ -197,50 +197,50 @@ export const N5_10_Lesson: Lesson = {
       target: {
         kanji: 'スポーツが好きです。',
         hiragana: 'すぽーつがすきです。',
-        romji: 'supootsu ga suki desu.',
+        romaji: 'supootsu ga suki desu.',
         english: 'I like sports.',
       },
       beforeGap: {
         kanji: 'スポーツ',
         hiragana: 'すぽーつ',
-        romji: 'supootsu',
+        romaji: 'supootsu',
         english: 'sports',
       },
       afterGap: {
         kanji: 'が好きです。',
         hiragana: 'がすきです。',
-        romji: 'ga suki desu.',
+        romaji: 'ga suki desu.',
         english: 'is liked.',
       },
       choices: [
         {
           particle: 'が',
-          romji: 'ga',
+          romaji: 'ga',
           isCorrect: true,
           explanation: 'が marks the object of interest with 好きです.',
         },
         {
           particle: 'を',
-          romji: 'o',
+          romaji: 'o',
           isCorrect: false,
           explanation: 'を is for direct objects of transitive verbs, but 好き is an adjective.',
         },
         {
           particle: 'は',
-          romji: 'wa',
+          romaji: 'wa',
           isCorrect: false,
           explanation: 'は marks the topic, but が is used for the object of liking.',
         },
       ],
     },
     {
-      id: 'n5-10-hobby-choice',
+      id: 'n5-10-hobby-listening',
       type: 'multiple_choice',
       prompt: 'Choose the natural answer to "What is your hobby?".',
       listeningCue: {
         kanji: '趣味は何ですか。',
         hiragana: 'しゅみはなんですか。',
-        romji: 'shumi wa nan desu ka.',
+        romaji: 'shumi wa nan desu ka.',
         english: 'What is your hobby?',
       },
       options: [
@@ -249,7 +249,7 @@ export const N5_10_Lesson: Lesson = {
           choice: {
             kanji: '読書です。',
             hiragana: 'どくしょです。',
-            romji: 'dokusho desu.',
+            romaji: 'dokusho desu.',
             english: 'It is reading.',
           },
           isCorrect: true,
@@ -260,7 +260,7 @@ export const N5_10_Lesson: Lesson = {
           choice: {
             kanji: '学生です。',
             hiragana: 'がくせいです。',
-            romji: 'gakusei desu.',
+            romaji: 'gakusei desu.',
             english: 'I am a student.',
           },
           isCorrect: false,
@@ -271,7 +271,7 @@ export const N5_10_Lesson: Lesson = {
           choice: {
             kanji: 'はい、好きです。',
             hiragana: 'はい、すきです。',
-            romji: 'hai, suki desu.',
+            romaji: 'hai, suki desu.',
             english: 'Yes, I like it.',
           },
           isCorrect: false,

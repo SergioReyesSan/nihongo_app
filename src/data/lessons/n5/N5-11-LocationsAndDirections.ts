@@ -29,7 +29,7 @@ export const N5_11_Lesson: Lesson = {
       example: {
         kanji: '駅へ行きます。',
         hiragana: 'えきへいきます。',
-        romji: 'eki e ikimasu.',
+        romaji: 'eki e ikimasu.',
         english: 'I go to the station.',
       },
     },
@@ -39,55 +39,55 @@ export const N5_11_Lesson: Lesson = {
     {
       kanji: 'ここ',
       hiragana: 'ここ',
-      romji: 'koko',
+      romaji: 'koko',
       english: 'here',
     },
     {
       kanji: 'そこ',
       hiragana: 'そこ',
-      romji: 'soko',
+      romaji: 'soko',
       english: 'there',
     },
     {
       kanji: 'あそこ',
       hiragana: 'あそこ',
-      romji: 'asoko',
+      romaji: 'asoko',
       english: 'over there',
     },
     {
       kanji: 'どこ',
       hiragana: 'どこ',
-      romji: 'doko',
+      romaji: 'doko',
       english: 'where',
     },
     {
       kanji: '右',
       hiragana: 'みぎ',
-      romji: 'migi',
+      romaji: 'migi',
       english: 'right',
     },
     {
       kanji: '左',
       hiragana: 'ひだり',
-      romji: 'hidari',
+      romaji: 'hidari',
       english: 'left',
     },
     {
       kanji: 'まっすぐ',
       hiragana: 'まっすぐ',
-      romji: 'massugu',
+      romaji: 'massugu',
       english: 'straight',
     },
     {
       kanji: '前',
       hiragana: 'まえ',
-      romji: 'mae',
+      romaji: 'mae',
       english: 'front',
     },
     {
       kanji: '後ろ',
       hiragana: 'うしろ',
-      romji: 'ushiro',
+      romaji: 'ushiro',
       english: 'behind',
     },
   ],
@@ -95,13 +95,13 @@ export const N5_11_Lesson: Lesson = {
     {
       kanji: 'コンビニはあそこにあります。',
       hiragana: 'こんびにはあそこにあります。',
-      romji: 'konbini wa asoko ni arimasu.',
+      romaji: 'konbini wa asoko ni arimasu.',
       english: 'The convenience store is over there.',
     },
     {
       kanji: '駅へまっすぐ行きます。',
       hiragana: 'えきへまっすぐいきます。',
-      romji: 'eki e massugu ikimasu.',
+      romaji: 'eki e massugu ikimasu.',
       english: 'Go straight to the station.',
     },
   ],
@@ -116,7 +116,7 @@ export const N5_11_Lesson: Lesson = {
           choice: {
             kanji: '右',
             hiragana: 'みぎ',
-            romji: 'migi',
+            romaji: 'migi',
             english: 'right',
           },
           isCorrect: true,
@@ -127,7 +127,7 @@ export const N5_11_Lesson: Lesson = {
           choice: {
             kanji: '左',
             hiragana: 'ひだり',
-            romji: 'hidari',
+            romaji: 'hidari',
             english: 'left',
           },
           isCorrect: false,
@@ -138,7 +138,7 @@ export const N5_11_Lesson: Lesson = {
           choice: {
             kanji: '前',
             hiragana: 'まえ',
-            romji: 'mae',
+            romaji: 'mae',
             english: 'front',
           },
           isCorrect: false,
@@ -153,7 +153,7 @@ export const N5_11_Lesson: Lesson = {
       target: {
         kanji: 'トイレはあそこにあります。',
         hiragana: 'といれはあそこにあります。',
-        romji: 'toire wa asoko ni arimasu.',
+        romaji: 'toire wa asoko ni arimasu.',
         english: 'The restroom is over there.',
       },
       tokens: [
@@ -162,7 +162,7 @@ export const N5_11_Lesson: Lesson = {
           line: {
             kanji: 'トイレは',
             hiragana: 'といれは',
-            romji: 'toire wa',
+            romaji: 'toire wa',
             english: 'the restroom is',
           },
         },
@@ -171,7 +171,7 @@ export const N5_11_Lesson: Lesson = {
           line: {
             kanji: 'あそこに',
             hiragana: 'あそこに',
-            romji: 'asoko ni',
+            romaji: 'asoko ni',
             english: 'over there',
           },
         },
@@ -180,7 +180,7 @@ export const N5_11_Lesson: Lesson = {
           line: {
             kanji: 'あります。',
             hiragana: 'あります。',
-            romji: 'arimasu.',
+            romaji: 'arimasu.',
             english: 'exists.',
           },
         },
@@ -189,7 +189,7 @@ export const N5_11_Lesson: Lesson = {
           line: {
             kanji: 'います。',
             hiragana: 'います。',
-            romji: 'imasu.',
+            romaji: 'imasu.',
             english: 'exists (living).',
           },
         },
@@ -203,37 +203,37 @@ export const N5_11_Lesson: Lesson = {
       target: {
         kanji: '学校へ行きます。',
         hiragana: 'がっこうへいきます。',
-        romji: 'gakkou e ikimasu.',
+        romaji: 'gakkou e ikimasu.',
         english: 'I go to school.',
       },
       beforeGap: {
         kanji: '学校',
         hiragana: 'がっこう',
-        romji: 'gakkou',
+        romaji: 'gakkou',
         english: 'school',
       },
       afterGap: {
         kanji: '行きます。',
         hiragana: 'いきます。',
-        romji: 'ikimasu.',
+        romaji: 'ikimasu.',
         english: 'go.',
       },
       choices: [
         {
           particle: 'へ',
-          romji: 'e',
+          romaji: 'e',
           isCorrect: true,
           explanation: 'へ (e) marks direction.',
         },
         {
           particle: 'を',
-          romji: 'o',
+          romaji: 'o',
           isCorrect: false,
           explanation: 'を marks a direct object.',
         },
         {
           particle: 'が',
-          romji: 'ga',
+          romaji: 'ga',
           isCorrect: false,
           explanation: 'が marks a subject.',
         },
@@ -246,7 +246,7 @@ export const N5_11_Lesson: Lesson = {
       listeningCue: {
         kanji: 'それはどこですか。',
         hiragana: 'それはどこですか。',
-        romji: 'sore wa doko desu ka.',
+        romaji: 'sore wa doko desu ka.',
         english: 'Where is that?',
       },
       options: [
@@ -255,7 +255,7 @@ export const N5_11_Lesson: Lesson = {
           choice: {
             kanji: 'どこですか。',
             hiragana: 'どこですか。',
-            romji: 'doko desu ka.',
+            romaji: 'doko desu ka.',
             english: 'Where is it?',
           },
           isCorrect: true,
@@ -266,7 +266,7 @@ export const N5_11_Lesson: Lesson = {
           choice: {
             kanji: 'これですか。',
             hiragana: 'これですか。',
-            romji: 'kore desu ka.',
+            romaji: 'kore desu ka.',
             english: 'Is it this?',
           },
           isCorrect: false,
@@ -277,7 +277,7 @@ export const N5_11_Lesson: Lesson = {
           choice: {
             kanji: 'いつですか。',
             hiragana: 'いつですか。',
-            romji: 'itsu desu ka.',
+            romaji: 'itsu desu ka.',
             english: 'When is it?',
           },
           isCorrect: false,
