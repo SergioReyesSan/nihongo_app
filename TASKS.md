@@ -4,11 +4,11 @@
 
 ## Current Progress Snapshot
 
-- **Overall status:** Phase 2.1 structural layout complete; Phase 2.2 MatrixText ready to start.
+- **Overall status:** Phase 2.2 MatrixText complete; Phase 2.2 ProgressBar ready to start.
 - **Completed setup:** Vite React TypeScript scaffold, npm dependencies, Tailwind CSS, dark-first baseline UI, TypeScript aliases, learning type definitions, persisted Zustand user store, and `@hello-pangea/dnd` dependency.
 - **Validation:** `npm run build` and `npm run lint` pass successfully.
 - **Repository status:** Local git repository initialized for the AGENTS task-to-commit workflow.
-- **Next pending task:** Phase 2.2 `<MatrixText line={lineData} />`.
+- **Next pending task:** Phase 2.2 `<ProgressBar />`.
 
 ---
 
@@ -37,9 +37,9 @@
 - [x] **`<DashboardLayout />`:** Create a standard dashboard layout with a responsive drawer menu for mobile execution.
 
 ### [2.2] Core Presentation Engines
-- [ ] **`<MatrixText line={lineData} />`:**
-    - [ ] Code custom logic to map and align individual Kanji blocks with their corresponding Furigana strings.
-    - [ ] Create toggle states (`showRomaji`, `showEnglish`) accessible from a master dashboard toolbar.
+- [x] **`<MatrixText line={lineData} />`:**
+    - [x] Code custom logic to map and align individual Kanji blocks with their corresponding Furigana strings.
+    - [x] Create toggle states (`showRomaji`, `showEnglish`) accessible from a master dashboard toolbar.
 - [ ] **`<ProgressBar />`:** Animated, fluid CSS transition bar tracking current progress through an active quiz deck.
 
 ### [2.3] Interactive Activity Core Modules

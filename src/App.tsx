@@ -1,11 +1,15 @@
 import { useState } from 'react'
 import { DashboardLayout } from '@/components/DashboardLayout'
+import { MatrixText } from '@/components/MatrixText'
 import { levelTracks } from '@/data/levelTracks'
+import { dashboardReadingSamples } from '@/data/readingSamples'
 import { useUserStore } from '@/store/useUserStore'
 import type { JLPTLevel } from '@/types/learning'
 
 function App() {
   const [activeLevel, setActiveLevel] = useState<JLPTLevel>('N5')
+  const [showEnglish, setShowEnglish] = useState(true)
+  const [showRomaji, setShowRomaji] = useState(false)
   const totalXp = useUserStore((state) => state.totalXp)
   const dailyLoginStreak = useUserStore((state) => state.dailyLoginStreak)
   const activeTrack = levelTracks.find((track) => track.level === activeLevel) ?? levelTracks[0]
@@ -49,6 +53,52 @@ function App() {
             <p className="mt-3 text-xl font-semibold text-paper-light">Matrix Text</p>
           </article>
         </div>
+
+        <section className="mt-8">
+          <div className="flex flex-col gap-4 border-b border-slate-800 pb-4 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+              <p className="text-xs uppercase tracking-[0.18em] text-slate-400">Reading Matrix</p>
+              <h3 className="mt-2 text-2xl font-semibold text-paper-light">Sentence Preview</h3>
+            </div>
+            <div className="flex gap-2">
+              <button
+                aria-pressed={showRomaji}
+                className={`h-10 rounded-lg border px-3 text-sm font-medium transition ${
+                  showRomaji
+                    ? 'border-jp-red bg-jp-red/15 text-paper-light'
+                    : 'border-slate-700 bg-slate-950 text-slate-300 hover:border-slate-500'
+                }`}
+                onClick={() => setShowRomaji((current) => !current)}
+                type="button"
+              >
+                Romaji
+              </button>
+              <button
+                aria-pressed={showEnglish}
+                className={`h-10 rounded-lg border px-3 text-sm font-medium transition ${
+                  showEnglish
+                    ? 'border-jp-red bg-jp-red/15 text-paper-light'
+                    : 'border-slate-700 bg-slate-950 text-slate-300 hover:border-slate-500'
+                }`}
+                onClick={() => setShowEnglish((current) => !current)}
+                type="button"
+              >
+                English
+              </button>
+            </div>
+          </div>
+
+          <div className="mt-5 grid gap-4 lg:grid-cols-2">
+            {dashboardReadingSamples.map((line) => (
+              <MatrixText
+                key={line.kanji}
+                line={line}
+                showEnglish={showEnglish}
+                showRomaji={showRomaji}
+              />
+            ))}
+          </div>
+        </section>
       </div>
     </DashboardLayout>
   )
