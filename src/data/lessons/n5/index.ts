@@ -6,6 +6,7 @@ import { N5_05_Lesson } from './N5-05-TrainNavigation'
 import { N5_06_Lesson } from './N5-06-NumbersAndCounters'
 import { N5_07_Lesson } from './N5-07-DailyRoutineAndTime'
 import { N5_08_Lesson } from './N5-08-FamilyAndPeople'
+import { N5_09_Lesson } from './N5-09-WeatherAndSeasons'
 import type { Lesson } from '@/types/learning'
 
 export const n5Lessons: Lesson[] = [
@@ -17,6 +18,7 @@ export const n5Lessons: Lesson[] = [
   N5_06_Lesson,
   N5_07_Lesson,
   N5_08_Lesson,
+  N5_09_Lesson,
 ]
 
 export { N5_01_Lesson } from './N5-01-SelfIntroductions'
@@ -27,3 +29,4 @@ export { N5_05_Lesson } from './N5-05-TrainNavigation'
 export { N5_06_Lesson } from './N5-06-NumbersAndCounters'
 export { N5_07_Lesson } from './N5-07-DailyRoutineAndTime'
 export { N5_08_Lesson } from './N5-08-FamilyAndPeople'
+export { N5_09_Lesson } from './N5-09-WeatherAndSeasons'

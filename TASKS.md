@@ -83,8 +83,8 @@
     - *Activity:* Map-reading quiz to match spoken track announcements to digital sign representations.
 - [x] **Lesson N5-06: Numbers & Counters (数字と数え方)**
 - [x] **Lesson N5-07: Daily Routine & Time (日常の習慣と時間)**
-- [ ] **Lesson N5-08: Family and People (家族と人々)**
-- [ ] **Lesson N5-09: Weather and Seasons (天気と季節)**
+- [x] **Lesson N5-08: Family and People (家族と人々)**
+- [x] **Lesson N5-09: Weather and Seasons (天気と季節)**
 
 ### 🟨 LEVEL N4: Conversational Continuity & Travel Agency
 *Activity Profile: 40% Sentence Builder, 30% Particle Sniper, 30% Multiple Choice*
