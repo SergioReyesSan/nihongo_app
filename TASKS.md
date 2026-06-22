@@ -4,11 +4,11 @@
 
 ## Current Progress Snapshot
 
-- **Overall status:** Phase 2.3 DialogueSimulator complete; Phase 3 N5 curriculum ready to start.
+- **Overall status:** Phase 3 Lesson N5-01 content complete; Lesson N5-02 ready to start.
 - **Completed setup:** Vite React TypeScript scaffold, npm dependencies, Tailwind CSS, dark-first baseline UI, TypeScript aliases, learning type definitions, persisted Zustand user store, and `@hello-pangea/dnd` dependency.
 - **Validation:** `npm run build` and `npm run lint` pass successfully.
 - **Repository status:** Local git repository initialized for the AGENTS task-to-commit workflow.
-- **Next pending task:** Phase 3 Lesson N5-01 Self-Introductions content population.
+- **Next pending task:** Phase 3 Lesson N5-02 Checkout at the Convenience Store content population.
 
 ---
 
@@ -61,7 +61,7 @@
 ### 🟩 LEVEL N5: Beginner Foundations & Survival Japanese
 *Activity Profile: 60% Multiple Choice, 30% Sentence Builder, 10% Particle Sniper*
 
-- [ ] **Lesson N5-01: Self-Introductions (自己紹介)**
+- [x] **Lesson N5-01: Self-Introductions (自己紹介)**
     - *Vocabulary:* 私, 名前, 出身, 会社員, 学生, よろしく
     - *Grammar:* `～は～です` (X is Y), `～も` (also)
     - *Activity:* Build the sentence "I am an international student" using shuffled blocks.

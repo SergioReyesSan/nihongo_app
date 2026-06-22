@@ -7,6 +7,7 @@ import { ProgressBar } from '@/components/ProgressBar'
 import { SentenceBuilder } from '@/components/SentenceBuilder'
 import { dashboardDialogueActivity } from '@/data/dialogueActivities'
 import { levelTracks } from '@/data/levelTracks'
+import { n5Lessons } from '@/data/n5Lessons'
 import { dashboardParticleSniperActivity } from '@/data/particleSniperActivities'
 import { dashboardReadingSamples } from '@/data/readingSamples'
 import { dashboardSentenceBuilderActivity } from '@/data/sentenceBuilderActivities'
@@ -23,6 +24,7 @@ function App() {
   const levelProgress = useLevelProgress()
   const activeTrack = levelTracks.find((track) => track.level === activeLevel) ?? levelTracks[0]
   const activeProgress = levelProgress.find((track) => track.level === activeLevel) ?? levelProgress[0]
+  const featuredLesson = n5Lessons[0]
 
   return (
     <DashboardLayout activeLevel={activeLevel} onSelectLevel={setActiveLevel}>
@@ -73,11 +75,43 @@ function App() {
           />
         </section>
 
+        <section className="mt-8 rounded-lg border border-slate-800 bg-slate-950/60 p-5">
+          <div className="flex flex-col gap-4 border-b border-slate-800 pb-4 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+              <p className="text-xs uppercase tracking-[0.18em] text-slate-400">Featured Lesson</p>
+              <h3 className="mt-2 text-2xl font-semibold text-paper-light">
+                {featuredLesson.id} {featuredLesson.title}
+              </h3>
+            </div>
+            <div className="flex flex-wrap gap-2">
+              {featuredLesson.grammarPoints?.map((grammarPoint) => (
+                <span
+                  className="rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-sm font-medium text-slate-300"
+                  key={grammarPoint}
+                >
+                  {grammarPoint}
+                </span>
+              ))}
+            </div>
+          </div>
+
+          <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {featuredLesson.vocabulary.map((entry) => (
+              <article className="rounded-lg border border-slate-800 bg-slate-950 p-3" key={entry.kanji}>
+                <p className="text-lg font-semibold text-paper-light">{entry.kanji}</p>
+                <p className="mt-1 text-sm text-slate-400">{entry.hiragana}</p>
+                <p className="mt-1 text-sm text-slate-300">{entry.romaji}</p>
+                <p className="mt-2 text-xs uppercase tracking-[0.14em] text-slate-500">{entry.english}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+
         <SentenceBuilder activity={dashboardSentenceBuilderActivity} className="mt-8" />
 
-    <ParticleSniper activity={dashboardParticleSniperActivity} className="mt-8" />
+        <ParticleSniper activity={dashboardParticleSniperActivity} className="mt-8" />
 
-    <DialogueSimulator activity={dashboardDialogueActivity} className="mt-8" />
+        <DialogueSimulator activity={dashboardDialogueActivity} className="mt-8" />
 
         <section className="mt-8">
           <div className="flex flex-col gap-4 border-b border-slate-800 pb-4 sm:flex-row sm:items-end sm:justify-between">

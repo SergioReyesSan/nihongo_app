@@ -72,10 +72,17 @@ export interface DialogueSimulatorActivity extends Activity {
   nodes: DialogueNode[]
 }
 
+export type LessonActivity =
+  | Activity
+  | DialogueSimulatorActivity
+  | ParticleSniperActivity
+  | SentenceBuilderActivity
+
 export interface Lesson {
   id: string
   level: JLPTLevel
   title: string
+  grammarPoints?: string[]
   vocabulary: MatrixLine[]
-  activities: Activity[]
+  activities: LessonActivity[]
 }
