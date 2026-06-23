@@ -1,0 +1,574 @@
+id: N5-28
+level: N5
+title: Dinner & Drinks (晩ごはんとお酒)
+scenario: Discussing what you eat and drink for dinner.
+canDoStatements:
+  - Identify common dinner foods and drinks.
+  - Use "～も" to express "also" or "too".
+culturalNotes:
+  - In Japan, "osake" is a general term for alcohol, though it specifically refers to sake. Many people also enjoy "biiru" (beer).
+grammarDetails:
+  - pattern: ～も
+    meaning: Also, too.
+    example:
+      kanji: ビールも飲みます。
+      hiragana: びーるものみます。
+      romaji: bīru mo nomimasu.
+      english: I also drink beer.
+grammarPoints:
+  - ～も
+vocabulary:
+  - kanji: 晩ごはん
+    hiragana: ばんごはん
+    romaji: bangohan
+    english: dinner
+  - kanji: お酒
+    hiragana: おさけ
+    romaji: osake
+    english: alcohol
+  - kanji: ビール
+    hiragana: びーる
+    romaji: bīru
+    english: beer
+  - kanji: 水
+    hiragana: みず
+    romaji: mizu
+    english: water
+  - kanji: 飲み物
+    hiragana: のみもの
+    romaji: nomimono
+    english: drink/beverage
+  - kanji: 食べる
+    hiragana: たべる
+    romaji: taberu
+    english: to eat
+  - kanji: 飲む
+    hiragana: のむ
+    romaji: nomu
+    english: to drink
+  - kanji: お茶
+    hiragana: おちゃ
+    romaji: ocha
+    english: tea
+  - kanji: 肉
+    hiragana: にく
+    romaji: niku
+    english: meat
+  - kanji: 魚
+    hiragana: さかな
+    romaji: sakana
+    english: fish
+  - kanji: 野菜
+    hiragana: やさい
+    romaji: yasai
+    english: vegetables
+  - kanji: ワイン
+    hiragana: わいん
+    romaji: wain
+    english: wine
+  - kanji: パン
+    hiragana: ぱん
+    romaji: pan
+    english: bread
+  - kanji: 卵
+    hiragana: たまご
+    romaji: tamago
+    english: egg
+  - kanji: 果物
+    hiragana: くだもの
+    romaji: kudamono
+    english: fruit
+  - kanji: 牛肉
+    hiragana: ぎゅうにく
+    romaji: gyuuniku
+    english: beef
+  - kanji: 鶏肉
+    hiragana: とりにく
+    romaji: toriniku
+    english: chicken
+  - kanji: ジュース
+    hiragana: じゅーす
+    romaji: jūsu
+    english: juice
+practiceLines:
+  - kanji: ビールも飲みます。
+    hiragana: びーるものみます。
+    romaji: bīru mo nomimasu.
+    english: I also drink beer.
+  - kanji: 水も飲みます。
+    hiragana: みずものみます。
+    romaji: mizu mo nomimasu.
+    english: I also drink water.
+  - kanji: お酒も飲みます。
+    hiragana: おさけものみます。
+    romaji: osake mo nomimasu.
+    english: I also drink alcohol.
+  - kanji: 魚も食べます。
+    hiragana: さかなもたべます。
+    romaji: sakana mo tabemasu.
+    english: I also eat fish.
+  - kanji: 肉も食べます。
+    hiragana: にくもたべます。
+    romaji: niku mo tabemasu.
+    english: I also eat meat.
+  - kanji: お茶も飲みます。
+    hiragana: おちゃものみます。
+    romaji: ocha mo nomimasu.
+    english: I also drink tea.
+  - kanji: 野菜も食べます。
+    hiragana: やさいもたべます。
+    romaji: yasai mo tabemasu.
+    english: I also eat vegetables.
+  - kanji: ワインも飲みます。
+    hiragana: わいんものみます。
+    romaji: wain mo nomimasu.
+    english: I also drink wine.
+  - kanji: 晩ごはんを食べます。
+    hiragana: ばんごはんをたべます。
+    romaji: bangohan o tabemasu.
+    english: I eat dinner.
+  - kanji: 飲み物も買います。
+    hiragana: のみものもかいます。
+    romaji: nomimono mo kaimasu.
+    english: I also buy drinks.
+  - kanji: パンも食べます。
+    hiragana: ぱんもたべます。
+    romaji: pan mo tabemasu.
+    english: I also eat bread.
+  - kanji: 卵も食べます。
+    hiragana: たまごもたべます。
+    romaji: tamago mo tabemasu.
+    english: I also eat an egg.
+  - kanji: 果物も食べます。
+    hiragana: くだものもたべます。
+    romaji: kudamono mo tabemasu.
+    english: I also eat fruit.
+  - kanji: 牛肉も食べます。
+    hiragana: ぎゅうにくもたべます。
+    romaji: gyuuniku mo tabemasu.
+    english: I also eat beef.
+  - kanji: 鶏肉も食べます。
+    hiragana: とりにくもたべます。
+    romaji: toriniku mo tabemasu.
+    english: I also eat chicken.
+  - kanji: ジュースも飲みます。
+    hiragana: じゅーすものみます。
+    romaji: jūsu mo nomimasu.
+    english: I also drink juice.
+activities:
+  - id: n5-28-also-choice
+    type: multiple_choice
+    prompt: Choose the sentence that means "I also drink beer."
+    options:
+      - id: correct
+        choice:
+          kanji: ビールも飲みます。
+          hiragana: びーるものみます。
+          romaji: bīru mo nomimasu.
+          english: I also drink beer.
+        isCorrect: true
+        feedback: Correct! (も) replaces (を) to mean "also".
+      - id: distractor1
+        choice:
+          kanji: ビールを飲みます。
+          hiragana: びーるをのみます。
+          romaji: bīru o nomimasu.
+          english: I drink beer.
+        isCorrect: false
+        feedback: Incorrect. This means "I drink beer", but it lacks the "also" (も).
+      - id: distractor2
+        choice:
+          kanji: ビールをたべます。
+          hiragana: びーるをたべます。
+          romaji: bīru o tabemasu.
+          english: I eat beer.
+        isCorrect: false
+        feedback: Incorrect. You drink beer, you don't eat it.
+  - id: n5-28-water-builder
+    type: sentence_builder
+    prompt: Build_ the sentence "I drink water."
+    target:
+      kanji: 水を飲みます。
+      hiragana: みずをのみます。
+      romaji: mizu o nomimasu.
+      english: I drink water.
+    tokens:
+      - id: t1
+        line:
+          kanji: 水を
+          hiragana: みずを
+          romaji: mizu o
+          english: water (object)
+      - id: t2
+        line:
+          kanji: 飲みます
+          hiragana: のみます
+          romaji: nomimasu
+          english: drink
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct! You successfully built the sentence for drinking water.
+  - id: n5-28-also-particle-sniper
+    type: particle_sniper
+    prompt: Select the correct particle for "I also eat fish."
+    target:
+      kanji: 魚も食べます。
+      hiragana: さかなもたべます。
+      romaji: sakana mo tabemasu.
+      english: I also eat fish.
+    beforeGap:
+      kanji: 魚
+      hiragana: さかな
+      romaji: sakana
+      english: fish
+    afterGap:
+      kanji: 食べます。
+      hiragana: たべます。
+      romaji: tabemasu.
+      english: eat.
+    choices:
+      - id: sniper-mo
+        particle: も
+        romaji: mo
+        isCorrect: true
+        explanation: Correct! も means "also".
+        feedback: Correct!
+      - id: sniper-o
+        particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を marks the object, but も expresses "also".
+        feedback: Not quite.
+      - id: sniper-wa
+        particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は marks the topic.
+        feedback: Try again.
+  - id: n5-28-dinner-reading-matrix
+    type: reading_matrix
+    prompt: Read the passage and answer the question.
+    passage:
+      - kanji: 晩ごはんを食べます。
+        hiragana: ばんごはんをたべます。
+        romaji: Bangohan o tabemasu.
+        english: I eat dinner.
+      - kanji: 魚と肉を食べます。
+        hiragana: さかなとにくをたべます。
+        romaji: Sakana to niku o tabemasu.
+        english: I eat fish and meat.
+      - kanji: そして、お酒も飲みます。
+        hiragana: そして、おさけものみます。
+        romaji: Soshite, osake mo nomimasu.
+        english: And, I also drink alcohol.
+    questions:
+      - id: read-q1
+        prompt: What does the person eat?
+        line:
+          kanji: 何を食べますか。
+          hiragana: なにをたべますか。
+          romaji: Nani o tabemasu ka.
+          english: What do they eat?
+        options:
+          - id: opt-fish-meat
+            choice:
+              kanji: 魚と肉
+              hiragana: さかなとにく
+              romaji: sakana to niku
+              english: Fish and meat
+            isCorrect: true
+            feedback: Correct!
+          - id: opt-alcohol
+            choice:
+              kanji: お酒
+              hiragana: おさけ
+              romaji: osake
+              english: Alcohol
+            isCorrect: false
+            feedback: That is what they drink.
+          - id: opt-tea
+            choice:
+              kanji: お茶
+              hiragana: おちゃ
+              romaji: ocha
+              english: Tea
+            isCorrect: false
+            feedback: Tea was not mentioned.
+  - id: n5-28-bread-builder
+    type: sentence_builder
+    prompt: 'Build_ the sentence "I also eat bread."'
+    target:
+      kanji: パンも食べます。
+      hiragana: ぱんもたべます。
+      romaji: pan mo tabemasu.
+      english: I also eat bread.
+    tokens:
+      - id: t1
+        line:
+          kanji: パンも
+          hiragana: ぱんも
+          romaji: pan mo
+          english: bread also
+      - id: t2
+        line:
+          kanji: 食べます
+          hiragana: たべます
+          romaji: tabemasu
+          english: eat
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Great!
+  - id: n5-28-egg-choice
+    type: multiple_choice
+    prompt: Choose the sentence that means "I also eat an egg."
+    options:
+      - id: n5-28-egg-correct
+        choice:
+          kanji: 卵も食べます。
+          hiragana: たまごもたべます。
+          romaji: tamago mo tabemasu.
+          english: I also eat an egg.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-28-egg-distractor-1
+        choice:
+          kanji: 卵を食べます。
+          hiragana: たまごをたべます。
+          romaji: tamago o tabemasu.
+          english: I eat an egg.
+        isCorrect: false
+        feedback: This is missing the "also" (も).
+      - id: n5-28-egg-distractor-2
+        choice:
+          kanji: 卵を飲みます。
+          hiragana: たまごをのみます。
+          romaji: tamago o nomimasu.
+          english: I drink an egg.
+        isCorrect: false
+        feedback: You eat an egg, you don't drink it.
+  - id: n5-28-fruit-builder
+    type: sentence_builder
+    prompt: 'Build_ the sentence "I also eat fruit."'
+    target:
+      kanji: 果物も食べます。
+      hiragana: くだものもたべます。
+      romaji: kudamono mo tabemasu.
+      english: I also eat fruit.
+    tokens:
+      - id: t1
+        line:
+          kanji: 果物も
+          hiragana: くだものも
+          romaji: kudamono mo
+          english: fruit also
+      - id: t2
+        line:
+          kanji: 食べます
+          hiragana: たべます
+          romaji: tabemasu
+          english: eat
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Good job!
+  - id: n5-28-beef-choice
+    type: multiple_choice
+    prompt: Which one says "I also eat beef"?
+    options:
+      - id: n5-28-beef-correct
+        choice:
+          kanji: 牛肉も食べます。
+          hiragana: ぎゅうにくもたべます。
+          romaji: gyuuniku mo tabemasu.
+          english: I also eat beef.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-28-beef-distractor-1
+        choice:
+          kanji: 牛肉を食べます。
+          hiragana: ぎゅうにくをたべます。
+          romaji: gyuuniku o tabemasu.
+          english: I eat beef.
+        isCorrect: false
+        feedback: Missing the "also" (も).
+      - id: n5-28-beef-distractor-2
+        choice:
+          kanji: 牛肉を飲みます。
+          hiragana: ぎゅうにくをのみます。
+          romaji: gyuuniku o nomimasu.
+          english: I drink beef.
+        isCorrect: false
+        feedback: That is incorrect.
+  - id: n5-28-chicken-builder
+    type: sentence_builder
+    prompt: 'Build_ the sentence "I also eat chicken."'
+    target:
+      kanji: 鶏肉も食べます。
+      hiragana: とりにくもたべます。
+      romaji: toriniku mo tabemasu.
+      english: I also eat chicken.
+    tokens:
+      - id: t1
+        line:
+          kanji: 鶏肉も
+          hiragana: とりにくも
+          romaji: toriniku mo
+          english: chicken also
+      - id: t2
+        line:
+          kanji: 食べます
+          hiragana: たべます
+          romaji: tabemasu
+          english: eat
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-28-juice-choice
+    type: multiple_choice
+    prompt: Choose "I also drink juice."
+    options:
+      - id: n5-28-juice-correct
+        choice:
+          kanji: ジュースも飲みます。
+          hiragana: じゅーすものみます。
+          romaji: jūsu mo nomimasu.
+          english: I also drink juice.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-28-juice-distractor-1
+        choice:
+          kanji: ジュースを飲みます。
+          hiragana: じゅーすをのみます。
+          romaji: jūsu o nomimasu.
+          english: I drink juice.
+        isCorrect: false
+        feedback: Missing the "also" (も).
+      - id: n5-28-juice-distractor-2
+        choice:
+          kanji: ジュースを食べます。
+          hiragana: じゅーすをたべます。
+          romaji: jūsu o tabemasu.
+          english: I eat juice.
+        isCorrect: false
+        feedback: You drink juice.
+  - id: n5-28-meat-also-builder
+    type: sentence_builder
+    prompt: 'Build_ the sentence "I also eat meat."'
+    target:
+      kanji: 肉も食べます。
+      hiragana: にくもたべます。
+      romaji: niku mo tabemasu.
+      english: I also eat meat.
+    tokens:
+      - id: t1
+        line:
+          kanji: 肉も
+          hiragana: にくも
+          romaji: niku mo
+          english: meat also
+      - id: t2
+        line:
+          kanji: 食べます
+          hiragana: たべます
+          romaji: tabemasu
+          english: eat
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Good job!
+  - id: n5-28-tea-also-choice
+    type: multiple_choice
+    prompt: Which one says "I also drink tea"?
+    options:
+      - id: n5-28-tea-correct
+        choice:
+          kanji: お茶も飲みます。
+          hiragana: おちゃものみます。
+          romaji: ocha mo nomimasu.
+          english: I also drink tea.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-28-tea-distractor-1
+        choice:
+          kanji: お茶を飲みます。
+          hiragana: おちゃをのみます。
+          romaji: ocha o nomimasu.
+          english: I drink tea.
+        isCorrect: false
+        feedback: Missing the "also" (も).
+      - id: n5-28-tea-distractor-2
+        choice:
+          kanji: お茶を食べます。
+          hiragana: おちゃをたべます。
+          romaji: ocha o tabemasu.
+          english: I eat tea.
+        isCorrect: false
+        feedback: You drink tea.
+  - id: n5-28-juice-sniper
+    type: particle_sniper
+    prompt: Select the correct particle.
+    target:
+      kanji: ジュースも飲みます。
+      hiragana: じゅーすものみます。
+      romaji: jūsu mo nomimasu.
+      english: I also drink juice.
+    beforeGap:
+      kanji: ジュース
+      hiragana: じゅーす
+      romaji: jūsu
+      english: juice
+    afterGap:
+      kanji: 飲みます。
+      hiragana: のみます。
+      romaji: nomimasu.
+      english: drink.
+    choices:
+      - id: n5-28-sniper-mo
+        particle: も
+        romaji: mo
+        isCorrect: true
+        explanation: Correct! も expresses "also".
+        feedback: Correct!
+      - id: n5-28-sniper-o
+        particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を marks the object, but も is needed for "also".
+        feedback: Not quite.
+      - id: n5-28-sniper-wa
+        particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は marks the topic.
+        feedback: Try again.
+  - id: n5-28-dinner-choice
+    type: multiple_choice
+    prompt: Choose "I eat dinner too."
+    options:
+      - id: n5-28-dinner-correct
+        choice:
+          kanji: 晩ごはんも食べます。
+          hiragana: ばんごはんもたべます。
+          romaji: bangohan mo tabemasu.
+          english: I eat dinner too.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-28-dinner-distractor-1
+        choice:
+          kanji: 晩ごはんを食べます。
+          hiragana: ばんごはんをたべます。
+          romaji: bangohan o tabemasu.
+          english: I eat dinner.
+        isCorrect: false
+        feedback: Missing the "too" (も).
+      - id: n5-28-dinner-distractor-2
+        choice:
+          kanji: 晩ごはんを飲みます。
+          hiragana: ばんごはんをのみます。
+          romaji: bangohan o nomimasu.
+          english: I drink dinner.
+        isCorrect: false
+        feedback: That is incorrect.

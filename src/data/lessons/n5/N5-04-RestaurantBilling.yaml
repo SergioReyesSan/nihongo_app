@@ -1,0 +1,580 @@
+id: N5-04
+level: N5
+title: Dining at a Restaurant (飲食店での注文)
+scenario: A casual restaurant flow where the learner asks for items, orders
+  quantities, and requests the bill.
+canDoStatements:
+  - Ask for common restaurant items using ～をください.
+  - Use ひとつ and ふたつ for simple quantities.
+culturalNotes:
+  - お会計をお願いします is enough to signal that you are ready to pay.
+grammarDetails:
+  - pattern: ～をください
+    meaning: Politely asks for an item.
+    example:
+      kanji: メニューをください。
+      hiragana: めにゅーをください。
+      romaji: menyu o kudasai.
+      english: A menu, please.
+  - pattern: ～ひとつ / ～ふたつ
+    meaning: General counters for one item and two items.
+    example:
+      kanji: これを二つください。
+      hiragana: これをふたつください。
+      romaji: kore o futatsu kudasai.
+      english: Two of these, please.
+grammarPoints:
+  - ～をください
+  - ひとつ / ふたつ
+vocabulary:
+  - kanji: メニュー
+    hiragana: めにゅー
+    romaji: menyu
+    english: menu
+  - kanji: 水
+    hiragana: みず
+    romaji: mizu
+    english: water
+  - kanji: お会計
+    hiragana: おかいけい
+    romaji: okaikei
+    english: bill; checkout
+  - kanji: これ
+    hiragana: これ
+    romaji: kore
+    english: this
+  - kanji: 一つ
+    hiragana: ひとつ
+    romaji: hitotsu
+    english: one item
+  - kanji: 二つ
+    hiragana: ふたつ
+    romaji: futatsu
+    english: two items
+  - kanji: ラーメン
+    hiragana: らーめん
+    romaji: ra-men
+    english: ramen
+  - kanji: お茶
+    hiragana: おちゃ
+    romaji: ocha
+    english: tea
+  - kanji: 何
+    hiragana: なん
+    romaji: nan
+    english: what
+  - kanji: ください
+    hiragana: ください
+    romaji: kudasai
+    english: please
+practiceLines:
+  - kanji: メニューをください。
+    hiragana: めにゅーをください。
+    romaji: menyu o kudasai.
+    english: A menu, please.
+  - kanji: お会計をお願いします。
+    hiragana: おかいけいをおねがいします。
+    romaji: okaikei o onegai shimasu.
+    english: The bill, please.
+  - kanji: 水を一つください。
+    hiragana: みずをひとつください。
+    romaji: mizu o hitotsu kudasai.
+    english: One water, please.
+  - kanji: メニューを二つください。
+    hiragana: めにゅーをふたつください。
+    romaji: menyu o futatsu kudasai.
+    english: Two menus, please.
+  - kanji: これを一つお願いします。
+    hiragana: これをひとつおねがいします。
+    romaji: kore o hitotsu onegai shimasu.
+    english: One of these, please.
+  - kanji: これを二つお願いします。
+    hiragana: これをふたつおねがいします。
+    romaji: kore o futatsu onegai shimasu.
+    english: Two of these, please.
+  - kanji: 水をお願いします。
+    hiragana: みずをおねがいします。
+    romaji: mizu o onegai shimasu.
+    english: Water, please.
+  - kanji: お会計をお願いします。
+    hiragana: おかいけいをおねがいします。
+    romaji: okaikei o onegai shimasu.
+    english: The bill, please.
+  - kanji: 何をくださいか。
+    hiragana: なにをくださいか。
+    romaji: nani o kudasai ka.
+    english: What would you like?
+  - kanji: ラーメンを一つください。
+    hiragana: らーめんをひとつください。
+    romaji: ra-men o hitotsu kudasai.
+    english: One ramen, please.
+  - kanji: お茶を二つください。
+    hiragana: おちゃをふたつください。
+    romaji: ocha o futatsu kudasai.
+    english: Two teas, please.
+  - kanji: これをお願いします。
+    hiragana: これをおねがいします。
+    romaji: kore o onegai shimasu.
+    english: This one, please.
+activities:
+  - id: n5-04-restaurant-bill-request
+    type: multiple_choice
+    prompt: Choose the polite phrase to ask the server for the bill.
+    listeningCue:
+      kanji: お会計をお願いします。
+      hiragana: おかいけいをおねがいします。
+      romaji: okaikei o onegai shimasu.
+      english: The bill, please.
+    options:
+      - id: bill-please
+        choice:
+          kanji: お会計をお願いします。
+          hiragana: おかいけいをおねがいします。
+          romaji: okaikei o onegai shimasu.
+          english: The bill, please.
+        isCorrect: true
+        feedback: Correct. This is a natural restaurant phrase for asking to pay.
+      - id: water-please
+        choice:
+          kanji: 水をください。
+          hiragana: みずをください。
+          romaji: mizu o kudasai.
+          english: Water, please.
+        isCorrect: false
+        feedback: This is polite, but it asks for water rather than the bill.
+      - id: two-please
+        choice:
+          kanji: 二つください。
+          hiragana: ふたつください。
+          romaji: futatsu kudasai.
+          english: Two, please.
+        isCorrect: false
+        feedback: This uses a useful counter pattern, but it does not request checkout.
+  - id: n5-04-menu-request-choice
+    type: multiple_choice
+    prompt: Choose the phrase for asking for a menu.
+    listeningCue:
+      kanji: メニューをください。
+      hiragana: めにゅーをください。
+      romaji: menyu o kudasai.
+      english: A menu, please.
+    options:
+      - id: n5-04-menu-request-choice-correct
+        choice:
+          kanji: メニューをください。
+          hiragana: めにゅーをください。
+          romaji: menyu o kudasai.
+          english: A menu, please.
+        isCorrect: true
+        feedback: Correct. をください is a direct polite request for an item.
+      - id: n5-04-menu-request-choice-distractor-1
+        choice:
+          kanji: 水を一つください。
+          hiragana: みずをひとつください。
+          romaji: mizu o hitotsu kudasai.
+          english: One water, please.
+        isCorrect: false
+        feedback: This is a good restaurant phrase, but it asks for water.
+      - id: n5-04-menu-request-choice-distractor-2
+        choice:
+          kanji: お会計をお願いします。
+          hiragana: おかいけいをおねがいします。
+          romaji: okaikei o onegai shimasu.
+          english: The bill, please.
+        isCorrect: false
+        feedback: This is for paying at the end of the meal.
+  - id: n5-04-two-water-builder
+    type: sentence_builder
+    prompt: Build_ “Two waters, please.”
+    target:
+      kanji: 水を二つください。
+      hiragana: みずをふたつください。
+      romaji: mizu o futatsu kudasai.
+      english: Two waters, please.
+    tokens:
+      - id: n5-04-water-object
+        line:
+          kanji: 水を
+          hiragana: みずを
+          romaji: mizu o
+          english: water
+      - id: n5-04-two-counter
+        line:
+          kanji: 二つ
+          hiragana: ふたつ
+          romaji: futatsu
+          english: two items
+      - id: n5-04-kudasai
+        line:
+          kanji: ください。
+          hiragana: ください。
+          romaji: kudasai.
+          english: please
+      - id: n5-04-one-counter-distractor
+        line:
+          kanji: 一つ
+          hiragana: ひとつ
+          romaji: hitotsu
+          english: one item
+    solutionTokenIds:
+      - n5-04-water-object
+      - n5-04-two-counter
+      - n5-04-kudasai
+    feedback: Great job!
+  - id: n5-04-bill-builder
+    type: sentence_builder
+    prompt: Build_ “The bill, please.”
+    target:
+      kanji: お会計をお願いします。
+      hiragana: おかいけいをおねがいします。
+      romaji: okaikei o onegai shimasu.
+      english: The bill, please.
+    tokens:
+      - id: n5-04-bill-object
+        line:
+          kanji: お会計を
+          hiragana: おかいけいを
+          romaji: okaikei o
+          english: the bill
+      - id: n5-04-bill-please
+        line:
+          kanji: お願いします。
+          hiragana: おねがいします。
+          romaji: onegai shimasu.
+          english: please
+      - id: n5-04-menu-distractor
+        line:
+          kanji: メニューを
+          hiragana: めにゅーを
+          romaji: menyu o
+          english: menu
+    solutionTokenIds:
+      - n5-04-bill-object
+      - n5-04-bill-please
+    feedback: Great job!
+  - id: n5-04-one-water-builder
+    type: sentence_builder
+    prompt: Build_  "One water, please."
+    target:
+      kanji: 水を一つください。
+      hiragana: みずをひとつください。
+      romaji: mizu o hitotsu kudasai.
+      english: One water, please.
+    tokens:
+      - id: mizu-o
+        line:
+          kanji: 水を
+          hiragana: みずを
+          romaji: mizu o
+          english: water
+      - id: hitotsu
+        line:
+          kanji: 一つ
+          hiragana: ひとつ
+          romaji: hitotsu
+          english: one item
+      - id: kudasai
+        line:
+          kanji: ください。
+          hiragana: ください。
+          romaji: kudasai.
+          english: please
+    solutionTokenIds:
+      - mizu-o
+      - hitotsu
+      - kudasai
+    feedback: Good!
+  - id: n5-04-two-menu-builder
+    type: sentence_builder
+    prompt: Build_  "Two menus, please."
+    target:
+      kanji: メニューを二つください。
+      hiragana: めにゅーをふたつください。
+      romaji: menyu o futatsu kudasai.
+      english: Two menus, please.
+    tokens:
+      - id: menyu-o
+        line:
+          kanji: メニューを
+          hiragana: めにゅーを
+          romaji: menyu o
+          english: menu
+      - id: futatsu
+        line:
+          kanji: 二つ
+          hiragana: ふたつ
+          romaji: futatsu
+          english: two items
+      - id: kudasai
+        line:
+          kanji: ください。
+          hiragana: ください。
+          romaji: kudasai.
+          english: please
+    solutionTokenIds:
+      - menyu-o
+      - futatsu
+      - kudasai
+    feedback: Great!
+  - id: n5-04-water-object-sniper
+    type: particle_sniper
+    prompt: Select the correct particle.
+    target:
+      kanji: 水をください。
+      hiragana: みずをください。
+      romaji: mizu o kudasai.
+      english: Water, please.
+    beforeGap:
+      kanji: 水
+      hiragana: みず
+      romaji: mizu
+      english: water
+    afterGap:
+      kanji: ください。
+      hiragana: ください。
+      romaji: kudasai.
+      english: please
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を marks the direct object.
+        id: n5-04-water-object-sniper-0
+        feedback: Correct!
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は marks the topic.
+        id: n5-04-water-object-sniper-1
+        feedback: Try again.
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n5-04-water-object-sniper-2
+        feedback: Try again.
+  - id: n5-04-bill-choice
+    type: multiple_choice
+    prompt: Choose the phrase for "The bill, please."
+    options:
+      - id: n5-04-bill-correct
+        choice:
+          kanji: お会計をお願いします。
+          hiragana: おかいけいをおねがいします。
+          romaji: okaikei o onegai shimasu.
+          english: The bill, please.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-04-bill-distractor-1
+        choice:
+          kanji: メニューをお願いします。
+          hiragana: めにゅーをおねがいします。
+          romaji: menyu o onegai shimasu.
+          english: Menu, please.
+        isCorrect: false
+        feedback: This is for the menu.
+      - id: n5-04-bill-distractor-2
+        choice:
+          kanji: 水をお願いします。
+          hiragana: みずをおねがいします。
+          romaji: mizu o onegai shimasu.
+          english: Water, please.
+        isCorrect: false
+        feedback: This is for water.
+  - id: n5-04-one-item-builder
+    type: sentence_builder
+    prompt: Build_  "One, please."
+    target:
+      kanji: 一つください。
+      hiragana: ひとつください。
+      romaji: hitotsu kudasai.
+      english: One, please.
+    tokens:
+      - id: hitotsu
+        line:
+          kanji: 一つ
+          hiragana: ひとつ
+          romaji: hitotsu
+          english: one item
+      - id: kudasai
+        line:
+          kanji: ください。
+          hiragana: ください。
+          romaji: kudasai.
+          english: please
+    solutionTokenIds:
+      - hitotsu
+      - kudasai
+    feedback: Good!
+  - id: n5-04-counter-sniper
+    type: particle_sniper
+    prompt: Select the correct particle.
+    target:
+      kanji: これを二つください。
+      hiragana: これをふたつください。
+      romaji: kore o futatsu kudasai.
+      english: Two of these, please.
+    beforeGap:
+      kanji: これ
+      hiragana: これ
+      romaji: kore
+      english: this
+    afterGap:
+      kanji: 二つください。
+      hiragana: ふたつください。
+      romaji: futatsu kudasai.
+      english: two items, please
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を marks the direct object.
+        id: n5-04-counter-sniper-0
+        feedback: Correct!
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は marks the topic.
+        id: n5-04-counter-sniper-1
+        feedback: Try again.
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n5-04-counter-sniper-2
+        feedback: Try again.
+  - id: n5-04-dialogue-order
+    type: dialogue_branch
+    prompt: Order food at a restaurant.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: "Clerk"
+        line:
+          kanji: ご注文は何ですか。
+          hiragana: ごちゅうもんわなんですか。
+          romaji: Go-chuumon wa nan desu ka.
+          english: What is your order?
+        choices:
+          - id: choice-ramen
+            response:
+              kanji: ラーメンを一つください。
+              hiragana: らーめんをひとつください。
+              romaji: ra-men o hitotsu kudasai.
+              english: One ramen, please.
+            feedback: Good!
+            nextNodeId: node-payment
+            scoreModifier:
+              hearts: 0
+              xp: 10
+          - id: choice-tea
+            response:
+              kanji: お茶を二つください。
+              hiragana: おちゃをふたつください。
+              romaji: ocha o futatsu kudasai.
+              english: Two teas, please.
+            feedback: Good!
+            nextNodeId: node-payment
+            scoreModifier:
+              hearts: 0
+              xp: 10
+      - id: node-payment
+        speaker: "Clerk"
+        line:
+          kanji: お会計をお願いします。
+          hiragana: おかいけいをおねがいします。
+          romaji: Okaikei o onegai shimasu.
+          english: The bill, please.
+        choices:
+          - id: choice-pay
+            response:
+              kanji: はい、お願いします。
+              hiragana: はい、おねがいします。
+              romaji: Hai, onegai shimasu.
+              english: Yes, please.
+            feedback: Correct.
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 0
+              xp: 10
+      - id: node-end
+        speaker: "Clerk"
+        line:
+          kanji: ありがとうございました。
+          hiragana: ありがとうございました。
+          romaji: Arigatou gozaimashita.
+          english: Thank you very much.
+        choices: []
+  - id: n5-04-reading-order
+    type: reading_matrix
+    prompt: Read the order slip and answer the question.
+    passage:
+      - kanji: ラーメン 1
+        hiragana: らーめん 1
+        romaji: ramen 1
+        english: Ramen 1
+      - kanji: お茶 2
+        hiragana: おちゃ 2
+        romaji: ocha 2
+        english: Tea 2
+    questions:
+      - id: read-q1
+        prompt: How many teas were ordered?
+        line:
+          kanji: お茶は何ですか。
+          hiragana: おちゃはなんですか。
+          romaji: Ocha wa nan desu ka.
+          english: How many teas?
+        options:
+          - id: opt-2
+            choice:
+              kanji: 二つ
+              hiragana: ふたつ
+              romaji: futatsu
+              english: Two
+            isCorrect: true
+            feedback: Correct!
+          - id: opt-1
+            choice:
+              kanji: 一つ
+              hiragana: ひとつ
+              romaji: hitotsu
+              english: One
+            isCorrect: false
+            feedback: Incorrect.
+          - id: opt-3
+            choice:
+              kanji: 三つ
+              hiragana: みっつ
+              romaji: mittsu
+              english: Three
+            isCorrect: false
+            feedback: Incorrect.
+  - id: n5-04-water-choice
+    type: multiple_choice
+    prompt: Choose the sentence that says "Please give me water."
+    options:
+      - id: n5-04-water-correct
+        choice:
+          kanji: 水をください。
+          hiragana: みずをください。
+          romaji: mizu o kudasai.
+          english: Water, please.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-04-water-distractor-1
+        choice:
+          kanji: お会計をください。
+          hiragana: おかいけいをください。
+          romaji: okaikei o kudasai.
+          english: The bill, please.
+        isCorrect: false
+        feedback: This is for the bill.
+      - id: n5-04-water-distractor-2
+        choice:
+          kanji: メニューをください。
+          hiragana: めにゅーをください。
+          romaji: menyu o kudasai.
+          english: Menu, please.
+        isCorrect: false
+        feedback: This is for the menu.

@@ -1,0 +1,414 @@
+id: N5-14
+level: N5
+title: People Around Town (町の人)
+scenario: Identifying different people you encounter in your daily life.
+canDoStatements:
+  - Identify common roles like teacher, clerk, or friend.
+  - Use demonstratives to point out people.
+culturalNotes:
+  - In Japan, it is common to refer to someone by their role (e.g., "Sensei" for teacher) rather than just their name.
+grammarDetails:
+  - pattern: この人は～です
+    meaning: This person is...
+    example:
+      kanji: この人は先生です。
+      hiragana: このひとはせんせいです。
+      romaji: kono hito wa sensei desu.
+      english: This person is a teacher.
+grammarPoints:
+  - この人は～です
+vocabulary:
+  - kanji: 先生
+    hiragana: せんせい
+    romaji: sensei
+    english: teacher
+  - kanji: 店員
+    hiragana: てんいん
+    romaji: tenin
+    english: shop clerk
+  - kanji: 友達
+    hiragana: ともだち
+    romaji: tomodachi
+    english: friend
+  - kanji: 子ども
+    hiragana: こども
+    romaji: kodomo
+    english: child
+  - kanji: 男の人
+    hiragana: おとこのひと
+    romaji: otoko no hito
+    english: man
+  - kanji: 女の人
+    hiragana: おんなのひと
+    romaji: onna no hito
+    english: woman
+  - kanji: 学生
+    hiragana: がくせい
+    romaji: gakusei
+    english: student
+  - kanji: 医者
+    hiragana: いしゃ
+    romaji: isha
+    english: doctor
+  - kanji: 警察官
+    hiragana: けいさつかん
+    romaji: keisatsukan
+    english: police officer
+  - kanji: おじいさん
+    hiragana: おじいさん
+    romaji: ojiisan
+    english: elderly man
+  - kanji: おばあさん
+    hiragana: おばあさん
+    romaji: obaasan
+    english: elderly woman
+  - kanji: この人
+    hiragana: このひと
+    romaji: kono hito
+    english: this person
+  - kanji: あの人
+    hiragana: あのひと
+    romaji: ano hito
+    english: that person
+  - kanji: 誰
+    hiragana: だれ
+    romaji: dare
+    english: who
+practiceLines:
+  - kanji: この人は友達です。
+    hiragana: このひとはともだちです。
+    romaji: kono hito wa tomodachi desu.
+    english: This person is a friend.
+  - kanji: あの人は店員です。
+    hiragana: あのひとはてんいんです。
+    romaji: ano hito wa tenin desu.
+    english: That person is a clerk.
+  - kanji: この人は学生です。
+    hiragana: このひとはがくせいです。
+    romaji: kono hito wa gakusei desu.
+    english: This person is a student.
+  - kanji: あの人は医者です。
+    hiragana: あのひとはいしゃです。
+    romaji: ano hito wa isha desu.
+    english: That person is a doctor.
+  - kanji: あの人は警察官です。
+    hiragana: あのひとはけいさつかんです。
+    romaji: ano hito wa keisatsukan desu.
+    english: That person is a police officer.
+  - kanji: この人はおじいさんです。
+    hiragana: このひはおじいさんです。
+    romaji: kono hito wa ojiisan desu.
+    english: This person is an elderly man.
+  - kanji: あの人はおばあさんです。
+    hiragana: あのひはおばあさんです。
+    romaji: ano hito wa obaasan desu.
+    english: That person is an elderly woman.
+  - kanji: 誰ですか。
+    hiragana: だれですか。
+    romaji: dare desu ka.
+    english: Who is it?
+  - kanji: この人は誰ですか。
+    hiragana: このひとはだれですか。
+    romaji: kono hito wa dare desu ka.
+    english: Who is this person?
+  - kanji: あの人は先生です。
+    hiragana: あのひとはせんせいです。
+    romaji: ano hito wa sensei desu.
+    english: That person is a teacher.
+activities:
+  - id: n5-14-person-mc
+    type: multiple_choice
+    prompt: Which word means "clerk"?
+    options:
+      - id: tenin-correct
+        choice:
+          kanji: 店員
+          hiragana: てんいん
+          romaji: tenin
+          english: clerk
+        isCorrect: true
+        feedback: Correct! 店員 (tenin) is a shop clerk.
+      - id: sensei-distractor
+        choice:
+          kanji: 先生
+          hiragana: せんせい
+          romaji: sensei
+          english: teacher
+        isCorrect: false
+        feedback: Not quite. 先生 (sensei) means teacher.
+  - id: n5-14-role-mc
+    type: multiple_choice
+    prompt: Which word means "student"?
+    options:
+      - id: gakusei-correct
+        choice:
+          kanji: 学生
+          hiragana: がくせい
+          romaji: gakusei
+          english: student
+        isCorrect: true
+        feedback: Correct!
+      - id: isha-distractor
+        choice:
+          kanji: 医者
+          hiragana: いしゃ
+          romaji: isha
+          english: doctor
+        isCorrect: false
+        feedback: Incorrect. That is doctor.
+      - id: sensei-distractor
+        choice:
+          kanji: 先生
+          hiragana: せんせい
+          romaji: sensei
+          english: teacher
+        isCorrect: false
+        feedback: Incorrect. That is teacher.
+  - id: n5-14-demonstrative-builder
+    type: sentence_builder
+    prompt: Build the sentence "This person is a friend."
+    target:
+      kanji: この人は友達です。
+      hiragana: このひとはともだちです。
+      romaji: kono hito wa tomodachi desu.
+      english: This person is a friend.
+    tokens:
+      - id: t1
+        line:
+          kanji: この
+          hiragana: この
+          romaji: kono
+          english: this
+      - id: t2
+        line:
+          kanji: 人は
+          hiragana: ひとは
+          romaji: hito wa
+          english: person is
+      - id: t3
+        line:
+          kanji: 友達
+          hiragana: ともだち
+          romaji: tomodachi
+          english: friend
+      - id: t4
+        line:
+          kanji: です。
+          hiragana: です。
+          romaji: desu.
+          english: is.
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+      - t4
+    feedback: Good!
+  - id: n5-14-who-builder
+    type: sentence_builder
+    prompt: Build the sentence "Who is this person?".
+    target:
+      kanji: この人は誰ですか。
+      hiragana: このひとはだれですか。
+      romaji: kono hito wa dare desu ka.
+      english: Who is this person?
+    tokens:
+      - id: t1
+        line:
+          kanji: この人は
+          hiragana: このひとは
+          romaji: kono hito wa
+          english: this person is
+      - id: t2
+        line:
+          kanji: 誰
+          hiragana: だれ
+          romaji: dare
+          english: who
+      - id: t3
+        line:
+          kanji: ですか。
+          hiragana: ですか。
+          romaji: desu ka.
+          english: is it?
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Correct!
+  - id: n5-14-gender-mc
+    type: multiple_choice
+    prompt: Which word means "woman"?
+    options:
+      - id: onna-correct
+        choice:
+          kanji: 女の人
+          hiragana: おんなのひと
+          romaji: onna no hito
+          english: woman
+        isCorrect: true
+        feedback: Correct!
+      - id: otoko-distractor
+        choice:
+          kanji: 男の人
+          hiragana: おとこのひと
+          romaji: otoko no hito
+          english: man
+        isCorrect: false
+        feedback: Incorrect. That is man.
+      - id: kodomo-distractor
+        choice:
+          kanji: 子ども
+          hiragana: こども
+          romaji: kodomo
+          english: child
+        isCorrect: false
+        feedback: Incorrect. That is child.
+  - id: n5-14-student-choice
+    type: multiple_choice
+    prompt: Choose "student".
+    options:
+      - id: gakusei-correct
+        choice:
+          kanji: 学生
+          hiragana: がくせい
+          romaji: gakusei
+          english: student
+        isCorrect: true
+        feedback: Correct!
+      - id: sensei-distractor
+        choice:
+          kanji: 先生
+          hiragana: せんせい
+          romaji: sensei
+          english: teacher
+        isCorrect: false
+        feedback: Incorrect.
+      - id: tenin-distractor
+        choice:
+          kanji: 店員
+          hiragana: てんいん
+          romaji: tenin
+          english: clerk
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-14-doctor-choice
+    type: multiple_choice
+    prompt: Choose "doctor".
+    options:
+      - id: isha-correct
+        choice:
+          kanji: 医者
+          hiragana: いしゃ
+          romaji: isha
+          english: doctor
+        isCorrect: true
+        feedback: Correct!
+      - id: gakusei-distractor
+        choice:
+          kanji: 学生
+          hiragana: がくせい
+          romaji: gakusei
+          english: student
+        isCorrect: false
+        feedback: Incorrect.
+      - id: keisatsukan-distractor
+        choice:
+          kanji: 警察官
+          hiragana: けいさつかん
+          romaji: keisatsukan
+          english: police officer
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-14-police-choice
+    type: multiple_choice
+    prompt: Choose "police officer".
+    options:
+      - id: keisatsukan-correct
+        choice:
+          kanji: 警察官
+          hiragana: けいさつかん
+          romaji: keisatsukan
+          english: police officer
+        isCorrect: true
+        feedback: Correct!
+      - id: isha-distractor
+        choice:
+          kanji: 医者
+          hiragana: いしゃ
+          romaji: isha
+          english: doctor
+        isCorrect: false
+        feedback: Incorrect.
+      - id: tenin-distractor
+        choice:
+          kanji: 店員
+          hiragana: てんいん
+          romaji: tenin
+          english: clerk
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-14-elderly-mc
+    type: multiple_choice
+    prompt: Which word means "elderly man"?
+    options:
+      - id: ojiisan-correct
+        choice:
+          kanji: おじいさん
+          hiragana: おじいさん
+          romaji: ojiisan
+          english: elderly man
+        isCorrect: true
+        feedback: Correct!
+      - id: obaasan-distractor
+        choice:
+          kanji: おばあさん
+          hiragana: おばあさん
+          romaji: obaasan
+          english: elderly woman
+        isCorrect: false
+        feedback: Incorrect. That is elderly woman.
+      - id: otoko-distractor
+        choice:
+          kanji: 男の人
+          hiragana: おとこのひと
+          romaji: otoko no hito
+          english: man
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-14-who-sniper
+    type: particle_sniper
+    prompt: Select the correct particle.
+    target:
+      kanji: この人は誰ですか。
+      hiragana: このひとはだれですか。
+      romaji: kono hito wa dare desu ka.
+      english: Who is this person?
+    beforeGap:
+      kanji: この人は
+      hiragana: このひとは
+      romaji: kono hito wa
+      english: this person is
+    afterGap:
+      kanji: 誰ですか。
+      hiragana: だれですか。
+      romaji: dare desu ka.
+      english: who is it?
+    choices:
+      - id: wa-correct
+        particle: は
+        romaji: wa
+        isCorrect: true
+        explanation: は is the topic particle.
+        feedback: Correct!
+      - id: ga-distractor
+        particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: は is the standard topic particle here.
+        feedback: Try again.
+      - id: wo-distractor
+        particle: を
+        romaji: wo
+        isCorrect: false
+        explanation: を is an object particle.
+        feedback: Try again.

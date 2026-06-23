@@ -1,0 +1,470 @@
+id: N5-29
+level: N5
+title: Daily Schedule (一日の予定)
+scenario: Describing your daily routines and the times they occur.
+canDoStatements:
+  - Use time particles "に" to indicate specific times.
+  - Describe daily activities like waking up and sleeping.
+culturalNotes:
+  - Many people in Japan follow a structured daily routine involving work, school, and specific meal times.
+grammarDetails:
+  - pattern: 時（じ）に
+    meaning: At [specific time].
+    example:
+      kanji: 七時に起きます。
+      hiragana: しちじにおきます。
+      romaji: shichiji ni okimasu.
+      english: I wake up at 7:00.
+    grammarPoints:
+      - ～に (time)
+vocabulary:
+  - kanji: 毎日
+    hiragana: まいにち
+    romaji: mainichi
+    english: every day
+  - kanji: 朝
+    hiragana: あさ
+    romaji: asa
+    english: morning
+  - kanji: 昼
+    hiragana: ひる
+    romaji: hiru
+    english: noon/afternoon
+  - kanji: 晩
+    hiragana: ばん
+    romaji: ban
+    english: evening
+  - kanji: 起きる
+    hiragana: おきる
+    romaji: okiru
+    english: to wake up
+  - kanji: 寝る
+    hiragana: ねる
+    romaji: neru
+    english: to sleep
+  - kanji: 仕事
+    hiragana: しごと
+    romaji: shigoto
+    english: work
+  - kanji: 学校
+    hiragana: がっこう
+    romaji: gakkou
+    english: school
+  - kanji: 家
+    hiragana: いえ
+    romaji: ie
+    english: house
+  - kanji: 勉強
+    hiragana: べんきょう
+    romaji: benkyou
+    english: study
+  - kanji: 帰る
+    hiragana: かえる
+    romaji: kaeru
+    english: to return home
+  - kanji: 行く
+    hiragana: いく
+    romaji: iku
+    english: to go
+  - kanji: ご飯
+    hiragana: ごはん
+    romaji: gohan
+    english: meal/rice
+practiceLines:
+  - kanji: 七時に起きます。
+    hiragana: しちじにおきます。
+    romaji: shichiji ni okimasu.
+    english: I wake up at 7:00.
+  - kanji: 毎日仕事をします。
+    hiragana: まいにちしごとをします。
+    romaji: mainichi shigoto o shimasu.
+    english: I work every day.
+  - kanji: 毎日学校に行きます。
+    hiragana: まいにちがっこうにいきます。
+    romaji: mainichi gakkou ni ikimasu.
+    english: I go to school every day.
+  - kanji: 十一時に寝ます。
+    hiragana: じゅういちじにねます。
+    romaji: juuichiji ni nemasu.
+    english: I sleep at 11:00.
+  - kanji: 晩ご飯を食べます。
+    hiragana: ばんごはんをたべます。
+    romaji: bangohan o tabemasu.
+    english: I eat dinner.
+  - kanji: 勉強をします。
+    hiragana: べんきょうをします。
+    romaji: benkyou o shimasu.
+    english: I study.
+  - kanji: 家に帰ります。
+    hiragana: いえにかえります。
+    romaji: ie ni kaerimasu.
+    english: I return home.
+  - kanji: 八時に起きます。
+    hiragana: はちじにおきます。
+    romaji: hachiji ni okimasu.
+    english: I wake up at 8:00.
+  - kanji: 九時に学校に行きます。
+    hiragana: くじにがっこうにいきます。
+    romaji: kuji ni gakkou ni ikimasu.
+    english: I go to school at 9:00.
+  - kanji: 毎日勉強をします。
+    hiragana: まいにちべんきょうをします。
+    romaji: mainichi benkyou o shimasu.
+    english: I study every day.
+  - kanji: 十時に寝ます。
+    hiragana: じゅうじにねます。
+    romaji: juuji ni nemasu.
+    english: I sleep at 10:00.
+activities:
+  - id: n5-29-time-choice
+    type: multiple_choice
+    prompt: Which sentence means "I wake up at 7:00"?
+    options:
+      - id: correct
+        choice:
+          kanji: 七時に起きます。
+          hiragana: しちじにおきます。
+          romaji: shichiji ni okimasu.
+          english: I wake up at 7:00.
+        isCorrect: true
+        feedback: Correct! "に" is used to mark the specific time.
+      - id: distractor1
+        choice:
+          kanji: 七時を起きます。
+          hiragana: しちじをおきます。
+          romaji: shichiji o okimasu.
+          english: I wake up 7:00. (Incorrect particle)
+        isCorrect: false
+        feedback: Incorrect. Use "に" to indicate the time something happens.
+      - id: distractor2
+        choice:
+          kanji: 七時が起きます。
+          hiragana: しちじがおきます。
+          romaji: shichiji ga okimasu.
+          english: 7:00 wakes up. (Incorrect particle/subject)
+        isCorrect: false
+        feedback: Incorrect. This implies the time itself is waking up.
+  - id: n5-29-daily-builder
+    type: sentence_builder
+    prompt: 'Build_ the sentence "I work every day."'
+    target:
+      kanji: 毎日仕事をします。
+      hiragana: まいにちしごとをします。
+      romaji: mainichi shigoto o shimasu.
+      english: I work every day.
+    tokens:
+      - id: t1
+        line:
+          kanji: 毎日
+          hiragana: まいにち
+          romaji: mainichi
+          english: every day
+      - id: t2
+        line:
+          kanji: 仕事を
+          hiragana: しごとを
+          romaji: shigoto o
+          english: work (object)
+      - id: t3
+        line:
+          kanji: します
+          hiragana: します
+          romaji: shimasu
+          english: do
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Correct! You described your daily work routine.
+  - id: n5-29-school-particle-sniper
+    type: particle_sniper
+    prompt: 'Select the correct particle for: "I go to school every day."'
+    target:
+      kanji: 毎日学校に行きます。
+      hiragana: まいにちがっこうにいきます。
+      romaji: mainichi gakkou ni ikimasu.
+      english: I go to school every day.
+    beforeGap:
+      kanji: 毎日学校
+      hiragana: まいにちがっこう
+      romaji: mainichi gakkou
+      english: every day school
+    afterGap:
+      kanji: 行きます。
+      hiragana: いきます。
+      romaji: ikimasu.
+      english: go.
+    choices:
+      - particle: に
+        romaji: ni
+        isCorrect: true
+        explanation: に marks the destination/time.
+        id: n5-29-school-particle-sniper-choice-0
+        feedback: Correct!
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を marks the object.
+        id: n5-29-school-particle-sniper-choice-1
+        feedback: Try again.
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は marks the topic.
+        id: n5-29-school-particle-sniper-choice-2
+        feedback: Try again.
+  - id: n5-29-sleep-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "I sleep at 11:00."'
+    target:
+      kanji: 十一時に寝ます。
+      hiragana: じゅういちじにねます。
+      romaji: juuichiji ni nemasu.
+      english: I sleep at 11:00.
+    tokens:
+      - id: t1
+        line:
+          kanji: 十一時に
+          hiragana: じゅういちじに
+          romaji: juuichiji ni
+          english: at 11:00
+      - id: t2
+        line:
+          kanji: 寝ます
+          hiragana: ねます
+          romaji: nemasu
+          english: sleep
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-29-dinner-particle-sniper
+    type: particle_sniper
+    prompt: 'Select the correct particle for: "I eat dinner."'
+    target:
+      kanji: 晩ご飯を食べます。
+      hiragana: ばんごはんをたべます。
+      romaji: bangohan o tabemasu.
+      english: I eat dinner.
+    beforeGap:
+      kanji: 晩ご飯
+      hiragana: ばんごはん
+      romaji: bangohan
+      english: dinner
+    afterGap:
+      kanji: 食べます。
+      hiragana: たべます。
+      romaji: tabemasu.
+      english: eat.
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を marks the object.
+        id: n5-29-dinner-particle-sniper-choice-0
+        feedback: Correct!
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n5-29-dinner-particle-sniper-choice-1
+        feedback: Try again.
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に is used for time or location.
+        id: n5-29-dinner-particle-sniper-choice-2
+        feedback: Try again.
+  - id: n5-29-study-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "I study every day."'
+    target:
+      kanji: 毎日勉強をします。
+      hiragana: まいにちべんきょうをします。
+      romaji: mainichi benkyou o shimasu.
+      english: I study every day.
+    tokens:
+      - id: t1
+        line:
+          kanji: 毎日
+          hiragana: まいにち
+          romaji: mainichi
+          english: every day
+      - id: t2
+        line:
+          kanji: 勉強を
+          hiragana: べんきょうを
+          romaji: benkyou o
+          english: study (object)
+      - id: t3
+        line:
+          kanji: します
+          hiragana: します
+          romaji: shimasu
+          english: do
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Correct!
+  - id: n5-29-home-particle-sniper
+    type: particle_sniper
+    prompt: 'Select the correct particle for: "I return home."'
+    target:
+      kanji: 家に帰ります。
+      hiragana: いえにかえります。
+      romaji: ie ni kaerimasu.
+      english: I return home.
+    beforeGap:
+      kanji: 家
+      hiragana: いえ
+      romaji: ie
+      english: house
+    afterGap:
+      kanji: 帰ります。
+      hiragana: かえります。
+      romaji: kaerimasu.
+      english: return home.
+    choices:
+      - particle: に
+        romaji: ni
+        isCorrect: true
+        explanation: に marks the destination.
+        id: n5-29-home-particle-sniper-choice-0
+        feedback: Correct!
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を marks the object.
+        id: n5-29-home-particle-sniper-choice-1
+        feedback: Try again.
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は marks the topic.
+        id: n5-29-home-particle-sniper-choice-2
+        feedback: Try again.
+  - id: n5-29-wake-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "I wake up at 8:00."'
+    target:
+      kanji: 八時に起きます。
+      hiragana: はちじにおきます。
+      romaji: hachiji ni okimasu.
+      english: I wake up at 8:00.
+    tokens:
+      - id: t1
+        line:
+          kanji: 八時に
+          hiragana: はちじに
+          romaji: hachiji ni
+          english: at 8:00
+      - id: t2
+        line:
+          kanji: 起きます
+          hiragana: おきます
+          romaji: okimasu
+          english: wake up
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-29-school-time-sniper
+    type: particle_sniper
+    prompt: 'Select the correct particle for: "I go to school at 9:00."'
+    target:
+      kanji: 九時に学校に行きます。
+      hiragana: くじにがっこうにいきます。
+      romaji: kuji ni gakkou ni ikimasu.
+      english: I go to school at 9:00.
+    beforeGap:
+      kanji: 九時
+      hiragana: くじ
+      romaji: kuji
+      english: 9:00
+    afterGap:
+      kanji: 学校に行きます。
+      hiragana: がっこうにいきます。
+      romaji: gakkou ni ikimasu.
+      english: go to school.
+    choices:
+      - particle: に
+        romaji: ni
+        isCorrect: true
+        explanation: に marks the time.
+        id: n5-29-school-time-sniper-choice-0
+        feedback: Correct!
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を marks the object.
+        id: n5-29-school-time-sniper-choice-1
+        feedback: Try again.
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は marks the topic.
+        id: n5-29-school-time-sniper-choice-2
+        feedback: Try again.
+  - id: n5-29-return-home-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "I return home."'
+    target:
+      kanji: 家に帰ります。
+      hiragana: いえにかえります。
+      romaji: ie ni kaerimasu.
+      english: I return home.
+    tokens:
+      - id: t1
+        line:
+          kanji: 家に
+          hiragana: いえに
+          romaji: ie ni
+          english: to house
+      - id: t2
+        line:
+          kanji: 帰ります
+          hiragana: かえります
+          romaji: kaerimasu
+          english: return
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-29-school-destination-sniper
+    type: particle_sniper
+    prompt: 'Select the correct particle for: "I go to school."'
+    target:
+      kanji: 学校に行きます。
+      hiragana: がっこうにいきます。
+      romaji: gakkou ni ikimasu.
+      english: I go to school.
+    beforeGap:
+      kanji: 学校
+      hiragana: がっこう
+      romaji: gakkou
+      english: school
+    afterGap:
+      kanji: 行きます。
+      hiragana: いきます。
+      romaji: ikimasu.
+      english: go.
+    choices:
+      - particle: に
+        romaji: ni
+        isCorrect: true
+        explanation: に marks the destination.
+        id: n5-29-school-particle-sniper-choice-0
+        feedback: Correct!
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を marks the object.
+        id: n5-29-school-particle-sniper-choice-1
+        feedback: Try again.
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は marks the topic.
+        id: n5-29-school-particle-sniper-choice-2
+        feedback: Try again.

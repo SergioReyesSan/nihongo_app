@@ -1,0 +1,392 @@
+id: N5-46
+level: N5
+title: Weather and Seasons (天気と季節)
+scenario: Learning to describe the weather and the four seasons in Japan.
+canDoStatements:
+  - Describe the weather.
+  - Name the four seasons.
+culturalNotes:
+  - "Japan has four very distinct seasons: spring, summer, autumn, and winter."
+grammarDetails:
+  - pattern: ～です
+    meaning: The standard polite way to say "is/am/are".
+    example:
+      kanji: 今日は暑いです。
+      hiragana: きょうはあついです。
+      romaji: kyou wa atsui desu.
+      english: It is hot today.
+  - pattern: ～が降ります
+    meaning: Used for precipitation like rain or snow.
+    example:
+      kanji: 雨が降ります。
+      hiragana: あめがふります。
+      romaji: ame ga furimasu.
+      english: It rains.
+grammarPoints:
+  - ～です
+  - ～が降ります
+vocabulary:
+  - kanji: 天気
+    hiragana: てんき
+    romaji: tenki
+    english: weather
+  - kanji: 暑い
+    hiragana: あつい
+    romaji: atsui
+    english: hot
+  - kanji: 寒い
+    hiragana: さむい
+    romaji: samui
+    english: cold
+  - kanji: 雨
+    hiragana: あめ
+    romaji: ame
+    english: rain
+  - kanji: 雪
+    hiragana: ゆき
+    romaji: yuki
+    english: snow
+  - kanji: 春
+    hiragana: はる
+    romaji: haru
+    english: spring
+  - kanji: 夏
+    hiragana: なつ
+    romaji: natsu
+    english: summer
+  - kanji: 秋
+    hiragana: あき
+    romaji: aki
+    english: autumn
+  - kanji: 冬
+    hiragana: ふゆ
+    romaji: fuyu
+    english: winter
+practiceLines:
+  - kanji: 今日はとても暑いです。
+    hiragana: きょうはとてもあついです。
+    romaji: kyou wa totemo atsui desu.
+    english: It is very hot today.
+  - kanji: 今日は雪が降っています。
+    hiragana: きょうはゆきがふっています。
+    romaji: kyou wa yuki ga futte imasu.
+    english: It is snowing today.
+  - kanji: 今日は寒いです。
+    hiragana: きょうはさむいです。
+    romaji: kyou wa samui desu.
+    english: It is cold today.
+  - kanji: 春です。
+    hiragana: はるです。
+    romaji: haru desu.
+    english: It is spring.
+  - kanji: 夏です。
+    hiragana: なつです。
+    romaji: natsu desu.
+    english: It is summer.
+  - kanji: 秋です。
+    hiragana: あきです。
+    romaji: aki desu.
+    english: It is autumn.
+  - kanji: 冬です。
+    hiragana: ふゆです。
+    romaji: fuyu desu.
+    english: It is winter.
+  - kanji: 雨が降ります。
+    hiragana: あめがふります。
+    romaji: ame ga furimasu.
+    english: It rains.
+  - kanji: 雪が降ります。
+    hiragana: ゆきがふります。
+    romaji: yuki ga furimasu.
+    english: It snows.
+  - kanji: 天気はいいです。
+    hiragana: てんきはいいです。
+    romaji: tenki wa ii desu.
+    english: The weather is good.
+activities:
+  - id: n5-46-season-choice
+    type: multiple_choice
+    prompt: Which season is "Spring"?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 春
+          hiragana: はる
+          romaji: haru
+          english: spring
+        isCorrect: true
+        feedback: Correct! 春 (haru) is spring.
+      - id: opt-2
+        choice:
+          kanji: 夏
+          hiragana: なつ
+          romaji: natsu
+          english: summer
+        isCorrect: false
+        feedback: Incorrect. 夏 (natsu) is summer.
+      - id: opt-3
+        choice:
+          kanji: 冬
+          hiragana: ふゆ
+          romaji: fuyu
+          english: winter
+        isCorrect: false
+        feedback: Incorrect. 冬 (fuyu) is winter.
+  - id: n5-46-weather-builder
+    type: sentence_builder
+    prompt: "Build_  It is hot today."
+    target:
+      kanji: 今日は暑いです。
+      hiragana: きょうはあついです。
+      romaji: kyou wa atsui desu.
+      english: It is hot today.
+    tokens:
+      - id: t1
+        line:
+          kanji: 今日は
+          hiragana: きょうは
+          romaji: kyou wa
+          english: today is
+      - id: t2
+        line:
+          kanji: 暑いです。
+          hiragana: あついです。
+          romaji: atsui desu.
+          english: is hot.
+      - id: t3
+        line:
+          kanji: 寒いです。
+          hiragana: さむいです。
+          romaji: samui desu.
+          english: is cold.
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Great job!
+  - id: n5-46-rain-particle
+    type: particle_sniper
+    prompt: Choose the particle for precipitation.
+    target:
+      kanji: 雨が降ります。
+      hiragana: あめがふります。
+      romaji: ame ga furimasu.
+      english: It rains.
+    beforeGap:
+      kanji: 雨
+      hiragana: あめ
+      romaji: ame
+      english: rain
+    afterGap:
+      kanji: 降ります。
+      hiragana: ふります。
+      romaji: furimasu.
+      english: falls
+    choices:
+      - particle: が
+        romaji: ga
+        isCorrect: true
+        explanation: が marks the subject of the natural phenomenon.
+        id: n5-46-rain-particle-choice-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を is for direct objects.
+        id: n5-46-rain-particle-choice-1
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に marks time or location.
+        id: n5-46-rain-particle-choice-2
+        feedback: N/A
+  - id: n5-46-snow-choice
+    type: multiple_choice
+    prompt: How do you say "It is snowing"?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 雪が降っています。
+          hiragana: ゆきがふっています。
+          romaji: yuki ga futte imasu.
+          english: It is snowing.
+        isCorrect: true
+        feedback: Correct! 雪 (yuki) is snow.
+      - id: opt-2
+        choice:
+          kanji: 雨が降っています。
+          hiragana: あめがふっています。
+          romaji: ame ga futte imasu.
+          english: It is raining.
+        isCorrect: false
+        feedback: Incorrect. 雨 (ame) is rain.
+      - id: opt-3
+        choice:
+          kanji: 暑いです。
+          hiragana: あついです。
+          romaji: atsui desu.
+          english: It is hot.
+        isCorrect: false
+        feedback: Incorrect. This describes temperature, not precipitation.
+  - id: n5-46-summer-choice
+    type: multiple_choice
+    prompt: Which season is "Summer"?
+    options:
+      - id: correct
+        choice:
+          kanji: 夏
+          hiragana: なつ
+          romaji: natsu
+          english: summer
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 春
+          hiragana: はる
+          romaji: haru
+          english: spring
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor2
+        choice:
+          kanji: 冬
+          hiragana: ふゆ
+          romaji: fuyu
+          english: winter
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-46-winter-choice
+    type: multiple_choice
+    prompt: Which season is "Winter"?
+    options:
+      - id: correct
+        choice:
+          kanji: 冬
+          hiragana: ふゆ
+          romaji: fuyu
+          english: winter
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 秋
+          hiragana: あき
+          romaji: aki
+          english: autumn
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor2
+        choice:
+          kanji: 夏
+          hiragana: なつ
+          romaji: natsu
+          english: summer
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-46-autumn-choice
+    type: multiple_choice
+    prompt: Which season is "Autumn"?
+    options:
+      - id: correct
+        choice:
+          kanji: 秋
+          hiragana: あき
+          romaji: aki
+          english: autumn
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 春
+          hiragana: はる
+          romaji: haru
+          english: spring
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor2
+        choice:
+          kanji: 冬
+          hiragana: ふゆ
+          romaji: fuyu
+          english: winter
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-46-spring-choice
+    type: multiple_choice
+    prompt: Which season is "Spring"?
+    options:
+      - id: correct
+        choice:
+          kanji: 春
+          hiragana: はる
+          romaji: haru
+          english: spring
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 夏
+          hiragana: なつ
+          romaji: natsu
+          english: summer
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor2
+        choice:
+          kanji: 秋
+          hiragana: あき
+          romaji: aki
+          english: autumn
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-46-cold-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "It is cold today."'
+    target:
+      kanji: 今日は寒いです。
+      hiragana: きょうはさむいです。
+      romaji: kyou wa samui desu.
+      english: It is cold today.
+    tokens:
+      - id: t1
+        line:
+          kanji: 今日は
+          hiragana: きょうは
+          romaji: kyou wa
+          english: today is
+      - id: t2
+        line:
+          kanji: 寒いです
+          hiragana: さむいです
+          romaji: samui desu.
+          english: is cold.
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-46-rain-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "It rains."'
+    target:
+      kanji: 雨が降ります。
+      hiragana: あめがふります。
+      romaji: ame ga furimasu.
+      english: It rains.
+    tokens:
+      - id: t1
+        line:
+          kanji: 雨が
+          hiragana: あめが
+          romaji: ame ga
+          english: rain (subject)
+      - id: t2
+        line:
+          kanji: 降ります
+          hiragana: ふります
+          romaji: furimasu.
+          english: falls.
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!

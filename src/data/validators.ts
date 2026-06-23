@@ -63,6 +63,14 @@ function validateParticleSniper(activity: ParticleSniperActivity, path: string, 
   if (correctChoices.length !== 1) {
     errors.push(`${path}.choices must contain exactly one correct answer`)
   }
+
+  activity.choices.forEach((choice, choiceIndex) => {
+    if (!choice.id) errors.push(`${path}.choices[${choiceIndex}].id must be present`)
+    if (!choice.particle) errors.push(`${path}.choices[${choiceIndex}].particle must be present`)
+    if (!choice.romaji) errors.push(`${path}.choices[${choiceIndex}].romaji must be present`)
+    if (!choice.explanation) errors.push(`${path}.choices[${choiceIndex}].explanation must be present`)
+    if (!choice.feedback) errors.push(`${path}.choices[${choiceIndex}].feedback must be present`)
+  })
 }
 
 function validateDialogue(activity: DialogueSimulatorActivity, path: string, errors: string[]) {

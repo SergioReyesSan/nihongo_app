@@ -1,0 +1,481 @@
+id: N5-42
+level: N5
+title: Taxi Basics (タクシーの基本)
+scenario: You are taking a taxi and need to tell the driver where you want to go.
+canDoStatements:
+  - Request to go to a certain destination.
+  - Use basic spatial terms to guide a driver.
+culturalNotes:
+  - In Japan, taxi doors are operated by the driver. You do not need to open or
+    close them yourself.
+grammarDetails:
+  - pattern: ～までお願いします
+    meaning: A polite way to request travel to a certain destination.
+    example:
+      kanji: 駅までお願いします。
+      hiragana: えきまでおねがいします。
+      romaji: eki made onegaishimasu.
+      english: To the station, please.
+grammarPoints:
+  - ～までお願いします
+vocabulary:
+  - kanji: タクシー
+    hiragana: たくしー
+    romaji: takushii
+    english: taxi
+  - kanji: 住所
+    hiragana: じゅうしょ
+    romaji: juusho
+    english: address
+  - kanji: ここ
+    hiragana: ここ
+    romaji: koko
+    english: here
+  - kanji: そこ
+    hiragana: そこ
+    romaji: soko
+    english: there
+  - kanji: まで
+    hiragana: まで
+    romaji: made
+    english: until / to
+  - kanji: お願いします
+    hiragana: おねがいします
+    romaji: onegaishimasu
+    english: please
+  - kanji: 駅
+    hiragana: えき
+    romaji: eki
+    english: station
+  - kanji: ホテル
+    hiragana: ほてる
+    romaji: hoteru
+    english: hotel
+  - kanji: コンビニ
+    hiragana: こんびに
+    romaji: konbini
+    english: convenience store
+  - kanji: デパート
+    hiragana: でぱーと
+    romaji: depaato
+    english: department store
+  - kanji: 公園
+    hiragana: こうえん
+    romaji: kouen
+    english: park
+  - kanji: レストラン
+    hiragana: れすとらん
+    romaji: resutoran
+    english: restaurant
+  - kanji: 図書館
+    hiragana: としょかん
+    romaji: toshokan
+    english: library
+  - kanji: 学校
+    hiragana: がっこう
+    romaji: gakkou
+    english: school
+  - kanji: 病院
+    hiragana: びょういん
+    romaji: byouin
+    english: hospital
+  - kanji: スーパー
+    hiragana: すーぱー
+    romaji: suupaa
+    english: supermarket
+  - kanji: 空港
+    hiragana: くうこう
+    romaji: kuukou
+    english: airport
+practiceLines:
+  - kanji: ここまでお願いします。
+    hiragana: ここまでおねがいします。
+    romaji: koko made onegaishimasu.
+    english: To here, please.
+  - kanji: 住所はここです。
+    hiragana: じゅうしょはここです。
+    romaji: juusho wa koko desu.
+    english: The address is here.
+  - kanji: ホテルまでお願いします。
+    hiragana: ほてるまでおねがいします。
+    romaji: hoteru made onegaishimasu.
+    english: To the hotel, please.
+  - kanji: コンビニまでお願いします。
+    hiragana: こんびにまでおねがいします。
+    romaji: konbini made onegaishimasu.
+    english: To the convenience store, please.
+  - kanji: デパートまでお願いします。
+    hiragana: でぱーとまでおねがいします。
+    romaji: depaato made onegaishimasu.
+    english: To the department store, please.
+  - kanji: 公園までお願いします。
+    hiragana: こうえんまでおねがいします。
+    romaji: kouen made onegaishimasu.
+    english: To the park, please.
+  - kanji: レストランまでお願いします。
+    hiragana: れすとらんまでおねがいします。
+    romaji: resutoran made onegaishimasu.
+    english: To the restaurant, please.
+  - kanji: 図書館までお願いします。
+    hiragana: としょかんまでおねがいします。
+    romaji: toshokan made onegaishimasu.
+    english: To the library, please.
+  - kanji: 学校までお願いします。
+    hiragana: がっこうまでおねがいします。
+    romaji: gakkou made onegaishimasu.
+    english: To the school, please.
+  - kanji: 病院までお願いします。
+    hiragana: びょういんまでおねがいします。
+    romaji: byouin made onegaishimasu.
+    english: To the hospital, please.
+  - kanji: スーパーまでお願いします。
+    hiragana: すーぱーまでおねがいします。
+    romaji: suupaa made onegaishimasu.
+    english: To the supermarket, please.
+  - kanji: 空港までお願いします。
+    hiragana: くうこうまでおねがいします。
+    romaji: kuukou made onegaishimasu.
+    english: To the airport, please.
+activities:
+  - id: n5-42-taxi-destination-builder
+    type: sentence_builder
+    prompt: 'Build_ the sentence_ "To the station, please."'
+    target:
+      kanji: 駅までお願いします。
+      hiragana: えきまでおねがいします。
+      romaji: eki made onegaishimasu.
+      english: To the station, please.
+    tokens:
+      - id: n5-42-tok-eki
+        line:
+          kanji: 駅
+          hiragana: えき
+          romaji: eki
+          english: station
+      - id: n5-42-tok-made
+        line:
+          kanji: まで
+          hiragana: まで
+          romaji: made
+          english: to
+      - id: n5-42-tok-onegaishimasu
+        line:
+          kanji: お願いします
+          hiragana: おねがいします
+          romaji: onegaishimasu
+          english: please
+    solutionTokenIds:
+      - n5-42-tok-eki
+      - n5-42-tok-made
+      - n5-42-tok-onegaishimasu
+    feedback: Great job!
+  - id: n5-42-hotel-builder
+    type: sentence_builder
+    prompt: 'Build_ the sentence_ "To the hotel, please."'
+    target:
+      kanji: ホテルまでお願いします。
+      hiragana: ほてるまでおねがいします。
+      romaji: hoteru made onegaishimasu.
+      english: To the hotel, please.
+    tokens:
+      - id: n5-42-tok-hoteru
+        line:
+          kanji: ホテル
+          hiragana: ほてる
+          romaji: hoteru
+          english: hotel
+      - id: n5-42-tok-made
+        line:
+          kanji: まで
+          hiragana: まで
+          romaji: made
+          english: to
+      - id: n5-42-tok-onegaishimasu
+        line:
+          kanji: お願いします
+          hiragana: おねがいします
+          romaji: onegaishimasu
+          english: please
+    solutionTokenIds:
+      - n5-42-tok-hoteru
+      - n5-42-tok-made
+      - n5-42-tok-onegaishimasu
+    feedback: Great job!
+  - id: n5-42-convenience-store-choice
+    type: multiple_choice
+    prompt: Choose the sentence that says "To the convenience store, please."
+    options:
+      - id: n5-42-convini-correct
+        choice:
+          kanji: コンビニまでお願いします。
+          hiragana: こんびにまでおねがいします。
+          romaji: konbini made onegaishimasu.
+          english: To the convenience store, please.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-42-convini-distractor-1
+        choice:
+          kanji: コンビニはお願いします。
+          hiragana: こんびにはおねがいします。
+          romaji: konbini wa onegaishimasu.
+          english: As for the convenience store, please.
+        isCorrect: false
+        feedback: Using (は) instead of (まで) changes the meaning.
+      - id: n5-42-convini-distractor-2
+        choice:
+          kanji: コンビニです。
+          hiragana: こんびにです。
+          romaji: konbini desu.
+          english: It is a convenience store.
+        isCorrect: false
+        feedback: This is just a statement.
+  - id: n5-42-destination-particle
+    type: particle_sniper
+    prompt: Select the correct particle.
+    target:
+      kanji: 駅までお願いします。
+      hiragana: えきまでおねがいします。
+      romaji: eki made onegaishimasu.
+      english: To the station, please.
+    beforeGap:
+      kanji: 駅
+      hiragana: えき
+      romaji: eki
+      english: station
+    afterGap:
+      kanji: お願いします。
+      hiragana: おねがいします。
+      romaji: onegaishimasu.
+      english: please
+    choices:
+      - id: n5-42-sniper-made
+        particle: まで
+        romaji: made
+        isCorrect: true
+        explanation: まで marks the destination.
+        feedback: Correct!
+      - id: n5-42-sniper-wa
+        particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は marks the topic.
+        feedback: Not quite.
+      - id: n5-42-sniper-o
+        particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を marks the direct object.
+        feedback: Try again.
+  - id: n5-42-address-choice
+    type: multiple_choice
+    prompt: Which sentence says "The address is there"?
+    options:
+      - id: n5-42-address-soko-correct
+        choice:
+          kanji: 住所はそこです。
+          hiragana: じゅうしょはそこです。
+          romaji: juusho wa soko desu.
+          english: The address is there.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-42-address-soko-distractor-1
+        choice:
+          kanji: 住所はここです。
+          hiragana: じゅうしょはここです。
+          romaji: juusho wa koko desu.
+          english: The address is here.
+        isCorrect: false
+        feedback: This says "here" instead of "there".
+      - id: n5-42-address-soko-distractor-2
+        choice:
+          kanji: 住所はタクシーです。
+          hiragana: じゅうしょはたくしーです。
+          romaji: juusho wa takushii desu.
+          english: The address is a taxi.
+        isCorrect: false
+        feedback: That doesn't make sense!
+  - id: n5-42-restaurant-builder
+    type: sentence_builder
+    prompt: 'Build_ the sentence_ "To the restaurant, please."'
+    target:
+      kanji: レストランまでお願いします。
+      hiragana: れすとらんまでおねがいします。
+      romaji: resutoran made onegaishimasu.
+      english: To the restaurant, please.
+    tokens:
+      - id: n5-42-tok-resutoran
+        line:
+          kanji: レストラン
+          hiragana: れすとらん
+          romaji: resutoran
+          english: restaurant
+      - id: n5-42-tok-made
+        line:
+          kanji: まで
+          hiragana: まで
+          romaji: made
+          english: to
+      - id: n5-42-tok-onegaishimasu
+        line:
+          kanji: お願いします
+          hiragana: おねがいします
+          romaji: onegaishimasu
+          english: please
+    solutionTokenIds:
+      - n5-42-tok-resutoran
+      - n5-42-tok-made
+      - n5-42-tok-onegaishimasu
+    feedback: Good job!
+  - id: n5-42-library-choice
+    type: multiple_choice
+    prompt: Choose the sentence that says "To the library, please."
+    options:
+      - id: n5-42-library-correct
+        choice:
+          kanji: 図書館までお願いします。
+          hiragana: としょかんまでおねがいします。
+          romaji: toshokan made onegaishimasu.
+          english: To the library, please.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-42-library-distractor-1
+        choice:
+          kanji: 図書館はどこですか。
+          hiragana: としょかんはどこですか。
+          romaji: toshokan wa doko desu ka.
+          english: Where is the library?
+        isCorrect: false
+        feedback: This asks for the location, not to go there.
+      - id: n5-42-library-distractor-2
+        choice:
+          kanji: 図書館があります。
+          hiragana: としょかんがあります。
+          romaji: toshokan ga arimasu.
+          english: There is a library.
+        isCorrect: false
+        feedback: This is a statement of existence.
+  - id: n5-42-school-sniper
+    type: particle_sniper
+    prompt: Select the correct particle.
+    target:
+      kanji: 学校までお願いします。
+      hiragana: がっこうまでおねがいします。
+      romaji: gakkou made onegaishimasu.
+      english: To the school, please.
+    beforeGap:
+      kanji: 学校
+      hiragana: がっこう
+      romaji: gakkou
+      english: school
+    afterGap:
+      kanji: お願いします。
+      hiragana: おねがいします。
+      romaji: onegaishimasu.
+      english: please
+    choices:
+      - id: n5-42-sniper-made
+        particle: まで
+        romaji: made
+        isCorrect: true
+        explanation: まで marks the destination.
+        feedback: Correct!
+      - id: n5-42-sniper-wa
+        particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は marks the topic.
+        feedback: Try again.
+      - id: n5-42-sniper-o
+        particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を marks the direct object.
+        feedback: Try again.
+  - id: n5-42-hospital-choice
+    type: multiple_choice
+    prompt: Choose the sentence that says "To the hospital, please."
+    options:
+      - id: n5-42-hospital-correct
+        choice:
+          kanji: 病院までお願いします。
+          hiragana: びょういんまでおねがいします。
+          romaji: byouin made onegaishimasu.
+          english: To the hospital, please.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-42-hospital-distractor-1
+        choice:
+          kanji: 病院はどこですか。
+          hiragana: びょういんはどこですか。
+          romaji: byouin wa doko desu ka.
+          english: Where is the hospital?
+        isCorrect: false
+        feedback: This asks where it is.
+      - id: n5-42-hospital-distractor-2
+        choice:
+          kanji: 病院です。
+          hiragana: びょういんです。
+          romaji: byouin desu.
+          english: It is a hospital.
+        isCorrect: false
+        feedback: This is just a statement.
+  - id: n5-42-airport-builder
+    type: sentence_builder
+    prompt: 'Build_ the sentence_ "To the airport, please."'
+    target:
+      kanji: 空港までお願いします。
+      hiragana: くうこうまでおねがいします。
+      romaji: kuukou made onegaishimasu.
+      english: To the airport, please.
+    tokens:
+      - id: n5-42-tok-kuukou
+        line:
+          kanji: 空港
+          hiragana: くうこう
+          romaji: kuukou
+          english: airport
+      - id: n5-42-tok-made
+        line:
+          kanji: まで
+          hiragana: まで
+          romaji: made
+          english: to
+      - id: n5-42-tok-onegaishimasu
+        line:
+          kanji: お願いします
+          hiragana: おねがいします
+          romaji: onegaishimasu
+          english: please
+    solutionTokenIds:
+      - n5-42-tok-kuukou
+      - n5-42-tok-made
+      - n5-42-tok-onegaishimasu
+    feedback: Good job!
+  - id: n5-42-supermarket-choice
+    type: multiple_choice
+    prompt: Choose the sentence that says "To the supermarket, please."
+    options:
+      - id: n5-42-super-correct
+        choice:
+          kanji: スーパーまでお願いします。
+          hiragana: すーぱーまでおねがいします。
+          romaji: suupaa made onegaishimasu.
+          english: To the supermarket, please.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-42-super-distractor-1
+        choice:
+          kanji: スーパーはどこですか。
+          hiragana: すーぱーはどこですか。
+          romaji: suupaa wa doko desu ka.
+          english: Where is the supermarket?
+        isCorrect: false
+        feedback: This asks where it is.
+      - id: n5-42-super-distractor-2
+        choice:
+          kanji: スーパーがあります。
+          hiragana: すーぱーがあります。
+          romaji: suupaa ga arimasu.
+          english: There is a supermarket.
+        isCorrect: false
+        feedback: This is a statement of existence.

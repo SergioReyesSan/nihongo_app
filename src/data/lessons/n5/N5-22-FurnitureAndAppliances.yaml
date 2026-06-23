@@ -1,0 +1,473 @@
+id: N5-22
+level: N5
+title: Furniture & Appliances (家具と家電)
+scenario: Identifying and describing household items.
+canDoStatements:
+  - Use "～があります" to express the existence of inanimate objects.
+  - Identify common household furniture and appliances.
+culturalNotes:
+  - Many Japanese homes use "kotatsu" (heated tables) during the winter months.
+grammarDetails:
+  - pattern: ～があります
+    meaning: There is/are [something] (inanimate).
+    example:
+      kanji: 冷蔵庫があります。
+      hiragana: れいぞうこがあります。
+      romaji: reizouko ga arimasu.
+      english: There is a refrigerator.
+    grammarPoints:
+      - ～があります
+vocabulary:
+  - kanji: 机
+    hiragana: つくえ
+    romaji: tsukue
+    english: desk
+  - kanji: 椅子
+    hiragana: いす
+    romaji: isu
+    english: chair
+  - kanji: ベッド
+    hiragana: べっど
+    romaji: beddo
+    english: bed
+  - kanji: 冷蔵庫
+    hiragana: れいぞうこ
+    romaji: reizouko
+    english: refrigerator
+  - kanji: テレビ
+    hiragana: てれび
+    romaji: terebi
+    english: television
+  - kanji: 電気
+    hiragana: でんき
+    romaji: denki
+    english: electricity/light
+practiceLines:
+  - kanji: 机があります。
+    hiragana: つくえがあります。
+    romaji: tsukue ga arimasu.
+    english: There is a desk.
+  - kanji: 椅子が二つあります。
+    hiragana: いすがふたつあります。
+    romaji: isu ga futatsu arimasu.
+    english: There are two chairs.
+  - kanji: テーブルがあります。
+    hiragana: てーぶるがあります。
+    romaji: teeburu ga arimasu.
+    english: There is a table.
+  - kanji: ソファーがあります。
+    hiragana: そふぁーがあります。
+    romaji: sofaa ga arimasu.
+    english: There is a sofa.
+  - kanji: 時計があります。
+    hiragana: とけいがあります。
+    romaji: tokei ga arimasu.
+    english: There is a clock.
+  - kanji: 本棚があります。
+    hiragana: ほんだながあります。
+    romaji: hondana ga arimasu.
+    english: There is a bookshelf.
+  - kanji: 電話があります。
+    hiragana: でんわがあります。
+    romaji: denwa ga arimasu.
+    english: There is a telephone.
+  - kanji: パソコンがあります。
+    hiragana: ぱそこんがあります。
+    romaji: pasokon ga arimasu.
+    english: There is a computer.
+  - kanji: テレビが二つあります。
+    hiragana: てれびがふたつあります。
+    romaji: terebi ga futatsu arimasu.
+    english: There are two televisions.
+  - kanji: 机が三つあります。
+    hiragana: つくえがみっつあります。
+    romaji: tsukue ga mittsu arimasu.
+    english: There are three desks.
+  - kanji: 椅子があります。
+    hiragana: いすがあります。
+    romaji: isu ga arimasu.
+    english: There is a chair.
+  - kanji: 冷蔵庫があります。
+    hiragana: れいぞうこがあります。
+    romaji: reizouko ga arimasu.
+    english: There is a refrigerator.
+activities:
+  - id: n5-22-item-existence-sniper
+    type: particle_sniper
+    prompt: 'Select the correct particle for: "The refrigerator exists."'
+    target:
+      kanji: 冷蔵庫があります。
+      hiragana: れいぞうこがあります。
+      romaji: reizouko ga arimasu.
+      english: The refrigerator exists.
+    beforeGap:
+      kanji: 冷蔵庫
+      hiragana: れいぞうこ
+      romaji: reizouko
+      english: refrigerator
+    afterGap:
+      kanji: あります。
+      hiragana: あります。
+      romaji: arimasu.
+      english: exists.
+    choices:
+      - particle: が
+        romaji: ga
+        isCorrect: true
+        explanation: が is used to mark the subject in existence sentences.
+        id: n5-22-item-existence-sniper-choice-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を is used for direct objects of actions.
+        id: n5-22-item-existence-sniper-choice-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: While "は" can be used, "が" is more natural for existence.
+        id: n5-22-item-existence-sniper-choice-2
+        feedback: N/A
+  - id: n5-22-furniture-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "The chair is in the room."'
+    target:
+      kanji: 椅子は部屋にあります。
+      hiragana: いすはへやにあります。
+      romaji: isu wa heya ni arimasu.
+      english: The chair is in the room.
+    tokens:
+      - id: t1
+        line:
+          kanji: 椅子は
+          hiragana: いすは
+          romaji: isu wa
+          english: chair (topic)
+      - id: t2
+        line:
+          kanji: 部屋に
+          hiragana: へやに
+          romaji: heya ni
+          english: in the room
+      - id: t3
+        line:
+          kanji: あります
+          hiragana: あります
+          romaji: arimasu
+          english: is/exists
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Correct! You successfully placed the chair in the room.
+  - id: n5-22-table-existence-sniper
+    type: particle_sniper
+    prompt: 'Select the correct particle for: "There is a table."'
+    target:
+      kanji: テーブルがあります。
+      hiragana: てーぶるがあります。
+      romaji: teeburu ga arimasu.
+      english: There is a table.
+    beforeGap:
+      kanji: テーブル
+      hiragana: てーぶる
+      romaji: teeburu
+      english: table
+    afterGap:
+      kanji: あります。
+      hiragana: あります。
+      romaji: arimasu.
+      english: exists.
+    choices:
+      - particle: が
+        romaji: ga
+        isCorrect: true
+        explanation: が is used to mark the subject in existence sentences.
+        id: n5-22-table-existence-sniper-choice-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を is used for direct objects of actions.
+        id: n5-22-table-existence-sniper-choice-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: While "は" can be used, "が" is more natural for existence.
+        id: n5-22-table-existence-sniper-choice-2
+        feedback: N/A
+  - id: n5-22-sofa-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "There is a sofa."'
+    target:
+      kanji: ソファーがあります。
+      hiragana: そふぁーがあります。
+      romaji: sofaa ga arimasu.
+      english: There is a sofa.
+    tokens:
+      - id: t1
+        line:
+          kanji: ソファーが
+          hiragana: そふぁーが
+          romaji: sofaa ga
+          english: sofa (subject)
+      - id: t2
+        line:
+          kanji: あります
+          hiragana: あります
+          romaji: arimasu
+          english: is/exists
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-22-clock-existence-sniper
+    type: particle_sniper
+    prompt: 'Select the correct particle for: "There is a clock."'
+    target:
+      kanji: 時計があります。
+      hiragana: とけいがあります。
+      romaji: tokei ga arimasu.
+      english: There is a clock.
+    beforeGap:
+      kanji: 時計
+      hiragana: とけい
+      romaji: tokei
+      english: clock
+    afterGap:
+      kanji: あります。
+      hiragana: あります。
+      romaji: arimasu.
+      english: exists.
+    choices:
+      - particle: が
+        romaji: ga
+        isCorrect: true
+        explanation: が is used to mark the subject in existence sentences.
+        id: n5-22-clock-existence-sniper-choice-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を is used for direct objects of actions.
+        id: n5-22-clock-existence-sniper-choice-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: While "は" can be used, "が" is more natural for existence.
+        id: n5-22-clock-existence-sniper-choice-2
+        feedback: N/A
+  - id: n5-22-bookshelf-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "There is a bookshelf."'
+    target:
+      kanji: 本棚があります。
+      hiragana: ほんだながあります。
+      romaji: hondana ga arimasu.
+      english: There is a bookshelf.
+    tokens:
+      - id: t1
+        line:
+          kanji: 本棚が
+          hiragana: ほんだなが
+          romaji: hondana ga
+          english: bookshelf (subject)
+      - id: t2
+        line:
+          kanji: あります
+          hiragana: あります
+          romaji: arimasu
+          english: is/exists
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-22-telephone-existence-sniper
+    type: particle_sniper
+    prompt: 'Select the correct particle for: "There is a telephone."'
+    target:
+      kanji: 電話があります。
+      hiragana: でんわがあります。
+      romaji: denwa ga arimasu.
+      english: There is a telephone.
+    beforeGap:
+      kanji: 電話
+      hiragana: でんわ
+      romaji: denwa
+      english: telephone
+    afterGap:
+      kanji: あります。
+      hiragana: あります。
+      romaji: arimasu.
+      english: exists.
+    choices:
+      - particle: が
+        romaji: ga
+        isCorrect: true
+        explanation: が is used to mark the subject in existence sentences.
+        id: n5-22-telephone-existence-sniper-choice-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を is used for direct objects of actions.
+        id: n5-22-telephone-existence-sniper-choice-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: While "は" can be used, "が" is more natural for existence.
+        id: n5-22-telephone-existence-sniper-choice-2
+        feedback: N/A
+  - id: n5-22-computer-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "There is a computer."'
+    target:
+      kanji: パソコンがあります。
+      hiragana: ぱそこんがあります。
+      romaji: pasokon ga arimasu.
+      english: There is a computer.
+    tokens:
+      - id: t1
+        line:
+          kanji: パソコンが
+          hiragana: ぱそこんが
+          romaji: pasokon ga
+          english: computer (subject)
+      - id: t2
+        line:
+          kanji: あります
+          hiragana: あります
+          romaji: arimasu
+          english: is/exists
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-22-tv-existence-sniper
+    type: particle_sniper
+    prompt: 'Select the correct particle for: "There are two televisions."'
+    target:
+      kanji: テレビが二つあります。
+      hiragana: てれびがふたつあります。
+      romaji: terebi ga futatsu arimasu.
+      english: There are two televisions.
+    beforeGap:
+      kanji: テレビが
+      hiragana: てれびが
+      romaji: terebi ga
+      english: television (subject)
+    afterGap:
+      kanji: 二つあります。
+      hiragana: ふたつあります。
+      romaji: futatsu arimasu.
+      english: are two.
+    choices:
+      - particle: が
+        romaji: ga
+        isCorrect: true
+        explanation: が marks the subject.
+        id: n5-22-tv-existence-sniper-choice-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を is for direct objects.
+        id: n5-22-tv-existence-sniper-choice-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: While "は" can be used, "が" is more natural for existence.
+        id: n5-22-tv-existence-sniper-choice-2
+        feedback: N/A
+  - id: n5-22-desk-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "There are three desks."'
+    target:
+      kanji: 机が三つあります。
+      hiragana: つくえがみっつあります。
+      romaji: tsukue ga mittsu arimasu.
+      english: There are three desks.
+    tokens:
+      - id: t1
+        line:
+          kanji: 机が
+          hiragana: つくえが
+          romaji: tsukue ga
+          english: desk (subject)
+      - id: t2
+        line:
+          kanji: 三つあります
+          hiragana: みっつあります
+          romaji: mittsu arimasu
+          english: there are three
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-22-chair-existence-sniper
+    type: particle_sniper
+    prompt: 'Select the correct particle for: "There is a chair."'
+    target:
+      kanji: 椅子があります。
+      hiragana: いすがあります。
+      romaji: isu ga arimasu.
+      english: There is a chair.
+    beforeGap:
+      kanji: 椅子
+      hiragana: いす
+      romaji: isu
+      english: chair
+    afterGap:
+      kanji: あります。
+      hiragana: あります。
+      romaji: arimasu.
+      english: exists.
+    choices:
+      - particle: が
+        romaji: ga
+        isCorrect: true
+        explanation: が is used to mark the subject in existence sentences.
+        id: n5-22-chair-existence-sniper-choice-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を is used for direct objects of actions.
+        id: n5-22-chair-existence-sniper-choice-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: While "は" can be used, "が" is more natural for existence.
+        id: n5-22-chair-existence-sniper-choice-2
+        feedback: N/A
+  - id: n5-22-fridge-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "There is a refrigerator."'
+    target:
+      kanji: 冷蔵庫があります。
+      hiragana: れいぞうこがあります。
+      romaji: reizouko ga arimasu.
+      english: There is a refrigerator.
+    tokens:
+      - id: t1
+        line:
+          kanji: 冷蔵庫が
+          hiragana: れいぞうこが
+          romaji: reizouko ga
+          english: refrigerator (subject)
+      - id: t2
+        line:
+          kanji: あります
+          hiragana: あります
+          romaji: arimasu
+          english: is/exists
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!

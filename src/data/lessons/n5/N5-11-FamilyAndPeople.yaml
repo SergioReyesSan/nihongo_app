@@ -1,0 +1,422 @@
+id: N5-11
+level: N5
+title: Family Members (家族)
+scenario: Introducing your family members to someone new.
+canDoStatements:
+  - Identify family members by their Japanese names.
+  - Use "～がいます" to state that someone is in your family.
+culturalNotes:
+  - Japanese has different words for family members depending on whether you are talking about your own family or someone else's family. This lesson focuses on your own family.
+grammarDetails:
+  - pattern: ～がいます
+    meaning: Indicates the existence of living things (people, animals).
+    example:
+      kanji: 兄がいます。
+      hiragana: あにがいます。
+      romaji: ani ga imasu.
+      english: I have an older brother.
+grammarPoints:
+  - ～がいます
+vocabulary:
+  - kanji: 家族
+    hiragana: かぞく
+    romaji: kazoku
+    english: family
+  - kanji: 父
+    hiragana: ちち
+    romaji: chichi
+    english: father
+  - kanji: 母
+    hiragana: はは
+    romaji: haha
+    english: mother
+  - kanji: 兄
+    hiragana: あに
+    romaji: ani
+    english: older brother
+  - kanji: 姉
+    hiragana: あね
+    romaji: ane
+    english: older sister
+  - kanji: 妹
+    hiragana: いもうと
+    romaji: imouto
+    english: younger sister
+  - kanji: 弟
+    hiragana: おとうと
+    romaji: otouto
+    english: younger brother
+  - kanji: 祖父
+    hiragana: そふ
+    romaji: sofu
+    english: grandfather
+  - kanji: 祖母
+    hiragana: そぼ
+    romaji: sobo
+    english: grandmother
+  - kanji: おじ
+    hiragana: おじ
+    romaji: oji
+    english: uncle
+  - kanji: おば
+    hiragana: おば
+    romaji: oba
+    english: aunt
+  - kanji: 友達
+    hiragana: ともだち
+    romaji: tomodachi
+    english: friend
+practiceLines:
+  - kanji: 家族がいます。
+    hiragana: かぞくがいます。
+    romaji: kazoku ga imasu.
+    english: I have a family.
+  - kanji: 兄がいます。
+    hiragana: あにがいます。
+    romaji: ani ga imasu.
+    english: I have an older brother.
+  - kanji: 母がいます。
+    hiragana: ははがいます。
+    romaji: haha ga imasu.
+    english: I have a mother.
+  - kanji: 祖父がいます。
+    hiragana: そふがいます。
+    romaji: sofu ga imasu.
+    english: I have a grandfather.
+  - kanji: 祖母がいます。
+    hiragana: そぼがいます。
+    romaji: sobo ga imasu.
+    english: I have a grandmother.
+  - kanji: 弟がいます。
+    hiragana: おとうとがいます。
+    romaji: otouto ga imasu.
+    english: I have a younger brother.
+  - kanji: 妹がいます。
+    hiragana: いもうとがいます。
+    romaji: imouto ga imasu.
+    english: I have a younger sister.
+  - kanji: 友達がいます。
+    hiragana: ともだちがいます。
+    romaji: tomodachi ga imasu.
+    english: I have a friend.
+  - kanji: 父がいます。
+    hiragana: ちちがいます。
+    romaji: chichi ga imasu.
+    english: I have a father.
+  - kanji: おじがいます。
+    hiragana: おじがいます。
+    romaji: oji ga imasu.
+    english: I have an uncle.
+activities:
+  - id: n5-11-family-identification
+    type: multiple_choice
+    prompt: Which word means "younger sister"?
+    options:
+      - id: imouto-correct
+        choice:
+          kanji: 妹
+          hiragana: いもうと
+          romaji: imouto
+          english: younger sister
+        isCorrect: true
+        feedback: Correct! 妹 (imouto) means younger sister.
+      - id: ane-distractor
+        choice:
+          kanji: 姉
+          hiragana: あね
+          romaji: ane
+          english: older sister
+        isCorrect: false
+        feedback: Not quite. 姉 (ane) means older sister.
+      - id: ani-distractor
+        choice:
+          kanji: 兄
+          hiragana: あに
+          romaji: ani
+          english: older brother
+        isCorrect: false
+        feedback: Incorrect. 兄 (ani) means older brother.
+  - id: n5-11-existence-builder
+    type: sentence_builder
+    prompt: Build the sentence "I have an older sister."
+    target:
+      kanji: 姉がいます。
+      hiragana: あねがいます。
+      romaji: ane ga imasu.
+      english: I have an older sister.
+    tokens:
+      - id: t1
+        line:
+          kanji: 私は
+          hiragana: わたしは
+          romaji: watashi wa
+          english: I
+      - id: t2
+        line:
+          kanji: 姉
+          hiragana: あね
+          romaji: ane
+          english: older sister
+      - id: t3
+        line:
+          kanji: が
+          hiragana: が
+          romaji: ga
+          english: particle
+      - id: t4
+        line:
+          kanji: います
+          hiragana: います
+          romaji: imasu
+          english: exist/have
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+      - t4
+    feedback: Correct! "姉がいます" uses the particle "が" to indicate the existence of your sister.
+  - id: n5-11-grandmother-choice
+    type: multiple_choice
+    prompt: Which word means "grandmother"?
+    options:
+      - id: sobo-correct
+        choice:
+          kanji: 祖母
+          hiragana: そぼ
+          romaji: sobo
+          english: grandmother
+        isCorrect: true
+        feedback: Correct!
+      - id: sofu-distractor
+        choice:
+          kanji: 祖父
+          hiragana: そふ
+          romaji: sofu
+          english: grandfather
+        isCorrect: false
+        feedback: Incorrect. That's grandfather.
+      - id: haha-distractor
+        choice:
+          kanji: 母
+          hiragana: はは
+          romaji: haha
+          english: mother
+        isCorrect: false
+        feedback: Incorrect. That's mother.
+  - id: n5-11-uncle-choice
+    type: multiple_choice
+    prompt: Which word means "uncle"?
+    options:
+      - id: oji-correct
+        choice:
+          kanji: おじ
+          hiragana: おじ
+          romaji: oji
+          english: uncle
+        isCorrect: true
+        feedback: Correct!
+      - id: oba-distractor
+        choice:
+          kanji: おば
+          hiragana: おば
+          romaji: oba
+          english: aunt
+        isCorrect: false
+        feedback: Incorrect. That's aunt.
+      - id: ani-distractor
+        choice:
+          kanji: 兄
+          hiragana: あに
+          romaji: ani
+          english: older brother
+        isCorrect: false
+        feedback: Incorrect. That's older brother.
+  - id: n5-11-aunt-choice
+    type: multiple_choice
+    prompt: Which word means "aunt"?
+    options:
+      - id: oba-correct
+        choice:
+          kanji: おば
+          hiragana: おば
+          romaji: oba
+          english: aunt
+        isCorrect: true
+        feedback: Correct!
+      - id: oji-distractor
+        choice:
+          kanji: おじ
+          hiragana: おじ
+          romaji: oji
+          english: uncle
+        isCorrect: false
+        feedback: Incorrect. That's uncle.
+      - id: ane-distractor
+        choice:
+          kanji: 姉
+          hiragana: あね
+          romaji: ane
+          english: older sister
+        isCorrect: false
+        feedback: Incorrect. That's older sister.
+  - id: n5-11-grandfather-choice
+    type: multiple_choice
+    prompt: Which word means "grandfather"?
+    options:
+      - id: sofu-correct
+        choice:
+          kanji: 祖父
+          hiragana: そふ
+          romaji: sofu
+          english: grandfather
+        isCorrect: true
+        feedback: Correct!
+      - id: sobo-distractor
+        choice:
+          kanji: 祖母
+          hiragana: そぼ
+          romaji: sobo
+          english: grandmother
+        isCorrect: false
+        feedback: Incorrect. That's grandmother.
+      - id: chichi-distractor
+        choice:
+          kanji: 父
+          hiragana: ちち
+          romaji: chichi
+          english: father
+        isCorrect: false
+        feedback: Incorrect. That's father.
+  - id: n5-11-brother-builder
+    type: sentence_builder
+    prompt: Build the sentence "I have a younger brother."
+    target:
+      kanji: 弟がいます。
+      hiragana: おとうとがいます。
+      romaji: otouto ga imasu.
+      english: I have a younger brother.
+    tokens:
+      - id: t1
+        line:
+          kanji: 弟
+          hiragana: おとうと
+          romaji: otouto
+          english: younger brother
+      - id: t2
+        line:
+          kanji: が
+          hiragana: が
+          romaji: ga
+          english: particle
+      - id: t3
+        line:
+          kanji: います
+          hiragana: います
+          romaji: imasu
+          english: exist/have
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Great job!
+  - id: n5-11-friend-builder
+    type: sentence_builder
+    prompt: Build the sentence "I have a friend."
+    target:
+      kanji: 友達がいます。
+      hiragana: ともだちがいます。
+      romaji: tomodachi ga imasu.
+      english: I have a friend.
+    tokens:
+      - id: t1
+        line:
+          kanji: 友達
+          hiragana: ともだち
+          romaji: tomodachi
+          english: friend
+      - id: t2
+        line:
+          kanji: が
+          hiragana: が
+          romaji: ga
+          english: particle
+      - id: t3
+        line:
+          kanji: います
+          hiragana: います
+          romaji: imasu
+          english: exist/have
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Correct!
+  - id: n5-11-particle-sniper-brother
+    type: particle_sniper
+    prompt: Select the correct particle.
+    target:
+      kanji: 弟がいます。
+      hiragana: おとうとがいます。
+      romaji: otouto ga imasu.
+      english: I have a younger brother.
+    beforeGap:
+      kanji: 弟
+      hiragana: おとうと
+      romaji: otouto
+      english: younger brother
+    afterGap:
+      kanji: います。
+      hiragana: います。
+      romaji: imasu.
+      english: exist/have
+    choices:
+      - id: ga-correct
+        particle: が
+        romaji: ga
+        isCorrect: true
+        explanation: が is the particle used with います to show existence.
+        feedback: Correct!
+      - id: wo-distractor
+        particle: を
+        romaji: wo
+        isCorrect: false
+        explanation: を is an object particle, but います uses が.
+        feedback: Try again.
+      - id: wa-distractor
+        particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は is a topic particle.
+        feedback: Try again.
+  - id: n5-11-grandmother-builder
+    type: sentence_builder
+    prompt: Build the sentence "I have a grandmother."
+    target:
+      kanji: 祖母がいます。
+      hiragana: そぼがいます。
+      romaji: sobo ga imasu.
+      english: I have a grandmother.
+    tokens:
+      - id: t1
+        line:
+          kanji: 祖母
+          hiragana: そぼ
+          romaji: sobo
+          english: grandmother
+      - id: t2
+        line:
+          kanji: が
+          hiragana: が
+          romaji: ga
+          english: particle
+      - id: t3
+        line:
+          kanji: います
+          hiragana: います
+          romaji: imasu
+          english: exist/have
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Correct!

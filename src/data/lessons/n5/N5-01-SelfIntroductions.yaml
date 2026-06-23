@@ -1,0 +1,627 @@
+id: N5-01
+level: N5
+title: Self-Introductions (自己紹介)
+scenario: A first classroom or workplace introduction where the learner gives a
+  simple identity statement.
+canDoStatements:
+  - Say your role using ～は～です.
+  - Recognize ～も when another person shares the same role.
+culturalNotes:
+  - Short self-introductions often close with よろしく.
+grammarDetails:
+  - pattern: ～は～です
+    meaning: Marks the topic and identifies it politely.
+    example:
+      kanji: 私は学生です。
+      hiragana: わたしはがくせいです。
+      romaji: watashi wa gakusei desu.
+      english: I am a student.
+  - pattern: ～も
+    meaning: Adds “also” to show shared information.
+    example:
+      kanji: 私も学生です。
+      hiragana: わたしもがくせいです。
+      romaji: watashi mo gakusei desu.
+      english: I am also a student.
+grammarPoints:
+  - ～は～です
+  - ～も
+vocabulary:
+  - kanji: 私
+    hiragana: わたし
+    romaji: watashi
+    english: I; me
+  - kanji: 名前
+    hiragana: なまえ
+    romaji: namae
+    english: name
+  - kanji: 出身
+    hiragana: しゅっしん
+    romaji: shusshin
+    english: hometown; origin
+  - kanji: 会社員
+    hiragana: かいしゃいん
+    romaji: kaishain
+    english: company employee
+  - kanji: 学生
+    hiragana: がくせい
+    romaji: gakusei
+    english: student
+  - kanji: よろしく
+    hiragana: よろしく
+    romaji: yoroshiku
+    english: nice to meet you
+  - kanji: 先生
+    hiragana: せんせい
+    romaji: sensei
+    english: teacher
+  - kanji: 彼
+    hiragana: かれ
+    romaji: kare
+    english: he
+  - kanji: 彼女
+    hiragana: かのじょ
+    romaji: kanojo
+    english: she
+  - kanji: 田中
+    hiragana: たなか
+    romaji: Tanaka
+    english: Tanaka (name)
+  - kanji: ケン
+    hiragana: けん
+    romaji: Ken
+    english: Ken (name)
+  - kanji: はじめまして
+    hiragana: はじめまして
+    romaji: hajimemashite
+    english: nice to meet you (first time)
+practiceLines:
+  - kanji: 私の名前はアナです。
+    hiragana: わたしのなまえはあなです。
+    romaji: watashi no namae wa Ana desu.
+    english: My name is Ana.
+  - kanji: 出身はメキシコです。
+    hiragana: しゅっしんはめきしこです。
+    romaji: shusshin wa Mekishiko desu.
+    english: My hometown is Mexico.
+  - kanji: 私は先生です。
+    hiragana: わたしはせんせいです。
+    romaji: watashi wa sensei desu.
+    english: I am a teacher.
+  - kanji: 田中さんも学生です。
+    hiragana: たなかさんもがくせいです。
+    romaji: Tanaka-san mo gakusei desu.
+    english: Tanaka-san is also a student.
+  - kanji: 出身はアメリカです。
+    hiragana: しゅっしんはあめりかです。
+    romaji: shusshin wa Amerika desu.
+    english: My hometown is America.
+  - kanji: 私も会社員です。
+    hiragana: わたしもかいしゃいんです。
+    romaji: watashi mo kaishain desu.
+    english: I am also a company employee.
+  - kanji: 名前はケンです。
+    hiragana: なまえはけんですです。
+    romaji: namae wa Ken desu.
+    english: My name is Ken.
+  - kanji: 彼は学生です。
+    hiragana: かれはがくせいです。
+    romaji: kare wa gakusei desu.
+    english: He is a student.
+  - kanji: 彼女は会社員です。
+    hiragana: かのじょはかいしゃいんです。
+    romaji: kanojo wa kaishain desu.
+    english: She is a company employee.
+  - kanji: 私の出身は日本です。
+    hiragana: わたしのしゅっしんはにほんです。
+    romaji: watashi no shusshin wa Nihon desu.
+    english: My hometown is Japan.
+  - kanji: アナさんも学生です。
+    hiragana: あなさんもがくせいです。
+    romaji: Ana-san mo gakusei desu.
+    english: Ana-san is also a student.
+  - kanji: よろしくお願いします。
+    hiragana: よろしくおねがいします。
+    romaji: yoroshiku onegaishimasu.
+    english: Nice to meet you (polite).
+activities:
+  - id: n5-01-international-student-builder
+    type: sentence_builder
+    prompt: I am an international student.
+    target:
+      kanji: 私は留学生です。
+      hiragana: わたしはりゅうがくせいです。
+      romaji: watashi wa ryugakusei desu.
+      english: I am an international student.
+    tokens:
+      - id: topic-watashi-wa
+        line:
+          kanji: 私は
+          hiragana: わたしは
+          romaji: watashi wa
+          english: I am
+      - id: international-student
+        line:
+          kanji: 留学生
+          hiragana: りゅうがくせい
+          romaji: ryugakusei
+          english: international student
+      - id: polite-copula
+        line:
+          kanji: です。
+          hiragana: です。
+          romaji: desu.
+          english: am
+      - id: also-student
+        line:
+          kanji: 学生も
+          hiragana: がくせいも
+          romaji: gakusei mo
+          english: student also
+    solutionTokenIds:
+      - topic-watashi-wa
+      - international-student
+      - polite-copula
+    feedback: Great job!
+  - id: n5-01-role-student-choice
+    type: multiple_choice
+    prompt: Choose the sentence that says “I am a student.”
+    listeningCue:
+      kanji: 私は学生です。
+      hiragana: わたしはがくせいです。
+      romaji: watashi wa gakusei desu.
+      english: I am a student.
+    options:
+      - id: n5-01-role-student-choice-correct
+        choice:
+          kanji: 私は学生です。
+          hiragana: わたしはがくせいです。
+          romaji: watashi wa gakusei desu.
+          english: I am a student.
+        isCorrect: true
+        feedback: Correct. は marks 私 as the topic, and 学生です identifies the role politely.
+      - id: n5-01-role-student-choice-distractor-1
+        choice:
+          kanji: 私も会社員です。
+          hiragana: わたしもかいしゃいんです。
+          romaji: watashi mo kaishain desu.
+          english: I am also a company employee.
+        isCorrect: false
+        feedback: も means also, and 会社員 changes the role.
+      - id: n5-01-role-student-choice-distractor-2
+        choice:
+          kanji: 名前は学生です。
+          hiragana: なまえはがくせいです。
+          romaji: namae wa gakusei desu.
+          english: The name is student.
+        isCorrect: false
+        feedback: 名前 is name, so this mixes the topic with the role.
+  - id: n5-01-also-role-choice
+    type: multiple_choice
+    prompt: Choose the sentence that naturally says “I am also from Mexico.”
+    listeningCue:
+      kanji: 私もメキシコ出身です。
+      hiragana: わたしもめきしこしゅっしんです。
+      romaji: watashi mo Mekishiko shusshin desu.
+      english: I am also from Mexico.
+    options:
+      - id: n5-01-also-role-choice-correct
+        choice:
+          kanji: 私もメキシコ出身です。
+          hiragana: わたしもめきしこしゅっしんです。
+          romaji: watashi mo Mekishiko shusshin desu.
+          english: I am also from Mexico.
+        isCorrect: true
+        feedback: Correct. も replaces は when adding “also” to the topic.
+      - id: n5-01-also-role-choice-distractor-1
+        choice:
+          kanji: 私はメキシコも出身です。
+          hiragana: わたしはめきしこもしゅっしんです。
+          romaji: watashi wa Mekishiko mo shusshin desu.
+          english: I am Mexico also from.
+        isCorrect: false
+        feedback: Putting も after メキシコ sounds like Mexico is the added item, not the
+          speaker.
+      - id: n5-01-also-role-choice-distractor-2
+        choice:
+          kanji: 私の名前もメキシコです。
+          hiragana: わたしのなまえもめきしこです。
+          romaji: watashi no namae mo Mekishiko desu.
+          english: My name is also Mexico.
+        isCorrect: false
+        feedback: This uses 名前, so it talks about a name rather than origin.
+  - id: n5-01-name-ana-builder
+    type: sentence_builder
+    prompt: Build_ “My name is Ana.”
+    target:
+      kanji: 私の名前はアナです。
+      hiragana: わたしのなまえはあなです。
+      romaji: watashi no namae wa Ana desu.
+      english: My name is Ana.
+    tokens:
+      - id: n5-01-name-watashi-no
+        line:
+          kanji: 私の
+          hiragana: わたしの
+          romaji: watashi no
+          english: my
+      - id: n5-01-name-namae-wa
+        line:
+          kanji: 名前は
+          hiragana: なまえは
+          romaji: namae wa
+          english: name is
+      - id: n5-01-name-ana-desu
+        line:
+          kanji: アナです。
+          hiragana: あなです。
+          romaji: Ana desu.
+          english: Ana.
+      - id: n5-01-name-mo-distractor
+        line:
+          kanji: 名前も
+          hiragana: なまえも
+          romaji: namae mo
+          english: name also
+    solutionTokenIds:
+      - n5-01-name-watashi-no
+      - n5-01-name-namae-wa
+      - n5-01-name-ana-desu
+    feedback: Great job!
+  - id: n5-01-teacher-choice
+    type: multiple_choice
+    prompt: Choose the sentence that says “I am a teacher.”
+    options:
+      - id: n5-01-teacher-correct
+        choice:
+          kanji: 私は先生です。
+          hiragana: わたしはせんせいです。
+          romaji: watashi wa sensei desu.
+          english: I am a teacher.
+        isCorrect: true
+        feedback: Correct! 先生 means teacher.
+      - id: n5-01-teacher-distractor-1
+        choice:
+          kanji: 私は学生です。
+          hiragana: わたしはがくせいです。
+          romaji: watashi wa gakusei desu.
+          english: I am a student.
+        isCorrect: false
+        feedback: This says student, not teacher.
+      - id: n5-01-teacher-distractor-2
+        choice:
+          kanji: 先生は私です。
+          hiragana: せんせいはわたしです。
+          romaji: sensei wa watashi desu.
+          english: The teacher is me.
+        isCorrect: false
+        feedback: This reverses the subject and the person.
+  - id: n5-01-mexico-origin-builder
+    type: sentence_builder
+    prompt: "Build_ My origin is Mexico."
+    target:
+      kanji: 出身はメキシコです。
+      hiragana: しゅっしんはめきしこです。
+      romaji: shusshin wa Mekishiko desu.
+      english: My origin is Mexico.
+    tokens:
+      - id: origin-shusshin-wa
+        line:
+          kanji: 出身は
+          hiragana: しゅっしんは
+          romaji: shusshin wa
+          english: origin is
+      - id: mexico
+        line:
+          kanji: メキシコ
+          hiragana: めきしこ
+          romaji: Mekishiko
+          english: Mexico
+      - id: copula
+        line:
+          kanji: です。
+          hiragana: です。
+          romaji: desu.
+          english: is
+    solutionTokenIds:
+      - origin-shusshin-wa
+      - mexico
+      - copula
+    feedback: Excellent!
+  - id: n5-01-topic-sniper
+    type: particle_sniper
+    prompt: Select the correct particle.
+    target:
+      kanji: 私は学生です。
+      hiragana: わたしはがくせいです。
+      romaji: watashi wa gakusei desu.
+      english: I am a student.
+    beforeGap:
+      kanji: 私
+      hiragana: わたし
+      romaji: watashi
+      english: I
+    afterGap:
+      kanji: 学生です。
+      hiragana: がくせいです。
+      romaji: gakusei desu.
+      english: am a student
+    choices:
+      - id: sniper-wa
+        particle: は
+        romaji: wa
+        isCorrect: true
+        explanation: Correct! は marks the topic.
+        feedback: Correct!
+      - id: sniper-ga
+        particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject, but は is more natural for a simple introduction.
+        feedback: Not quite.
+      - id: sniper-o
+        particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を is used for direct objects.
+        feedback: Try again.
+  - id: n5-01-also-employee-choice
+    type: multiple_choice
+    prompt: Choose the sentence that says “He is also a company employee.”
+    options:
+      - id: n5-01-also-emp-correct
+        choice:
+          kanji: 彼も会社員です。
+          hiragana: かれもかいしゃいんです。
+          romaji: kare mo kaishain desu.
+          english: He is also a company employee.
+        isCorrect: true
+        feedback: Correct! も replaces は to mean "also".
+      - id: n5-01-also-emp-distractor-1
+        choice:
+          kanji: 彼は会社員です。
+          hiragana: かれはかいしゃいんです。
+          romaji: kare wa kaishain desu.
+          english: He is a company employee.
+        isCorrect: false
+        feedback: This is missing the "also" part.
+      - id: n5-01-also-emp-distractor-2
+        choice:
+          kanji: 彼も学生です。
+          hiragana: かれもがくせいです。
+          romaji: kare mo gakusei desu.
+          english: He is also a student.
+        isCorrect: false
+        feedback: This uses the wrong role (student instead of company employee).
+  - id: n5-01-name-builder
+    type: sentence_builder
+    prompt: Build_  My name is Ken.
+    target:
+      kanji: 私の名前はケンです。
+      hiragana: わたしのなまえはけんですです。
+      romaji: watashi no namae wa Ken desu.
+      english: My name is Ken.
+    tokens:
+      - id: watashi-no
+        line:
+          kanji: 私の
+          hiragana: わたしの
+          romaji: watashi no
+          english: my
+      - id: namae-wa
+        line:
+          kanji: 名前は
+          hiragana: なまえは
+          romaji: namae wa
+          english: name is
+      - id: ken
+        line:
+          kanji: ケン
+          hiragana: けん
+          romaji: Ken
+          english: Ken
+      - id: desu
+        line:
+          kanji: です。
+          hiragana: です。
+          romaji: desu.
+          english: is
+    solutionTokenIds:
+      - watashi-no
+      - namae-wa
+      - ken
+      - desu
+    feedback: Well done!
+  - id: n5-01-origin-sniper
+    type: particle_sniper
+    prompt: Select the correct particle.
+    target:
+      kanji: 出身は日本です。
+      hiragana: しゅっしんはにほんです。
+      romaji: shusshin wa Nihon desu.
+      english: My origin is Japan.
+    beforeGap:
+      kanji: 出身
+      hiragana: しゅっしん
+      romaji: shusshin
+      english: origin
+    afterGap:
+      kanji: 日本です。
+      hiragana: にほんです。
+      romaji: Nihon desu.
+      english: is Japan
+    choices:
+      - id: sniper-origin-wa
+        particle: は
+        romaji: wa
+        isCorrect: true
+        explanation: Correct! は marks the topic.
+        feedback: Correct!
+      - id: sniper-origin-mo
+        particle: も
+        romaji: mo
+        isCorrect: false
+        explanation: も would mean "Origin is ALSO Japan", which is grammatically okay but less standard for a basic statement.
+        feedback: Not quite.
+      - id: sniper-origin-o
+        particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を is for direct objects.
+        feedback: Try again.
+  - id: n5-01-also-student-builder
+    type: sentence_builder
+    prompt: Build_  I am also a student.
+    target:
+      kanji: 私も学生です。
+      hiragana: わたしもがくせいです。
+      romaji: watashi mo gakusei desu.
+      english: I am also a student.
+    tokens:
+      - id: watashi-mo
+        line:
+          kanji: 私も
+          hiragana: わたしも
+          romaji: watashi mo
+          english: I also
+      - id: gakusei
+        line:
+          kanji: 学生
+          hiragana: がくせい
+          romaji: gakusei
+          english: student
+      - id: desu
+        line:
+          kanji: です。
+          hiragana: です。
+          romaji: desu.
+          english: am
+    solutionTokenIds:
+      - watashi-mo
+      - gakusei
+      - desu
+    feedback: Great!
+  - id: n5-01-intro-dialogue
+    type: dialogue_branch
+    prompt: Introduce yourself to a new classmate.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: "Classmate"
+        line:
+          kanji: こんにちは！
+          hiragana: こんにちは！
+          romaji: Konnichiwa!
+          english: Hello!
+        choices:
+          - id: choice-polite
+            response:
+              kanji: はじめまして。私はアナです。
+              hiragana: はじめまして。わたしはあなです。
+              romaji: Hajimemashite. Watashi wa Ana desu.
+              english: Nice to meet you. I am Ana.
+            feedback: Polite and natural.
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 0
+              xp: 10
+          - id: choice-casual
+            response:
+              kanji: やあ！アナだよ。
+              hiragana: やあ！あなだよ。
+              romaji: Ya! Ana da yo.
+              english: Hi! I'm Ana.
+            feedback: Too casual for a first meeting.
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: -1
+              xp: 5
+      - id: node-end
+        speaker: "Classmate"
+        line:
+          kanji: よろしくお願いします。
+          hiragana: よろしくおねがいします。
+          romaji: Yoroshiku onegaishimasu.
+          english: Nice to meet you.
+        choices: []
+  - id: n5-01-reading-intro
+    type: reading_matrix
+    prompt: Read the passage and answer the question.
+    passage:
+      - kanji: 私はアナです。
+        hiragana: わたしはあなです。
+        romaji: Watashi wa Ana desu.
+        english: I am Ana.
+      - kanji: メキシコ出身です。
+        hiragana: めきしこしゅっしんです。
+        romaji: Mekishiko shusshin desu.
+        english: I am from Mexico.
+      - kanji: 学生です。
+        hiragana: がくせいです。
+        romaji: gakusei desu.
+        english: I am a student.
+      - kanji: よろしく。
+        hiragana: よろしく。
+        romaji: Yoroshiku.
+        english: Nice to meet you.
+    questions:
+      - id: read-q1
+        prompt: Where is Ana from?
+        line:
+          kanji: アナの出身はどこですか。
+          hiragana: あなのしゅっしんはどこですか。
+          romaji: Ana no shusshin wa doko desu ka.
+          english: Where is Ana's origin?
+        options:
+          - id: opt-mexico
+            choice:
+              kanji: メキシコ
+              hiragana: めきしこ
+              romaji: Mekishiko
+              english: Mexico
+            isCorrect: true
+            feedback: Correct!
+          - id: opt-japan
+            choice:
+              kanji: 日本
+              hiragana: にほん
+              romaji: Nihon
+              english: Japan
+            isCorrect: false
+            feedback: Incorrect.
+          - id: opt-usa
+            choice:
+              kanji: アメリカ
+              hiragana: あめりか
+              romaji: Amerika
+              english: USA
+            isCorrect: false
+            feedback: Incorrect.
+  - id: n5-01-role-choice
+    type: multiple_choice
+    prompt: Choose the sentence that says “Tanaka-san is a company employee.”
+    options:
+      - id: n5-01-role-choice-correct
+        choice:
+          kanji: 田中さんは会社員です。
+          hiragana: たなかさんはかいしゃいんです。
+          romaji: Tanaka-san wa kaishain desu.
+          english: Tanaka-san is a company employee.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-01-role-choice-distractor-1
+        choice:
+          kanji: 田中さんも会社員です。
+          hiragana: たなかさんもかいしゃいんです。
+          romaji: Tanaka-san mo kaishain desu.
+          english: Tanaka-san is also a company employee.
+        isCorrect: false
+        feedback: This says "also".
+      - id: n5-01-role-choice-distractor-2
+        choice:
+          kanji: 田中さんは学生です。
+          hiragana: たなかさんはがくせいです。
+          romaji: Tanaka-san wa gakusei desu.
+          english: Tanaka-san is a student.
+        isCorrect: false
+        feedback: This uses the wrong role.

@@ -1,0 +1,416 @@
+id: N5-15
+level: N5
+title: Possession & Belongings (持ち物)
+scenario: Talking about the items you carry with you.
+canDoStatements:
+  - Use the particle "の" to indicate possession.
+  - Identify common everyday objects.
+culturalNotes:
+  - The particle "の" is used to link nouns, showing possession, location, or
+    relationship.
+grammarDetails:
+  - pattern: ～の～
+    meaning: Possessive particle (A's B).
+    example:
+      kanji: 私の本です。
+      hiragana: わたしのほんです。
+      romaji: watashi no hon desu.
+      english: It is my book.
+grammarPoints:
+  - ～の
+vocabulary:
+  - kanji: かばん
+    hiragana: かばん
+    romaji: kaban
+    english: bag
+  - kanji: 財布
+    hiragana: さいふ
+    romaji: saifu
+    english: wallet
+  - kanji: 鍵
+    hiragana: かぎ
+    romaji: kagi
+    english: key
+  - kanji: 携帯
+    hiragana: けいたい
+    romaji: keitai
+    english: mobile phone
+  - kanji: 本
+    hiragana: ほん
+    romaji: hon
+    english: book
+  - kanji: 傘
+    hiragana: かさ
+    romaji: kasa
+    english: umbrella
+  - kanji: 時計
+    hiragana: とけい
+    romaji: tokei
+    english: watch/clock
+  - kanji: 筆箱
+    hiragana: ふでばこ
+    romaji: fudebako
+    english: pencil case
+  - kanji: ノート
+    hiragana: のーと
+    romaji: nōto
+    english: notebook
+  - kanji: ペン
+    hiragana: ぺん
+    romaji: pen
+    english: pen
+practiceLines:
+  - kanji: 私の傘です。
+    hiragana: わたしのかさです。
+    romaji: watashi no kasa desu.
+    english: It is my umbrella.
+  - kanji: これは鍵です。
+    hiragana: これはかぎです。
+    romaji: kore wa kagi desu.
+    english: This is a key.
+  - kanji: それは私の本です。
+    hiragana: それはわたしのほんです。
+    romaji: sore wa watashi no hon desu.
+    english: That is my book.
+  - kanji: これは私の財布です。
+    hiragana: これはわたしのさいふです。
+    romaji: kore wa watashi no saifu desu.
+    english: This is my wallet.
+  - kanji: 彼の携帯です。
+    hiragana: かれのけいたいです。
+    romaji: kare no keitai desu.
+    english: It is his mobile phone.
+  - kanji: 私の時計です。
+    hiragana: わたしのとけいです。
+    romaji: watashi no tokei desu.
+    english: It is my watch.
+  - kanji: これはペンです。
+    hiragana: これはぺんです。
+    romaji: kore wa pen desu.
+    english: This is a pen.
+  - kanji: それはノートです。
+    hiragana: それはのーとです。
+    romaji: sore wa nōto desu.
+    english: That is a notebook.
+  - kanji: 私のかばんです。
+    hiragana: わたしのかばんです。
+    romaji: watashi no kaban desu.
+    english: It is my bag.
+  - kanji: 誰の鍵ですか。
+    hiragana: だれのきですか。
+    romaji: dare no kagi desu ka.
+    english: Whose key is it?
+activities:
+  - id: n5-15-possession-sniper
+    type: particle_sniper
+    prompt: Complete the sentence "This is my bag."
+    target:
+      kanji: これは私のかばんです。
+      hiragana: これはわたしのかばんです。
+      romaji: kore wa watashi no kaban desu.
+      english: This is my bag.
+    beforeGap:
+      kanji: これは私
+      hiragana: これはわたし
+      romaji: kore wa watashi
+      english: this is me
+    afterGap:
+      kanji: かばんです。
+      hiragana: かばんです。
+      romaji: kaban desu.
+      english: is a bag.
+    choices:
+      - id: no-correct
+        particle: の
+        romaji: no
+        isCorrect: true
+        explanation: The particle no connects watashi and kaban.
+        feedback: Correct!
+      - id: wa-distractor
+        particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: wa marks the topic but no is needed for possession.
+        feedback: Incorrect.
+  - id: n5-15-item-mc
+    type: multiple_choice
+    prompt: Which word means "wallet"?
+    options:
+      - id: saifu-correct
+        choice:
+          kanji: 財布
+          hiragana: さいふ
+          romaji: saifu
+          english: wallet
+        isCorrect: true
+        feedback: Correct!
+      - id: kaban-distractor
+        choice:
+          kanji: かばん
+          hiragana: かばん
+          romaji: kaban
+          english: bag
+        isCorrect: false
+        feedback: Incorrect. That is a bag.
+      - id: kagi-distractor
+        choice:
+          kanji: 鍵
+          hiragana: かぎ
+          romaji: kagi
+          english: key
+        isCorrect: false
+        feedback: Incorrect. That is a key.
+  - id: n5-15-possession-builder
+    type: sentence_builder
+    prompt: Build the sentence "That is my book."
+    target:
+      kanji: それは私の本です。
+      hiragana: それはわたしのほんです。
+      romaji: sore wa watashi no hon desu.
+      english: That is my book.
+    tokens:
+      - id: t1
+        line:
+          kanji: それは
+          hiragana: それは
+          romaji: sore wa
+          english: That is
+      - id: t2
+        line:
+          kanji: 私の
+          hiragana: わたしの
+          romaji: watashi no
+          english: my
+      - id: t3
+        line:
+          kanji: 本
+          hiragana: ほん
+          romaji: hon
+          english: book
+      - id: t4
+        line:
+          kanji: です。
+          hiragana: です。
+          romaji: desu.
+          english: is.
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+      - t4
+    feedback: Good!
+  - id: n5-15-whose-mc
+    type: multiple_choice
+    prompt: Choose "Whose".
+    options:
+      - id: dare-correct
+        choice:
+          kanji: 誰の
+          hiragana: だれの
+          romaji: dare no
+          english: whose
+        isCorrect: true
+        feedback: Correct!
+      - id: dare-distractor
+        choice:
+          kanji: 誰
+          hiragana: だれ
+          romaji: dare
+          english: who
+        isCorrect: false
+        feedback: Incorrect. That is "who".
+      - id: kono-distractor
+        choice:
+          kanji: この
+          hiragana: この
+          romaji: kono
+          english: this
+        isCorrect: false
+        feedback: Incorrect. That is "this".
+  - id: n5-15-item-choice
+    type: multiple_choice
+    prompt: Which word means "umbrella"?
+    options:
+      - id: kasa-correct
+        choice:
+          kanji: 傘
+          hiragana: かさ
+          romaji: kasa
+          english: umbrella
+        isCorrect: true
+        feedback: Correct!
+      - id: hon-distractor
+        choice:
+          kanji: 本
+          hiragana: ほん
+          romaji: hon
+          english: book
+        isCorrect: false
+        feedback: Incorrect.
+      - id: kagi-distractor
+        choice:
+          kanji: 鍵
+          hiragana: かぎ
+          romaji: kagi
+          english: key
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-15-watch-builder
+    type: sentence_builder
+    prompt: Build the sentence "It is my watch."
+    target:
+      kanji: 私の時計です。
+      hiragana: わたしのとけいです。
+      romaji: watashi no tokei desu.
+      english: It is my watch.
+    tokens:
+      - id: t1
+        line:
+          kanji: 私の
+          hiragana: わたしの
+          romaji: watashi no
+          english: my
+      - id: t2
+        line:
+          kanji: 時計
+          hiragana: とけい
+          romaji: tokei
+          english: watch
+      - id: t3
+        line:
+          kanji: です。
+          hiragana: です。
+          romaji: desu.
+          english: is.
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Correct!
+  - id: n5-15-pen-choice
+    type: multiple_choice
+    prompt: Choose "pen".
+    options:
+      - id: pen-correct
+        choice:
+          kanji: ペン
+          hiragana: ぺん
+          romaji: pen
+          english: pen
+        isCorrect: true
+        feedback: Correct!
+      - id: noto-distractor
+        choice:
+          kanji: ノート
+          hiragana: のーと
+          romaji: nōto
+          english: notebook
+        isCorrect: false
+        feedback: Incorrect.
+      - id: fudebako-distractor
+        choice:
+          kanji: 筆箱
+          hiragana: ふでばこ
+          romaji: fudebako
+          english: pencil case
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-15-notebook-builder
+    type: sentence_builder
+    prompt: Build the sentence "That is a notebook."
+    target:
+      kanji: それはノートです。
+      hiragana: それはのーとです。
+      romaji: sore wa nōto desu.
+      english: That is a notebook.
+    tokens:
+      - id: t1
+        line:
+          kanji: それは
+          hiragana: それは
+          romaji: sore wa
+          english: That is
+      - id: t2
+        line:
+          kanji: ノート
+          hiragana: のーと
+          romaji: nōto
+          english: notebook
+      - id: t3
+        line:
+          kanji: です。
+          hiragana: です。
+          romaji: desu.
+          english: is.
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Good!
+  - id: n5-15-wallet-mc
+    type: multiple_choice
+    prompt: Choose "wallet".
+    options:
+      - id: saifu-correct
+        choice:
+          kanji: 財布
+          hiragana: さいふ
+          romaji: saifu
+          english: wallet
+        isCorrect: true
+        feedback: Correct!
+      - id: kaban-distractor
+        choice:
+          kanji: かばん
+          hiragana: かばん
+          romaji: kaban
+          english: bag
+        isCorrect: false
+        feedback: Incorrect.
+      - id: keitai-distractor
+        choice:
+          kanji: 携帯
+          hiragana: けいたい
+          romaji: keitai
+          english: mobile phone
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-15-key-builder
+    type: sentence_builder
+    prompt: Build the sentence "This is a key."
+    target:
+      kanji: これは鍵です。
+      hiragana: これはかぎです。
+      romaji: kore wa kagi desu.
+      english: This is a key.
+    tokens:
+      - id: t1
+        line:
+          kanji: これ
+          hiragana: これ
+          romaji: kore
+          english: this
+      - id: t2
+        line:
+          kanji: は
+          hiragana: は
+          romaji: wa
+          english: is
+      - id: t3
+        line:
+          kanji: 鍵
+          hiragana: かぎ
+          romaji: kagi
+          english: key
+      - id: t4
+        line:
+          kanji: です。
+          hiragana: です。
+          romaji: desu.
+          english: is.
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+      - t4
+    feedback: Correct!

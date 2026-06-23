@@ -1,0 +1,379 @@
+id: N5-41
+level: N5
+title: Bus Basics (バスの基本)
+scenario: You are using the bus to get around town.
+canDoStatements:
+  - Understand terms related to bus travel.
+  - Use correct particles for boarding and exiting a bus.
+culturalNotes:
+  - In many Japanese cities, you enter through the rear door and exit through the
+    front door after paying the fare.
+grammarDetails:
+  - pattern: ～に乗ります
+    meaning: Indicates boarding or getting on a vehicle using the particle "ni".
+    example:
+      kanji: バスに乗ります。
+      hiragana: ばすにのります。
+      romaji: basu ni norimasu.
+      english: I will get on the bus.
+  - pattern: ～で降ります
+    meaning: Indicates exiting a vehicle at a certain place using "de" (or "ni
+      depending on context, but "de" is common for "at the stop"). Actually, "ni
+      oriru" is more common for the destination/stop.
+    example:
+      kanji: 次の停留所で降ります。
+      hiragana: つぎのていりゅうじょでおります。
+      romaji: tsugi no teiryuujo de orimasu.
+      english: I will get off at the next stop.
+grammarPoints:
+  - ～に乗ります
+  - ～で降ります
+vocabulary:
+  - kanji: バス
+    hiragana: ばす
+    romaji: basu
+    english: bus
+  - kanji: 停留所
+    hiragana: ていりゅうじょ
+    romaji: teiryuujo
+    english: bus stop
+  - kanji: 乗る
+    hiragana: のる
+    romaji: noru
+    english: to ride / to board
+  - kanji: 降りる
+    hiragana: おりる
+    romaji: oriru
+    english: to get off
+  - kanji: 次
+    hiragana: つぎ
+    romaji: tsugi
+    english: next
+  - kanji: 番号
+    hiragana: ばんごう
+    romaji: bangou
+    english: number
+practiceLines:
+  - kanji: バスに乗ります。
+    hiragana: ばすにのります。
+    romaji: basu ni norimasu.
+    english: I will get on the bus.
+  - kanji: 次の停留所で降ります。
+    hiragana: つぎのていりゅうじょでおります。
+    romaji: tsugi no teiryuujo de orimasu.
+    english: I will get off at the next stop.
+  - kanji: バスに乗ってください。
+    hiragana: ばすにのってください。
+    romaji: basu ni notte kudasai.
+    english: Please get on the bus.
+  - kanji: 停留所で降ります。
+    hiragana: ていりゅうじょでおります。
+    romaji: teiryuujo de orimasu.
+    english: I will get off at the bus stop.
+  - kanji: 次のバスに乗ります。
+    hiragana: つぎのばすにのります。
+    romaji: tsugi no basu ni norimasu.
+    english: I will get on the next bus.
+  - kanji: 停留所にバスが来ます。
+    hiragana: ていりゅうじょにばすがきます。
+    romaji: teiryuujo ni basu ga kimasu.
+    english: A bus comes to the stop.
+  - kanji: バスから降ります。
+    hiragana: ばすからおります。
+    romaji: basu kara orimasu.
+    english: I get off the bus.
+  - kanji: 次の停留所はどこですか。
+    hiragana: つぎのていりゅうじょはどこですか。
+    romaji: tsugi no teiryuujo wa doko desu ka.
+    english: Where is the next stop?
+  - kanji: バスに乗ります。
+    hiragana: ばすにのります。
+    romaji: basu ni norimasu.
+    english: I will get on the bus.
+  - kanji: 降ります。
+    hiragana: おります。
+    romaji: orimasu.
+    english: I get off.
+activities:
+  - id: n5-41-bus-boarding-sniper
+    type: particle_sniper
+    prompt: Choose the correct particle for getting on a vehicle.
+    target:
+      kanji: バスに乗ります。
+      hiragana: ばすにのります。
+      romaji: basu ni norimasu.
+      english: I will get on the bus.
+    beforeGap:
+      kanji: バス
+      hiragana: ばす
+      romaji: basu
+      english: bus
+    afterGap:
+      kanji: 乗ります。
+      hiragana: のります。
+      romaji: norimasu.
+      english: I will get on.
+    choices:
+      - particle: に
+        romaji: ni
+        isCorrect: true
+        explanation: Correct! に is used to indicate the object/vehicle you are boarding.
+        id: n5-41-bus-boarding-sniper-choice-0
+        feedback: N/A
+      - particle: を
+        romaji: wo
+        isCorrect: false
+        explanation: Incorrect. While を is sometimes used colloquially or when
+          exiting/moving through, に is the standard particle for boarding a
+          vehicle.
+        id: n5-41-bus-boarding-sniper-choice-1
+        feedback: N/A
+  - id: n5-41-bus-boarding-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "I will get on the bus."'
+    target:
+      kanji: バスに乗ります。
+      hiragana: ばすにのります。
+      romaji: basu ni norimasu.
+      english: I will get on the bus.
+    tokens:
+      - id: t1
+        line:
+          kanji: バスに
+          hiragana: ばすに
+          romaji: basu ni
+          english: on the bus
+      - id: t2
+        line:
+          kanji: 乗ります
+          hiragana: のります
+          romaji: norimasu.
+          english: will get on
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-41-bus-off-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "I will get off at the stop."'
+    target:
+      kanji: 停留所で降ります。
+      hiragana: ていりゅうじょでおります。
+      romaji: teiryuujo de orimasu.
+      english: I will get off at the stop.
+    tokens:
+      - id: t1
+        line:
+          kanji: 停留所で
+          hiragana: ていりゅうじょで
+          romaji: teiryuujo de
+          english: at the stop
+      - id: t2
+        line:
+          kanji: 降ります
+          hiragana: おります
+          romaji: orimasu.
+          english: will get off
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-41-next-stop-choice
+    type: multiple_choice
+    prompt: Choose the sentence that means "Where is the next stop?"
+    options:
+      - id: correct
+        choice:
+          kanji: 次の停留所はどこですか。
+          hiragana: つぎのていりゅうじょはどこですか。
+          romaji: tsugi no teiryuujo wa doko desu ka.
+          english: Where is the next stop?
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 次のバスはどこですか。
+          hiragana: つぎのばすはどこですか。
+          romaji: tsugi no basu wa doko desu ka.
+          english: Where is the next bus?
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor2
+        choice:
+          kanji: 停留所はどこですか。
+          hiragana: ていりゅうじょはどこですか。
+          romaji: teiryuujo wa doko desu ka.
+          english: Where is the stop?
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-41-bus-stop-choice
+    type: multiple_choice
+    prompt: Choose the sentence that means "The bus stop."
+    options:
+      - id: correct
+        choice:
+          kanji: 停留所
+          hiragana: ていりゅうじょ
+          romaji: teiryuujo
+          english: bus stop
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: バス
+          hiragana: ばす
+          romaji: basu
+          english: bus
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor2
+        choice:
+          kanji: 次
+          hiragana: つぎ
+          romaji: tsugi
+          english: next
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-41-boarding-choice
+    type: multiple_choice
+    prompt: Choose the sentence that means "Please get on the bus."
+    options:
+      - id: correct
+        choice:
+          kanji: バスに乗ってください。
+          hiragana: ばすにのってください。
+          romaji: basu ni notte kudasai.
+          english: Please get on the bus.
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: バスを降ってください。
+          hiragana: ばすをおりてください。
+          romaji: basu o orite kudasai.
+          english: Please get off the bus.
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor2
+        choice:
+          kanji: バスをください。
+          hiragana: ばすをください。
+          romaji: basu o kudasai.
+          english: Please give me a bus.
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-41-getting-off-choice
+    type: multiple_choice
+    prompt: Choose the sentence that means "I will get off."
+    options:
+      - id: correct
+        choice:
+          kanji: 降ります。
+          hiragana: おります。
+          romaji: orimasu.
+          english: I will get off.
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 乗ります。
+          hiragana: のります。
+          romaji: norimasu.
+          english: I will get on.
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor2
+        choice:
+          kanji: 行きます。
+          hiragana: いきます。
+          romaji: ikimasu.
+          english: I will go.
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-41-next-bus-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "I will get on the next bus."'
+    target:
+      kanji: 次のバスに乗ります。
+      hiragana: つぎのばすにのります。
+      romaji: tsugi no basu ni norimasu.
+      english: I will get on the next bus.
+    tokens:
+      - id: t1
+        line:
+          kanji: 次の
+          hiragana: つぎの
+          romaji: tsugi no
+          english: the next
+      - id: t2
+        line:
+          kanji: バスに
+          hiragana: ばすに
+          romaji: basu ni
+          english: on the bus
+      - id: t3
+        line:
+          kanji: 乗ります
+          hiragana: のります
+          romaji: norimasu.
+          english: will get on
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Correct!
+  - id: n5-41-bus-stop-sniper
+    type: particle_sniper
+    prompt: Choose the correct particle for the location of getting off.
+    target:
+      kanji: 停留所で降ります。
+      hiragana: ていりゅうじょでおります。
+      romaji: teiryuujo de orimasu.
+      english: I will get off at the stop.
+    beforeGap:
+      kanji: 停留所
+      hiragana: ていりゅうじょ
+      romaji: teiryuujo
+      english: bus stop
+    afterGap:
+      kanji: 降ります。
+      hiragana: おります。
+      romaji: orimasu.
+      english: will get off.
+    choices:
+      - particle: で
+        romaji: de
+        isCorrect: true
+        explanation: で is used to indicate the location where an action (getting off) takes place.
+        id: n5-41-bus-stop-sniper-choice-0
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に is for destination or existence.
+        id: n5-41-bus-stop-sniper-choice-1
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を is the object marker.
+        id: n5-41-bus-stop-sniper-choice-2
+        feedback: N/A
+  - id: n5-41-getting-off-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "I will get off."'
+    target:
+      kanji: 降ります。
+      hiragana: おります。
+      romaji: orimasu.
+      english: I will get off.
+    tokens:
+      - id: t1
+        line:
+          kanji: 降ります
+          hiragana: おります
+          romaji: orimasu.
+          english: will get off
+    solutionTokenIds:
+      - t1
+    feedback: Correct!

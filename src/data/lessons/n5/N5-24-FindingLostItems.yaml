@@ -1,0 +1,444 @@
+id: N5-24
+level: N5
+title: Finding Lost Items (なくした物)
+scenario: Looking for something you lost.
+canDoStatements:
+  - Ask where something is using "～はどこですか".
+  - Describe the location of an object using "～の下" (under/below).
+culturalNotes:
+  - Losing things like wallets or keys can be very stressful; people often ask "すみません" before asking for help.
+grammarDetails:
+  - pattern: ～はどこですか
+    meaning: Where is [something]?
+    example:
+      kanji: 鍵はどこですか。
+      hiragana: かぎはどこですか。
+      romaji: kagi wa doko desu ka.
+      english: Where is the key?
+    grammarPoints:
+      - ～はどこですか
+  - pattern: ～の下
+    meaning: Under [something].
+    example:
+      kanji: 机の下にあります。
+      hiragana: つくえのしたにあります。
+      romaji: tsukue no shita ni arimasu.
+      english: It is under the desk.
+    grammarPoints:
+      - ～の下
+vocabulary:
+  - kanji: ない
+    hiragana: ない
+    romaji: nai
+    english: not there / non-existent
+  - kanji: どこ
+    hiragana: どこ
+    romaji: doko
+    english: where
+  - kanji: 探す
+    hiragana: さがす
+    romaji: sagasu
+    english: to look for
+  - kanji: 見つける
+    hiragana: みつける
+    romaji: mitsukeru
+    english: to find
+  - kanji: 机
+    hiragana: つくえ
+    romaji: tsukue
+    english: desk
+  - kanji: 下
+    hiragana: した
+    romaji: shita
+    english: under / below
+  - kanji: 鍵
+    hiragana: かぎ
+    romaji: kagi
+    english: key
+  - kanji: 財布
+    hiragana: さいふ
+    romaji: saifu
+    english: wallet
+  - kanji: スマホ
+    hiragana: すまほ
+    romaji: sumaho
+    english: smartphone
+  - kanji: 鞄
+    hiragana: かばん
+    romaji: kaban
+    english: bag
+  - kanji: 上
+    hiragana: うえ
+    romaji: ue
+    english: on / above
+  - kanji: 中
+    hiragana: なか
+    romaji: naka
+    english: inside
+practiceLines:
+  - kanji: 鍵がありません。
+    hiragana: かぎがありません。
+    romaji: kagi ga arimasen.
+    english: The key is not here.
+  - kanji: 机の下にあります。
+    hiragana: つくえのしたにあります。
+    romaji: tsukue no shita ni arimasu.
+    english: It is under the desk.
+  - kanji: 鍵はどこですか。
+    hiragana: かぎはどこですか。
+    romaji: kagi wa doko desu ka.
+    english: Where is the key?
+  - kanji: 財布はどこですか。
+    hiragana: さいふはどこですか。
+    romaji: saifu wa doko desu ka.
+    english: Where is the wallet?
+  - kanji: スマホは机の下にあります。
+    hiragana: すまほはつくえのしたにあります。
+    romaji: sumaho wa tsukue no shita ni arimasu.
+    english: The smartphone is under the desk.
+  - kanji: 鞄はどこですか。
+    hiragana: かばんはどこですか。
+    romaji: kaban wa doko desu ka.
+    english: Where is the bag?
+  - kanji: 鍵を見つけました。
+    hiragana: かぎをみつけました。
+    romaji: kagi o mitsukemashita.
+    english: I found the key.
+  - kanji: 財布を探します。
+    hiragana: さいふをさがします。
+    romaji: saifu o sagashimasu.
+    english: I will look for the wallet.
+  - kanji: 鞄の中にあります。
+    hiragana: かばんのなかにあります。
+    romaji: kaban no naka ni arimasu.
+    english: It is inside the bag.
+  - kanji: 机の上にあります。
+    hiragana: つくえのうえにあります。
+    romaji: tsukue no ue ni arimasu.
+    english: It is on the desk.
+  - kanji: 鍵はどこにありますか。
+    hiragana: かぎはどこにありますか。
+    romaji: kagi wa doko ni arimasu ka.
+    english: Where is the key located?
+  - kanji: スマホを見つけました。
+    hiragana: すまほをみつけました。
+    romaji: sumaho o mitsukemashita.
+    english: I found the smartphone.
+activities:
+  - id: n5-24-lost-item-choice
+    type: multiple_choice
+    prompt: Which sentence asks "Where is the key?"
+    options:
+      - id: correct
+        choice:
+          kanji: 鍵はどこですか。
+          hiragana: かぎはどこですか。
+          romaji: kagi wa doko desu ka.
+          english: Where is the key?
+        isCorrect: true
+        feedback: Correct! "～はどこですか" is the standard way to ask for location.
+      - id: distractor1
+        choice:
+          kanji: 鍵はどこにありますか。
+          hiragana: かぎはどこにありますか。
+          romaji: kagi wa doko ni arimasu ka.
+          english: Where does the key exist? (Grammatically okay but less common than "doko desu ka")
+        isCorrect: false
+        feedback: While not strictly wrong, "～はどこですか" is the more direct and common way to ask.
+      - id: distractor2
+        choice:
+          kanji: 鍵を探します。
+          hiragana: かぎをさがします。
+          romaji: kagi o sagashimasu.
+          english: I will look for the key.
+        isCorrect: false
+        feedback: This is a statement that you will look for it, not a question asking where it is.
+  - id: n5-24-location-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "The key is under the desk."'
+    target:
+      kanji: 鍵は机の下にあります。
+      hiragana: かぎはつくえのしたにあります。
+      romaji: kagi wa tsukue no shita ni arimasu.
+      english: The key is under the desk.
+    tokens:
+      - id: t1
+        line:
+          kanji: 鍵は
+          hiragana: かぎは
+          romaji: kagi wa
+          english: key (topic)
+      - id: t2
+        line:
+          kanji: 机の下に
+          hiragana: つくえのしたに
+          romaji: tsukue no shita ni
+          english: under the desk
+      - id: t3
+        line:
+          kanji: あります
+          hiragana: あります
+          romaji: arimasu
+          english: is/exists
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Correct! You found the key under the desk.
+  - id: n5-24-wallet-particle-sniper
+    type: particle_sniper
+    prompt: 'Select the correct particle for: "Where is the wallet?"'
+    target:
+      kanji: 財布はどこですか。
+      hiragana: さいふはどこですか。
+      romaji: saifu wa doko desu ka.
+      english: Where is the wallet?
+    beforeGap:
+      kanji: 財布
+      hiragana: さいふ
+      romaji: saifu
+      english: wallet
+    afterGap:
+      kanji: どこですか。
+      hiragana: どこですか。
+      romaji: doko desu ka.
+      english: where is it?
+    choices:
+      - particle: は
+        romaji: wa
+        isCorrect: true
+        explanation: は marks the topic.
+        id: n5-24-wallet-particle-sniper-choice-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を marks the object.
+        id: n5-24-wallet-particle-sniper-choice-1
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n5-24-wallet-particle-sniper-choice-2
+        feedback: N/A
+  - id: n5-24-bag-inside-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "It is inside the bag."'
+    target:
+      kanji: 鞄の中にあります。
+      hiragana: かばんのなかにあります。
+      romaji: kaban no naka ni arimasu.
+      english: It is inside the bag.
+    tokens:
+      - id: t1
+        line:
+          kanji: 鞄の
+          hiragana: かばんの
+          romaji: kaban no
+          english: bag's
+      - id: t2
+        line:
+          kanji: 中に
+          hiragana: なかに
+          romaji: naka ni
+          english: inside
+      - id: t3
+        line:
+          kanji: あります
+          hiragana: あります
+          romaji: arimasu
+          english: is/exists
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Correct!
+  - id: n5-24-desk-on-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "It is on the desk."'
+    target:
+      kanji: 机の上にあります。
+      hiragana: つくえのうえにあります。
+      romaji: tsukue no ue ni arimasu.
+      english: It is on the desk.
+    tokens:
+      - id: t1
+        line:
+          kanji: 机の
+          hiragana: つくえの
+          romaji: tsukue no
+          english: desk's
+      - id: t2
+        line:
+          kanji: 上に
+          hiragana: うえに
+          romaji: ue ni
+          english: on
+      - id: t3
+        line:
+          kanji: あります
+          hiragana: あります
+          romaji: arimasu
+          english: is/exists
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Correct!
+  - id: n5-24-key-found-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "I found the key."'
+    target:
+      kanji: 鍵を見つけました。
+      hiragana: かぎをみつけました。
+      romaji: kagi o mitsukemashita.
+      english: I found the key.
+    tokens:
+      - id: t1
+        line:
+          kanji: 鍵を
+          hiragana: かぎを
+          romaji: kagi o
+          english: key (object)
+      - id: t2
+        line:
+          kanji: 見つけました
+          hiragana: みつけました
+          romaji: mitsukemashita
+          english: found
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-24-wallet-search-sniper
+    type: particle_sniper
+    prompt: 'Select the correct particle for: "I will look for the wallet."'
+    target:
+      kanji: 財布を探します。
+      hiragana: さいふをさがします。
+      romaji: saifu o sagashimasu.
+      english: I will look for the wallet.
+    beforeGap:
+      kanji: 財布
+      hiragana: さいふ
+      romaji: saifu
+      english: wallet
+    afterGap:
+      kanji: 探します。
+      hiragana: さがします。
+      romaji: sagashimasu.
+      english: look for.
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を marks the object.
+        id: n5-24-wallet-search-sniper-choice-0
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n5-24-wallet-search-sniper-choice-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: While "は" can be used, "を" is used for the object.
+        id: n5-24-wallet-search-sniper-choice-2
+        feedback: N/A
+  - id: n5-24-smartphone-found-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "I found the smartphone."'
+    target:
+      kanji: スマホを見つけました。
+      hiragana: すまほをみつけました。
+      romaji: sumaho o mitsukemashita.
+      english: I found the smartphone.
+    tokens:
+      - id: t1
+        line:
+          kanji: スマホを
+          hiragana: すまほを
+          romaji: sumaho o
+          english: smartphone (object)
+      - id: t2
+        line:
+          kanji: 見つけました
+          hiragana: みつけました
+          romaji: mitsukemashita
+          english: found
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-24-bag-particle-sniper
+    type: particle_sniper
+    prompt: 'Select the correct particle for: "Where is the bag?"'
+    target:
+      kanji: 鞄はどこですか。
+      hiragana: かばんはどこですか。
+      romaji: kaban wa doko desu ka.
+      english: Where is the bag?
+    beforeGap:
+      kanji: 鞄
+      hiragana: かばん
+      romaji: kaban
+      english: bag
+    afterGap:
+      kanji: どこですか。
+      hiragana: どこですか。
+      romaji: doko desu ka.
+      english: where is it?
+    choices:
+      - particle: は
+        romaji: wa
+        isCorrect: true
+        explanation: は marks the topic.
+        id: n5-24-bag-particle-sniper-choice-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を marks the object.
+        id: n5-24-bag-particle-sniper-choice-1
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n5-24-bag-particle-sniper-choice-2
+        feedback: N/A
+  - id: n5-24-key-location-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "Where is the key located?"'
+    target:
+      kanji: 鍵はどこにありますか。
+      hiragana: かぎはどこにありますか。
+      romaji: kagi wa doko ni arimasu ka.
+      english: Where is the key located?
+    tokens:
+      - id: t1
+        line:
+          kanji: 鍵は
+          hiragana: かぎは
+          romaji: kagi wa
+          english: key (topic)
+      - id: t2
+        line:
+          kanji: どこに
+          hiragana: どこに
+          romaji: doko ni
+          english: where
+      - id: t3
+        line:
+          kanji: ありますか
+          hiragana: ありますか
+          romaji: arimasu ka
+          english: is it?
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Correct!

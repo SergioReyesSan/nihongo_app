@@ -40,4 +40,5 @@ export const dashboardSentenceBuilderActivity: SentenceBuilderActivity = {
     },
   ],
   solutionTokenIds: ['office-destination', 'return-polite'],
+  feedback: 'Great job!',
 }

@@ -1,0 +1,487 @@
+id: N5-32
+level: N5
+title: Shopping for Clothes (服を買う)
+scenario: Buying clothes and describing their size.
+canDoStatements:
+  - Identify common clothing items.
+  - Use "～を買います" to describe buying something.
+  - Use adjectives to describe size.
+culturalNotes:
+  - In Japan, when shopping, you might use "sumimasen" to call a shop assistant.
+grammarDetails:
+  - pattern: ～を買います
+    meaning: To buy [something].
+    example:
+      kanji: 服を買います。
+      hiragana: ふくをかいます。
+      romaji: fuku o kaimasu.
+      english: I buy clothes.
+grammarPoints:
+  - ～を買います
+vocabulary:
+  - kanji: 服
+    hiragana: ふく
+    romaji: fuku
+    english: clothes
+  - kanji: シャツ
+    hiragana: しゃつ
+    romaji: shatsu
+    english: shirt
+  - kanji: 靴
+    hiragana: くつ
+    romaji: kutsu
+    english: shoes
+  - kanji: 大きい
+    hiragana: おおきい
+    romaji: ookii
+    english: big
+  - kanji: 小さい
+    hiragana: ちいさい
+    romaji: chiisai
+    english: small
+  - kanji: 買う
+    hiragana: かう
+    romaji: kau
+    english: to buy
+  - kanji: パンツ
+    hiragana: ぱんつ
+    romaji: pantsu
+    english: pants
+  - kanji: スカート
+    hiragana: すかーと
+    romaji: sukaato
+    english: skirt
+  - kanji: 帽子
+    hiragana: ぼうし
+    romaji: boushi
+    english: hat
+  - kanji: 青い
+    hiragana: あおい
+    romaji: aoi
+    english: blue
+  - kanji: 赤い
+    hiragana: あかい
+    romaji: akai
+    english: red
+  - kanji: 黒い
+    hiragana: くろい
+    romaji: kuroi
+    english: black
+  - kanji: 白い
+    hiragana: しろい
+    romaji: shiroi
+    english: white
+  - kanji: これ
+    hiragana: これ
+    romaji: kore
+    english: this
+  - kanji: それ
+    hiragana: それ
+    romaji: sore
+    english: that
+  - kanji: あれ
+    hiragana: あれ
+    romaji: are
+    english: that over there
+  - kanji: いくら
+    hiragana: いくら
+    romaji: ikura
+    english: how much
+  - kanji: です
+    hiragana: です
+    romaji: desu
+    english: is
+practiceLines:
+  - kanji: シャツを買います。
+    hiragana: しゃつをかいます。
+    romaji: shatsu o kaimasu.
+    english: I buy a shirt.
+  - kanji: 大きい靴を買います。
+    hiragana: おおきいくつをかいます。
+    romaji: ookii kutsu o kaimasu.
+    english: I buy big shoes.
+  - kanji: パンツを買います。
+    hiragana: ぱんつをかいます。
+    romaji: pantsu o kaimasu.
+    english: I buy pants.
+  - kanji: スカートを買います。
+    hiragana: すかーとをかいます。
+    romaji: sukaato o kaimasu.
+    english: I buy a skirt.
+  - kanji: 帽子を買います。
+    hiragana: ぼうしをかいます。
+    romaji: boushi o kaimasu.
+    english: I buy a hat.
+  - kanji: 青いシャツを買います。
+    hiragana: あおいしゃつをかいます。
+    romaji: aoi shatsu o kaimasu.
+    english: I buy a blue shirt.
+  - kanji: 赤い靴を買います。
+    hiragana: あかいくつをかいます。
+    romaji: akai kutsu o kaimasu.
+    english: I buy red shoes.
+  - kanji: 黒い服を買います。
+    hiragana: くろいふくをかいます。
+    romaji: kuroi fuku o kaimasu.
+    english: I buy black clothes.
+  - kanji: 白いシャツを買います。
+    hiragana: しろいしゃつをかいます。
+    romaji: shiroi shatsu o kaimasu.
+    english: I buy a white shirt.
+  - kanji: これを買います。
+    hiragana: これをかいます。
+    romaji: kore o kaimasu.
+    english: I buy this.
+  - kanji: それを買います。
+    hiragana: それをかいます。
+    romaji: sore o kaimasu.
+    english: I buy that.
+  - kanji: あれを買います。
+    hiragana: あれをかいます。
+    romaji: are o kaimasu.
+    english: I buy that over there.
+activities:
+  - id: n5-32-buy-choice
+    type: multiple_choice
+    prompt: Which sentence means "I buy clothes"?
+    options:
+      - id: correct
+        choice:
+          kanji: 服を買います。
+          hiragana: ふくをかいます。
+          romaji: fuku o kaimasu.
+          english: I buy clothes.
+        isCorrect: true
+        feedback: Correct! (服) is the object and (を買います) is the verb for buying.
+      - id: distractor1
+        choice:
+          kanji: 服をします。
+          hiragana: ふくをします。
+          romaji: fuku o shimasu.
+          english: I do clothes.
+        isCorrect: false
+        feedback: Incorrect. Use (買います) instead of (します).
+      - id: distractor2
+        choice:
+          kanji: 服が買います。
+          hiragana: ふくがかいます。
+          romaji: fuku ga kaimasu.
+          english: Clothes buy.
+        isCorrect: false
+        feedback: Incorrect. This implies the clothes are doing the buying.
+  - id: n5-32-shirt-builder
+    type: sentence_builder
+    prompt: 'Build_ the sentence_ "I buy a shirt."'
+    target:
+      kanji: シャツを買います。
+      hiragana: しゃつをかいます。
+      romaji: shatsu o kaimasu.
+      english: I buy a shirt.
+    tokens:
+      - id: t1
+        line:
+          kanji: シャツを
+          hiragana: しゃつを
+          romaji: shatsu o
+          english: shirt (object)
+      - id: t2
+        line:
+          kanji: 買います
+          hiragana: かいます
+          romaji: kaimasu
+          english: buy
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct! You successfully built the sentence for buying a shirt.
+  - id: n5-32-pants-builder
+    type: sentence_builder
+    prompt: 'Build_ the sentence_ "I buy pants."'
+    target:
+      kanji: パンツを買います。
+      hiragana: ぱんつをかいます。
+      romaji: pantsu o kaimasu.
+      english: I buy pants.
+    tokens:
+      - id: t1
+        line:
+          kanji: パンツを
+          hiragana: ぱんつを
+          romaji: pantsu o
+          english: pants (object)
+      - id: t2
+        line:
+          kanji: 買います
+          hiragana: かいます
+          romaji: kaimasu
+          english: buy
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Good job!
+  - id: n5-32-skirt-choice
+    type: multiple_choice
+    prompt: Choose the sentence that says "I buy a skirt."
+    options:
+      - id: n5-32-skirt-correct
+        choice:
+          kanji: スカートを買います。
+          hiragana: すかーとをかいます。
+          romaji: sukaato o kaimasu.
+          english: I buy a skirt.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-32-skirt-distractor-1
+        choice:
+          kanji: スカートは買います。
+          hiragana: すかーとはかいます。
+          romaji: sukaato wa kaimasu.
+          english: As for the skirt, I buy it.
+        isCorrect: false
+        feedback: Using (は) instead of (を) changes the focus.
+      - id: n5-32-skirt-distractor-2
+        choice:
+          kanji: スカートを買いますか。
+          hiragana: すかーとはかいまか。
+          romaji: sukaato o kaimasu ka.
+          english: Do you buy a skirt?
+        isCorrect: false
+        feedback: This is a question.
+  - id: n5-32-blue-shirt-builder
+    type: sentence_builder
+    prompt: 'Build_ the sentence_ "I buy a blue shirt."'
+    target:
+      kanji: 青いシャツを買います。
+      hiragana: あおいしゃつをかいます。
+      romaji: aoi shatsu o kaimasu.
+      english: I buy a blue shirt.
+    tokens:
+      - id: t1
+        line:
+          kanji: 青い
+          hiragana: あおい
+          romaji: aoi
+          english: blue
+      - id: t2
+        line:
+          kanji: シャツを
+          hiragana: しゃつを
+          romaji: shatsu o
+          english: shirt (object)
+      - id: t3
+        line:
+          kanji: 買います
+          hiragana: かいます
+          romaji: kaimasu
+          english: buy
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Great!
+  - id: n5-32-red-shoes-builder
+    type: sentence_builder
+    prompt: 'Build_ the sentence_ "I buy red shoes."'
+    target:
+      kanji: 赤い靴を買います。
+      hiragana: あかいくつをかいます。
+      romaji: akai kutsu o kaimasu.
+      english: I buy red shoes.
+    tokens:
+      - id: t1
+        line:
+          kanji: 赤い
+          hiragana: あかい
+          romaji: akai
+          english: red
+      - id: t2
+        line:
+          kanji: 靴を
+          hiragana: くつを
+          romaji: kutsu o
+          english: shoes (object)
+      - id: t3
+        line:
+          kanji: 買います
+          hiragana: かいます
+          romaji: kaimasu
+          english: buy
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Well done!
+  - id: n5-32-black-clothes-choice
+    type: multiple_choice
+    prompt: Which sentence says "I buy black clothes"?
+    options:
+      - id: n5-32-black-correct
+        choice:
+          kanji: 黒い服を買います。
+          hiragana: くろいふくをかいます。
+          romaji: kuroi fuku o kaimasu.
+          english: I buy black clothes.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-32-black-distractor-1
+        choice:
+          kanji: 黒い服です。
+          hiragana: くろいふくです。
+          romaji: kuroi fuku desu.
+          english: It is black clothes.
+        isCorrect: false
+        feedback: This is a statement of being.
+      - id: n5-32-black-distractor-2
+        choice:
+          kanji: 黒い服を買いますか。
+          hiragana: くろいふくをかいまか。
+          romaji: kuroi fuku o kaimasu ka.
+          english: Do you buy black clothes?
+        isCorrect: false
+        feedback: This is a question.
+  - id: n5-32-white-shirt-choice
+    type: multiple_choice
+    prompt: Choose "I buy a white shirt."
+    options:
+      - id: n5-32-white-correct
+        choice:
+          kanji: 白いシャツを買います。
+          hiragana: しろいしゃつをかいます。
+          romaji: shiroi shatsu o kaimasu.
+          english: I buy a white shirt.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-32-white-distractor-1
+        choice:
+          kanji: 白いシャツです。
+          hiragana: しろいしゃつです。
+          romaji: shiroi shatsu desu.
+          english: It is a white shirt.
+        isCorrect: false
+        feedback: This is a statement of being.
+      - id: n5-32-white-distractor-2
+        choice:
+          kanji: シャツは白いです。
+          hiragana: しゃつはしろいです。
+          romaji: shatsu wa shiroi desu.
+          english: The shirt is white.
+        isCorrect: false
+        feedback: This describes the shirt, but doesn't say you buy it.
+  - id: n5-32-this-builder
+    type: sentence_builder
+    prompt: 'Build_ the sentence_ "I buy this."'
+    target:
+      kanji: これを買います。
+      hiragana: これをかいます。
+      romaji: kore o kaimasu.
+      english: I buy this.
+    tokens:
+      - id: t1
+        line:
+          kanji: これを
+          hiragana: これを
+          romaji: kore o
+          english: this (object)
+      - id: t2
+        line:
+          kanji: 買います
+          hiragana: かいます
+          romaji: kaimasu
+          english: buy
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Great!
+  - id: n5-32-that-choice
+    type: multiple_choice
+    prompt: Which one says "I buy that"?
+    options:
+      - id: n5-32-sore-correct
+        choice:
+          kanji: それを買います。
+          hiragana: それをかいます。
+          romaji: sore o kaimasu.
+          english: I buy that.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-32-sore-distractor-1
+        choice:
+          kanji: これを買います。
+          hiragana: これをかいます。
+          romaji: kore o kaimasu.
+          english: I buy this.
+        isCorrect: false
+        feedback: This says "this".
+      - id: n5-32-sore-distractor-2
+        choice:
+          kanji: あれを買います。
+          hiragana: あれをかいます。
+          romaji: are o kaimasu.
+          english: I buy that over there.
+        isCorrect: false
+        feedback: This says "that over there".
+  - id: n5-32-how-much-sniper
+    type: particle_sniper
+    prompt: Select the correct word.
+    target:
+      kanji: これはいくらですか。
+      hiragana: これはいくらですか。
+      romaji: kore wa ikura desu ka.
+      english: How much is this?
+    beforeGap:
+      kanji: これ
+      hiragana: これ
+      romaji: kore
+      english: this
+    afterGap:
+      kanji: ですか。
+      hiragana: ですか。
+      romaji: desu ka.
+      english: is it?
+    choices:
+      - id: n5-32-sniper-ikura
+        particle: いくら
+        romaji: ikura
+        isCorrect: true
+        explanation: いくら is used for asking price.
+        feedback: Correct!
+      - id: n5-32-sniper-nani
+        particle: 何
+        romaji: nani
+        isCorrect: false
+        explanation: 何 means what, not how much.
+        feedback: Not quite.
+      - id: n5-32-sniper-doko
+        particle: どこ
+        romaji: doko
+        isCorrect: false
+        explanation: どこ means where.
+        feedback: Try again.
+  - id: n5-32-size-choice
+    type: multiple_choice
+    prompt: Choose "The shoes are big."
+    options:
+      - id: n5-32-size-correct
+        choice:
+          kanji: 靴は大きいです。
+          hiragana: くつはおおきいです。
+          romaji: kutsu wa ookii desu.
+          english: The shoes are big.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-32-size-distractor-1
+        choice:
+          kanji: 靴を買います。
+          hiragana: くつをかいます。
+          romaji: kutsu o kaimasu.
+          english: I buy shoes.
+        isCorrect: false
+        feedback: This says you buy them.
+      - id: n5-32-size-distractor-2
+        choice:
+          kanji: 靴は小さいです。
+          hiragana: くつはちいさいです。
+          romaji: kutsu wa chiisai desu.
+          english: The shoes are small.
+        isCorrect: false
+        feedback: This says they are small.

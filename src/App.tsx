@@ -82,7 +82,7 @@ function App() {
               {activeTrack.title}
             </h2>
             <p className="mt-3 max-w-2xl text-slate-300">
-              Build fluency through focused lessons, reading support, and interactive practice engines.
+              Build_ fluency through focused lessons, reading support, and interactive practice engines.
             </p>
           </div>
           <div className="grid grid-cols-2 gap-3 sm:min-w-72">
@@ -135,11 +135,10 @@ function App() {
                 return (
                   <button
                     aria-pressed={isSelected}
-                    className={`rounded-lg border p-3 text-left transition ${
-                      isSelected
+                    className={`rounded-lg border p-3 text-left transition ${isSelected
                         ? 'border-jp-red bg-jp-red/10 text-paper-light'
                         : 'border-slate-800 bg-slate-950 text-slate-300 hover:border-slate-600 hover:bg-slate-900/70'
-                    }`}
+                      }`}
                     key={lesson.id}
                     onClick={() => setSelectedLessonId(lesson.id)}
                     type="button"
@@ -275,11 +274,10 @@ function App() {
             <div className="flex gap-2">
               <button
                 aria-pressed={showRomaji}
-                className={`h-10 rounded-lg border px-3 text-sm font-medium transition ${
-                  showRomaji
+                className={`h-10 rounded-lg border px-3 text-sm font-medium transition ${showRomaji
                     ? 'border-jp-red bg-jp-red/15 text-paper-light'
                     : 'border-slate-700 bg-slate-950 text-slate-300 hover:border-slate-500'
-                }`}
+                  }`}
                 onClick={() => setShowRomaji((current) => !current)}
                 type="button"
               >
@@ -287,11 +285,10 @@ function App() {
               </button>
               <button
                 aria-pressed={showEnglish}
-                className={`h-10 rounded-lg border px-3 text-sm font-medium transition ${
-                  showEnglish
+                className={`h-10 rounded-lg border px-3 text-sm font-medium transition ${showEnglish
                     ? 'border-jp-red bg-jp-red/15 text-paper-light'
                     : 'border-slate-700 bg-slate-950 text-slate-300 hover:border-slate-500'
-                }`}
+                  }`}
                 onClick={() => setShowEnglish((current) => !current)}
                 type="button"
               >

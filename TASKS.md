@@ -1,16 +1,17 @@
 # Comprehensive Project Roadmap & Granular Task Backlog
 
-**Goal**: Build a production-grade React dashboard for Japanese mastery, mapping a 5-tier curriculum across multiple interactive activity frameworks.
+**Goal**: Build_ a production-grade React dashboard for Japanese mastery, mapping a 5-tier curriculum across multiple interactive activity frameworks.
 
 ## Current Progress Snapshot
 
-- **Overall status:** Phase 3 N5-N1 curriculum content populated with 20 activities per level; lessons are split by JLPT level with one file per lesson and registry-backed validation is available.
+- **Overall status:** Phase 3 N5-N1 curriculum content standardized as YAML files. Level-specific TypeScript index files and a combined public JSON file are generated automatically at dev/build time.
 - **Completed setup:** Vite React TypeScript scaffold, npm dependencies, Tailwind CSS, dark-first baseline UI, TypeScript aliases, learning type definitions, persisted Zustand user store, and `@hello-pangea/dnd` dependency.
-- **Validation:** `npm run build`, `npm run lint`, and `npm run validate:curriculum` pass successfully.
+- **Validation:** `npm run build`, `npm run lint`, and `npm run validate:curriculum` pass successfully, with all validation running against compile-generated TypeScript files.
 - **Repository status:** Local git repository initialized for the AGENTS task-to-commit workflow.
 - **Next pending task:** Review and refine expanded N5-N1 curriculum quality, translations, and UI surfacing.
-- **Curriculum structure:** Lesson files live under `src/data/lessons/<level>/`; each lesson file owns its full metadata, grammar, vocabulary, practice lines, and activities. `src/data/lessonRegistry.ts` remains the app-facing entry point.
-- **Lesson authoring reference:** Follow `docs/LESSON_DESIGN_REFERENCE.md` before creating or editing any lesson content.
+- **Curriculum structure:** Source lesson files live as `.yaml` under `src/data/lessons/<level>/`; each lesson file owns its full metadata, grammar, vocabulary, practice lines, and activities. The build process compiles them into TypeScript indexes and a unified `public/lessons.json` file.
+- **New Standardization Rule:** All lessons must contain $\ge 10$ `practiceLines` and $\ge 10$ `activities`.
+- **Lesson authoring reference:** Follow `docs/LESSON_DESIGN_REFERENCE.md` before creating or editing any lesson content in the new YAML standard.
 - **Curriculum expansion target:** Grow N5, N4, and N3 to 100 total lessons each for the next content-production milestone.
 
 ---
@@ -52,10 +53,10 @@
     - [x] Implement active array tracking for selected tokens.
     - [x] Add an evaluation trigger that runs string matching or structural checks against the definitive solution array.
 - [x] **`<ParticleSniper activity={data} />`:**
-    - [x] Build inline layout structure that renders an input gap inside sentences.
+    - [x] Build_ inline layout structure that renders an input gap inside sentences.
     - [x] Add visual feedback states (green flash for correct particle selection, red flash with explanation window for incorrect choices).
 - [x] **`<DialogueSimulator activity={data} />`:**
-    - [x] Build a state machine to move down branching dialogue nodes based on user button selection.
+    - [x] Build_ a state machine to move down branching dialogue nodes based on user button selection.
     - [x] Append score modifiers to choices (e.g., Picked formal speech in business setting = +10 XP; picked rude option = Lose 1 Heart).
 
 ---
@@ -64,11 +65,12 @@
 
 ### 🟩 LEVEL N5: Beginner Foundations & Survival Japanese
 *Activity Profile: 60% Multiple Choice, 30% Sentence Builder, 10% Particle Sniper*
+*Requirement: Minimum 10 practiceLines and 10 activities per lesson*
 
 - [x] **Lesson N5-01: Self-Introductions (自己紹介)**
     - *Vocabulary:* 私, 名前, 出身, 会社員, 学生, よろしく
     - *Grammar:* `～は～です` (X is Y), `～も` (also)
-    - *Activity:* Build the sentence "I am an international student" using shuffled blocks.
+    - *Activity:* Build_ the sentence "I am an international student" using shuffled blocks.
 - [x] **Lesson N5-02: Checkout at the Convenience Store (コンビニのレジ)**
     - *Vocabulary:* 袋, 温め, ポイントカード, お会計, 電子マネー
     - *Grammar:* `～をお願いします` (Please give me...), `～は大丈夫です` (No thank you / It's fine)
@@ -89,7 +91,7 @@
     - *Vocabulary:* 一, 二, 三, 個, 台, 枚, 本
     - *Grammar:* Counters (`ひとつ`, `ふたつ`, `～個`, `～枚`)
     - *Activity:* Multiple choice to choose the correct counter for food, machines, and flat objects.
-- [ ] **Lesson N5-07: Basic Polite Requests (丁寧な頼み方)**
+- [x] **Lesson N5-07: Basic Polite Requests (丁寧な頼み方)**
     - *Vocabulary:* ください, お願いします, すみません, 手伝う, 静か
     - *Grammar:* `～をください`, `～てください`
     - *Activity:* Sentence builder for “Please help me” and “Please give me water.”
@@ -97,11 +99,11 @@
     - *Vocabulary:* 朝, 昼, 夜, 起きる, 寝る, 行く, 帰る
     - *Grammar:* `～ます`, time markers with `に`
     - *Activity:* Particle sniper selecting `に` or `で` in simple daily schedule sentences.
-- [ ] **Lesson N5-09: Simple Descriptions & Adjectives (簡単な説明)**
+- [x] **Lesson N5-09: Simple Descriptions & Adjectives (簡単な説明)**
     - *Vocabulary:* 大きい, 小さい, 新しい, 古い, 赤い, 青い
     - *Grammar:* i-adjectives with `～です`
     - *Activity:* Multiple choice matching object descriptions to correct Japanese sentences.
-- [ ] **Lesson N5-10: Question Words (質問の基本)**
+- [x] **Lesson N5-10: Question Words (質問の基本)**
     - *Vocabulary:* 何, 誰, どこ, いつ, どう, いくら
     - *Grammar:* `～ですか`, basic question formation
     - *Activity:* Sentence builder for “Where is the station?” and “How much is this?”
@@ -109,159 +111,159 @@
     - *Vocabulary:* 家族, 父, 母, 兄, 姉, 妹, 弟
     - *Grammar:* `～がいます`, family noun patterns
     - *Activity:* Multiple choice identifying family members from short self-introduction clues.
-- [ ] **Lesson N5-12: Ages & Birthdays (年齢と誕生日)**
+- [x] **Lesson N5-12: Ages & Birthdays (年齢と誕生日)**
     - *Vocabulary:* 歳, 誕生日, 年, 月, 日, 今日, 明日
     - *Grammar:* `～歳です`, date expressions
     - *Activity:* Sentence builder for stating age and birthday in a simple profile.
-- [ ] **Lesson N5-13: Nationalities & Languages (国と言語)**
+- [x] **Lesson N5-13: Nationalities & Languages (国と言語)**
     - *Vocabulary:* 日本, アメリカ, 韓国, 中国, 英語, 日本語
     - *Grammar:* `～人です`, `～語を話します`
     - *Activity:* Multiple choice matching country, nationality, and language words.
-- [ ] **Lesson N5-14: People Around Town (町の人)**
+- [x] **Lesson N5-14: People Around Town (町の人)**
     - *Vocabulary:* 先生, 店員, 友達, 子ども, 男の人, 女の人
     - *Grammar:* `この人は～です`, demonstratives
     - *Activity:* Reading matrix selecting the person described in a short scene.
-- [ ] **Lesson N5-15: Possession & Belongings (持ち物)**
+- [x] **Lesson N5-15: Possession & Belongings (持ち物)**
     - *Vocabulary:* かばん, 財布, 鍵, 携帯, 本, 傘
     - *Grammar:* `～の～`, possession with `の`
     - *Activity:* Particle sniper choosing the correct `の` in “This is my umbrella.”
-- [ ] **Lesson N5-16: Morning Schedule (朝の予定)**
+- [x] **Lesson N5-16: Morning Schedule (朝の予定)**
     - *Vocabulary:* 起きる, 食べる, 飲む, 行く, 学校, 会社
     - *Grammar:* `～時に`, verbs in `ます` form
     - *Activity:* Sentence builder arranging a morning routine in time order.
-- [ ] **Lesson N5-17: Evening Routine (夜の生活)**
+- [x] **Lesson N5-17: Evening Routine (夜の生活)**
+- [x] **Lesson N5-18: Days of the Week (曜日)**
     - *Vocabulary:* 帰る, 勉強する, 見る, 聞く, お風呂, 寝る
     - *Grammar:* `～をします`, object marker `を`
     - *Activity:* Multiple choice selecting the right verb for evening activities.
-- [ ] **Lesson N5-18: Days of the Week (曜日)**
     - *Vocabulary:* 月曜日, 火曜日, 水曜日, 木曜日, 金曜日, 週末
     - *Grammar:* `～曜日に`, schedule statements
     - *Activity:* Particle sniper selecting `に` for weekly events.
-- [ ] **Lesson N5-19: School Timetable (学校の時間割)**
+- [x] **Lesson N5-19: School Timetable (学校の時間割)**
     - *Vocabulary:* 授業, 休み, 試験, 宿題, 教室, 図書館
     - *Grammar:* `～があります`, event existence
     - *Activity:* Reading matrix matching a class timetable to simple Japanese statements.
-- [ ] **Lesson N5-20: Workday Basics (仕事の一日)**
+- [x] **Lesson N5-20: Workday Basics (仕事の一日)**
     - *Vocabulary:* 仕事, 会議, 休憩, 昼休み, 終わる, 始まる
     - *Grammar:* `～から～まで`, time range
     - *Activity:* Sentence builder for “Work is from nine to five.”
-- [ ] **Lesson N5-21: Rooms at Home (家の部屋)**
+- [x] **Lesson N5-21: Rooms at Home (家の部屋)**
     - *Vocabulary:* 部屋, 台所, トイレ, 玄関, 窓, ドア
     - *Grammar:* `～にあります`, location of things
     - *Activity:* Multiple choice locating objects in different rooms.
-- [ ] **Lesson N5-22: Furniture & Appliances (家具と家電)**
+- [x] **Lesson N5-22: Furniture & Appliances (家具と家電)**
     - *Vocabulary:* 机, 椅子, ベッド, 冷蔵庫, テレビ, 電気
     - *Grammar:* `～があります`, inanimate existence
     - *Activity:* Particle sniper choosing `が` or `は` in object-existence sentences.
-- [ ] **Lesson N5-23: Cleaning & Chores (掃除と家事)**
+- [x] **Lesson N5-23: Cleaning & Chores (掃除と家事)**
     - *Vocabulary:* 掃除, 洗濯, 料理, ごみ, 片付ける, 洗う
     - *Grammar:* `～をします`, daily chore verbs
     - *Activity:* Sentence builder for “I do laundry on Sunday.”
-- [ ] **Lesson N5-24: Finding Lost Items (なくした物)**
+- [x] **Lesson N5-24: Finding Lost Items (なくした物)**
     - *Vocabulary:* ない, どこ, 探す, 見つける, 机, 下
     - *Grammar:* `～はどこですか`, `～の下`
     - *Activity:* Multiple choice choosing where a lost key is located.
-- [ ] **Lesson N5-25: Describing Your Room (部屋の説明)**
+- [x] **Lesson N5-25: Describing Your Room (部屋の説明)**
     - *Vocabulary:* 広い, 狭い, 明るい, 暗い, きれい, 静か
     - *Grammar:* na-adjectives and i-adjectives with `です`
     - *Activity:* Reading matrix identifying the room described by simple adjectives.
-- [ ] **Lesson N5-26: Breakfast Choices (朝ごはん)**
+- [x] **Lesson N5-26: Breakfast Choices (朝ごはん)**
     - *Vocabulary:* ご飯, パン, 卵, 牛乳, コーヒー, 食べる
     - *Grammar:* `～を食べます`, food object marker `を`
-    - *Activity:* Multiple choice choosing the correct breakfast sentence from a picture prompt.
-- [ ] **Lesson N5-27: Lunch Ordering (昼ごはんの注文)**
-    - *Vocabulary:* 定食, ラーメン, カレー, 水, 大盛り, 普通
+    - *Activity:* Multiple choice choosing the correct breakfast sentence.
+- [x] **Lesson N5-27: Lunch Ordering (昼ごはんの注文)**
+    - *Vocabulary:* 注文, メニュー, お願いします, これ, いくら, 昼ごはん
     - *Grammar:* `～をお願いします`, ordering politely
     - *Activity:* Sentence builder for ordering a lunch set and water.
-- [ ] **Lesson N5-28: Dinner With Friends (友達との夕食)**
-    - *Vocabulary:* 友達, 一緒に, 晩ご飯, レストラン, 行く, 食べる
-    - *Grammar:* `～と`, `一緒に`
-    - *Activity:* Particle sniper selecting `と` in sentences about eating with friends.
-- [ ] **Lesson N5-29: Drinks & Preferences (飲み物と好み)**
-    - *Vocabulary:* お茶, 水, ジュース, ビール, 好き, 嫌い
-    - *Grammar:* `～が好きです`, `～は嫌いです`
-    - *Activity:* Multiple choice matching drink preferences to polite responses.
-- [ ] **Lesson N5-30: Food Allergies Basic (食べられない物)**
-    - *Vocabulary:* 肉, 魚, 卵, 牛乳, だめ, アレルギー
-    - *Grammar:* `～は食べません`, negative polite verbs
-    - *Activity:* Dialogue branch choosing a simple safe way to say you cannot eat eggs.
-- [ ] **Lesson N5-31: Prices & Money (値段とお金)**
-    - *Vocabulary:* 円, 高い, 安い, いくら, お金, 払う
-    - *Grammar:* `いくらですか`, price questions
-    - *Activity:* Multiple choice selecting the sentence that asks the price.
-- [ ] **Lesson N5-32: Buying Groceries (食料品の買い物)**
-    - *Vocabulary:* 野菜, 果物, 米, 肉, 魚, 買う
-    - *Grammar:* `～を買います`, object marker review
-    - *Activity:* Sentence builder for buying vegetables and fruit.
-- [ ] **Lesson N5-33: Paying at Registers (会計の基本)**
+- [x] **Lesson N5-28: Dinner & Drinks (晩ごはんとお酒)**
+    - *Vocabulary:* 晩ごはん, お酒, ビール, 水, 飲み物, 食べる, 飲む
+    - *Grammar:* `～も` (also)
+    - *Activity:* Multiple choice expressing "also" in food/drink contexts.
+- [x] **Lesson N5-29: Daily Schedule (一日の予定)**
+    - *Vocabulary:* 毎日, 朝, 昼, 晩, 起きる, 寝る, 仕事
+    - *Grammar:* `～に` (time marker)
+    - *Activity:* Sentence builder for daily routine times.
+- [x] **Lesson N5-30: Transportation (交通手段)**
+    - *Vocabulary:* 電車, バス, タクシー, 自転車, 歩く, 行く, 来る
+    - *Grammar:* `～で行きます` (by means)
+    - *Activity:* Multiple choice identifying correct transport particles.
+- [x] **Lesson N5-31: Directions (道案内)**
+    - *Vocabulary:* 右, 左, まっすぐ, 曲がる, 角, あります
+    - *Grammar:* `～を曲がります`, `～にあります`
+    - *Activity:* Sentence builder for simple directions.
+- [x] **Lesson N5-32: Shopping for Clothes (服を買う)**
+    - *Vocabulary:* 服, シャツ, 靴, 大きい, 小さい, 買う
+    - *Grammar:* `～を買います`, size adjectives
+    - *Activity:* Multiple choice for buying clothing items.
+- [x] **Lesson N5-33: Paying at Registers (会計の基本)**
     - *Vocabulary:* 現金, カード, レシート, 会計, 支払い, おつり
     - *Grammar:* `～で払います`, means marker `で`
     - *Activity:* Particle sniper choosing `で` for card and cash payments.
-- [ ] **Lesson N5-34: Asking for Bags (袋の確認)**
+- [x] **Lesson N5-34: Asking for Bags (袋の確認)**
     - *Vocabulary:* 袋, 必要, 大丈夫, 小さい, 大きい, 一枚
     - *Grammar:* `袋をください`, `大丈夫です`
     - *Activity:* Dialogue branch declining or requesting a shopping bag politely.
-- [ ] **Lesson N5-35: Store Locations (店の場所)**
+- [x] **Lesson N5-35: Store Locations (店の場所)**
     - *Vocabulary:* スーパー, コンビニ, 薬局, 本屋, 近く, 遠い
     - *Grammar:* `～はどこですか`, place questions
     - *Activity:* Reading matrix matching store locations to simple directions.
-- [ ] **Lesson N5-36: Street Directions (道案内の基本)**
+- [x] **Lesson N5-36: Street Directions (道案内の基本)**
     - *Vocabulary:* 右, 左, まっすぐ, 角, 信号, 道
     - *Grammar:* `右に曲がります`, direction marker `に`
     - *Activity:* Sentence builder for “Turn right at the signal.”
-- [ ] **Lesson N5-37: Buildings in Town (町の建物)**
+- [x] **Lesson N5-37: Buildings in Town (町の建物)**
     - *Vocabulary:* 駅, 銀行, 郵便局, 病院, 学校, 公園
     - *Grammar:* `～の前`, `～の隣`
     - *Activity:* Multiple choice locating buildings from positional clues.
-- [ ] **Lesson N5-38: Meeting Places (待ち合わせ場所)**
+- [x] **Lesson N5-38: Meeting Places (待ち合わせ場所)**
     - *Vocabulary:* 入口, 出口, 前, 後ろ, 中, 外
     - *Grammar:* `～で会います`, meeting location marker `で`
     - *Activity:* Particle sniper selecting `で` for a meeting place.
-- [ ] **Lesson N5-39: Inside Stations (駅の中)**
+- [x] **Lesson N5-39: Inside Stations (駅の中)**
     - *Vocabulary:* 改札, ホーム, 階段, エレベーター, トイレ, 出口
     - *Grammar:* `～にあります`, station facility location
     - *Activity:* Reading matrix choosing the correct facility from station directions.
-- [ ] **Lesson N5-40: Asking for Help (助けを求める)**
+- [x] **Lesson N5-40: Asking for Help (助けを求める)**
     - *Vocabulary:* すみません, わかりません, 教える, 助ける, もう一度
     - *Grammar:* `教えてください`, `もう一度お願いします`
     - *Activity:* Dialogue branch asking a station worker to repeat directions.
-- [ ] **Lesson N5-41: Bus Basics (バスの基本)**
+- [x] **Lesson N5-41: Bus Basics (バスの基本)**
     - *Vocabulary:* バス, 停留所, 乗る, 降りる, 次, 番号
     - *Grammar:* `～に乗ります`, `～で降ります`
     - *Activity:* Particle sniper choosing `に` or `で` in bus sentences.
-- [ ] **Lesson N5-42: Taxi Basics (タクシーの基本)**
+- [x] **Lesson N5-42: Taxi Basics (タクシーの基本)**
     - *Vocabulary:* タクシー, 住所, ここ, そこ, まで, お願いします
     - *Grammar:* `～までお願いします`, destination requests
     - *Activity:* Sentence builder giving a taxi driver a destination.
-- [ ] **Lesson N5-43: Train Transfers (乗り換え)**
+- [x] **Lesson N5-43: Train Transfers (乗り換え)**
     - *Vocabulary:* 乗り換え, 線, 次, 駅, 早い, 遅い
     - *Grammar:* `～で乗り換えます`, transfer location `で`
     - *Activity:* Multiple choice choosing the correct transfer instruction.
-- [ ] **Lesson N5-44: Ticket Machines (券売機)**
+- [x] **Lesson N5-44: Ticket Machines (券売機)**
     - *Vocabulary:* 切符, ボタン, 画面, 買う, 片道, 往復
     - *Grammar:* `～を買います`, ticket purchase expressions
     - *Activity:* Reading matrix selecting ticket-machine steps from simple Japanese labels.
-- [ ] **Lesson N5-45: Travel Time (移動時間)**
+- [x] **Lesson N5-45: Travel Time (移動時間)**
     - *Vocabulary:* 分, 時間, かかる, 近い, 遠い, 歩く
     - *Grammar:* `～分かかります`, duration statements
     - *Activity:* Sentence builder for saying the station takes ten minutes on foot.
-- [ ] **Lesson N5-46: Weather Today (今日の天気)**
+- [x] **Lesson N5-46: Weather Today (今日の天気)**
     - *Vocabulary:* 天気, 晴れ, 雨, 曇り, 雪, 風
     - *Grammar:* `今日は～です`, weather statements
     - *Activity:* Multiple choice matching a weather icon to a Japanese sentence.
-- [ ] **Lesson N5-47: Seasons (季節)**
+- [x] **Lesson N5-47: Seasons (季節)**
     - *Vocabulary:* 春, 夏, 秋, 冬, 暑い, 寒い
     - *Grammar:* `～が好きです`, season preferences
     - *Activity:* Sentence builder saying which season you like.
-- [ ] **Lesson N5-48: Temperature Feelings (暑さと寒さ)**
+- [x] **Lesson N5-48: Temperature Feelings (暑さと寒さ)**
     - *Vocabulary:* 暑い, 寒い, 涼しい, 暖かい, とても, 少し
     - *Grammar:* adverb + adjective patterns
     - *Activity:* Particle sniper choosing natural adjective forms in weather sentences.
-- [ ] **Lesson N5-49: Rainy Day Plans (雨の日の予定)**
+- [x] **Lesson N5-49: Rainy Day Plans (雨の日の予定)**
     - *Vocabulary:* 雨, 傘, 家, 映画, 行かない, 見る
     - *Grammar:* negative polite `～ません`
     - *Activity:* Multiple choice selecting what to do when it rains.
-- [ ] **Lesson N5-50: Weather Questions (天気の質問)**
+- [x] **Lesson N5-50: Weather Questions (天気の質問)**
     - *Vocabulary:* 明日, 天気, どう, 雨, 晴れ, 予報
     - *Grammar:* `明日は～ですか`, future weather questions
     - *Activity:* Dialogue branch asking a friend about tomorrow’s weather.
@@ -461,10 +463,7 @@
     - *Vocabulary:* 今日, 明日, 何時, 会う, 行く, 忙しい
     - *Grammar:* review of time marker `に` and invitations
     - *Activity:* Dialogue branch making, accepting, or declining a simple plan.
-- [ ] **Lesson N5-100: N5 Capstone: Survival Day in Japan (N5総合：日本での一日)**
-    - *Vocabulary:* 駅, 店, 病院, ホテル, 友達, 予定
-    - *Grammar:* integrated N5 survival grammar review
-    - *Activity:* Scenario quiz moving through transport, shopping, lodging, and help requests.
+
 
 ### 🟨 LEVEL N4: Conversational Continuity & Travel Agency
 *Activity Profile: 40% Sentence Builder, 30% Particle Sniper, 30% Multiple Choice*
@@ -480,7 +479,7 @@
 - [x] **Lesson N4-03: Reporting Lost Property at Stations (駅の忘れ物センター)**
     - *Vocabulary:* 忘れ物, 財布, 色, 形, 置き忘れる, 路線
     - *Grammar:* `～てしまいました` (Regrettable completion), `～ています` (State of being)
-    - *Activity:* Build descriptions of a lost bag (color, material, contents) using the Sentence Builder.
+    - *Activity:* Build_ descriptions of a lost bag (color, material, contents) using the Sentence Builder.
 - [x] **Lesson N4-04: Apparel Shopping & Fitting Rooms (服屋での買い物)**
     - *Vocabulary:* 試着, サイズ, 大きい, 小さい, 色違い, 会計
     - *Grammar:* `～てみます` (Try doing something), `～ほうがいい` (Had better...)

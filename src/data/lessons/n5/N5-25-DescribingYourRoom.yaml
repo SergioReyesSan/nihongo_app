@@ -1,0 +1,400 @@
+id: N5-25
+level: N5
+title: Describing Your Room (部屋の説明)
+scenario: Using adjectives to describe the characteristics of a room.
+canDoStatements:
+  - Use i-adjectives and na-adjectives with "です" to describe rooms.
+  - Express qualities like size, brightness, and cleanliness.
+culturalNotes:
+  - A "kirei" (clean/beautiful) room is highly valued in Japanese culture.
+grammarDetails:
+  - pattern: 形容詞 + です
+    meaning: It is [adjective].
+    example:
+      kanji: 部屋は広いです。
+      hiragana: へやはひろいです。
+      romaji: heya wa hiroi desu.
+      english: The room is spacious.
+    grammarPoints:
+      - i-adjectives
+      - na-adjectives
+vocabulary:
+  - kanji: 広い
+    hiragana: ひろい
+    romaji: hiroi
+    english: spacious/wide
+  - kanji: 狭い
+    hiragana: せまい
+    romaji: semai
+    english: narrow/small
+  - kanji: 明るい
+    hiragana: あかるい
+    romaji: akarui
+    english: bright
+  - kanji: 暗い
+    hiragana: くらい
+    romaji: kurai
+    english: dark
+  - kanji: きれい
+    hiragana: きれい
+    romaji: kirei
+    english: clean/beautiful (na-adj)
+  - kanji: 静か
+    hiragana: しずか
+    romaji: shizuka
+    english: quiet (na-adj)
+  - kanji: 大きい
+    hiragana: おおきい
+    romaji: ookii
+    english: big
+  - kanji: 小さい
+    hiragana: ちいさい
+    romaji: chiisai
+    english: small
+  - kanji: 新しい
+    hiragana: あたらしい
+    romaji: atarashii
+    english: new
+  - kanji: 古い
+    hiragana: ふるい
+    romaji: furui
+    english: old
+practiceLines:
+  - kanji: 部屋は明るいです。
+    hiragana: へやはあかるいです。
+    romaji: heya wa akarui desu.
+    english: The room is bright.
+  - kanji: 部屋はきれいです。
+    hiragana: へやはきれいです。
+    romaji: heya wa kirei desu.
+    english: The room is clean.
+  - kanji: 部屋は広いです。
+    hiragana: へやはひろいです。
+    romaji: heya wa hiroi desu.
+    english: The room is spacious.
+  - kanji: 部屋は狭いです。
+    hiragana: へやはせまいです。
+    romaji: heya wa semai desu.
+    english: The room is narrow.
+  - kanji: 部屋は暗いです。
+    hiragana: へやはくらいです。
+    romaji: heya wa kurai desu.
+    english: The room is dark.
+  - kanji: 部屋は静かです。
+    hiragana: へやはしずかです。
+    romaji: heya wa shizuka desu.
+    english: The room is quiet.
+  - kanji: 部屋は大きいです。
+    hiragana: へやはおおきいです。
+    romaji: heya wa ookii desu.
+    english: The room is big.
+  - kanji: 部屋は小さいです。
+    hiragana: へやはちいさいです。
+    romaji: heya wa chiisai desu.
+    english: The room is small.
+  - kanji: 部屋は新しいです。
+    hiragana: へやはあたらしいです。
+    romaji: heya wa atarashii desu.
+    english: The room is new.
+  - kanji: 部屋は古いです。
+    hiragana: へやはふるいです。
+    romaji: heya wa furui desu.
+    english: The room is old.
+activities:
+  - id: n5-25-adjective-choice
+    type: multiple_choice
+    prompt: Which sentence means "The room is quiet"?
+    options:
+      - id: correct
+        choice:
+          kanji: 部屋は静かです。
+          hiragana: へやはしずかです。
+          romaji: heya wa shizuka desu.
+          english: The room is quiet.
+        isCorrect: true
+        feedback: Correct! "静か" is a na-adjective, so it uses "です" directly.
+      - id: distractor1
+        choice:
+          kanji: 部屋は静いです。
+          hiragana: へやはしずいです。
+          romaji: heya wa shizui desu.
+          english: The room is quiet. (Incorrect conjugation)
+        isCorrect: false
+        feedback: Incorrect. "静か" is a na-adjective, it does not follow i-adjective conjugation.
+      - id: distractor2
+        choice:
+          kanji: 部屋は明るいです。
+          hiragana: へやはあかるいです。
+          romaji: heya wa akarui desu.
+          english: The room is bright. (Wrong adjective)
+        isCorrect: false
+        feedback: Incorrect. "明るい" means "bright".
+  - id: n5-25-description-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "This room is narrow."'
+    target:
+      kanji: この部屋は狭いです。
+      hiragana: このへやはせまいです。
+      romaji: kono heya wa semai desu.
+      english: This room is narrow.
+    tokens:
+      - id: t1
+        line:
+          kanji: この部屋は
+          hiragana: このへやは
+          romaji: kono heya wa
+          english: this room (topic)
+      - id: t2
+        line:
+          kanji: 狭いです
+          hiragana: せまいです
+          romaji: semai desu
+          english: is narrow
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct! You described the room accurately.
+  - id: n5-25-bright-choice
+    type: multiple_choice
+    prompt: Which word means "bright"?
+    options:
+      - id: correct
+        choice:
+          kanji: 明るい
+          hiragana: あかるい
+          romaji: akarui
+          english: bright
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 暗い
+          hiragana: くらい
+          romaji: kurai
+          english: dark
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor2
+        choice:
+          kanji: 広い
+          hiragana: ひろい
+          romaji: hiroi
+          english: spacious
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor3
+        choice:
+          kanji: 狭い
+          hiragana: せまい
+          romaji: semai
+          english: narrow
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-25-small-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "The room is small."'
+    target:
+      kanji: 部屋は小さいです。
+      hiragana: へやはちいさいです。
+      romaji: heya wa chiisai desu.
+      english: The room is small.
+    tokens:
+      - id: t1
+        line:
+          kanji: 部屋は
+          hiragana: へやは
+          romaji: heya wa
+          english: room (topic)
+      - id: t2
+        line:
+          kanji: 小さいです
+          hiragana: ちいさいです
+          romaji: chiisai desu
+          english: is small
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-25-quiet-choice
+    type: multiple_choice
+    prompt: Which word means "quiet"?
+    options:
+      - id: correct
+        choice:
+          kanji: 静か
+          hiragana: しずか
+          romaji: shizuka
+          english: quiet
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: きれい
+          hiragana: きれい
+          romaji: kirei
+          english: clean
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor2
+        choice:
+          kanji: 賑やか
+          hiragana: にぎやか
+          romaji: nigiyaka
+          english: lively
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor3
+        choice:
+          kanji: 不便
+          hiragana: ふべん
+          romaji: fuben
+          english: inconvenient
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-25-new-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "The room is new."'
+    target:
+      kanji: 部屋は新しいです。
+      hiragana: へやはあたらしいです。
+      romaji: heya wa atarashii desu.
+      english: The room is new.
+    tokens:
+      - id: t1
+        line:
+          kanji: 部屋は
+          hiragana: へやは
+          romaji: heya wa
+          english: room (topic)
+      - id: t2
+        line:
+          kanji: 新しいです
+          hiragana: あたらしいです
+          romaji: atarashii desu
+          english: is new
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-25-big-choice
+    type: multiple_choice
+    prompt: Which word means "big"?
+    options:
+      - id: correct
+        choice:
+          kanji: 大きい
+          hiragana: おおきい
+          romaji: ookii
+          english: big
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 小さい
+          hiragana: ちいさい
+          romaji: chiisai
+          english: small
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor2
+        choice:
+          kanji: 広い
+          hiragana: ひろい
+          romaji: hiroi
+          english: spacious
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor3
+        choice:
+          kanji: 狭い
+          hiragana: せまい
+          romaji: semai
+          english: narrow
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-25-dark-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "The room is dark."'
+    target:
+      kanji: 部屋は暗いです。
+      hiragana: へやはくらいです。
+      romaji: heya wa kurai desu.
+      english: The room is dark.
+    tokens:
+      - id: t1
+        line:
+          kanji: 部屋は
+          hiragana: へやは
+          romaji: heya wa
+          english: room (topic)
+      - id: t2
+        line:
+          kanji: 暗いです
+          hiragana: くらいです
+          romaji: kurai desu
+          english: is dark
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-25-clean-choice
+    type: multiple_choice
+    prompt: Which word means "clean"?
+    options:
+      - id: correct
+        choice:
+          kanji: きれい
+          hiragana: きれい
+          romaji: kirei
+          english: clean
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 静か
+          hiragana: しずか
+          romaji: shizuka
+          english: quiet
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor2
+        choice:
+          kanji: 明るい
+          hiragana: あかるい
+          romaji: akarui
+          english: bright
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor3
+        choice:
+          kanji: 広い
+          hiragana: ひろい
+          romaji: hiroi
+          english: spacious
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-25-narrow-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "The room is narrow."'
+    target:
+      kanji: 部屋は狭いです。
+      hiragana: へやはせまいです。
+      romaji: heya wa semai desu.
+      english: The room is narrow.
+    tokens:
+      - id: t1
+        line:
+          kanji: 部屋は
+          hiragana: へやは
+          romaji: heya wa
+          english: room (topic)
+      - id: t2
+        line:
+          kanji: 狭いです
+          hiragana: せまいです
+          romaji: semai desu
+          english: is narrow
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!

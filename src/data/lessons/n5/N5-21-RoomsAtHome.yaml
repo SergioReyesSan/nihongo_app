@@ -1,0 +1,404 @@
+id: N5-21
+level: N5
+title: Rooms at Home (家の部屋)
+scenario: Locating items and rooms in a house.
+canDoStatements:
+  - Use "～にあります" to describe the location of things.
+  - Identify common rooms in a house.
+culturalNotes:
+  - In Japanese houses, the "genkan" (entrance) is a very important area where you take off your shoes.
+grammarDetails:
+  - pattern: ～にあります
+    meaning: There is/are [something] in [place].
+    example:
+      kanji: 部屋にあります。
+      hiragana: へやにあります。
+      romaji: heya ni arimasu.
+      english: It is in the room.
+    grammarPoints:
+      - ～にあります
+vocabulary:
+  - kanji: 部屋
+    hiragana: へや
+    romaji: heya
+    english: room
+  - kanji: 台所
+    hiragana: だいどころ
+    romaji: daidokoro
+    english: kitchen
+  - kanji: トイレ
+    hiragana: といれ
+    romaji: toire
+    english: toilet
+  - kanji: 玄関
+    hiragana: げんかん
+    romaji: genkan
+    english: entrance
+  - kanji: 窓
+    hiragana: まど
+    romaji: mado
+    english: window
+  - kanji: ドア
+    hiragana: どあ
+    romaji: doa
+    english: door
+practiceLines:
+  - kanji: トイレはどこですか。
+    hiragana: といれはどこですか。
+    romaji: toire wa doko desu ka.
+    english: Where is the toilet?
+  - kanji: 窓があります。
+    hiragana: まどがあります。
+    romaji: mado ga arimasu.
+    english: There is a window.
+  - kanji: 玄関にあります。
+    hiragana: げんかんにあります。
+    romaji: genkan ni arimasu.
+    english: It is in the entrance.
+  - kanji: ドアはどこですか。
+    hiragana: どあはどこですか。
+    romaji: doa wa doko desu ka.
+    english: Where is the door?
+  - kanji: 台所にあります。
+    hiragana: だいどころにあります。
+    romaji: daidokoro ni arimasu.
+    english: It is in the kitchen.
+  - kanji: 部屋に窓があります。
+    hiragana: へやにまどがあります。
+    romaji: heya ni mado ga arimasu.
+    english: There is a window in the room.
+  - kanji: トイレはどこにありますか。
+    hiragana: といれはどこにありますか。
+    romaji: toire wa doko ni arimasu ka.
+    english: Where is the toilet located?
+  - kanji: 玄関にドアがあります。
+    hiragana: げんかんにどあがあります。
+    romaji: genkan ni doa ga arimasu.
+    english: There is a door at the entrance.
+  - kanji: 部屋にあります。
+    hiragana: へやにあります。
+    romaji: heya ni arimasu.
+    english: It is in the room.
+  - kanji: 窓はどこですか。
+    hiragana: まどはどこですか。
+    romaji: mado wa doko desu ka.
+    english: Where is the window?
+activities:
+  - id: n5-21-room-location-choice
+    type: multiple_choice
+    prompt: Which sentence correctly says "The toilet is in the room"?
+    options:
+      - id: correct
+        choice:
+          kanji: トイレは部屋にあります。
+          hiragana: といれはへやにあります。
+          romaji: toire wa heya ni arimasu.
+          english: The toilet is in the room.
+        isCorrect: true
+        feedback: Correct! "部屋に" correctly uses the location particle "に".
+      - id: distractor1
+        choice:
+          kanji: トイレは部屋をあります。
+          hiragana: といれはへやをあります。
+          romaji: toire wa heya o arimasu.
+          english: The toilet is in the room. (Incorrect particle)
+        isCorrect: false
+        feedback: Incorrect. "に" is used for location of existence, not "を".
+      - id: distractor2
+        choice:
+          kanji: トイレは部屋です。
+          hiragana: といれはへやです。
+          romaji: toire wa heya desu.
+          english: The toilet is a room.
+        isCorrect: false
+        feedback: Incorrect. This means "The toilet is a room."
+  - id: n5-21-item-existence-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "The window is in the kitchen."'
+    target:
+      kanji: 窓は台所にあります。
+      hiragana: まどはだいどころにあります。
+      romaji: mado wa daidokoro ni arimasu.
+      english: The window is in the kitchen.
+    tokens:
+      - id: t1
+        line:
+          kanji: 窓は
+          hiragana: まどは
+          romaji: mado wa
+          english: window (topic)
+      - id: t2
+        line:
+          kanji: 台所に
+          hiragana: だいどころに
+          romaji: daidokoro ni
+          english: in the kitchen
+      - id: t3
+        line:
+          kanji: あります
+          hiragana: あります
+          romaji: arimasu
+          english: is/exists
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Correct! "台所に" uses the location particle "に".
+  - id: n5-21-entrance-location-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "It is in the entrance."'
+    target:
+      kanji: 玄関にあります。
+      hiragana: げんかんにあります。
+      romaji: genkan ni arimasu.
+      english: It is in the entrance.
+    tokens:
+      - id: t1
+        line:
+          kanji: 玄関に
+          hiragana: げんかんに
+          romaji: genkan ni
+          english: in the entrance
+      - id: t2
+        line:
+          kanji: あります
+          hiragana: あります
+          romaji: arimasu
+          english: is/exists
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-21-door-where-choice
+    type: multiple_choice
+    prompt: Where is the door?
+    options:
+      - id: correct
+        choice:
+          kanji: ドアはどこですか。
+          hiragana: どあはどこですか。
+          romaji: doa wa doko desu ka.
+          english: Where is the door?
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: ドアはどこにあります。
+          hiragana: どあはどこにあります。
+          romaji: doa wa doko ni arimasu.
+          english: The door is where. (Grammatically incomplete)
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor2
+        choice:
+          kanji: ドアはどこをあります。
+          hiragana: どあはどこをあります。
+          romaji: doa wa doko o arimasu.
+          english: The door exists where (wrong particle).
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor3
+        choice:
+          kanji: ドアはどこにいます。
+          hiragana: どあはどこにいます。
+          romaji: doa wa doko ni imasu.
+          english: The door is where (wrong verb for objects).
+        isCorrect: false
+        feedback: Incorrect. "います" is for living things.
+  - id: n5-21-room-window-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "There is a window in the room."'
+    target:
+      kanji: 部屋に窓があります。
+      hiragana: へやにまどがあります。
+      romaji: heya ni mado ga arimasu.
+      english: There is a window in the room.
+    tokens:
+      - id: t1
+        line:
+          kanji: 部屋に
+          hiragana: へやに
+          romaji: heya ni
+          english: in the room
+      - id: t2
+        line:
+          kanji: 窓が
+          hiragana: まどが
+          romaji: mado ga
+          english: a window
+      - id: t3
+        line:
+          kanji: あります
+          hiragana: あります
+          romaji: arimasu
+          english: is/exists
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Correct!
+  - id: n5-21-kitchen-vocab-choice
+    type: multiple_choice
+    prompt: Which means "kitchen"?
+    options:
+      - id: correct
+        choice:
+          kanji: 台所
+          hiragana: だいどころ
+          romaji: daidokoro
+          english: kitchen
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 部屋
+          hiragana: へや
+          romaji: heya
+          english: room
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor2
+        choice:
+          kanji: 玄関
+          hiragana: げんかん
+          romaji: genkan
+          english: entrance
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor3
+        choice:
+          kanji: トイレ
+          hiragana: といれ
+          romaji: toire
+          english: toilet
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-21-toilet-where-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "Where is the toilet?"'
+    target:
+      kanji: トイレはどこですか。
+      hiragana: といれはどこですか。
+      romaji: toire wa doko desu ka.
+      english: Where is the toilet?
+    tokens:
+      - id: t1
+        line:
+          kanji: トイレは
+          hiragana: といれは
+          romaji: toire wa
+          english: toilet (topic)
+      - id: t2
+        line:
+          kanji: どこですか
+          hiragana: どこですか
+          romaji: doko desu ka
+          english: where is it?
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-21-existence-verb-choice
+    type: multiple_choice
+    prompt: Which verb is used for objects/things?
+    options:
+      - id: correct
+        choice:
+          kanji: あります
+          hiragana: あります
+          romaji: arimasu
+          english: is/exists (inanimate)
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: います
+          hiragana: います
+          romaji: imasu
+          english: is/exists (animate)
+        isCorrect: false
+        feedback: Incorrect. "います" is for living things.
+      - id: distractor2
+        choice:
+          kanji: なります
+          hiragana: なります
+          romaji: narimasu
+          english: to become
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor3
+        choice:
+          kanji: みます
+          hiragana: みます
+          romaji: mimasu
+          english: to see
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-21-entrance-door-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "There is a door at the entrance."'
+    target:
+      kanji: 玄関にドアがあります。
+      hiragana: げんかんにどあがあります。
+      romaji: genkan ni doa ga arimasu.
+      english: There is a door at the entrance.
+    tokens:
+      - id: t1
+        line:
+          kanji: 玄関に
+          hiragana: げんかんに
+          romaji: genkan ni
+          english: at the entrance
+      - id: t2
+        line:
+          kanji: ドアが
+          hiragana: どあが
+          romaji: doa ga
+          english: a door
+      - id: t3
+        line:
+          kanji: あります
+          hiragana: あります
+          romaji: arimasu
+          english: is/exists
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Correct!
+  - id: n5-21-window-vocab-choice
+    type: multiple_choice
+    prompt: Which means "window"?
+    options:
+      - id: correct
+        choice:
+          kanji: 窓
+          hiragana: まど
+          romaji: mado
+          english: window
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: ドア
+          hiragana: どあ
+          romaji: doa
+          english: door
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor2
+        choice:
+          kanji: 部屋
+          hiragana: へや
+          romaji: heya
+          english: room
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor3
+        choice:
+          kanji: 玄関
+          hiragana: げんかん
+          romaji: genkan
+          english: entrance
+        isCorrect: false
+        feedback: Incorrect.

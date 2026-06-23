@@ -1,0 +1,460 @@
+id: N5-19
+level: N5
+title: School Timetable (学校の時間割)
+scenario: Reading a simple school schedule.
+canDoStatements:
+  - Use "～があります" to describe existence/events.
+  - Understand basic school-related vocabulary in a schedule.
+culturalNotes:
+  - School schedules in Japan are often very structured, with specific times for classes and breaks.
+grammarDetails:
+  - pattern: ～があります
+    meaning: There is/are [something].
+    example:
+      kanji: 授業があります。
+      hiragana: じゅぎょうがあります。
+      romaji: jugyou ga arimasu.
+      english: There is a class.
+grammarPoints:
+  - ～があります
+vocabulary:
+  - kanji: 授業
+    hiragana: じゅぎょう
+    romaji: jugyou
+    english: class
+  - kanji: 休み
+    hiragana: やすみ
+    romaji: yasumi
+    english: break/holiday
+  - kanji: 試験
+    hiragana: しけん
+    romaji: shiken
+    english: exam
+  - kanji: 宿題
+    hiragana: しゅくだい
+    romaji: shukudai
+    english: homework
+  - kanji: 教室
+    hiragana: きょうしつ
+    romaji: kyoushitsu
+    english: classroom
+  - kanji: 図書館
+    hiragana: としょかん
+    romaji: toshokan
+    english: library
+  - kanji: 何時
+    hiragana: なんじ
+    romaji: nanji
+    english: what time
+  - kanji: 勉強
+    hiragana: べんきょう
+    romaji: benkyou
+    english: study
+  - kanji: 休み時間
+    hiragana: やすみじかん
+    romaji: yasumi jikan
+    english: break time
+  - kanji: 毎日
+    hiragana: まいにち
+    romaji: mainichi
+    english: every day
+practiceLines:
+  - kanji: 九時に授業があります。
+    hiragana: くじにじゅぎょうがあります。
+    romaji: kuji ni jugyou ga arimasu.
+    english: There is a class at 9:00.
+  - kanji: 教室にあります。
+    hiragana: きょうしつにあります。
+    romaji: kyoushitsu ni arimasu.
+    english: It is in the classroom.
+  - kanji: 十時に休みがあります。
+    hiragana: じゅうじにやすみがあります。
+    romaji: juuji ni yasumi ga arimasu.
+    english: There is a break at 10:00.
+  - kanji: 十一時に授業があります。
+    hiragana: じゅういちじにじゅぎょうがあります。
+    romaji: juuichiji ni jugyou ga arimasu.
+    english: There is a class at 11:00.
+  - kanji: 図書館にいます。
+    hiragana: としょかんにいます。
+    romaji: toshokan ni imasu.
+    english: I am in the library.
+  - kanji: 宿題があります。
+    hiragana: しゅくだいがあります。
+    romaji: shukudai ga arimasu.
+    english: There is homework.
+  - kanji: 試験があります。
+    hiragana: しけんがあります。
+    romaji: shiken ga arimasu.
+    english: There is an exam.
+  - kanji: 何時に休みがありますか。
+    hiragana: なんじにやすみがありますか。
+    romaji: nanji ni yasumi ga arimasu ka.
+    english: At what time is there a break?
+  - kanji: 九時に勉強します。
+    hiragana: くじにべんきょうします。
+    romaji: kuji ni benkyou shimasu.
+    english: I study at 9:00.
+  - kanji: 休み時間は十時です。
+    hiragana: やすみじかんはじゅうじです。
+    romaji: yasumi jikan wa juuji desu.
+    english: Break time is 10:00.
+activities:
+  - id: n5-19-timetable-reading
+    type: reading_matrix
+    prompt: Read the timetable and answer the questions.
+    passage:
+      - kanji: "九時: 授業"
+        hiragana: "くじ: じゅぎょう"
+        romaji: "kuji: jugyou"
+        english: "9:00: Class"
+      - kanji: "十時: 休み"
+        hiragana: "じゅうじ: やすみ"
+        romaji: "juuji: yasumi"
+        english: "10:00: Break"
+      - kanji: "十一時: 授業"
+        hiragana: "じゅういちじ: じゅぎょう"
+        romaji: "juuichiji: jugyou"
+        english: "11:00: Class"
+    questions:
+      - id: q1
+        line:
+          kanji: 九時
+          hiragana: くじ
+          romaji: kuji
+          english: 9:00
+        prompt: What is at 9:00?
+        options:
+          - id: opt1
+            choice:
+              kanji: 授業
+              hiragana: じゅぎょう
+              romaji: jugyou
+              english: class
+            isCorrect: true
+            feedback: Correct! At 9:00, there is a class.
+          - id: opt2
+            choice:
+              kanji: 休み
+              hiragana: やすみ
+              romaji: yasumi
+              english: break
+            isCorrect: false
+            feedback: Incorrect. Break is at 10:00.
+          - id: opt3
+            choice:
+              kanji: 試験
+              hiragana: しけん
+              romaji: shiken
+              english: exam
+            isCorrect: false
+            feedback: Incorrect. No exam is listed.
+      - id: q2
+        line:
+          kanji: 十時
+          hiragana: じゅうじ
+          romaji: juuji
+          english: 10:00
+        prompt: What is at 10:00?
+        options:
+          - id: opt1
+            choice:
+              kanji: 休み
+              hiragana: やすみ
+              romaji: yasumi
+              english: break
+            isCorrect: true
+            feedback: Correct! At 10:00, there is a break.
+          - id: opt2
+            choice:
+              kanji: 授業
+              hiragana: じゅぎょう
+              romaji: jugyou
+              english: class
+            isCorrect: false
+            feedback: Incorrect. Class is at 9:00 and 11:00.
+          - id: opt3
+            choice:
+              kanji: 図書館
+              hiragana: としょかん
+              romaji: toshokan
+              english: library
+            isCorrect: false
+            feedback: Incorrect. The library is a place, not a scheduled event here.
+  - id: n5-19-what-time-mc
+    type: multiple_choice
+    prompt: Which word means "what time"?
+    options:
+      - id: nanji-correct
+        choice:
+          kanji: 何時
+          hiragana: なんじ
+          romaji: nanji
+          english: what time
+        isCorrect: true
+        feedback: Correct!
+      - id: nan-sai-distractor
+        choice:
+          kanji: 何歳
+          hiragana: なんさい
+          romaji: nan-sai
+          english: how old
+        isCorrect: false
+        feedback: Incorrect. That is "how old".
+      - id: nani-distractor
+        choice:
+          kanji: 何
+          hiragana: なに
+          romaji: nani
+          english: what
+        isCorrect: false
+        feedback: Incorrect. That is "what".
+  - id: n5-19-exam-builder
+    type: sentence_builder
+    prompt: Build the sentence "There is an exam."
+    target:
+      kanji: 試験があります。
+      hiragana: しけんがあります。
+      romaji: shiken ga arimasu.
+      english: There is an exam.
+    tokens:
+      - id: t1
+        line:
+          kanji: 試験
+          hiragana: しけん
+          romaji: shiken
+          english: exam
+      - id: t2
+        line:
+          kanji: が
+          hiragana: が
+          romaji: ga
+          english: particle
+      - id: t3
+        line:
+          kanji: あります。
+          hiragana: あります。
+          romaji: arimasu.
+          english: there is.
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Good!
+  - id: n5-19-homework-choice
+    type: multiple_choice
+    prompt: Choose "homework".
+    options:
+      - id: shukudai-correct
+        choice:
+          kanji: 宿題
+          hiragana: しゅくだい
+          romaji: shukudai
+          english: homework
+        isCorrect: true
+        feedback: Correct!
+      - id: jugyou-distractor
+        choice:
+          kanji: 授業
+          hiragana: じゅぎょう
+          romaji: jugyou
+          english: class
+        isCorrect: false
+        feedback: Incorrect.
+      - id: yasumi-distractor
+        choice:
+          kanji: 休み
+          hiragana: やすみ
+          romaji: yasumi
+          english: break
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-19-library-builder
+    type: sentence_builder
+    prompt: Build the sentence "I am in the library."
+    target:
+      kanji: 図書館にいます。
+      hiragana: としょかんにいます。
+      romaji: toshokan ni imasu.
+      english: I am in the library.
+    tokens:
+      - id: t1
+        line:
+          kanji: 図書館
+          hiragana: としょかん
+          romaji: toshokan
+          english: library
+      - id: t2
+        line:
+          kanji: に
+          hiragana: に
+          romaji: ni
+          english: in/at
+      - id: t3
+        line:
+          kanji: います。
+          hiragana: います。
+          romaji: imasu.
+          english: am.
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Correct!
+  - id: n5-19-classroom-mc
+    type: multiple_choice
+    prompt: Which word means "classroom"?
+    options:
+      - id: kyoushitsu-correct
+        choice:
+          kanji: 教室
+          hiragana: きょうしつ
+          romaji: kyoushitsu
+          english: classroom
+        isCorrect: true
+        feedback: Correct!
+      - id: toshokan-distractor
+        choice:
+          kanji: 図書館
+          hiragana: としょかん
+          romaji: toshokan
+          english: library
+        isCorrect: false
+        feedback: Incorrect. That is library.
+      - id: kaisha-distractor
+        choice:
+          kanji: 会社
+          hiragana: かいしゃ
+          romaji: kaisha
+          english: company
+        isCorrect: false
+        feedback: Incorrect. That is company.
+  - id: n5-19-study-builder
+    type: sentence_builder
+    prompt: Build the sentence "I study at 9:00."
+    target:
+      kanji: 九時に勉強します。
+      hiragana: くじにべんきょうします。
+      romaji: kuji ni benkyou shimasu.
+      english: I study at 9:00.
+    tokens:
+      - id: t1
+        line:
+          kanji: 九時に
+          hiragana: くじに
+          romaji: kuji ni
+          english: at 9:00
+      - id: t2
+        line:
+          kanji: 勉強
+          hiragana: べんきょう
+          romaji: benkyou
+          english: study
+      - id: t3
+        line:
+          kanji: します。
+          hiragana: します。
+          romaji: shimasu.
+          english: do.
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Correct!
+  - id: n5-19-break-choice
+    type: multiple_choice
+    prompt: Choose "break".
+    options:
+      - id: yasumi-correct
+        choice:
+          kanji: 休み
+          hiragana: やすみ
+          romaji: yasumi
+          english: break
+        isCorrect: true
+        feedback: Correct!
+      - id: jugyou-distractor
+        choice:
+          kanji: 授業
+          hiragana: じゅぎょう
+          romaji: jugyou
+          english: class
+        isCorrect: false
+        feedback: Incorrect.
+      - id: shiken-distractor
+        choice:
+          kanji: 試験
+          hiragana: しけん
+          romaji: shiken
+          english: exam
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-19-class-builder
+    type: sentence_builder
+    prompt: Build the sentence "There is a class."
+    target:
+      kanji: 授業があります。
+      hiragana: じゅぎょうがあります。
+      romaji: jugyou ga arimasu.
+      english: There is a class.
+    tokens:
+      - id: t1
+        line:
+          kanji: 授業
+          hiragana: じゅぎょう
+          romaji: jugyou
+          english: class
+      - id: t2
+        line:
+          kanji: が
+          hiragana: が
+          romaji: ga
+          english: particle
+      - id: t3
+        line:
+          kanji: あります。
+          hiragana: あります。
+          romaji: arimasu.
+          english: there is.
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Good!
+  - id: n5-19-what-time-sniper
+    type: particle_sniper
+    prompt: Select the correct particle.
+    target:
+      kanji: 九時に勉強します。
+      hiragana: くじにべんきょうします。
+      romaji: kuji ni benkyou shimasu.
+      english: I study at 9:00.
+    beforeGap:
+      kanji: 九時
+      hiragana: くじ
+      romaji: kuji
+      english: 9:00
+    afterGap:
+      kanji: 勉強します。
+      hiragana: べんきょうします。
+      romaji: benkyou shimasu.
+      english: study.
+    choices:
+      - id: ni-correct
+        particle: に
+        romaji: ni
+        isCorrect: true
+        explanation: に is used to indicate a specific point in time.
+        feedback: Correct!
+      - id: wo-distractor
+        particle: を
+        romaji: wo
+        isCorrect: false
+        explanation: を is an object marker.
+        feedback: Try again.
+      - id: wa-distractor
+        particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は is a topic marker.
+        feedback: Try again.

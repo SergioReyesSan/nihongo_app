@@ -1,0 +1,395 @@
+id: N5-17
+level: N5
+title: Evening Routine (夜の生活)
+scenario: Describing things you do in the evening.
+canDoStatements:
+  - Use the object marker "を" with verbs.
+  - Describe common evening activities.
+culturalNotes:
+  - Taking a bath (お風呂に入る) is a very common part of the evening routine in Japan.
+grammarDetails:
+  - pattern: ～をします
+    meaning: To do something.
+    example:
+      kanji: 勉強をします。
+      hiragana: べんきょうをします。
+      romaji: benkyou o shimasu.
+      english: I study.
+grammarPoints:
+  - ～をします
+vocabulary:
+  - kanji: 帰る
+    hiragana: かえる
+    romaji: kaeru
+    english: to return
+  - kanji: 勉強する
+    hiragana: べんきょうする
+    romaji: benkyou suru
+    english: to study
+  - kanji: 見る
+    hiragana: みる
+    romaji: miru
+    english: to see/watch
+  - kanji: 聞く
+    hiragana: きく
+    romaji: kiku
+    english: to listen
+  - kanji: お風呂
+    hiragana: おふろ
+    romaji: ofuro
+    english: bath
+  - kanji: 寝る
+    hiragana: ねる
+    romaji: neru
+    english: to sleep
+  - kanji: 晩ごはん
+    hiragana: ばんごはん
+    romaji: bangohan
+    english: dinner
+  - kanji: 本
+    hiragana: ほん
+    romaji: hon
+    english: book
+  - kanji: 読む
+    hiragana: よむ
+    romaji: yomu
+    english: to read
+  - kanji: 音楽
+    hiragana: おんがく
+    romaji: ongaku
+    english: music
+  - kanji: 部屋
+    hiragana: へや
+    romaji: heya
+    english: room
+  - kanji: 夜
+    hiragana: よる
+    romaji: yoru
+    english: night
+  - kanji: 早く
+    hiragana: はやく
+    romaji: hayaku
+    english: early
+  - kanji: 遅く
+    hiragana: おそく
+    romaji: osoku
+    english: late
+  - kanji: 毎日
+    hiragana: まいにち
+    romaji: mainichi
+    english: every day
+practiceLines:
+  - kanji: 家に帰ります。
+    hiragana: いえにかえります。
+    romaji: ie ni kaerimasu.
+    english: I return home.
+  - kanji: テレビを見ます。
+    hiragana: てれびをみます。
+    romaji: terebi o mimasu.
+    english: I watch TV.
+  - kanji: 晩ごはんを食べます。
+    hiragana: ばんごはんをたべます。
+    romaji: bangohan o tabemasu.
+    english: I eat dinner.
+  - kanji: お風呂に入ります。
+    hiragana: おふろにはいります。
+    romaji: ofuro ni hairimasu.
+    english: I take a bath.
+  - kanji: 本を読みます。
+    hiragana: ほんをよみます。
+    romaji: hon o yomimasu.
+    english: I read a book.
+  - kanji: 音楽を聞きます。
+    hiragana: おんがくをききます。
+    romaji: ongaku o kikimasu.
+    english: I listen to music.
+  - kanji: 早く寝ます。
+    hiragana: はやくねます。
+    romaji: hayaku nemasu.
+    english: I sleep early.
+  - kanji: 毎日勉強します。
+    hiragana: まいにちべんきょうします。
+    romaji: mainichi benkyou shimasu.
+    english: I study every day.
+  - kanji: 夜に帰ります。
+    hiragana: よるにかえります。
+    romaji: yoru ni kaerimasu.
+    english: I return at night.
+  - kanji: 部屋にいます。
+    hiragana: へやにいます。
+    romaji: heya ni imasu.
+    english: I am in the room.
+activities:
+  - id: n5-17-evening-verb-choice
+    type: multiple_choice
+    prompt: Which verb means "to study"?
+    options:
+      - id: correct
+        choice:
+          kanji: 勉強する
+          hiragana: べんきょうする
+          romaji: benkyou suru
+          english: to study
+        isCorrect: true
+        feedback: Correct! 勉強する means to study.
+      - id: distractor1
+        choice:
+          kanji: 見る
+          hiragana: みる
+          romaji: miru
+          english: to watch
+        isCorrect: false
+        feedback: Incorrect. 見る means to watch or see.
+      - id: distractor2
+        choice:
+          kanji: 帰る
+          hiragana: かえる
+          romaji: kaeru
+          english: to return
+        isCorrect: false
+        feedback: Incorrect. 帰る means to return or go home.
+      - id: distractor3
+        choice:
+          kanji: 寝る
+          hiragana: ねる
+          romaji: neru
+          english: to sleep
+        isCorrect: false
+        feedback: Incorrect. 寝る means to sleep.
+  - id: n5-17-evening-sentence-builder
+    type: sentence_builder
+    prompt: Build the sentence "I watch TV."
+    target:
+      kanji: テレビを見ます。
+      hiragana: てれびをみます。
+      romaji: terebi o mimasu.
+      english: I watch TV.
+    tokens:
+      - id: t1
+        line:
+          kanji: テレビを
+          hiragana: てれびを
+          romaji: terebi o
+          english: TV (object)
+      - id: t2
+        line:
+          kanji: 見ます
+          hiragana: みます
+          romaji: mimasu
+          english: watch
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct! "テレビを" uses the object marker "を".
+  - id: n5-17-bath-mc
+    type: multiple_choice
+    prompt: Which word means "bath"?
+    options:
+      - id: ofuro-correct
+        choice:
+          kanji: お風呂
+          hiragana: おふろ
+          romaji: ofuro
+          english: bath
+        isCorrect: true
+        feedback: Correct!
+      - id: heya-distractor
+        choice:
+          kanji: 部屋
+          hiragana: へや
+          romaji: heya
+          english: room
+        isCorrect: false
+        feedback: Incorrect. That is room.
+      - id: yoru-distractor
+        choice:
+          kanji: 夜
+          hiragana: よる
+          romaji: yoru
+          english: night
+        isCorrect: false
+        feedback: Incorrect. That is night.
+  - id: n5-17-read-builder
+    type: sentence_builder
+    prompt: Build the sentence "I read a book."
+    target:
+      kanji: 本を読みます。
+      hiragana: ほんをよみます。
+      romaji: hon o yomimasu.
+      english: I read a book.
+    tokens:
+      - id: t1
+        line:
+          kanji: 本を
+          hiragana: ほんを
+          romaji: hon o
+          english: book (object)
+      - id: t2
+        line:
+          kanji: 読みます
+          hiragana: よみます
+          romaji: yomimasu
+          english: read.
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Good!
+  - id: n5-17-music-choice
+    type: multiple_choice
+    prompt: Choose "music".
+    options:
+      - id: ongaku-correct
+        choice:
+          kanji: 音楽
+          hiragana: おんがく
+          romaji: ongaku
+          english: music
+        isCorrect: true
+        feedback: Correct!
+      - id: benkyou-distractor
+        choice:
+          kanji: 勉強
+          hiragana: べんきょう
+          romaji: benkyou
+          english: study
+        isCorrect: false
+        feedback: Incorrect.
+      - id: mizu-distractor
+        choice:
+          kanji: 水
+          hiragana: みず
+          romaji: mizu
+          english: water
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-17-dinner-builder
+    type: sentence_builder
+    prompt: Build the sentence "I eat dinner."
+    target:
+      kanji: 晩ごはんを食べます。
+      hiragana: ばんごはんをたべます。
+      romaji: bangohan o tabemasu.
+      english: I eat dinner.
+    tokens:
+      - id: t1
+        line:
+          kanji: 晩ごはんを
+          hiragana: ばんごはんを
+          romaji: bangohan o
+          english: dinner
+      - id: t2
+        line:
+          kanji: 食べます
+          hiragana: たべます
+          romaji: tabemasu
+          english: eat.
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-17-sleep-mc
+    type: multiple_choice
+    prompt: Which verb means "to sleep"?
+    options:
+      - id: neru-correct
+        choice:
+          kanji: 寝る
+          hiragana: ねる
+          romaji: neru
+          english: to sleep
+        isCorrect: true
+        feedback: Correct!
+      - id: okiru-distractor
+        choice:
+          kanji: 起きる
+          hiragana: おきる
+          romaji: okiru
+          english: to wake up
+        isCorrect: false
+        feedback: Incorrect. That is to wake up.
+      - id: taberu-distractor
+        choice:
+          kanji: 食べる
+          hiragana: たべる
+          romaji: taberu
+          english: to eat
+        isCorrect: false
+        feedback: Incorrect. That is to eat.
+  - id: n5-17-study-builder
+    type: sentence_builder
+    prompt: Build the sentence "I study every day."
+    target:
+      kanji: 毎日勉強します。
+      hiragana: まいにちべんきょうします。
+      romaji: mainichi benkyou shimasu.
+      english: I study every day.
+    tokens:
+      - id: t1
+        line:
+          kanji: 毎日
+          hiragana: まいにち
+          romaji: mainichi
+          english: every day
+      - id: t2
+        line:
+          kanji: 勉強します
+          hiragana: べんきょうします
+          romaji: benkyou shimasu
+          english: study.
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Great job!
+  - id: n5-17-early-choice
+    type: multiple_choice
+    prompt: Which word means "early"?
+    options:
+      - id: hayaku-correct
+        choice:
+          kanji: 早く
+          hiragana: はやく
+          romaji: hayaku
+          english: early
+        isCorrect: true
+        feedback: Correct!
+      - id: osoku-distractor
+        choice:
+          kanji: 遅く
+          hiragana: おそく
+          romaji: osoku
+          english: late
+        isCorrect: false
+        feedback: Incorrect. That is late.
+      - id: mainichi-distractor
+        choice:
+          kanji: 毎日
+          hiragana: まいにち
+          romaji: mainichi
+          english: every day
+        isCorrect: false
+        feedback: Incorrect. That is every day.
+  - id: n5-17-night-builder
+    type: sentence_builder
+    prompt: Build the sentence "I return at night."
+    target:
+      kanji: 夜に帰ります。
+      hiragana: よるにかえります。
+      romaji: yoru ni kaerimasu.
+      english: I return at night.
+    tokens:
+      - id: t1
+        line:
+          kanji: 夜に
+          hiragana: よるに
+          romaji: yoru ni
+          english: at night
+      - id: t2
+        line:
+          kanji: 帰ります。
+          hiragana: かえります。
+          romaji: kaerimasu.
+          english: return.
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!

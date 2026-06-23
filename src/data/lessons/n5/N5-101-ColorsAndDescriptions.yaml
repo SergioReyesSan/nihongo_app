@@ -1,0 +1,548 @@
+id: N5-101
+level: N5
+title: Colors and Descriptions (色と形容詞)
+scenario: Describing objects by their color and basic qualities.
+canDoStatements:
+  - Describe colors.
+  - Use basic adjectives to describe objects.
+culturalNotes:
+  - Colors are a fundamental part of describing the world around you.
+grammarDetails:
+  - pattern: ～は～です
+    meaning: X is Y.
+    example:
+      kanji: 本は赤いです。
+      hiragana: ほんはあかいです。
+      romaji: hon wa akai desu.
+      english: The book is red.
+  - pattern: ～は～です
+    meaning: X is Y (adjective).
+    example:
+      kanji: 車は新しいです。
+      hiragana: くるまはあたらしいです。
+      romaji: kuruma wa atarashii desu.
+      english: The car is new.
+grammarPoints:
+  - ～は～です
+vocabulary:
+  - kanji: 赤
+    hiragana: あか
+    romaji: aka
+    english: red
+  - kanji: 青
+    hiragana: あお
+    romaji: ao
+    english: blue
+  - kanji: 白
+    hiragana: しろ
+    romaji: shiro
+    english: white
+  - kanji: 黒
+    hiragana: くろ
+    romaji: kuro
+    english: black
+  - kanji: 大きい
+    hiragana: おおきい
+    romaji: ookii
+    english: big
+  - kanji: 小さい
+    hiragana: ちいさい
+    romaji: chiisai
+    english: small
+  - kanji: 新しい
+    hiragana: あたらしい
+    romaji: atarashii
+    english: new
+  - kanji: 古い
+    hiragana: ふるい
+    romaji: furui
+    english: old
+  - kanji: 黄色
+    hiragana: きいろ
+    romaji: kiiro
+    english: yellow
+  - kanji: 緑
+    hiragana: みどり
+    romaji: midori
+    english: green
+  - kanji: 紫
+    hiragana: むらさき
+    romaji: murasaki
+    english: purple
+  - kanji: 茶色
+    hiragana: ちゃいろ
+    romaji: chairo
+    english: brown
+  - kanji: 美味しい
+    hiragana: おいしい
+    romaji: oishii
+    english: delicious
+  - kanji: 良い
+    hiragana: よい
+    romaji: yoi
+    english: good
+  - kanji: 悪い
+    hiragana: わるい
+    romaji: warui
+    english: bad
+  - kanji: 暑い
+    hiragana: あつい
+    romaji: atsui
+    english: hot
+  - kanji: 寒い
+    hiragana: さむい
+    romaji: samui
+    english: cold
+  - kanji: 犬
+    hiragana: いぬ
+    romaji: inu
+    english: dog
+  - kanji: 猫
+    hiragana: ねこ
+    romaji: neko
+    english: cat
+  - kanji: りんご
+    hiragana: りんご
+    romaji: ringo
+    english: apple
+  - kanji: 今日
+    hiragana: きょう
+    romaji: kyou
+    english: today
+practiceLines:
+  - kanji: 空は青いです。
+    hiragana: そらはあおいです。
+    romaji: sora wa aoii desu.
+    english: The sky is blue.
+  - kanji: 猫は白いです。
+    hiragana: ねこはしろいです。
+    romaji: neko wa shiroi desu.
+    english: The cat is white.
+  - kanji: りんごは赤いです。
+    hiragana: りんごはあかいです。
+    romaji: ringo wa akai desu.
+    english: The apple is red.
+  - kanji: 犬は黒いです。
+    hiragana: いぬはくろいです。
+    romaji: inu wa kuroi desu.
+    english: The dog is black.
+  - kanji: 本は新しいです。
+    hiragana: ほんはあたらしいです。
+    romaji: hon wa atarashii desu.
+    english: The book is new.
+  - kanji: 車は古いです。
+    hiragana: くるまはふるいです。
+    romaji: kuruma wa furui desu.
+    english: The car is old.
+  - kanji: お茶は美味しいです。
+    hiragana: おちゃはおいしいです。
+    romaji: ocha wa oishii desu.
+    english: The tea is delicious.
+  - kanji: 今日は寒いです。
+    hiragana: きょうはさむいです。
+    romaji: kyou wa samui desu.
+    english: Today is cold.
+  - kanji: 今日は暑いです。
+    hiragana: きょうはあついです。
+    romaji: kyou wa atsui desu.
+    english: Today is hot.
+  - kanji: 猫は大きいです。
+    hiragana: ねこはおおきいです。
+    romaji: neko wa ookii desu.
+    english: The cat is big.
+activities:
+  - id: n5-101-color-choice
+    type: multiple_choice
+    prompt: How do you say "blue" in Japanese?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 青
+          hiragana: あお
+          romaji: ao
+          english: blue
+        isCorrect: true
+        feedback: Correct! 青 (ao) is blue.
+      - id: opt-2
+        choice:
+          kanji: 赤
+          hiragana: あか
+          romaji: aka
+          english: red
+        isCorrect: false
+        feedback: Incorrect. 赤 (aka) is red.
+      - id: opt-3
+        choice:
+          kanji: 白
+          hiragana: しろ
+          romaji: shiro
+          english: white
+        isCorrect: false
+        feedback: Incorrect. 白 (shiro) is white.
+  - id: n5-101-old-book-builder
+    type: sentence_builder
+    prompt: "Build_  This book is old."
+    target:
+      kanji: この本は古いです。
+      hiragana: このほんはふるいです。
+      romaji: kono hon wa furui desu.
+      english: This book is old.
+    tokens:
+      - id: t1
+        line:
+          kanji: この本は
+          hiragana: このほんは
+          romaji: kono hon wa
+          english: this book is
+      - id: t2
+        line:
+          kanji: 古いです。
+          hiragana: ふるいです。
+          romaji: furui desu.
+          english: old.
+      - id: t3
+        line:
+          kanji: 新しいです。
+          hiragana: あたらしいです。
+          romaji: atarashii desu.
+          english: is new.
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Great job!
+  - id: n5-101-car-color-particle
+    type: particle_sniper
+    prompt: Choose the particle for color description.
+    target:
+      kanji: 車は赤いです。
+      hiragana: くるまはあかいです。
+      romaji: kuruma wa akai desu.
+      english: The car is red.
+    beforeGap:
+      kanji: 車
+      hiragana: くるま
+      romaji: kuruma
+      english: car
+    afterGap:
+      kanji: 赤いです。
+      hiragana: あかいです。
+      romaji: akai desu.
+      english: is red.
+    choices:
+      - particle: は
+        romaji: wa
+        isCorrect: true
+        explanation: は marks the topic (the car).
+        id: n5-101-car-color-particle-choice-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を marks a direct object.
+        id: n5-101-car-color-particle-choice-1
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject, but は is more natural for topic description here.
+        id: n5-101-car-color-particle-choice-2
+        feedback: N/A
+  - id: n5-101-big-small-choice
+    type: multiple_choice
+    prompt: Choose the word for "big".
+    options:
+      - id: opt-1
+        choice:
+          kanji: 大きい
+          hiragana: おおきい
+          romaji: ookii
+          english: big
+        isCorrect: true
+        feedback: Correct! 大きい (ookii) is big.
+      - id: opt-2
+        choice:
+          kanji: 小さい
+          hiragana: ちいさい
+          romaji: chiisai
+          english: small
+        isCorrect: false
+        feedback: Incorrect. 小さい (chiisai) is small.
+      - id: opt-3
+        choice:
+          kanji: 新しい
+          hiragana: あたらしい
+          romaji: atarashii
+          english: new
+        isCorrect: false
+        feedback: Incorrect. 新しい (atarashii) is new.
+  - id: n5-101-apple-color-builder
+    type: sentence_builder
+    prompt: 'Build_ the sentence "The apple is red."'
+    target:
+      kanji: りんごは赤いです。
+      hiragana: りんごはあかいです。
+      romaji: ringo wa akai desu.
+      english: The apple is red.
+    tokens:
+      - id: t1
+        line:
+          kanji: りんごは
+          hiragana: りんごは
+          romaji: ringo wa
+          english: the apple is
+      - id: t2
+        line:
+          kanji: 赤いです。
+          hiragana: あかいです。
+          romaji: akai desu.
+          english: red.
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Great job!
+  - id: n5-101-cat-color-choice
+    type: multiple_choice
+    prompt: Choose the sentence that says "The cat is white."
+    options:
+      - id: n5-101-cat-white-correct
+        choice:
+          kanji: 猫は白いです。
+          hiragana: ねこはしろいです。
+          romaji: neko wa shiroi desu.
+          english: The cat is white.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-101-cat-white-distractor-1
+        choice:
+          kanji: 猫は青いです。
+          hiragana: ねこはあおいです。
+          romaji: neko wa aoii desu.
+          english: The cat is blue.
+        isCorrect: false
+        feedback: Incorrect color.
+      - id: n5-101-cat-white-distractor-2
+        choice:
+          kanji: 猫は小さいです。
+          hiragana: ねこはちいさいです。
+          romaji: neko wa chiisai desu.
+          english: The cat is small.
+        isCorrect: false
+        feedback: This describes size, not color.
+  - id: n5-101-dog-color-builder
+    type: sentence_builder
+    prompt: 'Build_ the sentence "The dog is black."'
+    target:
+      kanji: 犬は黒いです。
+      hiragana: いぬはくろいです。
+      romaji: inu wa kuroi desu.
+      english: The dog is black.
+    tokens:
+      - id: t1
+        line:
+          kanji: 犬は
+          hiragana: いぬは
+          romaji: inu wa
+          english: the dog is
+      - id: t2
+        line:
+          kanji: 黒いです。
+          hiragana: くろいです。
+          romaji: kuroi desu.
+          english: black.
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Well done!
+  - id: n5-101-book-new-choice
+    type: multiple_choice
+    prompt: Which one says "The book is new"?
+    options:
+      - id: n5-101-book-new-correct
+        choice:
+          kanji: 本は新しいです。
+          hiragana: ほんはあたらしいです。
+          romaji: hon wa atarashii desu.
+          english: The book is new.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-101-book-new-distractor-1
+        choice:
+          kanji: 本は古いです。
+          hiragana: ほんはふるいです。
+          romaji: hon wa furui desu.
+          english: The book is old.
+        isCorrect: false
+        feedback: This says the book is old.
+      - id: n5-101-book-new-distractor-2
+        choice:
+          kanji: 本は小さいです。
+          hiragana: ほんはちいさいです。
+          romaji: hon wa chiisai desu.
+          english: The book is small.
+        isCorrect: false
+        feedback: This says the book is small.
+  - id: n5-101-car-old-builder
+    type: sentence_builder
+    prompt: 'Build_ the sentence "The car is old."'
+    target:
+      kanji: 車は古いです。
+      hiragana: くるまはふるいです。
+      romaji: kuruma wa furui desu.
+      english: The car is old.
+    tokens:
+      - id: t1
+        line:
+          kanji: 車は
+          hiragana: くるまは
+          romaji: kuruma wa
+          english: the car is
+      - id: t2
+        line:
+          kanji: 古いです。
+          hiragana: ふるいです。
+          romaji: furui desu.
+          english: old.
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Good job!
+  - id: n5-101-tea-delicious-choice
+    type: multiple_choice
+    prompt: Choose "The tea is delicious."
+    options:
+      - id: n5-101-tea-delicious-correct
+        choice:
+          kanji: お茶は美味しいです。
+          hiragana: おちゃはおいしいです。
+          romaji: ocha wa oishii desu.
+          english: The tea is delicious.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-101-tea-delicious-distractor-1
+        choice:
+          kanji: お茶は悪いです。
+          hiragana: おちゃはわるいです。
+          romaji: ocha wa warui desu.
+          english: The tea is bad.
+        isCorrect: false
+        feedback: This says the tea is bad.
+      - id: n5-101-tea-delicious-distractor-2
+        choice:
+          kanji: お茶は新しいです。
+          hiragana: おちゃはあたらしいです。
+          romaji: ocha wa atarashii desu.
+          english: The tea is new.
+        isCorrect: false
+        feedback: This says the tea is new.
+  - id: n5-101-weather-hot-choice
+    type: multiple_choice
+    prompt: Which one says "It is hot today"?
+    options:
+      - id: n5-101-weather-hot-correct
+        choice:
+          kanji: 今日は暑いです。
+          hiragana: きょうはあついです。
+          romaji: kyou wa atsui desu.
+          english: It is hot today.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-101-weather-hot-distractor-1
+        choice:
+          kanji: 今日は寒いです。
+          hiragana: きょうはさむいです。
+          romaji: kyou wa samui desu.
+          english: It is cold today.
+        isCorrect: false
+        feedback: This says it is cold.
+      - id: n5-101-weather-hot-distractor-2
+        choice:
+          kanji: 今日は青いです。
+          hiragana: きょうはあおいです。
+          romaji: kyou wa aoii desu.
+          english: Today is blue.
+        isCorrect: false
+        feedback: This doesn't make much sense for weather.
+  - id: n5-101-weather-cold-choice
+    type: multiple_choice
+    prompt: Choose "It is cold today."
+    options:
+      - id: n5-101-weather-cold-correct
+        choice:
+          kanji: 今日は寒いです。
+          hiragana: きょうはさむいです。
+          romaji: kyou wa samui desu.
+          english: It is cold today.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-101-weather-cold-distractor-1
+        choice:
+          kanji: 今日は暑いです。
+          hiragana: きょうはあついです。
+          romaji: kyou wa atsui desu.
+          english: It is hot today.
+        isCorrect: false
+        feedback: This says it is hot.
+      - id: n5-101-weather-cold-distractor-2
+        choice:
+          kanji: 今日は美味しいです。
+          hiragana: きょうはおいしいです。
+          romaji: kyou wa oishii desu.
+          english: Today is delicious.
+        isCorrect: false
+        feedback: This doesn't make much sense.
+  - id: n5-101-yellow-choice
+    type: multiple_choice
+    prompt: How do you say "yellow" in Japanese?
+    options:
+      - id: n5-101-yellow-correct
+        choice:
+          kanji: 黄色
+          hiragana: きいろ
+          romaji: kiiro
+          english: yellow
+        isCorrect: true
+        feedback: Correct! 黄色 (kiiro) is yellow.
+      - id: n5-101-yellow-distractor-1
+        choice:
+          kanji: 青
+          hiragana: あお
+          romaji: ao
+          english: blue
+        isCorrect: false
+        feedback: Incorrect. 青 (ao) is blue.
+      - id: n5-101-yellow-distractor-2
+        choice:
+          kanji: 赤
+          hiragana: あか
+          romaji: aka
+          english: red
+        isCorrect: false
+        feedback: Incorrect. 赤 (aka) is red.
+  - id: n5-101-green-choice
+    type: multiple_choice
+    prompt: How do you say "green" in Japanese?
+    options:
+      - id: n5-101-green-correct
+        choice:
+          kanji: 緑
+          hiragana: みどり
+          romaji: midori
+          english: green
+        isCorrect: true
+        feedback: Correct! 緑 (midori) is green.
+      - id: n5-101-green-distractor-1
+        choice:
+          kanji: 紫
+          hiragana: むらさき
+          romaji: murasaki
+          english: purple
+        isCorrect: false
+        feedback: Incorrect. 紫 (murasaki) is purple.
+      - id: n5-101-green-distractor-2
+        choice:
+          kanji: 茶色
+          hiragana: ちゃいろ
+          romaji: chairo
+          english: brown
+        isCorrect: false
+        feedback: Incorrect. 茶色 (chairo) is brown.

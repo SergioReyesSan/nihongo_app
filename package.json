@@ -4,10 +4,10 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc -b && vite build",
+    "dev": "node scripts/compile-lessons.mjs && vite",
+    "build": "node scripts/compile-lessons.mjs && tsc -b && vite build",
     "lint": "eslint .",
-    "validate:curriculum": "node scripts/validate-curriculum.mjs",
+    "validate:curriculum": "node scripts/compile-lessons.mjs && node scripts/validate-curriculum.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -31,6 +31,7 @@
     "tailwindcss": "^3.4.13",
     "typescript": "^5.5.3",
     "typescript-eslint": "^8.0.1",
-    "vite": "^5.4.1"
+    "vite": "^5.4.1",
+    "yaml": "^2.9.0"
   }
 }

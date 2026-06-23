@@ -1,0 +1,381 @@
+id: N5-38
+level: N5
+title: Meeting Places (待ち合わせ場所)
+scenario: You are arranging a time and place to meet a friend.
+canDoStatements:
+  - Use location markers to specify a meeting place.
+  - Understand positional words for meeting points.
+culturalNotes:
+  - Meeting at station exits (like "Hachiko" in Shibuya) is a very common way to
+    meet friends in Japan.
+grammarDetails:
+  - pattern: ～で会います
+    meaning: Specifies the location of an action (meeting) using the particle "de".
+    example:
+      kanji: 駅の出口で会います。
+      hiragana: えきのでぐちであいます。
+      romaji: eki no deguchi de aimasu.
+      english: I will meet you at the station exit.
+grammarPoints:
+  - ～で会います
+vocabulary:
+  - kanji: 入口
+    hiragana: いりぐち
+    romaji: iriguchi
+    english: entrance
+  - kanji: 出口
+    hiragana: でぐち
+    romaji: deguchi
+    english: exit
+  - kanji: 前
+    hiragana: まえ
+    romaji: mae
+    english: front
+  - kanji: 後ろ
+    hiragana: うしろ
+    romaji: ushiro
+    english: back/behind
+  - kanji: 中
+    hiragana: なか
+    romaji: naka
+    english: inside
+  - kanji: 外
+    hiragana: そと
+    romaji: soto
+    english: outside
+practiceLines:
+  - kanji: 入口で待ち合わせます。
+    hiragana: いりぐちでまちあわせます。
+    romaji: iriguchi de machiawasemasu.
+    english: Let's meet at the entrance.
+  - kanji: 出口の前で会います。
+    hiragana: でぐちのまえであいます。
+    romaji: deguchi no mae de aimasu.
+    english: I will meet you in front of the exit.
+  - kanji: 駅の入口で会います。
+    hiragana: えきのいりぐちであいます。
+    romaji: eki no iriguchi de aimasu.
+    english: I will meet you at the station entrance.
+  - kanji: 駅の出口で会います。
+    hiragana: えきのでぐちであいます。
+    romaji: eki no deguchi de aimasu.
+    english: I will meet you at the station exit.
+  - kanji: 公園の中で会います。
+    hiragana: こうえんのなかであいます。
+    romaji: kouen no naka de aimasu.
+    english: I will meet you inside the park.
+  - kanji: 店の外で待ち合わせます。
+    hiragana: みせのそとでまちあわせます。
+    romaji: mise no soto de machiawasemasu.
+    english: Let's meet outside the shop.
+  - kanji: 学校の後ろで会います。
+    hiragana: がっこうのうしろであいます。
+    romaji: gakkou no ushiro de aimasu.
+    english: I will meet you behind the school.
+  - kanji: 銀行の前で待ち合わせます。
+    hiragana: ぎんこうのまえでまちあわせます。
+    romaji: ginkou no mae de machiawasemasu.
+    english: Let's meet in front of the bank.
+  - kanji: 中で会います。
+    hiragana: なかであいます。
+    romaji: naka de aimasu.
+    english: I will meet you inside.
+  - kanji: 外で待ち合わせます。
+    hiragana: そとでまちあわせます。
+    romaji: soto de machiawasemasu.
+    english: Let's meet outside.
+activities:
+  - id: n5-38-meeting-place-sniper
+    type: particle_sniper
+    prompt: Choose the correct particle for the meeting location.
+    target:
+      kanji: 出口で会います。
+      hiragana: でぐちであいます。
+      romaji: deguchi de aimasu.
+      english: I will meet you at the exit.
+    beforeGap:
+      kanji: 出口
+      hiragana: でぐち
+      romaji: deguchi
+      english: exit
+    afterGap:
+      kanji: 会います。
+      hiragana: あいます。
+      romaji: aimasu.
+      english: I will meet.
+    choices:
+      - particle: で
+        romaji: de
+        isCorrect: true
+        explanation: Correct! で marks the location where an action takes place.
+        id: n5-38-meeting-place-sniper-choice-0
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: Incorrect. に is for destination or existence, but で is for the
+          location of the action.
+        id: n5-38-meeting-place-sniper-choice-1
+        feedback: N/A
+  - id: n5-38-entrance-builder
+    type: sentence_builder
+    prompt: "Build the sentence \"Let's meet at the entrance.\""
+    target:
+      kanji: 入口で待ち合わせます。
+      hiragana: いりぐちでまちあわせます。
+      romaji: iriguchi de machiawasemasu.
+      english: Let's meet at the entrance.
+    tokens:
+      - id: t1
+        line:
+          kanji: 入口で
+          hiragana: いりぐちで
+          romaji: iriguchi de
+          english: at the entrance
+      - id: t2
+        line:
+          kanji: 待ち合わせます
+          hiragana: まちあわせます
+          romaji: machiawasemasu.
+          english: let's meet
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-38-exit-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "I will meet you at the exit."'
+    target:
+      kanji: 出口で会います。
+      hiragana: でぐちであいます。
+      romaji: deguchi de aimasu.
+      english: I will meet you at the exit.
+    tokens:
+      - id: t1
+        line:
+          kanji: 出口で
+          hiragana: でぐちで
+          romaji: deguchi de
+          english: at the exit
+      - id: t2
+        line:
+          kanji: 会います
+          hiragana: あいます
+          romaji: aimasu.
+          english: will meet
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-38-inside-choice
+    type: multiple_choice
+    prompt: Choose the sentence that means "I will meet you inside."
+    options:
+      - id: correct
+        choice:
+          kanji: 中で会います。
+          hiragana: なかであいます。
+          romaji: naka de aimasu.
+          english: I will meet you inside.
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 外で会います。
+          hiragana: そとであいます。
+          romaji: soto de aimasu.
+          english: I will meet you outside.
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor2
+        choice:
+          kanji: 中へ行きます。
+          hiragana: なかへいきます。
+          romaji: naka e ikimasu.
+          english: I go inside.
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-38-outside-choice
+    type: multiple_choice
+    prompt: Choose the sentence that means "Let's meet outside."
+    options:
+      - id: correct
+        choice:
+          kanji: 外で待ち合わせます。
+          hiragana: そとでまちあわせます。
+          romaji: soto de machiawasemasu.
+          english: Let's meet outside.
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 中で待ち合わせます。
+          hiragana: なかでまちあわせます。
+          romaji: naka de machiawasemasu.
+          english: Let's meet inside.
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor2
+        choice:
+          kanji: 外へ行きます。
+          hiragana: そとへいきます。
+          romaji: soto e ikimasu.
+          english: I go outside.
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-38-front-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "I will meet you in front of the exit."'
+    target:
+      kanji: 出口の前で会います。
+      hiragana: でぐちのまえであいます。
+      romaji: deguchi no mae de aimasu.
+      english: I will meet you in front of the exit.
+    tokens:
+      - id: t1
+        line:
+          kanji: 出口の
+          hiragana: でぐちの
+          romaji: deguchi no
+          english: the exit's
+      - id: t2
+        line:
+          kanji: 前で
+          hiragana: まえで
+          romaji: mae de
+          english: in front
+      - id: t3
+        line:
+          kanji: 会います
+          hiragana: あいます
+          romaji: aimasu.
+          english: will meet
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Correct!
+  - id: n5-38-back-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "I will meet you behind the school."'
+    target:
+      kanji: 学校の後ろで会います。
+      hiragana: がっこうのうしろであいます。
+      romaji: gakkou no ushiro de aimasu.
+      english: I will meet you behind the school.
+    tokens:
+      - id: t1
+        line:
+          kanji: 学校の
+          hiragana: がっこうの
+          romaji: gakkou no
+          english: the school's
+      - id: t2
+        line:
+          kanji: 後ろで
+          hiragana: うしろで
+          romaji: ushiro de
+          english: behind
+      - id: t3
+        line:
+          kanji: 会います
+          hiragana: あいます
+          romaji: aimasu.
+          english: will meet
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Correct!
+  - id: n5-38-meeting-choice
+    type: multiple_choice
+    prompt: Choose the sentence that means "I will meet you at the station exit."
+    options:
+      - id: correct
+        choice:
+          kanji: 駅の出口で会います。
+          hiragana: えきのでぐちであいます。
+          romaji: eki no deguchi de aimasu.
+          english: I will meet you at the station exit.
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 駅の入口で会います。
+          hiragana: えきのいりぐちであいます。
+          romaji: eki no iriguchi de aimasu.
+          english: I will meet you at the station entrance.
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor2
+        choice:
+          kanji: 駅の出口へ行きます。
+          hiragana: えきのでぐちへいきます。
+          romaji: eki no deguchi e ikimasu.
+          english: I go to the station exit.
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-38-station-exit-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "I will meet you at the station exit."'
+    target:
+      kanji: 駅の出口で会います。
+      hiragana: えきのでぐちであいます。
+      romaji: eki no deguchi de aimasu.
+      english: I will meet you at the station exit.
+    tokens:
+      - id: t1
+        line:
+          kanji: 駅の
+          hiragana: えきの
+          romaji: eki no
+          english: the station's
+      - id: t2
+        line:
+          kanji: 出口で
+          hiragana: でぐちで
+          romaji: deguchi de
+          english: at the exit
+      - id: t3
+        line:
+          kanji: 会います
+          hiragana: あいます
+          romaji: aimasu.
+          english: will meet
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Correct!
+  - id: n5-38-station-entrance-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "I will meet you at the station entrance."'
+    target:
+      kanji: 駅の入口で会います。
+      hiragana: えきのいりぐちであいます。
+      romaji: eki no iriguchi de aimasu.
+      english: I will meet you at the station entrance.
+    tokens:
+      - id: t1
+        line:
+          kanji: 駅の
+          hiragana: えきの
+          romaji: eki no
+          english: the station's
+      - id: t2
+        line:
+          kanji: 入口で
+          hiragana: いりぐちで
+          romaji: iriguchi de
+          english: at the entrance
+      - id: t3
+        line:
+          kanji: 会います
+          hiragana: あいます
+          romaji: aimasu.
+          english: will meet
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Correct!

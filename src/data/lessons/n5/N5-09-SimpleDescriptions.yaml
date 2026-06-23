@@ -1,0 +1,585 @@
+id: N5-09
+level: N5
+title: Simple Descriptions & Adjectives (簡単な説明)
+scenario: Describing objects using simple i-adjectives.
+canDoStatements:
+  - Describe an object using a basic i-adjective.
+  - Identify the correct adjective for a given object description.
+culturalNotes:
+  - Adjectives in Japanese can directly precede nouns or follow the particle "wa" with "desu".
+grammarDetails:
+  - pattern: ～は～です
+    meaning: Describes a state or characteristic of a topic.
+    example:
+      kanji: この本は新しいです。
+      hiragana: このほんはあたらしいです。
+      romaji: kono hon wa atarashii desu.
+      english: This book is new.
+grammarPoints:
+  - i-adjectives
+vocabulary:
+  - kanji: 大きい
+    hiragana: おおきい
+    romaji: ookii
+    english: big
+  - kanji: 小さい
+    hiragana: ちいさい
+    romaji: chiisai
+    english: small
+  - kanji: 新しい
+    hiragana: あたらしい
+    romaji: atarashii
+    english: new
+  - kanji: 古い
+    hiragana: ふるい
+    romaji: furui
+    english: old
+  - kanji: 赤い
+    hiragana: あかい
+    romaji: akai
+    english: red
+  - kanji: 青い
+    hiragana: あおい
+    romaji: aoi
+    english: blue
+  - kanji: この
+    hiragana: この
+    romaji: kono
+    english: this
+  - kanji: その
+    hiragana: その
+    romaji: sono
+    english: that
+  - kanji: あの
+    hiragana: あの
+    romaji: ano
+    english: that (over there)
+  - kanji: 車
+    hiragana: くるま
+    romaji: kuruma
+    english: car
+  - kanji: 本
+    hiragana: ほん
+    romaji: hon
+    english: book
+  - kanji: ペン
+    hiragana: ぺん
+    romaji: pen
+    english: pen
+  - kanji: 空
+    hiragana: そら
+    romaji: sora
+    english: sky
+  - kanji: りんご
+    hiragana: りんご
+    romaji: ringo
+    english: apple
+  - kanji: 袋
+    hiragana: ふくろ
+    romaji: fukuro
+    english: bag
+practiceLines:
+  - kanji: この本は新しいです。
+    hiragana: このほんはあたらしいです。
+    romaji: kono hon wa atarashii desu.
+    english: This book is new.
+  - kanji: あの車は大きいです。
+    hiragana: あのくるまはおおきいです。
+    romaji: ano kuruma wa ookii desu.
+    english: That car is big.
+  - kanji: その車は古いです。
+    hiragana: そのくるまはふるいです。
+    romaji: sono kuruma wa furui desu.
+    english: That car is old.
+  - kanji: この本は青いです。
+    hiragana: このほんはあおいです。
+    romaji: kono hon wa aoi desu.
+    english: This book is blue.
+  - kanji: りんごは赤いです。
+    hiragana: りんごはあかいです。
+    romaji: ringo wa akai desu.
+    english: The apple is red.
+  - kanji: 袋は小さいです。
+    hiragana: ふくろはちいさいです。
+    romaji: fukuro wa chiisai desu.
+    english: The bag is small.
+  - kanji: ペンは新しいです。
+    hiragana: ぺんはあたらしいです。
+    romaji: pen wa atarashii desu.
+    english: The pen is new.
+  - kanji: 空は青いです。
+    hiragana: そらはあおいです。
+    romaji: sora wa aoi desu.
+    english: The sky is blue.
+  - kanji: 本は古いです。
+    hiragana: ほんはふるいです。
+    romaji: hon wa furui desu.
+    english: The book is old.
+  - kanji: りんごは小さいです。
+    hiragana: りんごはちいさいです。
+    romaji: ringo wa chiisai desu.
+    english: The apple is small.
+  - kanji: 車は新しいです。
+    hiragana: くるまはあたらしいです。
+    romaji: kuruma wa atarashii desu.
+    english: The car is new.
+  - kanji: このペンは赤いです。
+    hiragana: このぺんはあかいです。
+    romaji: kono pen wa akai desu.
+    english: This pen is red.
+activities:
+  - id: n5-09-adjective-choice
+    type: multiple_choice
+    prompt: Choose the sentence that says "This book is new."
+    options:
+      - id: opt-correct
+        choice:
+          kanji: この本は新しいです。
+          hiragana: このほんはあたらしいです。
+          romaji: kono hon wa atarashii desu.
+          english: This book is new.
+        isCorrect: true
+        feedback: Correct! 新しい (atarashii) means new.
+      - id: opt-distractor-1
+        choice:
+          kanji: この本は古いです。
+          hiragana: このほんはふるいです。
+          romaji: kono hon wa furui desu.
+          english: This book is old.
+        isCorrect: false
+        feedback: Incorrect. 古い (furui) means old.
+      - id: opt-distractor-2
+        choice:
+          kanji: この本は赤いです。
+          hiragana: このほんはあかいです。
+          romaji: kono hon wa akai desu.
+          english: This book is red.
+        isCorrect: false
+        feedback: Incorrect. 赤い (akai) means red.
+  - id: n5-09-old-car-choice
+    type: multiple_choice
+    prompt: Choose the sentence for "That car is old."
+    options:
+      - id: n5-09-old-car-correct
+        choice:
+          kanji: その車は古いです。
+          hiragana: そのくるまはふるいです。
+          romaji: sono kuruma wa furui desu.
+          english: That car is old.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-09-old-car-distractor-1
+        choice:
+          kanji: あの車は古いです。
+          hiragana: あのくるまはふるいです。
+          romaji: ano kuruma wa furui desu.
+          english: That car (over there) is old.
+        isCorrect: false
+        feedback: Ano is for things further away.
+      - id: n5-09-old-car-distractor-2
+        choice:
+          kanji: この車は古いです。
+          hiragana: このくるまはふるいです。
+          romaji: kono kuruma wa furui desu.
+          english: This car is old.
+        isCorrect: false
+        feedback: Kono is for things close to the speaker.
+  - id: n5-09-blue-book-builder
+    type: sentence_builder
+    prompt: Build The book is blue.
+    target:
+      kanji: この本は青いです。
+      hiragana: このほんはあおいです。
+      romaji: kono hon wa aoi desu.
+      english: This book is blue.
+    tokens:
+      - id: kono-hon-wa
+        line:
+          kanji: この本は
+          hiragana: このほんは
+          romaji: kono hon wa
+          english: this book
+      - id: aoi-desu
+        line:
+          kanji: 青いです。
+          hiragana: あおいです。
+          romaji: aoi desu.
+          english: is blue
+    solutionTokenIds:
+      - kono-hon-wa
+      - aoi-desu
+    feedback: Nice!
+  - id: n5-09-big-car-choice
+    type: multiple_choice
+    prompt: Choose the sentence for "That car is big."
+    options:
+      - id: n5-09-big-car-correct
+        choice:
+          kanji: あの車は大きいです。
+          hiragana: あのくるまはおおきいです。
+          romaji: ano kuruma wa ookii desu.
+          english: That car is big.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-09-big-car-distractor-1
+        choice:
+          kanji: この車は大きいです。
+          hiragana: このくるまはおおきいです。
+          romaji: kono kuruma wa ookii desu.
+          english: This car is big.
+        isCorrect: false
+        feedback: Kono is for things close to the speaker.
+      - id: n5-09-big-car-distractor-2
+        choice:
+          kanji: その車は大きいです。
+          hiragana: そのくるまはおおきいです。
+          romaji: sono kuruma wa ookii desu.
+          english: That car is big.
+        isCorrect: false
+        feedback: Sono is for things close to the listener.
+  - id: n5-09-red-apple-builder
+    type: sentence_builder
+    prompt: Build The apple is red.
+    target:
+      kanji: りんごは赤いです。
+      hiragana: りんごはあかいです。
+      romaji: ringo wa akai desu.
+      english: The apple is red.
+    tokens:
+      - id: ringo-wa
+        line:
+          kanji: りんごは
+          hiragana: りんごは
+          romaji: ringo wa
+          english: the apple
+      - id: akai-desu
+        line:
+          kanji: 赤いです。
+          hiragana: あかいです。
+          romaji: akai desu.
+          english: is red
+    solutionTokenIds:
+      - ringo-wa
+      - akai-desu
+    feedback: Good job!
+  - id: n5-09-small-bag-choice
+    type: multiple_choice
+    prompt: Choose the sentence for "The bag is small."
+    options:
+      - id: n5-09-small-bag-correct
+        choice:
+          kanji: 袋は小さいです。
+          hiragana: ふくろはちいさいです。
+          romaji: fukuro wa chiisai desu.
+          english: The bag is small.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-09-small-bag-distractor-1
+        choice:
+          kanji: 袋は大きいです。
+          hiragana: ふくろはおおきいです。
+          romaji: fukuro wa ookii desu.
+          english: The bag is big.
+        isCorrect: false
+        feedback: This is the opposite.
+      - id: n5-09-small-bag-distractor-2
+        choice:
+          kanji: 袋は新しいです。
+          hiragana: ふくろはあたらしいです。
+          romaji: fukuro wa atarashii desu.
+          english: The bag is new.
+        isCorrect: false
+        feedback: This is a different adjective.
+  - id: n5-09-new-pen-builder
+    type: sentence_builder
+    prompt: Build_  "The pen is new."
+    target:
+      kanji: ペンは新しいです。
+      hiragana: ぺんはあたらしいです。
+      romaji: pen wa atarashii desu.
+      english: The pen is new.
+    tokens:
+      - id: pen-wa
+        line:
+          kanji: ペンは
+          hiragana: ぺんは
+          romaji: pen wa
+          english: the pen
+      - id: atarashii-desu
+        line:
+          kanji: 新しいです。
+          hiragana: あたらしいです。
+          romaji: atarashii desu.
+          english: is new
+    solutionTokenIds:
+      - pen-wa
+      - atarashii-desu
+    feedback: Nice!
+  - id: n5-09-adjective-particle-sniper
+    type: particle_sniper
+    prompt: Select the particle.
+    target:
+      kanji: この本は赤いです。
+      hiragana: このほんはあかいです。
+      romaji: kono hon wa akai desu.
+      english: This book is red.
+    beforeGap:
+      kanji: この本
+      hiragana: このほん
+      romaji: kono hon
+      english: this book
+    afterGap:
+      kanji: 赤いです。
+      hiragana: あかいです。
+      romaji: akai desu.
+      english: is red
+    choices:
+      - particle: は
+        romaji: wa
+        isCorrect: true
+        explanation: は marks the topic.
+        id: n5-09-adjective-particle-sniper-0
+        feedback: Correct!
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n5-09-adjective-particle-sniper-1
+        feedback: Try again.
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を marks the direct object.
+        id: n5-09-adjective-particle-sniper-2
+        feedback: Try again.
+  - id: n5-09-describe-object-builder
+    type: sentence_builder
+    prompt: Build_  "This is a big book."
+    target:
+      kanji: これは大きい本です。
+      hiragana: これはおおきいほんです。
+      romaji: kore wa ookii hon desu.
+      english: This is a big book.
+    tokens:
+      - id: kore-wa
+        line:
+          kanji: これは
+          hiragana: これは
+          romaji: kore wa
+          english: this is
+      - id: ookii-hon
+        line:
+          kanji: 大きい本
+          hiragana: おおきいほん
+          romaji: ookii hon
+          english: big book
+      - id: desu
+        line:
+          kanji: です。
+          hiragana: です。
+          romaji: desu.
+          english: is
+    solutionTokenIds:
+      - kore-wa
+      - ookii-hon
+      - desu
+    feedback: Great!
+  - id: n5-09-dialogue-description
+    type: dialogue_branch
+    prompt: Describe an object.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: "Person A"
+        line:
+          kanji: それは何ですか。
+          hiragana: それはなんですか。
+          romaji: Sore wa nan desu ka.
+          english: What is that?
+        choices:
+          - id: choice-book
+            response:
+              kanji: 本です。
+              hiragana: ほんです。
+              romaji: Hon desu.
+              english: It is a book.
+            feedback: Good!
+            nextNodeId: node-description
+            scoreModifier:
+              hearts: 0
+              xp: 10
+          - id: choice-car
+            response:
+              kanji: 車です。
+              hiragana: くるまです。
+              romaji: Kuruma desu.
+              english: It is a car.
+            feedback: Good!
+            nextNodeId: node-description
+            scoreModifier:
+              hearts: 0
+              xp: 10
+      - id: node-description
+        speaker: "Person A"
+        line:
+          kanji: それは新しいですか。
+          hiragana: それはあたらしいですか。
+          romaji: Sore wa atarashii desu ka.
+          english: Is it new?
+        choices:
+          - id: choice-yes
+            response:
+              kanji: はい、新しいです。
+              hiragana: はい、あたらしいです。
+              romaji: Hai, atarashii desu.
+              english: Yes, it is new.
+            feedback: Correct!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 0
+              xp: 10
+          - id: choice-no
+            response:
+              kanji: いいえ、古いです。
+              hiragana: いいえ、ふるいです。
+              romaji: Iie, furui desu.
+              english: No, it is old.
+            feedback: Correct!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 0
+              xp: 10
+      - id: node-end
+        speaker: "Person A"
+        line:
+          kanji: そうですか。
+          hiragana: そうですか。
+          romaji: Sou desu ka.
+          english: I see.
+        choices: []
+  - id: n5-09-reading-description
+    type: reading_matrix
+    prompt: Read the description and answer.
+    passage:
+      - kanji: これは青い本です。
+        hiragana: これはあおいほんです。
+        romaji: Kore wa aoi hon desu.
+        english: This is a blue book.
+      - kanji: そのペンは赤いです。
+        hiragana: そのぺんはあかいです。
+        romaji: Sono pen wa akai desu.
+        english: That pen is red.
+    questions:
+      - id: read-q1
+        prompt: What color is the book?
+        line:
+          kanji: 本は何色ですか。
+          hiragana: ほんは何いろですか。
+          romaji: Hon wa nani iro desu ka.
+          english: What color is the book?
+        options:
+          - id: opt-blue
+            choice:
+              kanji: 青い
+              hiragana: あおい
+              romaji: aoi
+              english: Blue
+            isCorrect: true
+            feedback: Correct!
+          - id: opt-red
+            choice:
+              kanji: 赤い
+              hiragana: あかい
+              romaji: akai
+              english: Red
+            isCorrect: false
+            feedback: Incorrect.
+          - id: opt-black
+            choice:
+              kanji: 黒い
+              hiragana: くろい
+              romaji: kuroi
+              english: Black
+            isCorrect: false
+            feedback: Incorrect.
+  - id: n5-09-blue-choice
+    type: multiple_choice
+    prompt: Choose the sentence for "The sky is blue."
+    options:
+      - id: n5-09-blue-correct
+        choice:
+          kanji: 空は青いです。
+          hiragana: そらはあおいです。
+          romaji: Sora wa aoi desu.
+          english: The sky is blue.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-09-blue-distractor-1
+        choice:
+          kanji: 空は赤いです。
+          hiragana: そらはあかいです。
+          romaji: Sora wa akai desu.
+          english: The sky is red.
+        isCorrect: false
+        feedback: Incorrect.
+      - id: n5-09-blue-distractor-2
+        choice:
+          kanji: 空は新しいです。
+          hiragana: そらはあたらしいです。
+          romaji: Sora wa atarashii desu.
+          english: The sky is new.
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-09-old-choice-distractor
+    type: multiple_choice
+    prompt: Choose the sentence for "The book is old."
+    options:
+      - id: n5-09-old-correct
+        choice:
+          kanji: 本は古いです。
+          hiragana: ほんはふるいです。
+          romaji: Hon wa furui desu.
+          english: The book is old.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-09-old-distractor-1
+        choice:
+          kanji: 本は新しいです。
+          hiragana: ほんはあたらしいです。
+          romaji: Hon wa atarashii desu.
+          english: The book is new.
+        isCorrect: false
+        feedback: This is the opposite.
+      - id: n5-09-old-distractor-2
+        choice:
+          kanji: 本は小さいです。
+          hiragana: ほんはちいさいです。
+          romaji: Hon wa chiisai desu.
+          english: The book is small.
+        isCorrect: false
+        feedback: This is a different adjective.
+  - id: n5-09-small-apple-builder
+    type: sentence_builder
+    prompt: Build_  "The apple is small."
+    target:
+      kanji: りんごは小さいです。
+      hiragana: りんごはちいさいです。
+      romaji: ringo wa chiisai desu.
+      english: The apple is small.
+    tokens:
+      - id: ringo-wa
+        line:
+          kanji: りんごは
+          hiragana: りんごは
+          romaji: ringo wa
+          english: the apple
+      - id: chiisai-desu
+        line:
+          kanji: 小さいです。
+          hiragana: ちいさいです。
+          romaji: chiisai desu.
+          english: is small
+    solutionTokenIds:
+      - ringo-wa
+      - chiisai-desu
+    feedback: Nice!

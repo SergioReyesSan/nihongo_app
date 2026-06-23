@@ -1,0 +1,355 @@
+id: N5-30
+level: N5
+title: Transportation (交通手段)
+scenario: Talking about how you get from one place to another.
+canDoStatements:
+  - Identify common modes of transportation.
+  - Use "～で行きます" to describe traveling by a specific means.
+culturalNotes:
+  - Trains and buses are the primary modes of public transportation in Japan, known for being very punctual.
+grammarDetails:
+  - pattern: ～で行きます
+    meaning: To go by [means of transport].
+    example:
+      kanji: 電車で行きます。
+      hiragana: でんしゃでいきます。
+      romaji: densha de ikimasu.
+      english: I go by train.
+grammarPoints:
+  - ～で行きます
+vocabulary:
+  - kanji: 電車
+    hiragana: でんしゃ
+    romaji: densha
+    english: train
+  - kanji: バス
+    hiragana: ばす
+    romaji: basu
+    english: bus
+  - kanji: タクシー
+    hiragana: たくしー
+    romaji: takushii
+    english: taxi
+  - kanji: 自転車
+    hiragana: じてんしゃ
+    romaji: jitensha
+    english: bicycle
+  - kanji: 歩く
+    hiragana: あるく
+    romaji: aruku
+    english: to walk
+  - kanji: 行く
+    hiragana: いく
+    romaji: iku
+    english: to go
+  - kanji: 来る
+    hiragana: くる
+    romaji: kuru
+    english: to come
+practiceLines:
+  - kanji: バスで行きます。
+    hiragana: ばすでいきます。
+    romaji: basu de ikimasu.
+    english: I go by bus.
+  - kanji: 電車で行きます。
+    hiragana: でんしゃでいきます。
+    romaji: densha de ikimasu.
+    english: I go by train.
+  - kanji: タクシーで行きます。
+    hiragana: たくしーでいきます。
+    romaji: takushii de ikimasu.
+    english: I go by taxi.
+  - kanji: 自転車で行きます。
+    hiragana: じてんしゃでいきます。
+    romaji: jitensha de ikimasu.
+    english: I go by bicycle.
+  - kanji: 電車で来ます。
+    hiragana: でんしゃできます。
+    romaji: densha de kimasu.
+    english: I come by train.
+  - kanji: バスで来ます。
+    hiragana: ばすできます。
+    romaji: basu de kimasu.
+    english: I come by bus.
+  - kanji: タクシーで来ます。
+    hiragana: たくしーできます。
+    romaji: takushii de kimasu.
+    english: I come by taxi.
+  - kanji: 自転車で来ます。
+    hiragana: じてんしゃできます。
+    romaji: jitensha de kimasu.
+    english: I come by bicycle.
+  - kanji: 歩いて行きます。
+    hiragana: あるいていきます。
+    romaji: aruite ikimasu.
+    english: I go on foot.
+  - kanji: タクシーで行きます。
+    hiragana: たくしーでいきます。
+    romaji: takushii de ikimasu.
+    english: I go by taxi.
+activities:
+  - id: n5-30-transport-choice
+    type: multiple_choice
+    prompt: Choose the sentence that means "I go by train."
+    options:
+      - id: correct
+        choice:
+          kanji: 電車で行きます。
+          hiragana: でんしゃでいきます。
+          romaji: densha de ikimasu.
+          english: I go by train.
+        isCorrect: true
+        feedback: Correct! "で" is the particle used for means/method.
+      - id: distractor1
+        choice:
+          kanji: 電車をいきます。
+          hiragana: でんしゃをいきます。
+          romaji: densha o ikimasu.
+          english: I go the train. (Incorrect particle)
+        isCorrect: false
+        feedback: Incorrect. Use "で" to indicate the means of transportation.
+      - id: distractor2
+        choice:
+          kanji: 電車にいきます。
+          hiragana: でんしゃにいきます。
+          romaji: densha ni ikimasu.
+          english: I go to the train. (Incorrect particle)
+        isCorrect: false
+        feedback: Incorrect. "に" usually indicates destination or time, not means.
+  - id: n5-30-bus-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "I go by bus."'
+    target:
+      kanji: バスで行きます。
+      hiragana: ばすでいきます。
+      romaji: basu de ikimasu.
+      english: I go by bus.
+    tokens:
+      - id: t1
+        line:
+          kanji: バスで
+          hiragana: ばすで
+          romaji: basu de
+          english: by bus
+      - id: t2
+        line:
+          kanji: 行きます
+          hiragana: いきます
+          romaji: ikimasu
+          english: go
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct! You successfully built the sentence for traveling by bus.
+  - id: n5-30-taxi-choice
+    type: multiple_choice
+    prompt: Choose the sentence that means "I go by taxi."
+    options:
+      - id: correct
+        choice:
+          kanji: タクシーで行きます。
+          hiragana: たくしーでいきます。
+          romaji: takushii de ikimasu.
+          english: I go by taxi.
+        isCorrect: true
+        feedback: Correct! "で" is the particle for means.
+      - id: distractor1
+        choice:
+          kanji: タクシーにいきます。
+          hiragana: たくしーにいきます。
+          romaji: takushii ni ikimasu.
+          english: I go to the taxi.
+        isCorrect: false
+        feedback: Incorrect. "に" indicates destination.
+      - id: distractor2
+        choice:
+          kanji: タクシーをいきます。
+          hiragana: たくしーをいきます。
+          romaji: takushii o ikimasu.
+          english: I go the taxi.
+        isCorrect: false
+        feedback: Incorrect. Use "で" for means.
+  - id: n5-30-bicycle-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "I go by bicycle."'
+    target:
+      kanji: 自転車で行きます。
+      hiragana: じてんしゃでいきます。
+      romaji: jitensha de ikimasu.
+      english: I go by bicycle.
+    tokens:
+      - id: t1
+        line:
+          kanji: 自転車で
+          hiragana: じてんしゃで
+          romaji: jitensha de
+          english: by bicycle
+      - id: t2
+        line:
+          kanji: 行きます
+          hiragana: いきます
+          romaji: ikimasu
+          english: go
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-30-train-choice
+    type: multiple_choice
+    prompt: Choose the sentence that means "I come by train."
+    options:
+      - id: correct
+        choice:
+          kanji: 電車で来ます。
+          hiragana: でんしゃできます。
+          romaji: densha de kimasu.
+          english: I come by train.
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 電車で行きます。
+          hiragana: でんしゃでいきます。
+          romaji: densha de ikimasu.
+          english: I go by train.
+        isCorrect: false
+        feedback: Incorrect. The prompt asks for "come".
+      - id: distractor2
+        choice:
+          kanji: 電車にきます。
+          hiragana: でんしゃにきます。
+          romaji: densha ni kimasu.
+          english: I come to the train.
+        isCorrect: false
+        feedback: Incorrect. Use "で" for means.
+  - id: n5-30-walk-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "I go on foot."'
+    target:
+      kanji: 歩いて行きます。
+      hiragana: あるいていきます。
+      romaji: aruite ikimasu.
+      english: I go on foot.
+    tokens:
+      - id: t1
+        line:
+          kanji: 歩いて
+          hiragana: あるいて
+          romaji: aruite
+          english: on foot
+      - id: t2
+        line:
+          kanji: 行きます
+          hiragana: いきます
+          romaji: ikimasu
+          english: go
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-30-come-train-choice
+    type: multiple_choice
+    prompt: Choose the sentence that means "I come by train."
+    options:
+      - id: correct
+        choice:
+          kanji: 電車で来ます。
+          hiragana: でんしゃできます。
+          romaji: densha de kimasu.
+          english: I come by train.
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 電車でいきます。
+          hiragana: でんしゃでいきます。
+          romaji: densha de ikimasu.
+          english: I go by train.
+        isCorrect: false
+        feedback: Incorrect. The prompt asks for "come".
+      - id: distractor2
+        choice:
+          kanji: 電車にきます。
+          hiragana: でんしゃにきます。
+          romaji: densha ni kimasu.
+          english: I come to the train.
+        isCorrect: false
+        feedback: Incorrect. Use "で" for means.
+  - id: n5-30-come-bus-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "I come by bus."'
+    target:
+      kanji: バスで来ます。
+      hiragana: ばすできます。
+      romaji: basu de kimasu.
+      english: I come by bus.
+    tokens:
+      - id: t1
+        line:
+          kanji: バスで
+          hiragana: ばすで
+          romaji: basu de
+          english: by bus
+      - id: t2
+        line:
+          kanji: 来ます
+          hiragana: きます
+          romaji: kimasu
+          english: come
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-30-taxi-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "I go by taxi."'
+    target:
+      kanji: タクシーで行きます。
+      hiragana: たくしーでいきます。
+      romaji: takushii de ikimasu.
+      english: I go by taxi.
+    tokens:
+      - id: t1
+        line:
+          kanji: タクシーで
+          hiragana: たくしーで
+          romaji: takushii de
+          english: by taxi
+      - id: t2
+        line:
+          kanji: 行きます
+          hiragana: いきます
+          romaji: ikimasu
+          english: go
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-30-bicycle-choice
+    type: multiple_choice
+    prompt: Choose the sentence that means "I go by bicycle."
+    options:
+      - id: correct
+        choice:
+          kanji: 自転車で行きます。
+          hiragana: じてんしゃでいきます。
+          romaji: jitensha de ikimasu.
+          english: I go by bicycle.
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 自転車をいきます。
+          hiragana: じてんしゃをいきます。
+          romaji: jitensha o ikimasu.
+          english: I go the bicycle.
+        isCorrect: false
+        feedback: Incorrect. Use "で" for means.
+      - id: distractor2
+        choice:
+          kanji: 自転車にいきます。
+          hiragana: じてんしゃにいきます。
+          romaji: jitensha ni ikimasu.
+          english: I go to the bicycle.
+        isCorrect: false
+        feedback: Incorrect. Use "で" for means.

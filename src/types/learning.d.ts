@@ -30,13 +30,16 @@ export interface SentenceBuilderActivity extends Activity {
   target: MatrixLine
   tokens: SentenceBuilderToken[]
   solutionTokenIds: string[]
+  feedback: string
 }
 
 export interface ParticleSniperChoice {
+  id: string
   particle: string
   romaji: string
   isCorrect: boolean
   explanation: string
+  feedback: string
 }
 
 export interface ParticleSniperActivity extends Activity {

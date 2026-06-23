@@ -1,0 +1,444 @@
+id: N5-13
+level: N5
+title: Nationalities & Languages (国と言語)
+scenario: Talking about where you are from and what languages you speak.
+canDoStatements:
+  - Identify nationalities using the "～人" pattern.
+  - State the language you speak using "～語を話します".
+culturalNotes:
+  - When stating nationality, you add "人" (jin) to the country name, e.g., "日本" (Japan) becomes "日本人" (Japanese person).
+grammarDetails:
+  - pattern: ～人です
+    meaning: States nationality.
+    example:
+      kanji: アメリカ人です。
+      hiragana: あめりかじんです。
+      romaji: amerikajin desu.
+      english: I am American.
+  - pattern: ～語を話します
+    meaning: States that you speak a language.
+    example:
+      kanji: 日本語を話します。
+      hiragana: にほんごをはなします。
+      romaji: nihongo o hanashimasu.
+      english: I speak Japanese.
+grammarPoints:
+  - ～人です
+  - ～語を話します
+vocabulary:
+  - kanji: 日本
+    hiragana: にほん
+    romaji: nihon
+    english: Japan
+  - kanji: アメリカ
+    hiragana: あめりか
+    romaji: amerika
+    english: USA
+  - kanji: 韓国
+    hiragana: かんこく
+    romaji: kankoku
+    english: South Korea
+  - kanji: 中国
+    hiragana: ちゅうごく
+    romaji: chuugoku
+    english: China
+  - kanji: ブラジル
+    hiragana: ぶらじる
+    romaji: burajiru
+    english: Brazil
+  - kanji: フランス
+    hiragana: ふらんす
+    romaji: furansu
+    english: France
+  - kanji: スペイン
+    hiragana: すぺいん
+    romaji: supein
+    english: Spain
+  - kanji: 英語
+    hiragana: えいご
+    romaji: eigo
+    english: English
+  - kanji: 日本語
+    hiragana: にほんご
+    romaji: nihongo
+    english: Japanese
+  - kanji: 中国語
+    hiragana: ちゅうごくご
+    romaji: chuugokugo
+    english: Chinese
+  - kanji: 韓国語
+    hiragana: かんこくご
+    romaji: kankokugo
+    english: Korean
+  - kanji: スペイン語
+    hiragana: すぺいんご
+    romaji: supeingo
+    english: Spanish
+  - kanji: フランス語
+    hiragana: ふらんすご
+    romaji: furansugo
+    english: French
+  - kanji: どこ
+    hiragana: どこ
+    romaji: doko
+    english: where
+  - kanji: 来る
+    hiragana: くる
+    romaji: kuru
+    english: to come
+practiceLines:
+  - kanji: 日本人です。
+    hiragana: にほんじんです。
+    romaji: nihonjin desu.
+    english: I am Japanese.
+  - kanji: 英語を話します。
+    hiragana: えいごをはなします。
+    romaji: eigo o hanashimasu.
+    english: I speak English.
+  - kanji: アメリカ人です。
+    hiragana: あめりかじんです。
+    romaji: amerikajin desu.
+    english: I am American.
+  - kanji: 中国語を話します。
+    hiragana: ちゅうごくごをはなします。
+    romaji: chuugokugo o hanashimasu.
+    english: I speak Chinese.
+  - kanji: 韓国語を話します。
+    hiragana: かんこくごをはなします。
+    romaji: kankokugo o hanashimasu.
+    english: I speak Korean.
+  - kanji: 日本語と英語を話します。
+    hiragana: にほんごとえいごをはなします。
+    romaji: nihongo to eigo o hanashimasu.
+    english: I speak Japanese and English.
+  - kanji: どこから来ましたか。
+    hiragana: どこからきましたか。
+    romaji: doko kara kimashita ka.
+    english: Where are you from?
+  - kanji: ブラジルから来ました。
+    hiragana: ぶらじるからきました。
+    romaji: burajiru kara kimashita.
+    english: I came from Brazil.
+  - kanji: スペイン人です。
+    hiragana: すぺいんじんです。
+    romaji: supeinjin desu.
+    english: I am Spanish.
+  - kanji: フランス語を話します。
+    hiragana: ふらんすごをはなします。
+    romaji: furansugo o hanashimasu.
+    english: I speak French.
+activities:
+  - id: n5-13-nationality-mc
+    type: multiple_choice
+    prompt: Which word means "English language"?
+    options:
+      - id: eigo-correct
+        choice:
+          kanji: 英語
+          hiragana: えいご
+          romaji: eigo
+          english: English
+        isCorrect: true
+        feedback: Correct! 英語 (eigo) is English.
+      - id: nihongo-distractor
+        choice:
+          kanji: 日本語
+          hiragana: にほんご
+          romaji: nihongo
+          english: Japanese
+        isCorrect: false
+        feedback: Close, but that is Japanese.
+  - id: n5-13-language-mc
+    type: multiple_choice
+    prompt: Choose "Chinese language".
+    options:
+      - id: chuugokugo-correct
+        choice:
+          kanji: 中国語
+          hiragana: ちゅうごくご
+          romaji: chuugokugo
+          english: Chinese
+        isCorrect: true
+        feedback: Correct!
+      - id: kankokugo-distractor
+        choice:
+          kanji: 韓国語
+          hiragana: かんこくご
+          romaji: kankokugo
+          english: Korean
+        isCorrect: false
+        feedback: Incorrect. That is Korean.
+      - id: supeingo-distractor
+        choice:
+          kanji: スペイン語
+          hiragana: すぺいんご
+          romaji: supeingo
+          english: Spanish
+        isCorrect: false
+        feedback: Incorrect. That is Spanish.
+  - id: n5-13-where-from-builder
+    type: sentence_builder
+    prompt: Build the sentence "Where are you from?".
+    target:
+      kanji: どこから来ましたか。
+      hiragana: どこからきましたか。
+      romaji: doko kara kimashita ka.
+      english: Where are you from?
+    tokens:
+      - id: t1
+        line:
+          kanji: どこ
+          hiragana: どこ
+          romaji: doko
+          english: where
+      - id: t2
+        line:
+          kanji: から
+          hiragana: から
+          romaji: kara
+          english: from
+      - id: t3
+        line:
+          kanji: 来ました
+          hiragana: きました
+          romaji: kimashita
+          english: came
+      - id: t4
+        line:
+          kanji: か。
+          hiragana: か。
+          romaji: ka.
+          english: (question particle)
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+      - t4
+    feedback: Correct!
+  - id: n5-13-nationality-builder
+    type: sentence_builder
+    prompt: Build the sentence "I am American."
+    target:
+      kanji: アメリカ人です。
+      hiragana: あめりかじんです。
+      romaji: amerikajin desu.
+      english: I am American.
+    tokens:
+      - id: t1
+        line:
+          kanji: アメリカ
+          hiragana: あめりか
+          romaji: amerika
+          english: USA
+      - id: t2
+        line:
+          kanji: 人
+          hiragana: じん
+          romaji: jin
+          english: person
+      - id: t3
+        line:
+          kanji: です。
+          hiragana: です。
+          romaji: desu.
+          english: am.
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Good job!
+  - id: n5-13-language-sniper
+    type: particle_sniper
+    prompt: Select the correct particle.
+    target:
+      kanji: 日本語を話します。
+      hiragana: にほんごをはなします。
+      romaji: nihongo o hanashimasu.
+      english: I speak Japanese.
+    beforeGap:
+      kanji: 日本語
+      hiragana: にほんご
+      romaji: nihongo
+      english: Japanese
+    afterGap:
+      kanji: 話します。
+      hiragana: はなします。
+      romaji: hanashimasu.
+      english: speak.
+    choices:
+      - id: wo-correct
+        particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を is the object particle.
+        feedback: Correct!
+      - id: ga-distractor
+        particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: While が can sometimes be used, を is the standard object particle here.
+        feedback: Try again.
+      - id: wa-distractor
+        particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は is the topic particle.
+        feedback: Try again.
+  - id: n5-13-country-mc
+    type: multiple_choice
+    prompt: Which word means "Brazil"?
+    options:
+      - id: burajiru-correct
+        choice:
+          kanji: ブラジル
+          hiragana: ぶらじる
+          romaji: burajiru
+          english: Brazil
+        isCorrect: true
+        feedback: Correct!
+      - id: amerika-distractor
+        choice:
+          kanji: アメリカ
+          hiragana: あめりか
+          romaji: amerika
+          english: USA
+        isCorrect: false
+        feedback: Incorrect. That is USA.
+      - id: chuugoku-distractor
+        choice:
+          kanji: 中国
+          hiragana: ちゅうごく
+          romaji: chuugoku
+          english: China
+        isCorrect: false
+        feedback: Incorrect. That is China.
+  - id: n5-13-language-mc-2
+    type: multiple_choice
+    prompt: Choose "Spanish language".
+    options:
+      - id: supeingo-correct
+        choice:
+          kanji: スペイン語
+          hiragana: すぺいんご
+          romaji: supeingo
+          english: Spanish
+        isCorrect: true
+        feedback: Correct!
+      - id: furansugo-distractor
+        choice:
+          kanji: フランス語
+          hiragana: ふらんすご
+          romaji: furansugo
+          english: French
+        isCorrect: false
+        feedback: Incorrect. That is French.
+      - id: eigo-distractor
+        choice:
+          kanji: 英語
+          hiragana: えいご
+          romaji: eigo
+          english: English
+        isCorrect: false
+        feedback: Incorrect. That is English.
+  - id: n5-13-dual-language-builder
+    type: sentence_builder
+    prompt: Build the sentence "I speak Japanese and English."
+    target:
+      kanji: 日本語と英語を話します。
+      hiragana: にほんごとえいごをはなします。
+      romaji: nihongo to eigo o hanashimasu.
+      english: I speak Japanese and English.
+    tokens:
+      - id: t1
+        line:
+          kanji: 日本語
+          hiragana: にほんご
+          romaji: nihongo
+          english: Japanese
+      - id: t2
+        line:
+          kanji: と
+          hiragana: と
+          romaji: to
+          english: and
+      - id: t3
+        line:
+          kanji: 英語
+          hiragana: えいご
+          romaji: eigo
+          english: English
+      - id: t4
+        line:
+          kanji: を
+          hiragana: を
+          romaji: o
+          english: particle
+      - id: t5
+        line:
+          kanji: 話します。
+          hiragana: はなします。
+          romaji: hanashimasu.
+          english: speak.
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+      - t4
+      - t5
+    feedback: Great!
+  - id: n5-13-where-from-mc
+    type: multiple_choice
+    prompt: Choose "From where?".
+    options:
+      - id: doko-kara-correct
+        choice:
+          kanji: どこから
+          hiragana: どこから
+          romaji: doko kara
+          english: from where
+        isCorrect: true
+        feedback: Correct!
+      - id: doko-distractor
+        choice:
+          kanji: どこ
+          hiragana: どこ
+          romaji: doko
+          english: where
+        isCorrect: false
+        feedback: Incorrect. That is just "where".
+      - id: doko-made-distractor
+        choice:
+          kanji: どこまで
+          hiragana: どこまで
+          romaji: doko made
+          english: to where
+        isCorrect: false
+        feedback: Incorrect. That is "to where".
+  - id: n5-13-nationality-mc-2
+    type: multiple_choice
+    prompt: Choose "Spanish person".
+    options:
+      - id: supeinjin-correct
+        choice:
+          kanji: スペイン人
+          hiragana: すぺいんじん
+          romaji: supeinjin
+          english: Spanish person
+        isCorrect: true
+        feedback: Correct!
+      - id: amerika-distractor
+        choice:
+          kanji: アメリカ人
+          hiragana: あめりかじん
+          romaji: amerikajin
+          english: American person
+        isCorrect: false
+        feedback: Incorrect. That is "American".
+      - id: kankokujin-distractor
+        choice:
+          kanji: 韓国人
+          hiragana: かんこくじん
+          romaji: kankokujin
+          english: Korean person
+        isCorrect: false
+        feedback: Incorrect. That is "Korean".

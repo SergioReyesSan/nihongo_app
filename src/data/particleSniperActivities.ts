@@ -24,22 +24,28 @@ export const dashboardParticleSniperActivity: ParticleSniperActivity = {
   },
   choices: [
     {
+      id: 'choice-1',
       particle: 'で',
       romaji: 'de',
       isCorrect: true,
       explanation: 'で marks the place where an action happens, so it fits buying a ticket at the station.',
+      feedback: 'Correct!'
     },
     {
+      id: 'choice-2',
       particle: 'に',
       romaji: 'ni',
       isCorrect: false,
       explanation: 'に often marks destination or time, but this sentence needs the place where buying happens.',
+      feedback: 'Not quite.'
     },
     {
+      id: 'choice-3',
       particle: 'を',
       romaji: 'o',
       isCorrect: false,
       explanation: 'を marks the direct object. 切符 already has を, so the station needs a different particle.',
+      feedback: 'Not quite.'
     },
   ],
 }

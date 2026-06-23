@@ -1,0 +1,447 @@
+id: N5-43
+level: N5
+title: Train Transfers (乗り換え)
+scenario: You are navigating a complex train network and need to change lines.
+canDoStatements:
+  - Understand terms related to transferring trains.
+  - Identify which line to transfer to.
+culturalNotes:
+  - Train transfer information is often displayed on digital screens at every platform, showing the next arriving train and its destination.
+grammarDetails:
+  - pattern: ～で乗り換えます
+    meaning: Specifies the location where the transfer happens using the particle "de".
+    example:
+      kanji: 新宿駅で乗り換えます。
+      hiragana: しんじゅくえきでのりかえます。
+      romaji: shinjuku eki de norikaemasu.
+      english: I will transfer at Shinjuku Station.
+  - pattern: ～に乗り換えます
+    meaning: Specifies the line you are transferring to.
+    example:
+      kanji: 山手線に乗り換えます。
+      hiragana: やまのてせんにのりかえます。
+      romaji: Yamanote sen ni norikaemasu.
+      english: I will transfer to the Yamanote Line.
+grammarPoints:
+  - ～で乗り換えます
+  - ～に乗り換えます
+vocabulary:
+  - kanji: 乗り換え
+    hiragana: のりかえ
+    romaji: norikae
+    english: transfer
+  - kanji: 線
+    hiragana: せん
+    romaji: sen
+    english: line
+  - kanji: 次
+    hiragana: つぎ
+    romaji: tsugi
+    english: next
+  - kanji: 駅
+    hiragana: えき
+    romaji: eki
+    english: station
+  - kanji: 早い
+    hiragana: はやい
+    romaji: hayai
+    english: fast / early
+  - kanji: 遅い
+    hiragana: おそい
+    romaji: osoi
+    english: slow / late
+  - kanji: 山手線
+    hiragana: やまのてせん
+    romaji: Yamanote sen
+    english: Yamanote Line
+  - kanji: 地下鉄
+    hiragana: ちかてつ
+    romaji: chikatetsu
+    english: subway
+  - kanji: 窓口
+    hiragana: まどぐち
+    romaji: madoguchi
+    english: ticket window
+  - kanji: 切符
+    hiragana: きっぷ
+    romaji: kippu
+    english: ticket
+  - kanji: 階段
+    hiragana: かいだん
+    romaji: kaidan
+    english: stairs
+  - kanji: エスカレーター
+    hiragana: えすかれーたー
+    romaji: esukareetaa
+    english: escalator
+  - kanji: 改札
+    hiragana: かいさつ
+    romaji: kaisatsu
+    english: ticket gate
+  - kanji: プラットホーム
+    hiragana: プラットホーム
+    romaji: purattohoomu
+    english: platform
+  - kanji: どこ
+    hiragana: どこ
+    romaji: doko
+    english: where
+  - kanji: いつ
+    hiragana: いつ
+    romaji: itsu
+    english: when
+  - kanji: 何時
+    hiragana: なんじ
+    romaji: nanji
+    english: what time
+  - kanji: 電車
+    hiragana: でんしゃ
+    romaji: densha
+    english: train
+practiceLines:
+  - kanji: 次の駅で乗り換えます。
+    hiragana: つぎのえきでのりかえます。
+    romaji: tsugi no eki de norikaemasu.
+    english: I will transfer at the next station.
+  - kanji: 山手線に乗り換えます。
+    hiragana: やまのてせんにのりかえます。
+    romaji: Yamanote sen ni norikaemasu.
+    english: I will transfer to the Yamanote Line.
+  - kanji: 地下鉄で乗り換えます。
+    hiragana: ちかてつでのりかえます。
+    romaji: chikatetsu de norikaemasu.
+    english: I will transfer via the subway.
+  - kanji: 改札はどこですか。
+    hiragana: かいさつはどこですか。
+    romaji: kaisatsu wa doko desu ka.
+    english: Where is the ticket gate?
+  - kanji: 次の電車はいつですか。
+    hiragana: つぎのでんしゃはいつですか。
+    romaji: tsugi no densha wa itsu desu ka.
+    english: When is the next train?
+  - kanji: 切符を買います。
+    hiragana: きっぷをかいます。
+    romaji: kippu o kaimasu.
+    english: I buy a ticket.
+  - kanji: 階段で行きます。
+    hiragana: かいだんでいきます。
+    romaji: kaidan de ikimasu.
+    english: I go by stairs.
+  - kanji: エスカレーターはどこですか。
+    hiragana: えすかれーたーはどこですか。
+    romaji: esukareetaa wa doko desu ka.
+    english: Where is the escalator?
+  - kanji: 山手線はどこですか。
+    hiragana: やまのてせんはどこですか。
+    romaji: Yamanote sen wa doko desu ka.
+    english: Where is the Yamanote Line?
+  - kanji: 窓口はどこですか。
+    hiragana: まどぐちはどこですか。
+    romaji: madoguchi wa doko desu ka.
+    english: Where is the ticket window?
+  - kanji: 何時に着きますか。
+    hiragana: なんじにつきますか。
+    romaji: nanji ni tsukimasu ka.
+    english: What time do you arrive?
+  - kanji: プラットホームはどこですか。
+    hiragana: プラットホームはどこですか。
+    romaji: purattohoomu wa doko desu ka.
+    english: Where is the platform?
+activities:
+  - id: n5-43-transfer-choice
+    type: multiple_choice
+    prompt: Which sentence correctly says "I will transfer at the station"?
+    options:
+      - id: correct-de
+        choice:
+          kanji: 駅で乗り換えます。
+          hiragana: えきでのりかえます。
+          romaji: eki de norikaemasu.
+          english: I will transfer at the station.
+        isCorrect: true
+        feedback: Correct! "de" is the particle for the location of an action.
+      - id: wrong-ni
+        choice:
+          kanji: 駅に乗り換えます。
+          hiragana: えきにのりかえます。
+          romaji: eki ni norikaemasu.
+          english: I will transfer to the station.
+        isCorrect: false
+        feedback: Incorrect. "ni" would mean you are transferring "to" the station, but you are transferring "at" the station.
+  - id: n5-43-subway-builder
+    type: sentence_builder
+    prompt: 'Build_ the sentence "I will transfer via the subway."'
+    target:
+      kanji: 地下鉄で乗り換えます。
+      hiragana: ちかてつでのりかえます。
+      romaji: chikatetsu de norikaemasu.
+      english: I will transfer via the subway.
+    tokens:
+      - id: t1
+        line:
+          kanji: 地下鉄で
+          hiragana: ちかてつで
+          romaji: chikatetsu de
+          english: via the subway
+      - id: t2
+        line:
+          kanji: 乗り換えます
+          hiragana: のりかえます
+          romaji: norikaemasu
+          english: transfer
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Great job!
+  - id: n5-43-ticket-gate-choice
+    type: multiple_choice
+    prompt: Choose the sentence that says "Where is the ticket gate?"
+    options:
+      - id: n5-43-gate-correct
+        choice:
+          kanji: 改札はどこですか。
+          hiragana: かいさつはどこですか。
+          romaji: kaisatsu wa doko desu ka.
+          english: Where is the ticket gate?
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-43-gate-distractor-1
+        choice:
+          kanji: 改札があります。
+          hiragana: かいさつがあります。
+          romaji: kaisatsu ga arimasu.
+          english: There is a ticket gate.
+        isCorrect: false
+        feedback: This is a statement, not a question.
+      - id: n5-43-gate-distractor-2
+        choice:
+          kanji: 改札をどこですか。
+          hiragana: かいさつをどこですか。
+          romaji: kaisatsu o doko desu ka.
+          english: Where is the ticket gate (object)?
+        isCorrect: false
+        feedback: Incorrect particle.
+  - id: n5-43-next-train-builder
+    type: sentence_builder
+    prompt: 'Build_ the sentence "When is the next train?"'
+    target:
+      kanji: 次の電車はいつですか。
+      hiragana: つぎのでんしゃはいつですか。
+      romaji: tsugi no densha wa itsu desu ka.
+      english: When is the next train?
+    tokens:
+      - id: t1
+        line:
+          kanji: 次の電車は
+          hiragana: つぎのでんしゃは
+          romaji: tsugi no densha wa
+          english: the next train is
+      - id: t2
+        line:
+          kanji: いつですか。
+          hiragana: いつですか。
+          romaji: itsu desu ka.
+          english: when?
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Good!
+  - id: n5-43-ticket-choice
+    type: multiple_choice
+    prompt: Choose "I buy a ticket."
+    options:
+      - id: n5-43-ticket-correct
+        choice:
+          kanji: 切符を買います。
+          hiragana: きっぷをかいます。
+          romaji: kippu o kaimasu.
+          english: I buy a ticket.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-43-ticket-distractor-1
+        choice:
+          kanji: 切符はどこですか。
+          hiragana: きっぷはどこですか。
+          romaji: kippu wa doko desu ka.
+          english: Where is the ticket?
+        isCorrect: false
+        feedback: This asks for the location.
+      - id: n5-43-ticket-distractor-2
+        choice:
+          kanji: 切符をあります。
+          hiragana: きっぷをあります。
+          romaji: kippu o arimasu.
+          english: There is a ticket (incorrect particle).
+        isCorrect: false
+        feedback: Incorrect particle.
+  - id: n5-43-stairs-builder
+    type: sentence_builder
+    prompt: 'Build_ the sentence "I go by stairs."'
+    target:
+      kanji: 階段で行きます。
+      hiragana: かいだんでいきます。
+      romaji: kaidan de ikimasu.
+      english: I go by stairs.
+    tokens:
+      - id: t1
+        line:
+          kanji: 階段で
+          hiragana: かいだんで
+          romaji: kaidan de
+          english: by stairs
+      - id: t2
+        line:
+          kanji: 行きます。
+          hiragana: いきます。
+          romaji: ikimasu.
+          english: go.
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Great!
+  - id: n5-43-escalator-choice
+    type: multiple_choice
+    prompt: Which one says "Where is the escalator?"
+    options:
+      - id: n5-43-esc-correct
+        choice:
+          kanji: エスカレーターはどこですか。
+          hiragana: えすかれーたーはどこですか。
+          romaji: esukareetaa wa doko desu ka.
+          english: Where is the escalator?
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-43-esc-distractor-1
+        choice:
+          kanji: エスカレーターがあります。
+          hiragana: えすかれーたーがあります。
+          romaji: esukareetaa ga arimasu.
+          english: There is an escalator.
+        isCorrect: false
+        feedback: This is a statement.
+      - id: n5-43-esc-distractor-2
+        choice:
+          kanji: エスカレーターを買います。
+          hiragana: えすかれーたーをかいます。
+          romaji: esukareetaa o kaimasu.
+          english: I buy an escalator.
+        isCorrect: false
+        feedback: That is unlikely!
+  - id: n5-43-yamanote-sniper
+    type: particle_sniper
+    prompt: Select the correct particle.
+    target:
+      kanji: 山手線に乗り換えます。
+      hiragana: やまのてせんにのりかえます。
+      romaji: Yamanote sen ni norikaemasu.
+      english: I will transfer to the Yamanote Line.
+    beforeGap:
+      kanji: 山手線
+      hiragana: やまのてせん
+      romaji: Yamanote sen
+      english: Yamanote Line
+    afterGap:
+      kanji: 乗り換えます。
+      hiragana: のりかえます。
+      romaji: norikaemasu.
+      english: transfer.
+    choices:
+      - id: n5-43-sniper-ni
+        particle: に
+        romaji: ni
+        isCorrect: true
+        explanation: に marks the destination/line.
+        feedback: Correct!
+      - id: n5-43-sniper-de
+        particle: で
+        romaji: de
+        isCorrect: false
+        explanation: で marks the location of action.
+        feedback: Not quite.
+      - id: n5-43-sniper-o
+        particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を marks the direct object.
+        feedback: Try again.
+  - id: n5-43-window-choice
+    type: multiple_choice
+    prompt: Choose "Where is the ticket window?"
+    options:
+      - id: n5-43-window-correct
+        choice:
+          kanji: 窓口はどこですか。
+          hiragana: まどぐちはどこですか。
+          romaji: madoguchi wa doko desu ka.
+          english: Where is the ticket window?
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-43-window-distractor-1
+        choice:
+          kanji: 窓口があります。
+          hiragana: まどぐちがあります。
+          romaji: madoguchi ga arimasu.
+          english: There is a ticket window.
+        isCorrect: false
+        feedback: This is a statement.
+      - id: n5-43-window-distractor-2
+        choice:
+          kanji: 窓口を買います。
+          hiragana: まどぐちをかいます。
+          romaji: madoguchi o kaimasu.
+          english: I buy a ticket window.
+        isCorrect: false
+        feedback: That is strange!
+  - id: n5-43-arrival-time-builder
+    type: sentence_builder
+    prompt: 'Build_ the sentence "What time do you arrive?"'
+    target:
+      kanji: 何時に着きますか。
+      hiragana: なんじにつきますか。
+      romaji: nanji ni tsukimasu ka.
+      english: What time do you arrive?
+    tokens:
+      - id: t1
+        line:
+          kanji: 何時に
+          hiragana: なんじに
+          romaji: nanji ni
+          english: what time
+      - id: t2
+        line:
+          kanji: 着きますか。
+          hiragana: つきますか。
+          romaji: tsukimasu ka.
+          english: arrive?
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Good!
+  - id: n5-43-platform-choice
+    type: multiple_choice
+    prompt: Choose "Where is the platform?"
+    options:
+      - id: n5-43-platform-correct
+        choice:
+          kanji: プラットホームはどこですか。
+          hiragana: プラットホームはどこですか。
+          romaji: purattohoomu wa doko desu ka.
+          english: Where is the platform?
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-43-platform-distractor-1
+        choice:
+          kanji: プラットホームがあります。
+          hiragana: プラットホームがあります。
+          romaji: purattohoomu ga arimasu.
+          english: There is a platform.
+        isCorrect: false
+        feedback: This is a statement.
+      - id: n5-43-platform-distractor-2
+        choice:
+          kanji: プラットホームを買います。
+          hiragana: プラットホームをかいます。
+          romaji: purattohoomu o kaimasu.
+          english: I buy a platform.
+        isCorrect: false
+        feedback: That is not possible!

@@ -1,0 +1,561 @@
+id: N5-07
+level: N5
+title: Basic Polite Requests (丁寧な頼み方)
+scenario: Learning how to make polite requests and ask for help in common situations.
+canDoStatements:
+  - Make a polite request using ください.
+  - Ask for help using てください.
+culturalNotes:
+  - '"Kudasai" is used for objects, while "te kudasai" is used for actions.'
+grammarDetails:
+  - pattern: ～をください
+    meaning: Please give me [object].
+    example:
+      kanji: 水をください。
+      hiragana: みずをください。
+      romaji: mizu o kudasai.
+      english: Please give me water.
+  - pattern: ～てください
+    meaning: Please do [action].
+    example:
+      kanji: 手伝ってください。
+      hiragana: てつだってください。
+      romaji: tetsudatte kudasai.
+      english: Please help me.
+grammarPoints:
+  - ～をください
+  - ～てください
+vocabulary:
+  - kanji: ください
+    hiragana: ください
+    romaji: kudasai
+    english: please give me
+  - kanji: お願いします
+    hiragana: おねがいします
+    romaji: onegai shimasu
+    english: please (more formal)
+  - kanji: すみません
+    hiragana: すみません
+    romaji: sumimasen
+    english: excuse me / sorry
+  - kanji: 手伝う
+    hiragana: てつだう
+    romaji: tetsudau
+    english: to help
+  - kanji: 静か
+    hiragana: しずか
+    romaji: shizuka
+    english: quiet
+  - kanji: ちょっと
+    hiragana: ちょっと
+    romaji: chotto
+    english: a little / a moment
+  - kanji: 待つ
+    hiragana: まつ
+    romaji: matsu
+    english: to wait
+  - kanji: 見せる
+    hiragana: みせる
+    romaji: miseru
+    english: to show
+  - kanji: 言う
+    hiragana: いう
+    romaji: iu
+    english: to say
+  - kanji: 書く
+    hiragana: かく
+    romaji: kaku
+    english: to write
+  - kanji: 教える
+    hiragana: おしえる
+    romaji: oshieru
+    english: to teach/tell
+  - kanji: 話す
+    hiragana: はなす
+    romaji: hanasu
+    english: to speak
+  - kanji: ゆっくり
+    hiragana: ゆっくり
+    romaji: yukkuri
+    english: slowly
+  - kanji: 助ける
+    hiragana: たすける
+    romaji: tasukeru
+    english: to help
+  - kanji: 名前
+    hiragana: なまえ
+    romaji: namae
+    english: name
+  - kanji: もう一度
+    hiragana: もういちど
+    romaji: mou ichido
+    english: once more
+practiceLines:
+  - kanji: 水をください。
+    hiragana: みずをください。
+    romaji: mizu o kudasai.
+    english: Please give me water.
+  - kanji: 手伝ってください。
+    hiragana: てつだってください。
+    romaji: tetsudatte kudasai.
+    english: Please help me.
+  - kanji: ちょっと待ってください。
+    hiragana: ちょっとまってください。
+    romaji: chotto matte kudasai.
+    english: Please wait a moment.
+  - kanji: 見せてください。
+    hiragana: みせてください。
+    romaji: misete kudasai.
+    english: Please show me.
+  - kanji: 静かにしてください。
+    hiragana: しずかにしてください。
+    romaji: shizuka ni shite kudasai.
+    english: Please be quiet.
+  - kanji: もう一度言ってください。
+    hiragana: もういちどいってください。
+    romaji: mou ichido itte kudasai.
+    english: Please say it once more.
+  - kanji: 書いてください。
+    hiragana: かいてください。
+    romaji: kaite kudasai.
+    english: Please write it down.
+  - kanji: 教えてください。
+    hiragana: おしえてください。
+    romaji: oshiete kudasai.
+    english: Please tell me.
+  - kanji: ゆっくり話してください。
+    hiragana: ゆっくりはなしてください。
+    romaji: yukkuri hanashite kudasai.
+    english: Please speak slowly.
+  - kanji: 助けてください。
+    hiragana: たすけてください。
+    romaji: tasukete kudasai.
+    english: Please help me.
+  - kanji: 名前を書いてください。
+    hiragana: なまえをかいてください。
+    romaji: namae o kaite kudasai.
+    english: Please write your name.
+  - kanji: これを見せてください。
+    hiragana: これをみせてください。
+    romaji: kore o misete kudasai.
+    english: Please show me this.
+activities:
+  - id: n5-07-help-builder
+    type: sentence_builder
+    prompt: "Build_  Please help me."
+    target:
+      kanji: 手伝ってください。
+      hiragana: てつだってください。
+      romaji: tetsudatte kudasai.
+      english: Please help me.
+    tokens:
+      - id: t1
+        line:
+          kanji: 手伝って
+          hiragana: てつだって
+          romaji: tetsudatte
+          english: help
+      - id: t2
+        line:
+          kanji: ください
+          hiragana: ください
+          romaji: kudasai
+          english: please
+      - id: t3
+        line:
+          kanji: 。
+          hiragana: 。
+          romaji: .
+          english: .
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Great job!
+  - id: n5-07-water-builder
+    type: sentence_builder
+    prompt: "Build_  Please give me water."
+    target:
+      kanji: 水をください。
+      hiragana: みずをください。
+      romaji: mizu o kudasai.
+      english: Please give me water.
+    tokens:
+      - id: t1
+        line:
+          kanji: 水
+          hiragana: みず
+          romaji: mizu
+          english: water
+      - id: t2
+        line:
+          kanji: を
+          hiragana: を
+          romaji: o
+          english: particle
+      - id: t3
+        line:
+          kanji: ください
+          hiragana: ください
+          romaji: kudasai
+          english: please
+      - id: t4
+        line:
+          kanji: 。
+          hiragana: 。
+          romaji: .
+          english: .
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+      - t4
+    feedback: Great job!
+  - id: n5-07-excuse-me-choice
+    type: multiple_choice
+    prompt: How do you say "Excuse me" to get someone's attention?
+    options:
+      - id: opt-1
+        choice:
+          kanji: すみません。
+          hiragana: すみません。
+          romaji: sumimasen.
+          english: Excuse me.
+        isCorrect: true
+        feedback: Correct! すみません (sumimasen) is a standard way to say excuse me.
+      - id: opt-2
+        choice:
+          kanji: ありがとう。
+          hiragana: ありがとう。
+          romaji: arigatou.
+          english: Thank you.
+        isCorrect: false
+        feedback: Incorrect. ありがとう (arigatou) means thank you.
+  - id: n5-07-please-wait-builder
+    type: sentence_builder
+    prompt: Build_  "Please wait a moment."
+    target:
+      kanji: ちょっと待ってください。
+      hiragana: ちょっとまってください。
+      romaji: chotto matte kudasai.
+      english: Please wait a moment.
+    tokens:
+      - id: chotto
+        line:
+          kanji: ちょっと
+          hiragana: ちょっと
+          romaji: chotto
+          english: a moment
+      - id: matte
+        line:
+          kanji: 待って
+          hiragana: まって
+          romaji: matte
+          english: wait
+      - id: kudasai
+        line:
+          kanji: ください。
+          hiragana: ください。
+          romaji: kudasai.
+          english: please
+    solutionTokenIds:
+      - chotto
+      - matte
+      - kudasai
+    feedback: Good!
+  - id: n5-07-show-me-choice
+    type: multiple_choice
+    prompt: Choose the sentence for "Please show me."
+    options:
+      - id: n5-07-show-correct
+        choice:
+          kanji: 見せてください。
+          hiragana: みせてください。
+          romaji: misete kudasai.
+          english: Please show me.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-07-show-distractor-1
+        choice:
+          kanji: 教えてください。
+          hiragana: おしえてください。
+          romaji: oshiete kudasai.
+          english: Please tell me.
+        isCorrect: false
+        feedback: This is for telling/teaching.
+      - id: n5-07-show-distractor-2
+        choice:
+          kanji: 書いてください。
+          hiragana: かいてください。
+          romaji: kaite kudasai.
+          english: Please write it down.
+        isCorrect: false
+        feedback: This is for writing.
+  - id: n5-07-quiet-please-builder
+    type: sentence_builder
+    prompt: Build_  "Please be quiet."
+    target:
+      kanji: 静かにしてください。
+      hiragana: しずかにしてください。
+      romaji: shizuka ni shite kudasai.
+      english: Please be quiet.
+    tokens:
+      - id: shizuka-ni
+        line:
+          kanji: 静かに
+          hiragana: しずかに
+          romaji: shizuka ni
+          english: quietly
+      - id: shite-kudasai
+        line:
+          kanji: してください。
+          hiragana: してください。
+          romaji: shite kudasai.
+          english: please do
+    solutionTokenIds:
+      - shizuka-ni
+      - shite-kudasai
+    feedback: Nice!
+  - id: n5-07-please-repeat-sniper
+    type: particle_sniper
+    prompt: Select the correct particle.
+    target:
+      kanji: 名前を言ってください。
+      hiragana: なまえをいってください。
+      romaji: namae o itte kudasai.
+      english: Please say your name.
+    beforeGap:
+      kanji: 名前
+      hiragana: なまえ
+      romaji: namae
+      english: name
+    afterGap:
+      kanji: 言ってください。
+      hiragana: いってください。
+      romaji: itte kudasai.
+      english: please say
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を marks the direct object.
+        id: n5-07-repeat-sniper-0
+        feedback: Correct!
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は marks the topic.
+        id: n5-07-repeat-sniper-1
+        feedback: Try again.
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に is for destination.
+        id: n5-07-repeat-sniper-2
+        feedback: Try again.
+  - id: n5-07-please-help-choice
+    type: multiple_choice
+    prompt: Choose the sentence for "Please help me."
+    options:
+      - id: n5-07-help-correct
+        choice:
+          kanji: 助けてください。
+          hiragana: たすけてください。
+          romaji: tasukete kudasai.
+          english: Please help me.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-07-help-distractor-1
+        choice:
+          kanji: 手伝ってください。
+          hiragana: てつだってください。
+          romaji: tetsudatte kudasai.
+          english: Please assist me.
+        isCorrect: false
+        feedback: This is also a form of help, but 'tasukete' is more for urgent help.
+      - id: n5-07-help-distractor-2
+        choice:
+          kanji: 教えてください。
+          hiragana: おしえてください。
+          romaji: oshiete kudasai.
+          english: Please tell me.
+        isCorrect: false
+        feedback: This is for information.
+  - id: n5-07-please-write-builder
+    type: sentence_builder
+    prompt: Build_  "Please write it down."
+    target:
+      kanji: 書いてください。
+      hiragana: かいてください。
+      romaji: kaite kudasai.
+      english: Please write it down.
+    tokens:
+      - id: kaite
+        line:
+          kanji: 書いて
+          hiragana: かいて
+          romaji: kaite
+          english: write
+      - id: kudasai
+        line:
+          kanji: ください。
+          hiragana: ください。
+          romaji: kudasai.
+          english: please
+    solutionTokenIds:
+      - kaite
+      - kudasai
+    feedback: Good!
+  - id: n5-07-please-say-sniper
+    type: particle_sniper
+    prompt: Select the particle.
+    target:
+      kanji: 名前を言ってください。
+      hiragana: なまえをいってください。
+      romaji: namae o itte kudasai.
+      english: Please say your name.
+    beforeGap:
+      kanji: 名前
+      hiragana: なまえ
+      romaji: namae
+      english: name
+    afterGap:
+      kanji: 言ってください。
+      hiragana: いってください。
+      romaji: itte kudasai.
+      english: please say
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を marks the object.
+        id: n5-07-say-sniper-0
+        feedback: Correct!
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は marks the topic.
+        id: n5-07-say-sniper-1
+        feedback: Try again.
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に marks destination.
+        id: n5-07-say-sniper-2
+        feedback: Try again.
+  - id: n5-07-dialogue-request
+    type: dialogue_branch
+    prompt: Ask for help in a shop.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: "Customer"
+        line:
+          kanji: すみません。
+          hiragana: すみません。
+          romaji: Sumimasen.
+          english: Excuse me.
+        choices:
+          - id: choice-water
+            response:
+              kanji: 水をください。
+              hiragana: みずをください。
+              romaji: Mizu o kudasai.
+              english: Water, please.
+            feedback: Correct.
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 0
+              xp: 10
+          - id: choice-help
+            response:
+              kanji: 手伝ってください。
+              hiragana: てつだってください。
+              romaji: Tetsudatte kudasai.
+              english: Please help me.
+            feedback: Correct.
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 0
+              xp: 10
+      - id: node-end
+        speaker: "Clerk"
+        line:
+          kanji: はい、わかりました。
+          hiragana: はい、わかりました。
+          romaji: Hai, wakarimashita.
+          english: Yes, understood.
+        choices: []
+  - id: n5-07-reading-request
+    type: reading_matrix
+    prompt: Read the request and answer.
+    passage:
+      - kanji: 書いてください。
+        hiragana: かいてください。
+        romaji: Kaite kudasai.
+        english: Please write.
+      - kanji: 名前を書いてください。
+        hiragana: なまえをかいてください。
+        romaji: Namae o kaite kudasai.
+        english: Please write your name.
+    questions:
+      - id: read-q1
+        prompt: What should you write?
+        line:
+          kanji: 何を書いてくださいか。
+          hiragana: なにをかいてくださいか。
+          romaji: Nani o kaite kudasai ka.
+          english: What should you write?
+        options:
+          - id: opt-name
+            choice:
+              kanji: 名前
+              hiragana: なまえ
+              romaji: namae
+              english: name
+            isCorrect: true
+            feedback: Correct!
+          - id: opt-water
+            choice:
+              kanji: 水
+              hiragana: みず
+              romaji: mizu
+              english: water
+            isCorrect: false
+            feedback: Incorrect.
+          - id: opt-teacher
+            choice:
+              kanji: 先生
+              hiragana: せんせい
+              romaji: sensei
+              english: teacher
+            isCorrect: false
+            feedback: Incorrect.
+  - id: n5-07-please-read-choice
+    type: multiple_choice
+    prompt: Choose the sentence for "Please read this."
+    options:
+      - id: n5-07-read-correct
+        choice:
+          kanji: これを読んでください。
+          hiragana: これをよんでください。
+          romaji: kore o yonde kudasai.
+          english: Please read this.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-07-read-distractor-1
+        choice:
+          kanji: これを書いてください。
+          hiragana: これをかいてください。
+          romaji: kore o kaite kudasai.
+          english: Please write this.
+        isCorrect: false
+        feedback: This is for writing.
+      - id: n5-07-read-distractor-2
+        choice:
+          kanji: これを言ってください。
+          hiragana: これをいってください。
+          romaji: kore o itte kudasai.
+          english: Please say this.
+        isCorrect: false
+        feedback: This is for saying.

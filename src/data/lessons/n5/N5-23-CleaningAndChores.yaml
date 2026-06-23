@@ -1,0 +1,472 @@
+id: N5-23
+level: N5
+title: Cleaning & Chores (掃除と家事)
+scenario: Talking about daily household activities.
+canDoStatements:
+  - Use "～をします" to describe performing actions/tasks.
+  - Identify common verbs related to chores.
+culturalNotes:
+  - In Japan, many households perform "osoji" (big cleaning) to prepare for the New Year.
+grammarDetails:
+  - pattern: ～をします
+    meaning: To do [something].
+    example:
+      kanji: 掃除をします。
+      hiragana: そうじをします。
+      romaji: souji o shimasu.
+      english: I do cleaning.
+    grammarPoints:
+      - ～をします
+vocabulary:
+  - kanji: 掃除
+    hiragana: そうじ
+    romaji: souji
+    english: cleaning
+  - kanji: 洗濯
+    hiragana: せんたく
+    romaji: sentaku
+    english: laundry
+  - kanji: 料理
+    hiragana: りょうり
+    romaji: ryouri
+    english: cooking
+  - kanji: ごみ
+    hiragana: ごみ
+    romaji: gomi
+    english: garbage
+  - kanji: 片付ける
+    hiragana: かたづける
+    romaji: katazukeru
+    english: to tidy up
+  - kanji: 洗う
+    hiragana: あらう
+    romaji: arau
+    english: to wash
+  - kanji: 皿
+    hiragana: さら
+    romaji: sara
+    english: plate
+  - kanji: 窓
+    hiragana: まど
+    romaji: mado
+    english: window
+  - kanji: 掃除機
+    hiragana: そうじき
+    romaji: soujiki
+    english: vacuum cleaner
+  - kanji: 拭く
+    hiragana: ふく
+    romaji: fuku
+    english: to wipe
+practiceLines:
+  - kanji: 洗濯をします。
+    hiragana: せんたくをします。
+    romaji: sentaku o shimasu.
+    english: I do laundry.
+  - kanji: 料理をします。
+    hiragana: りょうりをします。
+    romaji: ryouri o shimasu.
+    english: I cook.
+  - kanji: 掃除をします。
+    hiragana: そうじをします。
+    romaji: souji o shimasu.
+    english: I do cleaning.
+  - kanji: 洗濯をします。
+    hiragana: せんたくをします。
+    romaji: sentaku o shimasu.
+    english: I do laundry.
+  - kanji: ごみを捨てます。
+    hiragana: ごみをすてます。
+    romaji: gomi o sutemasu.
+    english: I throw away the garbage.
+  - kanji: 部屋を片付けます。
+    hiragana: へやをかたづけます。
+    romaji: heya o katazukemasu.
+    english: I tidy up the room.
+  - kanji: 皿を洗います。
+    hiragana: さらをあらいます。
+    romaji: sara o araimasu.
+    english: I wash the plates.
+  - kanji: 窓を拭きます。
+    hiragana: まどをふきます。
+    romaji: mado o fukimasu.
+    english: I wipe the window.
+  - kanji: 掃除機を使います。
+    hiragana: そうじきをつかいます。
+    romaji: soujiki o tsukaimasu.
+    english: I use a vacuum cleaner.
+  - kanji: テーブルを拭きます。
+    hiragana: てーぶるをふきます。
+    romaji: teeburu o fukimasu.
+    english: I wipe the table.
+activities:
+  - id: n5-23-chore-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "I do laundry on Sunday."'
+    target:
+      kanji: 日曜日に洗濯をします。
+      hiragana: にちようびにせんたくをします。
+      romaji: nichiyoubi ni sentaku o shimasu.
+      english: I do laundry on Sunday.
+    tokens:
+      - id: t1
+        line:
+          kanji: 日曜日に
+          hiragana: にちようびに
+          romaji: nichiyoubi ni
+          english: on Sunday
+      - id: t2
+        line:
+          kanji: 洗濯を
+          hiragana: せんたくを
+          romaji: sentaku o
+          english: laundry (object)
+      - id: t3
+        line:
+          kanji: します
+          hiragana: します
+          romaji: shimasu
+          english: do
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Correct! You successfully scheduled your laundry.
+  - id: n5-23-chore-choice
+    type: multiple_choice
+    prompt: Which sentence means "I tidy up the room"?
+    options:
+      - id: correct
+        choice:
+          kanji: 部屋を片付けます。
+          hiragana: へやをかたづけます。
+          romaji: heya o katazukemasu.
+          english: I tidy up the room.
+        isCorrect: true
+        feedback: Correct! "部屋を" is the object being tidied.
+      - id: distractor1
+        choice:
+          kanji: 部屋に片付けます。
+          hiragana: へやにかたづけます。
+          romaji: heya ni katazukemasu.
+          english: I tidy up in the room. (Incorrect particle)
+        isCorrect: false
+        feedback: Incorrect. Use "を" for the object of the action "katazukeru".
+      - id: distractor2
+        choice:
+          kanji: 部屋が片付けます。
+          hiragana: へやがかたづけます。
+          romaji: heya ga katazukemasu.
+          english: The room tidies up. (Incorrect subject)
+        isCorrect: false
+        feedback: Incorrect. This implies the room itself is doing the tidying.
+  - id: n5-23-cleaning-particle-sniper
+    type: particle_sniper
+    prompt: 'Select the correct particle for: "I do cleaning."'
+    target:
+      kanji: 掃除をします。
+      hiragana: そうじをします。
+      romaji: souji o shimasu.
+      english: I do cleaning.
+    beforeGap:
+      kanji: 掃除
+      hiragana: そうじ
+      romaji: souji
+      english: cleaning
+    afterGap:
+      kanji: します。
+      hiragana: します。
+      romaji: shimasu.
+      english: do.
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を marks the object of the verb.
+        id: n5-23-cleaning-particle-sniper-choice-0
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n5-23-cleaning-particle-sniper-choice-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: While "は" can be used, "を" is used for the object.
+        id: n5-23-cleaning-particle-sniper-choice-2
+        feedback: N/A
+  - id: n5-23-plate-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "I wash the plates."'
+    target:
+      kanji: 皿を洗います。
+      hiragana: さらをあらいます。
+      romaji: sara o araimasu.
+      english: I wash the plates.
+    tokens:
+      - id: t1
+        line:
+          kanji: 皿を
+          hiragana: さらを
+          romaji: sara o
+          english: plates (object)
+      - id: t2
+        line:
+          kanji: 洗います
+          hiragana: あらいます
+          romaji: araimasu
+          english: wash
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-23-garbage-particle-sniper
+    type: particle_sniper
+    prompt: 'Select the correct particle for: "I throw away the garbage."'
+    target:
+      kanji: ごみを捨てます。
+      hiragana: ごみをすてます。
+      romaji: gomi o sutemasu.
+      english: I throw away the garbage.
+    beforeGap:
+      kanji: ごみ
+      hiragana: ごみ
+      romaji: gomi
+      english: garbage
+    afterGap:
+      kanji: 捨てます。
+      hiragana: すてます。
+      romaji: sutemasu.
+      english: throw away.
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を marks the object.
+        id: n5-23-garbage-particle-sniper-choice-0
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n5-23-garbage-particle-sniper-choice-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: While "は" can be used, "を" is used for the object.
+        id: n5-23-garbage-particle-sniper-choice-2
+        feedback: N/A
+  - id: n5-23-window-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "I wipe the window."'
+    target:
+      kanji: 窓を拭きます。
+      hiragana: まどをふきます。
+      romaji: mado o fukimasu.
+      english: I wipe the window.
+    tokens:
+      - id: t1
+        line:
+          kanji: 窓を
+          hiragana: まどを
+          romaji: mado o
+          english: window (object)
+      - id: t2
+        line:
+          kanji: 拭きます
+          hiragana: ふきます
+          romaji: fukimasu
+          english: wipe
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-23-laundry-particle-sniper
+    type: particle_sniper
+    prompt: 'Select the correct particle for: "I do laundry."'
+    target:
+      kanji: 洗濯をします。
+      hiragana: せんたくをします。
+      romaji: sentaku o shimasu.
+      english: I do laundry.
+    beforeGap:
+      kanji: 洗濯
+      hiragana: せんたく
+      romaji: sentaku
+      english: laundry
+    afterGap:
+      kanji: します。
+      hiragana: します。
+      romaji: shimasu.
+      english: do.
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を marks the object.
+        id: n5-23-laundry-particle-sniper-choice-0
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n5-23-laundry-particle-sniper-choice-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: While "は" can be used, "を" is used for the object.
+        id: n5-23-laundry-particle-sniper-choice-2
+        feedback: N/A
+  - id: n5-23-vacuum-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "I use a vacuum cleaner."'
+    target:
+      kanji: 掃除機を使います。
+      hiragana: そうじきをつかいます。
+      romaji: soujiki o tsukaimasu.
+      english: I use a vacuum cleaner.
+    tokens:
+      - id: t1
+        line:
+          kanji: 掃除機を
+          hiragana: そうじきを
+          romaji: soujiki o
+          english: vacuum cleaner (object)
+      - id: t2
+        line:
+          kanji: 使います
+          hiragana: つかいます
+          romaji: tsukaimasu
+          english: use
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-23-cooking-particle-sniper
+    type: particle_sniper
+    prompt: 'Select the correct particle for: "I cook."'
+    target:
+      kanji: 料理をします。
+      hiragana: りょうりをします。
+      romaji: ryouri o shimasu.
+      english: I cook.
+    beforeGap:
+      kanji: 料理
+      hiragana: りょうり
+      romaji: ryouri
+      english: cooking
+    afterGap:
+      kanji: します。
+      hiragana: します。
+      romaji: shimasu.
+      english: do.
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を marks the object.
+        id: n5-23-cooking-particle-sniper-choice-0
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n5-23-cooking-particle-sniper-choice-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: While "は" can be used, "を" is used for the object.
+        id: n5-23-cooking-particle-sniper-choice-2
+        feedback: N/A
+  - id: n5-23-room-tidy-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "I tidy up the room."'
+    target:
+      kanji: 部屋を片付けます。
+      hiragana: へやをかたづけます。
+      romaji: heya o katazukemasu.
+      english: I tidy up the room.
+    tokens:
+      - id: t1
+        line:
+          kanji: 部屋を
+          hiragana: へやを
+          romaji: heya o
+          english: room (object)
+      - id: t2
+        line:
+          kanji: 片付けます
+          hiragana: かたづけます
+          romaji: katazukemasu
+          english: tidy up
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-23-plate-particle-sniper
+    type: particle_sniper
+    prompt: 'Select the correct particle for: "I wash the plates."'
+    target:
+      kanji: 皿を洗います。
+      hiragana: さらをあらいます。
+      romaji: sara o araimasu.
+      english: I wash the plates.
+    beforeGap:
+      kanji: 皿
+      hiragana: さら
+      romaji: sara
+      english: plate
+    afterGap:
+      kanji: 洗います。
+      hiragana: あらいます。
+      romaji: araimasu.
+      english: wash.
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を marks the object.
+        id: n5-23-plate-particle-sniper-choice-0
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n5-23-plate-particle-sniper-choice-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: While "は" can be used, "を" is used for the object.
+        id: n5-23-plate-particle-sniper-choice-2
+        feedback: N/A
+  - id: n5-23-table-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "I wipe the table."'
+    target:
+      kanji: テーブルを拭きます。
+      hiragana: てーぶるをふきます。
+      romaji: teeburu o fukimasu.
+      english: I wipe the table.
+    tokens:
+      - id: t1
+        line:
+          kanji: テーブルを
+          hiragana: てーぶるを
+          romaji: teeburu o
+          english: table (object)
+      - id: t2
+        line:
+          kanji: 拭きます
+          hiragana: ふきます
+          romaji: fukimasu
+          english: wipe
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!

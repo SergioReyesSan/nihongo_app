@@ -1,0 +1,441 @@
+id: N5-40
+level: N5
+title: Asking for Help (助けを求める)
+scenario: You are lost or didn't catch something and need to ask for assistance.
+canDoStatements:
+  - Politely ask someone to explain or teach something.
+  - Request someone to repeat what they said.
+culturalNotes:
+  - Starting a request with "Sumimasen" (Excuse me) is essential in Japan to get someone's attention politely.
+grammarDetails:
+  - pattern: ～てください
+    meaning: A polite way to ask someone to do something.
+    example:
+      kanji: 教えてください。
+      hiragana: おしえてください。
+      romaji: oshiete kudasai.
+      english: Please teach/tell me.
+  - pattern: ～をお願いします
+    meaning: A polite way to make a request.
+    example:
+      kanji: もう一度お願いします。
+      hiragana: もういちどおねがいします。
+      romaji: mou ichido onegaishimasu.
+      english: One more time, please.
+grammarPoints:
+  - ～てください
+  - ～をお願いします
+vocabulary:
+  - kanji: すみません
+    hiragana: すみません
+    romaji: sumimasen
+    english: excuse me / sorry
+  - kanji: わかりません
+    hiragana: わかりません
+    romaji: wakarimasen
+    english: I don't understand
+  - kanji: 教える
+    hiragana: おしえる
+    romaji: oshieru
+    english: to teach / to tell
+  - kanji: 助ける
+    hiragana: たすける
+    romaji: tasukeru
+    english: to help
+  - kanji: もう一度
+    hiragana: もういちど
+    romaji: mou ichido
+    english: one more time
+  - kanji: ゆっくり
+    hiragana: ゆっくり
+    romaji: yukkuri
+    english: slowly
+  - kanji: 質問
+    hiragana: しつもん
+    romaji: shitsumon
+    english: question
+  - kanji: 言う
+    hiragana: いう
+    romaji: iu
+    english: to say
+  - kanji: 聞く
+    hiragana: きく
+    romaji: kiku
+    english: to listen / ask
+  - kanji: 話す
+    hiragana: はなす
+    romaji: hanasu
+    english: to speak
+  - kanji: 何
+    hiragana: なに
+    romaji: nani
+    english: what
+  - kanji: どういう
+    hiragana: どういう
+    romaji: dou iu
+    english: what kind of
+  - kanji: 意味
+    hiragana: いみ
+    romaji: imi
+    english: meaning
+practiceLines:
+  - kanji: "すみません、わかりません。"
+    hiragana: "すみません、わかりません。"
+    romaji: "sumimasen, wakarimasen."
+    english: "Excuse me, I don't understand."
+  - kanji: もう一度教えてください。
+    hiragana: もういちどおしえてください。
+    romaji: mou ichido oshiete kudasai.
+    english: Please tell me one more time.
+  - kanji: ゆっくり言ってください。
+    hiragana: ゆっくりいってください。
+    romaji: yukkuri itte kudasai.
+    english: Please speak slowly.
+  - kanji: 質問があります。
+    hiragana: しつもんがあります。
+    romaji: shitsumon ga arimasu.
+    english: I have a question.
+  - kanji: もう一度お願いします。
+    hiragana: もういちどおねがいします。
+    romaji: mou ichido onegaishimasu.
+    english: One more time, please.
+  - kanji: わかりません。
+    hiragana: わかりません。
+    romaji: wakarimasen.
+    english: I don't understand.
+  - kanji: どういう意味ですか。
+    hiragana: どういういみですか。
+    romaji: dou iu imi desu ka.
+    english: What does it mean?
+  - kanji: 言ってください。
+    hiragana: いってください。
+    romaji: itte kudasai.
+    english: Please say it.
+  - kanji: 聞いてください。
+    hiragana: きいてください。
+    romaji: kiite kudasai.
+    english: Please listen.
+  - kanji: 話してください。
+    hiragana: はなしてください。
+    romaji: hanashite kudasai.
+    english: Please speak.
+  - kanji: 助けてください。
+    hiragana: たすけてください。
+    romaji: tasukete kudasai.
+    english: Please help.
+  - kanji: "すみません、もう一度お願いします。"
+    hiragana: "すみません、もういちどおねがいします。"
+    romaji: "sumimasen, mou ichido onegaishimasu."
+    english: "Excuse me, one more time please."
+activities:
+  - id: n5-40-repeat-request-dialogue
+    type: multiple_choice
+    prompt: A staff member gives you directions very quickly. How do you politely ask them to repeat?
+    options:
+      - id: request-repeat
+        choice:
+          kanji: "すみません、もう一度お願いします。"
+          hiragana: "すみません、もういちどおねがいします。"
+          romaji: "sumimasen, mou ichido onegaishimasu."
+          english: "Excuse me, one more time please."
+        isCorrect: true
+        feedback: Perfect! This is the most natural and polite way to ask for repetition.
+      - id: demand-repeat
+        choice:
+          kanji: もう一度言え！
+          hiragana: もういちどいえ！
+          romaji: mou ichido ie!
+          english: Say it again!
+        isCorrect: false
+        feedback: This is very rude and sounds like a command. Always use (onegaishimasu) or (kudasai).
+  - id: n5-40-slowly-builder
+    type: sentence_builder
+    prompt: Build the sentence "Please speak slowly."
+    target:
+      kanji: ゆっくり言ってください。
+      hiragana: ゆっくりいってください。
+      romaji: yukkuri itte kudasai.
+      english: Please speak slowly.
+    tokens:
+      - id: t1
+        line:
+          kanji: ゆっくり
+          hiragana: ゆっくり
+          romaji: yukkuri
+          english: slowly
+      - id: t2
+        line:
+          kanji: 言って
+          hiragana: いって
+          romaji: itte
+          english: say
+      - id: t3
+        line:
+          kanji: ください。
+          hiragana: ください。
+          romaji: kudasai.
+          english: please.
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Good job!
+  - id: n5-40-question-choice
+    type: multiple_choice
+    prompt: Choose "I have a question."
+    options:
+      - id: n5-40-q-correct
+        choice:
+          kanji: 質問があります。
+          hiragana: しつもんがあります。
+          romaji: shitsumon ga arimasu.
+          english: I have a question.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-40-q-distractor-1
+        choice:
+          kanji: 質問をします。
+          hiragana: しつもんをします。
+          romaji: shitsumon o shimasu.
+          english: I ask a question.
+        isCorrect: false
+        feedback: This is also correct, but "arimasu" means "I have".
+      - id: n5-40-q-distractor-2
+        choice:
+          kanji: 質問がありません。
+          hiragana: しつもんがありません。
+          romaji: shitsumon ga arimasen.
+          english: I don't have a question.
+        isCorrect: false
+        feedback: This is the opposite.
+  - id: n5-40-meaning-builder
+    type: sentence_builder
+    prompt: Build the sentence "What does it mean?"
+    target:
+      kanji: どういう意味ですか。
+      hiragana: どういういみですか。
+      romaji: dou iu imi desu ka.
+      english: What does it mean?
+    tokens:
+      - id: t1
+        line:
+          kanji: どういう
+          hiragana: どういう
+          romaji: dou iu
+          english: what kind of
+      - id: t2
+        line:
+          kanji: 意味
+          hiragana: いみ
+          romaji: imi
+          english: meaning
+      - id: t3
+        line:
+          kanji: ですか。
+          hiragana: ですか。
+          romaji: desu ka.
+          english: is it?
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Great!
+  - id: n5-40-say-it-choice
+    type: multiple_choice
+    prompt: Choose "Please say it."
+    options:
+      - id: n5-40-say-correct
+        choice:
+          kanji: 言ってください。
+          hiragana: いってください。
+          romaji: itte kudasai.
+          english: Please say it.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-40-say-distractor-1
+        choice:
+          kanji: 言います。
+          hiragana: いいます。
+          romaji: iimasu.
+          english: I say.
+        isCorrect: false
+        feedback: This is a statement.
+      - id: n5-40-say-distractor-2
+        choice:
+          kanji: 言わないでください。
+          hiragana: いわないでください。
+          romaji: iwanaide kudasai.
+          english: Please don't say it.
+        isCorrect: false
+        feedback: This is the opposite.
+  - id: n5-40-listen-builder
+    type: sentence_builder
+    prompt: Build the sentence "Please listen."
+    target:
+      kanji: 聞いてください。
+      hiragana: きいてください。
+      romaji: kiite kudasai.
+      english: Please listen.
+    tokens:
+      - id: t1
+        line:
+          kanji: 聞いて
+          hiragana: きいて
+          romaji: kiite
+          english: listen
+      - id: t2
+        line:
+          kanji: ください。
+          hiragana: ください。
+          romaji: kudasai.
+          english: please.
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Good!
+  - id: n5-40-speak-choice
+    type: multiple_choice
+    prompt: Choose "Please speak."
+    options:
+      - id: n5-40-speak-correct
+        choice:
+          kanji: 話してください。
+          hiragana: はなしてください。
+          romaji: hanashite kudasai.
+          english: Please speak.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-40-speak-distractor-1
+        choice:
+          kanji: 話します。
+          hiragana: はなします。
+          romaji: hanashimasu.
+          english: I speak.
+        isCorrect: false
+        feedback: This is a statement.
+      - id: n5-40-speak-distractor-2
+        choice:
+          kanji: 話さないでください。
+          hiragana: はなさないでください。
+          romaji: hanasanaide kudasai.
+          english: Please don't speak.
+        isCorrect: false
+        feedback: This is the opposite.
+  - id: n5-40-help-builder
+    type: sentence_builder
+    prompt: Build the sentence "Please help me."
+    target:
+      kanji: 助けてください。
+      hiragana: たすけてください。
+      romaji: tasukete kudasai.
+      english: Please help me.
+    tokens:
+      - id: t1
+        line:
+          kanji: 助けて
+          hiragana: たすけて
+          romaji: tasukete
+          english: help
+      - id: t2
+        line:
+          kanji: ください。
+          hiragana: ください。
+          romaji: kudasai.
+          english: please.
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-40-repeat-choice
+    type: multiple_choice
+    prompt: Choose "One more time, please."
+    options:
+      - id: n5-40-repeat-correct
+        choice:
+          kanji: もう一度お願いします。
+          hiragana: もういちどおねがいします。
+          romaji: mou ichido onegaishimasu.
+          english: One more time, please.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-40-repeat-distractor-1
+        choice:
+          kanji: もう一度言え！
+          hiragana: もういちどいえ！
+          romaji: mou ichido ie!
+          english: Say it again!
+        isCorrect: false
+        feedback: Too rude.
+      - id: n5-40-repeat-distractor-2
+        choice:
+          kanji: もう一度。
+          hiragana: もういちど。
+          romaji: mou ichido.
+          english: One more time.
+        isCorrect: false
+        feedback: This is a bit too short for a polite request.
+  - id: n5-40-what-is-it-sniper
+    type: particle_sniper
+    prompt: Select the correct word.
+    target:
+      kanji: これは何ですか。
+      hiragana: これはなんですか。
+      romaji: kore wa nan desu ka.
+      english: What is this?
+    beforeGap:
+      kanji: これ
+      hiragana: これ
+      romaji: kore
+      english: this
+    afterGap:
+      kanji: ですか。
+      hiragana: ですか。
+      romaji: desu ka.
+      english: is it?
+    choices:
+      - id: n5-40-sniper-nan
+        particle: 何
+        romaji: nan
+        isCorrect: true
+        explanation: 何 (nan) means "what".
+        feedback: Correct!
+      - id: n5-40-sniper-doko
+        particle: どこ
+        romaji: doko
+        isCorrect: false
+        explanation: どこ means "where".
+        feedback: Try again.
+      - id: n5-40-sniper-itsu
+        particle: いつ
+        romaji: itsu
+        isCorrect: false
+        explanation: いつ means "when".
+        feedback: Try again.
+  - id: n5-40-understand-choice
+    type: multiple_choice
+    prompt: Choose "I don't understand."
+    options:
+      - id: n5-40-understand-correct
+        choice:
+          kanji: わかりません。
+          hiragana: わかりません。
+          romaji: wakarimasen.
+          english: I don't understand.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-40-understand-distractor-1
+        choice:
+          kanji: わかります。
+          hiragana: わかります。
+          romaji: wakarimasu.
+          english: I understand.
+        isCorrect: false
+        feedback: This is the opposite.
+      - id: n5-40-understand-distractor-2
+        choice:
+          kanji: しりません。
+          hiragana: しりません。
+          romaji: shirimasen.
+          english: I don't know.
+        isCorrect: false
+        feedback: This means "I don't know", which is slightly different from "I don't understand".

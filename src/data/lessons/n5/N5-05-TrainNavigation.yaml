@@ -1,0 +1,558 @@
+id: N5-05
+level: N5
+title: Navigating Train Infrastructure (駅と電車)
+scenario: A learner buys a ticket, finds the gate, checks the platform, and
+  confirms whether a train goes to the destination.
+canDoStatements:
+  - Ask where station facilities are using ～はどこですか.
+  - Ask whether a train goes to a destination using ～に行きますか.
+culturalNotes:
+  - 行き after a place name means “bound for.”
+grammarDetails:
+  - pattern: ～はどこですか
+    meaning: Asks where a place or facility is.
+    example:
+      kanji: 改札口はどこですか。
+      hiragana: かいさつぐちはどこですか。
+      romaji: kaisatsuguchi wa doko desu ka.
+      english: Where is the ticket gate?
+  - pattern: ～に行きますか
+    meaning: Asks whether something goes to a destination.
+    example:
+      kanji: この電車は新宿に行きますか。
+      hiragana: このでんしゃはしんじゅくにいきますか。
+      romaji: kono densha wa Shinjuku ni ikimasu ka.
+      english: Does this train go to Shinjuku?
+grammarPoints:
+  - ～はどこですか
+  - ～に行きますか
+vocabulary:
+  - kanji: 切符
+    hiragana: きっぷ
+    romaji: kippu
+    english: ticket
+  - kanji: 改札口
+    hiragana: かいさつぐち
+    romaji: kaisatsuguchi
+    english: ticket gate
+  - kanji: 何番線
+    hiragana: なんばんせん
+    romaji: nan-bansen
+    english: which platform
+  - kanji: 行き
+    hiragana: いき
+    romaji: iki
+    english: bound for
+  - kanji: 各駅停車
+    hiragana: かくえきていしゃ
+    romaji: kakueki-teisha
+    english: local train
+  - kanji: 快速
+    hiragana: かいそく
+    romaji: kaisoku
+    english: rapid train
+  - kanji: 駅
+    hiragana: えき
+    romaji: eki
+    english: station
+  - kanji: 新宿
+    hiragana: しんじゅく
+    romaji: Shinjuku
+    english: Shinjuku
+  - kanji: 東京
+    hiragana: とうきょう
+    romaji: Tokyo
+    english: Tokyo
+  - kanji: 乗ります
+    hiragana: のります
+    romaji: norimasu
+    english: to ride/take
+  - kanji: あそこ
+    hiragana: あそこ
+    romaji: asoko
+    english: over there
+  - kanji: 次
+    hiragana: つぎ
+    romaji: tsugi
+    english: next
+practiceLines:
+  - kanji: 切符を買います。
+    hiragana: きっぷをかいます。
+    romaji: kippu o kaimasu.
+    english: I buy a ticket.
+  - kanji: 快速は新宿に行きますか。
+    hiragana: かいそくはしんじゅくにいきますか。
+    romaji: kaisoku wa Shinjuku ni ikimasu ka.
+    english: Does the rapid train go to Shinjuku?
+  - kanji: 駅はどこですか。
+    hiragana: えきはどこですか。
+    romaji: eki wa doko desu ka.
+    english: Where is the station?
+  - kanji: 切符を二つください。
+    hiragana: きっぷをふたつください。
+    romaji: kippu o futatsu kudasai.
+    english: Two tickets, please.
+  - kanji: 快速に乗ります。
+    hiragana: かいそくにのります。
+    romaji: kaisoku ni norimasu.
+    english: I take the rapid train.
+  - kanji: 改札口はあそこです。
+    hiragana: かいさつぐちはあそこです。
+    romaji: kaisatsuguchi wa asoko desu.
+    english: The ticket gate is over there.
+  - kanji: この電車は新宿行きです。
+    hiragana: このでんしゃはしんじゅくいきです。
+    romaji: kono densha wa Shinjuku iki desu.
+    english: This train is bound for Shinjuku.
+  - kanji: 切符を買います。
+    hiragana: きっぷをかいます。
+    romaji: kippu o kaimasu.
+    english: I buy a ticket.
+  - kanji: 何番線ですか。
+    hiragana: なんばんせんですか。
+    romaji: nan-bansen desu ka.
+    english: Which platform is it?
+  - kanji: 東京に行きます。
+    hiragana: とうきょうにいきます。
+    romaji: Tokyo ni ikimasu.
+    english: I go to Tokyo.
+activities:
+  - id: n5-05-train-platform-sign
+    type: multiple_choice
+    prompt: Choose the sign that matches a train going to Shinjuku on platform three.
+    listeningCue:
+      kanji: 新宿行きは三番線です。
+      hiragana: しんじゅくいきはさんばんせんです。
+      romaji: Shinjuku iki wa san-bansen desu.
+      english: The train bound for Shinjuku is on platform three.
+    options:
+      - id: platform-three-shinjuku
+        choice:
+          kanji: 三番線 新宿行き
+          hiragana: さんばんせん しんじゅくいき
+          romaji: san-bansen Shinjuku iki
+          english: Platform three, bound for Shinjuku
+        isCorrect: true
+        feedback: Correct. 三番線 gives the platform and 新宿行き gives the destination.
+      - id: platform-two-rapid
+        choice:
+          kanji: 二番線 快速
+          hiragana: にばんせん かいそく
+          romaji: ni-bansen kaisoku
+          english: Platform two, rapid train
+        isCorrect: false
+        feedback: This shows a platform and train type, but not platform three or the
+          Shinjuku destination.
+      - id: gate-only
+        choice:
+          kanji: 改札口はこちらです。
+          hiragana: かいさつぐちはこちらです。
+          romaji: kaisatsuguchi wa kochira desu.
+          english: The ticket gate is this way.
+        isCorrect: false
+        feedback: This helps you find the gate, but it does not answer which platform
+          the train uses.
+  - id: n5-05-ticket-gate-choice
+    type: multiple_choice
+    prompt: Choose the question for asking where the ticket gate is.
+    listeningCue:
+      kanji: 改札口はどこですか。
+      hiragana: かいさつぐちはどこですか。
+      romaji: kaisatsuguchi wa doko desu ka.
+      english: Where is the ticket gate?
+    options:
+      - id: n5-05-ticket-gate-choice-correct
+        choice:
+          kanji: 改札口はどこですか。
+          hiragana: かいさつぐちはどこですか。
+          romaji: kaisatsuguchi wa doko desu ka.
+          english: Where is the ticket gate?
+        isCorrect: true
+        feedback: Correct. はどこですか asks where a place or facility is.
+      - id: n5-05-ticket-gate-choice-distractor-1
+        choice:
+          kanji: 切符を買います。
+          hiragana: きっぷをかいます。
+          romaji: kippu o kaimasu.
+          english: I buy a ticket.
+        isCorrect: false
+        feedback: This is a statement about buying a ticket, not a location question.
+      - id: n5-05-ticket-gate-choice-distractor-2
+        choice:
+          kanji: 快速は新宿に行きますか。
+          hiragana: かいそくはしんじゅくにいきますか。
+          romaji: kaisoku wa Shinjuku ni ikimasu ka.
+          english: Does the rapid train go to Shinjuku?
+        isCorrect: false
+        feedback: This asks about a train destination, not the ticket gate location.
+  - id: n5-05-gate-location-builder
+    type: sentence_builder
+    prompt: Build_ “Where is the ticket gate?”
+    target:
+      kanji: 改札口はどこですか。
+      hiragana: かいさつぐちはどこですか。
+      romaji: kaisatsuguchi wa doko desu ka.
+      english: Where is the ticket gate?
+    tokens:
+      - id: n5-05-gate-topic
+        line:
+          kanji: 改札口は
+          hiragana: かいさつぐちは
+          romaji: kaisatsuguchi wa
+          english: the ticket gate
+      - id: n5-05-where
+        line:
+          kanji: どこですか。
+          hiragana: どこですか。
+          romaji: doko desu ka.
+          english: where is it?
+      - id: n5-05-platform-distractor
+        line:
+          kanji: 何番線は
+          hiragana: なんばんせんは
+          romaji: nan-bansen wa
+          english: which platform
+    solutionTokenIds:
+      - n5-05-gate-topic
+      - n5-05-where
+    feedback: Great job!
+  - id: n5-05-destination-particle
+    type: particle_sniper
+    prompt: Choose the particle that marks the destination.
+    target:
+      kanji: 快速は新宿に行きますか。
+      hiragana: かいそくはしんじゅくにいきますか。
+      romaji: kaisoku wa Shinjuku ni ikimasu ka.
+      english: Does the rapid train go to Shinjuku?
+    beforeGap:
+      kanji: 快速は新宿
+      hiragana: かいそくはしんじゅく
+      romaji: kaisoku wa Shinjuku
+      english: the rapid train to Shinjuku
+    afterGap:
+      kanji: 行きますか。
+      hiragana: いきますか。
+      romaji: ikimasu ka.
+      english: does it go?
+    choices:
+      - particle: に
+        romaji: ni
+        isCorrect: true
+        explanation: に marks the destination of 行きます.
+        id: n5-05-destination-particle-choice-0
+        feedback: N/A
+      - particle: で
+        romaji: de
+        isCorrect: false
+        explanation: で marks where an action happens, but 新宿 is the destination here.
+        id: n5-05-destination-particle-choice-1
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を marks a direct object, not the destination of 行きます.
+        id: n5-05-destination-particle-choice-2
+        feedback: N/A
+  - id: n5-05-ticket-builder
+    type: sentence_builder
+    prompt: Build_  "Buy a ticket."
+    target:
+      kanji: 切符を買います。
+      hiragana: きっぷをかいます。
+      romaji: kippu o kaimasu.
+      english: I buy a ticket.
+    tokens:
+      - id: kippu-o
+        line:
+          kanji: 切符を
+          hiragana: きっぷを
+          romaji: kippu o
+          english: a ticket
+      - id: kaimasu
+        line:
+          kanji: 買います。
+          hiragana: かいます。
+          romaji: kaimasu.
+          english: buy
+    solutionTokenIds:
+      - kippu-o
+      - kaimasu
+    feedback: Good job!
+  - id: n5-05-platform-choice
+    type: multiple_choice
+    prompt: Choose the sentence that says "Platform three is for Shinjuku."
+    options:
+      - id: n5-05-platform-correct
+        choice:
+          kanji: 三番線は新宿行きです。
+          hiragana: さんばんせんはしんじゅくいきです。
+          romaji: san-bansen wa Shinjuku iki desu.
+          english: Platform three is for Shinjuku.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-05-platform-distractor-1
+        choice:
+          kanji: 三番線は新宿です。
+          hiragana: さんばんせんはしんじゅくです。
+          romaji: san-bansen wa Shinjuku desu.
+          english: Platform three is Shinjuku.
+        isCorrect: false
+        feedback: This says the platform *is* Shinjuku.
+      - id: n5-05-platform-distractor-2
+        choice:
+          kanji: 新宿は三番線です。
+          hiragana: しんじゅくはさんばんせんです。
+          romaji: Shinjuku wa san-bansen desu.
+          english: Shinjuku is platform three.
+        isCorrect: false
+        feedback: This reverses the subject.
+  - id: n5-05-destination-sniper
+    type: particle_sniper
+    prompt: Select the particle.
+    target:
+      kanji: 東京に行きます。
+      hiragana: とうきょうにいきます。
+      romaji: Tokyo ni ikimasu.
+      english: I go to Tokyo.
+    beforeGap:
+      kanji: 東京
+      hiragana: とうきょう
+      romaji: Tokyo
+      english: Tokyo
+    afterGap:
+      kanji: 行きます。
+      hiragana: いきます。
+      romaji: ikimasu.
+      english: go
+    choices:
+      - particle: に
+        romaji: ni
+        isCorrect: true
+        explanation: に marks the destination.
+        id: n5-05-destination-sniper-0
+        feedback: Correct!
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を marks the direct object.
+        id: n5-05-destination-sniper-1
+        feedback: Try again.
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は marks the topic.
+        id: n5-05-destination-sniper-2
+        feedback: Try again.
+  - id: n5-05-local-train-choice
+    type: multiple_choice
+    prompt: "Is this a local train?"
+    options:
+      - id: n5-05-local-correct
+        choice:
+          kanji: これは各駅停車ですか。
+          hiragana: これはかくえきていしゃですか。
+          romaji: kore wa kakueki-teisha desu ka.
+          english: Is this a local train?
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-05-local-distractor-1
+        choice:
+          kanji: これは快速ですか。
+          hiragana: これはかいそくですか。
+          romaji: kore wa kaisoku desu ka.
+          english: Is this a rapid train?
+        isCorrect: false
+        feedback: This asks about a rapid train.
+      - id: n5-05-local-distractor-2
+        choice:
+          kanji: これは切符ですか。
+          hiragana: これはきっぷですか。
+          romaji: kore wa kippu desu ka.
+          english: Is this a ticket?
+        isCorrect: false
+        feedback: This asks about a ticket.
+  - id: n5-05-station-location-builder
+    type: sentence_builder
+    prompt: Build_  "Where is the station?"
+    target:
+      kanji: 駅はどこですか。
+      hiragana: えきはどこですか。
+      romaji: eki wa doko desu ka.
+      english: Where is the station?
+    tokens:
+      - id: eki-wa
+        line:
+          kanji: 駅は
+          hiragana: えきは
+          romaji: eki wa
+          english: the station
+      - id: doko-desu-ka
+        line:
+          kanji: どこですか。
+          hiragana: どこですか。
+          romaji: doko desu ka.
+          english: where is it?
+    solutionTokenIds:
+      - eki-wa
+      - doko-desu-ka
+    feedback: Good!
+  - id: n5-05-train-type-choice
+    type: multiple_choice
+    prompt: "A rapid train, please."
+    options:
+      - id: n5-05-train-type-correct
+        choice:
+          kanji: 快速をお願いします。
+          hiragana: かいそくをおねがいします。
+          romaji: kaisoku o onegai shimasu.
+          english: A rapid train, please.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-05-train-type-distractor-1
+        choice:
+          kanji: 各駅停車をお願いします。
+          hiragana: かくえきていしゃをおねがいします。
+          romaji: kakueki-teisha o onegai shimasu.
+          english: A local train, please.
+        isCorrect: false
+        feedback: This is a local train.
+      - id: n5-05-train-type-distractor-2
+        choice:
+          kanji: 切符をお願いします。
+          hiragana: きっぷをおねがいします。
+          romaji: kippu o onegai shimasu.
+          english: A ticket, please.
+        isCorrect: false
+        feedback: This is a ticket.
+  - id: n5-05-destination-builder
+    type: sentence_builder
+    prompt: Build_  "Go to Shinjuku."
+    target:
+      kanji: 新宿に行きます。
+      hiragana: しんじゅくにいきます。
+      romaji: Shinjuku ni ikimasu.
+      english: I go to Shinjuku.
+    tokens:
+      - id: shinjuku-ni
+        line:
+          kanji: 新宿に
+          hiragana: しんじゅくに
+          romaji: Shinjuku ni
+          english: to Shinjuku
+      - id: ikimasu
+        line:
+          kanji: 行きます。
+          hiragana: いきます。
+          romaji: ikimasu.
+          english: go
+    solutionTokenIds:
+      - shinjuku-ni
+      - ikimasu
+    feedback: Nice!
+  - id: n5-05-dialogue-station
+    type: dialogue_branch
+    prompt: Find your platform.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: "Commuter"
+        line:
+          kanji: すみません、新宿に行きますか。
+          hiragana: すみません、しんじゅくにいきますか。
+          romaji: Sumimasen, Shinjuku ni ikimasu ka.
+          english: Excuse me, does it go to Shinjuku?
+        choices:
+          - id: choice-yes
+            response:
+              kanji: はい、行きます。
+              hiragana: はい、いきます。
+              romaji: Hai, ikimasu.
+              english: Yes, it goes.
+            feedback: Good!
+            nextNodeId: node-platform
+            scoreModifier:
+              hearts: 0
+              xp: 10
+          - id: choice-no
+            response:
+              kanji: いいえ、行きません。
+              hiragana: いいえ、いきません。
+              romaji: Iie, ikimasen.
+              english: No, it doesn't.
+            feedback: Correct.
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 0
+              xp: 10
+      - id: node-platform
+        speaker: "Commuter"
+        line:
+          kanji: 三番線です。
+          hiragana: さんばんせんです。
+          romaji: San-bansen desu.
+          english: It's platform three.
+        choices:
+          - id: choice-thanks
+            response:
+              kanji: ありがとうございます。
+              hiragana: ありがとうございます。
+              romaji: Arigatou gozaimashita.
+              english: Thank you.
+            feedback: Good.
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 0
+              xp: 10
+      - id: node-end
+        speaker: "Commuter"
+        line:
+          kanji: さようなら。
+          hiragana: さようなら。
+          romaji: Sayounara.
+          english: Goodbye.
+        choices: []
+  - id: n5-05-reading-announcement
+    type: reading_matrix
+    prompt: Read the announcement and answer.
+    passage:
+      - kanji: 次は、新宿です。
+        hiragana: つぎは、しんじゅくです。
+        romaji: Tsugi wa, Shinjuku desu.
+        english: Next is Shinjuku.
+      - kanji: 新宿行きです。
+        hiragana: しんじゅくいきです。
+        romaji: Shinjuku iki desu.
+        english: Bound for Shinjuku.
+    questions:
+      - id: read-q1
+        prompt: What is the next station?
+        line:
+          kanji: 次の駅は何ですか。
+          hiragana: つぎのえきはなんですか。
+          romaji: Tsugi no eki wa nan desu ka.
+          english: What is the next station?
+        options:
+          - id: opt-shinjuku
+            choice:
+              kanji: 新宿
+              hiragana: しんじゅく
+              romaji: Shinjuku
+              english: Shinjuku
+            isCorrect: true
+            feedback: Correct!
+          - id: opt-tokyo
+            choice:
+              kanji: 東京
+              hiragana: とうきょう
+              romaji: Tokyo
+              english: Tokyo
+            isCorrect: false
+            feedback: Incorrect.
+          - id: opt-shibuya
+            choice:
+              kanji: 渋谷
+              hiragana: しぶや
+              romaji: Shibuya
+              english: Shibuya
+            isCorrect: false
+            feedback: Incorrect.

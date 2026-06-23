@@ -1,0 +1,383 @@
+id: N5-37
+level: N5
+title: Buildings in Town (町の建物)
+scenario: You are looking at a map and need to identify where buildings are located.
+canDoStatements:
+  - Identify common town buildings.
+  - Use positional phrases like "in front of" and "next to".
+culturalNotes:
+  - In Japan, many small shops and services (like clinics or small banks) are nestled within residential neighborhoods, so being able to navigate these local landmarks is useful.
+grammarDetails:
+  - pattern: ～の前
+    meaning: Indicates "in front of" something.
+    example:
+      kanji: 駅の前
+      hiragana: えきのまえ
+      romaji: eki no mae
+      english: in front of the station
+  - pattern: ～の隣
+    meaning: Indicates "next to" something.
+    example:
+      kanji: 銀行の隣
+      hiragana: ぎんこうのとなり
+      romaji: ginkou no tonari
+      english: next to the bank
+grammarPoints:
+  - ～の前
+  - ～の隣
+vocabulary:
+  - kanji: 駅
+    hiragana: えき
+    romaji: eki
+    english: station
+  - kanji: 銀行
+    hiragana: ぎんこう
+    romaji: ginkou
+    english: bank
+  - kanji: 郵便局
+    hiragana: ゆうびんきょく
+    romaji: yuubinkyoku
+    english: post office
+  - kanji: 病院
+    hiragana: びょういん
+    romaji: byouin
+    english: hospital
+  - kanji: 学校
+    hiragana: がっこう
+    romaji: gakkou
+    english: school
+  - kanji: 公園
+    hiragana: こうえん
+    romaji: kouen
+    english: park
+practiceLines:
+  - kanji: 銀行の隣に郵便局があります。
+    hiragana: ぎんこうのとなりにゆうびんきょくがあります。
+    romaji: ginkou no tonari ni yuubinkyoku ga arimasu.
+    english: There is a post office next to the bank.
+  - kanji: 学校の前は公園です。
+    hiragana: がっこうのまえはこうえんです。
+    romaji: gakkou no mae wa kouen desu.
+    english: In front of the school is a park.
+  - kanji: 病院の隣に駅があります。
+    hiragana: びょういんのとなりにえきがあります。
+    romaji: byouin no tonari ni eki ga arimasu.
+    english: There is a station next to the hospital.
+  - kanji: 公園の前に学校があります。
+    hiragana: こうえんのまえにがっこうがあります。
+    romaji: kouen no mae ni gakkou ga arimasu.
+    english: There is a school in front of the park.
+  - kanji: 郵便局は銀行の隣です。
+    hiragana: ゆうびんきょくはぎんこうのとなりです。
+    romaji: yuubinkyoku wa ginkou no tonari desu.
+    english: The post office is next to the bank.
+  - kanji: 駅の前は公園です。
+    hiragana: えきのまえはこうえんです。
+    romaji: eki no mae wa kouen desu.
+    english: In front of the station is a park.
+  - kanji: 病院は学校の隣です。
+    hiragana: びょういんはがっこうのとなりです。
+    romaji: byouin wa gakkou no tonari desu.
+    english: The hospital is next to the school.
+  - kanji: 公園の前に銀行があります。
+    hiragana: こうえんのまえにぎんこうがあります。
+    romaji: kouen no mae ni ginkou ga arimasu.
+    english: There is a bank in front of the park.
+  - kanji: 郵便局の前に学校があります。
+    hiragana: ゆうびんきょくのまえにがっこうがあります。
+    romaji: yuubinkyoku no mae ni gakkou ga arimasu.
+    english: There is a school in front of the post office.
+  - kanji: 銀行の前に病院があります。
+    hiragana: ぎんこうのまえにびょういんがあります。
+    romaji: ginkou no mae ni byouin ga arimasu.
+    english: There is a hospital in front of the bank.
+activities:
+  - id: n5-37-building-location-choice
+    type: multiple_choice
+    prompt: Where is the post office if it is "ginkou no tonari"?
+    options:
+      - id: correct-next-to
+        choice:
+          kanji: 銀行の隣
+          hiragana: ぎんこうのとなり
+          romaji: ginkou no tonari
+          english: Next to the bank
+        isCorrect: true
+        feedback: Correct! "Tonari" means next to.
+      - id: wrong-in-front
+        choice:
+          kanji: 銀行の前
+          hiragana: ぎんこうのまえ
+          romaji: ginkou no mae
+          english: In front of the bank
+        isCorrect: false
+        feedback: Incorrect. "Mae" means in front of.
+  - id: n5-37-next-to-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "The post office is next to the bank."'
+    target:
+      kanji: 郵便局は銀行の隣です。
+      hiragana: ゆうびんきょくはぎんこうのとなりです。
+      romaji: yuubinkyoku wa ginkou no tonari desu.
+      english: The post office is next to the bank.
+    tokens:
+      - id: t1
+        line:
+          kanji: 郵便局は
+          hiragana: ゆうびんきょくは
+          romaji: yuubinkyoku wa
+          english: the post office is
+      - id: t2
+        line:
+          kanji: 銀行の
+          hiragana: ぎんこうの
+          romaji: ginkou no
+          english: the bank's
+      - id: t3
+        line:
+          kanji: 隣です
+          hiragana: となりです
+          romaji: tonari desu.
+          english: is next to.
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Correct!
+  - id: n5-37-in-front-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "In front of the school is a park."'
+    target:
+      kanji: 学校の前は公園です。
+      hiragana: がっこうのまえはこうえんです。
+      romaji: gakkou no mae wa kouen desu.
+      english: In front of the school is a park.
+    tokens:
+      - id: t1
+        line:
+          kanji: 学校の
+          hiragana: がっこうの
+          romaji: gakkou no
+          english: the school's
+      - id: t2
+        line:
+          kanji: 前は
+          hiragana: まえは
+          romaji: mae wa
+          english: in front is
+      - id: t3
+        line:
+          kanji: 公園です
+          hiragana: こうえんです
+          romaji: kouen desu.
+          english: is a park.
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Correct!
+  - id: n5-37-bank-location-choice
+    type: multiple_choice
+    prompt: Choose the sentence that means "The bank is in front of the park."
+    options:
+      - id: correct
+        choice:
+          kanji: 公園の前に銀行があります。
+          hiragana: こうえんのまえにぎんこうがあります。
+          romaji: kouen no mae ni ginkou ga arimasu.
+          english: There is a bank in front of the park.
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 公園の隣に銀行があります。
+          hiragana: こうえんのとなりにぎんこうがあります。
+          romaji: kouen no tonari ni ginkou ga arimasu.
+          english: There is a bank next to the park.
+        isCorrect: false
+        feedback: Incorrect. "Tonari" means next to.
+      - id: distractor2
+        choice:
+          kanji: 銀行の前に公園があります。
+          hiragana: ぎんこうのまえにこうえんがあります。
+          romaji: ginkou no mae ni kouen ga arimasu.
+          english: There is a park in front of the bank.
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-37-post-office-location-choice
+    type: multiple_choice
+    prompt: Choose the sentence that means "The post office is next to the bank."
+    options:
+      - id: correct
+        choice:
+          kanji: 郵便局は銀行の隣です。
+          hiragana: ゆうびんきょくはぎんこうのとなりです。
+          romaji: yuubinkyoku wa ginkou no tonari desu.
+          english: The post office is next to the bank.
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 郵便局は銀行の前です。
+          hiragana: ゆうびんきょくはぎんこうのまえです。
+          romaji: yuubinkyoku wa ginkou no mae desu.
+          english: The post office is in front of the bank.
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor2
+        choice:
+          kanji: 銀行は郵便局の隣です。
+          hiragana: ぎんこうはゆうびんきょくのとなりです。
+          romaji: ginkou wa yuubinkyoku no tonari desu.
+          english: The bank is next to the post office.
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-37-hospital-location-choice
+    type: multiple_choice
+    prompt: Choose the sentence that means "The hospital is next to the school."
+    options:
+      - id: correct
+        choice:
+          kanji: 病院は学校の隣です。
+          hiragana: びょういんはがっこうのとなりです。
+          romaji: byouin wa gakkou no tonari desu.
+          english: The hospital is next to the school.
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 病院は学校の前です。
+          hiragana: びょういんはがっこうのまえです。
+          romaji: byouin wa gakkou no mae desu.
+          english: The hospital is in front of the school.
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor2
+        choice:
+          kanji: 学校は病院の隣です。
+          hiragana: がっこうはびょういんのとなりです。
+          romaji: gakkou wa byouin no tonari desu.
+          english: The school is next to the hospital.
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-37-school-location-choice
+    type: multiple_choice
+    prompt: Choose the sentence that means "There is a school in front of the post office."
+    options:
+      - id: correct
+        choice:
+          kanji: 郵便局の前に学校があります。
+          hiragana: ゆうびんきょくのまえにがっこうがあります。
+          romaji: yuubinkyoku no mae ni gakkou ga arimasu.
+          english: There is a school in front of the post office.
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 郵便局の隣に学校があります。
+          hiragana: ゆうびんきょくのとなにがっこうがあります。
+          romaji: yuubinkyoku no tonari ni gakkou ga arimasu.
+          english: There is a school next to the post office.
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor2
+        choice:
+          kanji: 学校の前に郵便局があります。
+          hiragana: がっこうのまえにゆうびんきょくがあります。
+          romaji: gakkou no mae ni yuubinkyoku ga arimasu.
+          english: There is a post office in front of the school.
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-37-park-location-choice
+    type: multiple_choice
+    prompt: Choose the sentence that means "In front of the school is a park."
+    options:
+      - id: correct
+        choice:
+          kanji: 学校の前は公園です。
+          hiragana: がっこうのまえはこうえんです。
+          romaji: gakkou no mae wa kouen desu.
+          english: In front of the school is a park.
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 公園の前は学校です。
+          hiragana: こうえんのまえはがっこうです。
+          romaji: kouen no mae wa gakkou desu.
+          english: In front of the park is a school.
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor2
+        choice:
+          kanji: 学校の隣は公園です。
+          hiragana: がっこうのとなりはこうえんです。
+          romaji: gakkou no tonari wa kouen desu.
+          english: Next to the school is a park.
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-37-station-location-choice
+    type: multiple_choice
+    prompt: Choose the sentence that means "There is a station next to the hospital."
+    options:
+      - id: correct
+        choice:
+          kanji: 病院の隣に駅があります。
+          hiragana: びょういんのとなりにえきがあります。
+          romaji: byouin no tonari ni eki ga arimasu.
+          english: There is a station next to the hospital.
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 病院の前に駅があります。
+          hiragana: びょういんのまえにえきがあります。
+          romaji: byouin no mae ni eki ga arimasu.
+          english: There is a station in front of the hospital.
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor2
+        choice:
+          kanji: 駅の隣に病院があります。
+          hiragana: えきのとなりにびょういんがあります。
+          romaji: eki no tonari ni byouin ga arimasu.
+          english: There is a hospital next to the station.
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-37-location-particle-sniper
+    type: particle_sniper
+    prompt: Choose the particle used to indicate location for existence.
+    target:
+      kanji: 銀行の隣にあります。
+      hiragana: ぎんこうのとなりにあります。
+      romaji: ginkou no tonari ni arimasu.
+      english: It is next to the bank.
+    beforeGap:
+      kanji: 銀行の隣
+      hiragana: ぎんこうのとなり
+      romaji: ginkou no tonari
+      english: next to the bank
+    afterGap:
+      kanji: あります。
+      hiragana: あります。
+      romaji: arimasu.
+      english: exists.
+    choices:
+      - particle: に
+        romaji: ni
+        isCorrect: true
+        explanation: に is used to indicate the location of something that exists.
+        id: n5-37-location-particle-choice-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を is the object marker.
+        id: n5-37-location-particle-choice-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は is the topic marker.
+        id: n5-37-location-particle-choice-2
+        feedback: N/A

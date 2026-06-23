@@ -1,0 +1,596 @@
+id: N5-26
+level: N5
+title: Breakfast Choices (朝ごはん)
+scenario: Deciding what to eat and drink for breakfast.
+canDoStatements:
+  - Identify common breakfast foods and drinks.
+  - Use "～を食べます" and "～を飲みます" to describe eating and drinking.
+culturalNotes:
+  - In Japan, breakfast can range from traditional rice-based meals to Western-style bread and coffee.
+grammarDetails:
+  - pattern: ～を食べます
+    meaning: To eat [something].
+    example:
+      kanji: パンを食べます。
+      hiragana: ぱんをたべます。
+      romaji: pan o tabemasu.
+      english: I eat bread.
+    grammarPoints:
+      - ～を食べます
+  - pattern: ～を飲みます
+    meaning: To drink [something].
+    example:
+      kanji: コーヒーを飲みます。
+      hiragana: こーひーをのみます。
+      romaji: kōhī o nomimasu.
+      english: I drink coffee.
+    grammarPoints:
+      - ～を飲みます
+vocabulary:
+  - kanji: ご飯
+    hiragana: ごはん
+    romaji: gohan
+    english: meal/rice
+  - kanji: パン
+    hiragana: ぱん
+    romaji: pan
+    english: bread
+  - kanji: 卵
+    hiragana: たまご
+    romaji: tamago
+    english: egg
+  - kanji: 牛乳
+    hiragana: ぎゅうにゅう
+    romaji: gyūnyū
+    english: milk
+  - kanji: コーヒー
+    hiragana: こーひー
+    romaji: kōhī
+    english: coffee
+  - kanji: 水
+    hiragana: みず
+    romaji: mizu
+    english: water
+  - kanji: お茶
+    hiragana: おちゃ
+    romaji: ocha
+    english: tea
+  - kanji: 朝ご飯
+    hiragana: あさごはん
+    romaji: asagohan
+    english: breakfast
+  - kanji: 食べる
+    hiragana: たべる
+    romaji: taberu
+    english: to eat
+  - kanji: 飲む
+    hiragana: のむ
+    romaji: nomu
+    english: to drink
+practiceLines:
+  - kanji: 洗濯をします。
+    hiragana: せんたくをします。
+    romaji: sentaku o shimasu.
+    english: I do laundry.
+  - kanji: 料理をします。
+    hiragana: りょうりをします。
+    romaji: ryouri o shimasu.
+    english: I cook.
+  - kanji: パンを食べます。
+    hiragana: ぱんをたべます。
+    romaji: pan o tabemasu.
+    english: I eat bread.
+  - kanji: コーヒーを飲みます。
+    hiragana: こーひーをのみます。
+    romaji: kōhī o nomimasu.
+    english: I drink coffee.
+  - kanji: 水を飲みます。
+    hiragana: みずをのみます。
+    romaji: mizu o nomimasu.
+    english: I drink water.
+  - kanji: お茶を飲みます。
+    hiragana: おちゃをのみます。
+    romaji: ocha o nomimasu.
+    english: I drink tea.
+  - kanji: 卵を食べます。
+    hiragana: たまごをたべます。
+    romaji: tamago o tabemasu.
+    english: I eat eggs.
+  - kanji: 朝ご飯を食べます。
+    hiragana: あさごはんをたべます。
+    romaji: asagohan o tabemasu.
+    english: I eat breakfast.
+  - kanji: 牛乳を飲みます。
+    hiragana: ぎゅうにゅうをのみます。
+    romaji: gyūnyū o nomimasu.
+    english: I drink milk.
+  - kanji: ご飯を食べます。
+    hiragana: ごはんをたべます。
+    romaji: gohan o tabemasu.
+    english: I eat rice.
+  - kanji: 卵を飲みます。
+    hiragana: たまごをのみます。
+    romaji: tamago o nomimasu.
+    english: I drink eggs.
+  - kanji: パンを飲みます。
+    hiragana: ぱんをのみます。
+    romaji: pan o nomimasu.
+    english: I drink bread.
+activities:
+  - id: n5-26-breakfast-choice
+    type: multiple_choice
+    prompt: Choose the sentence that means "I eat bread."
+    options:
+      - id: correct
+        choice:
+          kanji: パンを食べます。
+          hiragana: ぱんをたべます。
+          romaji: pan o tabemasu.
+          english: I eat bread.
+        isCorrect: true
+        feedback: Correct! "パン" is the object and "を食べます" is the verb for eating.
+      - id: distractor1
+        choice:
+          kanji: パンを飲みます。
+          hiragana: ぱんをのみます。
+          romaji: pan o nomimasu.
+          english: I drink bread.
+        isCorrect: false
+        feedback: Incorrect. "飲みます" is used for drinking, not eating bread.
+      - id: distractor2
+        choice:
+          kanji: 牛乳を食べます。
+          hiragana: ぎゅうにゅうをたべます。
+          romaji: gyūnyū o tabemasu.
+          english: I eat milk.
+        isCorrect: false
+        feedback: Incorrect. You drink milk, you don't eat it.
+  - id: n5-26-drink-choice
+    type: multiple_choice
+    prompt: Choose the sentence that means "I drink coffee."
+    options:
+      - id: correct
+        choice:
+          kanji: コーヒーを飲みます。
+          hiragana: こーひーをのみます。
+          romaji: kōhī o nomimasu.
+          english: I drink coffee.
+        isCorrect: true
+        feedback: Correct! "コーヒー" is the object and "を飲みます" is the verb for drinking.
+      - id: distractor1
+        choice:
+          kanji: コーヒーを食べます。
+          hiragana: こーひーをたべます。
+          romaji: kōhī o tabemasu.
+          english: I eat coffee.
+        isCorrect: false
+        feedback: Incorrect. You drink coffee, you don't eat it.
+      - id: distractor2
+        choice:
+          kanji: パンを飲みます。
+          hiragana: ぱんをのみます。
+          romaji: pan o nomimasu.
+          english: I drink bread.
+        isCorrect: false
+        feedback: Incorrect. You eat bread, you don't drink it.
+  - id: n5-26-breakfast-builder
+    type: sentence_builder
+    prompt: Build_ the sentence "I eat eggs."
+    target:
+      kanji: 卵を食べます。
+      hiragana: たまごをたべます。
+      romaji: tamago o tabemasu.
+      english: I eat eggs.
+    tokens:
+      - id: t1
+        line:
+          kanji: 卵を
+          hiragana: たまごを
+          romaji: tamago o
+          english: eggs (object)
+      - id: t2
+        line:
+          kanji: 食べます
+          hiragana: たべます
+          romaji: tabemasu
+          english: eat
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct! You built a complete sentence for eating eggs.
+  - id: n5-26-water-particle-sniper
+    type: particle_sniper
+    prompt: Select the correct particle for "I drink water."
+    target:
+      kanji: 水を飲みます。
+      hiragana: みずをのみます。
+      romaji: mizu o nomimasu.
+      english: I drink water.
+    beforeGap:
+      kanji: 水
+      hiragana: みず
+      romaji: mizu
+      english: water
+    afterGap:
+      kanji: 飲みます。
+      hiragana: のみます。
+      romaji: nomimasu.
+      english: drink.
+    choices:
+      - id: sniper-o
+        particle: を
+        romaji: o
+        isCorrect: true
+        explanation: Correct! を marks the object.
+        feedback: Correct!
+      - id: sniper-wa
+        particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は marks the topic, but を is needed for the object.
+        feedback: Not quite.
+      - id: sniper-ga
+        particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        feedback: Try again.
+  - id: n5-26-breakfast-reading-matrix
+    type: reading_matrix
+    prompt: Read the passage and answer the question.
+    passage:
+      - kanji: 私は朝ご飯を食べます。
+        hiragana: わたしはあさごはんをたべます。
+        romaji: Watashi wa asagohan o tabemasu.
+        english: I eat breakfast.
+      - kanji: パンと卵を食べます。
+        hiragana: ぱんとたまごをたべます。
+        romaji: Pan to tamago o tabemasu.
+        english: I eat bread and eggs.
+      - kanji: そして、コーヒーを飲みます。
+        hiragana: そして、こーひーをのみます。
+        romaji: Soshite, kōhī o nomimasu.
+        english: And, I drink coffee.
+    questions:
+      - id: read-q1
+        prompt: What does the person eat?
+        line:
+          kanji: 何を食べますか。
+          hiragana: なにをたべますか。
+          romaji: Nani o tabemasu ka.
+          english: What do they eat?
+        options:
+          - id: opt-bread-eggs
+            choice:
+              kanji: パンと卵
+              hiragana: ぱんとたまご
+              romaji: pan to tamago
+              english: Bread and eggs
+            isCorrect: true
+            feedback: Correct!
+          - id: opt-coffee
+            choice:
+              kanji: コーヒー
+              hiragana: こーひー
+              romaji: kōhī
+              english: Coffee
+            isCorrect: false
+            feedback: That is what they drink.
+          - id: opt-water
+            choice:
+              kanji: 水
+              hiragana: みず
+              romaji: mizu
+              english: Water
+            isCorrect: false
+            feedback: That is not mentioned.
+  - id: n5-26-rice-particle-sniper
+    type: particle_sniper
+    prompt: 'Select the correct particle for: "I eat rice."'
+    target:
+      kanji: ご飯を食べます。
+      hiragana: ごはんをたべます。
+      romaji: gohan o tabemasu.
+      english: I eat rice.
+    beforeGap:
+      kanji: ご飯
+      hiragana: ごはん
+      romaji: gohan
+      english: rice
+    afterGap:
+      kanji: 食べます。
+      hiragana: たべます。
+      romaji: tabemasu.
+      english: eat.
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を marks the object.
+        id: n5-26-rice-particle-sniper-choice-0
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n5-26-rice-particle-sniper-choice-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: While "は" can be used, "を" is used for the object.
+        id: n5-26-rice-particle-sniper-choice-2
+        feedback: N/A
+  - id: n5-26-milk-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "I drink milk."'
+    target:
+      kanji: 牛乳を飲みます。
+      hiragana: ぎゅうにゅうをのみます。
+      romaji: gyūnyū o nomimasu.
+      english: I drink milk.
+    tokens:
+      - id: t1
+        line:
+          kanji: 牛乳を
+          hiragana: ぎゅうにゅうを
+          romaji: gyūnyū o
+          english: milk (object)
+      - id: t2
+        line:
+          kanji: 飲みます
+          hiragana: のみます
+          romaji: nomimasu
+          english: drink
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-26-tea-particle-sniper
+    type: particle_sniper
+    prompt: 'Select the correct particle for: "I drink tea."'
+    target:
+      kanji: お茶を飲みます。
+      hiragana: おちゃをのみます。
+      romaji: ocha o nomimasu.
+      english: I drink tea.
+    beforeGap:
+      kanji: お茶
+      hiragana: おちゃ
+      romaji: ocha
+      english: tea
+    afterGap:
+      kanji: 飲みます。
+      hiragana: のみます。
+      romaji: nomimasu.
+      english: drink.
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を marks the object.
+        id: n5-26-tea-particle-sniper-choice-0
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n5-26-tea-particle-sniper-choice-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: While "は" can be used, "を" is used for the object.
+        id: n5-26-tea-particle-sniper-choice-2
+        feedback: N/A
+  - id: n5-26-bread-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "I eat bread."'
+    target:
+      kanji: パンを食べます。
+      hiragana: ぱんをたべます。
+      romaji: pan o tabemasu.
+      english: I eat bread.
+    tokens:
+      - id: t1
+        line:
+          kanji: パンを
+          hiragana: ぱんを
+          romaji: pan o
+          english: bread (object)
+      - id: t2
+        line:
+          kanji: 食べます
+          hiragana: たべます
+          romaji: tabemasu
+          english: eat
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-26-egg-particle-sniper
+    type: particle_sniper
+    prompt: 'Select the correct particle for: "I eat eggs."'
+    target:
+      kanji: 卵を食べます。
+      hiragana: たまごをたべます。
+      romaji: tamago o tabemasu.
+      english: I eat eggs.
+    beforeGap:
+      kanji: 卵
+      hiragana: たまご
+      romaji: tamago
+      english: egg
+    afterGap:
+      kanji: 食べます。
+      hiragana: たべます。
+      romaji: tabemasu.
+      english: eat.
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を marks the object.
+        id: n5-26-egg-particle-sniper-choice-0
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n5-26-egg-particle-sniper-choice-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: While "は" can be used, "を" is used for the object.
+        id: n5-26-egg-particle-sniper-choice-2
+        feedback: N/A
+  - id: n5-26-breakfast-builder-2
+    type: sentence_builder
+    prompt: 'Build the sentence "I eat breakfast."'
+    target:
+      kanji: 朝ご飯を食べます。
+      hiragana: あさごはんをたべます。
+      romaji: asagohan o tabemasu.
+      english: I eat breakfast.
+    tokens:
+      - id: t1
+        line:
+          kanji: 朝ご飯を
+          hiragana: あさごはんを
+          romaji: asagohan o
+          english: breakfast (object)
+      - id: t2
+        line:
+          kanji: 食べます
+          hiragana: たべます
+          romaji: tabemasu
+          english: eat
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-26-coffee-particle-sniper
+    type: particle_sniper
+    prompt: 'Select the correct particle for: "I drink coffee."'
+    target:
+      kanji: コーヒーを飲みます。
+      hiragana: こーひーをのみます。
+      romaji: kōhī o nomimasu.
+      english: I drink coffee.
+    beforeGap:
+      kanji: コーヒー
+      hiragana: こーひー
+      romaji: kōhī
+      english: coffee
+    afterGap:
+      kanji: 飲みます。
+      hiragana: のみます。
+      romaji: nomimasu.
+      english: drink.
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を marks the object.
+        id: n5-26-coffee-particle-sniper-choice-0
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n5-26-coffee-particle-sniper-choice-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: While "は" can be used, "を" is used for the object.
+        id: n5-26-coffee-particle-sniper-choice-2
+        feedback: N/A
+  - id: n5-26-water-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "I drink water."'
+    target:
+      kanji: 水を飲みます。
+      hiragana: みずをのみます。
+      romaji: mizu o nomimasu.
+      english: I drink water.
+    tokens:
+      - id: t1
+        line:
+          kanji: 水を
+          hiragana: みずを
+          romaji: mizu o
+          english: water (object)
+      - id: t2
+        line:
+          kanji: 飲みます
+          hiragana: のみます
+          romaji: nomimasu
+          english: drink
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-26-egg-drink-sniper
+    type: particle_sniper
+    prompt: 'Select the correct particle for: "I drink eggs."'
+    target:
+      kanji: 卵を飲みます。
+      hiragana: たまごをのみます。
+      romaji: tamago o nomimasu.
+      english: I drink eggs.
+    beforeGap:
+      kanji: 卵
+      hiragana: たまご
+      romaji: tamago
+      english: egg
+    afterGap:
+      kanji: 飲みます。
+      hiragana: のみます。
+      romaji: nomimasu.
+      english: drink.
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を marks the object.
+        id: n5-26-egg-drink-sniper-choice-0
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n5-26-egg-drink-sniper-choice-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: While "は" can be used, "を" is used for the object.
+        id: n5-26-egg-drink-sniper-choice-2
+        feedback: N/A
+  - id: n5-26-bread-drink-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "I drink bread."'
+    target:
+      kanji: パンを飲みます。
+      hiragana: ぱんをのみます。
+      romaji: pan o nomimasu.
+      english: I drink bread.
+    tokens:
+      - id: t1
+        line:
+          kanji: パンを
+          hiragana: ぱんを
+          romaji: pan o
+          english: bread (object)
+      - id: t2
+        line:
+          kanji: 飲みます
+          hiragana: のみます
+          romaji: nomimasu
+          english: drink
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!

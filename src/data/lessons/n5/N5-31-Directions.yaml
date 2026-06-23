@@ -1,0 +1,368 @@
+id: N5-31
+level: N5
+title: Directions (道案内)
+scenario: Giving and receiving simple directions.
+canDoStatements:
+  - Understand basic direction terms like right, left, and straight.
+  - Use "～を曲がります" to describe turning.
+culturalNotes:
+  - When giving directions, it is polite to use clear and simple language, especially if the person is a learner.
+grammarDetails:
+  - pattern: ～を曲がります
+    meaning: To turn at [a place/point].
+    example:
+      kanji: 角を右に曲がります。
+      hiragana: かどをみぎにまがります。
+      romaji: kado o migi ni magarimasu.
+      english: Turn right at the corner.
+grammarPoints:
+  - ～を曲がります
+vocabulary:
+  - kanji: 右
+    hiragana: みぎ
+    romaji: migi
+    english: right
+  - kanji: 左
+    hiragana: ひだり
+    romaji: hidari
+    english: left
+  - kanji: まっすぐ
+    hiragana: まっすぐ
+    romaji: massugu
+    english: straight
+  - kanji: 曲がる
+    hiragana: まがる
+    romaji: magaru
+    english: to turn
+  - kanji: 角
+    hiragana: かど
+    romaji: kado
+    english: corner
+  - kanji: あります
+    hiragana: あります
+    romaji: arimasu
+    english: there is
+practiceLines:
+  - kanji: 右に曲がります。
+    hiragana: みぎにまがります。
+    romaji: migi ni magarimasu.
+    english: Turn right.
+  - kanji: 左に曲がります。
+    hiragana: ひだりにまがります。
+    romaji: hidari ni magarimasu.
+    english: Turn left.
+  - kanji: まっすぐ行きます。
+    hiragana: まっすぐいきます。
+    romaji: massugu ikimasu.
+    english: Go straight.
+  - kanji: 角を右に曲がります。
+    hiragana: かどをみぎにまがります。
+    romaji: kado o migi ni magarimasu.
+    english: Turn right at the corner.
+  - kanji: 角を左に曲がります。
+    hiragana: かどをひだりにまがります。
+    romaji: kado o hidari ni magarimasu.
+    english: Turn left at the corner.
+  - kanji: 右にあります。
+    hiragana: みぎにあります。
+    romaji: migi ni arimasu.
+    english: It is on the right.
+  - kanji: 左にあります。
+    hiragana: ひだりにあります。
+    romaji: hidari ni arimasu.
+    english: It is on the left.
+  - kanji: 角にあります。
+    hiragana: かどにあります。
+    romaji: kado ni arimasu.
+    english: It is at the corner.
+  - kanji: まっすぐ行きます。
+    hiragana: まっすぐいきます。
+    romaji: massugu ikimasu.
+    english: Go straight.
+  - kanji: 右に曲がります。
+    hiragana: みぎにまがります。
+    romaji: migi ni magarimasu.
+    english: Turn right.
+activities:
+  - id: n5-31-turn-choice
+    type: multiple_choice
+    prompt: Which sentence means "Turn right at the corner"?
+    options:
+      - id: correct
+        choice:
+          kanji: 角を右に曲がります。
+          hiragana: かどをみぎにまがります。
+          romaji: kado o migi ni magarimasu.
+          english: Turn right at the corner.
+        isCorrect: true
+        feedback: Correct! "角を" is the location of the turn, and "右に" is the direction.
+      - id: distractor1
+        choice:
+          kanji: 角に右を曲がります。
+          hiragana: かどにみぎをまがります。
+          romaji: kado ni migi o magarimasu.
+          english: Turn right to the corner. (Incorrect particles)
+        isCorrect: false
+        feedback: Incorrect. Use "を" for the place you turn at, and "に" for the direction.
+      - id: distractor2
+        choice:
+          kanji: 右に曲がる角。
+          hiragana: みぎにまがるかど。
+          romaji: migi ni magaru kado.
+          english: A corner where you turn right. (Not a sentence)
+        isCorrect: false
+        feedback: Incorrect. This is a noun phrase, not a complete sentence.
+  - id: n5-31-straight-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "Go straight."'
+    target:
+      kanji: まっすぐ行きます。
+      hiragana: まっすぐいきます。
+      romaji: massugu ikimasu.
+      english: Go straight.
+    tokens:
+      - id: t1
+        line:
+          kanji: まっすぐ
+          hiragana: まっすぐ
+          romaji: massugu
+          english: straight
+      - id: t2
+        line:
+          kanji: 行きます
+          hiragana: いきます
+          romaji: ikimasu
+          english: go
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct! You successfully built the direction.
+  - id: n5-31-left-choice
+    type: multiple_choice
+    prompt: Choose the sentence that means "Turn left."
+    options:
+      - id: correct
+        choice:
+          kanji: 左に曲がります。
+          hiragana: ひだりにまがります。
+          romaji: hidari ni magarimasu.
+          english: Turn left.
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 右に曲がります。
+          hiragana: みぎにまがります。
+          romaji: migi ni magarimasu.
+          english: Turn right.
+        isCorrect: false
+        feedback: Incorrect. The prompt asks for "left".
+      - id: distractor2
+        choice:
+          kanji: まっすぐ行きます。
+          hiragana: まっすぐいきます。
+          romaji: massugu ikimasu.
+          english: Go straight.
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-31-corner-left-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "Turn left at the corner."'
+    target:
+      kanji: 角を左に曲がります。
+      hiragana: かどをひだりにまがります。
+      romaji: kado o hidari ni magarimasu.
+      english: Turn left at the corner.
+    tokens:
+      - id: t1
+        line:
+          kanji: 角を
+          hiragana: かどを
+          romaji: kado o
+          english: at the corner
+      - id: t2
+        line:
+          kanji: 左に
+          hiragana: ひだりに
+          romaji: hidari ni
+          english: to the left
+      - id: t3
+        line:
+          kanji: 曲がります
+          hiragana: まがります
+          romaji: magarimasu
+          english: turn
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Correct!
+  - id: n5-31-corner-right-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "Turn right at the corner."'
+    target:
+      kanji: 角を右に曲がります。
+      hiragana: かどをみぎにまがります。
+      romaji: kado o migi ni magarimasu.
+      english: Turn right at the corner.
+    tokens:
+      - id: t1
+        line:
+          kanji: 角を
+          hiragana: かどを
+          romaji: kado o
+          english: at the corner
+      - id: t2
+        line:
+          kanji: 右に
+          hiragana: みぎに
+          romaji: migi ni
+          english: to the right
+      - id: t3
+        line:
+          kanji: 曲がります
+          hiragana: まがります
+          romaji: magarimasu
+          english: turn
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Correct!
+  - id: n5-31-right-choice
+    type: multiple_choice
+    prompt: Choose the sentence that means "It is on the right."
+    options:
+      - id: correct
+        choice:
+          kanji: 右にあります。
+          hiragana: みぎにあります。
+          romaji: migi ni arimasu.
+          english: It is on the right.
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 左にあります。
+          hiragana: ひだりにあります。
+          romaji: hidari ni arimasu.
+          english: It is on the left.
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor2
+        choice:
+          kanji: 角にあります。
+          hiragana: かどにあります。
+          romaji: kado ni arimasu.
+          english: It is at the corner.
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-31-left-existence-choice
+    type: multiple_choice
+    prompt: Choose the sentence that means "It is on the left."
+    options:
+      - id: correct
+        choice:
+          kanji: 左にあります。
+          hiragana: ひだりにあります。
+          romaji: hidari ni arimasu.
+          english: It is on the left.
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 右にあります。
+          hiragana: みぎにあります。
+          romaji: migi ni arimasu.
+          english: It is on the right.
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor2
+        choice:
+          kanji: 角にあります。
+          hiragana: かどにあります。
+          romaji: kado ni arimasu.
+          english: It is at the corner.
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-31-corner-existence-choice
+    type: multiple_choice
+    prompt: Choose the sentence that means "It is at the corner."
+    options:
+      - id: correct
+        choice:
+          kanji: 角にあります。
+          hiragana: かどにあります。
+          romaji: kado ni arimasu.
+          english: It is at the corner.
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 右にあります。
+          hiragana: みぎにあります。
+          romaji: migi ni arimasu.
+          english: It is on the right.
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor2
+        choice:
+          kanji: 左にあります。
+          hiragana: ひだりにあります。
+          romaji: hidari ni arimasu.
+          english: It is on the left.
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-31-straight-choice
+    type: multiple_choice
+    prompt: Choose the sentence that means "Go straight."
+    options:
+      - id: correct
+        choice:
+          kanji: まっすぐ行きます。
+          hiragana: まっすぐいきます。
+          romaji: massugu ikimasu.
+          english: Go straight.
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 右に曲がります。
+          hiragana: みぎにまがります。
+          romaji: migi ni magarimasu.
+          english: Turn right.
+        isCorrect: false
+        feedback: Incorrect.
+      - id: distractor2
+        choice:
+          kanji: 左に曲がります。
+          hiragana: ひだりにまがります。
+          romaji: hidari ni magarimasu.
+          english: Turn left.
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-31-left-turn-builder
+    type: sentence_builder
+    prompt: 'Build the sentence "Turn left."'
+    target:
+      kanji: 左に曲がります。
+      hiragana: ひだりにまがります。
+      romaji: hidari ni magarimasu.
+      english: Turn left.
+    tokens:
+      - id: t1
+        line:
+          kanji: 左に
+          hiragana: ひだりに
+          romaji: hidari ni
+          english: to the left
+      - id: t2
+        line:
+          kanji: 曲がります
+          hiragana: まがります
+          romaji: magarimasu
+          english: turn
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!

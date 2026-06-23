@@ -1,0 +1,614 @@
+id: N5-03
+level: N5
+title: Ordering at a Coffee Shop (喫茶店)
+scenario: A learner orders a drink, chooses hot or iced, answers size questions,
+  and says whether the order is for here or to go.
+canDoStatements:
+  - Order a drink with item, temperature, and size words.
+  - Use で to mark dine-in, takeout, or order style.
+culturalNotes:
+  - 店内 means staying inside the shop; 持ち帰り means taking the item away.
+grammarDetails:
+  - pattern: ～で
+    meaning: Marks the location, means, or style of an action.
+    example:
+      kanji: 店内で飲みます。
+      hiragana: てんないでのみます。
+      romaji: tennai de nomimasu.
+      english: I drink inside the shop.
+  - pattern: ～でお願いします
+    meaning: Politely selects an option, format, or method.
+    example:
+      kanji: ホットでお願いします。
+      hiragana: ほっとでおねがいします。
+      romaji: hotto de onegai shimasu.
+      english: Hot, please.
+grammarPoints:
+  - ～で
+  - ～でお願いします
+vocabulary:
+  - kanji: ホット
+    hiragana: ほっと
+    romaji: hotto
+    english: hot
+  - kanji: アイス
+    hiragana: あいす
+    romaji: aisu
+    english: iced
+  - kanji: サイズ
+    hiragana: さいず
+    romaji: saizu
+    english: size
+  - kanji: 店内
+    hiragana: てんない
+    romaji: tennai
+    english: inside the shop
+  - kanji: 持ち帰り
+    hiragana: もちかえり
+    romaji: mochikaeri
+    english: takeout
+  - kanji: 喫茶店
+    hiragana: きっさてん
+    romaji: kissaten
+    english: coffee shop
+  - kanji: コーヒー
+    hiragana: こーひー
+    romaji: kohi
+    english: coffee
+  - kanji: お茶
+    hiragana: おちゃ
+    romaji: ocha
+    english: tea
+  - kanji: 大きい
+    hiragana: おおきい
+    romaji: ookii
+    english: large
+  - kanji: 小さい
+    hiragana: ちいさい
+    romaji: chiisai
+    english: small
+  - kanji: どこ
+    hiragana: どこ
+    romaji: doko
+    english: where
+  - kanji: 何
+    hiragana: なん
+    romaji: nan
+    english: what
+practiceLines:
+  - kanji: アイスコーヒーをお願いします。
+    hiragana: あいすこーひーをおねがいします。
+    romaji: aisu kohi o onegai shimasu.
+    english: Iced coffee, please.
+  - kanji: 持ち帰りでお願いします。
+    hiragana: もちかえりでおねがいします。
+    romaji: mochikaeri de onegai shimasu.
+    english: To go, please.
+  - kanji: ホットをお願いします。
+    hiragana: ほっとをおねがいします。
+    romaji: hotto o onegai shimasu.
+    english: Hot, please.
+  - kanji: アイスをお願いします。
+    hiragana: あいすをおねがいします。
+    romaji: aisu o onegai shimasu.
+    english: Iced, please.
+  - kanji: 大きいサイズをお願いします。
+    hiragana: おおきいさいずをおねがいします。
+    romaji: ookii saizu o onegai shimasu.
+    english: Large size, please.
+  - kanji: 小さいサイズをお願いします。
+    hiragana: ちいさいさいずをおねがいします。
+    romaji: chiisai saizu o onegai shimasu.
+    english: Small size, please.
+  - kanji: 店内でお願いします。
+    hiragana: てんないでおねがいします。
+    romaji: tennai de onegai shimasu.
+    english: For here, please.
+  - kanji: 持ち帰りでお願いします。
+    hiragana: もちかえりでおねがいします。
+    romaji: mochikaeri de onegai shimasu.
+    english: To go, please.
+  - kanji: コーヒーをください。
+    hiragana: こーひーをください。
+    romaji: kohi o kudasai.
+    english: Coffee, please.
+  - kanji: 喫茶店はどこですか。
+    hiragana: きっさてんはどこですか。
+    romaji: kissaten wa doko desu ka.
+    english: Where is the coffee shop?
+  - kanji: サイズは何ですか。
+    hiragana: さいずはなんですか。
+    romaji: saizu wa nan desu ka.
+    english: What is the size?
+  - kanji: お茶をください。
+    hiragana: おちゃをください。
+    romaji: ocha o kudasai.
+    english: Tea, please.
+activities:
+  - id: n5-03-dine-in-takeout-reading
+    type: multiple_choice
+    prompt: Choose the response that matches eating inside the coffee shop.
+    listeningCue:
+      kanji: 店内でお願いします。
+      hiragana: てんないでおねがいします。
+      romaji: tennai de onegai shimasu.
+      english: For here, please.
+    options:
+      - id: dine-in
+        choice:
+          kanji: 店内でお願いします。
+          hiragana: てんないでおねがいします。
+          romaji: tennai de onegai shimasu.
+          english: For here, please.
+        isCorrect: true
+        feedback: Correct. 店内で uses で to mark the place or mode for having the drink.
+      - id: takeout
+        choice:
+          kanji: 持ち帰りでお願いします。
+          hiragana: もちかえりでおねがいします。
+          romaji: mochikaeri de onegai shimasu.
+          english: To go, please.
+        isCorrect: false
+        feedback: This is natural, but it means takeout. Listen for 店内 when the customer
+          stays inside.
+      - id: wrong-particle
+        choice:
+          kanji: 店内にお願いします。
+          hiragana: てんないにおねがいします。
+          romaji: tennai ni onegai shimasu.
+          english: Inside the shop to please.
+        isCorrect: false
+        feedback: に is a common mix-up here. Use で for the setting or manner of the
+          order.
+  - id: n5-03-hot-size-choice
+    type: multiple_choice
+    prompt: Choose the order for a hot small coffee.
+    listeningCue:
+      kanji: ホットの小さいサイズでお願いします。
+      hiragana: ほっとのちいさいさいずでおねがいします。
+      romaji: hotto no chiisai saizu de onegai shimasu.
+      english: A hot small size, please.
+    options:
+      - id: n5-03-hot-size-choice-correct
+        choice:
+          kanji: ホットの小さいサイズでお願いします。
+          hiragana: ほっとのちいさいさいずでおねがいします。
+          romaji: hotto no chiisai saizu de onegai shimasu.
+          english: A hot small size, please.
+        isCorrect: true
+        feedback: Correct. The order combines temperature, size, and でお願いします.
+      - id: n5-03-hot-size-choice-distractor-1
+        choice:
+          kanji: アイスの大きいサイズでお願いします。
+          hiragana: あいすのおおきいさいずでおねがいします。
+          romaji: aisu no okii saizu de onegai shimasu.
+          english: An iced large size, please.
+        isCorrect: false
+        feedback: This changes both temperature and size.
+      - id: n5-03-hot-size-choice-distractor-2
+        choice:
+          kanji: 店内で飲みます。
+          hiragana: てんないでのみます。
+          romaji: tennai de nomimasu.
+          english: I drink inside the shop.
+        isCorrect: false
+        feedback: This says where the drink is consumed, not the order details.
+  - id: n5-03-takeout-choice
+    type: multiple_choice
+    prompt: Choose the response that means “to go.”
+    listeningCue:
+      kanji: 持ち帰りでお願いします。
+      hiragana: もちかえりでおねがいします。
+      romaji: mochikaeri de onegai shimasu.
+      english: To go, please.
+    options:
+      - id: n5-03-takeout-choice-correct
+        choice:
+          kanji: 持ち帰りでお願いします。
+          hiragana: もちかえりでおねがいします。
+          romaji: mochikaeri de onegai shimasu.
+          english: To go, please.
+        isCorrect: true
+        feedback: Correct. 持ち帰り means takeout.
+      - id: n5-03-takeout-choice-distractor-1
+        choice:
+          kanji: 店内でお願いします。
+          hiragana: てんないでおねがいします。
+          romaji: tennai de onegai shimasu.
+          english: For here, please.
+        isCorrect: false
+        feedback: "店内 is the opposite service choice: staying inside."
+      - id: n5-03-takeout-choice-distractor-2
+        choice:
+          kanji: サイズは小さいです。
+          hiragana: さいずはちいさいです。
+          romaji: saizu wa chiisai desu.
+          english: The size is small.
+        isCorrect: false
+        feedback: This answers a size question, not a dine-in/takeout question.
+  - id: n5-03-iced-coffee-builder
+    type: sentence_builder
+    prompt: Build_ “Iced coffee, please.”
+    target:
+      kanji: アイスコーヒーをお願いします。
+      hiragana: あいすこーひーをおねがいします。
+      romaji: aisu kohi o onegai shimasu.
+      english: Iced coffee, please.
+    tokens:
+      - id: n5-03-iced-coffee-object
+        line:
+          kanji: アイスコーヒーを
+          hiragana: あいすこーひーを
+          romaji: aisu kohi o
+          english: iced coffee
+      - id: n5-03-please
+        line:
+          kanji: お願いします。
+          hiragana: おねがいします。
+          romaji: onegai shimasu.
+          english: please
+      - id: n5-03-hot-distractor
+        line:
+          kanji: ホットを
+          hiragana: ほっとを
+          romaji: hotto o
+          english: hot
+    solutionTokenIds:
+      - n5-03-iced-coffee-object
+      - n5-03-please
+    feedback: Great job!
+  - id: n5-03-hot-please-builder
+    type: sentence_builder
+    prompt: Build_  "Hot, please."
+    target:
+      kanji: ホットをお願いします。
+      hiragana: ほっとをおねがいします。
+      romaji: hotto o onegai shimasu.
+      english: Hot, please.
+    tokens:
+      - id: hotto-o
+        line:
+          kanji: ホットを
+          hiragana: ほっとを
+          romaji: hotto o
+          english: hot
+      - id: onegai-shimasu
+        line:
+          kanji: お願いします。
+          hiragana: おねがいします。
+          romaji: onegai shimasu.
+          english: please
+    solutionTokenIds:
+      - hotto-o
+      - onegai-shimasu
+    feedback: Nice!
+  - id: n5-03-size-choice
+    type: multiple_choice
+    prompt: Choose the sentence for "Large size, please."
+    options:
+      - id: n5-03-size-correct
+        choice:
+          kanji: 大きいサイズをお願いします。
+          hiragana: おおきいさいずをおねがいします。
+          romaji: ookii saizu o onegai shimasu.
+          english: Large size, please.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-03-size-distractor-1
+        choice:
+          kanji: 小さいサイズをお願いします。
+          hiragana: ちいさいさいずをおねがいします。
+          romaji: chiisai saizu o onegai shimasu.
+          english: Small size, please.
+        isCorrect: false
+        feedback: This is the opposite size.
+      - id: n5-03-size-distractor-2
+        choice:
+          kanji: サイズは大きいです。
+          hiragana: さいずはおおきいです。
+          romaji: saizu wa ookii desu.
+          english: The size is large.
+        isCorrect: false
+        feedback: This is a description, not a request.
+  - id: n5-03-dine-in-sniper
+    type: particle_sniper
+    prompt: Select the correct particle.
+    target:
+      kanji: 店内でお願いします。
+      hiragana: てんないでおねがいします。
+      romaji: tennai de onegai shimasu.
+      english: For here, please.
+    beforeGap:
+      kanji: 店内
+      hiragana: てんない
+      romaji: tennai
+      english: inside the shop
+    afterGap:
+      kanji: お願いします。
+      hiragana: おねがいします。
+      romaji: onegai shimasu.
+      english: please
+    choices:
+      - particle: で
+        romaji: de
+        isCorrect: true
+        explanation: で marks the setting or mode.
+        id: n5-03-dine-in-sniper-0
+        feedback: Correct!
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に is often used for destination.
+        id: n5-03-dine-in-sniper-1
+        feedback: Try again.
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を marks the direct object.
+        id: n5-03-dine-in-sniper-2
+        feedback: Try again.
+  - id: n5-03-takeout-builder
+    type: sentence_builder
+    prompt: Build_  "Takeout, please."
+    target:
+      kanji: 持ち帰りでお願いします。
+      hiragana: もちかえりでおねがいします。
+      romaji: mochikaeri de onegai shimasu.
+      english: Takeout, please.
+    tokens:
+      - id: mochikaeri-de
+        line:
+          kanji: 持ち帰りで
+          hiragana: もちかえりで
+          romaji: mochikaeri de
+          english: takeout
+      - id: onegai-shimasu
+        line:
+          kanji: お願いします。
+          hiragana: おねがいします。
+          romaji: onegai shimasu.
+          english: please
+    solutionTokenIds:
+      - mochikaeri-de
+      - onegai-shimasu
+    feedback: Great job!
+  - id: n5-03-iced-choice
+    type: multiple_choice
+    prompt: Choose the sentence for "Iced, please."
+    options:
+      - id: n5-03-iced-correct
+        choice:
+          kanji: アイスをお願いします。
+          hiragana: あいすをおねがいします。
+          romaji: aisu o onegai shimasu.
+          english: Iced, please.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-03-iced-distractor-1
+        choice:
+          kanji: ホットをお願いします。
+          hiragana: ほっとをおねがいします。
+          romaji: hotto o onegai shimasu.
+          english: Hot, please.
+        isCorrect: false
+        feedback: This is the opposite.
+      - id: n5-03-iced-distractor-2
+        choice:
+          kanji: アイスは大丈夫です。
+          hiragana: あいすはだいじょうぶです。
+          romaji: aisu wa daijoubu desu.
+          english: Iced is fine.
+        isCorrect: false
+        feedback: This is a declaration, not a request.
+  - id: n5-03-coffee-order-builder
+    type: sentence_builder
+    prompt: Build_  "Coffee, please."
+    target:
+      kanji: コーヒーをお願いします。
+      hiragana: こーひーをおねがいします。
+      romaji: kohi o onegai shimasu.
+      english: Coffee, please.
+    tokens:
+      - id: kohi-o
+        line:
+          kanji: コーヒーを
+          hiragana: こーひーを
+          romaji: kohi o
+          english: coffee
+      - id: onegai-shimasu
+        line:
+          kanji: お願いします。
+          hiragana: おねがいします。
+          romaji: onegai shimasu.
+          english: please
+    solutionTokenIds:
+      - kohi-o
+      - onegai-shimasu
+    feedback: Good!
+  - id: n5-03-order-method-sniper
+    type: particle_sniper
+    prompt: Select the particle for the order mode.
+    target:
+      kanji: 持ち帰りでお願いします。
+      hiragana: もちかえりでお願いします。
+      romaji: mochikaeri de onegai shimasu.
+      english: Takeout, please.
+    beforeGap:
+      kanji: 持ち帰り
+      hiragana: もちかえり
+      romaji: mochikaeri
+      english: takeout
+    afterGap:
+      kanji: でお願いします。
+      hiragana: でおねがいします。
+      romaji: de onegai shimasu.
+      english: please
+    choices:
+      - particle: で
+        romaji: de
+        isCorrect: true
+        explanation: で marks the mode or style.
+        id: n5-03-order-method-sniper-0
+        feedback: Correct!
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を marks the direct object.
+        id: n5-03-order-method-sniper-1
+        feedback: Try again.
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に is for destination or time.
+        id: n5-03-order-method-sniper-2
+        feedback: Try again.
+  - id: n5-03-dialogue-order
+    type: dialogue_branch
+    prompt: Order a drink.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: "Clerk"
+        line:
+          kanji: ご注文は何ですか。
+          hiragana: ごちゅうもんわなんですか。
+          romaji: Go-chuumon wa nan desu ka.
+          english: What is your order?
+        choices:
+          - id: choice-iced-coffee
+            response:
+              kanji: アイスコーヒーをお願いします。
+              hiragana: あいすこーひーをおねがいします。
+              romaji: Aisu kohi o onegai shimasu.
+              english: Iced coffee, please.
+            feedback: Good!
+            nextNodeId: node-dine-takeout
+            scoreModifier:
+              hearts: 0
+              xp: 10
+          - id: choice-hot-tea
+            response:
+              kanji: ホットのお茶をお願いします。
+              hiragana: ほっとのおちゃをおねがいします。
+              romaji: Hotto no ocha o onegai shimasu.
+              english: Hot tea, please.
+            feedback: Good!
+            nextNodeId: node-dine-takeout
+            scoreModifier:
+              hearts: 0
+              xp: 10
+      - id: node-dine-takeout
+        speaker: "Clerk"
+        line:
+          kanji: 店内ですか、持ち帰りですか。
+          hiragana: てんないですか、もちかえりですか。
+          romaji: Tennai desu ka, mochikaeri desu ka.
+          english: For here or to go?
+        choices:
+          - id: choice-dine-in
+            response:
+              kanji: 店内で。
+              hiragana: てんないで。
+              romaji: Tennai de.
+              english: For here.
+            feedback: Correct.
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 0
+              xp: 10
+          - id: choice-takeout
+            response:
+              kanji: 持ち帰りで。
+              hiragana: もちかえりで。
+              romaji: Mochikaeri de.
+              english: To go.
+            feedback: Correct.
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 0
+              xp: 10
+      - id: node-end
+        speaker: "Clerk"
+        line:
+          kanji: かしこまりました。
+          hiragana: かしこまりました。
+          romaji: Kashikomarimashita.
+          english: Certainly.
+        choices: []
+  - id: n5-03-reading-menu
+    type: reading_matrix
+    prompt: Read the menu and answer the question.
+    passage:
+      - kanji: コーヒー 300円
+        hiragana: こーひー 300えん
+        romaji: Kohi 300 en
+        english: Coffee 300 yen
+      - kanji: 紅茶 350円
+        hiragana: こうちゃ 350えん
+        romaji: Kocha 350 en
+        english: Tea 350 yen
+      - kanji: ケーキ 500円
+        hiragana: けーき 500えん
+        romaji: Ke-ki 500 en
+        english: Cake 500 yen
+    questions:
+      - id: read-q1
+        prompt: How much is the tea?
+        line:
+          kanji: 紅茶はいくらですか。
+          hiragana: こうちゃはいくらですか。
+          romaji: Kocha wa ikura desu ka.
+          english: How much is the tea?
+        options:
+          - id: opt-350
+            choice:
+              kanji: 350円
+              hiragana: 350えん
+              romaji: 350 en
+              english: 350 yen
+            isCorrect: true
+            feedback: Correct!
+          - id: opt-300
+            choice:
+              kanji: 300円
+              hiragana: 300えん
+              romaji: 300-en
+              english: 300 yen
+            isCorrect: false
+            feedback: Incorrect.
+          - id: opt-500
+            choice:
+              kanji: 500円
+              hiragana: 500えん
+              romaji: 500-en
+              english: 500 yen
+            isCorrect: false
+            feedback: Incorrect.
+  - id: n5-03-hot-iced-choice
+    type: multiple_choice
+    prompt: Choose the sentence that says "I'll have hot, not iced."
+    options:
+      - id: n5-03-hot-iced-correct
+        choice:
+          kanji: ホットをお願いします。
+          hiragana: ほっとをおねがいします。
+          romaji: hotto o onegai shimasu.
+          english: Hot, please.
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-03-hot-iced-distractor-1
+        choice:
+          kanji: アイスをお願いします。
+          hiragana: あいすをおねがいします。
+          romaji: aisu o onegai shimasu.
+          english: Iced, please.
+        isCorrect: false
+        feedback: This is iced.
+      - id: n5-03-hot-iced-distractor-2
+        choice:
+          kanji: アイスは大丈夫です。
+          hiragana: あいすはだいじょうぶです。
+          romaji: aisu wa daijoubu desu.
+          english: Iced is fine.
+        isCorrect: false
+        feedback: This means iced is fine, not that you want hot.

@@ -5,7 +5,7 @@ Nihongo Flow is an interactive, state-driven React application designed to take 
 ## Tech Stack & Architecture
 
 - **Framework:** React 18+ (TypeScript for absolute type safety across complex dictionary objects).
-- **Build Tool:** Vite (For lightning-fast Hot Module Replacement during development).
+- **Build_ Tool:** Vite (For lightning-fast Hot Module Replacement during development).
 - **Styling:** Tailwind CSS (For utility-first components, fully responsive layout, and clean dark/light UI transitions).
 - **State Management:** Zustand (Lightweight, hook-based state management to handle user profiles, streaks, and active quiz sessions without global re-render bottlenecks).
 - **Drag-and-Drop:** `@hello-pangea/dnd` or native HTML5 Drag and Drop API for Duolingo-style word block snapping.
@@ -101,28 +101,27 @@ All curriculum content that represents Japanese language text must use this comp
 
 Lesson data is centralized through `src/data/lessonRegistry.ts`, which exports helpers for retrieving lessons and activities by JLPT level and for validating the curriculum. Level tracks derive their lesson IDs from this registry so new lesson modules can be added without duplicating IDs in navigation metadata.
 
-Curriculum files are organized by level under `src/data/lessons/`:
+Curriculum source files are organized in **YAML** format under `src/data/lessons/`:
 
 ```text
 src/data/lessons/
    index.ts
    n5/
-      index.ts
-      N5-01-SelfIntroductions.ts
-      N5-02-CheckoutExchange.ts
+      index.ts (AUTO-GENERATED)
+      N5-01-SelfIntroductions.yaml
+      N5-02-CheckoutExchange.yaml
    n4/
-      index.ts
-      N4-01-TableReservations.ts
+      index.ts (AUTO-GENERATED)
+      N4-01-TableReservations.yaml
 ```
 
-Each lesson lives in its own file and exports one complete `Lesson` object. A lesson file owns its description, scenario, can-do statements, grammar details, vocabulary, practice lines, and every activity for that lesson. Level folders only use `index.ts` files to export ordered lesson arrays, and the root `src/data/lessons/index.ts` re-exports every JLPT level for the registry.
+Each lesson lives in its own `.yaml` file. A lesson file contains its scenario, can-do statements, grammar details, vocabulary, practice lines, and every activity for that lesson. During development and building, `scripts/compile-lessons.mjs` automatically parses all `.yaml` files, runs validators, generates the level-specific `index.ts` files, and generates a unified `public/lessons.json` file for online distribution.
 
 To add a lesson:
 
-1. Read `docs/LESSON_DESIGN_REFERENCE.md` and create a new lesson file in the matching level folder, using the existing lesson files as the pattern.
-2. Keep all lesson-specific content and activities inside that lesson file.
-3. Export the new lesson from that level's `index.ts` and include it in the level array.
-4. Run `npm run build`, `npm run lint`, and `npm run validate:curriculum`.
+1. Read `docs/LESSON_DESIGN_REFERENCE.md` and create a new lesson file with a `.yaml` extension in the matching level folder.
+2. Define the lesson structure following the YAML standard guidelines.
+3. Run the development server (`npm run dev`) or build (`npm run build`). The build process will automatically compile and register the new lesson.
 
 ### 3. Gamified Practice Engines
 - **`<SentenceBuilder />` (Duolingo Style):** Maps text tokens into draggable blocks. Tracks array indices to match target syntax trees.
