@@ -271,19 +271,19 @@
     - *Vocabulary:* 趣味, 読書, 音楽, 映画, 料理, スポーツ
     - *Grammar:* `趣味は～です`, hobby statements
     - *Activity:* Sentence builder introducing a hobby.
-- [ ] **Lesson N5-52: Weekend Activities (週末の活動)**
+- [x] **Lesson N5-52: Weekend Activities (週末の活動)**
     - *Vocabulary:* 週末, 公園, 買い物, 映画, 友達, 遊ぶ
     - *Grammar:* `週末に～ます`, time marker `に`
     - *Activity:* Multiple choice choosing the right weekend activity sentence.
-- [ ] **Lesson N5-53: Sports Basics (スポーツ)**
+- [x] **Lesson N5-53: Sports Basics (スポーツ)**
     - *Vocabulary:* サッカー, 野球, テニス, 泳ぐ, 走る, 上手
     - *Grammar:* `～ができます`, ability basics
     - *Activity:* Particle sniper selecting `が` in ability sentences.
-- [ ] **Lesson N5-54: Music & Media (音楽とメディア)**
+- [x] **Lesson N5-54: Music & Media (音楽とメディア)**
     - *Vocabulary:* 音楽, 歌, 聞く, テレビ, ニュース, 動画
     - *Grammar:* `～を聞きます`, `～を見ます`
     - *Activity:* Sentence builder for simple media habits.
-- [ ] **Lesson N5-55: Inviting a Friend (友達を誘う)**
+- [x] **Lesson N5-55: Inviting a Friend (友達を誘う)**
     - *Vocabulary:* 一緒に, 行く, 見る, 食べる, いい, だめ
     - *Grammar:* `～ませんか`, simple invitation
     - *Activity:* Dialogue branch inviting a friend to see a movie.

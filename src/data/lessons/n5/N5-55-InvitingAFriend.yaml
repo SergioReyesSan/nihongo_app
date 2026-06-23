@@ -1,0 +1,427 @@
+id: N5-55
+level: N5
+title: Inviting a Friend (友達を誘う)
+scenario: Inviting a friend to do something together.
+canDoStatements:
+  - Invite someone to an activity.
+  - Use the "~masenka" form for polite invitations.
+culturalNotes:
+  - Using "~masenka" is a polite way to invite someone because it's phrased as a question, giving them an easy way to decline.
+grammarDetails:
+  - pattern: ～ませんか
+    meaning: Won't you...? / Would you like to...? (Polite invitation)
+    example:
+      kanji: コーヒーを飲みませんか。
+      hiragana: こーひーをのみませんか。
+      romaji: koohii o nomimasen ka.
+      english: Won't you drink coffee?
+grammarPoints:
+  - ～ませんか
+vocabulary:
+  - kanji: 友達
+    hiragana: ともだち
+    romaji: tomodachi
+    english: friend
+  - kanji: いっしょに
+    hiragana: いっしょに
+    romaji: issho ni
+    english: together
+  - kanji: 映画
+    hiragana: えいが
+    romaji: eiga
+    english: movie
+  - kanji: レストラン
+    hiragana: れすとらん
+    romaji: resutoran
+    english: restaurant
+  - kanji: 行く
+    hiragana: いく
+    romaji: iku
+    english: to go
+  - kanji: 食べる
+    hiragana: たべる
+    romaji: taberu
+    english: to eat
+  - kanji: 飲む
+    hiragana: のむ
+    romaji: nomu
+    english: to drink
+  - kanji: コーヒー
+    hiragana: こーひー
+    romaji: koohii
+    english: coffee
+  - kanji: お茶
+    hiragana: おちゃ
+    romaji: ocha
+    english: tea
+  - kanji: どこ
+    hiragana: どこ
+    romaji: doko
+    english: where
+  - kanji: いつ
+    hiragana: いつ
+    romaji: itsu
+    english: when
+  - kanji: 行きませんか
+    hiragana: いきませんか
+    romaji: ikimasen ka.
+    english: won't you go?
+  - kanji: 食べませんか
+    hiragana: たべませんか
+    romaji: tabemasen ka.
+    english: won't you eat?
+  - kanji: 飲みませんか
+    hiragana: のみませんか
+    romaji: nomimasen ka.
+    english: won't you drink?
+  - kanji: 見ませんか
+    hiragana: みませんか
+    romaji: mimasen ka.
+    english: won't you watch?
+practiceLines:
+  - kanji: いっしょに 映画を見ませんか。
+    hiragana: いっしょに えいがを みませんか。
+    romaji: issho ni eiga o mimasen ka.
+    english: Won't you watch a movie together?
+  - kanji: コーヒーを 飲みませんか。
+    hiragana: こーひーを のみませんか。
+    romaji: koohii o nomimasen ka.
+    english: Won't you drink coffee?
+  - kanji: レストランへ 行きませんか。
+    hiragana: れすとらんへ いきませんか。
+    romaji: resutoran e ikimasen ka.
+    english: Won't you go to a restaurant?
+  - kanji: いっしょに 食べませんか。
+    hiragana: いっしょに たべませんか。
+    romaji: issho ni tabemasen ka.
+    english: Won't you eat together?
+  - kanji: お茶を 飲みませんか。
+    hiragana: おちゃを のみませんか。
+    romaji: ocha o nomimasen ka.
+    english: Won't you drink tea?
+  - kanji: いっしょに 行きませんか。
+    hiragana: いっしょに いきませんか。
+    romaji: issho ni ikimasen ka.
+    english: Won't you go together?
+  - kanji: 映画を 見ませんか。
+    hiragana: えいがを みませんか。
+    romaji: eiga o mimasen ka.
+    english: Won't you watch a movie?
+  - kanji: コーヒーを 飲みませんか。
+    hiragana: こーひーを のみませんか。
+    romaji: koohii o nomimasen ka.
+    english: Won't you drink coffee?
+  - kanji: いっしょに 飲みませんか。
+    hiragana: いっしょに のみませんか。
+    romaji: issho ni nomimasen ka.
+    english: Won't you drink together?
+  - kanji: レストランへ 行きませんか。
+    hiragana: れすとらんへ いきませんか。
+    romaji: resutoran e ikimasen ka.
+    english: Won't you go to a restaurant?
+activities:
+  - id: n5-55-coffee-choice
+    type: multiple_choice
+    prompt: How do you say "Won't you drink coffee?"
+    options:
+      - id: opt-1
+        choice:
+          kanji: コーヒーを 飲みませんか。
+          hiragana: こーひーを のみませんか。
+          romaji: koohii o nomimasen ka.
+          english: Won't you drink coffee?
+        isCorrect: true
+        feedback: Correct! ～ませんか is a polite invitation.
+      - id: opt-2
+        choice:
+          kanji: コーヒーを 飲みます。
+          hiragana: こーひーを のみます。
+          romaji: koohii o nomimasu.
+          english: I drink coffee.
+        isCorrect: false
+        feedback: Incorrect. This is a statement, not an invitation.
+      - id: opt-3
+        choice:
+          kanji: コーヒーを 飲みました。
+          hiragana: こーひーを のみました。
+          romaji: koohii o nomimashita.
+          english: I drank coffee.
+        isCorrect: false
+        feedback: Incorrect. This is the past tense.
+  - id: n5-55-restaurant-builder
+    type: sentence_builder
+    prompt: Build "Won't you go to a restaurant?"
+    target:
+      kanji: レストランへ 行きませんか。
+      hiragana: れすとらんへ いきませんか。
+      romaji: resutoran e ikimasen ka.
+      english: Won't you go to a restaurant?
+    tokens:
+      - id: t1
+        line:
+          kanji: レストランへ
+          hiragana: れすとらんへ
+          romaji: resutoran e
+          english: to the restaurant
+      - id: t2
+        line:
+          kanji: 行きませんか。
+          hiragana: いきませんか。
+          romaji: ikimasen ka.
+          english: won't you go?
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Great!
+  - id: n5-55-coffee-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "Won't you drink coffee?"
+    target:
+      kanji: コーヒーを 飲みませんか。
+      hiragana: こーひーを のみませんか。
+      romaji: koohii o nomimasen ka.
+      english: Won't you drink coffee?
+    beforeGap:
+      kanji: コーヒー
+      hiragana: こーひー
+      romaji: koohii
+      english: coffee
+    afterGap:
+      kanji: 飲みませんか。
+      hiragana: のみませんか。
+      romaji: nomimasen ka.
+      english: won't you drink?
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を (o) marks the object being drunk.
+        id: n5-55-p1-0
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に (ni) is for time or location.
+        id: n5-55-p1-1
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が (ga) marks the subject.
+        id: n5-55-p1-2
+        feedback: N/A
+  - id: n5-55-together-choice
+    type: multiple_choice
+    prompt: Which sentence means "Won't you go together?"
+    options:
+      - id: opt-1
+        choice:
+          kanji: いっしょに 行きませんか。
+          hiragana: いっしょに いきませんか。
+          romaji: issho ni ikimasen ka.
+          english: Won't you go together?
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: いっしょに 行きます。
+          hiragana: いっしょに いきます。
+          romaji: issho ni ikimasu.
+          english: I go together.
+        isCorrect: false
+        feedback: Incorrect. This is a statement.
+      - id: opt-3
+        choice:
+          kanji: いっしょに 行きました。
+          hiragana: いっしょに いきました。
+          romaji: issho ni ikimashita.
+          english: I went together.
+        isCorrect: false
+        feedback: Incorrect. This is past tense.
+  - id: n5-55-movie-builder
+    type: sentence_builder
+    prompt: Build "Won't you watch a movie together?"
+    target:
+      kanji: いっしょに 映画を見ませんか。
+      hiragana: いっしょに えいがを みませんか。
+      romaji: issho ni eiga o mimasen ka.
+      english: Won't you watch a movie together?
+    tokens:
+      - id: t1
+        line:
+          kanji: いっしょに
+          hiragana: いっしょに
+          romaji: issho ni
+          english: together
+      - id: t2
+        line:
+          kanji: 映画を
+          hiragana: えいがを
+          romaji: eiga o
+          english: movie (object)
+      - id: t3
+        line:
+          kanji: 見ませんか。
+          hiragana: みませんか。
+          romaji: mimasen ka.
+          english: won't you watch?
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Well done!
+  - id: n5-55-restaurant-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "Won't you go to a restaurant?"
+    target:
+      kanji: レストランへ 行きませんか。
+      hiragana: れすとらんへ いきませんか。
+      romaji: resutoran e ikimasen ka.
+      english: Won't you go to a restaurant?
+    beforeGap:
+      kanji: レストラン
+      hiragana: れすとらん
+      romaji: resutoran
+      english: restaurant
+    afterGap:
+      kanji: 行きませんか。
+      hiragana: いきませんか。
+      romaji: ikimasen ka.
+      english: won't you go?
+    choices:
+      - particle: へ
+        romaji: e
+        isCorrect: true
+        explanation: へ (e) marks direction/destination.
+        id: n5-55-p2-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を (o) marks an object.
+        id: n5-55-p2-1
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が (ga) marks a subject.
+        id: n5-55-p2-2
+        feedback: N/A
+  - id: n5-55-eat-together-choice
+    type: multiple_choice
+    prompt: How do you say "Won't you eat together?"
+    options:
+      - id: opt-1
+        choice:
+          kanji: いっしょに 食べませんか。
+          hiragana: いっしょに たべませんか。
+          romaji: issho ni tabemasen ka.
+          english: Won't you eat together?
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: いっしょに 食べます。
+          hiragana: いっしょに たべます。
+          romaji: issho ni tabemasu.
+          english: I eat together.
+        isCorrect: false
+        feedback: Incorrect.
+      - id: opt-3
+        choice:
+          kanji: いっしょに 食べました。
+          hiragana: いっしょに たべました。
+          romaji: issho ni tabemashita.
+          english: I ate together.
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-55-tea-builder
+    type: sentence_builder
+    prompt: Build "Won't you drink tea?"
+    target:
+      kanji: お茶を 飲みませんか。
+      hiragana: おちゃを のみませんか。
+      romaji: ocha o nomimasen ka.
+      english: Won't you drink tea?
+    tokens:
+      - id: t1
+        line:
+          kanji: お茶を
+          hiragana: おちゃを
+          romaji: ocha o
+          english: tea (object)
+      - id: t2
+        line:
+          kanji: 飲みませんか。
+          hiragana: のみませんか。
+          romaji: nomimasen ka.
+          english: won't you drink?
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Nice!
+  - id: n5-55-movie-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "Won't you watch a movie?"
+    target:
+      kanji: 映画を 見ませんか。
+      hiragana: えいがを みませんか。
+      romaji: eiga o mimasen ka.
+      english: Won't you watch a movie?
+    beforeGap:
+      kanji: 映画
+      hiragana: えいが
+      romaji: eiga
+      english: movie
+    afterGap:
+      kanji: 見ませんか。
+      hiragana: みませんか。
+      romaji: mimasen ka.
+      english: won't you watch?
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を (o) marks the object.
+        id: n5-55-p3-0
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に (ni) is for time/place.
+        id: n5-55-p3-1
+        feedback: N/A
+      - particle: へ
+        romaji: e
+        isCorrect: false
+        explanation: へ (e) is for direction.
+        id: n5-55-p3-2
+        feedback: N/A
+  - id: n5-55-tea-choice
+    type: multiple_choice
+    prompt: Which sentence means "Won't you drink tea?"
+    options:
+      - id: opt-1
+        choice:
+          kanji: お茶を 飲みませんか。
+          hiragana: おちゃを のみませんか。
+          romaji: ocha o nomimasen ka.
+          english: Won't you drink tea?
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: お茶を 飲みます。
+          hiragana: おちゃを のみます。
+          romaji: ocha o nomimasu.
+          english: I drink tea.
+        isCorrect: false
+        feedback: Incorrect.
+      - id: opt-3
+        choice:
+          kanji: お茶を 飲みました。
+          hiragana: おちゃを のみました。
+          romaji: ocha o nomimashita.
+          english: I drank tea.
+        isCorrect: false
+        feedback: Incorrect.
