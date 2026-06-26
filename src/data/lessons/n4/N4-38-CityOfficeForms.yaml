@@ -1,0 +1,465 @@
+id: N4-38
+level: N4
+title: City Office Forms (役所の書類)
+scenario: A resident visiting the local city office to complete necessary
+  paperwork for a residency application.
+canDoStatements:
+  - Understand common terms on city office forms.
+  - Complete a basic application form with correct information.
+  - Ask for clarification on how to fill out a form.
+culturalNotes:
+  - In Japan, many administrative procedures require physical forms and
+    sometimes an inkan (personal seal) or a signature.
+grammarDetails:
+  - pattern: ～なければなりません
+    meaning: Indicates obligation (must do).
+    example:
+      kanji: 申請書を提出しなければなりません。
+      hiragana: しんせいしょをていしゅつしなければなりません。
+      english: I must submit the application form.
+      romaji: tbd
+  - pattern: ～てください
+    meaning: Polite request (please do).
+    example:
+      kanji: 住所を記入してください。
+      hiragana: じゅうしょをきにゅうしてください。
+      english: Please fill in the address.
+      romaji: tbd
+grammarPoints:
+  - ～なければなりません
+  - ～てください
+vocabulary:
+  - kanji: 申請書
+    hiragana: しんせいしょ
+    english: application form
+    romaji: tbd
+  - kanji: 住所
+    hiragana: じゅうしょ
+    english: address
+    romaji: tbd
+  - kanji: 氏名
+    hiragana: しめい
+    english: full name
+    romaji: tbd
+  - kanji: 生年月日
+    hiragana: せいねんがっぴ
+    english: date of birth
+    romaji: tbd
+  - kanji: 記入
+    hiragana: きにゅう
+    english: filling in
+    romaji: tbd
+  - kanji: 提出
+    hiragana: ていしゅつ
+    english: submitting
+    romaji: tbd
+  - kanji: 窓口
+    hiragana: まどぐち
+    english: counter/window
+    romaji: tbd
+  - kanji: 役所
+    hiragana: やくしょ
+    english: city office
+    romaji: tbd
+  - kanji: 書類
+    hiragana: しょるい
+    english: documents
+    romaji: tbd
+  - kanji: 名前
+    hiragana: なまえ
+    english: name
+    romaji: tbd
+practiceLines:
+  - kanji: 申請書を提出しなければなりません。
+    hiragana: しんせいしょをていしゅつしなければなりません。
+    english: I must submit the application form.
+    romaji: tbd
+  - kanji: 住所を記入してください。
+    hiragana: じゅうしょをきにゅうしてください。
+    english: Please fill in the address.
+    romaji: tbd
+  - kanji: 窓口で書類を出します。
+    hiragana: まどぐちでしょるいをだします。
+    english: I will submit documents at the counter.
+    romaji: tbd
+  - kanji: 氏名と生年月日を書きます。
+    hiragana: しめいとせいねんがっぴをかきます。
+    english: I will write my full name and date of birth.
+    romaji: tbd
+  - kanji: 役所へ行かなければなりません。
+    hiragana: やくしょへいかなければなりません。
+    english: I must go to the city office.
+    romaji: tbd
+  - kanji: 書類を書いてください。
+    hiragana: しょるいをかいてください。
+    english: Please fill out the documents.
+    romaji: tbd
+  - kanji: 名前を記入しなければなりません。
+    hiragana: なまえをきにゅうしなければなりません。
+    english: I must fill in my name.
+    romaji: tbd
+  - kanji: 窓口で質問してください。
+    hiragana: まどぐちでしつもんしてください。
+    english: Please ask questions at the counter.
+    romaji: tbd
+  - kanji: 住所を書いてください。
+    hiragana: じゅうしょをかいてください。
+    english: Please write your address.
+    romaji: tbd
+  - kanji: 書類を提出しなければなりません。
+    hiragana: しょるいをていしゅつしなければなりません。
+    english: I must submit the documents.
+    romaji: tbd
+activities:
+  - id: n4-38-form-filling-builder
+    type: sentence_builder
+    prompt: Build_ "I must submit the application form."
+    target:
+      kanji: 申請書を提出しなければなりません。
+      hiragana: しんせいしょをていしゅつしなければなりません。
+      english: I must submit the application form.
+      romaji: tbd
+    tokens:
+      - id: shinseisho-o
+        line:
+          kanji: 申請書を
+          hiragana: しんせいしょを
+          english: application form (object)
+          romaji: tbd
+      - id: teishutsu-shinakereba
+        line:
+          kanji: 提出しなければ
+          hiragana: ていしゅつしなければ
+          english: must submit
+          romaji: tbd
+      - id: narimasen
+        line:
+          kanji: なりません。
+          hiragana: なりません。
+          english: it doesn't become (must).
+          romaji: tbd
+    solutionTokenIds:
+      - shinseisho-o
+      - teishutsu-shinakereba
+      - narimasen
+    feedback: Great! ～なければなりません expresses obligation.
+  - id: n4-38-address-sniper
+    type: particle_sniper
+    prompt: Select the correct particle for 'fill in the address'.
+    target:
+      kanji: 住所を記入してください。
+      hiragana: じゅうしょをきにゅうしてください。
+      english: Please fill in the address.
+      romaji: tbd
+    beforeGap:
+      kanji: 住所
+      hiragana: じゅうしょ
+      english: address
+      romaji: tbd
+    afterGap:
+      kanji: 記入してください。
+      hiragana: きにゅうしてください。
+      english: please fill in.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: Correct! を marks the object (address) being filled in.
+        id: n4-38-addr-sniper-0
+        feedback: Correct!
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject, but address is the object of 'fill in'.
+        id: n4-38-addr-sniper-1
+        feedback: Try again.
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に is used for time or destination.
+        id: n4-38-addr-sniper-2
+        feedback: Try again.
+  - id: n4-38-office-choice
+    type: multiple_choice
+    prompt: Where should you submit your documents?
+    options:
+      - id: n4-38-office-correct
+        choice:
+          kanji: 窓口で提出します。
+          hiragana: まどぐちでていしゅつします。
+          english: Submit at the counter.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct! The counter (madoguchi) is where you handle paperwork.
+      - id: n4-38-office-distractor-1
+        choice:
+          kanji: 公園で提出します。
+          hiragana: こうえんでていしゅつします。
+          english: Submit at the park.
+          romaji: tbd
+        isCorrect: false
+        feedback: The park is not an administrative office.
+      - id: n4-38-office-distractor-2
+        choice:
+          kanji: 家で提出します。
+          hiragana: いえでていしゅつします。
+          english: Submit at home.
+          romaji: tbd
+        isCorrect: false
+        feedback: You usually need to go to the office to submit forms.
+  - id: n4-38-name-builder
+    type: sentence_builder
+    prompt: Build_ "Please write your name."
+    target:
+      kanji: 名前を記入してください。
+      hiragana: なまえをきにゅうしてください。
+      english: Please fill in your name.
+      romaji: tbd
+    tokens:
+      - id: namae-o
+        line:
+          kanji: 名前を
+          hiragana: なまえを
+          english: name (object)
+          romaji: tbd
+      - id: kinyuu-shite-kudasai
+        line:
+          kanji: 記入してください。
+          hiragana: きにゅうしてください。
+          english: please fill in.
+          romaji: tbd
+    solutionTokenIds:
+      - namae-o
+      - kinyuu-shite-kudasai
+    feedback: Well done!
+  - id: n4-38-must-do-choice
+    type: multiple_choice
+    prompt: Choose the correct way to express 'must do' (obligation).
+    options:
+      - id: n4-38-must-correct
+        choice:
+          kanji: 書かなければなりません。
+          hiragana: かかなければなりません。
+          english: Must write.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct! ～なければなりません is the standard way to express obligation.
+      - id: n4-38-must-distractor-1
+        choice:
+          kanji: 書きます。
+          hiragana: かきます。
+          english: Will write.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is just a simple statement of future action, not obligation.
+      - id: n4-38-must-distractor-2
+        choice:
+          kanji: 書いてください。
+          hiragana: かいてください。
+          english: Please write.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a request, not a statement of obligation.
+  - id: n4-38-counter-dialogue
+    type: dialogue_branch
+    prompt: Ask the clerk how to fill out the form.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: You
+        line:
+          kanji: この書類はどうやって書きますか。
+          hiragana: このしょるいはどうやってかきますか。
+          romaji: Kono shorui wa dou yatte kakimasu ka.
+          english: How do I write this document?
+        choices:
+          - id: choice-ask-help
+            response:
+              kanji: 記入の仕方を教えてください。
+              hiragana: きにゅうのしかたをおしえてください。
+              romaji: Kinyuu no shikata o oshiete kudasai.
+              english: Please teach me how to fill it in.
+            feedback: Polite and clear!
+            nextNodeId: node-clerk-help
+            scoreModifier:
+              hearts: 1
+              xp: 15
+          - id: choice-just-write
+            response:
+              kanji: 書きます。
+              hiragana: かきます。
+              romaji: Kakimasu.
+              english: I will write it.
+            feedback: A bit too blunt for a clerk.
+            nextNodeId: node-clerk-blunt
+            scoreModifier:
+              hearts: 0
+              xp: 5
+      - id: node-clerk-help
+        speaker: Clerk
+        line:
+          kanji: ここに住所を書いてください。
+          hiragana: ここにじゅうしょをかいてください。
+          romaji: Koko ni jusho o kaite kudasai.
+          english: Please write your address here.
+        choices: []
+      - id: node-clerk-blunt
+        speaker: Clerk
+        line:
+          kanji: はい。じゃあ、お願いします。
+          hiragana: はい。じゃあ、おねがいします。
+          romaji: Hai. Jaa, onegaishimasu.
+          english: Okay. Then, please.
+        choices: []
+  - id: n4-38-document-reading
+    type: reading_matrix
+    prompt: Read the form instructions and answer.
+    passage:
+      - kanji: 申請書を記入してください。
+        hiragana: しんせいしょをきにゅうしてください。
+        english: Please fill out the application form.
+        romaji: tbd
+      - kanji: 氏名と住所を書いてください。
+        hiragana: しめいとじゅうしょをかいてください。
+        english: Please write your full name and address.
+        romaji: tbd
+    questions:
+      - id: read-q1
+        prompt: What must be written on the form?
+        line:
+          kanji: 何を書かなければなりませんか。
+          hiragana: なにをかかなければなりませんか。
+          english: What must be written?
+          romaji: tbd
+        options:
+          - id: opt-name-address
+            choice:
+              kanji: 氏名と住所
+              hiragana: しめいとじゅうしょ
+              english: Full name and address
+              romaji: tbd
+            isCorrect: true
+            feedback: Correct!
+          - id: opt-date
+            choice:
+              kanji: 生年月日
+              hiragana: せいねんがっぴ
+              english: Date of birth
+              romaji: tbd
+            isCorrect: false
+            feedback: The text mentions name and address, not birth date (though it's
+              common).
+          - id: opt-phone
+            choice:
+              kanji: 電話番号
+              hiragana: でんわばんごう
+              english: Phone number
+              romaji: tbd
+            isCorrect: false
+            feedback: Incorrect.
+  - id: n4-38-birth-date-builder
+    type: sentence_builder
+    prompt: Build_ "Please write the date of birth."
+    target:
+      kanji: 生年月日を書いてください。
+      hiragana: せいねんがっぴをかいてください。
+      english: Please write the date of birth.
+      romaji: tbd
+    tokens:
+      - id: seinen-gappi-o
+        line:
+          kanji: 生年月日を
+          hiragana: せいねんがっぴを
+          english: date of birth (object)
+          romaji: tbd
+      - id: kaite-kudasai
+        line:
+          kanji: 書いてください。
+          hiragana: かいてください。
+          english: please write.
+          romaji: tbd
+    solutionTokenIds:
+      - seinen-gappi-o
+      - kaite-kudasai
+    feedback: Perfect!
+  - id: n4-38-form-sniper
+    type: particle_sniper
+    prompt: Select the correct particle for 'submit the application form'.
+    target:
+      kanji: 申請書を提出します。
+      hiragana: しんせいしょをていしゅつします。
+      english: I will submit the application form.
+      romaji: tbd
+    beforeGap:
+      kanji: 申請書
+      hiragana: しんせいしょ
+      english: application form
+      romaji: tbd
+    afterGap:
+      kanji: 提出します。
+      hiragana: ていしゅつします。
+      english: will submit.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: Correct! を marks the object (application form).
+        id: n4-38-form-sniper-0
+        feedback: Correct!
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n4-38-form-sniper-1
+        feedback: Try again.
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に is for direction or time.
+        id: n4-38-form-sniper-2
+        feedback: Try again.
+  - id: n4-38-clerk-dialogue
+    type: dialogue_branch
+    prompt: The clerk gives you instructions.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: Clerk
+        line:
+          kanji: ここに名前を書いてください。
+          hiragana: ここになまえをかいてください。
+          romaji: Koko ni namae o kaite kudasai.
+          english: Please write your name here.
+        choices:
+          - id: choice-ok
+            response:
+              kanji: はい、わかりました。
+              hiragana: はい、わかりました。
+              romaji: Hai, wakarimashita.
+              english: Yes, I understand.
+            feedback: Polite response!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 10
+          - id: choice-question
+            response:
+              kanji: これは何ですか。
+              hiragana: これはなんですか。
+              romaji: Kore wa nan desu ka.
+              english: What is this?
+            feedback: Good to ask if unsure.
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 10
+      - id: node-end
+        speaker: Clerk
+        line:
+          kanji: お願いします。
+          hiragana: おねがいします。
+          romaji: Onegaishimasu.
+          english: Please (go ahead).
+        choices: []

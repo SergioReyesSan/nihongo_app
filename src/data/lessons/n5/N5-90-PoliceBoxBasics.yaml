@@ -1,0 +1,387 @@
+id: N5-90
+level: N5
+title: Police Box Basics (交番の基本)
+scenario: You have lost something important and need to go to a police box
+  (kouban) for help.
+canDoStatements:
+  - State that you have lost something using (～をなくしました).
+  - Ask for help at a police box.
+culturalNotes:
+  - Police boxes (kouban) are found all over Japan and are a great place to ask
+    for help or report lost items.
+grammarDetails:
+  - pattern: ～をなくしました
+    meaning: I lost (something).
+    example:
+      kanji: 財布をなくしました。
+      hiragana: さいふをなくしました。
+      english: I lost my wallet.
+      romaji: tbd
+grammarPoints:
+  - ～をなくしました
+vocabulary:
+  - kanji: 交番
+    hiragana: こうばん
+    english: police box
+    romaji: tbd
+  - kanji: 財布
+    hiragana: さいふ
+    english: wallet
+    romaji: tbd
+  - kanji: 鍵
+    hiragana: かぎ
+    english: key
+    romaji: tbd
+  - kanji: スマホ
+    hiragana: すまほ
+    english: smartphone
+    romaji: tbd
+  - kanji: なくしました
+    hiragana: なくしました
+    english: lost
+    romaji: tbd
+  - kanji: 警察
+    hiragana: けいさつ
+    english: police
+    romaji: tbd
+  - kanji: どこ
+    hiragana: どこ
+    english: where
+    romaji: tbd
+  - kanji: 助けます
+    hiragana: たすけます
+    english: to help
+    romaji: tbd
+  - kanji: 探します
+    hiragana: さがします
+    english: to look for
+    romaji: tbd
+  - kanji: あります
+    hiragana: あります
+    english: there is
+    romaji: tbd
+practiceLines:
+  - kanji: 財布をなくしました。
+    hiragana: さいふをなくしました。
+    english: I lost my wallet.
+    romaji: tbd
+  - kanji: 鍵をなくしました。
+    hiragana: かぎをなくしました。
+    english: I lost my key.
+    romaji: tbd
+  - kanji: スマホをなくしました。
+    hiragana: すまほをなくしました。
+    english: I lost my smartphone.
+    romaji: tbd
+  - kanji: 交番はどこですか。
+    hiragana: こうばんわどこですか。
+    english: Where is the police box?
+    romaji: tbd
+  - kanji: 警察はどこですか。
+    hiragana: けいさつわどこですか。
+    english: Where is the police?
+    romaji: tbd
+  - kanji: 助けてください。
+    hiragana: たすけてください。
+    english: Please help me.
+    romaji: tbd
+  - kanji: 財布を探します。
+    hiragana: さいふをさがします。
+    english: I will look for the wallet.
+    romaji: tbd
+  - kanji: 鍵がありますか。
+    hiragana: かぎがありますか。
+    english: Is there a key?
+    romaji: tbd
+  - kanji: 交番に行きます。
+    hiragana: こうばんにいきます。
+    english: I will go to the police box.
+    romaji: tbd
+  - kanji: 警察に助けを求めます。
+    hiragana: けいさつにたすけをもとめます。
+    english: I will ask the police for help.
+    romaji: tbd
+activities:
+  - id: n5-90-lost-choice
+    type: multiple_choice
+    prompt: Which sentence means (I lost my wallet)?
+    options:
+      - id: correct
+        choice:
+          kanji: 財布をなくしました。
+          hiragana: さいふをなくしました。
+          english: I lost my wallet.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct! を marks the object (wallet) and なくしました is the past tense.
+      - id: distractor1
+        choice:
+          kanji: 財布があります。
+          hiragana: さいふがあります。
+          english: There is a wallet.
+          romaji: tbd
+        isCorrect: false
+        feedback: This means there is a wallet, not that you lost it.
+      - id: distractor2
+        choice:
+          kanji: 財布を探します。
+          hiragana: さいふをさがします。
+          english: I will look for the wallet.
+          romaji: tbd
+        isCorrect: false
+        feedback: This means you are looking for it, not that you lost it.
+  - id: n5-90-police-box-builder
+    type: sentence_builder
+    prompt: Build the sentence (Where is the police box?)
+    target:
+      kanji: 交番はどこですか。
+      hiragana: こうばんわどこですか。
+      english: Where is the police box?
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 交番は
+          hiragana: こうばんわ
+          english: police box (topic)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: どこですか。
+          hiragana: どこですか。
+          english: where is it?
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-90-lost-key-sniper
+    type: particle_sniper
+    prompt: Select the correct particle for (鍵 ( ) なくしました。)
+    target:
+      kanji: 鍵をなくしました。
+      hiragana: かぎをなくしました。
+      english: I lost my key.
+      romaji: tbd
+    beforeGap:
+      kanji: 鍵
+      hiragana: かぎ
+      english: key
+      romaji: tbd
+    afterGap:
+      kanji: なくしました。
+      hiragana: なくしました。
+      english: lost.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を marks the object.
+        id: n5-90-lost-key-sniper-choice-0
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は marks the topic.
+        id: n5-90-lost-key-sniper-choice-1
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に marks time or location.
+        id: n5-90-lost-key-sniper-choice-2
+        feedback: N/A
+  - id: n5-90-help-builder
+    type: sentence_builder
+    prompt: Build the sentence (Please help me.)
+    target:
+      kanji: 助けてください。
+      hiragana: たすけてください。
+      english: Please help me.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 助けて
+          hiragana: たすけて
+          english: help (request form)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: ください。
+          hiragana: ください。
+          english: please.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-90-smartphone-lost-choice
+    type: multiple_choice
+    prompt: Which sentence means (I lost my smartphone)?
+    options:
+      - id: correct
+        choice:
+          kanji: スマホをなくしました。
+          hiragana: すまほをなくしました。
+          english: I lost my smartphone.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: スマホがありません。
+          hiragana: すまほがありません。
+          english: The smartphone is not here.
+          romaji: tbd
+        isCorrect: false
+        feedback: This means it is not here.
+      - id: distractor2
+        choice:
+          kanji: スマホを見ます。
+          hiragana: すまほをみます。
+          english: I will look at the smartphone.
+          romaji: tbd
+        isCorrect: false
+        feedback: This means you are looking at it.
+  - id: n5-90-search-builder
+    type: sentence_builder
+    prompt: Build the sentence (I will look for the wallet.)
+    target:
+      kanji: 財布を探します。
+      hiragana: さいふをさがします。
+      english: I will look for the wallet.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 財布を
+          hiragana: さいふを
+          english: wallet (object)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 探します。
+          hiragana: さがします。
+          english: will look for.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-90-police-sniper
+    type: particle_sniper
+    prompt: Select the correct particle for (交番 ( ) どこですか。)
+    target:
+      kanji: 交番はどこですか。
+      hiragana: こうばんわどこですか。
+      english: Where is the police box?
+      romaji: tbd
+    beforeGap:
+      kanji: 交番
+      hiragana: こうばん
+      english: police box
+      romaji: tbd
+    afterGap:
+      kanji: どこですか。
+      hiragana: どこですか。
+      english: where is it?
+      romaji: tbd
+    choices:
+      - particle: は
+        romaji: wa
+        isCorrect: true
+        explanation: は marks the topic.
+        id: n5-90-police-sniper-choice-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を marks the object.
+        id: n5-90-police-sniper-choice-1
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n5-90-police-sniper-choice-2
+        feedback: N/A
+  - id: n5-90-help-choice
+    type: multiple_choice
+    prompt: Which sentence is used to ask for help?
+    options:
+      - id: correct
+        choice:
+          kanji: 助けてください。
+          hiragana: たすけてください。
+          english: Please help me.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 助けてます。
+          hiragana: たすけてます。
+          english: I am helping.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a statement that you are helping.
+      - id: distractor2
+        choice:
+          kanji: 助けましょう。
+          hiragana: たすけましょう。
+          english: Let's help.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a suggestion to help together.
+  - id: n5-90-police-search-builder
+    type: sentence_builder
+    prompt: Build the sentence (I will look for the key.)
+    target:
+      kanji: 鍵を探します。
+      hiragana: かぎをさがします。
+      english: I will look for the key.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 鍵を
+          hiragana: かぎを
+          english: key (object)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 探します。
+          hiragana: さがします。
+          english: will look for.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-90-existence-builder
+    type: sentence_builder
+    prompt: Build the sentence (There is a key.)
+    target:
+      kanji: 鍵があります。
+      hiragana: かぎがあります。
+      english: There is a key.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 鍵が
+          hiragana: かぎが
+          english: key (subject)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: あります。
+          hiragana: あります。
+          english: exists.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!

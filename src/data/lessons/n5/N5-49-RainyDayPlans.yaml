@@ -1,0 +1,370 @@
+id: N5-49
+level: N5
+title: Rainy Day Plans (雨の日の予定)
+scenario: Discussing what you will or won't do when it rains.
+canDoStatements:
+  - Express negative intentions or actions.
+  - Discuss activities like watching movies or staying home.
+culturalNotes:
+  - Rainy days in Japan are common during the "Tsuyu" (rainy season).
+grammarDetails:
+  - pattern: ～ません
+    meaning: Do not ~ (polite negative)
+    example:
+      kanji: 行きません。
+      hiragana: いきません。
+      english: I do not go.
+      romaji: tbd
+grammarPoints:
+  - ～ません
+vocabulary:
+  - kanji: 雨
+    hiragana: あめ
+    english: rain
+    romaji: tbd
+  - kanji: 傘
+    hiragana: かさ
+    english: umbrella
+    romaji: tbd
+  - kanji: 家
+    hiragana: いえ
+    english: house; home
+    romaji: tbd
+  - kanji: 映画
+    hiragana: えいが
+    english: movie
+    romaji: tbd
+  - kanji: 行かない
+    hiragana: いかない
+    english: not go (casual)
+    romaji: tbd
+  - kanji: 見る
+    hiragana: みる
+    english: to see; to watch
+    romaji: tbd
+  - kanji: 降る
+    hiragana: ふる
+    english: to fall (rain/snow)
+    romaji: tbd
+  - kanji: 使う
+    hiragana: つかう
+    english: to use
+    romaji: tbd
+  - kanji: 休み
+    hiragana: やすみ
+    english: holiday; rest
+    romaji: tbd
+  - kanji: 今日
+    hiragana: きょう
+    english: today
+    romaji: tbd
+practiceLines:
+  - kanji: 雨が降ります。
+    hiragana: あめがふります。
+    english: It rains.
+    romaji: tbd
+  - kanji: 雨が降りません。
+    hiragana: あめがふりません。
+    english: It does not rain.
+    romaji: tbd
+  - kanji: 傘を使います。
+    hiragana: かさをつかいます。
+    english: I use an umbrella.
+    romaji: tbd
+  - kanji: 傘を使いません。
+    hiragana: かさをつかいません。
+    english: I do not use an umbrella.
+    romaji: tbd
+  - kanji: 家にいます。
+    hiragana: いえにいます。
+    english: I am at home.
+    romaji: tbd
+  - kanji: 家に行きません。
+    hiragana: いえにいきません。
+    english: I do not go home.
+    romaji: tbd
+  - kanji: 映画を見ます。
+    hiragana: えいがをみます。
+    english: I watch a movie.
+    romaji: tbd
+  - kanji: 映画を見ません。
+    hiragana: えいがをみません。
+    english: I do not watch a movie.
+    romaji: tbd
+  - kanji: 今日は雨です。
+    hiragana: きょうはあめです。
+    english: Today is rainy.
+    romaji: tbd
+  - kanji: 映画を見に行きません。
+    hiragana: えいがをみにいきません。
+    english: I will not go to see a movie.
+    romaji: tbd
+activities:
+  - id: n5-49-rain-choice
+    type: multiple_choice
+    prompt: Choose the word for "rain".
+    options:
+      - id: opt-rain-correct
+        choice:
+          kanji: 雨
+          hiragana: あめ
+          english: rain
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct! 雨 (ame) is rain.
+      - id: opt-rain-distractor-1
+        choice:
+          kanji: 傘
+          hiragana: かさ
+          english: umbrella
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. 傘 (kasa) is umbrella.
+      - id: opt-rain-distractor-2
+        choice:
+          kanji: 映画
+          hiragana: えいが
+          english: movie
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. 映画 (eiga) is movie.
+  - id: n5-49-umbrella-builder
+    type: sentence_builder
+    prompt: Build_  Use an umbrella.
+    target:
+      kanji: 傘を使います。
+      hiragana: かさをつかいます。
+      english: Use an umbrella.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 傘を
+          hiragana: かさを
+          english: an umbrella
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 使います。
+          hiragana: つかいます。
+          english: use.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Great!
+  - id: n5-49-no-rain-choice
+    type: multiple_choice
+    prompt: Which one means "It does not rain"?
+    options:
+      - id: n5-49-no-rain-correct
+        choice:
+          kanji: 雨が降りません。
+          hiragana: あめがふりません。
+          english: It does not rain.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-49-no-rain-distractor-1
+        choice:
+          kanji: 雨が降ります。
+          hiragana: あめがふります。
+          english: It rains.
+          romaji: tbd
+        isCorrect: false
+        feedback: This says it *does* rain.
+      - id: n5-49-no-rain-distractor-2
+        choice:
+          kanji: 雨が好きです。
+          hiragana: あめがすきです。
+          english: I like rain.
+          romaji: tbd
+        isCorrect: false
+        feedback: This says you like rain.
+  - id: n5-49-stay-home-builder
+    type: sentence_builder
+    prompt: Build_  I will not go home.
+    target:
+      kanji: 家に行きません。
+      hiragana: いえにいきません。
+      english: I will not go home.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 家に
+          hiragana: いえに
+          english: home
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 行きません。
+          hiragana: いきません。
+          english: will not go.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-49-movie-choice
+    type: multiple_choice
+    prompt: Choose "movie".
+    options:
+      - id: n5-49-movie-correct
+        choice:
+          kanji: 映画
+          hiragana: えいが
+          english: movie
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-49-movie-distractor-1
+        choice:
+          kanji: 本
+          hiragana: ほん
+          english: book
+          romaji: tbd
+        isCorrect: false
+        feedback: That is book.
+      - id: n5-49-movie-distractor-2
+        choice:
+          kanji: 傘
+          hiragana: かさ
+          english: umbrella
+          romaji: tbd
+        isCorrect: false
+        feedback: That is umbrella.
+  - id: n5-49-not-watch-builder
+    type: sentence_builder
+    prompt: Build_  I will not watch a movie.
+    target:
+      kanji: 映画を見ません。
+      hiragana: えいがをみません。
+      english: I will not watch a movie.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 映画を
+          hiragana: えいがを
+          english: a movie
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 見ません。
+          hiragana: みません。
+          english: will not watch.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Well done!
+  - id: n5-49-umbrella-use-choice
+    type: multiple_choice
+    prompt: Choose "Use an umbrella."
+    options:
+      - id: n5-49-umbrella-use-correct
+        choice:
+          kanji: 傘を使います。
+          hiragana: かさをつかいます。
+          english: Use an umbrella.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-49-umbrella-use-distractor-1
+        choice:
+          kanji: 傘を買います。
+          hiragana: かさをかいます。
+          english: Buy an umbrella.
+          romaji: tbd
+        isCorrect: false
+        feedback: This says "buy", not "use".
+      - id: n5-49-umbrella-use-distractor-2
+        choice:
+          kanji: 傘がありません。
+          hiragana: かさがありません。
+          english: There is no umbrella.
+          romaji: tbd
+        isCorrect: false
+        feedback: This says "there is no umbrella".
+  - id: n5-49-rain-today-choice
+    type: multiple_choice
+    prompt: Choose "Today is rainy."
+    options:
+      - id: n5-49-rain-today-correct
+        choice:
+          kanji: 今日は雨です。
+          hiragana: きょうはあめです。
+          english: Today is rainy.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-49-rain-today-distractor-1
+        choice:
+          kanji: 今日は晴れです。
+          hiragana: きょうははれです。
+          english: Today is sunny.
+          romaji: tbd
+        isCorrect: false
+        feedback: This says "sunny".
+      - id: n5-49-rain-today-distractor-2
+        choice:
+          kanji: 明日は雨です。
+          hiragana: あしたはあめです。
+          english: Tomorrow is rainy.
+          romaji: tbd
+        isCorrect: false
+        feedback: This says "tomorrow".
+  - id: n5-49-use-umbrella-builder
+    type: sentence_builder
+    prompt: Build_  I use an umbrella.
+    target:
+      kanji: 傘を使います。
+      hiragana: かさをつかいます。
+      english: I use an umbrella.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 傘を
+          hiragana: かさを
+          english: an umbrella
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 使います。
+          hiragana: つかいます。
+          english: use.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Good!
+  - id: n5-49-no-movie-choice
+    type: multiple_choice
+    prompt: Choose "I don't watch movies."
+    options:
+      - id: n5-49-no-movie-correct
+        choice:
+          kanji: 映画を見ません。
+          hiragana: えいがをみません。
+          english: I do not watch a movie.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-49-no-movie-distractor-1
+        choice:
+          kanji: 映画を見ます。
+          hiragana: えいがをみます。
+          english: I watch a movie.
+          romaji: tbd
+        isCorrect: false
+        feedback: This says you *do* watch.
+      - id: n5-49-no-movie-distractor-2
+        choice:
+          kanji: 映画が好きです。
+          hiragana: えいががすきです。
+          english: I like movies.
+          romaji: tbd
+        isCorrect: false
+        feedback: This says you like them.

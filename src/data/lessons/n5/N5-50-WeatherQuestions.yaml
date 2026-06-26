@@ -1,0 +1,380 @@
+id: N5-50
+level: N5
+title: Weather Questions (天気の質問)
+scenario: Asking friends or checking forecasts about the weather.
+canDoStatements:
+  - Ask about the weather.
+  - Understand basic weather terms and forecasts.
+culturalNotes:
+  - Checking the weather is a standard daily conversation starter in Japan.
+grammarDetails:
+  - pattern: 明日は～ですか
+    meaning: Is tomorrow ~?
+    example:
+      kanji: 明日は晴れですか。
+      hiragana: あしたははれですか。
+      english: Is it sunny tomorrow?
+      romaji: tbd
+grammarPoints:
+  - 明日は～ですか
+vocabulary:
+  - kanji: 明日
+    hiragana: あした
+    english: tomorrow
+    romaji: tbd
+  - kanji: 天気
+    hiragana: てんき
+    english: weather
+    romaji: tbd
+  - kanji: どう
+    hiragana: どう
+    english: how
+    romaji: tbd
+  - kanji: 雨
+    hiragana: あめ
+    english: rain
+    romaji: tbd
+  - kanji: 晴れ
+    hiragana: はれ
+    english: sunny
+    romaji: tbd
+  - kanji: 予報
+    hiragana: よほう
+    english: forecast
+    romaji: tbd
+  - kanji: 曇り
+    hiragana: くもり
+    english: cloudy
+    romaji: tbd
+  - kanji: 雪
+    hiragana: ゆき
+    english: snow
+    romaji: tbd
+  - kanji: 降る
+    hiragana: ふる
+    english: to fall (rain/snow)
+    romaji: tbd
+  - kanji: 知る
+    hiragana: しる
+    english: to know
+    romaji: tbd
+practiceLines:
+  - kanji: 明日は晴れですか。
+    hiragana: あしたははれですか。
+    english: Is it sunny tomorrow?
+    romaji: tbd
+  - kanji: 天気はどうですか。
+    hiragana: てんきはどうですか。
+    english: How is the weather?
+    romaji: tbd
+  - kanji: 明日は雨です。
+    hiragana: あしたはあめです。
+    english: Tomorrow is rainy.
+    romaji: tbd
+  - kanji: 予報は晴れです。
+    hiragana: よほうははれです。
+    english: The forecast is sunny.
+    romaji: tbd
+  - kanji: 明日は雪ですか。
+    hiragana: あしたはゆきですか。
+    english: Is it snowy tomorrow?
+    romaji: tbd
+  - kanji: 今日は曇りです。
+    hiragana: きょうはくもりです。
+    english: Today is cloudy.
+    romaji: tbd
+  - kanji: 天気がいいです。
+    hiragana: てんきがいいです。
+    english: The weather is good.
+    romaji: tbd
+  - kanji: 明日の天気はどうですか。
+    hiragana: あしたのてんきはどうですか。
+    english: How is tomorrow's weather?
+    romaji: tbd
+  - kanji: 雨の予報です。
+    hiragana: あめのよほうです。
+    english: It is a rain forecast.
+    romaji: tbd
+  - kanji: 晴れになりそうです。
+    hiragana: はれになりそうです。
+    english: It looks like it will be sunny.
+    romaji: tbd
+activities:
+  - id: n5-50-weather-question-choice
+    type: multiple_choice
+    prompt: Choose "How is the weather?".
+    options:
+      - id: opt-weather-correct
+        choice:
+          kanji: 天気はどうですか。
+          hiragana: てんきはどうですか。
+          english: How is the weather?
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-weather-distractor-1
+        choice:
+          kanji: 明日は何ですか。
+          hiragana: あしたはなんですか。
+          english: What is tomorrow?
+          romaji: tbd
+        isCorrect: false
+        feedback: That asks "What is tomorrow?".
+      - id: opt-weather-distractor-2
+        choice:
+          kanji: 天気はいくらですか。
+          hiragana: てんきはいくらですか。
+          english: How much is the weather?
+          romaji: tbd
+        isCorrect: false
+        feedback: You can't buy weather!
+  - id: n5-50-tomorrow-sunny-builder
+    type: sentence_builder
+    prompt: Build_  Is it sunny tomorrow?
+    target:
+      kanji: 明日は晴れですか。
+      hiragana: あしたははれですか。
+      english: Is it sunny tomorrow?
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 明日は
+          hiragana: あしたは
+          english: as for tomorrow
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 晴れですか。
+          hiragana: はれですか。
+          english: is it sunny?
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Good!
+  - id: n5-50-forecast-choice
+    type: multiple_choice
+    prompt: Choose "forecast".
+    options:
+      - id: opt-forecast-correct
+        choice:
+          kanji: 予報
+          hiragana: よほう
+          english: forecast
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-forecast-distractor-1
+        choice:
+          kanji: 天気
+          hiragana: てんき
+          english: weather
+          romaji: tbd
+        isCorrect: false
+        feedback: That is weather.
+      - id: opt-forecast-distractor-2
+        choice:
+          kanji: 明日
+          hiragana: あした
+          english: tomorrow
+          romaji: tbd
+        isCorrect: false
+        feedback: That is tomorrow.
+  - id: n5-50-tomorrow-rainy-choice
+    type: multiple_choice
+    prompt: Which one means "Tomorrow is rainy."?
+    options:
+      - id: n5-50-tomorrow-rainy-correct
+        choice:
+          kanji: 明日は雨です。
+          hiragana: あしたはあめです。
+          english: Tomorrow is rainy.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-50-tomorrow-rainy-distractor-1
+        choice:
+          kanji: 今日は雨です。
+          hiragana: きょうはあめです。
+          english: Today is rainy.
+          romaji: tbd
+        isCorrect: false
+        feedback: This says "today".
+      - id: n5-50-tomorrow-rainy-distractor-2
+        choice:
+          kanji: 明日は晴れです。
+          hiragana: あしたははれです。
+          english: Tomorrow is sunny.
+          romaji: tbd
+        isCorrect: false
+        feedback: This says "sunny".
+  - id: n5-50-how-is-weather-builder
+    type: sentence_builder
+    prompt: Build_  How is the weather?
+    target:
+      kanji: 天気はどうですか。
+      hiragana: てんきはどうですか。
+      english: How is the weather?
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 天気は
+          hiragana: てんきは
+          english: as for the weather
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: どうですか。
+          hiragana: どうですか。
+          english: how is it?
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-50-snowy-choice
+    type: multiple_choice
+    prompt: Choose "snow".
+    options:
+      - id: opt-snow-correct
+        choice:
+          kanji: 雪
+          hiragana: ゆき
+          english: snow
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-snow-distractor-1
+        choice:
+          kanji: 雨
+          hiragana: あめ
+          english: rain
+          romaji: tbd
+        isCorrect: false
+        feedback: That is rain.
+      - id: opt-snow-distractor-2
+        choice:
+          kanji: 晴れ
+          hiragana: はれ
+          english: sunny
+          romaji: tbd
+        isCorrect: false
+        feedback: That is sunny.
+  - id: n5-50-sunny-choice
+    type: multiple_choice
+    prompt: Choose "sunny".
+    options:
+      - id: opt-sunny-correct
+        choice:
+          kanji: 晴れ
+          hiragana: はれ
+          english: sunny
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-sunny-distractor-1
+        choice:
+          kanji: 曇り
+          hiragana: くもり
+          english: cloudy
+          romaji: tbd
+        isCorrect: false
+        feedback: That is cloudy.
+      - id: opt-sunny-distractor-2
+        choice:
+          kanji: 雨
+          hiragana: あめ
+          english: rain
+          romaji: tbd
+        isCorrect: false
+        feedback: That is rain.
+  - id: n5-50-forecast-rain-choice
+    type: multiple_choice
+    prompt: Choose "It is a rain forecast."
+    options:
+      - id: n5-50-forecast-rain-correct
+        choice:
+          kanji: 雨の予報です。
+          hiragana: あめのよほうです。
+          english: It is a rain forecast.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-50-forecast-rain-distractor-1
+        choice:
+          kanji: 雨です。
+          hiragana: あめです。
+          english: It is rain.
+          romaji: tbd
+        isCorrect: false
+        feedback: This doesn't mention the forecast.
+      - id: n5-50-forecast-rain-distractor-2
+        choice:
+          kanji: 晴れの予報です。
+          hiragana: はれのよほうです。
+          english: It is a sunny forecast.
+          romaji: tbd
+        isCorrect: false
+        feedback: This says "sunny".
+  - id: n5-50-cloudy-choice
+    type: multiple_choice
+    prompt: Choose "cloudy".
+    options:
+      - id: opt-cloudy-correct
+        choice:
+          kanji: 曇り
+          hiragana: くもり
+          english: cloudy
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-cloudy-distractor-1
+        choice:
+          kanji: 晴れ
+          hiragana: はれ
+          english: sunny
+          romaji: tbd
+        isCorrect: false
+        feedback: That is sunny.
+      - id: opt-cloudy-distractor-2
+        choice:
+          kanji: 雨
+          hiragana: あめ
+          english: rain
+          romaji: tbd
+        isCorrect: false
+        feedback: That is rain.
+  - id: n5-50-tomorrow-weather-builder
+    type: sentence_builder
+    prompt: Build_  How is tomorrow's weather?
+    target:
+      kanji: 明日の天気はどうですか。
+      hiragana: あしたのてんきはどうですか。
+      english: How is tomorrow's weather?
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 明日の
+          hiragana: あしたの
+          english: tomorrow's
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 天気は
+          hiragana: てんきは
+          english: weather is
+          romaji: tbd
+      - id: t3
+        line:
+          kanji: どうですか。
+          hiragana: どうですか。
+          english: how?
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Well done!

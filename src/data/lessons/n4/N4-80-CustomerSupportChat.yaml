@@ -1,0 +1,418 @@
+id: N4-80
+level: N4
+title: Customer Support Chat (サポートチャット)
+scenario: Initiating a conversation with customer support to resolve issues or make inquiries, using the '～んですが' pattern to soften the introduction.
+canDoStatements:
+- Use '～んですが' to introduce a topic or problem politely.
+- Make inquiries about orders, products, or services in a chat format.
+- Understand common customer support terminology.
+culturalNotes:
+- In Japanese digital communication, using '～んですが' helps to avoid sounding too direct or demanding when presenting a problem to a support agent.
+grammarDetails:
+- pattern: ～んですが
+  meaning: ... (used to introduce a topic or problem before making a request or question)
+  example:
+    kanji: 注文について聞きたいんですが。
+    hiragana: ちゅうもんについてききたいんですが。
+    romaji: Chuumon ni tsuite kikitai n desu ga.
+    english: I'd like to ask about my order...
+grammarPoints:
+- ～んですが
+vocabulary:
+- kanji: 問い合わせ
+  hiragana: といあわせ
+  romaji: toiawase
+  english: inquiry
+- kanji: 担当
+  hiragana: たんとう
+  romaji: tantou
+  english: person in charge
+- kanji: 確認
+  hiragana: かくにん
+  romaji: kakunin
+  english: confirmation
+- kanji: 返信
+  hiragana: へんしん
+  romaji: henshin
+  english: reply
+- kanji: 問題
+  hiragana: もんだい
+  romaji: mondai
+  english: problem
+- kanji: 解決
+  hiragana: かいけつ
+  romaji: kaiketsu
+  english: solution
+- kanji: チャット
+  hiragana: ちゃっと
+  romaji: chatto
+  english: chat
+- kanji: お願い
+  hiragana: おねがい
+  romaji: onegai
+  english: request
+- kanji: すみません
+  hiragana: すみません
+  romaji: sumimasen
+  english: excuse me
+- kanji: どうすれば
+  hiragana: どうすれば
+  romaji: dou sureba
+  english: what should I do
+practiceLines:
+- kanji: 注文について聞きたいんですが。
+  hiragana: ちゅうもんについてききたいんですが。
+  romaji: Chuumon ni tsuite kikitai n desu ga.
+  english: I'd like to ask about my order...
+- kanji: 支払いに問題があるんですが。
+  hiragana: しはらいにもんだいがあるんですが。
+  romaji: Shiharai ni mondai ga aru n desu ga.
+  english: There is a problem with the payment...
+- kanji: 確認をお願いしたいんですが。
+  hiragana: かくにんをおねがいしたいんですが。
+  romaji: Kakunin o onegai shitai n desu ga.
+  english: I'd like to request a confirmation...
+- kanji: 返信が遅いんですが。
+  hiragana: へんしんがおそいんですが。
+  romaji: Henshin ga osoi n desu ga.
+  english: The reply is slow...
+- kanji: 解決する方法を知りたいんですが。
+  hiragana: かいけつするほうほうをしりたいんですが。
+  romaji: Kaiketsu suru houhou o shiritai n desu ga.
+  english: I'd like to know how to resolve it...
+- kanji: 担当の方とお話ししたいんですが。
+  hiragana: たんとうのかたとおはなししたいんですが。
+  romaji: Tantou no kata to ohanashi shitai n desu ga.
+  english: I'd like to speak with the person in charge...
+- kanji: チャットで相談したいんですが。
+  hiragana: ちゃっとでそうだんしたいんですが。
+  romaji: Chatto de soudan shitai n desu ga.
+  english: I'd like to consult via chat...
+- kanji: すみません、困っているんですが。
+  hiragana: すみません、こまっているんですが。
+  romaji: Sumimasen, komatte iru n desu ga.
+  english: Excuse me, I am having trouble...
+- kanji: 配送状況を確認したいんですが。
+  hiragana: はいそうじょうきょうをかくにんしたいんですが。
+  romaji: Haisou joukyou o kakunin shitai n desu ga.
+  english: I'd like to check the delivery status...
+- kanji: 返品したいんですが。
+  hiragana: へんぴんしたいんですが。
+  romaji: Henpin shitai n desu ga.
+  english: I'd like to return it...
+activities:
+- id: n4-80-problem-builder
+  type: sentence_builder
+  prompt: Build_ "I have a problem with my order..."
+  target:
+    kanji: 注文に問題があるんですが。
+    hiragana: ちゅうもんにもんだいがあるんですが。
+    romaji: Chuumon ni mondai ga aru n desu ga.
+    english: I have a problem with my order...
+  tokens:
+  - id: chuumon-ni
+    line:
+      kanji: 注文に
+      hiragana: ちゅうもんに
+      romaji: Chuumon ni
+      english: with the order
+  - id: mondai-ga-aru
+    line:
+      kanji: 問題がある
+      hiragana: もんだいがある
+      romaji: mondai ga aru
+      english: there is a problem
+  - id: n-desu-ga
+    line:
+      kanji: んですが。
+      hiragana: んですが。
+      romaji: n desu ga.
+      english: (softening particle)
+  solutionTokenIds:
+  - chuumon-ni
+  - mondai-ga-aru
+  - n-desu-ga
+  feedback: Correct!
+- id: n4-80-inquiry-choice
+  type: multiple_choice
+  prompt: Which sentence is a polite way to start a chat about a product?
+  options:
+  - id: inquiry-correct
+    choice:
+      kanji: 商品について聞きたいんですが。
+      hiragana: しょうひんについてききたいんですが。
+      romaji: Shouhin ni tsuite kikitai n desu ga.
+      english: I'd like to ask about the product...
+    isCorrect: true
+    feedback: Correct!
+  - id: inquiry-distractor-1
+    choice:
+      kanji: 商品を聞きます。
+      hiragana: しょうひんをききます。
+      romaji: Shouhin o kikimasu.
+      english: I will ask the product.
+    isCorrect: false
+    feedback: This is too direct and grammatically incorrect for the context.
+  - id: inquiry-distractor-2
+    choice:
+      kanji: 商品は何ですか。
+      hiragana: しょうひんはなんですか。
+      romaji: Shouhin wa nan desu ka.
+      english: What is the product?
+    isCorrect: false
+    feedback: This is a direct question, not a polite introduction for a chat.
+- id: n4-80-chat-sniper
+  type: particle_sniper
+  prompt: "Select the correct particle: 'I want to talk [to] the person in charge.'"
+  target:
+    kanji: 担当の方とお話ししたいんですが。
+    hiragana: たんとうのかたとおはなししたいんですが。
+    romaji: Tantou no kata to ohanashi shitai n desu ga.
+    english: I'd like to speak with the person in charge...
+  beforeGap:
+    kanji: 担当の方
+    hiragana: たんとうのかた
+    romaji: Tantou no kata
+    english: person in charge
+  afterGap:
+    kanji: お話ししたいんですが。
+    hiragana: おはなししたいんですが。
+    romaji: ohanashi shitai n desu ga.
+    english: want to speak...
+  choices:
+  - particle: と
+    romaji: to
+    isCorrect: true
+    explanation: Correct! と is used here to indicate the person with whom you want to speak.
+    id: n4-80-sniper-0
+    feedback: Correct!
+  - particle: を
+    romaji: o
+    isCorrect: false
+    explanation: を marks an object.
+    id: n4-80-sniper-1
+    feedback: Try again.
+- id: n4-80-reply-dialogue
+  type: dialogue_branch
+  prompt: Dealing with a slow response.
+  openingNodeId: node-start
+  nodes:
+  - id: node-start
+    speaker: You
+    line:
+      kanji: 返信が遅いんですが、どうすればいいですか。
+      hiragana: へんしんがおそいんですが、どうすればいいですか。
+      romaji: Henshin ga osoi n desu ga, dou sureba ii desu ka.
+      english: The reply is slow... what should I do?
+    choices:
+    - id: choice-wait
+      response:
+        kanji: もう少し待ってください。
+        hiragana: もうすこしまってください。
+        romaji: Mou sukoshi matte kudasai.
+        english: Please wait a little longer.
+      feedback: Good advice.
+      nextNodeId: node-end
+      scoreModifier:
+        hearts: 1
+        xp: 15
+    - id: choice-call
+      response:
+        kanji: 電話したほうがいいですか。
+        hiragana: でんわしたほうがいいですか。
+        romaji: Denwa shita hou ga ii desu ka.
+        english: Should I call?
+      feedback: A proactive question.
+      nextNodeId: node-end
+      scoreModifier:
+        hearts: 1
+        xp: 10
+  - id: node-end
+    speaker: Support
+    line:
+      kanji: はい、確認して連絡します。
+      hiragana: はい、かくにんしてれんらくします。
+      romaji: Hai, kakunin shite renraku shimasu.
+      english: Yes, I will check and contact you.
+    choices: []
+- id: n4-80-solution-reading
+  type: reading_matrix
+  prompt: Read the chat log and answer.
+  passage:
+    - kanji: "客: 注文が届いていないんですが。"
+      hiragana: "きゃく: ちゅうもんがとどいていないんですが。"
+      romaji: "Kyaku: Chuumon ga todoite inai n desu ga."
+      english: "Customer: My order hasn't arrived..."
+    - kanji: "担当: すぐに確認します。"
+      hiragana: "たんとう: すぐにかくにんします。"
+      romaji: "Tantou: Sugu ni kakunin shimasu."
+      english: "Staff: I will check immediately."
+  questions:
+  - id: read-q1
+    prompt: What is the customer's problem?
+    line:
+      kanji: 客の困っていることは何ですか。
+      hiragana: きゃくのこまっていることはなんですか。
+      romaji: Kyaku no komatte iru koto wa nan desu ka.
+      english: What is the customer's problem?
+    options:
+    - id: opt-order
+      choice:
+        kanji: 注文が届いていない
+        hiragana: ちゅうもんがとどいていない
+        romaji: Chuumon ga todoite inai
+        english: The order hasn't arrived
+      isCorrect: true
+      feedback: Correct!
+    - id: opt-payment
+      choice:
+        kanji: 支払いができていない
+        hiragana: しはらいができていない
+        romaji: Shiharai ga dekite inai
+        english: Payment hasn't been made
+      isCorrect: false
+      feedback: Incorrect.
+- id: n4-80-request-builder
+  type: sentence_builder
+  prompt: Build_ "Could you please reply?"
+  target:
+    kanji: 返信をお願いしたいんですが。
+    hiragana: へんしんをおねがいしたいんですが。
+    romaji: Henshin o onegai shitai n desu ga.
+    english: I'd like to request a reply...
+  tokens:
+  - id: henshin-o
+    line:
+      kanji: 返信を
+      hiragana: へんしんを
+      romaji: Henshin o
+      english: a reply (object)
+  - id: onegai-shitai-n
+    line:
+      kanji: おねがいしたいん
+      hiragana: おねがいしたいん
+      romaji: onegai shitai n
+      english: want to request (softening)
+  - id: desu-ga
+    line:
+      kanji: ですが。
+      hiragana: ですが。
+      romaji: desu ga.
+      english: (softening)
+  solutionTokenIds:
+  - henshin-o
+  - onegai-shitai-n
+  - desu-ga
+  feedback: Correct!
+- id: n4-80-issue-choice
+  type: multiple_choice
+  prompt: "Which sentence is a polite way to state a problem?"
+  options:
+  - id: issue-correct
+    choice:
+      kanji: 支払いに問題があるんですが。
+      hiragana: しはらいにもんだいがあるんですが。
+      romaji: Shiharai ni mondai ga aru n desu ga.
+      english: There is a problem with the payment...
+    isCorrect: true
+    feedback: Correct!
+  - id: issue-distractor-1
+    choice:
+      kanji: 支払いがだめです。
+      hiragana: しはらいがだめです。
+      romaji: Shiharai ga dame desu.
+      english: Payment is bad.
+    isCorrect: false
+    feedback: This is too blunt and rude for customer support.
+  - id: issue-distractor-2
+    choice:
+      kanji: 支払いはできません。
+      hiragana: しはらいはできません。
+      romaji: Shiharai wa dekimasen.
+      english: I cannot pay.
+    isCorrect: false
+    feedback: This is a direct statement, not an introductory phrase.
+- id: n4-80-support-sniper
+  type: particle_sniper
+  prompt: "Select the correct particle: 'I will contact [the] support.'"
+  target:
+    kanji: サポートに連絡します。
+    hiragana: さぽーとにれんらくします。
+    romaji: Sapooto ni renraku shimasu.
+    english: I will contact support.
+  beforeGap:
+    kanji: サポート
+    hiragana: さぽーと
+    romaji: Sapooto
+    english: support
+  afterGap:
+    kanji: 連絡します。
+    hiragana: れんらくします。
+    romaji: renraku shimasu.
+    english: will contact.
+  choices:
+  - particle: に
+    romaji: ni
+    isCorrect: true
+    explanation: Correct! に marks the target/destination of the contact.
+    id: n4-80-sniper-0
+    feedback: Correct!
+  - particle: を
+    romaji: o
+    isCorrect: false
+    explanation: を marks a direct object.
+    id: n4-80-sniper-1
+    feedback: Try again.
+- id: n4-80-chat-builder
+  type: sentence_builder
+  prompt: "Build_ \"I am using the chat.\""
+  target:
+    kanji: チャットを使っています。
+    hiragana: ちゃっとをつかっています。
+    romaji: Chatto o tsukatte imasu.
+    english: I am using the chat.
+  tokens:
+  - id: chatto-o
+    line:
+      kanji: チャットを
+      hiragana: ちゃっとを
+      romaji: Chatto o
+      english: the chat (object)
+  - id: tsukatte-imasu
+    line:
+      kanji: 使っています。
+      hiragana: つかっています。
+      romaji: tsukatte imasu.
+      english: am using.
+  solutionTokenIds:
+  - chatto-o
+  - tsukatte-imasu
+  feedback: Correct!
+- id: n4-80-resolution-choice
+  type: multiple_choice
+  prompt: "Which sentence means 'It was resolved'?"
+  options:
+  - id: resolution-correct
+    choice:
+      kanji: 解決しました。
+      hiragana: かいけつしました。
+      romaji: Kaiketsu shimashita.
+      english: It was resolved.
+    isCorrect: true
+    feedback: Correct!
+  - id: resolution-distractor-1
+    choice:
+      kanji: 解決です。
+      hiragana: かいけつです。
+      romaji: Kaiketsu desu.
+      english: It is a solution.
+    isCorrect: false
+    feedback: This is a bit awkward as a response to a solved problem.
+  - id: resolution-distractor-2
+    choice:
+      kanji: 解決しています。
+      hiragana: かいけつしています。
+      romaji: Kaiketsu shite imasu.
+      english: It is resolving.
+    isCorrect: false
+    feedback: This implies an ongoing process.

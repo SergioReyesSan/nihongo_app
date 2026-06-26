@@ -1,0 +1,388 @@
+id: N5-53
+level: N5
+title: Sports Basics (スポーツ)
+scenario: Talking about sports you can do or are good at.
+canDoStatements:
+  - State which sports you can do.
+  - Use "ga dekimasu" to express ability.
+culturalNotes:
+  - Sports like soccer and baseball are very popular in Japan.
+grammarDetails:
+  - pattern: ～ができます
+    meaning: To be able to do [something].
+    example:
+      kanji: サッカーができます。
+      hiragana: さっかーができます。
+      english: I can play soccer.
+      romaji: tbd
+  - pattern: ～が上手です
+    meaning: To be good at [something].
+    example:
+      kanji: 野球が上手です。
+      hiragana: やきゅうがじょうずです。
+      english: I am good at baseball.
+      romaji: tbd
+grammarPoints:
+  - ～ができます
+  - ～が上手です
+vocabulary:
+  - kanji: スポーツ
+    hiragana: すぽーつ
+    english: sports
+    romaji: tbd
+  - kanji: サッカー
+    hiragana: さっかー
+    english: soccer
+    romaji: tbd
+  - kanji: 野球
+    hiragana: やきゅう
+    english: baseball
+    romaji: tbd
+  - kanji: 水泳
+    hiragana: すいえい
+    english: swimming
+    romaji: tbd
+  - kanji: テニス
+    hiragana: てにす
+    english: tennis
+    romaji: tbd
+  - kanji: バスケットボール
+    hiragana: ばすけっとぼーる
+    english: basketball
+    romaji: tbd
+  - kanji: 得意
+    hiragana: とくい
+    english: good at
+    romaji: tbd
+  - kanji: 上手
+    hiragana: じょうず
+    english: skillful
+    romaji: tbd
+  - kanji: できる
+    hiragana: できる
+    english: can do
+    romaji: tbd
+  - kanji: 練習
+    hiragana: れんしゅう
+    english: practice
+    romaji: tbd
+practiceLines:
+  - kanji: サッカーができます。
+    hiragana: さっかーができます。
+    english: I can play soccer.
+    romaji: tbd
+  - kanji: 野球ができます。
+    hiragana: やきゅうができます。
+    english: I can play baseball.
+    romaji: tbd
+  - kanji: 水泳ができます。
+    hiragana: すいえいができます。
+    english: I can swim.
+    romaji: tbd
+  - kanji: テニスができます。
+    hiragana: てにすができます。
+    english: I can play tennis.
+    romaji: tbd
+  - kanji: バスケットボールができます。
+    hiragana: ばすけっとぼーるができます。
+    english: I can play basketball.
+    romaji: tbd
+  - kanji: サッカーが上手です。
+    hiragana: さっかーがじょうずです。
+    english: I am good at soccer.
+    romaji: tbd
+  - kanji: 野球が上手です。
+    hiragana: やきゅうがじょうずです。
+    english: I am good at baseball.
+    romaji: tbd
+  - kanji: 水泳が上手です。
+    hiragana: すいえいがじょうずです。
+    english: I am good at swimming.
+    romaji: tbd
+  - kanji: テニスが上手です。
+    hiragana: てにすがじょうずです。
+    english: I am good at tennis.
+    romaji: tbd
+  - kanji: 練習ができます。
+    hiragana: れんしゅうができます。
+    english: I can practice.
+    romaji: tbd
+activities:
+  - id: n5-53-soccer-choice
+    type: multiple_choice
+    prompt: How do you say "I can play soccer"?
+    options:
+      - id: opt-1
+        choice:
+          kanji: サッカーができます。
+          hiragana: さっかーができます。
+          english: I can play soccer.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct! が (ga) is used with できます (dekimasu).
+      - id: opt-2
+        choice:
+          kanji: サッカーをします。
+          hiragana: さっかーをします。
+          english: I play soccer.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This means "I play soccer" (habit/action), not "I can play
+          soccer".
+      - id: opt-3
+        choice:
+          kanji: サッカーができますか。
+          hiragana: さっかーができますか。
+          english: Can you play soccer?
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is a question.
+  - id: n5-53-baseball-builder
+    type: sentence_builder
+    prompt: Build the sentence "I can play baseball."
+    target:
+      kanji: 野球ができます。
+      hiragana: やきゅうができます。
+      english: I can play baseball.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 野球が
+          hiragana: やきゅうが
+          english: baseball (subject of ability)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: できます。
+          hiragana: できます。
+          english: can do.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Great!
+  - id: n5-53-swimming-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "I can swim."
+    target:
+      kanji: 水泳ができます。
+      hiragana: すいえいができます。
+      english: I can swim.
+      romaji: tbd
+    beforeGap:
+      kanji: 水泳
+      hiragana: すいえい
+      english: swimming
+      romaji: tbd
+    afterGap:
+      kanji: できます。
+      hiragana: できます。
+      english: can do.
+      romaji: tbd
+    choices:
+      - particle: が
+        romaji: ga
+        isCorrect: true
+        explanation: が marks the object of the ability verb できます.
+        id: n5-53-particle-choice-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: While often used for objects, が is the standard with できます.
+        id: n5-53-particle-choice-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は marks the topic, but が is used for the object of ability.
+        id: n5-53-particle-choice-2
+        feedback: N/A
+  - id: n5-53-tennis-choice
+    type: multiple_choice
+    prompt: Which sentence means "I can play tennis"?
+    options:
+      - id: opt-1
+        choice:
+          kanji: テニスができます。
+          hiragana: てにすができます。
+          english: I can play tennis.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: テニスをします。
+          hiragana: てにすをします。
+          english: I play tennis.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This means "I play tennis".
+      - id: opt-3
+        choice:
+          kanji: テニスが上手です。
+          hiragana: てにすがじょうずです。
+          english: I am good at tennis.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This means "I am good at tennis".
+  - id: n5-53-basketball-builder
+    type: sentence_builder
+    prompt: Build the sentence "I can play basketball."
+    target:
+      kanji: バスケットボールができます。
+      hiragana: ばすけっとぼーるができます。
+      english: I can play basketball.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: バスケットボールが
+          hiragana: ばすけっとぼーるが
+          english: basketball (subject of ability)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: できます。
+          hiragana: できます。
+          english: can do.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-53-skillful-choice
+    type: multiple_choice
+    prompt: How do you say "I am good at soccer"?
+    options:
+      - id: opt-1
+        choice:
+          kanji: サッカーが上手です。
+          hiragana: さっかーがじょうずです。
+          english: I am good at soccer.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: サッカーができます。
+          hiragana: さっかーができます。
+          english: I can play soccer.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This means "I can play soccer".
+      - id: opt-3
+        choice:
+          kanji: サッカーをします。
+          hiragana: さっかーをします。
+          english: I play soccer.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This means "I play soccer".
+  - id: n5-53-practice-builder
+    type: sentence_builder
+    prompt: Build the sentence "I can practice."
+    target:
+      kanji: 練習ができます。
+      hiragana: れんしゅうができます。
+      english: I can practice.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 練習が
+          hiragana: れんしゅうが
+          english: practice (subject of ability)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: できます。
+          hiragana: できます。
+          english: can do.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Well done!
+  - id: n5-53-good-at-choice
+    type: multiple_choice
+    prompt: Which sentence means "I am good at swimming"?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 水泳が上手です。
+          hiragana: すいえいがじょうずです。
+          english: I am good at swimming.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 水泳ができます。
+          hiragana: すいえいができます。
+          english: I can swim.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This means "I can swim".
+      - id: opt-3
+        choice:
+          kanji: 水泳をします。
+          hiragana: すいえいをします。
+          english: I do swimming.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This means "I do swimming".
+  - id: n5-53-tennis-builder
+    type: sentence_builder
+    prompt: Build the sentence "I am good at tennis."
+    target:
+      kanji: テニスが上手です。
+      hiragana: てにすがじょうずです。
+      english: I am good at tennis.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: テニスが
+          hiragana: てにすが
+          english: tennis (subject of skill)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 上手です。
+          hiragana: じょうずです。
+          english: is skillful.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-53-soccer-skill-choice
+    type: multiple_choice
+    prompt: How do you say "I am good at soccer"?
+    options:
+      - id: opt-1
+        choice:
+          kanji: サッカーが上手です。
+          hiragana: さっかーがじょうずです。
+          english: I am good at soccer.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: サッカーができます。
+          hiragana: さっかーができます。
+          english: I can play soccer.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This means "I can play soccer".
+      - id: opt-3
+        choice:
+          kanji: サッカーがです。
+          hiragana: さっかーがです。
+          english: Soccer is...
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect.

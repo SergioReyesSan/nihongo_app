@@ -1,0 +1,320 @@
+id: N4-32
+level: N4
+title: Making Requests and Asking Favors (依頼とお願い)
+scenario: Asking for assistance in various situations, such as at work or in a
+  shop, ranging from polite to very polite.
+canDoStatements:
+  - Make simple requests using ～てください.
+  - Ask for favors politely using ～ていただけませんか.
+  - Describe someone doing something for you using ～てくれます.
+culturalNotes:
+  - Politeness level is crucial in Japan. Use ～ていただけませんか when asking for
+    something significant from a superior or stranger.
+grammarDetails:
+  - pattern: ～てください
+    meaning: A polite way to ask someone to do something.
+    example:
+      kanji: ここに名前を書いてください。
+      hiragana: ここになまえをかいてください。
+      english: Please write your name here.
+      romaji: tbd
+  - pattern: ～ていただけませんか
+    meaning: A very polite way to ask for a favor (Could you please...).
+    example:
+      kanji: 写真を撮っていただけませんか。
+      hiragana: しゃしんをとっていただけませんか。
+      english: Could you please take a photo for me?
+      romaji: tbd
+  - pattern: ～てくれます
+    meaning: Indicates that someone does something for the speaker's benefit.
+    example:
+      kanji: 田中さんは本を貸してくれました。
+      hiragana: たなかさんはほんをかしてくれました。
+      english: Tanaka-san lent me a book.
+      romaji: tbd
+grammarPoints:
+  - ～てください
+  - ～ていただけませんか
+  - ～てくれます
+vocabulary:
+  - kanji: 助ける
+    hiragana: たすける
+    english: to help/save
+    romaji: tbd
+  - kanji: 手伝う
+    hiragana: てつだう
+    english: to assist/help
+    romaji: tbd
+  - kanji: 教える
+    hiragana: おしえる
+    english: to teach/tell
+    romaji: tbd
+  - kanji: 持つ
+    hiragana: もつ
+    english: to hold/carry
+    romaji: tbd
+  - kanji: 書く
+    hiragana: かく
+    english: to write
+    romaji: tbd
+  - kanji: 貸す
+    hiragana: かす
+    english: to lend
+    romaji: tbd
+  - kanji: 借りる
+    hiragana: かりる
+    english: to borrow
+    romaji: tbd
+  - kanji: お願い
+    hiragana: おねがい
+    english: request
+    romaji: tbd
+  - kanji: 手伝い
+    hiragana: てつだい
+    english: help/assistance
+    romaji: tbd
+  - kanji: 忙しい
+    hiragana: いそがしい
+    english: busy
+    romaji: tbd
+  - kanji: 暇
+    hiragana: ひま
+    english: free/idle
+    romaji: tbd
+  - kanji: 名前
+    hiragana: なまえ
+    english: name
+    romaji: tbd
+  - kanji: 写真
+    hiragana: しゃしん
+    english: photo
+    romaji: tbd
+  - kanji: 本
+    hiragana: ほん
+    english: book
+    romaji: tbd
+practiceLines:
+  - kanji: これを手伝ってください。
+    hiragana: これをてつだってください。
+    english: Please help me with this.
+    romaji: tbd
+  - kanji: 名前を書いてください。
+    hiragana: なまえをかいてください。
+    english: Please write your name.
+    romaji: tbd
+  - kanji: 道を教えていただけませんか。
+    hiragana: みちをおしえていただけませんか。
+    english: Could you please tell me the way?
+    romaji: tbd
+  - kanji: 写真を撮っていただけませんか。
+    hiragana: しゃしんをとっていただけませんか。
+    english: Could you please take a photo?
+    romaji: tbd
+  - kanji: 友達が本を貸してくれました。
+    hiragana: ともだちがほんをかしてくれました。
+    english: A friend lent me a book.
+    romaji: tbd
+  - kanji: 少し手伝ってください。
+    hiragana: すこしてつだってください。
+    english: Please help me a little.
+    romaji: tbd
+  - kanji: 傘を貸していただけませんか。
+    hiragana: かさをかしていただけませんか。
+    english: Could you please lend me an umbrella?
+    romaji: tbd
+  - kanji: 先生が教えてくれました。
+    hiragana: せんせいがおしえてくれました。
+    english: The teacher taught me.
+    romaji: tbd
+  - kanji: 窓を開けてください。
+    hiragana: まどをあけてください。
+    english: Please open the window.
+    romaji: tbd
+  - kanji: 荷物を持ってください。
+    hiragana: にもつをもってください。
+    english: Please carry the luggage.
+    romaji: tbd
+activities:
+  - id: n4-32-help-request-builder
+    type: sentence_builder
+    prompt: Build_ "Please help me."
+    target:
+      kanji: 手伝ってください。
+      hiragana: てつだってください。
+      english: Please help me.
+      romaji: tbd
+    tokens:
+      - id: tetsudatte
+        line:
+          kanji: 手伝って
+          hiragana: てつだって
+          english: help
+          romaji: tbd
+      - id: kudasai
+        line:
+          kanji: ください。
+          hiragana: ください。
+          english: please.
+          romaji: tbd
+    solutionTokenIds:
+      - tetsudatte
+      - kudasai
+    feedback: Excellent!
+  - id: n4-32-polite-choice
+    type: multiple_choice
+    prompt: Choose the most polite way to ask a stranger to take a photo.
+    listeningCue:
+      kanji: 写真を撮っていただけませんか。
+      hiragana: しゃしんをとっていただけませんか。
+      english: Could you please take a photo?
+      romaji: tbd
+    options:
+      - id: n4-32-polite-correct
+        choice:
+          kanji: 写真を撮っていただけませんか。
+          hiragana: しゃしんをとっていただけませんか。
+          english: Could you please take a photo?
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct! ～ていただけませんか is very polite.
+      - id: n4-32-polite-distractor-1
+        choice:
+          kanji: 写真を撮ってください。
+          hiragana: しゃしんをとってください。
+          english: Please take a photo.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is polite, but not as polite as ～ていただけませんか.
+      - id: n4-32-polite-distractor-2
+        choice:
+          kanji: 写真を撮る。
+          hiragana: しゃしんをとる。
+          english: Take a photo (casual).
+          romaji: tbd
+        isCorrect: false
+        feedback: This is too casual for a stranger.
+  - id: n4-32-lend-sniper
+    type: particle_sniper
+    prompt: Select the correct particle for 'lend'.
+    target:
+      kanji: 本を貸してください。
+      hiragana: ほんをかしてください。
+      english: Please lend me a book.
+      romaji: tbd
+    beforeGap:
+      kanji: 本
+      hiragana: ほん
+      english: book
+      romaji: tbd
+    afterGap:
+      kanji: 貸してください。
+      hiragana: かしてください。
+      english: please lend.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: Correct! を marks the direct object (book).
+        id: n4-32-lend-sniper-0
+        feedback: Correct!
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が would make the book the subject, not the object.
+        id: n4-32-lend-sniper-1
+        feedback: Try again.
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に is for destination or time.
+        id: n4-32-lend-sniper-2
+        feedback: Try again.
+  - id: n4-32-office-dialogue
+    type: dialogue_branch
+    prompt: Ask a colleague for help with a task.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: You
+        line:
+          kanji: すみません、手伝っていただけませんか。
+          hiragana: すみません、てつだっていただけませんか。
+          romaji: Sumimasen, tetsudatte itadakemasen ka.
+          english: Excuse me, could you help me?
+        choices:
+          - id: choice-yes
+            response:
+              kanji: いいですよ。何をしますか。
+              hiragana: いいですよ。なにをしますか。
+              romaji: Ii desu yo. Nani o shimasu ka.
+              english: Sure. What should I do?
+            feedback: Success!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 15
+          - id: choice-busy
+            response:
+              kanji: すみません、今忙しいです。
+              hiragana: すみません、いまいそがしいです。
+              romaji: Sumimasen, ima isogashii desu.
+              english: Sorry, I'm busy now.
+            feedback: Polite refusal.
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 0
+              xp: 5
+      - id: node-end
+        speaker: Colleague
+        line:
+          kanji: わかりました。
+          hiragana: わかりました。
+          romaji: Wakarimashita.
+          english: Understood.
+        choices: []
+  - id: n4-32-request-reading
+    type: reading_matrix
+    prompt: Read the passage and answer the question.
+    passage:
+      - kanji: 田中さんは忙しいです。
+        hiragana: たなかさんはいそがしいです。
+        english: Tanaka-san is busy.
+        romaji: tbd
+      - kanji: でも、荷物を持ってくれました。
+        hiragana: でも、にもつをもってくれました。
+        english: But, he carried my luggage for me.
+        romaji: tbd
+    questions:
+      - id: read-q1
+        prompt: What did Tanaka do?
+        line:
+          kanji: 田中さんは何をしましたか。
+          hiragana: たなかさんはなにをしましたか。
+          english: What did Tanaka do?
+          romaji: tbd
+        options:
+          - id: opt-carry
+            choice:
+              kanji: 荷物を持つ
+              hiragana: にもつをもつ
+              english: carried luggage
+              romaji: tbd
+            isCorrect: true
+            feedback: Correct!
+          - id: opt-help
+            choice:
+              kanji: 手伝う
+              hiragana: てつだう
+              english: helped
+              romaji: tbd
+            isCorrect: false
+            feedback: Incorrect.
+          - id: opt-write
+            choice:
+              kanji: 書く
+              hiragana: かく
+              english: wrote
+              romaji: tbd
+            isCorrect: false
+            feedback: Incorrect.

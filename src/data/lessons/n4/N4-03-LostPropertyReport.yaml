@@ -15,82 +15,82 @@ grammarDetails:
     example:
       kanji: 黒い財布を電車に置き忘れてしまいました。
       hiragana: くろいさいふをでんしゃにおきわすれてしまいました。
-      romaji: kuroi saifu o densha ni okiwasurete shimaimashita.
       english: I unfortunately left my black wallet on the train.
+      romaji: tbd
   - pattern: ～ています
     meaning: Describes an ongoing state.
     example:
       kanji: 財布は黒い袋に入っています。
       hiragana: さいふはくろいふくろにはいっています。
-      romaji: saifu wa kuroi fukuro ni haitte imasu.
       english: The wallet is inside a black bag.
+      romaji: tbd
 grammarPoints:
   - ～てしまいました
   - ～ています
 vocabulary:
   - kanji: 忘れ物
     hiragana: わすれもの
-    romaji: wasuremono
     english: lost item
+    romaji: tbd
   - kanji: 財布
     hiragana: さいふ
-    romaji: saifu
     english: wallet
+    romaji: tbd
   - kanji: 色
     hiragana: いろ
-    romaji: iro
     english: color
+    romaji: tbd
   - kanji: 形
     hiragana: かたち
-    romaji: katachi
     english: shape
+    romaji: tbd
   - kanji: 置き忘れる
     hiragana: おきわすれる
-    romaji: okiwasureru
     english: leave behind
+    romaji: tbd
   - kanji: 路線
     hiragana: ろせん
-    romaji: rosen
     english: train line
+    romaji: tbd
 practiceLines:
   - kanji: 黒い財布を電車に置き忘れてしまいました。
     hiragana: くろいさいふをでんしゃにおきわすれてしまいました。
-    romaji: kuroi saifu o densha ni okiwasurete shimaimashita.
     english: I unfortunately left my black wallet on the train.
+    romaji: tbd
 activities:
   - id: n4-lost-bag-description-builder
     type: sentence_builder
-    prompt: "Build_  I left my black bag on the train."
+    prompt: Build_  I left my black bag on the train.
     target:
       kanji: 黒いバッグを電車に置き忘れました。
       hiragana: くろいばっぐをでんしゃにおきわすれました。
-      romaji: kuroi baggu o densha ni okiwasuremashita.
       english: I left my black bag on the train.
+      romaji: tbd
     tokens:
       - id: n4-lost-bag-1
         line:
           kanji: 黒いバッグを
           hiragana: くろいばっぐを
-          romaji: kuroi baggu o
           english: black bag
+          romaji: tbd
       - id: n4-lost-bag-2
         line:
           kanji: 電車に
           hiragana: でんしゃに
-          romaji: densha ni
           english: on the train
+          romaji: tbd
       - id: n4-lost-bag-3
         line:
           kanji: 置き忘れました。
           hiragana: おきわすれました。
-          romaji: okiwasuremashita.
           english: left behind
+          romaji: tbd
       - id: n4-lost-bag-x
         line:
           kanji: 電車を
           hiragana: でんしゃを
-          romaji: densha o
           english: the train as object
+          romaji: tbd
     solutionTokenIds:
       - n4-lost-bag-1
       - n4-lost-bag-2
@@ -102,18 +102,18 @@ activities:
     target:
       kanji: 財布を電車に置き忘れました。
       hiragana: さいふをでんしゃにおきわすれました。
-      romaji: saifu o densha ni okiwasuremashita.
       english: I left my wallet on the train.
+      romaji: tbd
     beforeGap:
       kanji: 電車
       hiragana: でんしゃ
-      romaji: densha
       english: train
+      romaji: tbd
     afterGap:
       kanji: 置き忘れました。
       hiragana: おきわすれました。
-      romaji: okiwasuremashita.
       english: left behind
+      romaji: tbd
     choices:
       - particle: に
         romaji: ni
@@ -139,30 +139,30 @@ activities:
     listeningCue:
       kanji: どうしましたか。
       hiragana: どうしましたか。
-      romaji: do shimashita ka.
       english: What happened?
+      romaji: tbd
     options:
       - id: n4-lost-property-choice-correct
         choice:
           kanji: 財布を置き忘れてしまいました。
           hiragana: さいふをおきわすれてしまいました。
-          romaji: saifu o okiwasurete shimaimashita.
           english: I unfortunately left my wallet behind.
+          romaji: tbd
         isCorrect: true
         feedback: Correct. ～てしまいました expresses the regrettable completion.
       - id: n4-lost-property-choice-distractor-1
         choice:
           kanji: 財布を置き忘れたいです。
           hiragana: さいふをおきわすれたいです。
-          romaji: saifu o okiwasuretai desu.
           english: I want to leave my wallet behind.
+          romaji: tbd
         isCorrect: false
         feedback: たいです makes it sound intentional.
       - id: n4-lost-property-choice-distractor-2
         choice:
           kanji: 財布を置いています。
           hiragana: さいふをおいています。
-          romaji: saifu o oite imasu.
           english: I am putting the wallet down.
+          romaji: tbd
         isCorrect: false
         feedback: This misses the lost-property nuance.

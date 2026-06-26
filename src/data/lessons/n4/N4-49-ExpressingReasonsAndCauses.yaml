@@ -1,0 +1,469 @@
+id: N4-49
+level: N4
+title: Expressing Reasons and Causes (理由と原因)
+scenario: Explaining the reason for an action or a situation, such as why you
+  were late, why you like something, or why you are staying home.
+canDoStatements:
+  - Explain a reason or cause using ～から.
+  - Explain a reason more politely or objectively using ～ので.
+culturalNotes:
+  - While both ～から and ～ので mean 'because', ～ので is generally considered more
+    polite and objective. It is often used when making excuses, apologizing, or
+    explaining a situation to a superior to avoid sounding too assertive.
+grammarDetails:
+  - pattern: ～から
+    meaning: Indicates a reason. It is more subjective and often used in personal
+      opinions or casual speech.
+    example:
+      kanji: 暑いから、窓を開けます。
+      hiragana: あついから、まどをあけます。
+      english: Because it is hot, I will open the window.
+      romaji: tbd
+  - pattern: ～ので
+    meaning: Indicates a reason. It is more objective and polite, often used for
+      formal explanations or apologies.
+    example:
+      kanji: 雨が降ったので、休みました。
+      hiragana: あめがふったので、やすみました。
+      english: Because it rained, I took a day off.
+      romaji: tbd
+grammarPoints:
+  - ～から
+  - ～ので
+vocabulary:
+  - kanji: 理由
+    hiragana: りゆう
+    english: reason
+    romaji: tbd
+  - kanji: なぜ
+    hiragana: なぜ
+    english: why
+    romaji: tbd
+  - kanji: だから
+    hiragana: だから
+    english: therefore
+    romaji: tbd
+  - kanji: ので
+    hiragana: ので
+    english: because
+    romaji: tbd
+  - kanji: 忙しい
+    hiragana: いそがしい
+    english: busy
+    romaji: tbd
+  - kanji: 休み
+    hiragana: やすみ
+    english: holiday/rest
+    romaji: tbd
+  - kanji: 雨
+    hiragana: あめ
+    english: rain
+    romaji: tbd
+  - kanji: 遅れる
+    hiragana: おくれる
+    english: to be late
+    romaji: tbd
+  - kanji: 忘れる
+    hiragana: わすれる
+    english: to forget
+    romaji: tbd
+  - kanji: 具合が悪い
+    hiragana: ぐあいがわるい
+    english: to be unwell
+    romaji: tbd
+  - kanji: 風邪
+    hiragana: かぜ
+    english: cold
+    romaji: tbd
+  - kanji: 暑い
+    hiragana: あつい
+    english: hot
+    romaji: tbd
+  - kanji: 寒い
+    hiragana: さむい
+    english: cold
+    romaji: tbd
+  - kanji: 好き
+    hiragana: すき
+    english: like
+    romaji: tbd
+  - kanji: 嫌い
+    hiragana: きらい
+    english: dislike
+    romaji: tbd
+  - kanji: したい
+    hiragana: したい
+    english: want to do
+    romaji: tbd
+  - kanji: 勉強する
+    hiragana: べんきょうする
+    english: to study
+    romaji: tbd
+  - kanji: 行く
+    hiragana: いく
+    english: to go
+    romaji: tbd
+  - kanji: 食べる
+    hiragana: たべる
+    english: to eat
+    romaji: tbd
+  - kanji: 買う
+    hiragana: かう
+    english: to buy
+    romaji: tbd
+practiceLines:
+  - kanji: 忙しいですから、行けません。
+    hiragana: いそがしいですから、いけません。
+    english: Because I am busy, I cannot go.
+    romaji: tbd
+  - kanji: 雨が降ったので、休みました。
+    hiragana: あめがふったので、やすみました。
+    english: Because it rained, I took a day off.
+    romaji: tbd
+  - kanji: 好きだから、食べます。
+    hiragana: すきだから、たべます。
+    english: Because I like it, I will eat it.
+    romaji: tbd
+  - kanji: 忘れたので、買えませんでした。
+    hiragana: わすれたので、かえませんでした。
+    english: Because I forgot, I could not buy it.
+    romaji: tbd
+  - kanji: 具合が悪いので、休みます。
+    hiragana: ぐあいがわるいので、やすみます。
+    english: Because I am unwell, I will take a day off.
+    romaji: tbd
+  - kanji: 暑いから、窓を開けます。
+    hiragana: あついから、まどをあけます。
+    english: Because it is hot, I will open the window.
+    romaji: tbd
+  - kanji: 寒かったので、コートを着ました。
+    hiragana: さむかったので、こーとをきました。
+    english: Because it was cold, I wore a coat.
+    romaji: tbd
+  - kanji: 勉強したいですから、毎日練習します。
+    hiragana: べんきょうしたいですから、まいにちれんしゅうします。
+    english: Because I want to study, I practice every day.
+    romaji: tbd
+  - kanji: 休みなので、どこにも行きません。
+    hiragana: やすみなので、どこにもいきません。
+    english: Because it is a holiday, I am not going anywhere.
+    romaji: tbd
+  - kanji: 食べたいから、買います。
+    hiragana: たべたいから、かいます。
+    english: Because I want to eat it, I will buy it.
+    romaji: tbd
+activities:
+  - id: n4-49-reason-builder
+    type: sentence_builder
+    prompt: Build_ "Because I am busy, I cannot go."
+    target:
+      kanji: 忙しいですから、行けません。
+      hiragana: いそがしいですから、いけません。
+      english: Because I am busy, I cannot go.
+      romaji: tbd
+    tokens:
+      - id: isogashii-kara
+        line:
+          kanji: 忙しいですから
+          hiragana: いそがしいですから
+          english: because I am busy
+          romaji: tbd
+      - id: ikemasen
+        line:
+          kanji: 行けません。
+          hiragana: いけません。
+          english: cannot go.
+          romaji: tbd
+    solutionTokenIds:
+      - isogashii-kara
+      - ikemasen
+    feedback: Excellent!
+  - id: n4-49-because-choice
+    type: multiple_choice
+    prompt: Which sentence means 'Because it rained, I took a day off'?
+    listeningCue:
+      kanji: 雨が降ったので、休みました。
+      hiragana: あめがふったので、やすみました。
+      english: Because it rained, I took a day off.
+      romaji: tbd
+    options:
+      - id: n4-49-rain-correct
+        choice:
+          kanji: 雨が降ったので、休みました。
+          hiragana: あめがふったので、やすみました。
+          english: Because it rained, I took a day off.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-49-rain-distractor-1
+        choice:
+          kanji: 雨が降りました、休みました。
+          hiragana: あめがふりました、やすみました。
+          english: It rained, I took a day off.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is two separate statements, not linked by a reason.
+      - id: n4-49-rain-distractor-2
+        choice:
+          kanji: 雨が降ります、休みます。
+          hiragana: あめがふります、やすみます。
+          english: It rains, I take a day off.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is the present tense, not expressing a completed action.
+  - id: n4-49-polite-choice
+    type: multiple_choice
+    prompt: Choose the most polite way to explain why you are late.
+    options:
+      - id: n4-49-polite-correct
+        choice:
+          kanji: バスが遅れたので、遅れました。
+          hiragana: ばすがおくれたので、おくれました。
+          english: Because the bus was late, I was late.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct! ～ので is polite for explanations.
+      - id: n4-49-polite-distractor-1
+        choice:
+          kanji: バスが遅れたから、遅れました。
+          hiragana: ばすがおくれたから、おくれました。
+          english: Because the bus was late, I was late.
+          romaji: tbd
+        isCorrect: false
+        feedback: ～から is more casual and can sound blunt in an apology.
+      - id: n4-49-polite-distractor-2
+        choice:
+          kanji: バスが遅れます、遅れました。
+          hiragana: ばすがおくれます、おくれました。
+          english: The bus will be late, I was late.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is grammatically incorrect.
+  - id: n4-49-reason-sniper
+    type: particle_sniper
+    prompt: Select the correct particle to express a reason (because).
+    target:
+      kanji: 好きだから、食べます。
+      hiragana: すきだから、たべます。
+      english: Because I like it, I will eat it.
+      romaji: tbd
+    beforeGap:
+      kanji: 好き
+      hiragana: すき
+      english: like
+      romaji: tbd
+    afterGap:
+      kanji: 、食べます。
+      hiragana: 、たべます。
+      english: ", will eat."
+      romaji: tbd
+    choices:
+      - particle: だ
+        romaji: da
+        isCorrect: true
+        explanation: Correct! For な-adjectives (like 好き), you must use 'da' before 'kara'.
+        id: n4-49-reason-sniper-0
+        feedback: Correct!
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に is used for direction or time.
+        id: n4-49-reason-sniper-1
+        feedback: Try again.
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を marks the object.
+        id: n4-49-reason-sniper-2
+        feedback: Try again.
+  - id: n4-49-reason-dialogue
+    type: dialogue_branch
+    prompt: Explain why you can't go to the party.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: A
+        line:
+          kanji: パーティーに来ますか。
+          hiragana: ぱーてぃーにきますか。
+          romaji: Paatii ni kimasu ka.
+          english: Are you coming to the party?
+        choices:
+          - id: choice-no-busy
+            response:
+              kanji: 忙しいので、行けません。
+              hiragana: いそがしいので、いけません。
+              romaji: Isogashii node, ikemasen.
+              english: Because I am busy, I cannot go.
+            feedback: Understood. Good luck with your work!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 0
+              xp: 5
+          - id: choice-yes
+            response:
+              kanji: はい、行きます。
+              hiragana: はい、いきます。
+              romaji: Hai, ikimasu.
+              english: Yes, I will go.
+            feedback: Great! See you there!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 15
+      - id: node-end
+        speaker: A
+        line:
+          kanji: わかりました。
+          hiragana: わかりました。
+          romaji: Wakarimashita.
+          english: Understood.
+        choices: []
+  - id: n4-49-cause-builder
+    type: sentence_builder
+    prompt: Build_ "Because it was cold, I wore a coat."
+    target:
+      kanji: 寒かったので、コートを着ました。
+      hiragana: さむかったので、こーとをきました。
+      english: Because it was cold, I wore a coat.
+      romaji: tbd
+    tokens:
+      - id: samukatta-node
+        line:
+          kanji: 寒かったので
+          hiragana: さむかったので
+          english: because it was cold
+          romaji: tbd
+      - id: kooto-kimashita
+        line:
+          kanji: コートを着ました。
+          hiragana: こーとをきました。
+          english: wore a coat.
+          romaji: tbd
+    solutionTokenIds:
+      - samukatta-node
+      - kooto-kimashita
+    feedback: Excellent!
+  - id: n4-49-effect-choice
+    type: multiple_choice
+    prompt: "Which sentence correctly completes: 'I forgot, so I could not buy it'?"
+    options:
+      - id: n4-49-effect-correct
+        choice:
+          kanji: 忘れたので、買えませんでした。
+          hiragana: わすれたので、かえませんでした。
+          english: Because I forgot, I could not buy it.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-49-effect-distractor-1
+        choice:
+          kanji: 忘れたから、買えました。
+          hiragana: わすれたから、かえました。
+          english: Because I forgot, I could buy it.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is logically incorrect (if you forget, you can't buy).
+      - id: n4-49-effect-distractor-2
+        choice:
+          kanji: 忘れた、買えませんでした。
+          hiragana: わすれた、かえませんでした。
+          english: I forgot, I could not buy it.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is two statements, not linked by a reason.
+  - id: n4-49-reason-reading
+    type: reading_matrix
+    prompt: Read the passage and answer the question.
+    passage:
+      - kanji: 今日は休みなので、どこにも行きません。
+        hiragana: きょうはやすみなので、どこにもいきません。
+        english: Because today is a holiday, I am not going anywhere.
+        romaji: tbd
+      - kanji: 家でゆっくりします。
+        hiragana: いえでゆっくりします。
+        english: I will relax at home.
+        romaji: tbd
+    questions:
+      - id: read-q1
+        prompt: Why is the speaker not going anywhere?
+        line:
+          kanji: なぜどこにも行きませんか。
+          hiragana: なぜどこにもいきませんか。
+          english: Why are you not going anywhere?
+          romaji: tbd
+        options:
+          - id: opt-holiday
+            choice:
+              kanji: 休みだから
+              hiragana: やすみだから
+              english: Because it is a holiday
+              romaji: tbd
+            isCorrect: true
+            feedback: Correct!
+          - id: opt-home
+            choice:
+              kanji: 家だから
+              hiragana: いえだから
+              english: Because it is home
+              romaji: tbd
+            isCorrect: false
+            feedback: Incorrect.
+          - id: opt-relax
+            choice:
+              kanji: ゆっくりするから
+              hiragana: ゆっくりするから
+              english: Because they will relax
+              romaji: tbd
+            isCorrect: false
+            feedback: This is the result, not the reason.
+  - id: n4-49-reason-builder-2
+    type: sentence_builder
+    prompt: Build_ "Because I want to study, I practice every day."
+    target:
+      kanji: 勉強したいですから、毎日練習します。
+      hiragana: べんきょうしたいですから、まいにちれんしゅうします。
+      english: Because I want to study, I practice every day.
+      romaji: tbd
+    tokens:
+      - id: benkyou-shitai-kara
+        line:
+          kanji: 勉強したいですから
+          hiragana: べんきょうしたいですから
+          english: because I want to study
+          romaji: tbd
+      - id: mainichi-renshuu
+        line:
+          kanji: 毎日練習します。
+          hiragana: まいにちれんしゅうします。
+          english: I practice every day.
+          romaji: tbd
+    solutionTokenIds:
+      - benkyou-shitai-kara
+      - mainichi-renshuu
+    feedback: Excellent!
+  - id: n4-49-reason-builder-3
+    type: sentence_builder
+    prompt: Build_ "I ate it because I liked it."
+    target:
+      kanji: 好きだから、食べました。
+      hiragana: すきだから、たべました。
+      english: Because I liked it, I ate it.
+      romaji: tbd
+    tokens:
+      - id: suki-dakara
+        line:
+          kanji: 好きだから
+          hiragana: すきだから
+          english: because I like it
+          romaji: tbd
+      - id: tabemashita
+        line:
+          kanji: 食べました。
+          hiragana: たべました。
+          english: ate.
+          romaji: tbd
+    solutionTokenIds:
+      - suki-dakara
+      - tabemashita
+    feedback: Great!

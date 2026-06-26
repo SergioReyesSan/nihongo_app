@@ -1,0 +1,388 @@
+id: N5-69
+level: N5
+title: Online Forms (オンラインフォーム)
+scenario: Filling out online forms and performing basic input actions.
+canDoStatements:
+  - Use the verb (書きます) to indicate writing information in a form.
+culturalNotes:
+  - When filling out forms online in Japan, accuracy in your name (often in both
+    Kanji and Katakana) and address is very important.
+grammarDetails:
+  - pattern: ～を書きます
+    meaning: Write (something).
+    example:
+      kanji: 名前を書きます。
+      hiragana: なまえをかきます。
+      english: I will write my name.
+      romaji: tbd
+grammarPoints:
+  - ～を書きます
+vocabulary:
+  - kanji: 名前
+    hiragana: なまえ
+    english: name
+    romaji: tbd
+  - kanji: 住所
+    hiragana: じゅうしょ
+    english: address
+    romaji: tbd
+  - kanji: 電話番号
+    hiragana: でんわばんごう
+    english: phone number
+    romaji: tbd
+  - kanji: 入力
+    hiragana: にゅうりょく
+    english: input/entry
+    romaji: tbd
+  - kanji: 次
+    hiragana: つぎ
+    english: next
+    romaji: tbd
+  - kanji: 確認
+    hiragana: かくにん
+    english: confirmation
+    romaji: tbd
+  - kanji: 書く
+    hiragana: かく
+    english: to write
+    romaji: tbd
+  - kanji: 読む
+    hiragana: よむ
+    english: to read
+    romaji: tbd
+  - kanji: 使う
+    hiragana: つかう
+    english: to use
+    romaji: tbd
+  - kanji: フォーム
+    hiragana: ふぉーむ
+    english: form
+    romaji: tbd
+practiceLines:
+  - kanji: 名前を書きます。
+    hiragana: なまえをかきます。
+    english: I will write my name.
+    romaji: tbd
+  - kanji: 住所を書きます。
+    hiragana: じゅうしょをかきます。
+    english: I will write my address.
+    romaji: tbd
+  - kanji: 電話番号を書きます。
+    hiragana: でんわばんごうをかきます。
+    english: I will write my phone number.
+    romaji: tbd
+  - kanji: フォームを使います。
+    hiragana: ふぉーむをつかいます。
+    english: I will use the form.
+    romaji: tbd
+  - kanji: 次に行きます。
+    hiragana: つぎにいきます。
+    english: I will go to the next (step).
+    romaji: tbd
+  - kanji: 確認します。
+    hiragana: かくにんします。
+    english: I will confirm.
+    romaji: tbd
+  - kanji: 入力をします。
+    hiragana: にゅうりょくをします。
+    english: I will do the input.
+    romaji: tbd
+  - kanji: フォームを読みます。
+    hiragana: ふぉーむをよみます。
+    english: I will read the form.
+    romaji: tbd
+  - kanji: 名前を入力します。
+    hiragana: なまえをにゅうりょくします。
+    english: I will input my name.
+    romaji: tbd
+  - kanji: 住所を入力します。
+    hiragana: じゅうしょをにゅうりょくします。
+    english: I will input my address.
+    romaji: tbd
+activities:
+  - id: n5-69-name-choice
+    type: multiple_choice
+    prompt: Which one means "I will write my name."?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 名前を書きます。
+          hiragana: なまえをかきます。
+          english: I will write my name.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 名前が書きます。
+          hiragana: なまえがかきます。
+          english: The name writes. (incorrect particle)
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. Use を (o) for the object.
+      - id: opt-3
+        choice:
+          kanji: 名前を書きました。
+          hiragana: なまえをかきました。
+          english: I wrote my name.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is past tense.
+  - id: n5-69-address-builder
+    type: sentence_builder
+    prompt: Build "I will write my address."
+    target:
+      kanji: 住所を書きます。
+      hiragana: じゅうしょをかきます。
+      english: I will write my address.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 住所を
+          hiragana: じゅうしょを
+          english: address (object)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 書きます。
+          hiragana: かきます。
+          english: will write.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Great job!
+  - id: n5-69-phone-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "I will write my phone number."
+    target:
+      kanji: 電話番号を書きます。
+      hiragana: でんわばんごうをかきます。
+      english: I will write my phone number.
+      romaji: tbd
+    beforeGap:
+      kanji: 電話番号
+      hiragana: でんわばんごう
+      english: phone number
+      romaji: tbd
+    afterGap:
+      kanji: 書きます。
+      hiragana: かきます。
+      english: will write.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を (o) marks the object (phone number).
+        id: n5-69-p1-0
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は (wa) marks the topic.
+        id: n5-69-p1-1
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に (ni) is a direction or time particle.
+        id: n5-69-p1-2
+        feedback: N/A
+  - id: n5-69-input-choice
+    type: multiple_choice
+    prompt: Which one means "I will input my name."?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 名前を入力します。
+          hiragana: なまえをにゅうりょくします。
+          english: I will input my name.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 名前を入力です。
+          hiragana: なまえをにゅうりょくです。
+          english: Input my name is. (incorrect grammar)
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect.
+      - id: opt-3
+        choice:
+          kanji: 名前を入力した。
+          hiragana: なまえをにゅうりょくした。
+          english: Inputted my name.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is casual past tense.
+  - id: n5-69-confirm-builder
+    type: sentence_builder
+    prompt: Build "I will confirm."
+    target:
+      kanji: 確認します。
+      hiragana: かくにんします。
+      english: I will confirm.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 確認
+          hiragana: かくにん
+          english: confirmation
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: します。
+          hiragana: します。
+          english: will do.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Well done!
+  - id: n5-69-next-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "I will go to the next."
+    target:
+      kanji: 次に行きます。
+      hiragana: つぎにいきます。
+      english: I will go to the next.
+      romaji: tbd
+    beforeGap:
+      kanji: 次
+      hiragana: つぎ
+      english: next
+      romaji: tbd
+    afterGap:
+      kanji: 行きます。
+      hiragana: いきます。
+      english: will go.
+      romaji: tbd
+    choices:
+      - particle: に
+        romaji: ni
+        isCorrect: true
+        explanation: に (ni) marks the direction/destination.
+        id: n5-69-p2-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を (o) marks the object.
+        id: n5-69-p2-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は (wa) marks the topic.
+        id: n5-69-p2-2
+        feedback: N/A
+  - id: n5-69-use-choice
+    type: multiple_choice
+    prompt: Which one means "I will use the form."?
+    options:
+      - id: opt-1
+        choice:
+          kanji: フォームを使います。
+          hiragana: ふぉーむをつかいます。
+          english: I will use the form.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: フォームが使います。
+          hiragana: ふぉーむがつかいます。
+          english: The form uses. (incorrect particle)
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect.
+      - id: opt-3
+        choice:
+          kanji: フォームを使いました。
+          hiragana: ふぉーむをつかいました。
+          english: I used the form.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is past tense.
+  - id: n5-69-read-builder
+    type: sentence_builder
+    prompt: Build "I will read the form."
+    target:
+      kanji: フォームを読みます。
+      hiragana: ふぉーむをよみます。
+      english: I will read the form.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: フォームを
+          hiragana: ふぉーむを
+          english: form (object)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 読みます。
+          hiragana: よみます。
+          english: will read.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Great!
+  - id: n5-69-address-choice
+    type: multiple_choice
+    prompt: Which one means "I will write my address."?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 住所を書きます。
+          hiragana: じゅうしょをかきます。
+          english: I will write my address.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 住所を書きました。
+          hiragana: じゅうしょをかきました。
+          english: I wrote my address.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect.
+      - id: opt-3
+        choice:
+          kanji: 住所を書きますか。
+          hiragana: じゅうしょをかきますか。
+          english: Will you write your address?
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-69-input-builder
+    type: sentence_builder
+    prompt: Build "I will input my address."
+    target:
+      kanji: 住所を入力します。
+      hiragana: じゅうしょをにゅうりょくします。
+      english: I will input my address.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 住所を
+          hiragana: じゅうしょを
+          english: address (object)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 入力します。
+          hiragana: にゅうりょくします。
+          english: will input.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Excellent!

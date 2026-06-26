@@ -1,0 +1,442 @@
+id: N5-57
+level: N5
+title: Asking Teachers (先生への質問)
+scenario: Asking a teacher for permission to do something in the classroom.
+canDoStatements:
+  - Ask for permission to perform an action.
+  - Use the (~te mo ii desu ka) pattern politely.
+culturalNotes:
+  - When asking a teacher for permission, it is important to use polite forms to
+    show respect.
+grammarDetails:
+  - pattern: ～てもいいですか
+    meaning: May I...? / Is it okay if I...? (Asking permission)
+    example:
+      kanji: 入ってもいいですか。
+      hiragana: はいってもいいですか。
+      english: May I enter?
+      romaji: tbd
+grammarPoints:
+  - ～てもいいですか
+vocabulary:
+  - kanji: 質問
+    hiragana: しつもん
+    english: question
+    romaji: tbd
+  - kanji: 入る
+    hiragana: はいる
+    english: to enter
+    romaji: tbd
+  - kanji: 見る
+    hiragana: みる
+    english: to see/look
+    romaji: tbd
+  - kanji: 使う
+    hiragana: つかう
+    english: to use
+    romaji: tbd
+  - kanji: 読む
+    hiragana: よむ
+    english: to read
+    romaji: tbd
+  - kanji: 書く
+    hiragana: かく
+    english: to write
+    romaji: tbd
+  - kanji: 聞く
+    hiragana: きく
+    english: to listen/ask
+    romaji: tbd
+  - kanji: 出す
+    hiragana: だす
+    english: to hand in/take out
+    romaji: tbd
+  - kanji: 帰る
+    hiragana: かえる
+    english: to go home
+    romaji: tbd
+  - kanji: 教える
+    hiragana: おしえる
+    english: to teach
+    romaji: tbd
+  - kanji: 先生
+    hiragana: せんせい
+    english: teacher
+    romaji: tbd
+  - kanji: 教室
+    hiragana: きょうしつ
+    english: classroom
+    romaji: tbd
+  - kanji: ペン
+    hiragana: ぺん
+    english: pen
+    romaji: tbd
+  - kanji: 本
+    hiragana: ほん
+    english: book
+    romaji: tbd
+  - kanji: ～てもいいですか
+    hiragana: ～てもいいですか
+    english: may I...?
+    romaji: tbd
+practiceLines:
+  - kanji: 入ってもいいですか。
+    hiragana: はいってもいいですか。
+    english: May I enter?
+    romaji: tbd
+  - kanji: 見てもいいですか。
+    hiragana: みてもいいですか。
+    english: May I look?
+    romaji: tbd
+  - kanji: 使ってもいいですか。
+    hiragana: つかってもいいですか。
+    english: May I use (it)?
+    romaji: tbd
+  - kanji: 読んでもいいですか。
+    hiragana: よんでもいいですか。
+    english: May I read?
+    romaji: tbd
+  - kanji: 書いてもいいですか。
+    hiragana: かいてもいいですか。
+    english: May I write?
+    romaji: tbd
+  - kanji: 聞いてもいいですか。
+    hiragana: きいてもいいですか。
+    english: May I ask?
+    romaji: tbd
+  - kanji: 出してもいいですか。
+    hiragana: だしてもいいですか。
+    english: May I hand it in?
+    romaji: tbd
+  - kanji: 帰ってもいいですか。
+    hiragana: かえってもいいですか。
+    english: May I go home?
+    romaji: tbd
+  - kanji: 教えてもいいですか。
+    hiragana: おしえてもいいですか。
+    english: May I teach?
+    romaji: tbd
+  - kanji: 質問してもいいですか。
+    hiragana: しつもんしてもいいですか。
+    english: May I ask a question?
+    romaji: tbd
+activities:
+  - id: n5-57-enter-choice
+    type: multiple_choice
+    prompt: How do you say "May I enter?"
+    options:
+      - id: opt-1
+        choice:
+          kanji: 入ってもいいですか。
+          hiragana: はいってもいいですか。
+          english: May I enter?
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 入ります。
+          hiragana: はいります。
+          english: I enter.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is a statement.
+      - id: opt-3
+        choice:
+          kanji: 入りました。
+          hiragana: はいりました。
+          english: I entered.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is past tense.
+  - id: n5-57-use-builder
+    type: sentence_builder
+    prompt: Build "May I use the pen?"
+    target:
+      kanji: ペンを使ってもいいですか。
+      hiragana: ぺんをつかってもいいですか。
+      english: May I use the pen?
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: ペンを
+          hiragana: ぺんを
+          english: pen (object)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 使っても
+          hiragana: つかっても
+          english: use (te-form)
+          romaji: tbd
+      - id: t3
+        line:
+          kanji: いいですか。
+          hiragana: いいですか。
+          english: is it okay?
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Well done!
+  - id: n5-57-read-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "May I read the book?"
+    target:
+      kanji: 本を読んでもいいですか。
+      hiragana: ほんをよんでもいいですか。
+      english: May I read the book?
+      romaji: tbd
+    beforeGap:
+      kanji: 本
+      hiragana: ほん
+      english: book
+      romaji: tbd
+    afterGap:
+      kanji: 読んでもいいですか。
+      hiragana: よんでもいいですか。
+      english: may I read?
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を (o) marks the object.
+        id: n5-57-p1-0
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が (ga) marks a subject.
+        id: n5-57-p1-1
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に (ni) is for time/place.
+        id: n5-57-p1-2
+        feedback: N/A
+  - id: n5-57-question-choice
+    type: multiple_choice
+    prompt: Which sentence means "May I ask a question?"
+    options:
+      - id: opt-1
+        choice:
+          kanji: 質問してもいいですか。
+          hiragana: しつもんしてもいいですか。
+          english: May I ask a question?
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 質問します。
+          hiragana: しつもんします。
+          english: I ask a question.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is a statement.
+      - id: opt-3
+        choice:
+          kanji: 質問しました。
+          hiragana: しつもんしました。
+          english: I asked a question.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is past tense.
+  - id: n5-57-write-builder
+    type: sentence_builder
+    prompt: Build "May I write?"
+    target:
+      kanji: 書いてもいいですか。
+      hiragana: かいてもいいですか。
+      english: May I write?
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 書いて
+          hiragana: かいて
+          english: write (te-form)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: も
+          hiragana: も
+          english: also/even
+          romaji: tbd
+      - id: t3
+        line:
+          kanji: いいですか。
+          hiragana: いいですか。
+          english: is it okay?
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Great!
+  - id: n5-57-go-home-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "May I go home?"
+    target:
+      kanji: 帰ってもいいですか。
+      hiragana: かえってもいいですか。
+      english: May I go home?
+      romaji: tbd
+    beforeGap:
+      kanji: 帰って
+      hiragana: かえって
+      english: go home (te-form)
+      romaji: tbd
+    afterGap:
+      kanji: もいいですか。
+      hiragana: もいいですか。
+      english: is it okay?
+      romaji: tbd
+    choices:
+      - particle: も
+        romaji: mo
+        isCorrect: true
+        explanation: も (mo) is used with the te-form to ask permission.
+        id: n5-57-p2-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を (o) marks an object.
+        id: n5-57-p2-1
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に (ni) is for time/place.
+        id: n5-57-p2-2
+        feedback: N/A
+  - id: n5-57-see-choice
+    type: multiple_choice
+    prompt: How do you say "May I look?"
+    options:
+      - id: opt-1
+        choice:
+          kanji: 見てもいいですか。
+          hiragana: みてもいいですか。
+          english: May I look?
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 見ます。
+          hiragana: みます。
+          english: I look.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is a statement.
+      - id: opt-3
+        choice:
+          kanji: 見ました。
+          hiragana: みました。
+          english: I looked.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is past tense.
+  - id: n5-57-use-builder-2
+    type: sentence_builder
+    prompt: Build "May I use this?"
+    target:
+      kanji: これを使ってもいいですか。
+      hiragana: これをつかってもいいですか。
+      english: May I use this?
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: これを
+          hiragana: これを
+          english: this (object)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 使っても
+          hiragana: つかっても
+          english: use (te-form)
+          romaji: tbd
+      - id: t3
+        line:
+          kanji: いいですか。
+          hiragana: いいですか。
+          english: is it okay?
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Nice!
+  - id: n5-57-hand-in-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "May I hand in the notebook?"
+    target:
+      kanji: ノートを出してもいいですか。
+      hiragana: のーとをだしてもいいですか。
+      english: May I hand in the notebook?
+      romaji: tbd
+    beforeGap:
+      kanji: ノート
+      hiragana: のーと
+      english: notebook
+      romaji: tbd
+    afterGap:
+      kanji: 出してもいいですか。
+      hiragana: だしてもいいですか。
+      english: may I hand in?
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を (o) marks the object.
+        id: n5-57-p3-0
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が (ga) marks a subject.
+        id: n5-57-p3-1
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に (ni) is for time/place.
+        id: n5-57-p3-2
+        feedback: N/A
+  - id: n5-57-teach-choice
+    type: multiple_choice
+    prompt: Which sentence means "May I teach?"
+    options:
+      - id: opt-1
+        choice:
+          kanji: 教えてもいいですか。
+          hiragana: おしえてもいいですか。
+          english: May I teach?
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 教えます。
+          hiragana: おしえます。
+          english: I teach.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is a statement.
+      - id: opt-3
+        choice:
+          kanji: 教えました。
+          hiragana: おしえました。
+          english: I taught.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is past tense.

@@ -1,0 +1,411 @@
+id: N5-77
+level: N5
+title: Likes & Dislikes (好き嫌い)
+scenario: You are talking about your preferences, such as food, hobbies, or animals.
+canDoStatements:
+  - Express likes using (～が好きです).
+  - Express dislikes or things you are not good at using (～が苦手です).
+culturalNotes:
+  - When saying you dislike something, using (苦手 - nigate) is often more polite
+    and softer than saying (嫌い - kirai), which can sound quite strong.
+grammarDetails:
+  - pattern: ～が好きです
+    meaning: I like ~.
+    example:
+      kanji: 寿司が好きです。
+      hiragana: すしがすきです。
+      english: I like sushi.
+      romaji: tbd
+  - pattern: ～が苦手です
+    meaning: I am not good at ~ / I dislike ~.
+    example:
+      kanji: 野菜が苦手です。
+      hiragana: やさいがにがてです。
+      english: I am not good with vegetables.
+      romaji: tbd
+grammarPoints:
+  - 好き (like)
+  - 苦手 (not good at / dislike)
+vocabulary:
+  - kanji: 好き
+    hiragana: すき
+    english: like
+    romaji: tbd
+  - kanji: 嫌い
+    hiragana: きらい
+    english: dislike/hate
+    romaji: tbd
+  - kanji: 苦手
+    hiragana: にがて
+    english: not good at/dislike
+    romaji: tbd
+  - kanji: 食べ物
+    hiragana: たべもの
+    english: food
+    romaji: tbd
+  - kanji: 音楽
+    hiragana: おんがく
+    english: music
+    romaji: tbd
+  - kanji: スポーツ
+    hiragana: すぽーつ
+    english: sports
+    romaji: tbd
+  - kanji: 日本料理
+    hiragana: にほんりょうり
+    english: Japanese food
+    romaji: tbd
+  - kanji: 犬
+    hiragana: いぬ
+    english: dog
+    romaji: tbd
+  - kanji: 猫
+    hiragana: ねこ
+    english: cat
+    romaji: tbd
+  - kanji: 野菜
+    hiragana: やさい
+    english: vegetables
+    romaji: tbd
+practiceLines:
+  - kanji: 寿司が好きです。
+    hiragana: すしがすきです。
+    english: I like sushi.
+    romaji: tbd
+  - kanji: 野菜が苦手です。
+    hiragana: やさいがにがてです。
+    english: I am not good with vegetables.
+    romaji: tbd
+  - kanji: 音楽が好きです。
+    hiragana: おんがくがすきです。
+    english: I like music.
+    romaji: tbd
+  - kanji: スポーツが苦手です。
+    hiragana: すぽーつがにがてです。
+    english: I am not good at sports.
+    romaji: tbd
+  - kanji: 猫が好きです。
+    hiragana: ねこがすきです。
+    english: I like cats.
+    romaji: tbd
+  - kanji: 犬が苦手です。
+    hiragana: いぬがにがてです。
+    english: I am not good with dogs.
+    romaji: tbd
+  - kanji: 日本料理が好きです。
+    hiragana: にほんりょうりがすきです。
+    english: I like Japanese food.
+    romaji: tbd
+  - kanji: 食べ物が好きです。
+    hiragana: たべものがすきです。
+    english: I like food.
+    romaji: tbd
+  - kanji: 音楽が苦手です。
+    hiragana: おんがくがにがてです。
+    english: I am not good with music.
+    romaji: tbd
+  - kanji: 猫が苦手です。
+    hiragana: ねこがにがてです。
+    english: I am not good with cats.
+    romaji: tbd
+activities:
+  - id: n5-77-sushi-choice
+    type: multiple_choice
+    prompt: Which one means "I like sushi"?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 寿司が好きです。
+          hiragana: すしがすきです。
+          english: I like sushi.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct! (が) marks the object of liking.
+      - id: opt-2
+        choice:
+          kanji: 寿司を好きです。
+          hiragana: すしをすきです。
+          english: I like sushi.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. (が) is used with (好き).
+      - id: opt-3
+        choice:
+          kanji: 寿司は好きです。
+          hiragana: すしはすきです。
+          english: I like sushi (as for sushi).
+          romaji: tbd
+        isCorrect: false
+        feedback: While possible in specific contexts, (が) is the standard for
+          expressing preference.
+  - id: n5-77-vegetable-builder
+    type: sentence_builder
+    prompt: Build "I am not good with vegetables."
+    target:
+      kanji: 野菜が苦手です。
+      hiragana: やさいがにがてです。
+      english: I am not good with vegetables.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 野菜が
+          hiragana: やさいが
+          english: vegetables (subject marker)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 苦手です。
+          hiragana: にがてです。
+          english: am not good at.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Good job!
+  - id: n5-77-music-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "I like music."
+    target:
+      kanji: 音楽が好きです。
+      hiragana: おんがくがすきです。
+      english: I like music.
+      romaji: tbd
+    beforeGap:
+      kanji: 音楽
+      hiragana: おんがく
+      english: music
+      romaji: tbd
+    afterGap:
+      kanji: 好きです。
+      hiragana: すきです。
+      english: like.
+      romaji: tbd
+    choices:
+      - particle: が
+        romaji: ga
+        isCorrect: true
+        explanation: が (ga) marks the object of preference with (好き).
+        id: n5-77-p1-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を (o) marks a direct object of a verb.
+        id: n5-77-p1-1
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に (ni) marks a destination or time.
+        id: n5-77-p1-2
+        feedback: N/A
+  - id: n5-77-sports-choice
+    type: multiple_choice
+    prompt: Which one means "I am not good at sports"?
+    options:
+      - id: opt-1
+        choice:
+          kanji: スポーツが苦手です。
+          hiragana: すぽーつがにがてです。
+          english: I am not good at sports.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: スポーツが好きです。
+          hiragana: すぽーつがすきです。
+          english: I like sports.
+          romaji: tbd
+        isCorrect: false
+        feedback: This means you like them.
+      - id: opt-3
+        choice:
+          kanji: スポーツは苦手です。
+          hiragana: すぽーつはにがてです。
+          english: As for sports, I am not good at them.
+          romaji: tbd
+        isCorrect: false
+        feedback: While grammatically possible, (が) is more standard for basic
+          expression.
+  - id: n5-77-cat-builder
+    type: sentence_builder
+    prompt: Build "I like cats."
+    target:
+      kanji: 猫が好きです。
+      hiragana: ねこがすきです。
+      english: I like cats.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 猫が
+          hiragana: ねこが
+          english: cats (subject marker)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 好きです。
+          hiragana: すきです。
+          english: like.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Great!
+  - id: n5-77-dog-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "I am not good with dogs."
+    target:
+      kanji: 犬が苦手です。
+      hiragana: いぬがにがてです。
+      english: I am not good with dogs.
+      romaji: tbd
+    beforeGap:
+      kanji: 犬
+      hiragana: いぬ
+      english: dog
+      romaji: tbd
+    afterGap:
+      kanji: 苦手です。
+      hiragana: にがてです。
+      english: am not good at.
+      romaji: tbd
+    choices:
+      - particle: が
+        romaji: ga
+        isCorrect: true
+        explanation: が (ga) marks the object of dislike/inability.
+        id: n5-77-p2-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を (o) marks a direct object.
+        id: n5-77-p2-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は (wa) marks the topic.
+        id: n5-77-p2-2
+        feedback: N/A
+  - id: n5-77-japanese-food-choice
+    type: multiple_choice
+    prompt: Choose the translation for "I like Japanese food."
+    options:
+      - id: opt-1
+        choice:
+          kanji: 日本料理が好きです。
+          hiragana: にほんりょうりがすきです。
+          english: I like Japanese food.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 日本料理を好きです。
+          hiragana: にほんりょうりをすきです。
+          english: I like Japanese food.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect particle.
+      - id: opt-3
+        choice:
+          kanji: 日本料理が好きでした。
+          hiragana: にほんりょうりがすきでした。
+          english: I liked Japanese food.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is past tense.
+  - id: n5-77-food-builder
+    type: sentence_builder
+    prompt: Build "I like food."
+    target:
+      kanji: 食べ物が好きです。
+      hiragana: たべものがすきです。
+      english: I like food.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 食べ物が
+          hiragana: たべものが
+          english: food (subject marker)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 好きです。
+          hiragana: すきです。
+          english: like.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Well done!
+  - id: n5-77-music-sniper
+    type: particle_sniper
+    prompt: Choose the correct particle for "I am not good with music."
+    target:
+      kanji: 音楽が苦手です。
+      hiragana: おんがくがにがてです。
+      english: I am not good with music.
+      romaji: tbd
+    beforeGap:
+      kanji: 音楽
+      hiragana: おんがく
+      english: music
+      romaji: tbd
+    afterGap:
+      kanji: 苦手です。
+      hiragana: にがてです。
+      english: am not good at.
+      romaji: tbd
+    choices:
+      - particle: が
+        romaji: ga
+        isCorrect: true
+        explanation: が (ga) marks the object of dislike/inability.
+        id: n5-77-p3-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を (o) marks an object.
+        id: n5-77-p3-1
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に (ni) marks a destination.
+        id: n5-77-p3-2
+        feedback: N/A
+  - id: n5-77-cat-choice
+    type: multiple_choice
+    prompt: Which one means "I am not good with cats"?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 猫が苦手です。
+          hiragana: ねこがにがてです。
+          english: I am not good with cats.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 猫が好きです。
+          hiragana: ねこがすきです。
+          english: I like cats.
+          romaji: tbd
+        isCorrect: false
+        feedback: This means you like them.
+      - id: opt-3
+        choice:
+          kanji: 猫を苦手です。
+          hiragana: ねこをにがてです。
+          english: I am not good with cats.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect particle.

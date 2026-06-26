@@ -1,0 +1,406 @@
+id: N4-60
+level: N4
+title: Evaluating Products (商品の評価)
+scenario: Evaluating products (e.g., electronics, appliances) based on features
+  like weight, durability, usability, and price, using the '～すぎます' (too
+  much/excessive) pattern.
+canDoStatements:
+  - Use '～すぎます' to describe something that is excessive (too [adjective]).
+  - Discuss product features like design, function, and price.
+  - Evaluate whether a product is suitable based on its characteristics.
+culturalNotes:
+  - In Japanese product reviews, consumers often use '～すぎます' to point out
+    specific flaws, such as something being 'too heavy' or 'too expensive'.
+grammarDetails:
+  - pattern: ～すぎます
+    meaning: too much / excessive
+    example:
+      kanji: このパソコンは、高すぎます。
+      hiragana: このぱそこんは、たかすぎます。
+      english: This computer is too expensive.
+      romaji: tbd
+grammarPoints:
+  - ～すぎます
+vocabulary:
+  - kanji: 軽い
+    hiragana: かるい
+    english: light
+    romaji: tbd
+  - kanji: 丈夫
+    hiragana: じょうぶ
+    english: durable/strong
+    romaji: tbd
+  - kanji: 使いやすい
+    hiragana: つかいやすい
+    english: easy to use
+    romaji: tbd
+  - kanji: 高すぎる
+    hiragana: たかすぎる
+    english: too expensive
+    romaji: tbd
+  - kanji: デザイン
+    hiragana: でざいん
+    english: design
+    romaji: tbd
+  - kanji: 機能
+    hiragana: きのう
+    english: function/feature
+    romaji: tbd
+  - kanji: 重い
+    hiragana: おもい
+    english: heavy
+    romaji: tbd
+  - kanji: 高い
+    hiragana: たかい
+    english: expensive/high
+    romaji: tbd
+  - kanji: 安い
+    hiragana: やすい
+    english: cheap
+    romaji: tbd
+  - kanji: 便利
+    hiragana: べんり
+    english: convenient
+    romaji: tbd
+practiceLines:
+  - kanji: このパソコンは、高すぎます。
+    hiragana: このぱそこんは、たかすぎます。
+    english: This computer is too expensive.
+    romaji: tbd
+  - kanji: このバッグは、とても使いやすいです。
+    hiragana: このばっぐは、とてもつかいやすいです。
+    english: This bag is very easy to use.
+    romaji: tbd
+  - kanji: この時計は、丈夫です。
+    hiragana: このとけいは、じょうぶです。
+    english: This watch is durable.
+    romaji: tbd
+  - kanji: デザインが、とてもいいです。
+    hiragana: でざいんが、とてもいいです。
+    english: The design is very good.
+    romaji: tbd
+  - kanji: 機能が、たくさんあります。
+    hiragana: きのうが、たくさんあります。
+    english: It has many functions.
+    romaji: tbd
+  - kanji: このカメラは、重すぎます。
+    hiragana: このかめらは、おもすぎます。
+    english: This camera is too heavy.
+    romaji: tbd
+  - kanji: このスマホは、便利です。
+    hiragana: このすまほは、べんりです。
+    english: This smartphone is convenient.
+    romaji: tbd
+  - kanji: 値段が、安すぎます。
+    hiragana: ねだんが、やすすぎます。
+    english: The price is too cheap.
+    romaji: tbd
+  - kanji: このペンは、使いやすいです。
+    hiragana: このぺんは、つかいやすいです。
+    english: This pen is easy to use.
+    romaji: tbd
+  - kanji: この靴は、軽すぎます。
+    hiragana: このくつは、かるすぎます。
+    english: These shoes are too light.
+    romaji: tbd
+activities:
+  - id: n4-60-expensive-builder
+    type: sentence_builder
+    prompt: Build_ "This computer is too expensive."
+    target:
+      kanji: このパソコンは、高すぎます。
+      hiragana: このぱそこんは、たかすぎます。
+      english: This computer is too expensive.
+      romaji: tbd
+    tokens:
+      - id: kono-pasokon-wa
+        line:
+          kanji: このパソコンは、
+          hiragana: このぱそこんは、
+          english: this computer (topic)
+          romaji: tbd
+      - id: takasugi-masu
+        line:
+          kanji: 高すぎます。
+          hiragana: たかすぎます。
+          english: is too expensive.
+          romaji: tbd
+    solutionTokenIds:
+      - kono-pasokon-wa
+      - takasugi-masu
+    feedback: Correct! Using '～すぎます' for excessive price.
+  - id: n4-60-easy-use-builder
+    type: sentence_builder
+    prompt: Build_ "This bag is very easy to use."
+    target:
+      kanji: このバッグは、とても使いやすいです。
+      hiragana: このばっぐは、とてもつかいやすいです。
+      english: This bag is very easy to use.
+      romaji: tbd
+    tokens:
+      - id: kono-baggu-wa
+        line:
+          kanji: このバッグは、
+          hiragana: このばっぐは、
+          english: this bag (topic)
+          romaji: tbd
+      - id: totemo-tsukaiyasui
+        line:
+          kanji: とても使いやすい
+          hiragana: とてもつかいやすい
+          english: very easy to use
+          romaji: tbd
+      - id: desu
+        line:
+          kanji: です。
+          hiragana: です。
+          english: is.
+          romaji: tbd
+    solutionTokenIds:
+      - kono-baggu-wa
+      - totemo-tsukaiyasui
+      - desu
+    feedback: Nice!
+  - id: n4-60-expensive-choice
+    type: multiple_choice
+    prompt: Which phrase means 'too expensive'?
+    options:
+      - id: n4-60-takasugi-correct
+        choice:
+          kanji: 高すぎる
+          hiragana: たかすぎる
+          english: too expensive
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-60-takai-distractor
+        choice:
+          kanji: 高い
+          hiragana: たかい
+          english: expensive
+          romaji: tbd
+        isCorrect: false
+        feedback: That just means 'expensive', not 'too expensive'.
+      - id: n4-60-yasui-distractor
+        choice:
+          kanji: 安い
+          hiragana: やすい
+          english: cheap
+          romaji: tbd
+        isCorrect: false
+        feedback: That means 'cheap'.
+  - id: n4-60-camera-sniper
+    type: particle_sniper
+    prompt: "Complete the sentence: 'This camera is too heavy'."
+    target:
+      kanji: このカメラは、重すぎます。
+      hiragana: このかめらは、おもすぎます。
+      english: This camera is too heavy.
+      romaji: tbd
+    beforeGap:
+      kanji: このカメラ
+      hiragana: このかめら
+      english: this camera
+      romaji: tbd
+    afterGap:
+      kanji: は、重すぎます。
+      hiragana: は、おもすぎます。
+      english: is too heavy.
+      romaji: tbd
+    choices:
+      - particle: は
+        romaji: wa
+        isCorrect: true
+        explanation: Correct! は marks the topic (the camera).
+        id: n4-60-sniper-0
+        feedback: Correct!
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: While 'ga' can be used, 'wa' is more natural for introducing the
+          subject of evaluation.
+        id: n4-60-sniper-1
+        feedback: Try again.
+  - id: n4-60-design-builder
+    type: sentence_builder
+    prompt: Build_ "The design is very good."
+    target:
+      kanji: デザインが、とてもいいです。
+      hiragana: でざいんが、とてもいいです。
+      english: The design is very good.
+      romaji: tbd
+    tokens:
+      - id: dezain-ga
+        line:
+          kanji: デザインが、
+          hiragana: でざいんが、
+          english: the design (subject)
+          romaji: tbd
+      - id: totemo-ii-desu
+        line:
+          kanji: とてもいいです。
+          hiragana: とてもいいです。
+          english: is very good.
+          romaji: tbd
+    solutionTokenIds:
+      - dezain-ga
+      - totemo-ii-desu
+    feedback: Good!
+  - id: n4-60-buying-dialogue
+    type: dialogue_branch
+    prompt: Deciding whether to buy a product.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: A
+        line:
+          kanji: このスマホ、どう思いますか。
+          hiragana: このすまほ、どうおもいますか。
+          romaji: Kono sumaho, dou omoimasu ka.
+          english: What do you think of this smartphone?
+        choices:
+          - id: choice-buy
+            response:
+              kanji: 便利そうなので、買いたいです。
+              hiragana: べんりそうなので、かいたいです。
+              romaji: Benrisou na node, kaitai desu.
+              english: It looks convenient, so I want to buy it.
+            feedback: Good reasoning!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 15
+          - id: choice-too-expensive
+            response:
+              kanji: ちょっと高すぎますね。
+              hiragana: ちょっとたかすぎますね。
+              romaji: Chotto takasugimasu ne.
+              english: It's a bit too expensive, isn't it?
+            feedback: A very valid point!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 15
+      - id: node-end
+        speaker: B
+        line:
+          kanji: そうですね。検討しましょう。
+          hiragana: そうですね。けんとうしましょう。
+          romaji: Sou desu ne. Kentou shimashou.
+          english: True. Let's consider it.
+        choices: []
+  - id: n4-60-review-reading
+    type: reading_matrix
+    prompt: Read the product reviews and answer.
+    passage:
+      - kanji: レビュー1：この時計はとても丈夫です。
+        hiragana: れびゅー1：このとけいはとてもじょうぶです。
+        english: "Review 1: This watch is very durable."
+        romaji: tbd
+      - kanji: レビュー2：このカメラは重すぎます。
+        hiragana: れびゅー2：このかめらはおもすぎます。
+        english: "Review 2: This camera is too heavy."
+        romaji: tbd
+    questions:
+      - id: read-q1
+        prompt: Which product is durable?
+        line:
+          kanji: どの製品が丈夫ですか。
+          hiragana: どのせいひんがじょうぶですか。
+          english: Which product is durable?
+          romaji: tbd
+        options:
+          - id: opt-watch
+            choice:
+              kanji: 時計
+              hiragana: とけい
+              english: Watch
+              romaji: tbd
+            isCorrect: true
+            feedback: Correct!
+          - id: opt-camera
+            choice:
+              kanji: カメラ
+              hiragana: かめら
+              english: Camera
+              romaji: tbd
+            isCorrect: false
+            feedback: Incorrect. The camera is described as too heavy.
+  - id: n4-60-easy-choice
+    type: multiple_choice
+    prompt: Which means 'easy to use'?
+    options:
+      - id: n4-60-easy-correct
+        choice:
+          kanji: 使いやすい
+          hiragana: つかいやすい
+          english: easy to use
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-60-easy-distractor-1
+        choice:
+          kanji: 使いにくい
+          hiragana: つかいにくい
+          english: hard to use
+          romaji: tbd
+        isCorrect: false
+        feedback: That means 'hard to use'.
+      - id: n4-60-easy-distractor-2
+        choice:
+          kanji: 使いすぎる
+          hiragana: つかいすぎる
+          english: to use too much
+          romaji: tbd
+        isCorrect: false
+        feedback: That means 'to use too much'.
+  - id: n4-60-smartphone-builder
+    type: sentence_builder
+    prompt: Build_ "This smartphone is convenient."
+    target:
+      kanji: このスマホは、便利です。
+      hiragana: このすまほは、べんりです。
+      english: This smartphone is convenient.
+      romaji: tbd
+    tokens:
+      - id: kono-sumaho-wa
+        line:
+          kanji: このスマホは、
+          hiragana: このすまほは、
+          english: this smartphone (topic)
+          romaji: tbd
+      - id: benri-desu
+        line:
+          kanji: 便利です。
+          hiragana: べんりです。
+          english: is convenient.
+          romaji: tbd
+    solutionTokenIds:
+      - kono-sumaho-wa
+      - benri-desu
+    feedback: Good!
+  - id: n4-60-pen-builder
+    type: sentence_builder
+    prompt: Build_ "This pen is easy to use."
+    target:
+      kanji: このペンは、使いやすいです。
+      hiragana: このぺんは、つかいやすいです。
+      english: This pen is easy to use.
+      romaji: tbd
+    tokens:
+      - id: kono-pen-wa
+        line:
+          kanji: このペンは、
+          hiragana: このぺんは、
+          english: this pen (topic)
+          romaji: tbd
+      - id: tsukaiyasui-desu
+        line:
+          kanji: 使いやすいです。
+          hiragana: つかいやすいです。
+          english: is easy to use.
+          romaji: tbd
+    solutionTokenIds:
+      - kono-pen-wa
+      - tsukaiyasui-desu
+    feedback: Correct!

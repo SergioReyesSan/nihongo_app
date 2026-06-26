@@ -1,0 +1,392 @@
+id: N4-44
+level: N4
+title: Conditionals (～と) (条件形 - と)
+scenario: Discussing natural consequences or automatic results, such as 'if you
+  turn this knob, the water gets hot' or 'when spring comes, flowers bloom'.
+canDoStatements:
+  - Express a natural or inevitable consequence using ～と.
+  - Talk about automatic results or things that always happen in a certain
+    situation.
+  - Describe instructions or how machines work.
+culturalNotes:
+  - The ～と form is used for things that happen naturally or automatically, like
+    'if you push this button, the light turns on.' It's not suitable for
+    expressing personal intentions or requests.
+grammarDetails:
+  - pattern: ～と
+    meaning: Expresses 'if' or 'when' in the sense of a natural, inevitable, or
+      automatic consequence.
+    example:
+      kanji: 春になると、花が咲きます。
+      hiragana: はるになると、はながさきます。
+      english: When spring comes, flowers bloom.
+      romaji: tbd
+grammarPoints:
+  - ～と
+vocabulary:
+  - kanji: 春になると
+    hiragana: はるになると
+    english: when spring comes
+    romaji: tbd
+  - kanji: 暑くなると
+    hiragana: あつくなると
+    english: if it becomes hot
+    romaji: tbd
+  - kanji: 寒くなると
+    hiragana: さむくなると
+    english: if it becomes cold
+    romaji: tbd
+  - kanji: 押すと
+    hiragana: おすと
+    english: if you press
+    romaji: tbd
+  - kanji: 回すと
+    hiragana: まわすと
+    english: if you turn
+    romaji: tbd
+  - kanji: 水が出る
+    hiragana: みずがでる
+    english: water comes out
+    romaji: tbd
+  - kanji: 花が咲く
+    hiragana: はながさく
+    english: flowers bloom
+    romaji: tbd
+  - kanji: 困る
+    hiragana: こまる
+    english: to be in trouble
+    romaji: tbd
+  - kanji: 止まる
+    hiragana: とまる
+    english: to stop
+    romaji: tbd
+  - kanji: 壊れる
+    hiragana: こわれる
+    english: to break
+    romaji: tbd
+  - kanji: 晴れる
+    hiragana: はれる
+    english: to clear up
+    romaji: tbd
+  - kanji: ボタン
+    hiragana: ぼたん
+    english: button
+    romaji: tbd
+practiceLines:
+  - kanji: 春になると、花が咲きます。
+    hiragana: はるになると、はながさきます。
+    english: When spring comes, flowers bloom.
+    romaji: tbd
+  - kanji: このボタンを押すと、水が出ます。
+    hiragana: このぼたんをおすと、みずがでます。
+    english: If you press this button, water comes out.
+    romaji: tbd
+  - kanji: 暑くなると、疲れやすいです。
+    hiragana: あつくなると、つかれやすいです。
+    english: When it becomes hot, I get tired easily.
+    romaji: tbd
+  - kanji: 寒くなると、風邪をひきやすいです。
+    hiragana: さむくなると、かぜをひきやすいです。
+    english: When it becomes cold, I catch colds easily.
+    romaji: tbd
+  - kanji: ここを回すと、音が大きくなります。
+    hiragana: ここをまわすと、おとがおおきくなります。
+    english: If you turn this, the sound gets louder.
+    romaji: tbd
+  - kanji: まっすぐ行くと、銀行があります。
+    hiragana: まっすぐいくと、ぎんこうがあります。
+    english: If you go straight, there is a bank.
+    romaji: tbd
+  - kanji: 右に曲がると、公園があります。
+    hiragana: みぎにまがると、こうえんがあります。
+    english: If you turn right, there is a park.
+    romaji: tbd
+  - kanji: この機械は、押すと壊れます。
+    hiragana: このきかいは、おすとこわれます。
+    english: If you press this machine, it breaks.
+    romaji: tbd
+  - kanji: 雨が降ると、道がぬれます。
+    hiragana: あめがふると、みちがぬれます。
+    english: When it rains, the road gets wet.
+    romaji: tbd
+  - kanji: 冬になると、雪が降ります。
+    hiragana: ふゆになると、ゆきがふります。
+    english: When winter comes, it snows.
+    romaji: tbd
+activities:
+  - id: n4-44-spring-builder
+    type: sentence_builder
+    prompt: Build_ "When spring comes, flowers bloom."
+    target:
+      kanji: 春になると、花が咲きます。
+      hiragana: はるになると、はながさきます。
+      english: When spring comes, flowers bloom.
+      romaji: tbd
+    tokens:
+      - id: haru-ni-naru
+        line:
+          kanji: 春になると
+          hiragana: はるになると
+          english: when spring comes
+          romaji: tbd
+      - id: hana-ga-saku
+        line:
+          kanji: 花が咲きます。
+          hiragana: はながさきます。
+          english: flowers bloom.
+          romaji: tbd
+    solutionTokenIds:
+      - haru-ni-naru
+      - hana-ga-saku
+    feedback: Excellent!
+  - id: n4-44-button-builder
+    type: sentence_builder
+    prompt: Build_ "If you press this button, water comes out."
+    target:
+      kanji: このボタンを押すと、水が出ます。
+      hiragana: このぼたんをおすと、みずがでます。
+      english: If you press this button, water comes out.
+      romaji: tbd
+    tokens:
+      - id: botan-o-osu
+        line:
+          kanji: このボタンを押すと
+          hiragana: このぼたんをおすと
+          english: if you press this button
+          romaji: tbd
+      - id: mizu-ga-demasu
+        line:
+          kanji: 水が出ます。
+          hiragana: みずがでます。
+          english: water comes out.
+          romaji: tbd
+    solutionTokenIds:
+      - botan-o-osu
+      - mizu-ga-demasu
+    feedback: Great!
+  - id: n4-44-hot-choice
+    type: multiple_choice
+    prompt: Which sentence means 'When it becomes hot, I get tired easily'?
+    options:
+      - id: n4-44-hot-correct
+        choice:
+          kanji: 暑くなると、疲れやすいです。
+          hiragana: あつくなると、つかれやすいです。
+          english: When it becomes hot, I get tired easily.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-44-hot-distractor-1
+        choice:
+          kanji: 暑くなったら、疲れやすいです。
+          hiragana: あつくなったら、つかれやすいです。
+          english: If it becomes hot, I get tired easily.
+          romaji: tbd
+        isCorrect: false
+        feedback: ～たら is also possible, but ～と is more natural for a general rule.
+      - id: n4-44-hot-distractor-2
+        choice:
+          kanji: 暑いなら、疲れやすいです。
+          hiragana: あついなら、つかれやすいです。
+          english: If it is hot, I get tired easily.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is less natural for a general rule.
+  - id: n4-44-machine-builder
+    type: sentence_builder
+    prompt: Build_ "If you press this machine, it breaks."
+    target:
+      kanji: この機械は、押すと壊れます。
+      hiragana: このきかいは、おすとこわれます。
+      english: If you press this machine, it breaks.
+      romaji: tbd
+    tokens:
+      - id: kikai-osu-to
+        line:
+          kanji: この機械は、押すと
+          hiragana: このきかいは、おすと
+          english: If you press this machine
+          romaji: tbd
+      - id: kowaremasu
+        line:
+          kanji: 壊れます。
+          hiragana: こわれます。
+          english: breaks.
+          romaji: tbd
+    solutionTokenIds:
+      - kikai-osu-to
+      - kowaremasu
+    feedback: Correct!
+  - id: n4-44-direction-builder
+    type: sentence_builder
+    prompt: Build_ "If you turn right, there is a park."
+    target:
+      kanji: 右に曲がると、公園があります。
+      hiragana: みぎにまがると、こうえんがあります。
+      english: If you turn right, there is a park.
+      romaji: tbd
+    tokens:
+      - id: migi-magaru-to
+        line:
+          kanji: 右に曲がると
+          hiragana: みぎにまがると
+          english: if you turn right
+          romaji: tbd
+      - id: kouen-ga-arimasu
+        line:
+          kanji: 公園があります。
+          hiragana: こうえんがあります。
+          english: there is a park.
+          romaji: tbd
+    solutionTokenIds:
+      - migi-magaru-to
+      - kouen-ga-arimasu
+    feedback: Well done!
+  - id: n4-44-rain-choice
+    type: multiple_choice
+    prompt: Which sentence means 'When it rains, the road gets wet'?
+    options:
+      - id: n4-44-rain-correct
+        choice:
+          kanji: 雨が降ると、道がぬれます。
+          hiragana: あめがふると、みちがぬれます。
+          english: When it rains, the road gets wet.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-44-rain-distractor-1
+        choice:
+          kanji: 雨が降ったら、道がぬれます。
+          hiragana: あめがふったら、みちがぬれます。
+          english: If it rains, the road gets wet.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is more for a specific event, while ～と is better for a general
+          rule.
+      - id: n4-44-rain-distractor-2
+        choice:
+          kanji: 雨が降れば、道がぬれます。
+          hiragana: あめがふれば、みちがぬれます。
+          english: If it rains, the road gets wet.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is also a conditional, but ～と is more natural for a natural
+          consequence.
+  - id: n4-44-winter-builder
+    type: sentence_builder
+    prompt: Build_ "When winter comes, it snows."
+    target:
+      kanji: 冬になると、雪が降ります。
+      hiragana: ふゆになると、ゆきがふります。
+      english: When winter comes, it snows.
+      romaji: tbd
+    tokens:
+      - id: fuyu-ni-naru-to
+        line:
+          kanji: 冬になると
+          hiragana: ふゆになると
+          english: when winter comes
+          romaji: tbd
+      - id: yuki-ga-furimasu
+        line:
+          kanji: 雪が降ります。
+          hiragana: ゆきがふります。
+          english: it snows.
+          romaji: tbd
+    solutionTokenIds:
+      - fuyu-ni-naru-to
+      - yuki-ga-furimasu
+    feedback: Perfect!
+  - id: n4-44-turn-builder
+    type: sentence_builder
+    prompt: Build_ "If you turn this, the sound gets louder."
+    target:
+      kanji: ここを回すと、音が大きくなります。
+      hiragana: ここをまわすと、おとがおおきくなります。
+      english: If you turn this, the sound gets louder.
+      romaji: tbd
+    tokens:
+      - id: koko-mawasu-to
+        line:
+          kanji: ここを回すと
+          hiragana: ここをまわすと
+          english: if you turn this
+          romaji: tbd
+      - id: oto-ga-ookiku-narimasu
+        line:
+          kanji: 音が大きくなります。
+          hiragana: おとがおおきくなります。
+          english: the sound gets louder.
+          romaji: tbd
+    solutionTokenIds:
+      - koko-mawasu-to
+      - oto-ga-ookiku-narimasu
+    feedback: Nice!
+  - id: n4-44-straight-builder
+    type: sentence_builder
+    prompt: Build_ "If you go straight, there is a bank."
+    target:
+      kanji: まっすぐ行くと、銀行があります。
+      hiragana: まっすぐいくと、ぎんこうがあります。
+      english: If you go straight, there is a bank.
+      romaji: tbd
+    tokens:
+      - id: massugu-iku-to
+        line:
+          kanji: まっすぐ行くと
+          hiragana: まっすぐいくと
+          english: if you go straight
+          romaji: tbd
+      - id: ginkou-ga-arimasu
+        line:
+          kanji: 銀行があります。
+          hiragana: ぎんこうがあります。
+          english: there is a bank.
+          romaji: tbd
+    solutionTokenIds:
+      - massugu-iku-to
+      - ginkou-ga-arimasu
+    feedback: Correct!
+  - id: n4-44-spring-dialogue
+    type: dialogue_branch
+    prompt: Discuss the seasons.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: A
+        line:
+          kanji: 春になると、何が咲きますか。
+          hiragana: はるになると、なにがさきますか。
+          romaji: Haru ni naru to, nani ga sakimasu ka.
+          english: When spring comes, what blooms?
+        choices:
+          - id: choice-flower
+            response:
+              kanji: 花が咲きます。
+              hiragana: はながさきます。
+              romaji: Hana ga sakimasu.
+              english: Flowers bloom.
+            feedback: That's right!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 15
+          - id: choice-snow
+            response:
+              kanji: 雪が降ります。
+              hiragana: ゆきがふります。
+              romaji: Yuki ga furimasu.
+              english: It snows.
+            feedback: No, that's winter!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 0
+              xp: 5
+      - id: node-end
+        speaker: B
+        line:
+          kanji: そうですね。
+          hiragana: そうですね。
+          romaji: Sou desu ne.
+          english: I see.
+        choices: []

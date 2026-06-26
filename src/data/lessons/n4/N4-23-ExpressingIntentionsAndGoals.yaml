@@ -1,0 +1,495 @@
+id: N4-23
+level: N4
+title: Expressing Intentions & Goals (意図と目標)
+scenario: Talking about your future plans, intentions, and what you are thinking
+  of doing.
+canDoStatements:
+  - Express intention using ～つもりです.
+  - Express plans using ～予定です.
+  - Express thoughts/intentions using ～と思っています.
+culturalNotes:
+  - When talking about plans, using "yotei" sounds more formal and definite than
+    "tsumori".
+grammarDetails:
+  - pattern: (Verb Dictionary Form) つもりです
+    meaning: Intend to (do something).
+    example:
+      kanji: 日本に行くつもりです。
+      hiragana: にほんにいくつもりです。
+      english: I intend to go to Japan.
+      romaji: tbd
+  - pattern: (Verb Dictionary Form) 予定です
+    meaning: Plan to (do something).
+    example:
+      kanji: 明日、友達に会う予定です。
+      hiragana: あした、ともだちにあうよていです。
+      english: I plan to meet a friend tomorrow.
+      romaji: tbd
+  - pattern: (Verb Dictionary Form) と思っています
+    meaning: Thinking of (doing something).
+    example:
+      kanji: 日本料理を食べようと思っています。
+      hiragana: にほんりょうりをたべようとおもっています。
+      english: I am thinking of eating Japanese food.
+      romaji: tbd
+grammarPoints:
+  - ～つもりです
+  - ～予定です
+  - ～と思っています
+vocabulary:
+  - kanji: 予定
+    hiragana: よてい
+    english: plan
+    romaji: tbd
+  - kanji: つもり
+    hiragana: つもり
+    english: intention
+    romaji: tbd
+  - kanji: 思う
+    hiragana: おもう
+    english: to think
+    romaji: tbd
+  - kanji: 旅行
+    hiragana: りょこう
+    english: travel
+    romaji: tbd
+  - kanji: 勉強
+    hiragana: べんきょう
+    english: study
+    romaji: tbd
+  - kanji: 仕事
+    hiragana: しごと
+    english: work
+    romaji: tbd
+  - kanji: 会う
+    hiragana: あう
+    english: to meet
+    romaji: tbd
+  - kanji: 行く
+    hiragana: いく
+    english: to go
+    romaji: tbd
+  - kanji: 食べる
+    hiragana: たべる
+    english: to eat
+    romaji: tbd
+  - kanji: 日本
+    hiragana: にほん
+    english: Japan
+    romaji: tbd
+practiceLines:
+  - kanji: 日本に行くつもりです。
+    hiragana: にほんにいくつもりです。
+    english: I intend to go to Japan.
+    romaji: tbd
+  - kanji: 明日、友達に会う予定です。
+    hiragana: あした、ともだちにあうよていです。
+    english: I plan to meet a friend tomorrow.
+    romaji: tbd
+  - kanji: 日本料理を食べようと思っています。
+    hiragana: にほんりょうりをたべようとおもっています。
+    english: I am thinking of eating Japanese food.
+    romaji: tbd
+  - kanji: 来年、留学するつもりです。
+    hiragana: らいねん、りゅうがくするつもりです。
+    english: I intend to study abroad next year.
+    romaji: tbd
+  - kanji: 今日は仕事を休む予定です。
+    hiragana: きょうはしごとをやすむよていです。
+    english: I plan to take a day off from work today.
+    romaji: tbd
+  - kanji: 新しい車を買おうと思っています。
+    hiragana: あたらしいくるまをかおうとおもっています。
+    english: I am thinking of buying a new car.
+    romaji: tbd
+  - kanji: 週末に旅行するつもりです。
+    hiragana: しゅうまつにりょこうするつもりです。
+    english: I intend to travel on the weekend.
+    romaji: tbd
+  - kanji: 毎日、勉強する予定です。
+    hiragana: まいにち、べんきょうするよていです。
+    english: I plan to study every day.
+    romaji: tbd
+  - kanji: 映画を見ようと思っています。
+    hiragana: えいがをみようとおもっています。
+    english: I am thinking of watching a movie.
+    romaji: tbd
+  - kanji: 漢字を勉強するつもりです。
+    hiragana: かんじをべんきょうするつもりです。
+    english: I intend to study kanji.
+    romaji: tbd
+activities:
+  - id: n4-23-tsumori-builder
+    type: sentence_builder
+    prompt: Build_ I intend to go to Japan.
+    target:
+      kanji: 日本に行くつもりです。
+      hiragana: にほんにいくつもりです。
+      english: I intend to go to Japan.
+      romaji: tbd
+    tokens:
+      - id: n4-23-ts-1
+        line:
+          kanji: 日本に
+          hiragana: にほんに
+          english: to Japan
+          romaji: tbd
+      - id: n4-23-ts-2
+        line:
+          kanji: 行く
+          hiragana: いく
+          english: to go
+          romaji: tbd
+      - id: n4-23-ts-3
+        line:
+          kanji: つもりです。
+          hiragana: つもりです。
+          english: intend to.
+          romaji: tbd
+      - id: n4-23-ts-x
+        line:
+          kanji: 予定です。
+          hiragana: よていです。
+          english: plan to.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-23-ts-1
+      - n4-23-ts-2
+      - n4-23-ts-3
+    feedback: Correct!
+  - id: n4-23-yotei-builder
+    type: sentence_builder
+    prompt: Build_ I plan to meet a friend tomorrow.
+    target:
+      kanji: 明日、友達に会う予定です。
+      hiragana: あした、ともだちにあうよていです。
+      english: I plan to meet a friend tomorrow.
+      romaji: tbd
+    tokens:
+      - id: n4-23-yt-1
+        line:
+          kanji: 明日、
+          hiragana: あした、
+          english: tomorrow,
+          romaji: tbd
+      - id: n4-23-yt-2
+        line:
+          kanji: 友達に
+          hiragana: ともだちに
+          english: to a friend
+          romaji: tbd
+      - id: n4-23-yt-3
+        line:
+          kanji: 会う
+          hiragana: あう
+          english: meet
+          romaji: tbd
+      - id: n4-23-yt-4
+        line:
+          kanji: 予定です。
+          hiragana: よていです。
+          english: plan to.
+          romaji: tbd
+      - id: n4-23-yt-x
+        line:
+          kanji: つもりです。
+          hiragana: つもりです。
+          english: intend to.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-23-yt-1
+      - n4-23-yt-2
+      - n4-23-yt-3
+      - n4-23-yt-4
+    feedback: Nice!
+  - id: n4-23-omotte-choice
+    type: multiple_choice
+    prompt: Which sentence means 'I am thinking of eating Japanese food'?
+    listeningCue:
+      kanji: 日本料理を食べようと思っています。
+      hiragana: にほんりょうりをたべようとおもっています。
+      english: I am thinking of eating Japanese food.
+      romaji: tbd
+    options:
+      - id: n4-23-om-c-0
+        choice:
+          kanji: 日本料理を食べようと思っています。
+          hiragana: にほんりょうりをたべようとおもっています。
+          english: I am thinking of eating Japanese food.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-23-om-c-1
+        choice:
+          kanji: 日本料理を食べます。
+          hiragana: にほんりょうりをたべます。
+          english: I will eat Japanese food.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a simple future/habitual statement.
+      - id: n4-23-om-c-2
+        choice:
+          kanji: 日本料理を食べました。
+          hiragana: にほんりょうりをたべました。
+          english: I ate Japanese food.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is past tense.
+  - id: n4-23-ryokou-builder
+    type: sentence_builder
+    prompt: Build_ I intend to travel next year.
+    target:
+      kanji: 来年、旅行するつもりです。
+      hiragana: らいねん、りょこうするつもりです。
+      english: I intend to travel next year.
+      romaji: tbd
+    tokens:
+      - id: n4-23-ry-1
+        line:
+          kanji: 来年、
+          hiragana: らいねん、
+          english: next year,
+          romaji: tbd
+      - id: n4-23-ry-2
+        line:
+          kanji: 旅行する
+          hiragana: りょこうする
+          english: travel
+          romaji: tbd
+      - id: n4-23-ry-3
+        line:
+          kanji: つもりです。
+          hiragana: つもりです。
+          english: intend to.
+          romaji: tbd
+      - id: n4-23-ry-x
+        line:
+          kanji: 予定です。
+          hiragana: よていです。
+          english: plan to.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-23-ry-1
+      - n4-23-ry-2
+      - n4-23-ry-3
+    feedback: Correct!
+  - id: n4-23-shigoto-choice
+    type: multiple_choice
+    prompt: Which sentence means 'I plan to take a day off from work today'?
+    listeningCue:
+      kanji: 今日は仕事を休む予定です。
+      hiragana: きょうはしごとをやすむよていです。
+      english: I plan to take a day off from work today.
+      romaji: tbd
+    options:
+      - id: n4-23-sh-c-0
+        choice:
+          kanji: 今日は仕事を休む予定です。
+          hiragana: きょうはしごとをやすむよていです。
+          english: I plan to take a day off from work today.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-23-sh-c-1
+        choice:
+          kanji: 今日は仕事をします。
+          hiragana: きょうはしごとをします。
+          english: I will work today.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is the opposite of taking a day off.
+      - id: n4-23-sh-c-2
+        choice:
+          kanji: 今日は仕事を休んでいます。
+          hiragana: きょうはしごとをやすんでいます。
+          english: I am taking a day off from work today.
+          romaji: tbd
+        isCorrect: false
+        feedback: This describes a current state, not a plan.
+  - id: n4-23-kuruma-builder
+    type: sentence_builder
+    prompt: Build_ I am thinking of buying a new car.
+    target:
+      kanji: 新しい車を買おうと思っています。
+      hiragana: あたらしいくるまをかおうとおもっています。
+      english: I am thinking of buying a new car.
+      romaji: tbd
+    tokens:
+      - id: n4-23-ku-1
+        line:
+          kanji: 新しい
+          hiragana: あたらしい
+          english: new
+          romaji: tbd
+      - id: n4-23-ku-2
+        line:
+          kanji: 車を
+          hiragana: くるまを
+          english: car (object)
+          romaji: tbd
+      - id: n4-23-ku-3
+        line:
+          kanji: 買おうと
+          hiragana: かおうと
+          english: thinking of buying
+          romaji: tbd
+      - id: n4-23-ku-4
+        line:
+          kanji: 思っています。
+          hiragana: おもっています。
+          english: am thinking.
+          romaji: tbd
+      - id: n4-23-ku-x
+        line:
+          kanji: 買います。
+          hiragana: かいます。
+          english: will buy.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-23-ku-1
+      - n4-23-ku-2
+      - n4-23-ku-3
+      - n4-23-ku-4
+    feedback: Correct!
+  - id: n4-23-weekend-builder
+    type: sentence_builder
+    prompt: Build_ I intend to travel on the weekend.
+    target:
+      kanji: 週末に旅行するつもりです。
+      hiragana: しゅうまつにりょこうするつもりです。
+      english: I intend to travel on the weekend.
+      romaji: tbd
+    tokens:
+      - id: n4-23-wk-1
+        line:
+          kanji: 週末に
+          hiragana: しゅうまつに
+          english: on the weekend
+          romaji: tbd
+      - id: n4-23-wk-2
+        line:
+          kanji: 旅行する
+          hiragana: りょこうする
+          english: travel
+          romaji: tbd
+      - id: n4-23-wk-3
+        line:
+          kanji: つもりです。
+          hiragana: つもりです。
+          english: intend to.
+          romaji: tbd
+      - id: n4-23-wk-x
+        line:
+          kanji: 予定です。
+          hiragana: よていです。
+          english: plan to.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-23-wk-1
+      - n4-23-wk-2
+      - n4-23-wk-3
+    feedback: Well done!
+  - id: n4-23-study-choice
+    type: multiple_choice
+    prompt: Which sentence means 'I plan to study every day'?
+    listeningCue:
+      kanji: 毎日、勉強する予定です。
+      hiragana: まいにち、べんきょうするよていです。
+      english: I plan to study every day.
+      romaji: tbd
+    options:
+      - id: n4-23-st-c-0
+        choice:
+          kanji: 毎日、勉強する予定です。
+          hiragana: まいにち、べんきょうするよていです。
+          english: I plan to study every day.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-23-st-c-1
+        choice:
+          kanji: 毎日、勉強しています。
+          hiragana: まいにち、べんきょうしています。
+          english: I am studying every day.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a current continuous state.
+      - id: n4-23-st-c-2
+        choice:
+          kanji: 毎日、勉強したかったです。
+          hiragana: まいにち、べんきょうしたかったです。
+          english: I wanted to study every day.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is past desire.
+  - id: n4-23-movie-builder
+    type: sentence_builder
+    prompt: Build_ I am thinking of watching a movie.
+    target:
+      kanji: 映画を見ようと思っています。
+      hiragana: えいがをみようとおもっています。
+      english: I am thinking of watching a movie.
+      romaji: tbd
+    tokens:
+      - id: n4-23-mv-1
+        line:
+          kanji: 映画を
+          hiragana: えいがを
+          english: a movie (object)
+          romaji: tbd
+      - id: n4-23-mv-2
+        line:
+          kanji: 見ようと
+          hiragana: みようと
+          english: thinking of watching
+          romaji: tbd
+      - id: n4-23-mv-3
+        line:
+          kanji: 思っています。
+          hiragana: おもっています。
+          english: am thinking.
+          romaji: tbd
+      - id: n4-23-mv-x
+        line:
+          kanji: 見ます。
+          hiragana: みます。
+          english: will watch.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-23-mv-1
+      - n4-23-mv-2
+      - n4-23-mv-3
+    feedback: Correct!
+  - id: n4-23-kanji-intent-choice
+    type: multiple_choice
+    prompt: Which sentence means 'I intend to study kanji'?
+    listeningCue:
+      kanji: 漢字を勉強するつもりです。
+      hiragana: かんじをべんきょうするつもりです。
+      english: I intend to study kanji.
+      romaji: tbd
+    options:
+      - id: n4-23-ki-c-0
+        choice:
+          kanji: 漢字を勉強するつもりです。
+          hiragana: かんじをべんきょうするつもりです。
+          english: I intend to study kanji.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-23-ki-c-1
+        choice:
+          kanji: 漢字を勉強しました。
+          hiragana: かんじをべんきょうしました。
+          english: I studied kanji.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is past tense.
+      - id: n4-23-ki-c-2
+        choice:
+          kanji: 漢字を勉強したいです。
+          hiragana: かんじをべんきょうしたいです。
+          english: I want to study kanji.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a desire, not necessarily an intention/plan.

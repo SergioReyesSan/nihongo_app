@@ -19,8 +19,9 @@ for (const level of levels) {
   for (const file of files) {
     if (!file.endsWith('.yaml')) continue
 
-    const yamlFilePath = path.join(levelDir, file)
-    const content = fs.readFileSync(yamlFilePath, 'utf8')
+     const yamlFilePath = path.join(levelDir, file)
+     console.log(`Processing: ${yamlFilePath}`)
+     const content = fs.readFileSync(yamlFilePath, 'utf8')
     try {
       const lesson = YAML.parse(content)
       lessons.push(lesson)
@@ -37,13 +38,13 @@ import type { Lesson } from '@/types/learning'
 
 ${lessons
   .map((lesson) => {
-    const varName = `${lesson.id.replace('-', '_')}_Lesson`
+    const varName = `${lesson.id.replaceAll('-', '_')}_Lesson`
     return `export const ${varName}: Lesson = ${JSON.stringify(lesson, null, 2)}`
   })
   .join('\n\n')}
 
 export const ${level}Lessons: Lesson[] = [
-  ${lessons.map((lesson) => `${lesson.id.replace('-', '_')}_Lesson`).join(',\n  ')}
+  ${lessons.map((lesson) => `${lesson.id.replaceAll('-', '_')}_Lesson`).join(',\n  ')}
 ]
 `
 

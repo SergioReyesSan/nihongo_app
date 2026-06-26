@@ -1,0 +1,363 @@
+id: N5-45
+level: N5
+title: Travel Time (移動時間)
+scenario: Discussing how long it takes to get to a destination.
+canDoStatements:
+  - State the duration of travel.
+  - Use "minutes" and "hours" correctly.
+culturalNotes:
+  - Japanese people are very punctual, so understanding travel time is crucial.
+grammarDetails:
+  - pattern: ～分かかります
+    meaning: It takes ~ minutes.
+    example:
+      kanji: 十分かかります。
+      hiragana: じゅっぷんかかります。
+      english: It takes ten minutes.
+      romaji: tbd
+grammarPoints:
+  - ～かかります
+vocabulary:
+  - kanji: 分
+    hiragana: ふん/ぷん
+    english: minute
+    romaji: tbd
+  - kanji: 時間
+    hiragana: じかん
+    english: hour; time
+    romaji: tbd
+  - kanji: かかる
+    hiragana: かかる
+    english: to take (time/money)
+    romaji: tbd
+  - kanji: 近い
+    hiragana: ちかい
+    english: near; close
+    romaji: tbd
+  - kanji: 遠い
+    hiragana: とおい
+    english: far
+    romaji: tbd
+  - kanji: 歩く
+    hiragana: あるく
+    english: to walk
+    romaji: tbd
+  - kanji: 行く
+    hiragana: いく
+    english: to go
+    romaji: tbd
+  - kanji: 駅から
+    hiragana: えきから
+    english: from the station
+    romaji: tbd
+  - kanji: まで
+    hiragana: まで
+    english: until; to
+    romaji: tbd
+  - kanji: どのくらい
+    hiragana: どのくらい
+    english: how long; how much
+    romaji: tbd
+practiceLines:
+  - kanji: 十分かかります。
+    hiragana: じゅっぷんかかります。
+    english: It takes ten minutes.
+    romaji: tbd
+  - kanji: 一時間かかります。
+    hiragana: いちじかんかかります。
+    english: It takes one hour.
+    romaji: tbd
+  - kanji: 駅から近いです。
+    hiragana: えきからちかいです。
+    english: It is near from the station.
+    romaji: tbd
+  - kanji: 駅から遠いです。
+    hiragana: えきからとおいです。
+    english: It is far from the station.
+    romaji: tbd
+  - kanji: 歩いて行きます。
+    hiragana: あるいていきます。
+    english: I go on foot.
+    romaji: tbd
+  - kanji: どのくらいかかりますか。
+    hiragana: どのくらいかかりますか。
+    english: How long does it take?
+    romaji: tbd
+  - kanji: 五分かかります。
+    hiragana: ごふんかかります。
+    english: It takes five minutes.
+    romaji: tbd
+  - kanji: 二十分かかります。
+    hiragana: にじゅっぷんかかります。
+    english: It takes twenty minutes.
+    romaji: tbd
+  - kanji: 家まで歩きます。
+    hiragana: いえまであるきます。
+    english: I walk to my house.
+    romaji: tbd
+  - kanji: 駅から歩いて行きます。
+    hiragana: えきからあるいていきます。
+    english: I go from the station on foot.
+    romaji: tbd
+activities:
+  - id: n5-45-duration-choice
+    type: multiple_choice
+    prompt: Choose the correct word for "minute".
+    options:
+      - id: opt-1
+        choice:
+          kanji: 分
+          hiragana: ふん
+          english: minute
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct! 分 (fun) is minute.
+      - id: opt-2
+        choice:
+          kanji: 時間
+          hiragana: じかん
+          english: hour
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. 時間 (jikan) is hour.
+      - id: opt-3
+        choice:
+          kanji: 歩く
+          hiragana: あるく
+          english: to walk
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. 歩く (aruku) is to walk.
+  - id: n5-45-near-far-choice
+    type: multiple_choice
+    prompt: Which one means "far"?
+    options:
+      - id: opt-far-correct
+        choice:
+          kanji: 遠い
+          hiragana: とおい
+          english: far
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-far-distractor-1
+        choice:
+          kanji: 近い
+          hiragana: ちかい
+          english: near
+          romaji: tbd
+        isCorrect: false
+        feedback: That means near.
+      - id: opt-far-distractor-2
+        choice:
+          kanji: 広い
+          hiragana: ひろい
+          english: wide
+          romaji: tbd
+        isCorrect: false
+        feedback: That means wide.
+  - id: n5-45-walk-builder
+    type: sentence_builder
+    prompt: Build_  I walk.
+    target:
+      kanji: 歩きます。
+      hiragana: あるきます。
+      english: I walk.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 歩きます。
+          hiragana: あるきます。
+          english: walk.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+    feedback: Good!
+  - id: n5-45-how-long-choice
+    type: multiple_choice
+    prompt: How do you ask "How long does it take?"
+    options:
+      - id: n5-45-howlong-correct
+        choice:
+          kanji: どのくらいかかりますか。
+          hiragana: どのくらいかかりますか。
+          english: How long does it take?
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-45-howlong-distractor-1
+        choice:
+          kanji: 何時ですか。
+          hiragana: なんじですか。
+          english: What time is it?
+          romaji: tbd
+        isCorrect: false
+        feedback: That asks for the time.
+      - id: n5-45-howlong-distractor-2
+        choice:
+          kanji: いくらですか。
+          hiragana: いくらですか。
+          english: How much is it?
+          romaji: tbd
+        isCorrect: false
+        feedback: That asks for the price.
+  - id: n5-45-ten-minutes-builder
+    type: sentence_builder
+    prompt: Build_  It takes ten minutes.
+    target:
+      kanji: 十分かかります。
+      hiragana: じゅっぷんかかります。
+      english: It takes ten minutes.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 十分
+          hiragana: じゅっぷん
+          english: ten minutes
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: かかります。
+          hiragana: かかります。
+          english: takes.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Well done!
+  - id: n5-45-station-near-choice
+    type: multiple_choice
+    prompt: Choose "It is near from the station."
+    options:
+      - id: n5-45-station-near-correct
+        choice:
+          kanji: 駅から近いです。
+          hiragana: えきからちかいです。
+          english: It is near from the station.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-45-station-near-distractor-1
+        choice:
+          kanji: 駅から遠いです。
+          hiragana: えきからとおいです。
+          english: It is far from the station.
+          romaji: tbd
+        isCorrect: false
+        feedback: This says "far".
+      - id: n5-45-station-near-distractor-2
+        choice:
+          kanji: 駅から歩きます。
+          hiragana: えきからあるきます。
+          english: I walk from the station.
+          romaji: tbd
+        isCorrect: false
+        feedback: This describes the action of walking.
+  - id: n5-45-one-hour-builder
+    type: sentence_builder
+    prompt: Build_  It takes one hour.
+    target:
+      kanji: 一時間かかります。
+      hiragana: いちじかんかかります。
+      english: It takes one hour.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 一時間
+          hiragana: いちじかん
+          english: one hour
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: かかります。
+          hiragana: かかります。
+          english: takes.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-45-walk-to-house-choice
+    type: multiple_choice
+    prompt: Choose "I walk to my house."
+    options:
+      - id: n5-45-walk-house-correct
+        choice:
+          kanji: 家まで歩きます。
+          hiragana: いえまであるきます。
+          english: I walk to my house.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-45-walk-house-distractor-1
+        choice:
+          kanji: 家にいきます。
+          hiragana: いえにいきます。
+          english: I go to my house.
+          romaji: tbd
+        isCorrect: false
+        feedback: This says "go", not "walk".
+      - id: n5-45-walk-house-distractor-2
+        choice:
+          kanji: 家から歩きます。
+          hiragana: いえからあるきます。
+          english: I walk from my house.
+          romaji: tbd
+        isCorrect: false
+        feedback: This says "from", not "to".
+  - id: n5-45-twenty-mins-builder
+    type: sentence_builder
+    prompt: Build_  It takes twenty minutes.
+    target:
+      kanji: 二十分かかります。
+      hiragana: にじゅっぷんかかります。
+      english: It takes twenty minutes.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 二十分
+          hiragana: にじゅっぷん
+          english: twenty minutes
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: かかります。
+          hiragana: かかります。
+          english: takes.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Good!
+  - id: n5-45-walking-choice
+    type: multiple_choice
+    prompt: How do you say "I go on foot"?
+    options:
+      - id: n5-45-walking-correct
+        choice:
+          kanji: 歩いて行きます。
+          hiragana: あるいていきます。
+          english: I go on foot.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-45-walking-distractor-1
+        choice:
+          kanji: 歩きます。
+          hiragana: あるきます。
+          english: I walk.
+          romaji: tbd
+        isCorrect: false
+        feedback: This just means "I walk".
+      - id: n5-45-walking-distractor-2
+        choice:
+          kanji: 駅から行きます。
+          hiragana: えきからいきます。
+          english: I go from the station.
+          romaji: tbd
+        isCorrect: false
+        feedback: This doesn't say "on foot".

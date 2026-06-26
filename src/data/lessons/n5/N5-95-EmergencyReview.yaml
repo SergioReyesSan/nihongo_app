@@ -1,0 +1,409 @@
+id: N5-95
+level: N5
+title: Emergency Review (緊急時の復習)
+scenario: You are in an emergency situation and need to ask for help or find a location.
+canDoStatements:
+  - Use polite requests to ask for help.
+  - Ask for the location of important places.
+culturalNotes:
+  - In an emergency, being clear and polite with (Sumimasen) can help you get
+    attention quickly.
+grammarDetails:
+  - pattern: ～をください
+    meaning: Please give me (something).
+    example:
+      kanji: 水をください。
+      hiragana: みずをください。
+      english: Please give me water.
+      romaji: tbd
+  - pattern: ～はどこですか
+    meaning: Where is (something)?
+    example:
+      kanji: 病院はどこですか。
+      hiragana: びょういんはどこですか。
+      english: Where is the hospital?
+      romaji: tbd
+grammarPoints:
+  - ～をください
+  - ～はどこですか
+vocabulary:
+  - kanji: 助けて
+    hiragana: たすけて
+    english: help
+    romaji: tbd
+  - kanji: 水
+    hiragana: みず
+    english: water
+    romaji: tbd
+  - kanji: 病院
+    hiragana: びょういん
+    english: hospital
+    romaji: tbd
+  - kanji: 警察
+    hiragana: けいさつ
+    english: police
+    romaji: tbd
+  - kanji: ここ
+    hiragana: ここ
+    english: here
+    romaji: tbd
+  - kanji: どこ
+    hiragana: どこ
+    english: where
+    romaji: tbd
+  - kanji: ください
+    hiragana: ください
+    english: please
+    romaji: tbd
+  - kanji: 助けてください
+    hiragana: たすけてください
+    english: Please help me
+    romaji: tbd
+  - kanji: 薬
+    hiragana: くすり
+    english: medicine
+    romaji: tbd
+  - kanji: 電話
+    hiragana: でんわ
+    english: telephone
+    romaji: tbd
+practiceLines:
+  - kanji: 助けてください。
+    hiragana: たすけてください。
+    english: Please help me.
+    romaji: tbd
+  - kanji: 水をください。
+    hiragana: みずをください。
+    english: Please give me water.
+    romaji: tbd
+  - kanji: 病院はどこですか。
+    hiragana: びょういんはどこですか。
+    english: Where is the hospital?
+    romaji: tbd
+  - kanji: 警察はどこですか。
+    hiragana: けいさつはどこですか。
+    english: Where is the police station?
+    romaji: tbd
+  - kanji: 薬をください。
+    hiragana: くすりをください。
+    english: Please give me medicine.
+    romaji: tbd
+  - kanji: 電話をください。
+    hiragana: でんわをください。
+    english: Please give me a telephone.
+    romaji: tbd
+  - kanji: ここはどこですか。
+    hiragana: ここはどこですか。
+    english: Where is this place?
+    romaji: tbd
+  - kanji: すみません、助けてください。
+    hiragana: すみません、たすけてください。
+    english: Excuse me, please help me.
+    romaji: tbd
+  - kanji: トイレはどこですか。
+    hiragana: トイレはどこですか。
+    english: Where is the toilet?
+    romaji: tbd
+  - kanji: 水はどこですか。
+    hiragana: みずはどこですか。
+    english: Where is the water?
+    romaji: tbd
+activities:
+  - id: n5-95-help-choice
+    type: multiple_choice
+    prompt: Which phrase means (Please help me)?
+    options:
+      - id: correct
+        choice:
+          kanji: 助けてください。
+          hiragana: たすけてください。
+          english: Please help me.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 水をください。
+          hiragana: みずをください。
+          english: Please give me water.
+          romaji: tbd
+        isCorrect: false
+        feedback: This means please give me water.
+      - id: distractor2
+        choice:
+          kanji: 病院はどこですか。
+          hiragana: びょういんはどこですか。
+          english: Where is the hospital?
+          romaji: tbd
+        isCorrect: false
+        feedback: This asks for a location.
+  - id: n5-95-water-builder
+    type: sentence_builder
+    prompt: Build the sentence (Please give me water.)
+    target:
+      kanji: 水をください。
+      hiragana: みずをください。
+      english: Please give me water.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 水を
+          hiragana: みずを
+          english: water (object)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: ください。
+          hiragana: ください。
+          english: please.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-95-hospital-sniper
+    type: particle_sniper
+    prompt: Select the correct particle for (病院 ( ) どこですか。)
+    target:
+      kanji: 病院はどこですか。
+      hiragana: びょういんはどこですか。
+      english: Where is the hospital?
+      romaji: tbd
+    beforeGap:
+      kanji: 病院
+      hiragana: びょういん
+      english: hospital
+      romaji: tbd
+    afterGap:
+      kanji: どこですか。
+      hiragana: どこですか。
+      english: where is it?
+      romaji: tbd
+    choices:
+      - particle: は
+        romaji: wa
+        isCorrect: true
+        explanation: は marks the topic.
+        id: n5-95-hospital-sniper-choice-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を marks the object.
+        id: n5-95-hospital-sniper-choice-1
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n5-95-hospital-sniper-choice-2
+        feedback: N/A
+  - id: n5-95-medicine-builder
+    type: sentence_builder
+    prompt: Build the sentence (Please give me medicine.)
+    target:
+      kanji: 薬をください。
+      hiragana: くすりをください。
+      english: Please give me medicine.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 薬を
+          hiragana: くすりを
+          english: medicine (object)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: ください。
+          hiragana: ください。
+          english: please.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-95-police-choice
+    type: multiple_choice
+    prompt: Which sentence means (Where is the police station)?
+    options:
+      - id: correct
+        choice:
+          kanji: 警察はどこですか。
+          hiragana: けいさつはどこですか。
+          english: Where is the police station?
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 警察がいます。
+          hiragana: けいさつがいます。
+          english: There is a policeman.
+          romaji: tbd
+        isCorrect: false
+        feedback: This means there is a policeman.
+      - id: distractor2
+        choice:
+          kanji: 警察をください。
+          hiragana: けいさつをください。
+          english: Please give me a policeman.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is grammatically correct but makes no sense in this context.
+  - id: n5-95-telephone-sniper
+    type: particle_sniper
+    prompt: Select the correct particle for (電話 ( ) ください。)
+    target:
+      kanji: 電話をください。
+      hiragana: でんわをください。
+      english: Please give me a telephone.
+      romaji: tbd
+    beforeGap:
+      kanji: 電話
+      hiragana: でんわ
+      english: telephone
+      romaji: tbd
+    afterGap:
+      kanji: ください。
+      hiragana: ください。
+      english: please.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を marks the object.
+        id: n5-95-telephone-sniper-choice-0
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は marks the topic.
+        id: n5-95-telephone-sniper-choice-1
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に is for time or direction.
+        id: n5-95-telephone-sniper-choice-2
+        feedback: N/A
+  - id: n5-95-where-is-choice
+    type: multiple_choice
+    prompt: Which word means (Where)?
+    options:
+      - id: correct
+        choice:
+          kanji: どこ
+          hiragana: どこ
+          english: where
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: ここ
+          hiragana: ここ
+          english: here
+          romaji: tbd
+        isCorrect: false
+        feedback: This means here.
+      - id: distractor2
+        choice:
+          kanji: だれ
+          hiragana: だれ
+          english: who
+          romaji: tbd
+        isCorrect: false
+        feedback: This means who.
+  - id: n5-95-emergency-builder
+    type: sentence_builder
+    prompt: Build the sentence (Excuse me, please help me.)
+    target:
+      kanji: すみません、助けてください。
+      hiragana: すみません、たすけてください。
+      english: Excuse me, please help me.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: すみません、
+          hiragana: すみません、
+          english: excuse me,
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 助けてください。
+          hiragana: たすけてください。
+          english: please help me.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-95-water-sniper
+    type: particle_sniper
+    prompt: Select the correct particle for (水 ( ) ください。)
+    target:
+      kanji: 水をください。
+      hiragana: みずをください。
+      english: Please give me water.
+      romaji: tbd
+    beforeGap:
+      kanji: 水
+      hiragana: みず
+      english: water
+      romaji: tbd
+    afterGap:
+      kanji: ください。
+      hiragana: ください。
+      english: please.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を marks the object.
+        id: n5-95-water-sniper-choice-0
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は marks the topic.
+        id: n5-95-water-sniper-choice-1
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n5-95-water-sniper-choice-2
+        feedback: N/A
+  - id: n5-95-medicine-choice
+    type: multiple_choice
+    prompt: Which sentence means (Please give me medicine)?
+    options:
+      - id: correct
+        choice:
+          kanji: 薬をください。
+          hiragana: くすりをください。
+          english: Please give me medicine.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 薬はどこですか。
+          hiragana: くすりはどこですか。
+          english: Where is the medicine?
+          romaji: tbd
+        isCorrect: false
+        feedback: This asks for the location.
+      - id: distractor2
+        choice:
+          kanji: 薬がいます。
+          hiragana: くすりがいます。
+          english: There is medicine (living).
+          romaji: tbd
+        isCorrect: false
+        feedback: います is for living things.

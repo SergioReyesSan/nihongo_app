@@ -1,0 +1,412 @@
+id: N4-40
+level: N4
+title: Making Decisions and Plans (決断と計画)
+scenario: Discussing decisions made or habits established, such as lifestyle
+  choices or regular activities.
+canDoStatements:
+  - Express a decision to do something using ～ことにする.
+  - Express a habit or something you've made it a rule to do using ～ことにしている.
+  - Talk about personal routines and plans.
+culturalNotes:
+  - In Japan, many people follow specific routines (like eating breakfast or
+    exercising) to maintain balance. Using ～ことにしている can be a good way to talk
+    about your commitment to a healthy lifestyle.
+grammarDetails:
+  - pattern: ～ことにする
+    meaning: To decide to do something.
+    example:
+      kanji: 毎日、走ることにしました。
+      hiragana: まいにち、はしることにしました。
+      english: I decided to run every day.
+      romaji: tbd
+  - pattern: ～ことにしている
+    meaning: To make it a rule or a habit to do something.
+    example:
+      kanji: 寝る前に、本を読むことにしています。
+      hiragana: ねるまえに、ほんをよむことにしています。
+      english: I make it a rule to read a book before sleeping.
+      romaji: tbd
+grammarPoints:
+  - ～ことにする
+  - ～ことにしている
+vocabulary:
+  - kanji: 決める
+    hiragana: きめる
+    english: to decide
+    romaji: tbd
+  - kanji: 習慣
+    hiragana: しゅうかん
+    english: habit
+    romaji: tbd
+  - kanji: 毎日
+    hiragana: まいにち
+    english: every day
+    romaji: tbd
+  - kanji: 運動する
+    hiragana: うんどうする
+    english: to exercise
+    romaji: tbd
+  - kanji: 勉強する
+    hiragana: べんきょうする
+    english: to study
+    romaji: tbd
+  - kanji: 買い物に行く
+    hiragana: かいものにいく
+    english: to go shopping
+    romaji: tbd
+  - kanji: 健康
+    hiragana: けんこう
+    english: health
+    romaji: tbd
+  - kanji: 決心
+    hiragana: けっしん
+    english: decision/determination
+    romaji: tbd
+  - kanji: 計画
+    hiragana: けいかく
+    english: plan
+    romaji: tbd
+  - kanji: 予定
+    hiragana: よてい
+    english: schedule
+    romaji: tbd
+  - kanji: 週末
+    hiragana: しゅうまつ
+    english: weekend
+    romaji: tbd
+  - kanji: 朝
+    hiragana: あさ
+    english: morning
+    romaji: tbd
+practiceLines:
+  - kanji: 毎日、走ることにしました。
+    hiragana: まいにち、はしることにしました。
+    english: I decided to run every day.
+    romaji: tbd
+  - kanji: 寝る前に、本を読むことにしています。
+    hiragana: ねるまえに、ほんをよむことにしています。
+    english: I make it a rule to read a book before sleeping.
+    romaji: tbd
+  - kanji: 日本へ行くことにしました。
+    hiragana: にほんへいくことにしました。
+    english: I decided to go to Japan.
+    romaji: tbd
+  - kanji: 週末は買い物に行くことにしています。
+    hiragana: しゅうまつはかいものにいくことにしています。
+    english: I make it a rule to go shopping on weekends.
+    romaji: tbd
+  - kanji: 野菜を食べることにしました。
+    hiragana: やさいをたべることにしました。
+    english: I decided to eat vegetables.
+    romaji: tbd
+  - kanji: 毎日、日本語を勉強することにしています。
+    hiragana: まいにち、にほんごをべんきょうすることにしています。
+    english: I make it a rule to study Japanese every day.
+    romaji: tbd
+  - kanji: 早起きすることにしました。
+    hiragana: はやおきすることにしました。
+    english: I decided to wake up early.
+    romaji: tbd
+  - kanji: お酒を飲まないことにしています。
+    hiragana: おさけをのまないことにしています。
+    english: I make it a rule not to drink alcohol.
+    romaji: tbd
+  - kanji: 来月、旅行することにしました。
+    hiragana: らいげつ、りょこうすることにしました。
+    english: I decided to travel next month.
+    romaji: tbd
+  - kanji: 健康のために、歩くことにしています。
+    hiragana: けんこうのために、あるくことにしています。
+    english: I make it a rule to walk for my health.
+    romaji: tbd
+activities:
+  - id: n4-40-decision-builder
+    type: sentence_builder
+    prompt: Build_ "I decided to run every day."
+    target:
+      kanji: 毎日、走ることにしました。
+      hiragana: まいにち、はしることにしました。
+      english: I decided to run every day.
+      romaji: tbd
+    tokens:
+      - id: mainichi-hashiru
+        line:
+          kanji: 毎日、走る
+          hiragana: まいにち、はしる
+          english: every day, run
+          romaji: tbd
+      - id: koto-ni-shimashita
+        line:
+          kanji: ことにしました。
+          hiragana: ことにしました。
+          english: decided to.
+          romaji: tbd
+    solutionTokenIds:
+      - mainichi-hashiru
+      - koto-ni-shimashita
+    feedback: Excellent!
+  - id: n4-40-habit-builder
+    type: sentence_builder
+    prompt: Build_ "I make it a rule to read a book before sleeping."
+    target:
+      kanji: 寝る前に、本を読むことにしています。
+      hiragana: ねるまえに、ほんをよむことにしています。
+      english: I make it a rule to read a book before sleeping.
+      romaji: tbd
+    tokens:
+      - id: neru-mae-ni
+        line:
+          kanji: 寝る前に、
+          hiragana: ねるまえに、
+          english: before sleeping,
+          romaji: tbd
+      - id: hon-o-yomu-koto
+        line:
+          kanji: 本を読むことに
+          hiragana: ほんをよむことに
+          english: making it a rule to read a book
+          romaji: tbd
+      - id: shite-imasu
+        line:
+          kanji: しています。
+          hiragana: しています。
+          english: doing.
+          romaji: tbd
+    solutionTokenIds:
+      - neru-mae-ni
+      - hon-o-yomu-koto
+      - shite-imasu
+    feedback: Great!
+  - id: n4-40-plan-choice
+    type: multiple_choice
+    prompt: Which sentence means 'I decided to go to Japan'?
+    options:
+      - id: n4-40-plan-correct
+        choice:
+          kanji: 日本へ行くことにしました。
+          hiragana: にほんへいくことにしました。
+          english: I decided to go to Japan.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-40-plan-distractor-1
+        choice:
+          kanji: 日本へ行っています。
+          hiragana: にほんへいっています。
+          english: I am going to Japan.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is currently going, not a decision.
+      - id: n4-40-plan-distractor-2
+        choice:
+          kanji: 日本へ行きたいです。
+          hiragana: にほんへいきたいです。
+          english: I want to go to Japan.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a desire, not a decision.
+  - id: n4-40-habit-sniper
+    type: particle_sniper
+    prompt: Select the correct particle for 'make it a rule to...'
+    target:
+      kanji: 週末は買い物に行くことにしています。
+      hiragana: しゅうまつはかいものにいくことにしています。
+      english: I make it a rule to go shopping on weekends.
+      romaji: tbd
+    beforeGap:
+      kanji: 買い物にいく
+      hiragana: かいものにいく
+      english: go shopping
+      romaji: tbd
+    afterGap:
+      kanji: しています。
+      hiragana: しています。
+      english: making it a rule.
+      romaji: tbd
+    choices:
+      - particle: ことに
+        romaji: koto ni
+        isCorrect: true
+        explanation: Correct! ～ことにしている is the phrase.
+        id: n4-40-habit-sniper-0
+        feedback: Correct!
+      - particle: ことへ
+        romaji: koto e
+        isCorrect: false
+        explanation: へ is a direction particle, not used here.
+        id: n4-40-habit-sniper-1
+        feedback: Try again.
+      - particle: ことの
+        romaji: koto no
+        isCorrect: false
+        explanation: の is a possessive particle, not used here.
+        id: n4-40-habit-sniper-2
+        feedback: Try again.
+  - id: n4-40-health-dialogue
+    type: dialogue_branch
+    prompt: Talk about your health habits.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: A
+        line:
+          kanji: 健康のために、何かしていますか。
+          hiragana: けんこうのために、なにかしていますか。
+          romaji: Kenkou no tame ni, nanika shite imasu ka.
+          english: Are you doing anything for your health?
+        choices:
+          - id: choice-exercise
+            response:
+              kanji: 毎日、運動することにしています。
+              hiragana: まいにち、うんどうすることにしています。
+              romaji: Mainichi, undou suru koto ni shite imasu.
+              english: I make it a rule to exercise every day.
+            feedback: That's good for you!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 15
+          - id: choice-nothing
+            response:
+              kanji: いいえ、特に何もしていません。
+              hiragana: いいえ、とくになにもしていません。
+              romaji: Iie, tokuni nanimo shite imasen.
+              english: No, I'm not doing anything in particular.
+            feedback: You should try to do something!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 0
+              xp: 5
+      - id: node-end
+        speaker: A
+        line:
+          kanji: そうですか。
+          hiragana: そうですか。
+          romaji: Sou desu ka.
+          english: I see.
+        choices: []
+  - id: n4-40-decision-builder-2
+    type: sentence_builder
+    prompt: Build_ "I decided to eat vegetables."
+    target:
+      kanji: 野菜を食べることにしました。
+      hiragana: やさいをたべることにしました。
+      english: I decided to eat vegetables.
+      romaji: tbd
+    tokens:
+      - id: yasai-o-taberu
+        line:
+          kanji: 野菜を食べる
+          hiragana: やさいをたべる
+          english: eat vegetables
+          romaji: tbd
+      - id: koto-ni-shimashita
+        line:
+          kanji: ことにしました。
+          hiragana: ことにしました。
+          english: decided to.
+          romaji: tbd
+    solutionTokenIds:
+      - yasai-o-taberu
+      - koto-ni-shimashita
+    feedback: Great!
+  - id: n4-40-routine-builder
+    type: sentence_builder
+    prompt: Build_ "I make it a rule to study Japanese every day."
+    target:
+      kanji: 毎日、日本語を勉強することにしています。
+      hiragana: まいにち、にほんごをべんきょうすることにしています。
+      english: I make it a rule to study Japanese every day.
+      romaji: tbd
+    tokens:
+      - id: mainichi-nihongo-benkyou
+        line:
+          kanji: 毎日、日本語を勉強する
+          hiragana: まいにち、にほんごをべんきょうする
+          english: study Japanese every day
+          romaji: tbd
+      - id: koto-ni-shite-imasu
+        line:
+          kanji: ことにしています。
+          hiragana: ことにしています。
+          english: making it a rule.
+          romaji: tbd
+    solutionTokenIds:
+      - mainichi-nihongo-benkyou
+      - koto-ni-shite-imasu
+    feedback: Well done!
+  - id: n4-40-morning-builder
+    type: sentence_builder
+    prompt: Build_ "I decided to wake up early."
+    target:
+      kanji: 早起きすることにしました。
+      hiragana: はやおきすることにしました。
+      english: I decided to wake up early.
+      romaji: tbd
+    tokens:
+      - id: hayaoki-suru
+        line:
+          kanji: 早起きする
+          hiragana: はやおきする
+          english: wake up early
+          romaji: tbd
+      - id: koto-ni-shimashita
+        line:
+          kanji: ことにしました。
+          hiragana: ことにしました。
+          english: decided to.
+          romaji: tbd
+    solutionTokenIds:
+      - hayaoki-suru
+      - koto-ni-shimashita
+    feedback: Good!
+  - id: n4-40-alcohol-builder
+    type: sentence_builder
+    prompt: Build_ "I make it a rule not to drink alcohol."
+    target:
+      kanji: お酒を飲まないことにしています。
+      hiragana: おさけをのまないことにしています。
+      english: I make it a rule not to drink alcohol.
+      romaji: tbd
+    tokens:
+      - id: osake-o-nomanai
+        line:
+          kanji: お酒を飲まない
+          hiragana: おさけをのまない
+          english: not to drink alcohol
+          romaji: tbd
+      - id: koto-ni-shite-imasu
+        line:
+          kanji: ことにしています。
+          hiragana: ことにしています。
+          english: making it a rule.
+          romaji: tbd
+    solutionTokenIds:
+      - osake-o-nomanai
+      - koto-ni-shite-imasu
+    feedback: Excellent!
+  - id: n4-40-travel-builder-2
+    type: sentence_builder
+    prompt: Build_ "I decided to travel next month."
+    target:
+      kanji: 来月、旅行することにしました。
+      hiragana: らいげつ、りょこうすることにしました。
+      english: I decided to travel next month.
+      romaji: tbd
+    tokens:
+      - id: raigetsu-ryokou
+        line:
+          kanji: 来月、旅行する
+          hiragana: らいげつ、りょこうする
+          english: travel next month
+          romaji: tbd
+      - id: koto-ni-shimashita
+        line:
+          kanji: ことにしました。
+          hiragana: ことにしました。
+          english: decided to.
+          romaji: tbd
+    solutionTokenIds:
+      - raigetsu-ryokou
+      - koto-ni-shimashita
+    feedback: Great job!

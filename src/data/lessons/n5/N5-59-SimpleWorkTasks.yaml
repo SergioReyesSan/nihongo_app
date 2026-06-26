@@ -1,0 +1,422 @@
+id: N5-59
+level: N5
+title: Simple Work Tasks (簡単な仕事)
+scenario: Describing common tasks performed in an office environment.
+canDoStatements:
+  - Describe common office tasks.
+  - Use the (~o shimasu) pattern to express doing an action.
+culturalNotes:
+  - In Japan, many office tasks are standardized, and using polite forms when
+    discussing work is essential.
+grammarDetails:
+  - pattern: ～をします
+    meaning: To do (something)
+    example:
+      kanji: 仕事をします。
+      hiragana: しごとをします。
+      english: I do work.
+      romaji: tbd
+grammarPoints:
+  - ～をします
+vocabulary:
+  - kanji: 仕事
+    hiragana: しごと
+    english: work/job
+    romaji: tbd
+  - kanji: メール
+    hiragana: めーる
+    english: email
+    romaji: tbd
+  - kanji: コピー
+    hiragana: こぴー
+    english: copy
+    romaji: tbd
+  - kanji: 掃除
+    hiragana: そうじ
+    english: cleaning
+    romaji: tbd
+  - kanji: 整理
+    hiragana: せいり
+    english: organizing
+    romaji: tbd
+  - kanji: 会議
+    hiragana: かいぎ
+    english: meeting
+    romaji: tbd
+  - kanji: 報告
+    hiragana: ほうこく
+    english: report
+    romaji: tbd
+  - kanji: 準備
+    hiragana: じゅんび
+    english: preparation
+    romaji: tbd
+  - kanji: 確認
+    hiragana: かくにん
+    english: confirmation/to check
+    romaji: tbd
+  - kanji: 電話
+    hiragana: でんわ
+    english: telephone/to call
+    romaji: tbd
+  - kanji: 書く
+    hiragana: かく
+    english: to write
+    romaji: tbd
+  - kanji: 読む
+    hiragana: よむ
+    english: to read
+    romaji: tbd
+  - kanji: を
+    hiragana: を
+    english: (object marker)
+    romaji: tbd
+practiceLines:
+  - kanji: 仕事をします。
+    hiragana: しごとをします。
+    english: I do work.
+    romaji: tbd
+  - kanji: メールをします。
+    hiragana: めーるをします。
+    english: I send an email.
+    romaji: tbd
+  - kanji: コピーをします。
+    hiragana: こぴーをします。
+    english: I make a copy.
+    romaji: tbd
+  - kanji: 掃除をします。
+    hiragana: そうじをします。
+    english: I do cleaning.
+    romaji: tbd
+  - kanji: 整理をします。
+    hiragana: せいりをします。
+    english: I do organizing.
+    romaji: tbd
+  - kanji: 会議をします。
+    hiragana: かいぎをします。
+    english: I have a meeting.
+    romaji: tbd
+  - kanji: 報告をします。
+    hiragana: ほうこくをします。
+    english: I make a report.
+    romaji: tbd
+  - kanji: 準備をします。
+    hiragana: じゅんびをします。
+    english: I do preparation.
+    romaji: tbd
+  - kanji: 確認をします。
+    hiragana: かくにんをします。
+    english: I do confirmation.
+    romaji: tbd
+  - kanji: 電話をします。
+    hiragana: でんわをします。
+    english: I make a phone call.
+    romaji: tbd
+activities:
+  - id: n5-59-work-choice
+    type: multiple_choice
+    prompt: How do you say "I do work?"
+    options:
+      - id: opt-1
+        choice:
+          kanji: 仕事をします。
+          hiragana: しごとをします。
+          english: I do work.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 仕事です。
+          hiragana: しごとです。
+          english: It is work.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is a statement of identity.
+      - id: opt-3
+        choice:
+          kanji: 仕事があります。
+          hiragana: しごとがあります。
+          english: There is work.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This means there is work.
+  - id: n5-59-email-builder
+    type: sentence_builder
+    prompt: Build "I send an email."
+    target:
+      kanji: メールをします。
+      hiragana: めーるをします。
+      english: I send an email.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: メールを
+          hiragana: めーるを
+          english: email (object)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: します。
+          hiragana: します。
+          english: do.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Well done!
+  - id: n5-59-copy-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "I make a copy."
+    target:
+      kanji: コピーをします。
+      hiragana: こぴーをします。
+      english: I make a copy.
+      romaji: tbd
+    beforeGap:
+      kanji: コピー
+      hiragana: こぴー
+      english: copy
+      romaji: tbd
+    afterGap:
+      kanji: します。
+      hiragana: します。
+      english: do.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を (o) marks the object.
+        id: n5-59-p1-0
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は (wa) marks the topic.
+        id: n5-59-p1-1
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が (ga) marks the subject.
+        id: n5-59-p1-2
+        feedback: N/A
+  - id: n5-59-cleaning-choice
+    type: multiple_choice
+    prompt: Which sentence means "I do cleaning?"
+    options:
+      - id: opt-1
+        choice:
+          kanji: 掃除をします。
+          hiragana: そうじをします。
+          english: I do cleaning.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 掃除です。
+          hiragana: そうじです。
+          english: It is cleaning.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is a statement of identity.
+      - id: opt-3
+        choice:
+          kanji: 掃除があります。
+          hiragana: そうじがあります。
+          english: There is cleaning.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This means there is cleaning.
+  - id: n5-59-organizing-builder
+    type: sentence_builder
+    prompt: Build "I do organizing."
+    target:
+      kanji: 整理をします。
+      hiragana: せいりをします。
+      english: I do organizing.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 整理を
+          hiragana: せいりを
+          english: organizing (object)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: します。
+          hiragana: します。
+          english: do.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Great!
+  - id: n5-59-meeting-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "I have a meeting."
+    target:
+      kanji: 会議をします。
+      hiragana: かいぎをします。
+      english: I have a meeting.
+      romaji: tbd
+    beforeGap:
+      kanji: 会議
+      hiragana: かいぎ
+      english: meeting
+      romaji: tbd
+    afterGap:
+      kanji: します。
+      hiragana: します。
+      english: do.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を (o) marks the object.
+        id: n5-59-p2-0
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は (wa) marks the topic.
+        id: n5-59-p2-1
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に (ni) marks a location or time.
+        id: n5-59-p2-2
+        feedback: N/A
+  - id: n5-59-report-choice
+    type: multiple_choice
+    prompt: Choose the sentence that says "I make a report."
+    options:
+      - id: opt-1
+        choice:
+          kanji: 報告をします。
+          hiragana: ほうこくをします。
+          english: I make a report.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 報告です。
+          hiragana: ほうこくです。
+          english: It is a report.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is a statement of identity.
+      - id: opt-3
+        choice:
+          kanji: 報告があります。
+          hiragana: ほうこくがあります。
+          english: There is a report.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This means there is a report.
+  - id: n5-59-prep-builder
+    type: sentence_builder
+    prompt: Build "I do preparation."
+    target:
+      kanji: 準備をします。
+      hiragana: じゅんびをします。
+      english: I do preparation.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 準備を
+          hiragana: じゅんびを
+          english: preparation (object)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: します。
+          hiragana: します。
+          english: do.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Nice!
+  - id: n5-59-check-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "I do confirmation."
+    target:
+      kanji: 確認をします。
+      hiragana: かくにんをします。
+      english: I do confirmation.
+      romaji: tbd
+    beforeGap:
+      kanji: 確認
+      hiragana: かくにん
+      english: confirmation
+      romaji: tbd
+    afterGap:
+      kanji: します。
+      hiragana: します。
+      english: do.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を (o) marks the object.
+        id: n5-59-p3-0
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が (ga) marks the subject.
+        id: n5-59-p3-1
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に (ni) marks a location or time.
+        id: n5-59-p3-2
+        feedback: N/A
+  - id: n5-59-phone-call-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "I make a phone call."
+    target:
+      kanji: 電話をします。
+      hiragana: でんわをします。
+      english: I make a phone call.
+      romaji: tbd
+    beforeGap:
+      kanji: 電話
+      hiragana: でんわ
+      english: telephone
+      romaji: tbd
+    afterGap:
+      kanji: します。
+      hiragana: します。
+      english: do.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を (o) marks the object.
+        id: n5-59-p4-0
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は (wa) marks the topic.
+        id: n5-59-p4-1
+        feedback: N/A
+      - particle: も
+        romaji: mo
+        isCorrect: false
+        explanation: も (mo) means also.
+        id: n5-59-p4-2
+        feedback: N/A

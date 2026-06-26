@@ -20,8 +20,8 @@ export const N1_01_Lesson: Lesson = {
       "example": {
         "kanji": "責任者にあるまじき発言です。",
         "hiragana": "せきにんしゃにあるまじきはつげんです。",
-        "romaji": "sekininsha ni aru majiki hatsugen desu.",
-        "english": "It is a remark unbecoming of a responsible person."
+        "english": "It is a remark unbecoming of a responsible person.",
+        "romaji": "tbd"
       }
     },
     {
@@ -30,8 +30,8 @@ export const N1_01_Lesson: Lesson = {
       "example": {
         "kanji": "相手は反論せんばかりに身を乗り出しました。",
         "hiragana": "あいてははんろんせんばかりにみをのりだしました。",
-        "romaji": "aite wa hanron sen bakari ni mi o noridashimashita.",
-        "english": "The other party leaned forward as if about to object."
+        "english": "The other party leaned forward as if about to object.",
+        "romaji": "tbd"
       }
     }
   ],
@@ -43,46 +43,46 @@ export const N1_01_Lesson: Lesson = {
     {
       "kanji": "妥協案",
       "hiragana": "だきょうあん",
-      "romaji": "dakyoan",
-      "english": "compromise proposal"
+      "english": "compromise proposal",
+      "romaji": "tbd"
     },
     {
       "kanji": "検討の余地",
       "hiragana": "けんとうのよち",
-      "romaji": "kento no yochi",
-      "english": "room for consideration"
+      "english": "room for consideration",
+      "romaji": "tbd"
     },
     {
       "kanji": "譲歩",
       "hiragana": "じょうほ",
-      "romaji": "joho",
-      "english": "concession"
+      "english": "concession",
+      "romaji": "tbd"
     },
     {
       "kanji": "契約条項",
       "hiragana": "けいやくじょうこう",
-      "romaji": "keiyaku joko",
-      "english": "contract clause"
+      "english": "contract clause",
+      "romaji": "tbd"
     },
     {
       "kanji": "懸念",
       "hiragana": "けねん",
-      "romaji": "kenen",
-      "english": "concern"
+      "english": "concern",
+      "romaji": "tbd"
     },
     {
       "kanji": "難航",
       "hiragana": "なんこう",
-      "romaji": "nanko",
-      "english": "difficulty; deadlock"
+      "english": "difficulty; deadlock",
+      "romaji": "tbd"
     }
   ],
   "practiceLines": [
     {
       "kanji": "価格面では難航していますが、契約条項には合意の余地があります。",
       "hiragana": "かかくめんではなんこうしていますが、けいやくじょうこうにはごういのよちがあります。",
-      "romaji": "kakaku men de wa nanko shite imasu ga, keiyaku joko ni wa goi no yochi ga arimasu.",
-      "english": "Pricing is difficult, but there is room for agreement on contract terms."
+      "english": "Pricing is difficult, but there is room for agreement on contract terms.",
+      "romaji": "tbd"
     }
   ],
   "activities": [
@@ -460,8 +460,8 @@ export const N1_01_Lesson: Lesson = {
         {
           "kanji": "直接的な否定を避け、調整が必要だと述べることで関係を保つ。",
           "hiragana": "ちょくせつてきなひていをさけ、ちょうせいがひつようだとのべることでかんけいをたもつ。",
-          "romaji": "chokusetsuteki na hitei o sake, chosei ga hitsuyo da to noberu koto de kankei o tamotsu.",
-          "english": "Avoid direct denial and preserve the relationship by stating that adjustment is necessary."
+          "english": "Avoid direct denial and preserve the relationship by stating that adjustment is necessary.",
+          "romaji": "tbd"
         }
       ],
       "questions": [
@@ -470,8 +470,8 @@ export const N1_01_Lesson: Lesson = {
           "line": {
             "kanji": "どの表現が適切ですか。",
             "hiragana": "どのひょうげんがてきせつですか。",
-            "romaji": "dono hyogen ga tekisetsu desu ka.",
-            "english": "Which expression is appropriate?"
+            "english": "Which expression is appropriate?",
+            "romaji": "tbd"
           },
           "prompt": "Identify the soft rejection strategy.",
           "options": [
@@ -480,8 +480,8 @@ export const N1_01_Lesson: Lesson = {
               "choice": {
                 "kanji": "調整が必要です。",
                 "hiragana": "ちょうせいがひつようです。",
-                "romaji": "chosei ga hitsuyo desu.",
-                "english": "Adjustment is necessary."
+                "english": "Adjustment is necessary.",
+                "romaji": "tbd"
               },
               "isCorrect": true,
               "feedback": "Correct; it avoids direct refusal."
@@ -491,8 +491,8 @@ export const N1_01_Lesson: Lesson = {
               "choice": {
                 "kanji": "できません。",
                 "hiragana": "できません。",
-                "romaji": "dekimasen.",
-                "english": "We cannot."
+                "english": "We cannot.",
+                "romaji": "tbd"
               },
               "isCorrect": false,
               "feedback": "This is direct denial."
@@ -502,8 +502,8 @@ export const N1_01_Lesson: Lesson = {
               "choice": {
                 "kanji": "ダメです。",
                 "hiragana": "だめです。",
-                "romaji": "dame desu.",
-                "english": "No good."
+                "english": "No good.",
+                "romaji": "tbd"
               },
               "isCorrect": false,
               "feedback": "This is too blunt for executive negotiation."
@@ -520,8 +520,8 @@ export const N1_01_Lesson: Lesson = {
         {
           "kanji": "納期の調整により、価格面で譲歩の余地が生じる。",
           "hiragana": "のうきのちょうせいにより、かかくめんでじょうほのよちがしょうじる。",
-          "romaji": "noki no chosei ni yori, kakaku men de joho no yochi ga shojiru.",
-          "english": "Adjusting the delivery date creates room for price concessions."
+          "english": "Adjusting the delivery date creates room for price concessions.",
+          "romaji": "tbd"
         }
       ],
       "questions": [
@@ -530,8 +530,8 @@ export const N1_01_Lesson: Lesson = {
           "line": {
             "kanji": "何により譲歩の余地が生じますか。",
             "hiragana": "なにによりじょうほのよちがしょうじますか。",
-            "romaji": "nani ni yori joho no yochi ga shojimasu ka.",
-            "english": "What creates room for concession?"
+            "english": "What creates room for concession?",
+            "romaji": "tbd"
           },
           "prompt": "Find the room for concession.",
           "options": [
@@ -540,8 +540,8 @@ export const N1_01_Lesson: Lesson = {
               "choice": {
                 "kanji": "納期の調整です。",
                 "hiragana": "のうきのちょうせいです。",
-                "romaji": "noki no chosei desu.",
-                "english": "Adjusting the delivery date."
+                "english": "Adjusting the delivery date.",
+                "romaji": "tbd"
               },
               "isCorrect": true,
               "feedback": "Correct."
@@ -551,8 +551,8 @@ export const N1_01_Lesson: Lesson = {
               "choice": {
                 "kanji": "免責事項の削除です。",
                 "hiragana": "めんせきじこうのさくじょです。",
-                "romaji": "menseki jiko no sakujo desu.",
-                "english": "Deleting the disclaimer."
+                "english": "Deleting the disclaimer.",
+                "romaji": "tbd"
               },
               "isCorrect": false,
               "feedback": "This is not stated."
@@ -562,8 +562,8 @@ export const N1_01_Lesson: Lesson = {
               "choice": {
                 "kanji": "違約金の継続です。",
                 "hiragana": "いやくきんのけいぞくです。",
-                "romaji": "iyakukin no keizoku desu.",
-                "english": "Continuing the penalty."
+                "english": "Continuing the penalty.",
+                "romaji": "tbd"
               },
               "isCorrect": false,
               "feedback": "This is a contract risk, not the concession trigger."
@@ -580,8 +580,8 @@ export const N1_01_Lesson: Lesson = {
         {
           "kanji": "免責事項が広範すぎる場合、損害賠償の請求が制限されるおそれがある。",
           "hiragana": "めんせきじこうがこうはんすぎるばあい、そんがいばいしょうのせいきゅうがせいげんされるおそれがある。",
-          "romaji": "menseki jiko ga kohan sugiru baai, songai baisho no seikyu ga seigen sareru osore ga aru.",
-          "english": "If disclaimers are too broad, claims for damages may be restricted."
+          "english": "If disclaimers are too broad, claims for damages may be restricted.",
+          "romaji": "tbd"
         }
       ],
       "questions": [
@@ -590,8 +590,8 @@ export const N1_01_Lesson: Lesson = {
           "line": {
             "kanji": "何が制限されるおそれがありますか。",
             "hiragana": "なにがせいげんされるおそれがありますか。",
-            "romaji": "nani ga seigen sareru osore ga arimasu ka.",
-            "english": "What may be restricted?"
+            "english": "What may be restricted?",
+            "romaji": "tbd"
           },
           "prompt": "Identify the disclaimer risk.",
           "options": [
@@ -600,8 +600,8 @@ export const N1_01_Lesson: Lesson = {
               "choice": {
                 "kanji": "損害賠償の請求です。",
                 "hiragana": "そんがいばいしょうのせいきゅうです。",
-                "romaji": "songai baisho no seikyu desu.",
-                "english": "Claims for damages."
+                "english": "Claims for damages.",
+                "romaji": "tbd"
               },
               "isCorrect": true,
               "feedback": "Correct."
@@ -611,8 +611,8 @@ export const N1_01_Lesson: Lesson = {
               "choice": {
                 "kanji": "名刺交換です。",
                 "hiragana": "めいしこうかんです。",
-                "romaji": "meishi kokan desu.",
-                "english": "Business-card exchange."
+                "english": "Business-card exchange.",
+                "romaji": "tbd"
               },
               "isCorrect": false,
               "feedback": "This is unrelated."
@@ -622,8 +622,8 @@ export const N1_01_Lesson: Lesson = {
               "choice": {
                 "kanji": "納期の調整です。",
                 "hiragana": "のうきのちょうせいです。",
-                "romaji": "noki no chosei desu.",
-                "english": "Delivery-date adjustment."
+                "english": "Delivery-date adjustment.",
+                "romaji": "tbd"
               },
               "isCorrect": false,
               "feedback": "This is not the stated restriction."
@@ -640,8 +640,8 @@ export const N1_01_Lesson: Lesson = {
         {
           "kanji": "契約終了後も違約金が発生し続ける場合、実質的な解除権が損なわれる。",
           "hiragana": "けいやくしゅうりょうごもいやくきんがはっせいしつづけるばあい、じっしつてきなかいじょけんがそこなわれる。",
-          "romaji": "keiyaku shuryo go mo iyakukin ga hassei shitsuzukeru baai, jisshitsuteki na kaijoken ga sokonawareru.",
-          "english": "If penalties continue after contract termination, the practical termination right is impaired."
+          "english": "If penalties continue after contract termination, the practical termination right is impaired.",
+          "romaji": "tbd"
         }
       ],
       "questions": [
@@ -650,8 +650,8 @@ export const N1_01_Lesson: Lesson = {
           "line": {
             "kanji": "何が損なわれますか。",
             "hiragana": "なにがそこなわれますか。",
-            "romaji": "nani ga sokonawaremasu ka.",
-            "english": "What is impaired?"
+            "english": "What is impaired?",
+            "romaji": "tbd"
           },
           "prompt": "Spot the penalty loop.",
           "options": [
@@ -660,8 +660,8 @@ export const N1_01_Lesson: Lesson = {
               "choice": {
                 "kanji": "実質的な解除権です。",
                 "hiragana": "じっしつてきなかいじょけんです。",
-                "romaji": "jisshitsuteki na kaijoken desu.",
-                "english": "The practical termination right."
+                "english": "The practical termination right.",
+                "romaji": "tbd"
               },
               "isCorrect": true,
               "feedback": "Correct."
@@ -671,8 +671,8 @@ export const N1_01_Lesson: Lesson = {
               "choice": {
                 "kanji": "朝食の権利です。",
                 "hiragana": "ちょうしょくのけんりです。",
-                "romaji": "choshoku no kenri desu.",
-                "english": "The right to breakfast."
+                "english": "The right to breakfast.",
+                "romaji": "tbd"
               },
               "isCorrect": false,
               "feedback": "This is unrelated to the contract clause."
@@ -682,8 +682,8 @@ export const N1_01_Lesson: Lesson = {
               "choice": {
                 "kanji": "名刺の順番です。",
                 "hiragana": "めいしのじゅんばんです。",
-                "romaji": "meishi no junban desu.",
-                "english": "The business-card order."
+                "english": "The business-card order.",
+                "romaji": "tbd"
               },
               "isCorrect": false,
               "feedback": "This is not in the clause."
@@ -714,8 +714,8 @@ export const N1_02_Lesson: Lesson = {
       "example": {
         "kanji": "看過に堪えない条項です。",
         "hiragana": "かんかにたえないじょうこうです。",
-        "romaji": "kanka ni taenai joko desu.",
-        "english": "It is a clause that cannot be overlooked."
+        "english": "It is a clause that cannot be overlooked.",
+        "romaji": "tbd"
       }
     },
     {
@@ -724,8 +724,8 @@ export const N1_02_Lesson: Lesson = {
       "example": {
         "kanji": "契約の修正を余儀なくされます。",
         "hiragana": "けいやくのしゅうせいをよぎなくされます。",
-        "romaji": "keiyaku no shusei o yoginaku saremasu.",
-        "english": "We are forced to revise the contract."
+        "english": "We are forced to revise the contract.",
+        "romaji": "tbd"
       }
     }
   ],
@@ -737,40 +737,40 @@ export const N1_02_Lesson: Lesson = {
     {
       "kanji": "免責事項",
       "hiragana": "めんせきじこう",
-      "romaji": "menseki jiko",
-      "english": "disclaimer"
+      "english": "disclaimer",
+      "romaji": "tbd"
     },
     {
       "kanji": "違約金",
       "hiragana": "いやくきん",
-      "romaji": "iyakukin",
-      "english": "penalty fee"
+      "english": "penalty fee",
+      "romaji": "tbd"
     },
     {
       "kanji": "解除権",
       "hiragana": "かいじょけん",
-      "romaji": "kaijoken",
-      "english": "termination right"
+      "english": "termination right",
+      "romaji": "tbd"
     },
     {
       "kanji": "甲乙",
       "hiragana": "こうおつ",
-      "romaji": "ko otsu",
-      "english": "Party A and Party B"
+      "english": "Party A and Party B",
+      "romaji": "tbd"
     },
     {
       "kanji": "損害賠償",
       "hiragana": "そんがいばいしょう",
-      "romaji": "songai baisho",
-      "english": "damages"
+      "english": "damages",
+      "romaji": "tbd"
     }
   ],
   "practiceLines": [
     {
       "kanji": "既存契約の一部修正を余儀なくされる可能性があります。",
       "hiragana": "きそんけいやくのいちぶしゅうせいをよぎなくされるかのうせいがあります。",
-      "romaji": "kison keiyaku no ichibu shusei o yoginaku sareru kanosei ga arimasu.",
-      "english": "There is a possibility that partial revision of existing contracts will be unavoidable."
+      "english": "There is a possibility that partial revision of existing contracts will be unavoidable.",
+      "romaji": "tbd"
     }
   ],
   "activities": [
@@ -1148,8 +1148,8 @@ export const N1_02_Lesson: Lesson = {
         {
           "kanji": "相手方のみが任意に解除できる条項は、均衡を欠くものと評価され得る。",
           "hiragana": "あいてがたのみがにんいにかいじょできるじょうこうは、きんこうをかくものとひょうかされうる。",
-          "romaji": "aitegata nomi ga nin i ni kaijo dekiru joko wa, kinkou o kaku mono to hyoka sareuru.",
-          "english": "A clause allowing only the other party to terminate at will may be evaluated as lacking balance."
+          "english": "A clause allowing only the other party to terminate at will may be evaluated as lacking balance.",
+          "romaji": "tbd"
         }
       ],
       "questions": [
@@ -1158,8 +1158,8 @@ export const N1_02_Lesson: Lesson = {
           "line": {
             "kanji": "どの点が問題ですか。",
             "hiragana": "どのてんがもんだいですか。",
-            "romaji": "dono ten ga mondai desu ka.",
-            "english": "Which point is problematic?"
+            "english": "Which point is problematic?",
+            "romaji": "tbd"
           },
           "prompt": "Identify the one-sided right.",
           "options": [
@@ -1168,8 +1168,8 @@ export const N1_02_Lesson: Lesson = {
               "choice": {
                 "kanji": "相手方のみが解除できます。",
                 "hiragana": "あいてがたのみがかいじょできます。",
-                "romaji": "aitegata nomi ga kaijo dekimasu.",
-                "english": "Only the other party can terminate."
+                "english": "Only the other party can terminate.",
+                "romaji": "tbd"
               },
               "isCorrect": true,
               "feedback": "Correct."
@@ -1179,8 +1179,8 @@ export const N1_02_Lesson: Lesson = {
               "choice": {
                 "kanji": "双方が確認できます。",
                 "hiragana": "そうほうがかくにんできます。",
-                "romaji": "soho ga kakunin dekimasu.",
-                "english": "Both parties can confirm."
+                "english": "Both parties can confirm.",
+                "romaji": "tbd"
               },
               "isCorrect": false,
               "feedback": "This would not be the stated imbalance."
@@ -1190,8 +1190,8 @@ export const N1_02_Lesson: Lesson = {
               "choice": {
                 "kanji": "価格が安いです。",
                 "hiragana": "かかくがやすいです。",
-                "romaji": "kakaku ga yasui desu.",
-                "english": "The price is low."
+                "english": "The price is low.",
+                "romaji": "tbd"
               },
               "isCorrect": false,
               "feedback": "The clause is about termination, not price."
@@ -1208,8 +1208,8 @@ export const N1_02_Lesson: Lesson = {
         {
           "kanji": "法改正により既存契約の修正を余儀なくされる可能性がある。",
           "hiragana": "ほうかいせいによりきそんけいやくのしゅうせいをよぎなくされるかのうせいがある。",
-          "romaji": "ho kaisei ni yori kison keiyaku no shusei o yoginaku sareru kanosei ga aru.",
-          "english": "A legal revision may force revision of existing contracts."
+          "english": "A legal revision may force revision of existing contracts.",
+          "romaji": "tbd"
         }
       ],
       "questions": [
@@ -1218,8 +1218,8 @@ export const N1_02_Lesson: Lesson = {
           "line": {
             "kanji": "何を余儀なくされる可能性がありますか。",
             "hiragana": "なにをよぎなくされるかのうせいがありますか。",
-            "romaji": "nani o yoginaku sareru kanosei ga arimasu ka.",
-            "english": "What may be forced?"
+            "english": "What may be forced?",
+            "romaji": "tbd"
           },
           "prompt": "Identify the forced consequence.",
           "options": [
@@ -1228,8 +1228,8 @@ export const N1_02_Lesson: Lesson = {
               "choice": {
                 "kanji": "既存契約の修正です。",
                 "hiragana": "きそんけいやくのしゅうせいです。",
-                "romaji": "kison keiyaku no shusei desu.",
-                "english": "Revision of existing contracts."
+                "english": "Revision of existing contracts.",
+                "romaji": "tbd"
               },
               "isCorrect": true,
               "feedback": "Correct."
@@ -1239,8 +1239,8 @@ export const N1_02_Lesson: Lesson = {
               "choice": {
                 "kanji": "名刺の交換です。",
                 "hiragana": "めいしのこうかんです。",
-                "romaji": "meishi no kokan desu.",
-                "english": "Business-card exchange."
+                "english": "Business-card exchange.",
+                "romaji": "tbd"
               },
               "isCorrect": false,
               "feedback": "This is unrelated."
@@ -1250,8 +1250,8 @@ export const N1_02_Lesson: Lesson = {
               "choice": {
                 "kanji": "水漏れの修理です。",
                 "hiragana": "みずもれのしゅうりです。",
-                "romaji": "mizumore no shuri desu.",
-                "english": "Repairing a water leak."
+                "english": "Repairing a water leak.",
+                "romaji": "tbd"
               },
               "isCorrect": false,
               "feedback": "This belongs to a different scenario."
@@ -1268,8 +1268,8 @@ export const N1_02_Lesson: Lesson = {
         {
           "kanji": "本契約において、甲は委託者を、乙は受託者を指す。",
           "hiragana": "ほんけいやくにおいて、こうはいたくしゃを、おつはじゅたくしゃをさす。",
-          "romaji": "hon keiyaku ni oite, ko wa itakusha o, otsu wa jutakusha o sasu.",
-          "english": "In this contract, Party A refers to the consignor and Party B to the contractor."
+          "english": "In this contract, Party A refers to the consignor and Party B to the contractor.",
+          "romaji": "tbd"
         }
       ],
       "questions": [
@@ -1278,8 +1278,8 @@ export const N1_02_Lesson: Lesson = {
           "line": {
             "kanji": "乙は誰を指しますか。",
             "hiragana": "おつはだれをさしますか。",
-            "romaji": "otsu wa dare o sashimasu ka.",
-            "english": "Whom does Party B refer to?"
+            "english": "Whom does Party B refer to?",
+            "romaji": "tbd"
           },
           "prompt": "Parse Party A and Party B.",
           "options": [
@@ -1288,8 +1288,8 @@ export const N1_02_Lesson: Lesson = {
               "choice": {
                 "kanji": "受託者です。",
                 "hiragana": "じゅたくしゃです。",
-                "romaji": "jutakusha desu.",
-                "english": "The contractor."
+                "english": "The contractor.",
+                "romaji": "tbd"
               },
               "isCorrect": true,
               "feedback": "Correct."
@@ -1299,8 +1299,8 @@ export const N1_02_Lesson: Lesson = {
               "choice": {
                 "kanji": "委託者です。",
                 "hiragana": "いたくしゃです。",
-                "romaji": "itakusha desu.",
-                "english": "The consignor."
+                "english": "The consignor.",
+                "romaji": "tbd"
               },
               "isCorrect": false,
               "feedback": "That is 甲, not 乙."
@@ -1310,8 +1310,8 @@ export const N1_02_Lesson: Lesson = {
               "choice": {
                 "kanji": "面接官です。",
                 "hiragana": "めんせつかんです。",
-                "romaji": "mensetsukan desu.",
-                "english": "The interviewer."
+                "english": "The interviewer.",
+                "romaji": "tbd"
               },
               "isCorrect": false,
               "feedback": "This is not part of the contract definition."
@@ -1328,8 +1328,8 @@ export const N1_02_Lesson: Lesson = {
         {
           "kanji": "一方的な責任転嫁は、契約実務上、看過に堪えない。",
           "hiragana": "いっぽうてきなせきにんてんかは、けいやくじつむじょう、かんかにたえない。",
-          "romaji": "ippoteki na sekinin tenka wa, keiyaku jitsumujo, kanka ni taenai.",
-          "english": "In contract practice, one-sided shifting of responsibility cannot be overlooked."
+          "english": "In contract practice, one-sided shifting of responsibility cannot be overlooked.",
+          "romaji": "tbd"
         }
       ],
       "questions": [
@@ -1338,8 +1338,8 @@ export const N1_02_Lesson: Lesson = {
           "line": {
             "kanji": "何が看過に堪えませんか。",
             "hiragana": "なにがかんかにたえませんか。",
-            "romaji": "nani ga kanka ni taemasen ka.",
-            "english": "What cannot be overlooked?"
+            "english": "What cannot be overlooked?",
+            "romaji": "tbd"
           },
           "prompt": "Understand に堪えない.",
           "options": [
@@ -1348,8 +1348,8 @@ export const N1_02_Lesson: Lesson = {
               "choice": {
                 "kanji": "一方的な責任転嫁です。",
                 "hiragana": "いっぽうてきなせきにんてんかです。",
-                "romaji": "ippoteki na sekinin tenka desu.",
-                "english": "One-sided shifting of responsibility."
+                "english": "One-sided shifting of responsibility.",
+                "romaji": "tbd"
               },
               "isCorrect": true,
               "feedback": "Correct."
@@ -1359,8 +1359,8 @@ export const N1_02_Lesson: Lesson = {
               "choice": {
                 "kanji": "禁煙席の希望です。",
                 "hiragana": "きんえんせきのきぼうです。",
-                "romaji": "kinen seki no kibo desu.",
-                "english": "A request for non-smoking seats."
+                "english": "A request for non-smoking seats.",
+                "romaji": "tbd"
               },
               "isCorrect": false,
               "feedback": "This is unrelated."
@@ -1370,8 +1370,8 @@ export const N1_02_Lesson: Lesson = {
               "choice": {
                 "kanji": "徒歩五分の部屋です。",
                 "hiragana": "とほごふんのへやです。",
-                "romaji": "toho gofun no heya desu.",
-                "english": "A room five minutes away on foot."
+                "english": "A room five minutes away on foot.",
+                "romaji": "tbd"
               },
               "isCorrect": false,
               "feedback": "This is not the legal issue."

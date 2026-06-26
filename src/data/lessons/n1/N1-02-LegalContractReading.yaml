@@ -1,56 +1,59 @@
 id: N1-02
 level: N1
 title: Reading Technical Updates & Legal Contracts (契約書の解読)
-scenario: Parsing dense legal and technical updates for liability, penalties, party definitions, and termination rights.
+scenario: Parsing dense legal and technical updates for liability, penalties,
+  party definitions, and termination rights.
 canDoStatements:
   - Spot risk loops in contract clauses.
   - Parse advanced legal definitions and forced consequences.
 culturalNotes:
-  - Japanese contracts commonly label parties as 甲 and 乙, so readers must track definitions carefully.
+  - Japanese contracts commonly label parties as 甲 and 乙, so readers must track
+    definitions carefully.
 grammarDetails:
   - pattern: ～に堪えない
     meaning: Cannot bear; cannot tolerate.
     example:
       kanji: 看過に堪えない条項です。
       hiragana: かんかにたえないじょうこうです。
-      romaji: kanka ni taenai joko desu.
       english: It is a clause that cannot be overlooked.
+      romaji: tbd
   - pattern: ～を余儀なくされる
     meaning: Be forced to do something.
     example:
       kanji: 契約の修正を余儀なくされます。
       hiragana: けいやくのしゅうせいをよぎなくされます。
-      romaji: keiyaku no shusei o yoginaku saremasu.
       english: We are forced to revise the contract.
+      romaji: tbd
 grammarPoints:
   - ～に堪えない
   - ～を余儀なくされる
 vocabulary:
   - kanji: 免責事項
     hiragana: めんせきじこう
-    romaji: menseki jiko
     english: disclaimer
+    romaji: tbd
   - kanji: 違約金
     hiragana: いやくきん
-    romaji: iyakukin
     english: penalty fee
+    romaji: tbd
   - kanji: 解除権
     hiragana: かいじょけん
-    romaji: kaijoken
     english: termination right
+    romaji: tbd
   - kanji: 甲乙
     hiragana: こうおつ
-    romaji: ko otsu
     english: Party A and Party B
+    romaji: tbd
   - kanji: 損害賠償
     hiragana: そんがいばいしょう
-    romaji: songai baisho
     english: damages
+    romaji: tbd
 practiceLines:
   - kanji: 既存契約の一部修正を余儀なくされる可能性があります。
     hiragana: きそんけいやくのいちぶしゅうせいをよぎなくされるかのうせいがあります。
-    romaji: kison keiyaku no ichibu shusei o yoginaku sareru kanosei ga arimasu.
-    english: There is a possibility that partial revision of existing contracts will be unavoidable.
+    english: There is a possibility that partial revision of existing contracts will
+      be unavoidable.
+    romaji: tbd
 activities:
   - id: n1-termination-dialogue
     type: dialogue_branch
@@ -70,7 +73,8 @@ activities:
               kanji: 発動条件が限定的すぎるため、修正の余地があります。
               hiragana: はつどうじょうけんがげんていてきすぎるため、しゅうせいのよちがあります。
               romaji: hatsudo joken ga genteiteki sugiru tame, shusei no yochi ga arimasu.
-              english: Because the triggering conditions are too limited, there is room for revision.
+              english: Because the triggering conditions are too limited, there is room for
+                revision.
             feedback: Precise and constructive.
             nextNodeId: n1-termination-dialogue-closing
             scoreModifier:
@@ -113,7 +117,8 @@ activities:
               kanji: 既存契約の一部修正を余儀なくされる可能性があります。
               hiragana: きそんけいやくのいちぶしゅうせいをよぎなくされるかのうせいがあります。
               romaji: kison keiyaku no ichibu shusei o yoginaku sareru kanosei ga arimasu.
-              english: There is a possibility that partial revision of existing contracts will be unavoidable.
+              english: There is a possibility that partial revision of existing contracts will
+                be unavoidable.
             feedback: Good use of を余儀なくされる.
             nextNodeId: n1-technical-update-dialogue-closing
             scoreModifier:
@@ -198,8 +203,10 @@ activities:
             response:
               kanji: 価格面では難航していますが、契約条項には合意の余地があります。
               hiragana: かかくめんではなんこうしていますが、けいやくじょうこうにはごういのよちがあります。
-              romaji: kakaku men de wa nanko shite imasu ga, keiyaku joko ni wa goi no yochi ga arimasu.
-              english: Pricing is difficult, but there is room for agreement on contract terms.
+              romaji: kakaku men de wa nanko shite imasu ga, keiyaku joko ni wa goi no yochi
+                ga arimasu.
+              english: Pricing is difficult, but there is room for agreement on contract
+                terms.
             feedback: Concise executive-level summary.
             nextNodeId: n1-executive-summary-dialogue-closing
             scoreModifier:
@@ -242,7 +249,8 @@ activities:
               kanji: 相手方の一方的な解除を許す点が看過しがたいです。
               hiragana: あいてがたのいっぽうてきなかいじょをゆるすてんがかんかしがたいです。
               romaji: aitegata no ippoteki na kaijo o yurusu ten ga kanka shigatai desu.
-              english: The point allowing unilateral termination by the other party is hard to overlook.
+              english: The point allowing unilateral termination by the other party is hard to
+                overlook.
             feedback: Advanced, precise, and defensible.
             nextNodeId: n1-legal-risk-dialogue-closing
             scoreModifier:
@@ -316,39 +324,40 @@ activities:
     passage:
       - kanji: 相手方のみが任意に解除できる条項は、均衡を欠くものと評価され得る。
         hiragana: あいてがたのみがにんいにかいじょできるじょうこうは、きんこうをかくものとひょうかされうる。
-        romaji: aitegata nomi ga nin i ni kaijo dekiru joko wa, kinkou o kaku mono to hyoka sareuru.
-        english: A clause allowing only the other party to terminate at will may be evaluated as lacking balance.
+        english: A clause allowing only the other party to terminate at will may be
+          evaluated as lacking balance.
+        romaji: tbd
     questions:
       - id: n1-termination-reading-question
         line:
           kanji: どの点が問題ですか。
           hiragana: どのてんがもんだいですか。
-          romaji: dono ten ga mondai desu ka.
           english: Which point is problematic?
+          romaji: tbd
         prompt: Identify the one-sided right.
         options:
           - id: n1-termination-reading-correct
             choice:
               kanji: 相手方のみが解除できます。
               hiragana: あいてがたのみがかいじょできます。
-              romaji: aitegata nomi ga kaijo dekimasu.
               english: Only the other party can terminate.
+              romaji: tbd
             isCorrect: true
             feedback: Correct.
           - id: n1-termination-reading-distractor-1
             choice:
               kanji: 双方が確認できます。
               hiragana: そうほうがかくにんできます。
-              romaji: soho ga kakunin dekimasu.
               english: Both parties can confirm.
+              romaji: tbd
             isCorrect: false
             feedback: This would not be the stated imbalance.
           - id: n1-termination-reading-distractor-2
             choice:
               kanji: 価格が安いです。
               hiragana: かかくがやすいです。
-              romaji: kakaku ga yasui desu.
               english: The price is low.
+              romaji: tbd
             isCorrect: false
             feedback: The clause is about termination, not price.
   - id: n1-force-reading
@@ -357,39 +366,39 @@ activities:
     passage:
       - kanji: 法改正により既存契約の修正を余儀なくされる可能性がある。
         hiragana: ほうかいせいによりきそんけいやくのしゅうせいをよぎなくされるかのうせいがある。
-        romaji: ho kaisei ni yori kison keiyaku no shusei o yoginaku sareru kanosei ga aru.
         english: A legal revision may force revision of existing contracts.
+        romaji: tbd
     questions:
       - id: n1-force-reading-question
         line:
           kanji: 何を余儀なくされる可能性がありますか。
           hiragana: なにをよぎなくされるかのうせいがありますか。
-          romaji: nani o yoginaku sareru kanosei ga arimasu ka.
           english: What may be forced?
+          romaji: tbd
         prompt: Identify the forced consequence.
         options:
           - id: n1-force-reading-correct
             choice:
               kanji: 既存契約の修正です。
               hiragana: きそんけいやくのしゅうせいです。
-              romaji: kison keiyaku no shusei desu.
               english: Revision of existing contracts.
+              romaji: tbd
             isCorrect: true
             feedback: Correct.
           - id: n1-force-reading-distractor-1
             choice:
               kanji: 名刺の交換です。
               hiragana: めいしのこうかんです。
-              romaji: meishi no kokan desu.
               english: Business-card exchange.
+              romaji: tbd
             isCorrect: false
             feedback: This is unrelated.
           - id: n1-force-reading-distractor-2
             choice:
               kanji: 水漏れの修理です。
               hiragana: みずもれのしゅうりです。
-              romaji: mizumore no shuri desu.
               english: Repairing a water leak.
+              romaji: tbd
             isCorrect: false
             feedback: This belongs to a different scenario.
   - id: n1-party-reading
@@ -398,39 +407,40 @@ activities:
     passage:
       - kanji: 本契約において、甲は委託者を、乙は受託者を指す。
         hiragana: ほんけいやくにおいて、こうはいたくしゃを、おつはじゅたくしゃをさす。
-        romaji: hon keiyaku ni oite, ko wa itakusha o, otsu wa jutakusha o sasu.
-        english: In this contract, Party A refers to the consignor and Party B to the contractor.
+        english: In this contract, Party A refers to the consignor and Party B to the
+          contractor.
+        romaji: tbd
     questions:
       - id: n1-party-reading-question
         line:
           kanji: 乙は誰を指しますか。
           hiragana: おつはだれをさしますか。
-          romaji: otsu wa dare o sashimasu ka.
           english: Whom does Party B refer to?
+          romaji: tbd
         prompt: Parse Party A and Party B.
         options:
           - id: n1-party-reading-correct
             choice:
               kanji: 受託者です。
               hiragana: じゅたくしゃです。
-              romaji: jutakusha desu.
               english: The contractor.
+              romaji: tbd
             isCorrect: true
             feedback: Correct.
           - id: n1-party-reading-distractor-1
             choice:
               kanji: 委託者です。
               hiragana: いたくしゃです。
-              romaji: itakusha desu.
               english: The consignor.
+              romaji: tbd
             isCorrect: false
             feedback: That is 甲, not 乙.
           - id: n1-party-reading-distractor-2
             choice:
               kanji: 面接官です。
               hiragana: めんせつかんです。
-              romaji: mensetsukan desu.
               english: The interviewer.
+              romaji: tbd
             isCorrect: false
             feedback: This is not part of the contract definition.
   - id: n1-unbearable-reading
@@ -439,38 +449,39 @@ activities:
     passage:
       - kanji: 一方的な責任転嫁は、契約実務上、看過に堪えない。
         hiragana: いっぽうてきなせきにんてんかは、けいやくじつむじょう、かんかにたえない。
-        romaji: ippoteki na sekinin tenka wa, keiyaku jitsumujo, kanka ni taenai.
-        english: In contract practice, one-sided shifting of responsibility cannot be overlooked.
+        english: In contract practice, one-sided shifting of responsibility cannot be
+          overlooked.
+        romaji: tbd
     questions:
       - id: n1-unbearable-reading-question
         line:
           kanji: 何が看過に堪えませんか。
           hiragana: なにがかんかにたえませんか。
-          romaji: nani ga kanka ni taemasen ka.
           english: What cannot be overlooked?
+          romaji: tbd
         prompt: Understand に堪えない.
         options:
           - id: n1-unbearable-reading-correct
             choice:
               kanji: 一方的な責任転嫁です。
               hiragana: いっぽうてきなせきにんてんかです。
-              romaji: ippoteki na sekinin tenka desu.
               english: One-sided shifting of responsibility.
+              romaji: tbd
             isCorrect: true
             feedback: Correct.
           - id: n1-unbearable-reading-distractor-1
             choice:
               kanji: 禁煙席の希望です。
               hiragana: きんえんせきのきぼうです。
-              romaji: kinen seki no kibo desu.
               english: A request for non-smoking seats.
+              romaji: tbd
             isCorrect: false
             feedback: This is unrelated.
           - id: n1-unbearable-reading-distractor-2
             choice:
               kanji: 徒歩五分の部屋です。
               hiragana: とほごふんのへやです。
-              romaji: toho gofun no heya desu.
               english: A room five minutes away on foot.
+              romaji: tbd
             isCorrect: false
             feedback: This is not the legal issue.

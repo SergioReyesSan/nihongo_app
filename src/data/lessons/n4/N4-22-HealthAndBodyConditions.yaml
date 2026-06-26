@@ -1,0 +1,436 @@
+id: N4-22
+level: N4
+title: Health & Body Conditions (健康と体調)
+scenario: Talking about how you are feeling physically and visiting the doctor.
+canDoStatements:
+  - Describe physical symptoms.
+  - Say which part of the body hurts.
+  - Talk about having a cold or fever.
+culturalNotes:
+  - In Japan, wearing a mask when you have a cold is a common social courtesy to
+    prevent spreading germs.
+grammarDetails:
+  - pattern: (Body Part) が 痛いです
+    meaning: (Body part) is painful / hurts.
+    example:
+      kanji: 頭が痛いです。
+      hiragana: あたまがいたいです。
+      english: I have a headache.
+      romaji: tbd
+  - pattern: (Symptom) が あります
+    meaning: To have [symptom].
+    example:
+      kanji: 熱があります。
+      hiragana: ねつがあります。
+      english: I have a fever.
+      romaji: tbd
+grammarPoints:
+  - Expressing pain
+  - Describing symptoms
+vocabulary:
+  - kanji: 頭
+    hiragana: あたま
+    english: head
+    romaji: tbd
+  - kanji: お腹
+    hiragana: おなか
+    english: stomach
+    romaji: tbd
+  - kanji: のど
+    hiragana: のど
+    english: throat
+    romaji: tbd
+  - kanji: 痛い
+    hiragana: いたい
+    english: painful
+    romaji: tbd
+  - kanji: 熱
+    hiragana: ねつ
+    english: fever
+    romaji: tbd
+  - kanji: 風邪
+    hiragana: かぜ
+    english: cold (illness)
+    romaji: tbd
+  - kanji: 病院
+    hiragana: びょういん
+    english: hospital
+    romaji: tbd
+  - kanji: 薬
+    hiragana: くすり
+    english: medicine
+    romaji: tbd
+  - kanji: 体調
+    hiragana: たいちょう
+    english: physical condition
+    romaji: tbd
+  - kanji: 喉
+    hiragana: のど
+    english: throat
+    romaji: tbd
+practiceLines:
+  - kanji: 頭が痛いです。
+    hiragana: あたまがいたいです。
+    english: I have a headache.
+    romaji: tbd
+  - kanji: お腹が痛いです。
+    hiragana: おなかがいたいです。
+    english: I have a stomachache.
+    romaji: tbd
+  - kanji: のどが痛いです。
+    hiragana: のどがいたいです。
+    english: My throat hurts.
+    romaji: tbd
+  - kanji: 熱があります。
+    hiragana: ねつがあります。
+    english: I have a fever.
+    romaji: tbd
+  - kanji: 風邪をひきました。
+    hiragana: かぜをひきました。
+    english: I caught a cold.
+    romaji: tbd
+  - kanji: 薬を飲みます。
+    hiragana: くすりをのみます。
+    english: I will take medicine.
+    romaji: tbd
+  - kanji: 病院へ行きます。
+    hiragana: びょういんへいきます。
+    english: I will go to the hospital.
+    romaji: tbd
+  - kanji: 体調が悪いです。
+    hiragana: たいちょうがわるいです。
+    english: I feel unwell.
+    romaji: tbd
+  - kanji: 体調がいいです。
+    hiragana: たいちょうがいいです。
+    english: I feel well.
+    romaji: tbd
+  - kanji: お腹が痛いですか。
+    hiragana: おなかがいたいですか。
+    english: Does your stomach hurt?
+    romaji: tbd
+activities:
+  - id: n4-22-headache-builder
+    type: sentence_builder
+    prompt: Build_ I have a headache.
+    target:
+      kanji: 頭が痛いです。
+      hiragana: あたまがいたいです。
+      english: I have a headache.
+      romaji: tbd
+    tokens:
+      - id: n4-22-hd-1
+        line:
+          kanji: 頭が
+          hiragana: あたまが
+          english: head (subject)
+          romaji: tbd
+      - id: n4-22-hd-2
+        line:
+          kanji: 痛いです。
+          hiragana: いたいです。
+          english: is painful.
+          romaji: tbd
+      - id: n4-22-hd-x
+        line:
+          kanji: 痛いです。
+          hiragana: いたいです。
+          english: is painful.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-22-hd-1
+      - n4-22-hd-2
+    feedback: Correct!
+  - id: n4-22-fever-choice
+    type: multiple_choice
+    prompt: Which sentence means 'I have a fever'?
+    listeningCue:
+      kanji: 熱があります。
+      hiragana: ねつがあります。
+      english: I have a fever.
+      romaji: tbd
+    options:
+      - id: n4-22-fv-c-0
+        choice:
+          kanji: 熱があります。
+          hiragana: ねつがあります。
+          english: I have a fever.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-22-fv-c-1
+        choice:
+          kanji: 熱がありません。
+          hiragana: ねつがありません。
+          english: I don't have a fever.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is the negative form.
+      - id: n4-22-fv-c-2
+        choice:
+          kanji: 熱を飲みます。
+          hiragana: ねつをのみます。
+          english: I drink a fever (incorrect).
+          romaji: tbd
+        isCorrect: false
+        feedback: You drink medicine, not fever.
+  - id: n4-22-stomach-builder
+    type: sentence_builder
+    prompt: Build_ My stomach hurts.
+    target:
+      kanji: お腹が痛いです。
+      hiragana: おなかがいたいです。
+      english: My stomach hurts.
+      romaji: tbd
+    tokens:
+      - id: n4-22-st-1
+        line:
+          kanji: お腹が
+          hiragana: おなかが
+          english: stomach (subject)
+          romaji: tbd
+      - id: n4-22-st-2
+        line:
+          kanji: 痛いです。
+          hiragana: いたいです。
+          english: is painful.
+          romaji: tbd
+      - id: n4-22-st-x
+        line:
+          kanji: 痛いです。
+          hiragana: いたいです。
+          english: is painful.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-22-st-1
+      - n4-22-st-2
+    feedback: Good job!
+  - id: n4-22-medicine-particle
+    type: particle_sniper
+    prompt: "Choose the particle: 薬 [ ] 飲みます。"
+    target:
+      kanji: 薬を飲みます。
+      hiragana: くすりをのみます。
+      english: I will take medicine.
+      romaji: tbd
+    beforeGap:
+      kanji: 薬
+      hiragana: くすり
+      english: medicine
+      romaji: tbd
+    afterGap:
+      kanji: 飲みます。
+      hiragana: のみます。
+      english: drink / take.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を marks the object (the medicine being taken).
+        id: n4-22-md-p-0
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n4-22-md-p-1
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に is used for direction/time.
+        id: n4-22-md-p-2
+        feedback: N/A
+  - id: n4-22-cold-builder
+    type: sentence_builder
+    prompt: Build_ I caught a cold.
+    target:
+      kanji: 風邪をひきました。
+      hiragana: かぜをひきました。
+      english: I caught a cold.
+      romaji: tbd
+    tokens:
+      - id: n4-22-cl-1
+        line:
+          kanji: 風邪を
+          hiragana: かぜを
+          english: a cold (object)
+          romaji: tbd
+      - id: n4-22-cl-2
+        line:
+          kanji: ひきました。
+          hiragana: ひきました。
+          english: caught.
+          romaji: tbd
+      - id: n4-22-cl-x
+        line:
+          kanji: ひきます。
+          hiragana: ひきます。
+          english: catch.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-22-cl-1
+      - n4-22-cl-2
+    feedback: Correct!
+  - id: n4-22-hospital-choice
+    type: multiple_choice
+    prompt: Which sentence means 'I will go to the hospital'?
+    listeningCue:
+      kanji: 病院へ行きます。
+      hiragana: びょういんへいきます。
+      english: I will go to the hospital.
+      romaji: tbd
+    options:
+      - id: n4-22-hp-c-0
+        choice:
+          kanji: 病院へ行きます。
+          hiragana: びょういんへいきます。
+          english: I will go to the hospital.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-22-hp-c-1
+        choice:
+          kanji: 病院に来ます。
+          hiragana: びょういんにきます。
+          english: I will come to the hospital.
+          romaji: tbd
+        isCorrect: false
+        feedback: This uses 'come' instead of 'go'.
+      - id: n4-22-hp-c-2
+        choice:
+          kanji: 病院で休みます。
+          hiragana: びょういんでやすみます。
+          english: I will rest at the hospital.
+          romaji: tbd
+        isCorrect: false
+        feedback: This means resting at the hospital.
+  - id: n4-22-throat-builder
+    type: sentence_builder
+    prompt: Build_ My throat hurts.
+    target:
+      kanji: のどが痛いです。
+      hiragana: のどがいたいです。
+      english: My throat hurts.
+      romaji: tbd
+    tokens:
+      - id: n4-22-th-1
+        line:
+          kanji: のどが
+          hiragana: のどが
+          english: throat (subject)
+          romaji: tbd
+      - id: n4-22-th-2
+        line:
+          kanji: 痛いです。
+          hiragana: いたいです。
+          english: is painful.
+          romaji: tbd
+      - id: n4-22-th-x
+        line:
+          kanji: 痛い。
+          hiragana: いたい。
+          english: painful.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-22-th-1
+      - n4-22-th-2
+    feedback: Correct!
+  - id: n4-22-condition-choice
+    type: multiple_choice
+    prompt: Which sentence means 'I feel unwell'?
+    listeningCue:
+      kanji: 体調が悪いです。
+      hiragana: たいちょうがわるいです。
+      english: I feel unwell.
+      romaji: tbd
+    options:
+      - id: n4-22-co-c-0
+        choice:
+          kanji: 体調が悪いです。
+          hiragana: たいちょうがわるいです。
+          english: I feel unwell.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-22-co-c-1
+        choice:
+          kanji: 体調がいいです。
+          hiragana: たいちょうがいいです。
+          english: I feel well.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is the opposite.
+      - id: n4-22-co-c-2
+        choice:
+          kanji: 体調がありません。
+          hiragana: たいちょうがありません。
+          english: I don't have a physical condition (incorrect).
+          romaji: tbd
+        isCorrect: false
+        feedback: This doesn't make sense.
+  - id: n4-22-well-builder
+    type: sentence_builder
+    prompt: Build_ I feel well.
+    target:
+      kanji: 体調がいいです。
+      hiragana: たいちょうがいいです。
+      english: I feel well.
+      romaji: tbd
+    tokens:
+      - id: n4-22-wl-1
+        line:
+          kanji: 体調が
+          hiragana: たいちょうが
+          english: condition (subject)
+          romaji: tbd
+      - id: n4-22-wl-2
+        line:
+          kanji: いいです。
+          hiragana: いいです。
+          english: is good.
+          romaji: tbd
+      - id: n4-22-wl-x
+        line:
+          kanji: わるいです。
+          hiragana: わるいです。
+          english: is bad.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-22-wl-1
+      - n4-22-wl-2
+    feedback: Correct!
+  - id: n4-22-stomach-choice
+    type: multiple_choice
+    prompt: If someone asks 'Does your stomach hurt?', how do you respond if it does?
+    listeningCue:
+      kanji: お腹が痛いです。
+      hiragana: おなかがいたいです。
+      english: My stomach hurts.
+      romaji: tbd
+    options:
+      - id: n4-22-st-c-0
+        choice:
+          kanji: お腹が痛いです。
+          hiragana: おなかがいたいです。
+          english: My stomach hurts.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-22-st-c-1
+        choice:
+          kanji: お腹が痛くないです。
+          hiragana: おなかがいたくないです。
+          english: My stomach doesn't hurt.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is the negative form.
+      - id: n4-22-st-c-2
+        choice:
+          kanji: お腹が痛いですか。
+          hiragana: おなかがいたいですか。
+          english: Does your stomach hurt?
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a question.

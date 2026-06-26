@@ -1,0 +1,395 @@
+id: N5-93
+level: N5
+title: Lost Child Announcement (迷子の説明)
+scenario: You are at a public place and need to report a lost child or make an
+  announcement to find one.
+canDoStatements:
+  - Describe a child's appearance using (着ています).
+  - Identify a child as a boy or girl.
+  - Report that a child is missing.
+culturalNotes:
+  - In Japan, public announcements are very common in stations and malls to help
+    find lost persons.
+grammarDetails:
+  - pattern: ～を着ています
+    meaning: Is wearing (something).
+    example:
+      kanji: 赤い服を着ています。
+      hiragana: あかいふくをきています。
+      english: (The child) is wearing red clothes.
+      romaji: tbd
+grammarPoints:
+  - ～を着ています
+vocabulary:
+  - kanji: 赤い
+    hiragana: あかい
+    english: red
+    romaji: tbd
+  - kanji: 服
+    hiragana: ふく
+    english: clothes
+    romaji: tbd
+  - kanji: 着ています
+    hiragana: きています
+    english: wearing
+    romaji: tbd
+  - kanji: 男の子
+    hiragana: おとこのこ
+    english: boy
+    romaji: tbd
+  - kanji: 女の子
+    hiragana: おんなのこ
+    english: girl
+    romaji: tbd
+  - kanji: 子供
+    hiragana: こども
+    english: child
+    romaji: tbd
+  - kanji: 青い
+    hiragana: あおい
+    english: blue
+    romaji: tbd
+  - kanji: 帽子
+    hiragana: ぼうし
+    english: hat
+    romaji: tbd
+  - kanji: 見つける
+    hiragana: みつける
+    english: to find
+    romaji: tbd
+  - kanji: 名前
+    hiragana: なまえ
+    english: name
+    romaji: tbd
+practiceLines:
+  - kanji: 赤い服を着ています。
+    hiragana: あかいふくをきています。
+    english: (They) are wearing red clothes.
+    romaji: tbd
+  - kanji: 青い帽子を着ています。
+    hiragana: あおいぼうしをきています。
+    english: (They) are wearing a blue hat.
+    romaji: tbd
+  - kanji: 男の子です。
+    hiragana: おとこのこです。
+    english: It is a boy.
+    romaji: tbd
+  - kanji: 女の子です。
+    hiragana: おんなのこです。
+    english: It is a girl.
+    romaji: tbd
+  - kanji: 子供がいません。
+    hiragana: こどもがいません。
+    english: There is no child.
+    romaji: tbd
+  - kanji: 名前は何ですか。
+    hiragana: なまえはなんですか。
+    english: What is the name?
+    romaji: tbd
+  - kanji: 子供を探しています。
+    hiragana: こどもをさがしています。
+    english: I am looking for the child.
+    romaji: tbd
+  - kanji: 青い服を着ています。
+    hiragana: あおいふくをきています。
+    english: (They) are wearing blue clothes.
+    romaji: tbd
+  - kanji: 帽子を被っています。
+    hiragana: ぼうしをかぶっています。
+    english: (They) are wearing a hat.
+    romaji: tbd
+  - kanji: 子供を見つけました。
+    hiragana: こどもをみつけました。
+    english: I found the child.
+    romaji: tbd
+activities:
+  - id: n5-93-clothes-choice
+    type: multiple_choice
+    prompt: Which sentence means (Wearing red clothes)?
+    options:
+      - id: correct
+        choice:
+          kanji: 赤い服を着ています。
+          hiragana: あかいふくをきています。
+          english: Wearing red clothes.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct! を marks the object (clothes) and 着ています is the state of
+          wearing.
+      - id: distractor1
+        choice:
+          kanji: 赤い服を着ました。
+          hiragana: あかいふくをきました。
+          english: Put on red clothes.
+          romaji: tbd
+        isCorrect: false
+        feedback: 着ました is the past tense (put on), not the state (is wearing).
+      - id: distractor2
+        choice:
+          kanji: 赤い服が。
+          hiragana: あかいふくが。
+          english: Red clothes (subject).
+          romaji: tbd
+        isCorrect: false
+        feedback: This is incomplete.
+  - id: n5-93-boy-girl-choice
+    type: multiple_choice
+    prompt: Which one means (A girl)?
+    options:
+      - id: correct
+        choice:
+          kanji: 女の子
+          hiragana: おんなのこ
+          english: girl
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 男の子
+          hiragana: おとこのこ
+          english: boy
+          romaji: tbd
+        isCorrect: false
+        feedback: This means boy.
+      - id: distractor2
+        choice:
+          kanji: 子供
+          hiragana: こども
+          english: child
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a general child.
+  - id: n5-93-hat-sniper
+    type: particle_sniper
+    prompt: Select the correct particle for (帽子 ( ) 被っています。)
+    target:
+      kanji: 帽子を被っています。
+      hiragana: ぼうしをかぶっています。
+      english: Wearing a hat.
+      romaji: tbd
+    beforeGap:
+      kanji: 帽子
+      hiragana: ぼうし
+      english: hat
+      romaji: tbd
+    afterGap:
+      kanji: 被っています。
+      hiragana: かぶっています。
+      english: wearing.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を marks the object.
+        id: n5-93-hat-sniper-choice-0
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n5-93-hat-sniper-choice-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は marks the topic.
+        id: n5-93-hat-sniper-choice-2
+        feedback: N/A
+  - id: n5-93-red-clothes-builder
+    type: sentence_builder
+    prompt: Build the sentence (Wearing red clothes.)
+    target:
+      kanji: 赤い服を着ています。
+      hiragana: あかいふくをきています。
+      english: Wearing red clothes.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 赤い服を
+          hiragana: あかいふくを
+          english: red clothes (object)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 着ています。
+          hiragana: きています。
+          english: is wearing.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-93-blue-hat-choice
+    type: multiple_choice
+    prompt: Which sentence means (Wearing a blue hat)?
+    options:
+      - id: correct
+        choice:
+          kanji: 青い帽子を着ています。
+          hiragana: あおいぼうしをきています。
+          english: Wearing a blue hat.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 青い帽子があります。
+          hiragana: あおいぼうしがあります。
+          english: There is a blue hat.
+          romaji: tbd
+        isCorrect: false
+        feedback: This says it exists, not that someone is wearing it.
+      - id: distractor2
+        choice:
+          kanji: 青い帽子を。
+          hiragana: あおいぼうしを。
+          english: Blue hat (object).
+          romaji: tbd
+        isCorrect: false
+        feedback: This is incomplete.
+  - id: n5-93-child-search-builder
+    type: sentence_builder
+    prompt: Build the sentence (I am looking for the child.)
+    target:
+      kanji: 子供を探しています。
+      hiragana: こどもをさがしています。
+      english: I am looking for the child.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 子供を
+          hiragana: こどもを
+          english: child (object)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 探しています。
+          hiragana: さがしています。
+          english: am looking for.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-93-name-choice
+    type: multiple_choice
+    prompt: Which sentence asks (What is the name?)
+    options:
+      - id: correct
+        choice:
+          kanji: 名前は何ですか。
+          hiragana: なまえはなんですか。
+          english: What is the name?
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 名前が。
+          hiragana: なまえが。
+          english: Name (subject).
+          romaji: tbd
+        isCorrect: false
+        feedback: This is incomplete.
+      - id: distractor2
+        choice:
+          kanji: 名前を。
+          hiragana: なまえを。
+          english: Name (object).
+          romaji: tbd
+        isCorrect: false
+        feedback: This is incomplete.
+  - id: n5-93-missing-child-choice
+    type: multiple_choice
+    prompt: Which sentence means (There is no child)?
+    options:
+      - id: correct
+        choice:
+          kanji: 子供がいません。
+          hiragana: こどもがいません。
+          english: There is no child.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct! いません is used for people.
+      - id: distractor1
+        choice:
+          kanji: 子供がありません。
+          hiragana: こどもがありません。
+          english: There is no child (inanimate).
+          romaji: tbd
+        isCorrect: false
+        feedback: ありません is for non-living objects.
+      - id: distractor2
+        choice:
+          kanji: 子供は。
+          hiragana: こどもは。
+          english: Child (topic).
+          romaji: tbd
+        isCorrect: false
+        feedback: This is incomplete.
+  - id: n5-93-found-child-builder
+    type: sentence_builder
+    prompt: Build the sentence (I found the child.)
+    target:
+      kanji: 子供を見つけました。
+      hiragana: こどもをみつけました。
+      english: I found the child.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 子供を
+          hiragana: こどもを
+          english: child (object)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 見つけました。
+          hiragana: みつけました。
+          english: found.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-93-clothes-sniper
+    type: particle_sniper
+    prompt: Select the correct particle for (赤い服 ( ) 着ています。)
+    target:
+      kanji: 赤い服を着ています。
+      hiragana: あかいふくをきています。
+      english: Wearing red clothes.
+      romaji: tbd
+    beforeGap:
+      kanji: 赤い服
+      hiragana: あかいふく
+      english: red clothes
+      romaji: tbd
+    afterGap:
+      kanji: 着ています。
+      hiragana: きています。
+      english: wearing.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を marks the object.
+        id: n5-93-clothes-sniper-choice-0
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n5-93-clothes-sniper-choice-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は marks the topic.
+        id: n5-93-clothes-sniper-choice-2
+        feedback: N/A

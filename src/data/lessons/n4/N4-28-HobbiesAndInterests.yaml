@@ -1,0 +1,458 @@
+id: N4-28
+level: N4
+title: Hobbies and Interests (趣味と興味)
+scenario: A conversation between two acquaintances discussing what they like to
+  do in their free time.
+canDoStatements:
+  - Express your hobbies using ～が趣味です.
+  - State things you like using ～が好きです.
+  - Talk about abilities using ～ことができます.
+culturalNotes:
+  - When talking about hobbies in Japan, it is common to mention things like
+    music, travel, or anime.
+grammarDetails:
+  - pattern: ～が趣味です
+    meaning: Indicates what one's hobby is.
+    example:
+      kanji: 私の趣味は写真です。
+      hiragana: わたしのしゅみはしゃしんです。
+      english: My hobby is photography.
+      romaji: tbd
+  - pattern: ～が好きです
+    meaning: Expresses liking or preference for something.
+    example:
+      kanji: 音楽が好きです。
+      hiragana: おんがくがすきです。
+      english: I like music.
+      romaji: tbd
+  - pattern: ～ことができます
+    meaning: Expresses the ability to do something.
+    example:
+      kanji: ギターを弾くことができます。
+      hiragana: ぎたーをひくことができます。
+      english: I can play the guitar.
+      romaji: tbd
+grammarPoints:
+  - ～が趣味です
+  - ～が好きです
+  - ～ことができます
+vocabulary:
+  - kanji: 趣味
+    hiragana: しゅみ
+    english: hobby
+    romaji: tbd
+  - kanji: 音楽
+    hiragana: おんがく
+    english: music
+    romaji: tbd
+  - kanji: 写真
+    hiragana: しゃしん
+    english: photography
+    romaji: tbd
+  - kanji: 旅行
+    hiragana: りょこう
+    english: travel
+    romaji: tbd
+  - kanji: 映画
+    hiragana: えいが
+    english: movie
+    romaji: tbd
+  - kanji: 料理
+    hiragana: りょうり
+    english: cooking
+    romaji: tbd
+  - kanji: 読書
+    hiragana: どくしょ
+    english: reading
+    romaji: tbd
+  - kanji: 楽器
+    hiragana: がっき
+    english: musical instrument
+    romaji: tbd
+  - kanji: ギター
+    hiragana: ぎたー
+    english: guitar
+    romaji: tbd
+  - kanji: 泳ぐ
+    hiragana: およぐ
+    english: to swim
+    romaji: tbd
+  - kanji: 歌う
+    hiragana: うたう
+    english: to sing
+    romaji: tbd
+  - kanji: 描く
+    hiragana: かく
+    english: to draw
+    romaji: tbd
+  - kanji: 練習
+    hiragana: れんしゅう
+    english: practice
+    romaji: tbd
+  - kanji: 暇
+    hiragana: ひま
+    english: free time
+    romaji: tbd
+practiceLines:
+  - kanji: 私の趣味は料理です。
+    hiragana: わたしのしゅみはりょうりです。
+    english: My hobby is cooking.
+    romaji: tbd
+  - kanji: あなたは音楽が好きですか。
+    hiragana: あなたはおんがくがすきですか。
+    english: Do you like music?
+    romaji: tbd
+  - kanji: 日本語を話すことができます。
+    hiragana: にほんごをはなすことができます。
+    english: I can speak Japanese.
+    romaji: tbd
+  - kanji: 映画を見ることが好きです。
+    hiragana: えいがをみることがすきです。
+    english: I like watching movies.
+    romaji: tbd
+  - kanji: 旅行に行くのが趣味です。
+    hiragana: りょこうにいくのがしゅみです。
+    english: Traveling is my hobby.
+    romaji: tbd
+  - kanji: テニスをすることができます。
+    hiragana: てにすをすることができます。
+    english: I can play tennis.
+    romaji: tbd
+  - kanji: 写真を撮ることが好きです。
+    hiragana: しゃしんをとることがすきです。
+    english: I like taking photos.
+    romaji: tbd
+  - kanji: 本を読むのが趣味です。
+    hiragana: ほんをよむのがしゅみです。
+    english: Reading books is my hobby.
+    romaji: tbd
+  - kanji: 泳ぐことができます。
+    hiragana: およぐことができます。
+    english: I can swim.
+    romaji: tbd
+  - kanji: 歌を歌うことが好きです。
+    hiragana: うたをうたうことがすきです。
+    english: I like singing songs.
+    romaji: tbd
+activities:
+  - id: n4-28-hobby-builder
+    type: sentence_builder
+    prompt: Build_ "My hobby is photography."
+    target:
+      kanji: 私の趣味は写真です。
+      hiragana: わたしのしゅみはしゃしんです。
+      english: My hobby is photography.
+      romaji: tbd
+    tokens:
+      - id: my-hobby-wa
+        line:
+          kanji: 私の趣味は
+          hiragana: わたしのしゅみは
+          english: My hobby is
+          romaji: tbd
+      - id: photography
+        line:
+          kanji: 写真
+          hiragana: しゃしん
+          english: photography
+          romaji: tbd
+      - id: polite-copula
+        line:
+          kanji: です。
+          hiragana: です。
+          english: is
+          romaji: tbd
+    solutionTokenIds:
+      - my-hobby-wa
+      - photography
+      - polite-copula
+    feedback: Great job!
+  - id: n4-28-like-music-choice
+    type: multiple_choice
+    prompt: Choose the sentence that says "I like music."
+    listeningCue:
+      kanji: 音楽が好きです。
+      hiragana: おんがくがすきです。
+      english: I like music.
+      romaji: tbd
+    options:
+      - id: n4-28-like-music-correct
+        choice:
+          kanji: 音楽が好きです。
+          hiragana: おんがくがすきです。
+          english: I like music.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct! が is used with 好き.
+      - id: n4-28-like-music-distractor-1
+        choice:
+          kanji: 音楽を好きです。
+          hiragana: おんがくをすきです。
+          english: I like music (incorrect particle).
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. 好き uses the particle が, not を.
+      - id: n4-28-like-music-distractor-2
+        choice:
+          kanji: 音楽は好きです。
+          hiragana: おんがくはすきです。
+          english: As for music, I like it.
+          romaji: tbd
+        isCorrect: false
+        feedback: While grammatically possible in some contexts, が is the standard
+          particle for expressing likes.
+  - id: n4-28-ability-sniper
+    type: particle_sniper
+    prompt: Select the correct particle for expressing ability.
+    target:
+      kanji: ギターを弾くことができます。
+      hiragana: ぎたーをひくことができます。
+      english: I can play the guitar.
+      romaji: tbd
+    beforeGap:
+      kanji: 弾くことが
+      hiragana: ひくことが
+      english: can play
+      romaji: tbd
+    afterGap:
+      kanji: できます。
+      hiragana: できます。
+      english: can
+      romaji: tbd
+    choices:
+      - particle: が
+        romaji: ga
+        isCorrect: true
+        explanation: Correct! ～ことができます uses が.
+        id: n4-28-ability-sniper-0
+        feedback: Correct!
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を is for direct objects, not the potentiality expression.
+        id: n4-28-ability-sniper-1
+        feedback: Try again.
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に is for destination or time.
+        id: n4-28-ability-sniper-2
+        feedback: Try again.
+  - id: n4-28-hobby-dialogue
+    type: dialogue_branch
+    prompt: Talk about your hobbies with a new friend.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: Tanaka
+        line:
+          kanji: 趣味は何ですか。
+          hiragana: しゅみはなんですか。
+          romaji: Shumi wa nan desu ka.
+          english: What is your hobby?
+        choices:
+          - id: choice-photography
+            response:
+              kanji: 写真は、写真を撮ることが好きです。
+              hiragana: しゃしんは、しゃしんをとることがすきです。
+              romaji: Shashin wa, shashin o toru koto ga suki desu.
+              english: As for photography, I like taking photos.
+            feedback: A bit repetitive, but correct.
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 0
+              xp: 10
+          - id: choice-cooking
+            response:
+              kanji: 料理が趣味です。
+              hiragana: りょうりがしゅみです。
+              romaji: Ryouri ga shumi desu.
+              english: My hobby is cooking.
+            feedback: Natural and direct.
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 15
+      - id: node-end
+        speaker: Tanaka
+        line:
+          kanji: そうですか。いいですね！
+          hiragana: そうですか。いいですね！
+          romaji: Sou desu ka. Ii desu ne!
+          english: I see. That's nice!
+        choices: []
+  - id: n4-28-hobby-reading
+    type: reading_matrix
+    prompt: Read the passage and answer the question.
+    passage:
+      - kanji: 私の名前はケンです。
+        hiragana: わたしのなまえはけんです。
+        english: My name is Ken.
+        romaji: tbd
+      - kanji: 趣味は読書です。
+        hiragana: しゅみはどくしょです。
+        english: My hobby is reading.
+        romaji: tbd
+      - kanji: 本をたくさん読むことができます。
+        hiragana: ほんをたくさんよむことができます。
+        english: I can read many books.
+        romaji: tbd
+    questions:
+      - id: read-q1
+        prompt: What is Ken's hobby?
+        line:
+          kanji: ケンの趣味は何ですか。
+          hiragana: けんのしゅみはなんですか。
+          english: What is Ken's hobby?
+          romaji: tbd
+        options:
+          - id: opt-reading
+            choice:
+              kanji: 読書
+              hiragana: どくしょ
+              english: reading
+              romaji: tbd
+            isCorrect: true
+            feedback: Correct!
+          - id: opt-music
+            choice:
+              kanji: 音楽
+              hiragana: おんがく
+              english: music
+              romaji: tbd
+            isCorrect: false
+            feedback: Incorrect.
+          - id: opt-cooking
+            choice:
+              kanji: 料理
+              hiragana: りょうり
+              english: cooking
+              romaji: tbd
+            isCorrect: false
+            feedback: Incorrect.
+  - id: n4-28-music-builder
+    type: sentence_builder
+    prompt: Build_ "I like singing songs."
+    target:
+      kanji: 歌を歌うことが好きです。
+      hiragana: うたをうたうことがすきです。
+      english: I like singing songs.
+      romaji: tbd
+    tokens:
+      - id: uta-o
+        line:
+          kanji: 歌を
+          hiragana: うたを
+          english: songs
+          romaji: tbd
+      - id: utau-koto-ga
+        line:
+          kanji: 歌うことが
+          hiragana: うたうことが
+          english: singing
+          romaji: tbd
+      - id: suki-desu
+        line:
+          kanji: 好きです。
+          hiragana: すきです。
+          english: like.
+          romaji: tbd
+    solutionTokenIds:
+      - uta-o
+      - utau-koto-ga
+      - suki-desu
+    feedback: Excellent!
+  - id: n4-28-can-swim-choice
+    type: multiple_choice
+    prompt: Choose the correct way to say "I can swim."
+    listeningCue:
+      kanji: 泳ぐことができます。
+      hiragana: およぐことができます。
+      english: I can swim.
+      romaji: tbd
+    options:
+      - id: n4-28-can-swim-correct
+        choice:
+          kanji: 泳ぐことができます。
+          hiragana: およぐことができます。
+          english: I can swim.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-28-can-swim-distractor-1
+        choice:
+          kanji: 泳ぎが好きです。
+          hiragana: およぎがすきです。
+          english: I like swimming.
+          romaji: tbd
+        isCorrect: false
+        feedback: This says you like swimming, not that you can do it.
+      - id: n4-28-can-swim-distractor-2
+        choice:
+          kanji: 泳ぎました。
+          hiragana: およぎました。
+          english: I swam.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is past tense.
+  - id: n4-28-guitar-builder
+    type: sentence_builder
+    prompt: Build_ "I can play the guitar."
+    target:
+      kanji: ギターを弾くことができます。
+      hiragana: ぎたーをひくことができます。
+      english: I can play the guitar.
+      romaji: tbd
+    tokens:
+      - id: guitar-o
+        line:
+          kanji: ギターを
+          hiragana: ぎたーを
+          english: guitar
+          romaji: tbd
+      - id: hiku-koto-ga
+        line:
+          kanji: 弾くことが
+          hiragana: ひくことが
+          english: can play
+          romaji: tbd
+      - id: dekimasu
+        line:
+          kanji: できます。
+          hiragana: できます。
+          english: can.
+          romaji: tbd
+    solutionTokenIds:
+      - guitar-o
+      - hiku-koto-ga
+      - dekimasu
+    feedback: Well done!
+  - id: n4-28-hobby-choice-fixed
+    type: multiple_choice
+    prompt: Choose the correct response to "What is your hobby?" if you like reading.
+    options:
+      - id: n4-28-hobby-choice-correct
+        choice:
+          kanji: 読書です。
+          hiragana: どくしょです。
+          english: It is reading.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct.
+      - id: n4-28-hobby-choice-distractor-1
+        choice:
+          kanji: 本が好きです。
+          hiragana: ほんがすきです。
+          english: I like books.
+          romaji: tbd
+        isCorrect: false
+        feedback: While natural, 'Dokusho desu' directly answers 'What is your hobby?'
+          more precisely as a noun.
+      - id: n4-28-hobby-choice-distractor-2
+        choice:
+          kanji: 本を読みます。
+          hiragana: ほんをよみます。
+          english: I read books.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a verb sentence.

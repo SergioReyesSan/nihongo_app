@@ -1,0 +1,448 @@
+id: N4-15
+level: N4
+title: Group Ordering (グループ注文)
+scenario: Coordinating food and billing with friends or a group during a meal.
+canDoStatements:
+  - List actions using ～たり～たりします.
+  - Request separate bills.
+culturalNotes:
+  - In Japan, "betsubetsu" (separate bills) is becoming more common, but it is
+    still polite to confirm how you will pay before ordering.
+grammarDetails:
+  - pattern: ～たり～たりします
+    meaning: Doing things like [A] and [B] (listing non-sequential actions).
+    example:
+      kanji: 食べたり飲んだりします。
+      hiragana: たべたりのんだりします。
+      english: We do things like eating and drinking.
+      romaji: tbd
+grammarPoints:
+  - ～たり～たりします
+vocabulary:
+  - kanji: 人数
+    hiragana: にんずう
+    english: number of people
+    romaji: tbd
+  - kanji: 注文
+    hiragana: ちゅうもん
+    english: order
+    romaji: tbd
+  - kanji: 取り分ける
+    hiragana: とりわける
+    english: to divide / to share
+    romaji: tbd
+  - kanji: 追加
+    hiragana: ついか
+    english: addition / extra
+    romaji: tbd
+  - kanji: 別々
+    hiragana: べつべつ
+    english: separately
+    romaji: tbd
+  - kanji: 会計
+    hiragana: かいけい
+    english: bill / check
+    romaji: tbd
+  - kanji: 食べる
+    hiragana: たべる
+    english: to eat
+    romaji: tbd
+  - kanji: 飲む
+    hiragana: のむ
+    english: to drink
+    romaji: tbd
+  - kanji: 話す
+    hiragana: はなす
+    english: to talk
+    romaji: tbd
+  - kanji: 注文する
+    hiragana: ちゅうもんする
+    english: to order
+    romaji: tbd
+practiceLines:
+  - kanji: 食べたり飲んだりします。
+    hiragana: たべたりのんだりします。
+    english: We do things like eating and drinking.
+    romaji: tbd
+  - kanji: 話したり食べたりします。
+    hiragana: はなしたりたべたりします。
+    english: We do things like talking and eating.
+    romaji: tbd
+  - kanji: 会計は別々にお願いします。
+    hiragana: かいけいはべつべつにおねがいします。
+    english: Please make the bill separate.
+    romaji: tbd
+  - kanji: 注文を追加します。
+    hiragana: ちゅうもんをついかします。
+    english: I will add to the order.
+    romaji: tbd
+  - kanji: 人数は四人です。
+    hiragana: にんずうはよにんです。
+    english: There are four people.
+    romaji: tbd
+  - kanji: 料理を取り分けます。
+    hiragana: りょうりをとりわけます。
+    english: I will divide the food.
+    romaji: tbd
+  - kanji: 注文をしたりします。
+    hiragana: ちゅうもんをしたりします。
+    english: We do things like ordering.
+    romaji: tbd
+  - kanji: お酒を飲んだりします。
+    hiragana: おさけをのんだりします。
+    english: We do things like drinking alcohol.
+    romaji: tbd
+  - kanji: 会計をお願いします。
+    hiragana: かいけいをおねがいします。
+    english: The bill, please.
+    romaji: tbd
+  - kanji: 友達と話したりします。
+    hiragana: ともだちとはなしたりします。
+    english: I do things like talking with friends.
+    romaji: tbd
+activities:
+  - id: n4-15-group-builder
+    type: sentence_builder
+    prompt: Build_ We do things like eating and drinking.
+    target:
+      kanji: 食べたり飲んだりします。
+      hiragana: たべたりのんだりします。
+      english: We do things like eating and drinking.
+      romaji: tbd
+    tokens:
+      - id: n4-15-gr-1
+        line:
+          kanji: 食べたり
+          hiragana: たべたり
+          english: eating (and...)
+          romaji: tbd
+      - id: n4-15-gr-2
+        line:
+          kanji: 飲んだり
+          hiragana: のんだり
+          english: drinking (and...)
+          romaji: tbd
+      - id: n4-15-gr-3
+        line:
+          kanji: します。
+          hiragana: します。
+          english: do.
+          romaji: tbd
+      - id: n4-15-gr-x
+        line:
+          kanji: します。
+          hiragana: します。
+          english: do.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-15-gr-1
+      - n4-15-gr-2
+      - n4-15-gr-3
+    feedback: Correct!
+  - id: n4-15-bl-builder
+    type: sentence_builder
+    prompt: Build_ Please make the bill separate.
+    target:
+      kanji: 会計は別々にお願いします。
+      hiragana: かいけいはべつべつにおねがいします。
+      english: Please make the bill separate.
+      romaji: tbd
+    tokens:
+      - id: n4-15-bl-1
+        line:
+          kanji: 会計は
+          hiragana: かいけいは
+          english: the bill (topic)
+          romaji: tbd
+      - id: n4-15-bl-2
+        line:
+          kanji: 別々に
+          hiragana: べつべつに
+          english: separately
+          romaji: tbd
+      - id: n4-15-bl-3
+        line:
+          kanji: お願いします。
+          hiragana: おねがいします。
+          english: please.
+          romaji: tbd
+      - id: n4-15-bl-x
+        line:
+          kanji: ください。
+          hiragana: ください。
+          english: please.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-15-bl-1
+      - n4-15-bl-2
+      - n4-15-bl-3
+    feedback: Great!
+  - id: n4-15-order-particle
+    type: particle_sniper
+    prompt: "Choose the particle: I'd like to order [ ] food."
+    target:
+      kanji: 注文をお願いします。
+      hiragana: ちゅうもんをおねがいします。
+      english: I'd like to order, please.
+      romaji: tbd
+    beforeGap:
+      kanji: 注文
+      hiragana: ちゅうもん
+      english: order
+      romaji: tbd
+    afterGap:
+      kanji: をお願いします。
+      hiragana: をおねがいします。
+      english: please (request).
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を marks the object.
+        id: n4-15-or-p-0
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n4-15-or-p-1
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に marks destination/time.
+        id: n4-15-or-p-2
+        feedback: N/A
+  - id: n4-15-extra-choice
+    type: multiple_choice
+    prompt: Which phrase means 'I will add to the order'?
+    listeningCue:
+      kanji: 注文を追加します。
+      hiragana: ちゅうもんをついかします。
+      english: I will add to the order.
+      romaji: tbd
+    options:
+      - id: n4-15-ex-c-0
+        choice:
+          kanji: 注文を追加します。
+          hiragana: ちゅうもんをついかします。
+          english: I will add to the order.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-15-ex-c-1
+        choice:
+          kanji: 注文をします。
+          hiragana: ちゅうもんをします。
+          english: I will order.
+          romaji: tbd
+        isCorrect: false
+        feedback: This doesn't mention adding.
+      - id: n4-15-ex-c-2
+        choice:
+          kanji: 注文をしました。
+          hiragana: ちゅうもんをしました。
+          english: I ordered.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is past tense.
+  - id: n4-15-people-builder
+    type: sentence_builder
+    prompt: Build_ There are four people.
+    target:
+      kanji: 人数は四人です。
+      hiragana: にんずうはよにんです。
+      english: There are four people.
+      romaji: tbd
+    tokens:
+      - id: n4-15-pp-1
+        line:
+          kanji: 人数は
+          hiragana: にんずうは
+          english: number of people (topic)
+          romaji: tbd
+      - id: n4-15-pp-2
+        line:
+          kanji: 四人です。
+          hiragana: よにんです。
+          english: are four people.
+          romaji: tbd
+      - id: n4-15-pp-x
+        line:
+          kanji: 四人です。
+          hiragana: よにんです。
+          english: are four people.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-15-pp-1
+      - n4-15-pp-2
+    feedback: Correct!
+  - id: n4-15-share-choice
+    type: multiple_choice
+    prompt: Which phrase means 'I will divide the food'?
+    listeningCue:
+      kanji: 料理を取り分けます。
+      hiragana: りょうりをとりわけます。
+      english: I will divide the food.
+      romaji: tbd
+    options:
+      - id: n4-15-sh-c-0
+        choice:
+          kanji: 料理を取り分けます。
+          hiragana: りょうりをとりわけます。
+          english: I will divide the food.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-15-sh-c-1
+        choice:
+          kanji: 料理を分けます。
+          hiragana: りょうりをわけます。
+          english: I will divide the food.
+          romaji: tbd
+        isCorrect: false
+        feedback: While similar, toriwakemasu is more common for sharing.
+      - id: n4-15-sh-c-2
+        choice:
+          kanji: 料理を分けました。
+          hiragana: りょうりをわけました。
+          english: I divided the food.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is past tense.
+  - id: n4-15-talk-builder
+    type: sentence_builder
+    prompt: Build_ We do things like talking with friends.
+    target:
+      kanji: 友達と話したりします。
+      hiragana: ともだちとはなしたりします。
+      english: I do things like talking with friends.
+      romaji: tbd
+    tokens:
+      - id: n4-15-tk-1
+        line:
+          kanji: 友達と
+          hiragana: ともだちと
+          english: with friends
+          romaji: tbd
+      - id: n4-15-tk-2
+        line:
+          kanji: 話したり
+          hiragana: はなしたり
+          english: talking (and...)
+          romaji: tbd
+      - id: n4-15-tk-3
+        line:
+          kanji: します。
+          hiragana: します。
+          english: do.
+          romaji: tbd
+      - id: n4-15-tk-x
+        line:
+          kanji: します。
+          hiragana: します。
+          english: do.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-15-tk-1
+      - n4-15-tk-2
+      - n4-15-tk-3
+    feedback: Good!
+  - id: n4-15-alcohol-choice
+    type: multiple_choice
+    prompt: Which sentence means 'We do things like drinking alcohol'?
+    listeningCue:
+      kanji: お酒を飲んだりします。
+      hiragana: おさけをのんだりします。
+      english: We do things like drinking alcohol.
+      romaji: tbd
+    options:
+      - id: n4-15-al-c-0
+        choice:
+          kanji: お酒を飲んだりします。
+          hiragana: おさけをのんだりします。
+          english: We do things like drinking alcohol.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-15-al-c-1
+        choice:
+          kanji: お酒を飲みます。
+          hiragana: おさけをのみます。
+          english: I will drink alcohol.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a simple statement, not listing actions.
+      - id: n4-15-al-c-2
+        choice:
+          kanji: お酒を飲みました。
+          hiragana: おさけをのみました。
+          english: I drank alcohol.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is past tense.
+  - id: n4-15-kaikei-builder
+    type: sentence_builder
+    prompt: Build_ The bill, please.
+    target:
+      kanji: 会計をお願いします。
+      hiragana: かいけいをおねがいします。
+      english: The bill, please.
+      romaji: tbd
+    tokens:
+      - id: n4-15-ka-1
+        line:
+          kanji: 会計を
+          hiragana: かいけいを
+          english: bill (object)
+          romaji: tbd
+      - id: n4-15-ka-2
+        line:
+          kanji: お願いします。
+          hiragana: おねがいします。
+          english: please.
+          romaji: tbd
+      - id: n4-15-ka-x
+        line:
+          kanji: します。
+          hiragana: します。
+          english: do.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-15-ka-1
+      - n4-15-ka-2
+    feedback: Correct!
+  - id: n4-15-order-choice
+    type: multiple_choice
+    prompt: Which sentence means 'I will order'?
+    listeningCue:
+      kanji: 注文をします。
+      hiragana: ちゅうもんをします。
+      english: I will order.
+      romaji: tbd
+    options:
+      - id: n4-15-or-c-0
+        choice:
+          kanji: 注文をします。
+          hiragana: ちゅうもんをします。
+          english: I will order.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-15-or-c-1
+        choice:
+          kanji: 注文をしました。
+          hiragana: ちゅうもんをしました。
+          english: I ordered.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is past tense.
+      - id: n4-15-or-c-2
+        choice:
+          kanji: 注文をしますか。
+          hiragana: ちゅうもんをしますか。
+          english: Will you order?
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a question.

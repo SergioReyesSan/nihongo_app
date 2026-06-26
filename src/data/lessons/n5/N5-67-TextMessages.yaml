@@ -1,0 +1,402 @@
+id: N5-67
+level: N5
+title: Text Messages (メッセージ)
+scenario: Communicating plans and responses using simple text message language.
+canDoStatements:
+  - Use the time adverb (後で) to indicate that an action will be performed later.
+culturalNotes:
+  - In Japan, text messages (LINE) are the primary way for friends and
+    colleagues to communicate informally.
+grammarDetails:
+  - pattern: 後で～ます
+    meaning: Will do (something) later.
+    example:
+      kanji: 後で送ります。
+      hiragana: あとでおくります。
+      english: I will send it later.
+      romaji: tbd
+grammarPoints:
+  - 後で～ます
+vocabulary:
+  - kanji: メッセージ
+    hiragana: めっせーじ
+    english: message
+    romaji: tbd
+  - kanji: 送る
+    hiragana: おくる
+    english: to send
+    romaji: tbd
+  - kanji: 読む
+    hiragana: よむ
+    english: to read
+    romaji: tbd
+  - kanji: 返事
+    hiragana: へんじ
+    english: reply/response
+    romaji: tbd
+  - kanji: 今
+    hiragana: いま
+    english: now
+    romaji: tbd
+  - kanji: 後で
+    hiragana: あとで
+    english: later
+    romaji: tbd
+  - kanji: 携帯
+    hiragana: けいたい
+    english: mobile phone
+    romaji: tbd
+  - kanji: 返信
+    hiragana: へんしん
+    english: reply/response
+    romaji: tbd
+  - kanji: 書く
+    hiragana: かく
+    english: to write
+    romaji: tbd
+  - kanji: 会う
+    hiragana: あう
+    english: to meet
+    romaji: tbd
+practiceLines:
+  - kanji: 後で送ります。
+    hiragana: あとでおくります。
+    english: I will send it later.
+    romaji: tbd
+  - kanji: 後で返事をします。
+    hiragana: あとでへんじをします。
+    english: I will reply later.
+    romaji: tbd
+  - kanji: 今メッセージを読みます。
+    hiragana: いまめっせーじをよみます。
+    english: I will read the message now.
+    romaji: tbd
+  - kanji: 後で読みます。
+    hiragana: あとでよみます。
+    english: I will read it later.
+    romaji: tbd
+  - kanji: 後でメッセージを書きます。
+    hiragana: あとでめっせーじをかきます。
+    english: I will write a message later.
+    romaji: tbd
+  - kanji: 後で返信します。
+    hiragana: あとでへんしんします。
+    english: I will reply later.
+    romaji: tbd
+  - kanji: 後で会います。
+    hiragana: あとであいます。
+    english: I will meet (you) later.
+    romaji: tbd
+  - kanji: 今、返事を書きます。
+    hiragana: いま、へんじをかきます。
+    english: I will write a reply now.
+    romaji: tbd
+  - kanji: メッセージを後で送ります。
+    hiragana: めっせーじをあとでおくります。
+    english: I will send the message later.
+    romaji: tbd
+  - kanji: 後で携帯を読みます。
+    hiragana: あとでけいたいをよみます。
+    english: I will read the mobile phone later.
+    romaji: tbd
+activities:
+  - id: n5-67-send-later-choice
+    type: multiple_choice
+    prompt: Which one means "I will send it later."?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 後で送ります。
+          hiragana: あとでおくります。
+          english: I will send it later.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 今送ります。
+          hiragana: いまおくります。
+          english: I will send it now.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is "I will send it now."
+      - id: opt-3
+        choice:
+          kanji: 送りました。
+          hiragana: おくりました。
+          english: I sent it.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is past tense.
+  - id: n5-67-reply-builder
+    type: sentence_builder
+    prompt: Build "I will reply later."
+    target:
+      kanji: 後で返事をします。
+      hiragana: あとでへんじをします。
+      english: I will reply later.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 後で
+          hiragana: あとで
+          english: later
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 返事をします。
+          hiragana: へんじをします。
+          english: will reply.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Great!
+  - id: n5-67-message-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "I read the message."
+    target:
+      kanji: メッセージを読みます。
+      hiragana: めっせーじをよみます。
+      english: I read the message.
+      romaji: tbd
+    beforeGap:
+      kanji: メッセージ
+      hiragana: めっせーじ
+      english: message
+      romaji: tbd
+    afterGap:
+      kanji: 読みます。
+      hiragana: よみます。
+      english: read.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を (o) marks the object (message).
+        id: n5-67-p1-0
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は (wa) marks the topic.
+        id: n5-67-p1-1
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が (ga) marks the subject.
+        id: n5-67-p1-2
+        feedback: N/A
+  - id: n5-67-read-later-choice
+    type: multiple_choice
+    prompt: Which one means "I will read it later."?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 後で読みます。
+          hiragana: あとでよみます。
+          english: I will read it later.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 今読みます。
+          hiragana: いまよみます。
+          english: I will read it now.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect.
+      - id: opt-3
+        choice:
+          kanji: 読みました。
+          hiragana: よみました。
+          english: I read it.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is past tense.
+  - id: n5-67-write-builder
+    type: sentence_builder
+    prompt: Build "I will write a message later."
+    target:
+      kanji: 後でメッセージを書きます。
+      hiragana: あとでめっせーじをかきます。
+      english: I will write a message later.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 後で
+          hiragana: あとで
+          english: later
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: メッセージを
+          hiragana: めっせーじを
+          english: message (object)
+          romaji: tbd
+      - id: t3
+        line:
+          kanji: 書きます。
+          hiragana: かきます。
+          english: will write.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Nice!
+  - id: n5-67-reply-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "I will write a reply."
+    target:
+      kanji: 返事を書きます。
+      hiragana: へんじをかきます。
+      english: I will write a reply.
+      romaji: tbd
+    beforeGap:
+      kanji: 返事
+      hiragana: へんじ
+      english: reply
+      romaji: tbd
+    afterGap:
+      kanji: 書きます。
+      hiragana: かきます。
+      english: will write.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を (o) marks the object (reply).
+        id: n5-67-p2-0
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は (wa) marks the topic.
+        id: n5-67-p2-1
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が (ga) marks the subject.
+        id: n5-67-p2-2
+        feedback: N/A
+  - id: n5-67-meet-later-choice
+    type: multiple_choice
+    prompt: Which one means "I will meet later."?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 後で会います。
+          hiragana: あとであいます。
+          english: I will meet later.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 今会います。
+          hiragana: いまあいます。
+          english: I will meet now.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect.
+      - id: opt-3
+        choice:
+          kanji: 会いました。
+          hiragana: あいました。
+          english: I met.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is past tense.
+  - id: n5-67-reply-builder-2
+    type: sentence_builder
+    prompt: Build "I will reply later."
+    target:
+      kanji: 後で返信します。
+      hiragana: あとでへんしんします。
+      english: I will reply later.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 後で
+          hiragana: あとで
+          english: later
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 返信します。
+          hiragana: へんしんします。
+          english: will reply.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Good!
+  - id: n5-67-now-choice
+    type: multiple_choice
+    prompt: Which one means "I will read the message now."?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 今メッセージを読みます。
+          hiragana: いまめっせーじをよみます。
+          english: I will read the message now.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 後で読みます。
+          hiragana: あとでよみます。
+          english: I will read it later.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect.
+      - id: opt-3
+        choice:
+          kanji: 読みます。
+          hiragana: よみます。
+          english: I read.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-67-message-builder
+    type: sentence_builder
+    prompt: Build "I will send a message later."
+    target:
+      kanji: 後でメッセージを送ります。
+      hiragana: あとでめっせーじをおくります。
+      english: I will send a message later.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 後で
+          hiragana: あとで
+          english: later
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: メッセージを
+          hiragana: めっせーじを
+          english: message (object)
+          romaji: tbd
+      - id: t3
+        line:
+          kanji: 送ります。
+          hiragana: おくります。
+          english: will send.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Excellent!

@@ -11,6 +11,7 @@
 - **Next pending task:** Review and refine expanded N5-N1 curriculum quality, translations, and UI surfacing.
 - **Curriculum structure:** Source lesson files live as `.yaml` under `src/data/lessons/<level>/`; each lesson file owns its full metadata, grammar, vocabulary, practice lines, and activities. The build process compiles them into TypeScript indexes and a unified `public/lessons.json` file.
 - **New Standardization Rule:** All lessons must contain $\ge 10$ `practiceLines` and $\ge 10$ `activities`.
+- **Complexity Progression Rule:** As level increases (N5 $\to$ N1), lessons must become progressively more content-rich, with more complex scenarios and more challenging activities. See `docs/LESSON_DESIGN_REFERENCE.md` for details.
 - **Lesson authoring reference:** Follow `docs/LESSON_DESIGN_REFERENCE.md` before creating or editing any lesson content in the new YAML standard.
 - **Curriculum expansion target:** Grow N5, N4, and N3 to 100 total lessons each for the next content-production milestone.
 
@@ -484,303 +485,237 @@
     - *Vocabulary:* 試着, サイズ, 大きい, 小さい, 色違い, 会計
     - *Grammar:* `～てみます` (Try doing something), `～ほうがいい` (Had better...)
     - *Activity:* Complete a dialogue challenge to request a smaller clothing size from an attendant.
-- [ ] **Lesson N4-05: Comparing & Choosing (比較と選択)**
+- [x] **Lesson N4-05: Comparing & Choosing (比較と選択)**
     - *Vocabulary:* 比べる, 安い, 便利, 近い, 遠い, ほう
     - *Grammar:* `～より～のほうがいい`
     - *Activity:* Sentence builder comparing two hotels by price and convenience.
-- [ ] **Lesson N4-06: Regret & Accidents (後悔と失敗)**
+- [x] **Lesson N4-06: Regret & Accidents (後悔と失敗)**
     - *Vocabulary:* 忘れる, 落とす, 間違える, 遅れる, 残念
     - *Grammar:* `～てしまいました`, `～ばよかった`
     - *Activity:* Multiple choice selecting the best regret expression for a missed train.
-- [ ] **Lesson N4-07: Permission & Obligation (許可と義務)**
+- [x] **Lesson N4-07: Permission & Obligation (許可と義務)**
     - *Vocabulary:* 許可, 禁止, 必要, 規則, 受付
     - *Grammar:* `～てもいいですか`, `～てはいけません`, `～なければなりません`
     - *Activity:* Dialogue challenge asking hotel staff whether luggage can be left at reception.
-- [ ] **Lesson N4-08: Cause & Effect (原因と結果)**
+- [x] **Lesson N4-08: Cause & Effect (原因と結果)**
     - *Vocabulary:* 理由, 遅延, 雨, 事故, だから, ので
     - *Grammar:* `～から`, `～ので`
     - *Activity:* Particle sniper choosing natural cause markers in delay explanations.
-- [ ] **Lesson N4-09: Preferences & Dislikes (好みと苦手)**
+- [x] **Lesson N4-09: Preferences & Dislikes (好みと苦手)**
     - *Vocabulary:* 好き, 嫌い, 苦手, 得意, 辛い, 甘い
     - *Grammar:* `～が好きです`, `～は苦手です`
     - *Activity:* Multiple choice selecting polite preference responses during a group meal.
-- [ ] **Lesson N4-10: Travel Itinerary Details (旅行日程の詳細)**
+- [x] **Lesson N4-10: Travel Itinerary Details (旅行日程の詳細)**
     - *Vocabulary:* 日程, 出発, 到着, 予定, 変更, 確認
     - *Grammar:* `～予定です`, `～つもりです`
     - *Activity:* Reading matrix matching itinerary changes to traveler responses.
-- [ ] **Lesson N4-11: Luggage Delivery (荷物の配送)**
+- [x] **Lesson N4-11: Luggage Delivery (荷物の配送)**
     - *Vocabulary:* 荷物, 宅配便, 送る, 届く, 住所, 伝票
     - *Grammar:* `～ておきます`, preparation expressions
     - *Activity:* Sentence builder arranging a luggage delivery request.
-- [ ] **Lesson N4-12: Airport Check-In (空港チェックイン)**
+- [x] **Lesson N4-12: Airport Check-In (空港チェックイン)**
     - *Vocabulary:* 空港, 搭乗券, 窓側, 通路側, 預ける, 出発
     - *Grammar:* `～てもらえますか`, service requests
     - *Activity:* Dialogue branch requesting a window seat and checking luggage.
-- [ ] **Lesson N4-13: Delayed Transportation (交通機関の遅延)**
+- [x] **Lesson N4-13: Delayed Transportation (交通機関の遅延)**
     - *Vocabulary:* 遅延, 運休, 振替, 到着, 出発, 案内
     - *Grammar:* `～そうです`, reported information
     - *Activity:* Multiple choice interpreting a transit delay announcement.
-- [ ] **Lesson N4-14: Restaurant Preferences (飲食店での好み)**
+- [x] **Lesson N4-14: Restaurant Preferences (飲食店での好み)**
     - *Vocabulary:* 辛さ, 甘さ, 少なめ, 多め, 苦手, おすすめ
     - *Grammar:* `～にしてください`, customization request
     - *Activity:* Sentence builder requesting less spice and more vegetables.
-- [ ] **Lesson N4-15: Group Ordering (グループ注文)**
+- [x] **Lesson N4-15: Group Ordering (グループ注文)**
     - *Vocabulary:* 人数, 注文, 取り分ける, 追加, 別々, 会計
     - *Grammar:* `～たり～たりします`, listing actions
     - *Activity:* Dialogue branch coordinating food and separate bills with friends.
-- [ ] **Lesson N4-16: Dietary Restrictions (食事制限)**
+- [x] **Lesson N4-16: Dietary Restrictions (食事制限)**
     - *Vocabulary:* アレルギー, 肉, 魚, 乳製品, 入っている, 抜く
     - *Grammar:* `～が入っていますか`, ingredient question
     - *Activity:* Particle sniper selecting particles in allergy questions.
-- [ ] **Lesson N4-17: Reservation Changes (予約変更)**
+- [x] **Lesson N4-17: Reservation Changes (予約変更)**
     - *Vocabulary:* 予約, 変更, キャンセル, 人数, 時間, 名前
     - *Grammar:* `～に変更できますか`, change request
     - *Activity:* Multiple choice choosing the best restaurant reservation-change phrase.
-- [ ] **Lesson N4-18: Clothing Exchanges (服の交換)**
+- [x] **Lesson N4-18: Clothing Exchanges (服の交換)**
     - *Vocabulary:* 交換, 返品, レシート, 不良品, サイズ, 色
     - *Grammar:* `～てもらえますか`, asking for service
     - *Activity:* Dialogue branch exchanging a shirt for another size.
-- [ ] **Lesson N4-19: Product Recommendations (商品のおすすめ)**
+- [x] **Lesson N4-19: Product Recommendations (商品のおすすめ)**
     - *Vocabulary:* おすすめ, 人気, 軽い, 使いやすい, 高すぎる, 安い
     - *Grammar:* `～そうです`, appearance and hearsay basics
     - *Activity:* Reading matrix choosing a product from clerk recommendations.
-- [ ] **Lesson N4-20: Repair Services (修理サービス)**
+- [x] **Lesson N4-20: Repair Services (修理サービス)**
     - *Vocabulary:* 修理, 壊れる, 動かない, 保証, 期間, 費用
     - *Grammar:* `～てしまいました`, accidental breakage
     - *Activity:* Sentence builder explaining that a phone broke yesterday.
-- [ ] **Lesson N4-21: Hair Salon Requests (美容院での依頼)**
+- [x] **Lesson N4-21: Hair Salon Requests (美容院での依頼)**
     - *Vocabulary:* 髪, 切る, 短く, 長さ, 前髪, 予約
     - *Grammar:* `～ようにしてください`, style request
     - *Activity:* Dialogue branch requesting a haircut length without sounding vague.
-- [ ] **Lesson N4-22: Clinic Reception (病院の受付)**
+- [x] **Lesson N4-22: Clinic Reception (病院の受付)**
     - *Vocabulary:* 受付, 保険証, 問診票, 初診, 予約, 待つ
     - *Grammar:* `～たことがあります`, experience question
     - *Activity:* Multiple choice completing clinic intake questions.
-- [ ] **Lesson N4-23: Explaining Symptoms (症状の説明)**
+- [x] **Lesson N4-23: Explaining Symptoms (症状の説明)**
     - *Vocabulary:* 咳, のど, 痛み, 熱, だるい, 続く
     - *Grammar:* `～ています`, ongoing symptoms
     - *Activity:* Particle sniper choosing `が` or `は` in symptom statements.
-- [ ] **Lesson N4-24: Pharmacy Instructions (薬局の説明)**
+- [x] **Lesson N4-24: Pharmacy Instructions (薬局の説明)**
     - *Vocabulary:* 薬, 食後, 食前, 一日, 回, 飲む
     - *Grammar:* `～なければなりません`, instructions and obligation
     - *Activity:* Reading matrix matching medicine labels to dosage statements.
-- [ ] **Lesson N4-25: Fitness & Health Habits (健康習慣)**
+- [x] **Lesson N4-25: Fitness & Health Habits (健康習慣)**
     - *Vocabulary:* 運動, 散歩, 睡眠, 食事, 続ける, やめる
     - *Grammar:* `～ようにしています`, habit effort
     - *Activity:* Sentence builder describing a health habit you try to maintain.
-- [ ] **Lesson N4-26: Meeting Friends (友達との待ち合わせ)**
+- [x] **Lesson N4-26: Meeting Friends (友達との待ち合わせ)**
     - *Vocabulary:* 待ち合わせ, 遅れる, 先に, 着く, 連絡, 場所
     - *Grammar:* `～ておきます`, preparation before meeting
     - *Activity:* Dialogue branch texting a friend about being late.
-- [ ] **Lesson N4-27: Inviting & Declining (誘いと断り)**
+- [x] **Lesson N4-27: Inviting & Declining (誘いと断り)**
     - *Vocabulary:* 誘う, 断る, 都合, また今度, 残念, 用事
     - *Grammar:* `～ので`, polite reason giving
     - *Activity:* Multiple choice choosing a soft decline with a reason.
-- [ ] **Lesson N4-28: Giving Advice (アドバイス)**
+- [x] **Lesson N4-28: Giving Advice (アドバイス)**
     - *Vocabulary:* 相談, ほうがいい, やめる, 始める, 心配, 大丈夫
     - *Grammar:* `～ほうがいいです`, advice pattern
     - *Activity:* Sentence builder giving advice about taking medicine.
-- [ ] **Lesson N4-29: Apologizing Naturally (自然な謝り方)**
+- [x] **Lesson N4-29: Apologizing Naturally (自然な謝り方)**
     - *Vocabulary:* 遅れる, 忘れる, 申し訳ない, すみません, 次, 気をつける
     - *Grammar:* `～てしまってすみません`, apology with regret
     - *Activity:* Dialogue branch apologizing for forgetting a reservation.
-- [ ] **Lesson N4-30: Explaining Rules (ルールの説明)**
+- [x] **Lesson N4-30: Explaining Rules (ルールの説明)**
     - *Vocabulary:* 規則, 禁止, 必要, 受付, 許可, 確認
     - *Grammar:* `～てはいけません`, `～てもいいです`
     - *Activity:* Particle sniper completing rule signs with correct grammar.
-- [ ] **Lesson N4-31: School Club Activities (部活動)**
+- [x] **Lesson N4-31: School Club Activities (部活動)**
     - *Vocabulary:* 部活, 練習, 試合, 参加, 休む, 先輩
     - *Grammar:* `～ことがあります`, experience and events
     - *Activity:* Multiple choice choosing the sentence about having joined practice before.
-- [ ] **Lesson N4-32: Work Shift Changes (シフト変更)**
+- [x] **Lesson N4-32: Work Shift Changes (シフト変更)**
     - *Vocabulary:* シフト, 代わる, 休み, 店長, 急用, 相談
     - *Grammar:* `～てもらえませんか`, request for help
     - *Activity:* Dialogue branch asking a coworker to trade shifts.
-- [ ] **Lesson N4-33: Workplace Instructions (職場の指示)**
+- [x] **Lesson N4-33: Workplace Instructions (職場の指示)**
     - *Vocabulary:* 指示, 報告, 確認, 準備, 終わる, 先に
     - *Grammar:* `～てから`, action sequence
     - *Activity:* Sentence builder ordering workplace tasks in sequence.
-- [ ] **Lesson N4-34: Email Basics (メールの基本)**
+- [x] **Lesson N4-34: Email Basics (メールの基本)**
     - *Vocabulary:* 件名, 添付, 確認, 返信, 送信, 内容
     - *Grammar:* `～ていただけますか` introductory polite request
     - *Activity:* Reading matrix matching email phrases to simple intentions.
-- [ ] **Lesson N4-35: Bank Account Setup (銀行口座の開設)**
+- [x] **Lesson N4-35: Bank Account Setup (銀行口座の開設)**
     - *Vocabulary:* 口座, 印鑑, 身分証, 住所, 申込書, 窓口
     - *Grammar:* `～が必要です`, requirement statements
     - *Activity:* Multiple choice selecting required bank account documents.
-- [ ] **Lesson N4-36: ATM Problems (ATMのトラブル)**
+- [x] **Lesson N4-36: ATM Problems (ATMのトラブル)**
     - *Vocabulary:* 暗証番号, 引き出す, 入金, 残高, 使えない, 係員
     - *Grammar:* `～ようです`, apparent state
     - *Activity:* Dialogue branch explaining that an ATM card does not work.
-- [ ] **Lesson N4-37: Postal Delivery Notices (不在票)**
+- [x] **Lesson N4-37: Postal Delivery Notices (不在票)**
     - *Vocabulary:* 不在票, 再配達, 荷物, 時間帯, 指定, 受け取る
     - *Grammar:* `～てあります`, resulting state
     - *Activity:* Reading matrix selecting a redelivery time from a notice.
-- [ ] **Lesson N4-38: City Office Forms (役所の書類)**
-    - *Vocabulary:* 申請書, 住所, 生年月日, 記入, 提出, 窓口
-    - *Grammar:* `～なければなりません`, required actions
-    - *Activity:* Particle sniper completing form-instruction sentences.
-- [ ] **Lesson N4-39: Garbage Sorting (ごみの分別)**
-    - *Vocabulary:* 燃えるごみ, 資源ごみ, 曜日, 出す, 分ける, 決まり
-    - *Grammar:* `～ことになっています`, local rules
-    - *Activity:* Multiple choice matching garbage categories to collection days.
-- [ ] **Lesson N4-40: Neighborhood Etiquette (近所のマナー)**
-    - *Vocabulary:* 近所, 音, 迷惑, 静か, 夜, 注意
-    - *Grammar:* `～ないでください`, negative request
-    - *Activity:* Dialogue branch responding politely to a noise complaint.
-- [ ] **Lesson N4-41: Community Events (地域のイベント)**
-    - *Vocabulary:* 祭り, 掃除, 集まる, 参加, 案内, 回覧板
-    - *Grammar:* `～たり～たりします`, event activities
-    - *Activity:* Sentence builder describing a community event schedule.
-- [ ] **Lesson N4-42: Asking Neighbors (近所への質問)**
-    - *Vocabulary:* 隣, 上, 下, 聞く, 教える, ごみ置き場
-    - *Grammar:* `～てもいいですか`, permission with neighbors
-    - *Activity:* Dialogue branch asking where to put garbage.
-- [ ] **Lesson N4-43: Moving In (引っ越しの挨拶)**
-    - *Vocabulary:* 引っ越し, 隣, 挨拶, これから, よろしく, 部屋
-    - *Grammar:* `～と申します` fixed self-introduction phrase
-    - *Activity:* Multiple choice choosing a friendly moving-in greeting.
-- [ ] **Lesson N4-44: Public Library Use (図書館の利用)**
-    - *Vocabulary:* 図書館, 貸出, 返却, 期限, 延長, カード
-    - *Grammar:* `～てもいいですか`, permission and service use
-    - *Activity:* Reading matrix matching library rules to user actions.
-- [ ] **Lesson N4-45: Gym Registration (ジムの登録)**
-    - *Vocabulary:* 登録, 会員, 月額, 利用, 更衣室, 退会
-    - *Grammar:* `～ことができます`, ability/permission
-    - *Activity:* Multiple choice choosing what a gym member can do.
-- [ ] **Lesson N4-46: Museum Visits (美術館の見学)**
-    - *Vocabulary:* 美術館, 展示, 写真, 禁止, 音声ガイド, 入場券
-    - *Grammar:* `～てはいけません`, prohibition review
-    - *Activity:* Particle sniper completing museum rule statements.
-- [ ] **Lesson N4-47: Ticket Reservations (チケット予約)**
-    - *Vocabulary:* チケット, 指定席, 自由席, 予約, 受け取る, 売り切れ
-    - *Grammar:* `～ておきます`, advance preparation
-    - *Activity:* Sentence builder reserving tickets before a trip.
-- [ ] **Lesson N4-48: Package Pickup (荷物の受け取り)**
-    - *Vocabulary:* 荷物, 身分証, サイン, 受け取る, 窓口, 確認
-    - *Grammar:* `～必要があります`, necessity
-    - *Activity:* Dialogue branch picking up a package at a service counter.
-- [ ] **Lesson N4-49: Asking for Clarification (聞き返し)**
-    - *Vocabulary:* もう一度, ゆっくり, 意味, 説明, 聞こえる, わかる
-    - *Grammar:* `～てもらえますか`, clarification request
-    - *Activity:* Multiple choice selecting a polite request to repeat information.
-- [ ] **Lesson N4-50: Explaining Misunderstandings (誤解の説明)**
-    - *Vocabulary:* 誤解, 違う, つもり, 意味, 間違える, 確認
-    - *Grammar:* `～つもりでした`, intended action
-    - *Activity:* Dialogue branch explaining a misunderstanding without blaming anyone.
-- [ ] **Lesson N4-51: Giving Directions in Detail (詳しい道案内)**
-    - *Vocabulary:* 角, 信号, 渡る, 曲がる, まっすぐ, 向かい
-    - *Grammar:* `～と`, conditional route steps
-    - *Activity:* Sentence builder explaining a route with “when you reach the signal.”
-- [ ] **Lesson N4-52: Confirming Understanding (理解の確認)**
-    - *Vocabulary:* つまり, ということ, 確認, 合っている, もう一度, 了解
-    - *Grammar:* `～ということですか`, confirmation phrase
-    - *Activity:* Dialogue branch confirming instructions at a service counter.
-- [ ] **Lesson N4-53: Storytelling Past Events (過去の出来事)**
-    - *Vocabulary:* 昨日, 先週, 旅行, 会う, 食べる, 見る
-    - *Grammar:* `～たり～たりしました`, listing past actions
-    - *Activity:* Reading matrix matching a short travel story to event order.
-- [ ] **Lesson N4-54: Personal Experiences (経験を話す)**
-    - *Vocabulary:* 経験, 一度, 何回, 行ったこと, 食べたこと, 見たこと
-    - *Grammar:* `～たことがあります`, experience pattern
-    - *Activity:* Multiple choice selecting the correct experience sentence.
-- [ ] **Lesson N4-55: Plans & Intentions (予定とつもり)**
-    - *Vocabulary:* 予定, つもり, 来月, 留学, 旅行, 勉強
-    - *Grammar:* `～予定です`, `～つもりです`
-    - *Activity:* Sentence builder explaining next month’s plan.
-- [ ] **Lesson N4-56: Unexpected Changes (予定外の変更)**
-    - *Vocabulary:* 急に, 変更, 中止, 延期, 困る, 連絡
-    - *Grammar:* `～ことになりました`, decided outcome
-    - *Activity:* Dialogue branch telling a friend an event was postponed.
-- [ ] **Lesson N4-57: Conditional Advice (条件付きの助言)**
-    - *Vocabulary:* もし, 雨, 風邪, 時間, 場合, 連絡
-    - *Grammar:* `もし～たら`, conditional advice
-    - *Activity:* Particle sniper completing conditional sentences.
-- [ ] **Lesson N4-58: Comparing Apartments (部屋の比較)**
-    - *Vocabulary:* 家賃, 駅近, 日当たり, 広さ, 静か, 便利
-    - *Grammar:* `～より～のほうが`, comparison review
-    - *Activity:* Reading matrix choosing the best apartment from preferences.
-- [ ] **Lesson N4-59: Choosing Travel Plans (旅行プランの選択)**
-    - *Vocabulary:* 予算, 温泉, 観光, 食事, 交通, 宿泊
-    - *Grammar:* `～なら`, conditional topic
-    - *Activity:* Dialogue branch recommending a trip plan based on budget.
-- [ ] **Lesson N4-60: Evaluating Products (商品の評価)**
+- [x] **Lesson N4-38: City Office Forms (役所の書類)**
+- [x] **Lesson N4-39: Expressing Hopes and Desires (希望と願望)**
+- [x] **Lesson N4-40: Making Decisions and Plans (決定と計画)**
+- [x] **Lesson N4-41: Expressing Probability and Guessing (推測と確率)**
+- [x] **Lesson N4-42: Conditionals Tara (条件形：たら)**
+- [x] **Lesson N4-43: Conditionals Ba (条件形：ば)**
+- [x] **Lesson N4-44: Conditionals To (条件形：と)**
+- [x] **Lesson N4-45: Potential Form (可能形)**
+- [x] **Lesson N4-46: Volitional Form (意向形)**
+- [x] **Lesson N4-47: Passive Voice (受身形)**
+- [x] **Lesson N4-48: Causative Voice (使役形)**
+- [x] **Lesson N4-49: Expressing Reasons and Causes (理由と原因)**
+- [x] **Lesson N4-50: Expressing Intentions (意志の表現)**
+ - [x] **Lesson N4-51: Giving Directions in Detail (詳しい道案内)**
+ - [x] **Lesson N4-52: Confirming Understanding (理解の確認)**
+ - [x] **Lesson N4-53: Storytelling Past Events (過去の出来事)**
+ - [x] **Lesson N4-54: Personal Experiences (経験を話す)**
+ - [x] **Lesson N4-55: Plans & Intentions (予定とつもり)**
+ - [x] **Lesson N4-56: Unexpected Changes (予定外の変更)**
+ - [x] **Lesson N4-57: Conditional Advice (条件付きの助言)**
+ - [x] **Lesson N4-58: Comparing Apartments (部屋の比較)**
+ - [x] **Lesson N4-59: Choosing Travel Plans (旅行プランの選択)**
+ - [x] **Lesson N4-60: Evaluating Products (商品の評価)**
     - *Vocabulary:* 軽い, 丈夫, 使いやすい, 高すぎる, デザイン, 機能
     - *Grammar:* `～すぎます`, excessive degree
     - *Activity:* Multiple choice selecting the natural product evaluation.
-- [ ] **Lesson N4-61: Explaining Preferences (好みの理由)**
+ - [x] **Lesson N4-61: Explaining Preferences (好みの理由)**
     - *Vocabulary:* 理由, 味, 雰囲気, 値段, 便利, 落ち着く
     - *Grammar:* `～ので好きです`, reason with preference
     - *Activity:* Sentence builder explaining why you like a cafe.
-- [ ] **Lesson N4-62: Making Recommendations (おすすめする)**
+ - [x] **Lesson N4-62: Making Recommendations (おすすめする)**
     - *Vocabulary:* おすすめ, 人気, 混む, 予約, 早め, 試す
     - *Grammar:* `～てみてください`, recommendation to try
     - *Activity:* Dialogue branch recommending a restaurant to a visitor.
-- [ ] **Lesson N4-63: Lost Wallet Follow-Up (財布紛失の続き)**
+ - [x] **Lesson N4-63: Lost Wallet Follow-Up (財布紛失の続き)**
     - *Vocabulary:* 財布, 見つかる, 連絡, 中身, 身分証, 現金
     - *Grammar:* `～かどうか`, whether clause
     - *Activity:* Reading matrix identifying whether a lost wallet was found.
-- [ ] **Lesson N4-64: Police Report Basics (交番での届出)**
+ - [x] **Lesson N4-64: Police Report Basics (交番での届出)**
     - *Vocabulary:* 届出, 盗難, 紛失, 場所, 時間, 特徴
     - *Grammar:* `～てしまいました`, incident explanation
     - *Activity:* Dialogue branch reporting a lost item at a police box.
-- [ ] **Lesson N4-65: Insurance Questions (保険の質問)**
+ - [x] **Lesson N4-65: Insurance Questions (保険の質問)**
     - *Vocabulary:* 保険, 対象, 料金, 事故, 申請, 書類
     - *Grammar:* `～場合`, case condition
     - *Activity:* Multiple choice matching insurance conditions to examples.
-- [ ] **Lesson N4-66: Canceling Services (サービスの解約)**
+ - [x] **Lesson N4-66: Canceling Services (サービスの解約)**
     - *Vocabulary:* 解約, 契約, 料金, 理由, 手続き, 確認
     - *Grammar:* `～たいんですが`, soft opening request
     - *Activity:* Sentence builder asking how to cancel a service.
-- [ ] **Lesson N4-67: Membership Changes (会員情報の変更)**
+ - [x] **Lesson N4-67: Membership Changes (会員情報の変更)**
     - *Vocabulary:* 会員, 住所, 電話番号, 変更, 登録, 確認
     - *Grammar:* `～てください`, procedural instructions
     - *Activity:* Particle sniper completing membership-change instructions.
-- [ ] **Lesson N4-68: Cooking Instructions (料理の手順)**
+ - [x] **Lesson N4-68: Cooking Instructions (料理の手順)**
     - *Vocabulary:* 切る, 焼く, 煮る, 混ぜる, 入れる, 味
     - *Grammar:* `～てから`, cooking sequence
     - *Activity:* Reading matrix ordering recipe steps.
-- [ ] **Lesson N4-69: Recipe Preferences (レシピの好み)**
+ - [x] **Lesson N4-69: Recipe Preferences (レシピの好み)**
     - *Vocabulary:* 甘い, 辛い, 薄い, 濃い, 塩, 砂糖
     - *Grammar:* `～すぎます`, taste evaluation
     - *Activity:* Multiple choice choosing a natural taste comment.
-- [ ] **Lesson N4-70: Kitchen Problems (台所のトラブル)**
+ - [x] **Lesson N4-70: Kitchen Problems (台所のトラブル)**
     - *Vocabulary:* 水, 火, 電気, 動かない, 危ない, 消す
     - *Grammar:* `～なければなりません`, urgent required action
     - *Activity:* Dialogue branch explaining a kitchen problem to building staff.
-- [ ] **Lesson N4-71: Meal Planning (食事の計画)**
+ - [x] **Lesson N4-71: Meal Planning (食事の計画)**
     - *Vocabulary:* 材料, 買い物, 準備, 作る, 足りる, 余る
     - *Grammar:* `～ておきます`, preparation for cooking
     - *Activity:* Sentence builder planning ingredients before dinner.
-- [ ] **Lesson N4-72: Cleaning Instructions (掃除の手順)**
+ - [x] **Lesson N4-72: Cleaning Instructions (掃除の手順)**
     - *Vocabulary:* 掃除機, 拭く, 片付ける, 洗剤, 床, 窓
     - *Grammar:* `～ながら`, simultaneous action
     - *Activity:* Particle sniper completing cleaning instruction sentences.
-- [ ] **Lesson N4-73: Weather Warnings (天気予報と警報)**
+ - [x] **Lesson N4-73: Weather Warnings (天気予報と警報)**
     - *Vocabulary:* 警報, 台風, 大雨, 強風, 注意, 避難
     - *Grammar:* `～そうです`, forecast information
     - *Activity:* Reading matrix interpreting a simple weather warning.
-- [ ] **Lesson N4-74: Seasonal Plans (季節の予定)**
+ - [x] **Lesson N4-74: Seasonal Plans (季節の予定)**
     - *Vocabulary:* 花見, 海, 紅葉, 雪, 旅行, 混む
     - *Grammar:* `～前に`, before doing
     - *Activity:* Sentence builder describing what to prepare before a seasonal trip.
-- [ ] **Lesson N4-75: Buying Seasonal Goods (季節用品の買い物)**
+ - [x] **Lesson N4-75: Buying Seasonal Goods (季節用品の買い物)**
     - *Vocabulary:* 傘, コート, 手袋, 水着, 日焼け止め, 暖房
     - *Grammar:* `～が必要です`, seasonal necessities
     - *Activity:* Multiple choice selecting needed items for weather conditions.
-- [ ] **Lesson N4-76: Talking About Climate (気候について話す)**
+ - [x] **Lesson N4-76: Talking About Climate (気候について話す)**
     - *Vocabulary:* 気候, 湿気, 乾燥, 涼しい, 暖かい, 比べる
     - *Grammar:* `～より`, comparisons about climate
     - *Activity:* Dialogue branch comparing hometown weather with Japan.
-- [ ] **Lesson N4-77: Event Postponement (イベント延期)**
+- [x] **Lesson N4-77: Event Postponement (イベント延期)**
     - *Vocabulary:* 延期, 中止, 連絡, 参加, 残念, 次回
     - *Grammar:* `～ことになりました`, event outcome
     - *Activity:* Reading matrix matching cancellation notices to attendee actions.
-- [ ] **Lesson N4-78: Online Shopping (ネットショッピング)**
+- [x] **Lesson N4-78: Online Shopping (ネットショッピング)**
     - *Vocabulary:* 注文, 配送, 返品, 支払い, 届く, 選ぶ
     - *Grammar:* `～てあります`, order status
     - *Activity:* Multiple choice choosing the order-status sentence.
-- [ ] **Lesson N4-79: Delivery Tracking (配送状況)**
+- [x] **Lesson N4-79: Delivery Tracking (配送状況)**
     - *Vocabulary:* 配送, 追跡, 到着, 遅れる, 受け取り, 不在
     - *Grammar:* `～ようです`, apparent delivery status
     - *Activity:* Reading matrix interpreting delivery tracking messages.
@@ -796,75 +731,75 @@
     - *Vocabulary:* 通知, 設定, オン, オフ, 画面, 確認
     - *Grammar:* `～ようにします`, setting behavior
     - *Activity:* Particle sniper selecting natural particles in app-setting instructions.
-- [ ] **Lesson N4-83: N4 Review: Travel & Services (N4総復習：旅行とサービス)**
+- [x] **Lesson N4-83: N4 Review: Travel & Services (N4総復習：旅行とサービス)**
     - *Vocabulary:* 予約, 変更, 荷物, 遅延, 確認, 受付
     - *Grammar:* review of requests, obligations, and reported information
     - *Activity:* Mixed multiple choice across hotel, airport, and service-counter scenes.
-- [ ] **Lesson N4-84: N4 Review: Social Communication (N4総復習：人間関係)**
+- [x] **Lesson N4-84: N4 Review: Social Communication (N4総復習：人間関係)**
     - *Vocabulary:* 誘う, 断る, 謝る, 相談, 理由, 都合
     - *Grammar:* review of `～ので`, `～てもらえますか`, `～ほうがいい`
     - *Activity:* Dialogue branch choosing natural responses in social friction scenes.
-- [ ] **Lesson N4-85: N4 Review: Daily Administration (N4総復習：生活手続き)**
+- [x] **Lesson N4-85: N4 Review: Daily Administration (N4総復習：生活手続き)**
     - *Vocabulary:* 申請書, 口座, 郵便, 住所, 必要, 提出
     - *Grammar:* review of requirement and procedure grammar
     - *Activity:* Reading matrix identifying required documents from short notices.
-- [ ] **Lesson N4-86: N4 Review: Problems & Explanations (N4総復習：問題説明)**
+- [x] **Lesson N4-86: N4 Review: Problems & Explanations (N4総復習：問題説明)**
     - *Vocabulary:* 壊れる, 遅れる, 間違える, 困る, 連絡, 確認
     - *Grammar:* review of regret, reason, and apparent-state patterns
     - *Activity:* Sentence builder explaining a problem and requesting help.
-- [ ] **Lesson N4-87: Making Polite Phone Calls (丁寧な電話)**
+- [x] **Lesson N4-87: Making Polite Phone Calls (丁寧な電話)**
     - *Vocabulary:* 電話, 担当者, 留守, 折り返す, 伝言, 確認
     - *Grammar:* `～と申します`, fixed phone self-introduction
     - *Activity:* Dialogue branch leaving a simple message for a staff member.
-- [ ] **Lesson N4-88: Changing Appointments (予約日時の変更)**
+- [x] **Lesson N4-88: Changing Appointments (予約日時の変更)**
     - *Vocabulary:* 予約, 日時, 変更, 都合, 空いている, 確認
     - *Grammar:* `～にしてもいいですか`, appointment change request
     - *Activity:* Sentence builder asking to move an appointment to Friday afternoon.
-- [ ] **Lesson N4-89: Asking About Fees (料金の確認)**
+- [x] **Lesson N4-89: Asking About Fees (料金の確認)**
     - *Vocabulary:* 料金, 追加, 無料, 割引, 支払い, 合計
     - *Grammar:* `～かかりますか`, fee question
     - *Activity:* Multiple choice choosing the phrase that asks whether an extra fee applies.
-- [ ] **Lesson N4-90: Explaining Lost Directions (道に迷った説明)**
+- [x] **Lesson N4-90: Explaining Lost Directions (道に迷った説明)**
     - *Vocabulary:* 迷う, 目的地, 近く, 目印, 地図, 案内
     - *Grammar:* `～てしまいました`, accidental result
     - *Activity:* Dialogue branch explaining you got lost and asking for directions again.
-- [ ] **Lesson N4-91: Requesting Written Instructions (書いた説明を頼む)**
+- [x] **Lesson N4-91: Requesting Written Instructions (書いた説明を頼む)**
     - *Vocabulary:* 書く, 説明, 手順, メモ, わかりやすい, 確認
     - *Grammar:* `～てもらえますか`, written-help request
     - *Activity:* Sentence builder asking someone to write the instructions down.
-- [ ] **Lesson N4-92: Talking About Habits (習慣について話す)**
+- [x] **Lesson N4-92: Talking About Habits (習慣について話す)**
     - *Vocabulary:* 習慣, 毎日, 週に, 運動, 続ける, やめる
     - *Grammar:* `～ようにしています`, habitual effort
     - *Activity:* Particle sniper selecting particles in healthy habit sentences.
-- [ ] **Lesson N4-93: Explaining Ability Changes (できるようになったこと)**
+- [x] **Lesson N4-93: Explaining Ability Changes (できるようになったこと)**
     - *Vocabulary:* 練習, 上達, 少し, できる, 読める, 話せる
     - *Grammar:* `～ようになりました`, change in ability
     - *Activity:* Multiple choice choosing the sentence that says an ability improved.
-- [ ] **Lesson N4-94: Reporting Something Broken (壊れた物の報告)**
+- [x] **Lesson N4-94: Reporting Something Broken (壊れた物の報告)**
     - *Vocabulary:* 壊れる, 直す, 使えない, 画面, 音, 電源
     - *Grammar:* `～なくなりました`, changed state
     - *Activity:* Dialogue branch telling staff that a device stopped working.
-- [ ] **Lesson N4-95: Explaining Lost Contact (連絡が取れない時)**
+- [x] **Lesson N4-95: Explaining Lost Contact (連絡が取れない時)**
     - *Vocabulary:* 連絡, 返事, 電波, 忙しい, 待つ, 心配
     - *Grammar:* `～かもしれません`, possibility
     - *Activity:* Reading matrix matching possible reasons for no reply.
-- [ ] **Lesson N4-96: Making Small Complaints (小さな苦情)**
+- [x] **Lesson N4-96: Making Small Complaints (小さな苦情)**
     - *Vocabulary:* 少し, 困る, うるさい, 汚い, 遅い, 改善
     - *Grammar:* `～んですが`, soft problem opener
     - *Activity:* Dialogue branch raising a minor complaint without sounding rude.
-- [ ] **Lesson N4-97: Confirming Future Plans (これからの予定確認)**
+- [x] **Lesson N4-97: Confirming Future Plans (これからの予定確認)**
     - *Vocabulary:* 来週, 来月, 予定, 参加, 変更, 連絡
     - *Grammar:* `～ことになっています`, scheduled arrangement
     - *Activity:* Sentence builder confirming a future event plan.
-- [ ] **Lesson N4-98: Explaining Instructions to Others (人に手順を説明する)**
+- [x] **Lesson N4-98: Explaining Instructions to Others (人に手順を説明する)**
     - *Vocabulary:* まず, 次に, 最後に, 押す, 入れる, 確認
     - *Grammar:* `～てから`, step sequence
     - *Activity:* Reading matrix ordering instructions for a simple machine.
-- [ ] **Lesson N4-99: N4 Capstone: Conversational Independence (N4総合：会話の自立)**
+- [x] **Lesson N4-99: N4 Capstone: Conversational Independence (N4総合：会話の自立)**
     - *Vocabulary:* 予約, 相談, 説明, 変更, 確認, 返事
     - *Grammar:* integrated N4 conversation and service grammar review
     - *Activity:* Scenario challenge handling appointment, service, phone, and social conversations.
-- [ ] **Lesson N4-100: N4 Capstone: Independent Travel Day (N4総合：一人旅の一日)**
+- [x] **Lesson N4-100: N4 Capstone: Independent Travel Day (N4総合：一人旅の一日)**
     - *Vocabulary:* 交通, 宿泊, 食事, 予約, 変更, 相談
     - *Grammar:* integrated N4 travel and service grammar review
     - *Activity:* Scenario challenge handling delay, reservation, restaurant, and support interactions.

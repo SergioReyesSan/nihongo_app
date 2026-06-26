@@ -1,0 +1,426 @@
+id: N4-54
+level: N4
+title: Personal Experiences (経験を話す)
+scenario: Talking about things you have done in your life, such as travel, food,
+  or activities, using the '～たことがあります' pattern.
+canDoStatements:
+  - Express past experiences using the '～たことがあります' pattern.
+  - State whether you have or have not done something (negative experience).
+  - Use frequency words like 'ichido' (once) or 'nankai mo' (many times) with
+    experiences.
+culturalNotes:
+  - When sharing experiences in Japanese, it's common to use '～たことがあります' to
+    provide conversational hooks for others to follow up on.
+grammarDetails:
+  - pattern: ～たことがあります
+    meaning: Have the experience of [action].
+    example:
+      kanji: 日本へ行ったことがあります。
+      hiragana: にほんへいったことがあります。
+      english: I have been to Japan.
+      romaji: tbd
+grammarPoints:
+  - ～たことがあります
+vocabulary:
+  - kanji: 経験
+    hiragana: けいけん
+    english: experience
+    romaji: tbd
+  - kanji: 一度
+    hiragana: いちど
+    english: once
+    romaji: tbd
+  - kanji: 何回
+    hiragana: なんかい
+    english: how many times
+    romaji: tbd
+  - kanji: 行ったこと
+    hiragana: いったこと
+    english: having gone
+    romaji: tbd
+  - kanji: 食べたこと
+    hiragana: たべたこと
+    english: having eaten
+    romaji: tbd
+  - kanji: 見たこと
+    hiragana: みたこと
+    english: having seen
+    romaji: tbd
+  - kanji: 日本
+    hiragana: にほん
+    english: Japan
+    romaji: tbd
+  - kanji: 富士山
+    hiragana: ふじさん
+    english: Mt. Fuji
+    romaji: tbd
+  - kanji: 寿司
+    hiragana: すし
+    english: sushi
+    romaji: tbd
+  - kanji: 泳ぐ
+    hiragana: およぐ
+    english: to swim
+    romaji: tbd
+practiceLines:
+  - kanji: 日本へ行ったことがあります。
+    hiragana: にほんへいったことがあります。
+    english: I have been to Japan.
+    romaji: tbd
+  - kanji: 寿司を食べたことがあります。
+    hiragana: すしをたべたことがあります。
+    english: I have eaten sushi.
+    romaji: tbd
+  - kanji: 富士山を見たことがあります。
+    hiragana: ふじさんをみたことがあります。
+    english: I have seen Mt. Fuji.
+    romaji: tbd
+  - kanji: 一度、京都へ行ったことがあります。
+    hiragana: いちど、きょうとへいったことがあります。
+    english: I have been to Kyoto once.
+    romaji: tbd
+  - kanji: 何回も、その映画を見たことがあります。
+    hiragana: なんかいも、そのえいがをみたことがあります。
+    english: I have seen that movie many times.
+    romaji: tbd
+  - kanji: 泳いだことがありません。
+    hiragana: およいだことがありません。
+    english: I have never swum.
+    romaji: tbd
+  - kanji: 着物を着たことがあります。
+    hiragana: きものをきたことがあります。
+    english: I have worn a kimono.
+    romaji: tbd
+  - kanji: 納豆を食べたことがあります。
+    hiragana: なっとうをたべたことがあります。
+    english: I have eaten natto.
+    romaji: tbd
+  - kanji: ピアノを弾いたことがあります。
+    hiragana: ぴあのをひいたことがあります。
+    english: I have played the piano.
+    romaji: tbd
+  - kanji: 日本語を話したことがあります。
+    hiragana: にほんごをはなしたことがあります。
+    english: I have spoken Japanese.
+    romaji: tbd
+activities:
+  - id: n4-54-japan-builder
+    type: sentence_builder
+    prompt: Build_ "I have been to Japan."
+    target:
+      kanji: 日本へ行ったことがあります。
+      hiragana: にほんへいったことがあります。
+      english: I have been to Japan.
+      romaji: tbd
+    tokens:
+      - id: nihon-e
+        line:
+          kanji: 日本へ
+          hiragana: にほんへ
+          english: to Japan
+          romaji: tbd
+      - id: itta-koto-ga
+        line:
+          kanji: 行ったことが
+          hiragana: いったことが
+          english: the experience of going
+          romaji: tbd
+      - id: arimasu
+        line:
+          kanji: あります。
+          hiragana: あります。
+          english: exists.
+          romaji: tbd
+    solutionTokenIds:
+      - nihon-e
+      - itta-koto-ga
+      - arimasu
+    feedback: Correct! Using the '～たことがあります' pattern.
+  - id: n4-54-sushi-builder
+    type: sentence_builder
+    prompt: Build_ "I have eaten sushi."
+    target:
+      kanji: 寿司を食べたことがあります。
+      hiragana: すしをたべたことがあります。
+      english: I have eaten sushi.
+      romaji: tbd
+    tokens:
+      - id: sushi-o
+        line:
+          kanji: 寿司を
+          hiragana: すしを
+          english: sushi (object)
+          romaji: tbd
+      - id: tabeta-koto-ga
+        line:
+          kanji: 食べたことが
+          hiragana: たべたことが
+          english: the experience of eating
+          romaji: tbd
+      - id: arimasu
+        line:
+          kanji: あります。
+          hiragana: あります。
+          english: exists.
+          romaji: tbd
+    solutionTokenIds:
+      - sushi-o
+      - tabeta-koto-ga
+      - arimasu
+    feedback: Well done!
+  - id: n4-54-fujisan-choice
+    type: multiple_choice
+    prompt: Which sentence means 'I have seen Mt. Fuji'?
+    options:
+      - id: n4-54-fujisan-correct
+        choice:
+          kanji: 富士山を見たことがあります。
+          hiragana: ふじさんをみたことがあります。
+          english: I have seen Mt. Fuji.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-54-fujisan-distractor-1
+        choice:
+          kanji: 富士山を見ました。
+          hiragana: ふじさんをみました。
+          english: I saw Mt. Fuji.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is just simple past tense, not expressing life experience.
+      - id: n4-54-fujisan-distractor-2
+        choice:
+          kanji: 富士山を見たいです。
+          hiragana: ふじさんをみたいです。
+          english: I want to see Mt. Fuji.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is expressing desire, not experience.
+  - id: n4-54-destination-sniper
+    type: particle_sniper
+    prompt: Select the correct particle for 'have been to Japan'.
+    target:
+      kanji: 日本へ行ったことがあります。
+      hiragana: にほんへいったことがあります。
+      english: I have been to Japan.
+      romaji: tbd
+    beforeGap:
+      kanji: 日本
+      hiragana: にほん
+      english: Japan
+      romaji: tbd
+    afterGap:
+      kanji: 行ったことがあります。
+      hiragana: いったことがあります。
+      english: have gone.
+      romaji: tbd
+    choices:
+      - particle: へ
+        romaji: e
+        isCorrect: true
+        explanation: Correct! 'へ' or 'に' can be used to indicate direction/destination.
+        id: n4-54-sniper-0
+        feedback: Correct!
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject, not the destination.
+        id: n4-54-sniper-1
+        feedback: Try again.
+  - id: n4-54-never-builder
+    type: sentence_builder
+    prompt: Build_ "I have never swum."
+    target:
+      kanji: 泳いだことがありません。
+      hiragana: およいだことがありません。
+      english: I have never swum.
+      romaji: tbd
+    tokens:
+      - id: oyoida-koto-ga
+        line:
+          kanji: 泳いだことが
+          hiragana: およいだことが
+          english: the experience of swimming
+          romaji: tbd
+      - id: arimasen
+        line:
+          kanji: ありません。
+          hiragana: ありません。
+          english: does not exist.
+          romaji: tbd
+    solutionTokenIds:
+      - oyoida-koto-ga
+      - arimasen
+    feedback: Great! Using the negative form '～ことがありません'.
+  - id: n4-54-food-dialogue
+    type: dialogue_branch
+    prompt: Ask if someone has eaten sushi.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: A
+        line:
+          kanji: 寿司を食べたことがありますか。
+          hiragana: すしをたべたことがありますか。
+          romaji: Sushi o tabeta koto ga arimasu ka.
+          english: Have you ever eaten sushi?
+        choices:
+          - id: choice-yes
+            response:
+              kanji: はい、あります。
+              hiragana: はい、あります。
+              romaji: Hai, arimasu.
+              english: Yes, I have.
+            feedback: Simple and correct!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 10
+          - id: choice-no
+            response:
+              kanji: いいえ、ありません。
+              hiragana: いいえ、ありません。
+              romaji: Iie, arimasen.
+              english: No, I haven't.
+            feedback: Correct negative response.
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 10
+      - id: node-end
+        speaker: B
+        line:
+          kanji: 美味しいですよ。
+          hiragana: おいしいですよ。
+          romaji: Oishii desu yo.
+          english: It's delicious!
+        choices: []
+  - id: n4-54-profile-reading
+    type: reading_matrix
+    prompt: Read the profile and answer.
+    passage:
+      - kanji: 田中さんは、日本へ行ったことがあります。
+        hiragana: たなかさんは、にほんへいったことがあります。
+        english: Mr. Tanaka has been to Japan.
+        romaji: tbd
+      - kanji: でも、寿司を食べたことはありません。
+        hiragana: でも、すしをたべたことはありません。
+        english: But, he has never eaten sushi.
+        romaji: tbd
+    questions:
+      - id: read-q1
+        prompt: Has Mr. Tanaka been to Japan?
+        line:
+          kanji: 田中さんは日本へ行ったことがありますか。
+          hiragana: たなかさんはにほんへいったことがありますか。
+          english: Has Mr. Tanaka been to Japan?
+          romaji: tbd
+        options:
+          - id: opt-yes
+            choice:
+              kanji: はい、あります。
+              hiragana: はい、あります。
+              english: Yes, he has.
+              romaji: tbd
+            isCorrect: true
+            feedback: Correct!
+          - id: opt-no
+            choice:
+              kanji: いいえ、ありません。
+              hiragana: いいえ、ありません。
+              english: No, he hasn't.
+              romaji: tbd
+            isCorrect: false
+            feedback: Incorrect. The text says he HAS been to Japan.
+  - id: n4-54-frequency-choice
+    type: multiple_choice
+    prompt: Which phrase means 'many times'?
+    options:
+      - id: n4-54-freq-correct
+        choice:
+          kanji: 何回も
+          hiragana: なんかいも
+          english: many times
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-54-freq-distractor-1
+        choice:
+          kanji: 一度
+          hiragana: いちど
+          english: once
+          romaji: tbd
+        isCorrect: false
+        feedback: That means 'once'.
+      - id: n4-54-freq-distractor-2
+        choice:
+          kanji: 時々
+          hiragana: ときどき
+          english: sometimes
+          romaji: tbd
+        isCorrect: false
+        feedback: That means 'sometimes'.
+  - id: n4-54-kimono-builder
+    type: sentence_builder
+    prompt: Build_ "I have worn a kimono."
+    target:
+      kanji: 着物を着たことがあります。
+      hiragana: きものをきたことがあります。
+      english: I have worn a kimono.
+      romaji: tbd
+    tokens:
+      - id: kimono-o
+        line:
+          kanji: 着物を
+          hiragana: きものを
+          english: kimono (object)
+          romaji: tbd
+      - id: kita-koto-ga
+        line:
+          kanji: 着たことが
+          hiragana: きたことが
+          english: the experience of wearing
+          romaji: tbd
+      - id: arimasu
+        line:
+          kanji: あります。
+          hiragana: あります。
+          english: exists.
+          romaji: tbd
+    solutionTokenIds:
+      - kimono-o
+      - kita-koto-ga
+      - arimasu
+    feedback: Nice!
+  - id: n4-54-piano-builder-2
+    type: sentence_builder
+    prompt: Build_ "I have played the piano."
+    target:
+      kanji: ピアノを弾いたことがあります。
+      hiragana: ぴあのをひいたことがあります。
+      english: I have played the piano.
+      romaji: tbd
+    tokens:
+      - id: piano-o
+        line:
+          kanji: ピアノを
+          hiragana: ぴあのを
+          english: the piano (object)
+          romaji: tbd
+      - id: hiita-koto-ga
+        line:
+          kanji: 弾いたことが
+          hiragana: ひいたことが
+          english: the experience of playing
+          romaji: tbd
+      - id: arimasu
+        line:
+          kanji: あります。
+          hiragana: あります。
+          english: exists.
+          romaji: tbd
+    solutionTokenIds:
+      - piano-o
+      - hiita-koto-ga
+      - arimasu
+    feedback: Correct!

@@ -1,0 +1,394 @@
+id: N4-47
+level: N4
+title: Passive Voice (受身形 - うけみけい)
+scenario: Describing situations where an action is performed on a subject, often
+  used when the subject is affected by the action (e.g., being scolded, having
+  something stolen).
+canDoStatements:
+  - Express that something was done to you or someone else using the passive
+    form (～られる).
+  - Discuss being affected by someone else's actions.
+  - Describe being praised, scolded, or having something taken.
+culturalNotes:
+  - In Japanese, the passive voice is frequently used to express that the
+    speaker was negatively affected by someone else's action (the 'suffering
+    passive').
+grammarDetails:
+  - pattern: ～られる
+    meaning: The passive form of a verb, indicating that the subject is the
+      recipient of the action.
+    example:
+      kanji: 先生に褒められました。
+      hiragana: せんせいにほめられました。
+      english: I was praised by the teacher.
+      romaji: tbd
+grammarPoints:
+  - ～られる
+vocabulary:
+  - kanji: 褒められる
+    hiragana: ほめられる
+    english: to be praised
+    romaji: tbd
+  - kanji: 叱られる
+    hiragana: しかられる
+    english: to be scolded
+    romaji: tbd
+  - kanji: 頼まれる
+    hiragana: たのまれる
+    english: to be asked/requested
+    romaji: tbd
+  - kanji: 呼ばれる
+    hiragana: よばれる
+    english: to be called
+    romaji: tbd
+  - kanji: 盗まれる
+    hiragana: ぬすまれる
+    english: to be stolen
+    romaji: tbd
+  - kanji: 壊される
+    hiragana: こわされる
+    english: to be broken
+    romaji: tbd
+  - kanji: 食べられる
+    hiragana: たべられる
+    english: to be eaten
+    romaji: tbd
+  - kanji: 褒める
+    hiragana: ほめる
+    english: to praise
+    romaji: tbd
+  - kanji: 叱る
+    hiragana: しかる
+    english: to scold
+    romaji: tbd
+  - kanji: 頼む
+    hiragana: たのむ
+    english: to ask/request
+    romaji: tbd
+  - kanji: 呼ぶ
+    hiragana: よぶ
+    english: to call
+    romaji: tbd
+  - kanji: 盗む
+    hiragana: ぬすむ
+    english: to steal
+    romaji: tbd
+practiceLines:
+  - kanji: 先生に褒められました。
+    hiragana: せんせいにほめられました。
+    english: I was praised by the teacher.
+    romaji: tbd
+  - kanji: 母に叱られました。
+    hiragana: ははにしかられました。
+    english: I was scolded by my mother.
+    romaji: tbd
+  - kanji: 友達に頼まれました。
+    hiragana: ともだちにたのまれました。
+    english: I was asked by my friend.
+    romaji: tbd
+  - kanji: 名前を呼ばれました。
+    hiragana: なまえをよばれました。
+    english: I was called by my name.
+    romaji: tbd
+  - kanji: 財布を盗まれました。
+    hiragana: さいふをぬすまれました。
+    english: My wallet was stolen.
+    romaji: tbd
+  - kanji: 窓を壊されました。
+    hiragana: まどをこわされました。
+    english: My window was broken.
+    romaji: tbd
+  - kanji: ケーキを食べられました。
+    hiragana: けーきをたべられました。
+    english: My cake was eaten.
+    romaji: tbd
+  - kanji: 褒められて、うれしかったです。
+    hiragana: ほめられて、うれしかったです。
+    english: I was happy to be praised.
+    romaji: tbd
+  - kanji: 叱られて、悲しかったです。
+    hiragana: しかられて、かなしかったです。
+    english: I was sad to be scolded.
+    romaji: tbd
+  - kanji: 友達に頼まれて、手伝いました。
+    hiragana: ともだちにたのまれて、てつだいました。
+    english: I helped because I was asked by a friend.
+    romaji: tbd
+activities:
+  - id: n4-47-praise-builder
+    type: sentence_builder
+    prompt: Build_ "I was praised by the teacher."
+    target:
+      kanji: 先生に褒められました。
+      hiragana: せんせいにほめられました。
+      english: I was praised by the teacher.
+      romaji: tbd
+    tokens:
+      - id: sensei-ni
+        line:
+          kanji: 先生に
+          hiragana: せんせいに
+          english: by the teacher
+          romaji: tbd
+      - id: homeraremashita
+        line:
+          kanji: 褒められました。
+          hiragana: ほめられました。
+          english: was praised.
+          romaji: tbd
+    solutionTokenIds:
+      - sensei-ni
+      - homeraremashita
+    feedback: Excellent!
+  - id: n4-47-scold-builder
+    type: sentence_builder
+    prompt: Build_ "I was scolded by my mother."
+    target:
+      kanji: 母に叱られました。
+      hiragana: ははにしかられました。
+      english: I was scolded by my mother.
+      romaji: tbd
+    tokens:
+      - id: haha-ni
+        line:
+          kanji: 母に
+          hiragana: ははに
+          english: by my mother
+          romaji: tbd
+      - id: shikararemashita
+        line:
+          kanji: 叱られました。
+          hiragana: しかられました。
+          english: was scolded.
+          romaji: tbd
+    solutionTokenIds:
+      - haha-ni
+      - shikararemashita
+    feedback: Good!
+  - id: n4-47-stolen-choice
+    type: multiple_choice
+    prompt: Which sentence means 'My wallet was stolen'?
+    options:
+      - id: n4-47-stolen-correct
+        choice:
+          kanji: 財布を盗まれました。
+          hiragana: さいふをぬすまれました。
+          english: My wallet was stolen.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-47-stolen-distractor-1
+        choice:
+          kanji: 財布を盗みました。
+          hiragana: さいふをぬすみました。
+          english: I stole a wallet.
+          romaji: tbd
+        isCorrect: false
+        feedback: This means you stole it, not that it was stolen from you.
+      - id: n4-47-stolen-distractor-2
+        choice:
+          kanji: 財布を盗みます。
+          hiragana: さいふをぬすみます。
+          english: I will steal a wallet.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a statement of intent, not a passive occurrence.
+  - id: n4-47-broken-builder
+    type: sentence_builder
+    prompt: Build_ "My window was broken."
+    target:
+      kanji: 窓を壊されました。
+      hiragana: まどをこわされました。
+      english: My window was broken.
+      romaji: tbd
+    tokens:
+      - id: mado-o
+        line:
+          kanji: 窓を
+          hiragana: まどを
+          english: the window (object)
+          romaji: tbd
+      - id: kowasaremashita
+        line:
+          kanji: 壊されました。
+          hiragana: こわされました。
+          english: was broken.
+          romaji: tbd
+    solutionTokenIds:
+      - mado-o
+      - kowasaremashita
+    feedback: Nice!
+  - id: n4-47-asked-builder
+    type: sentence_builder
+    prompt: Build_ "I was asked by a friend."
+    target:
+      kanji: 友達に頼まれました。
+      hiragana: ともだちにたのまれました。
+      english: I was asked by my friend.
+      romaji: tbd
+    tokens:
+      - id: tomodachi-ni
+        line:
+          kanji: 友達に
+          hiragana: ともだちに
+          english: by a friend
+          romaji: tbd
+      - id: tanomaremashita
+        line:
+          kanji: 頼まれました。
+          hiragana: たのまれました。
+          english: was asked.
+          romaji: tbd
+    solutionTokenIds:
+      - tomodachi-ni
+      - tanomaremashita
+    feedback: Correct!
+  - id: n4-47-called-choice
+    type: multiple_choice
+    prompt: Which sentence means 'I was called by my name'?
+    options:
+      - id: n4-47-called-correct
+        choice:
+          kanji: 名前を呼ばれました。
+          hiragana: なまえをよばれました。
+          english: I was called by my name.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-47-called-distractor-1
+        choice:
+          kanji: 名前を呼びます。
+          hiragana: なまえをよびます。
+          english: I call a name.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is an active voice sentence.
+      - id: n4-47-called-distractor-2
+        choice:
+          kanji: 名前を呼んでください。
+          hiragana: なまえをよんでください。
+          english: Please call my name.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a request, not a passive sentence.
+  - id: n4-47-eaten-builder
+    type: sentence_builder
+    prompt: Build_ "My cake was eaten."
+    target:
+      kanji: ケーキを食べられました。
+      hiragana: けーきをたべられました。
+      english: My cake was eaten.
+      romaji: tbd
+    tokens:
+      - id: keeki-o
+        line:
+          kanji: ケーキを
+          hiragana: けーきを
+          english: the cake (object)
+          romaji: tbd
+      - id: taberaremashita
+        line:
+          kanji: 食べられました。
+          hiragana: たべられました。
+          english: was eaten.
+          romaji: tbd
+    solutionTokenIds:
+      - keeki-o
+      - taberaremashita
+    feedback: Great!
+  - id: n4-47-praised-choice
+    type: multiple_choice
+    prompt: Which sentence expresses being happy because you were praised?
+    options:
+      - id: n4-47-praised-correct
+        choice:
+          kanji: 褒められて、うれしかったです。
+          hiragana: ほめられて、うれしかったです。
+          english: I was happy to be praised.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-47-praised-distractor-1
+        choice:
+          kanji: 褒めて、うれしかったです。
+          hiragana: ほめて、うれしかったです。
+          english: I praised and was happy.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is active voice (I praised someone).
+      - id: n4-47-praised-distractor-2
+        choice:
+          kanji: 褒めます。
+          hiragana: ほめます。
+          english: I will praise.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a simple future statement.
+  - id: n4-47-scolded-builder
+    type: sentence_builder
+    prompt: Build_ "I was sad to be scolded."
+    target:
+      kanji: 叱られて、悲しかったです。
+      hiragana: しかられて、かなしかったです。
+      english: I was sad to be scolded.
+      romaji: tbd
+    tokens:
+      - id: shikararete
+        line:
+          kanji: 叱られて
+          hiragana: しかられて
+          english: being scolded
+          romaji: tbd
+      - id: kanashikatta-desu
+        line:
+          kanji: 悲しかったです。
+          hiragana: かなしかったです。
+          english: was sad.
+          romaji: tbd
+    solutionTokenIds:
+      - shikararete
+      - kanashikatta-desu
+    feedback: Good job!
+  - id: n4-47-help-dialogue
+    type: dialogue_branch
+    prompt: Talk about a situation where someone helped you.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: A
+        line:
+          kanji: 誰に助けられましたか。
+          hiragana: だれにたすけられましたか。
+          romaji: Dare ni tasukeraremashita ka.
+          english: Who helped you (were you helped by whom)?
+        choices:
+          - id: choice-teacher
+            response:
+              kanji: 先生に助けられました。
+              hiragana: せんせいにたすけられました。
+              romaji: Sensei ni tasukeraremashita.
+              english: I was helped by the teacher.
+            feedback: That's great!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 15
+          - id: choice-friend
+            response:
+              kanji: 友達に助けられました。
+              hiragana: ともだちにたすけられました。
+              romaji: Tomodachi ni tasukeraremashita.
+              english: I was helped by my friend.
+            feedback: Friends are wonderful!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 15
+      - id: node-end
+        speaker: A
+        line:
+          kanji: よかったですね。
+          hiragana: よかったですね。
+          romaji: Yokatta desu ne.
+          english: That's good.
+        choices: []

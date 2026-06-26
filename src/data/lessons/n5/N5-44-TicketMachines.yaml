@@ -1,0 +1,389 @@
+id: N5-44
+level: N5
+title: Ticket Machines (券売機)
+scenario: Using a ticket machine at a station to purchase a ticket.
+canDoStatements:
+  - Buy a ticket using a machine.
+  - Understand basic ticket types like one-way and round-trip.
+culturalNotes:
+  - Most Japanese stations have automated ticket machines.
+grammarDetails:
+  - pattern: ～を買います
+    meaning: To buy ~
+    example:
+      kanji: 切符を買います。
+      hiragana: きっぷをかいます。
+      english: I buy a ticket.
+      romaji: tbd
+grammarPoints:
+  - ～を買います
+vocabulary:
+  - kanji: 切符
+    hiragana: きっぷ
+    english: ticket
+    romaji: tbd
+  - kanji: ボタン
+    hiragana: ぼたん
+    english: button
+    romaji: tbd
+  - kanji: 画面
+    hiragana: がめん
+    english: screen
+    romaji: tbd
+  - kanji: 買う
+    hiragana: かう
+    english: to buy
+    romaji: tbd
+  - kanji: 片道
+    hiragana: かたみち
+    english: one-way
+    romaji: tbd
+  - kanji: 往復
+    hiragana: おうふく
+    english: round-trip
+    romaji: tbd
+  - kanji: 駅
+    hiragana: えき
+    english: station
+    romaji: tbd
+  - kanji: いくら
+    hiragana: いくら
+    english: how much
+    romaji: tbd
+  - kanji: 押す
+    hiragana: おす
+    english: to press
+    romaji: tbd
+  - kanji: 選ぶ
+    hiragana: えらぶ
+    english: to choose
+    romaji: tbd
+practiceLines:
+  - kanji: 切符を買います。
+    hiragana: きっぷをかいます。
+    english: I buy a ticket.
+    romaji: tbd
+  - kanji: 片道切符を買います。
+    hiragana: かたみきっぷをかいます。
+    english: I buy a one-way ticket.
+    romaji: tbd
+  - kanji: 往復切符を買います。
+    hiragana: おうふくきっぷをかいます。
+    english: I buy a round-trip ticket.
+    romaji: tbd
+  - kanji: ボタンを押します。
+    hiragana: ぼたんをおします。
+    english: I press the button.
+    romaji: tbd
+  - kanji: 画面を見ます。
+    hiragana: がめんをみます。
+    english: I look at the screen.
+    romaji: tbd
+  - kanji: 切符はいくらですか。
+    hiragana: きっぷはいくらですか。
+    english: How much is the ticket?
+    romaji: tbd
+  - kanji: 駅に行きます。
+    hiragana: えきにいきます。
+    english: I go to the station.
+    romaji: tbd
+  - kanji: 切符を選びます。
+    hiragana: きっぷをえらびます。
+    english: I choose a ticket.
+    romaji: tbd
+  - kanji: 画面をタッチします。
+    hiragana: がめんをたっちします。
+    english: I touch the screen.
+    romaji: tbd
+  - kanji: 会社へ行きます。
+    hiragana: かいしゃへいきます。
+    english: I go to the company.
+    romaji: tbd
+activities:
+  - id: n5-44-ticket-type-choice
+    type: multiple_choice
+    prompt: Choose the correct word for "one-way".
+    options:
+      - id: opt-1
+        choice:
+          kanji: 片道
+          hiragana: かたみち
+          english: one-way
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct! 片道 (katamichi) is one-way.
+      - id: opt-2
+        choice:
+          kanji: 往復
+          hiragana: おうふく
+          english: round-trip
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. 往復 (ofuku) is round-trip.
+      - id: opt-3
+        choice:
+          kanji: 切符
+          hiragana: きっぷ
+          english: ticket
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. 切符 (kippu) is ticket.
+  - id: n5-44-button-press-builder
+    type: sentence_builder
+    prompt: Build_  Press the button.
+    target:
+      kanji: ボタンを押します。
+      hiragana: ぼたんをおします。
+      english: Press the button.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: ボタンを
+          hiragana: ぼたんを
+          english: the button
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 押します。
+          hiragana: おします。
+          english: press.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Great!
+  - id: n5-44-screen-look-choice
+    type: multiple_choice
+    prompt: Which sentence means "Look at the screen"?
+    options:
+      - id: n5-44-screen-correct
+        choice:
+          kanji: 画面を見ます。
+          hiragana: がめんをみます。
+          english: Look at the screen.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-44-screen-distractor-1
+        choice:
+          kanji: 画面を買います。
+          hiragana: がめんをかいます。
+          english: Buy the screen.
+          romaji: tbd
+        isCorrect: false
+        feedback: You don't buy the screen!
+      - id: n5-44-screen-distractor-2
+        choice:
+          kanji: 画面を押します。
+          hiragana: がめんをおします。
+          english: Press the screen.
+          romaji: tbd
+        isCorrect: false
+        feedback: While you might touch it, "look at" is 見ます.
+  - id: n5-44-ticket-price-particle
+    type: particle_sniper
+    prompt: Choose the particle for "How much is the ticket?".
+    target:
+      kanji: 切符はいくらですか。
+      hiragana: きっぷはいくらですか。
+      english: How much is the ticket?
+      romaji: tbd
+    beforeGap:
+      kanji: 切符
+      hiragana: きっぷ
+      english: ticket
+      romaji: tbd
+    afterGap:
+      kanji: いくらですか。
+      hiragana: いくらですか。
+      english: how much is it?
+      romaji: tbd
+    choices:
+      - particle: は
+        romaji: wa
+        isCorrect: true
+        explanation: は marks the topic.
+        id: n5-44-wa
+        feedback: Correct!
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を is for direct objects.
+        id: n5-44-o
+        feedback: Incorrect.
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に is for time or location.
+        id: n5-44-ni
+        feedback: Incorrect.
+  - id: n5-44-buy-ticket-choice
+    type: multiple_choice
+    prompt: Choose "I buy a ticket."
+    options:
+      - id: n5-44-buy-correct
+        choice:
+          kanji: 切符を買います。
+          hiragana: きっぷをかいます。
+          english: I buy a ticket.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-44-buy-distractor-1
+        choice:
+          kanji: 切符を買います。
+          hiragana: きっぷはかいます。
+          english: As for the ticket, I buy.
+          romaji: tbd
+        isCorrect: false
+        feedback: While grammatically possible, を is the standard object marker here.
+      - id: n5-44-buy-distractor-2
+        choice:
+          kanji: 切符を買います。
+          hiragana: きっぷに買います。
+          english: I buy with a ticket.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect particle.
+  - id: n5-44-roundtrip-choice
+    type: multiple_choice
+    prompt: How do you say "round-trip"?
+    options:
+      - id: n5-44-roundtrip-correct
+        choice:
+          kanji: 往復
+          hiragana: おうふく
+          english: round-trip
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-44-roundtrip-distractor-1
+        choice:
+          kanji: 片道
+          hiragana: かたみち
+          english: one-way
+          romaji: tbd
+        isCorrect: false
+        feedback: That is one-way.
+      - id: n5-44-roundtrip-distractor-2
+        choice:
+          kanji: 切符
+          hiragana: きっぷ
+          english: ticket
+          romaji: tbd
+        isCorrect: false
+        feedback: That is ticket.
+  - id: n5-44-station-choice
+    type: multiple_choice
+    prompt: What is "station"?
+    options:
+      - id: n5-44-station-correct
+        choice:
+          kanji: 駅
+          hiragana: えき
+          english: station
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-44-station-distractor-1
+        choice:
+          kanji: 会社
+          hiragana: かいしゃ
+          english: company
+          romaji: tbd
+        isCorrect: false
+        feedback: That is company.
+      - id: n5-44-station-distractor-2
+        choice:
+          kanji: 学校
+          hiragana: がっこう
+          english: school
+          romaji: tbd
+        isCorrect: false
+        feedback: That is school.
+  - id: n5-44-choose-builder
+    type: sentence_builder
+    prompt: Build_  I choose a ticket.
+    target:
+      kanji: 切符を選びます。
+      hiragana: きっぷをえらびます。
+      english: I choose a ticket.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 切符を
+          hiragana: きっぷを
+          english: a ticket
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 選びます。
+          hiragana: えらびます。
+          english: choose.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Nice!
+  - id: n5-44-how-much-choice
+    type: multiple_choice
+    prompt: Choose "How much?".
+    options:
+      - id: n5-44-howmuch-correct
+        choice:
+          kanji: いくら
+          hiragana: いくら
+          english: how much
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n5-44-howmuch-distractor-1
+        choice:
+          kanji: 何
+          hiragana: なに
+          english: what
+          romaji: tbd
+        isCorrect: false
+        feedback: That is "what".
+      - id: n5-44-howmuch-distractor-2
+        choice:
+          kanji: 誰
+          hiragana: だれ
+          english: who
+          romaji: tbd
+        isCorrect: false
+        feedback: That is "who".
+  - id: n5-44-one-way-builder
+    type: sentence_builder
+    prompt: Build_  One-way ticket.
+    target:
+      kanji: 片道切符です。
+      hiragana: かたみきっぷです。
+      english: It is a one-way ticket.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 片道
+          hiragana: かたみち
+          english: one-way
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 切符
+          hiragana: きっぷ
+          english: ticket
+          romaji: tbd
+      - id: t3
+        line:
+          kanji: です。
+          hiragana: です。
+          english: is.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Correct!

@@ -1,0 +1,405 @@
+id: N4-39
+level: N4
+title: Expressing Hopes and Desires (希望と願望)
+scenario: Talking about things you want to do or try in the future, such as
+  travel destinations or food you want to taste.
+canDoStatements:
+  - Express a desire to do something using ～たい.
+  - Express a desire to try doing something using ～てみたい.
+  - Talk about future dreams or goals.
+culturalNotes:
+  - In Japan, expressing desires politely is important. When talking to
+    superiors, instead of ～たい, it is often more polite to use ～たいと思っています to show
+    that it is a thought or intention rather than a direct demand.
+grammarDetails:
+  - pattern: ～たい
+    meaning: Expresses a desire to do an action.
+    example:
+      kanji: 日本に行きたいです。
+      hiragana: にほんにいきたいです。
+      english: I want to go to Japan.
+      romaji: tbd
+  - pattern: ～てみたい
+    meaning: Expresses a desire to try doing something to see what it is like.
+    example:
+      kanji: 刺身を食べてみたいです。
+      hiragana: さしみをたべてみたいです。
+      english: I want to try eating sashimi.
+      romaji: tbd
+grammarPoints:
+  - ～たい
+  - ～てみたい
+vocabulary:
+  - kanji: 行きたい
+    hiragana: いきたい
+    english: want to go
+    romaji: tbd
+  - kanji: 食べたい
+    hiragana: たべたい
+    english: want to eat
+    romaji: tbd
+  - kanji: 見てみたい
+    hiragana: みてみたい
+    english: want to try seeing
+    romaji: tbd
+  - kanji: 泳ぎたい
+    hiragana: およぎたい
+    english: want to swim
+    romaji: tbd
+  - kanji: 日本料理
+    hiragana: にほんりょうり
+    english: Japanese food
+    romaji: tbd
+  - kanji: 富士山
+    hiragana: ふじさん
+    english: Mt. Fuji
+    romaji: tbd
+  - kanji: 温泉
+    hiragana: おんせん
+    english: hot spring
+    romaji: tbd
+  - kanji: 試す
+    hiragana: ためす
+    english: to try
+    romaji: tbd
+  - kanji: 願う
+    hiragana: ねがう
+    english: to wish/hope
+    romaji: tbd
+  - kanji: 夢
+    hiragana: ゆめ
+    english: dream
+    romaji: tbd
+  - kanji: 買い物したい
+    hiragana: かいものしたい
+    english: want to shop
+    romaji: tbd
+  - kanji: 会いたい
+    hiragana: あいたい
+    english: want to meet
+    romaji: tbd
+practiceLines:
+  - kanji: 日本に行きたいです。
+    hiragana: にほんにいきたいです。
+    english: I want to go to Japan.
+    romaji: tbd
+  - kanji: 刺身を食べてみたいです。
+    hiragana: さしみをたべてみたいです。
+    english: I want to try eating sashimi.
+    romaji: tbd
+  - kanji: 富士山を見てみたいです。
+    hiragana: ふじさんをみてみたいです。
+    english: I want to try seeing Mt. Fuji.
+    romaji: tbd
+  - kanji: 温泉に行きたいです。
+    hiragana: おんせんにいきたいです。
+    english: I want to go to a hot spring.
+    romaji: tbd
+  - kanji: 新しい服を買いたいです。
+    hiragana: あたらしいふくをかいたいです。
+    english: I want to buy new clothes.
+    romaji: tbd
+  - kanji: 日本語を話してみたいです。
+    hiragana: にほんごをはなしてみたいです。
+    english: I want to try speaking Japanese.
+    romaji: tbd
+  - kanji: ピアノを弾きたいです。
+    hiragana: ぴあのをひきたいです。
+    english: I want to play the piano.
+    romaji: tbd
+  - kanji: 友達に会いたいです。
+    hiragana: ともだちにあいたいです。
+    english: I want to meet my friend.
+    romaji: tbd
+  - kanji: 美味しい料理を作りたいです。
+    hiragana: おいしいりょうりをくりたいです。
+    english: I want to make delicious food.
+    romaji: tbd
+  - kanji: もっと泳ぎたいです。
+    hiragana: もっとおよぎたいです。
+    english: I want to swim more.
+    romaji: tbd
+activities:
+  - id: n4-39-travel-builder
+    type: sentence_builder
+    prompt: Build_ "I want to go to Japan."
+    target:
+      kanji: 日本に行きたいです。
+      hiragana: にほんにいきたいです。
+      english: I want to go to Japan.
+      romaji: tbd
+    tokens:
+      - id: nihon-ni
+        line:
+          kanji: 日本に
+          hiragana: にほんに
+          english: to Japan
+          romaji: tbd
+      - id: ikitai-desu
+        line:
+          kanji: 行きたいです。
+          hiragana: いきたいです。
+          english: want to go.
+          romaji: tbd
+    solutionTokenIds:
+      - nihon-ni
+      - ikitai-desu
+    feedback: Excellent!
+  - id: n4-39-food-builder
+    type: sentence_builder
+    prompt: Build_ "I want to try eating sashimi."
+    target:
+      kanji: 刺身を食べてみたいです。
+      hiragana: さしみをたべてみたいです。
+      english: I want to try eating sashimi.
+      romaji: tbd
+    tokens:
+      - id: sashimi-o
+        line:
+          kanji: 刺身を
+          hiragana: さしみを
+          english: sashimi (object)
+          romaji: tbd
+      - id: tabete-mitai
+        line:
+          kanji: 食べてみたいです。
+          hiragana: たべてみたいです。
+          english: want to try eating.
+          romaji: tbd
+    solutionTokenIds:
+      - sashimi-o
+      - tabete-mitai
+    feedback: Great!
+  - id: n4-39-view-choice
+    type: multiple_choice
+    prompt: Which sentence means 'I want to try seeing Mt. Fuji'?
+    listeningCue:
+      kanji: 富士山を見てみたいです。
+      hiragana: ふじさんをみてみたいです。
+      english: I want to try seeing Mt. Fuji.
+      romaji: tbd
+    options:
+      - id: n4-39-view-correct
+        choice:
+          kanji: 富士山を見てみたいです。
+          hiragana: ふじさんをみてみたいです。
+          english: I want to try seeing Mt. Fuji.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-39-view-distractor-1
+        choice:
+          kanji: 富士山を見たいです。
+          hiragana: ふじさんをみたいです。
+          english: I want to see Mt. Fuji.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is 'want to see', not 'want to try seeing'.
+      - id: n4-39-view-distractor-2
+        choice:
+          kanji: 富士山を見ました。
+          hiragana: ふじさんをみました。
+          english: I saw Mt. Fuji.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is past tense.
+  - id: n4-39-hotspring-builder
+    type: sentence_builder
+    prompt: Build_ "I want to go to a hot spring."
+    target:
+      kanji: 温泉に行きたいです。
+      hiragana: おんせんにいきたいです。
+      english: I want to go to a hot spring.
+      romaji: tbd
+    tokens:
+      - id: onsen-ni
+        line:
+          kanji: 温泉に
+          hiragana: おんせんに
+          english: to a hot spring
+          romaji: tbd
+      - id: ikitai-desu
+        line:
+          kanji: 行きたいです。
+          hiragana: いきたいです。
+          english: want to go.
+          romaji: tbd
+    solutionTokenIds:
+      - onsen-ni
+      - ikitai-desu
+    feedback: Nice!
+  - id: n4-39-shopping-choice
+    type: multiple_choice
+    prompt: Which phrase expresses 'I want to go shopping'?
+    options:
+      - id: n4-39-shop-correct
+        choice:
+          kanji: 買い物に行きたいです。
+          hiragana: かいものにいきたいです。
+          english: I want to go shopping.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-39-shop-distractor-1
+        choice:
+          kanji: 買い物をしてみたいです。
+          hiragana: かいものをしてみたいです。
+          english: I want to try shopping.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is 'want to try shopping', which is also okay but 'go shopping'
+          is more common for the prompt.
+      - id: n4-39-shop-distractor-2
+        choice:
+          kanji: 買い物があります。
+          hiragana: かいものがあります。
+          english: There is shopping.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a statement of existence.
+  - id: n4-39-piano-builder
+    type: sentence_builder
+    prompt: Build_ "I want to play the piano."
+    target:
+      kanji: ピアノを弾きたいです。
+      hiragana: ぴあのをひきたいです。
+      english: I want to play the piano.
+      romaji: tbd
+    tokens:
+      - id: piano-o
+        line:
+          kanji: ピアノを
+          hiragana: ぴあのを
+          english: the piano (object)
+          romaji: tbd
+      - id: hikitai-desu
+        line:
+          kanji: 弾きたいです。
+          hiragana: ひきたいです。
+          english: want to play.
+          romaji: tbd
+    solutionTokenIds:
+      - piano-o
+      - hikitai-desu
+    feedback: Correct!
+  - id: n4-39-meet-builder
+    type: sentence_builder
+    prompt: Build_ "I want to meet my friend."
+    target:
+      kanji: 友達に会いたいです。
+      hiragana: ともだちにあいたいです。
+      english: I want to meet my friend.
+      romaji: tbd
+    tokens:
+      - id: tomodachi-ni
+        line:
+          kanji: 友達に
+          hiragana: ともだちに
+          english: my friend (target)
+          romaji: tbd
+      - id: aitai-desu
+        line:
+          kanji: 会いたいです。
+          hiragana: あいたいです。
+          english: want to meet.
+          romaji: tbd
+    solutionTokenIds:
+      - tomodachi-ni
+      - aitai-desu
+    feedback: Good!
+  - id: n4-39-cooking-choice
+    type: multiple_choice
+    prompt: Which sentence means 'I want to try making delicious food'?
+    options:
+      - id: n4-39-cook-correct
+        choice:
+          kanji: 美味しい料理を作ってみたいです。
+          hiragana: おいしいりょうりをつくってみたいです。
+          english: I want to try making delicious food.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-39-cook-distractor-1
+        choice:
+          kanji: 美味しい料理を作ります。
+          hiragana: おいしいりょうりをつくります。
+          english: I will make delicious food.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a simple statement of intent/future.
+      - id: n4-39-cook-distractor-2
+        choice:
+          kanji: 美味しい料理が食べたいです。
+          hiragana: おいしいりょうりがたべたいです。
+          english: I want to eat delicious food.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is 'want to eat', not 'want to try making'.
+  - id: n4-39-swim-builder
+    type: sentence_builder
+    prompt: Build_ "I want to swim more."
+    target:
+      kanji: もっと泳ぎたいです。
+      hiragana: もっとおよぎたいです。
+      english: I want to swim more.
+      romaji: tbd
+    tokens:
+      - id: motto
+        line:
+          kanji: もっと
+          hiragana: もっと
+          english: more
+          romaji: tbd
+      - id: oyogitai-desu
+        line:
+          kanji: 泳ぎたいです。
+          hiragana: およぎたいです。
+          english: want to swim.
+          romaji: tbd
+    solutionTokenIds:
+      - motto
+      - oyogitai-desu
+    feedback: Well done!
+  - id: n4-39-dream-dialogue
+    type: dialogue_branch
+    prompt: Talk about your dream.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: A
+        line:
+          kanji: 将来、何をしたいですか。
+          hiragana: しょうらい、なにをしたいですか。
+          romaji: Shourai, nani o shitai desu ka.
+          english: What do you want to do in the future?
+        choices:
+          - id: choice-travel
+            response:
+              kanji: 日本を旅行してみたいです。
+              hiragana: にほんをりょこうしてみたいです。
+              romaji: Nihon o ryokou shite mitai desu.
+              english: I want to try traveling around Japan.
+            feedback: Great dream!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 15
+          - id: choice-music
+            response:
+              kanji: 音楽家になりたいです。
+              hiragana: おんがくかになりたいです。
+              romaji: Ongakuka ni naritai desu.
+              english: I want to become a musician.
+            feedback: That's wonderful!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 15
+      - id: node-end
+        speaker: B
+        line:
+          kanji: それは素晴らしい夢ですね。
+          hiragana: それはすばらしいゆめですね。
+          romaji: Sore wa subarashii yume desu ne.
+          english: That is a wonderful dream.
+        choices: []

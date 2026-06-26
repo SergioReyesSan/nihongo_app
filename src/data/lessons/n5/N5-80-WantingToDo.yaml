@@ -1,0 +1,389 @@
+id: N5-80
+level: N5
+title: Wanting To Do (したいこと)
+scenario: You are expressing things you want to do in your free time.
+canDoStatements:
+  - Express desire to perform an action using (～たいです).
+  - Use common verbs in the (～たい) form.
+culturalNotes:
+  - When you want to do something, you use a different grammar pattern (～たい -
+    tai).
+grammarDetails:
+  - pattern: (Verb Stem) + たいです
+    meaning: I want to (verb).
+    example:
+      kanji: 食べたいです。
+      hiragana: たべたいです。
+      english: I want to eat.
+      romaji: tbd
+grammarPoints:
+  - ～たいです
+vocabulary:
+  - kanji: 食べる
+    hiragana: たべる
+    english: to eat
+    romaji: tbd
+  - kanji: 飲む
+    hiragana: のむ
+    english: to drink
+    romaji: tbd
+  - kanji: 見る
+    hiragana: みる
+    english: to see/watch
+    romaji: tbd
+  - kanji: 行く
+    hiragana: いく
+    english: to go
+    romaji: tbd
+  - kanji: する
+    hiragana: する
+    english: to do
+    romaji: tbd
+  - kanji: 買う
+    hiragana: かう
+    english: to buy
+    romaji: tbd
+  - kanji: 寝る
+    hiragana: ねる
+    english: to sleep
+    romaji: tbd
+  - kanji: 読む
+    hiragana: よむ
+    english: to read
+    romaji: tbd
+  - kanji: 聞く
+    hiragana: きく
+    english: to listen/ask
+    romaji: tbd
+  - kanji: 会う
+    hiragana: あう
+    english: to meet
+    romaji: tbd
+practiceLines:
+  - kanji: 食べたいです。
+    hiragana: たべたいです。
+    english: I want to eat.
+    romaji: tbd
+  - kanji: 飲みたいです。
+    hiragana: のみたいです。
+    english: I want to drink.
+    romaji: tbd
+  - kanji: 見たいです。
+    hiragana: みたいです。
+    english: I want to see.
+    romaji: tbd
+  - kanji: 行きたいです。
+    hiragana: いきたいです。
+    english: I want to go.
+    romaji: tbd
+  - kanji: したいです。
+    hiragana: したいです。
+    english: I want to do.
+    romaji: tbd
+  - kanji: 買いたいです。
+    hiragana: かいたいです。
+    english: I want to buy.
+    romaji: tbd
+  - kanji: 寝たいです。
+    hiragana: ねたいです。
+    english: I want to sleep.
+    romaji: tbd
+  - kanji: 読みたいです。
+    hiragana: よみたいです。
+    english: I want to read.
+    romaji: tbd
+  - kanji: 聞きたいです。
+    hiragana: ききたいです。
+    english: I want to listen.
+    romaji: tbd
+  - kanji: 会いたいです。
+    hiragana: あいたいです。
+    english: I want to meet.
+    romaji: tbd
+activities:
+  - id: n5-80-eat-choice
+    type: multiple_choice
+    prompt: Which one means (I want to eat)?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 食べたいです。
+          hiragana: たべたいです。
+          english: I want to eat.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct! (食べ) is the stem of (食べる).
+      - id: opt-2
+        choice:
+          kanji: 食べます。
+          hiragana: たべます。
+          english: I eat.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is the polite present form, not (want to).
+      - id: opt-3
+        choice:
+          kanji: 食べたです。
+          hiragana: たべたです。
+          english: I ate.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is incorrect grammar for past tense.
+  - id: n5-80-go-builder
+    type: sentence_builder
+    prompt: Build (I want to go).
+    target:
+      kanji: 行きたいです。
+      hiragana: いきたいです。
+      english: I want to go.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 行き
+          hiragana: いき
+          english: go (stem)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: たいです。
+          hiragana: たいです。
+          english: want to.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Great job!
+  - id: n5-80-drink-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for (I want to drink water).
+    target:
+      kanji: 水を飲みたいです。
+      hiragana: みずをのみたいです。
+      english: I want to drink water.
+      romaji: tbd
+    beforeGap:
+      kanji: 水
+      hiragana: みず
+      english: water
+      romaji: tbd
+    afterGap:
+      kanji: 飲みたいです。
+      hiragana: のみたいです。
+      english: want to drink.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を (o) marks the object of the action.
+        id: n5-80-p1-0
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が (ga) is usually for subjects or states.
+        id: n5-80-p1-1
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に (ni) marks destination or time.
+        id: n5-80-p1-2
+        feedback: N/A
+  - id: n5-80-read-choice
+    type: multiple_choice
+    prompt: Which one means (I want to read)?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 読みます。
+          hiragana: よみます。
+          english: I read.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is (I read).
+      - id: opt-2
+        choice:
+          kanji: 読みたいです。
+          hiragana: よみたいです。
+          english: I want to read.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-3
+        choice:
+          kanji: 読んだです。
+          hiragana: よんだです。
+          english: I read (incorrect).
+          romaji: tbd
+        isCorrect: false
+        feedback: This is incorrect grammar.
+  - id: n5-80-buy-builder
+    type: sentence_builder
+    prompt: Build (I want to buy a book).
+    target:
+      kanji: 本を買いたいです。
+      hiragana: ほんをかいたいです。
+      english: I want to buy a book.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 本を
+          hiragana: ほんを
+          english: book (object marker)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 買いたいです。
+          hiragana: かいたいです。
+          english: want to buy.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Excellent!
+  - id: n5-80-meet-choice
+    type: multiple_choice
+    prompt: Which one means (I want to meet a friend)?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 友達に会いたいです。
+          hiragana: ともだちにあいたいです。
+          english: I want to meet a friend.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct! 会う uses に (ni) for the person met.
+      - id: opt-2
+        choice:
+          kanji: 友達を会いたいです。
+          hiragana: ともだちをあいたいです。
+          english: I want to meet a friend.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect particle. 会う typically uses に (ni).
+      - id: opt-3
+        choice:
+          kanji: 友達が会いたいです。
+          hiragana: ともだちがあいたいです。
+          english: A friend wants to meet.
+          romaji: tbd
+        isCorrect: false
+        feedback: This changes the subject.
+  - id: n5-80-watch-builder
+    type: sentence_builder
+    prompt: Build (I want to watch a movie).
+    target:
+      kanji: 映画を見たいです。
+      hiragana: えいがをみたいです。
+      english: I want to watch a movie.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 映画を
+          hiragana: えいがを
+          english: movie (object marker)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 見たいです。
+          hiragana: みたいです。
+          english: want to watch.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Good job!
+  - id: n5-80-sleep-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for (I want to sleep).
+    target:
+      kanji: 寝たいです。
+      hiragana: ねたいです。
+      english: I want to sleep.
+      romaji: tbd
+    beforeGap:
+      kanji: ​
+      hiragana: ​
+      english: ​
+      romaji: tbd
+    afterGap:
+      kanji: 寝たいです。
+      hiragana: ねたいです。
+      english: want to sleep.
+      romaji: tbd
+    choices:
+      - particle: ​
+        romaji: ​
+        isCorrect: true
+        explanation: No particle needed here.
+        id: n5-80-p4-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: No object is specified.
+        id: n5-80-p4-1
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: No destination is specified.
+        id: n5-80-p4-2
+        feedback: N/A
+  - id: n5-80-listen-choice
+    type: multiple_choice
+    prompt: Which one means (I want to listen to music)?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 音楽を聴きたいです。
+          hiragana: おんがくをききたいです。
+          english: I want to listen to music.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 音楽が聴きたいです。
+          hiragana: おんがくがききたいです。
+          english: I want to listen to music.
+          romaji: tbd
+        isCorrect: false
+        feedback: While (が) is possible, (を) is more common in this context.
+      - id: opt-3
+        choice:
+          kanji: 音楽を聴きます。
+          hiragana: おんがくをききます。
+          english: I listen to music.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is (I listen), not (I want to listen).
+  - id: n5-80-do-builder
+    type: sentence_builder
+    prompt: Build (I want to do homework).
+    target:
+      kanji: 宿題をしたいです。
+      hiragana: しゅくだいをしたいです。
+      english: I want to do homework.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 宿題を
+          hiragana: しゅくだいを
+          english: homework (object marker)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: したいです。
+          hiragana: したいです。
+          english: want to do.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Well done!

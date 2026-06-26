@@ -1,0 +1,399 @@
+id: N4-45
+level: N4
+title: Potential Form (可能形 - かのうけい)
+scenario: Talking about what you can or cannot do, such as skills, abilities, or
+  possibilities.
+canDoStatements:
+  - Express ability to do something using the potential form (～られる) or ～ができる.
+  - Discuss skills and what you are capable of.
+  - Talk about things you can't do.
+culturalNotes:
+  - In Japanese, the potential form is used to express ability. For some verbs,
+    ～ができる is more common, while for others, the potential verb form (e.g., 読める)
+    is used.
+grammarDetails:
+  - pattern: ～ができる
+    meaning: Expresses the ability to do something.
+    example:
+      kanji: 料理ができます。
+      hiragana: りょうりができます。
+      english: I can cook.
+      romaji: tbd
+  - pattern: ～られる (Potential Form)
+    meaning: Expresses the ability to do something (verb conjugation).
+    example:
+      kanji: 日本語が話せます。
+      hiragana: にほんごがはなせます。
+      english: I can speak Japanese.
+      romaji: tbd
+grammarPoints:
+  - ～ができる
+  - ～られる
+vocabulary:
+  - kanji: できる
+    hiragana: できる
+    english: can / be able to
+    romaji: tbd
+  - kanji: 泳げる
+    hiragana: およげる
+    english: can swim
+    romaji: tbd
+  - kanji: 書ける
+    hiragana: かける
+    english: can write
+    romaji: tbd
+  - kanji: 話せる
+    hiragana: はなせる
+    english: can speak
+    romaji: tbd
+  - kanji: 弾ける
+    hiragana: ひける
+    english: can play (instrument)
+    romaji: tbd
+  - kanji: 運転できる
+    hiragana: うんてんできる
+    english: can drive
+    romaji: tbd
+  - kanji: 料理ができる
+    hiragana: りょうりができる
+    english: can cook
+    romaji: tbd
+  - kanji: 英語ができる
+    hiragana: えいごができる
+    english: can speak English
+    romaji: tbd
+  - kanji: 歌える
+    hiragana: うたえる
+    english: can sing
+    romaji: tbd
+  - kanji: 走れる
+    hiragana: はしれる
+    english: can run
+    romaji: tbd
+  - kanji: 読める
+    hiragana: よめる
+    english: can read
+    romaji: tbd
+  - kanji: 聞ける
+    hiragana: きける
+    english: can hear/listen
+    romaji: tbd
+practiceLines:
+  - kanji: 料理ができます。
+    hiragana: りょうりができます。
+    english: I can cook.
+    romaji: tbd
+  - kanji: 日本語が話せます。
+    hiragana: にほんごがはなせます。
+    english: I can speak Japanese.
+    romaji: tbd
+  - kanji: 漢字が書けます。
+    hiragana: かんじがかけます。
+    english: I can write Kanji.
+    romaji: tbd
+  - kanji: ピアノが弾けます。
+    hiragana: ぴあのがひけます。
+    english: I can play the piano.
+    romaji: tbd
+  - kanji: 車を運転できます。
+    hiragana: くるまをうんてんできます。
+    english: I can drive a car.
+    romaji: tbd
+  - kanji: 英語ができます。
+    hiragana: えいごができます。
+    english: I can speak English.
+    romaji: tbd
+  - kanji: 歌を歌えます。
+    hiragana: うたをうたえます。
+    english: I can sing a song.
+    romaji: tbd
+  - kanji: 速く走れます。
+    hiragana: はやくはしれます。
+    english: I can run fast.
+    romaji: tbd
+  - kanji: 本を読めます。
+    hiragana: ほんをよめます。
+    english: I can read a book.
+    romaji: tbd
+  - kanji: 音楽を聞けます。
+    hiragana: おんがくをきけます。
+    english: I can listen to music.
+    romaji: tbd
+activities:
+  - id: n4-45-cook-builder
+    type: sentence_builder
+    prompt: Build_ "I can cook."
+    target:
+      kanji: 料理ができます。
+      hiragana: りょうりができます。
+      english: I can cook.
+      romaji: tbd
+    tokens:
+      - id: ryouri-ga
+        line:
+          kanji: 料理が
+          hiragana: りょうりが
+          english: cooking (object)
+          romaji: tbd
+      - id: dekimasu
+        line:
+          kanji: できます。
+          hiragana: できます。
+          english: can.
+          romaji: tbd
+    solutionTokenIds:
+      - ryouri-ga
+      - dekimasu
+    feedback: Excellent!
+  - id: n4-45-japanese-builder
+    type: sentence_builder
+    prompt: Build_ "I can speak Japanese."
+    target:
+      kanji: 日本語が話せます。
+      hiragana: にほんごがはなせます。
+      english: I can speak Japanese.
+      romaji: tbd
+    tokens:
+      - id: nihongo-ga
+        line:
+          kanji: 日本語が
+          hiragana: にほんごが
+          english: Japanese (subject)
+          romaji: tbd
+      - id: hanasemasu
+        line:
+          kanji: 話せます。
+          hiragana: はなせます。
+          english: can speak.
+          romaji: tbd
+    solutionTokenIds:
+      - nihongo-ga
+      - hanasemasu
+    feedback: Great!
+  - id: n4-45-kanji-choice
+    type: multiple_choice
+    prompt: Which sentence means 'I can write Kanji'?
+    options:
+      - id: n4-45-kanji-correct
+        choice:
+          kanji: 漢字が書けます。
+          hiragana: かんじがかけます。
+          english: I can write Kanji.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-45-kanji-distractor-1
+        choice:
+          kanji: 漢字を書きます。
+          hiragana: かんじをかきます。
+          english: I write Kanji.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a statement of fact, not ability.
+      - id: n4-45-kanji-distractor-2
+        choice:
+          kanji: 漢字が書けますか。
+          hiragana: かんじがかけますか。
+          english: Can you write Kanji?
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a question.
+  - id: n4-45-piano-builder
+    type: sentence_builder
+    prompt: Build_ "I can play the piano."
+    target:
+      kanji: ピアノが弾けます。
+      hiragana: ぴあのがひけます。
+      english: I can play the piano.
+      romaji: tbd
+    tokens:
+      - id: piano-ga
+        line:
+          kanji: ピアノが
+          hiragana: ぴあのが
+          english: the piano (subject/object in potential)
+          romaji: tbd
+      - id: hikemasu
+        line:
+          kanji: 弾けます。
+          hiragana: ひけます。
+          english: can play.
+          romaji: tbd
+    solutionTokenIds:
+      - piano-ga
+      - hikemasu
+    feedback: Nice!
+  - id: n4-45-drive-choice
+    type: multiple_choice
+    prompt: Which phrase means 'I can drive a car'?
+    options:
+      - id: n4-45-drive-correct
+        choice:
+          kanji: 車を運転できます。
+          hiragana: くるまをうんてんできます。
+          english: I can drive a car.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-45-drive-distractor-1
+        choice:
+          kanji: 車を運転します。
+          hiragana: くるまをうんてんします。
+          english: I drive a car.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a simple action, not ability.
+      - id: n4-45-drive-distractor-2
+        choice:
+          kanji: 車を運転したいです。
+          hiragana: くるまをうんてんしたいです。
+          english: I want to drive a car.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a desire, not ability.
+  - id: n4-45-sing-builder
+    type: sentence_builder
+    prompt: Build_ "I can sing a song."
+    target:
+      kanji: 歌を歌えます。
+      hiragana: うたをうたえます。
+      english: I can sing a song.
+      romaji: tbd
+    tokens:
+      - id: uta-o
+        line:
+          kanji: 歌を
+          hiragana: うたを
+          english: a song (object)
+          romaji: tbd
+      - id: utaemasu
+        line:
+          kanji: 歌えます。
+          hiragana: うたえます。
+          english: can sing.
+          romaji: tbd
+    solutionTokenIds:
+      - uta-o
+      - utaemasu
+    feedback: Great job!
+  - id: n4-45-read-builder
+    type: sentence_builder
+    prompt: Build_ "I can read a book."
+    target:
+      kanji: 本を読めます。
+      hiragana: ほんをよめます。
+      english: I can read a book.
+      romaji: tbd
+    tokens:
+      - id: hon-o
+        line:
+          kanji: 本を
+          hiragana: ほんを
+          english: a book (object)
+          romaji: tbd
+      - id: yomemasu
+        line:
+          kanji: 読めます。
+          hiragana: よめます。
+          english: can read.
+          romaji: tbd
+    solutionTokenIds:
+      - hon-o
+      - yomemasu
+    feedback: Correct!
+  - id: n4-45-english-choice
+    type: multiple_choice
+    prompt: Which sentence means 'I can speak English'?
+    options:
+      - id: n4-45-english-correct
+        choice:
+          kanji: 英語ができます。
+          hiragana: えいごができます。
+          english: I can speak English.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-45-english-distractor-1
+        choice:
+          kanji: 英語を話します。
+          hiragana: えいごをはなします。
+          english: I speak English.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a simple statement, not ability.
+      - id: n4-45-english-distractor-2
+        choice:
+          kanji: 英語を話したいです。
+          hiragana: えいごをはなしたいです。
+          english: I want to speak English.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a desire, not ability.
+  - id: n4-45-run-builder
+    type: sentence_builder
+    prompt: Build_ "I can run fast."
+    target:
+      kanji: 速く走れます。
+      hiragana: はやくはしれます。
+      english: I can run fast.
+      romaji: tbd
+    tokens:
+      - id: hayaku
+        line:
+          kanji: 速く
+          hiragana: はやく
+          english: fast
+          romaji: tbd
+      - id: hashiremasu
+        line:
+          kanji: 走れます。
+          hiragana: はしれます。
+          english: can run.
+          romaji: tbd
+    solutionTokenIds:
+      - hayaku
+      - hashiremasu
+    feedback: Well done!
+  - id: n4-45-ability-dialogue
+    type: dialogue_branch
+    prompt: Discuss your abilities.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: A
+        line:
+          kanji: ピアノが弾けますか。
+          hiragana: ぴあのがひけますか。
+          romaji: Piano ga hikemasu ka.
+          english: Can you play the piano?
+        choices:
+          - id: choice-yes
+            response:
+              kanji: はい、少し弾けます。
+              hiragana: はい、すこしひけます。
+              romaji: Hai, sukoshi hikemasu.
+              english: Yes, I can play a little.
+            feedback: That's impressive!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 15
+          - id: choice-no
+            response:
+              kanji: いいえ、弾けません。
+              hiragana: いいえ、ひけません。
+              romaji: Iie, hikemasen.
+              english: No, I cannot play it.
+            feedback: That's okay!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 0
+              xp: 5
+      - id: node-end
+        speaker: A
+        line:
+          kanji: そうですか。
+          hiragana: そうですか。
+          romaji: Sou desu ka.
+          english: I see.
+        choices: []

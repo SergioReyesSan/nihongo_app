@@ -1,0 +1,412 @@
+id: N4-96
+level: N4
+title: Making Small Complaints (小さな苦情)
+scenario: A review of N4 grammar used when expressing minor dissatisfaction or issues, such as noise, cleanliness, or delays, in a polite but clear manner.
+canDoStatements:
+- Use '～かもしれません' to suggest a possibility of a problem (e.g., "It might be noisy").
+- Use '～てほしい' to express a desire for something to change (e.g., "I want you to fix it").
+- Use '～ほうがいい' to give advice or suggest a solution to a problem.
+- Understand vocabulary related to dissatisfaction and improvement.
+culturalNotes:
+- In Japan, when making a complaint, it's often more effective and polite to frame it as a concern or a suggestion for improvement rather than a direct attack.
+grammarDetails:
+- pattern: ～かもしれません (might/perhaps), ～てほしい (want someone to do), ～ほうがいい (should)
+  meaning: might..., want someone to..., should...
+  example:
+    kanji: うるさいかもしれません。
+    hiragana: うるさいかもしれません。
+    romaji: Urusai kamo shiremasen.
+    english: It might be noisy.
+grammarPoints:
+- possibility, desire/request, advice
+vocabulary:
+- kanji: 少し
+  hiragana: すこし
+  romaji: sukoshi
+  english: a little
+- kanji: 困る
+  hiragana: こまる
+  romaji: komaru
+  english: to be troubled/in trouble
+- kanji: うるさい
+  hiragana: うるさい
+  romaji: urusai
+  english: noisy/annoying
+- kanji: 汚い
+  hiragana: きたない
+  romaji: kitanai
+  english: dirty/unclean
+- kanji: 遅い
+  hiragana: おそい
+  romaji: osoi
+  english: slow/late
+- kanji: 改善
+  hiragana: かいぜん
+  romaji: kaizen
+  english: improvement
+- kanji: 直す
+  hiragana: なおす
+  romaji: naosu
+  english: to fix/repair
+- kanji: 掃除
+  hiragana: そうじ
+  romaji: souji
+  english: cleaning
+- kanji: 静かに
+  hiragana: しずかに
+  romaji: shizuka ni
+  english: quietly
+- kanji: 変更
+  hiragana: へんこう
+  romaji: henkou
+  english: change
+practiceLines:
+- kanji: うるさいかもしれません。
+  hiragana: うるさいかもしれません。
+  romaji: Urusai kamo shiremasen.
+  english: It might be noisy.
+- kanji: 少し困っています。
+  hiragana: すこしこまっています。
+  romaji: Sukoshi komatte imasu.
+  english: I am a little troubled.
+- kanji: 掃除したほうがいいです。
+  hiragana: そうじしたほうがいいです。
+  romaji: Souji shita hou ga ii desu.
+  english: You should clean it.
+- kanji: 部屋が汚いです。
+  hiragana: へやがきたないです。
+  romaji: Heya ga kitanai desu.
+  english: The room is dirty.
+- kanji: 静かにしてほしいです。
+  hiragana: しずかにしてほしいです。
+  romaji: Shizuka ni shite hoshii desu.
+  english: I want you to be quiet.
+- kanji: 改善をお願いします。
+  hiragana: かいぜんをおねがいします。
+  romaji: Kaizen o onegai shimasu.
+  english: Improvement, please.
+- kanji: 遅いので困ります。
+  hiragana: おそいのでこまります。
+  romaji: Osoi node komarimasu.
+  english: Because it is slow, I am troubled.
+- kanji: 少し直してほしいです。
+  hiragana: すこしなおしてほしいです。
+  romaji: Sukoshi naoshite hoshii desu.
+  english: I want you to fix it a little.
+- kanji: 部屋を掃除してください。
+  hiragana: へやをそうじしてください。
+  romaji: Heya o souji shite kudasai.
+  english: Please clean the room.
+- kanji: 変更したほうがいいです。
+  hiragana: へんこうしたほうがいいです。
+  romaji: Henkou shita hou ga ii desu.
+  english: You should change it.
+activities:
+- id: n4-96-possibility-choice
+  type: multiple_choice
+  prompt: Which sentence expresses a possibility/uncertainty?
+  options:
+  - id: poss-correct
+    choice:
+      kanji: うるさいかもしれません。
+      hiragana: うるさいかもしれません。
+      romaji: Urusai kamo shiremasen.
+      english: It might be noisy.
+    isCorrect: true
+    feedback: Correct!
+  - id: poss-distractor-1
+    choice:
+      kanji: うるさいです。
+      hiragana: うるさいです。
+      romaji: Urusai desu.
+      english: It is noisy.
+    isCorrect: false
+    feedback: This is a direct statement, not a possibility.
+  - id: poss-distractor-2
+    choice:
+      kanji: うるさいです。
+      hiragana: うるさいです。
+      romaji: Urusai desu.
+      english: It is noisy.
+    isCorrect: false
+    feedback: This is a direct statement, not a possibility.
+- id: n4-96-desire-builder
+  type: sentence_builder
+  prompt: Build_ "I want you to be quiet."
+  target:
+    kanji: 静かにしてほしいです。
+    hiragana: しずかにしてほしいです。
+    romaji: Shizuka ni shite hoshii desu.
+    english: I want you to be quiet.
+  tokens:
+  - id: shizuka-ni
+    line:
+      kanji: 静かに
+      hiragana: しずかに
+      romaji: Shizuka ni
+      english: quietly
+  - id: shite-hoshii
+    line:
+      kanji: してほしい
+      hiragana: してほしい
+      romaji: shite hoshii
+      english: want (someone) to do
+  - id: desu
+    line:
+      kanji: です。
+      hiragana: です。
+      romaji: desu.
+      english: is.
+  solutionTokenIds:
+  - shizuka-ni
+  - shite-hoshii
+  - desu
+  feedback: Correct!
+- id: n4-96-advice-sniper
+  type: particle_sniper
+  prompt: "Select the correct particle: 'You should [do] cleaning.'"
+  target:
+    kanji: 掃除したほうがいいです。
+    hiragana: そうじしたほうがいいです。
+    romaji: Souji shita hou ga ii desu.
+    english: You should clean.
+  beforeGap:
+    kanji: 掃除した
+    hiragana: そうじした
+    romaji: Souji shita
+    english: having cleaned
+  afterGap:
+    kanji: ほうがいいです。
+    hiragana: ほうがいいです。
+    romaji: hou ga ii desu.
+    english: is better/should.
+  choices:
+  - particle: ほう
+    romaji: hou
+    isCorrect: true
+    explanation: Correct! ほうが indicates the preferred option in advice.
+    id: n4-96-sniper-0
+    feedback: Correct!
+  - particle: を
+    romaji: o
+    isCorrect: false
+    explanation: を marks an object.
+    id: n4-96-sniper-1
+    feedback: Try again.
+- id: n4-96-complaint-dialogue
+  type: dialogue_branch
+  prompt: Making a complaint about noise.
+  openingNodeId: node-start
+  nodes:
+  - id: node-start
+    speaker: You
+    line:
+      kanji: すみません、少しうるさいです。
+      hiragana: すみません、すこしうるさいです。
+      romaji: Sumimasen, sukoshi urusai desu.
+      english: Excuse me, it's a little noisy.
+    choices:
+    - id: choice-ask-quiet
+      response:
+        kanji: 静かにしてほしいです。
+        hiragana: しずかにしてほしいです。
+        romaji: Shizuka ni shite hoshii desu.
+        english: I want you to be quiet.
+      feedback: Clear request.
+      nextNodeId: node-end
+      scoreModifier:
+        hearts: 1
+        xp: 15
+    - id: choice-suggest-fix
+      response:
+        kanji: 窓を閉めていただけませんか。
+        hiragana: まどをしめていただけませんか。
+        romaji: Mado o shimete itadakemasen ka.
+        english: Could you please close the window?
+      feedback: Very polite.
+      nextNodeId: node-end
+      scoreModifier:
+        hearts: 1
+        xp: 15
+  - id: node-end
+    speaker: Staff
+    line:
+      kanji: はい、すぐに対処します。
+      hiragana: はい、すぐに対処します。
+      romaji: Hai, sugu ni taisho shimasu.
+      english: Yes, I will handle it immediately.
+    choices: []
+- id: n4-96-dirty-reading
+  type: reading_matrix
+  prompt: Read the complaint and answer.
+  passage:
+  - kanji: 部屋が汚いです。
+    hiragana: へやがきたないです。
+    romaji: Heya ga kitanai desu.
+    english: The room is dirty.
+  - kanji: 掃除をお願いしたいです。
+    hiragana: そういをおねがいしたいです。
+    romaji: Souji o onegai shitai desu.
+    english: I want to request cleaning.
+  questions:
+  - id: read-q1
+    prompt: What is the problem with the room?
+    line:
+      kanji: 部屋はどうですか。
+      hiragana: へやはどうですか。
+      romaji: Heya wa dou desu ka.
+      english: How is the room?
+    options:
+    - id: opt-dirty
+      choice:
+        kanji: 汚い
+        hiragana: きたない
+        romaji: kitanai
+        english: Dirty
+      isCorrect: true
+      feedback: Correct!
+    - id: opt-clean
+      choice:
+        kanji: きれい
+        hiragana: きれい
+        romaji: kirei
+        english: Clean
+      isCorrect: false
+      feedback: Incorrect.
+- id: n4-96-improvement-builder
+  type: sentence_builder
+  prompt: Build_ "Please improve it."
+  target:
+    kanji: 改善をお願いします。
+    hiragana: かいぜんをおねがいします。
+    romaji: Kaizen o onegai shimasu.
+    english: Improvement, please.
+  tokens:
+  - id: kaizen-o
+    line:
+      kanji: 改善を
+      hiragana: かいぜんを
+      romaji: Kaizen o
+      english: improvement (object)
+  - id: onegai-shimasu
+    line:
+      kanji: お願いします。
+      hiragana: おねがいします。
+      romaji: onegai shimasu.
+      english: please request.
+  solutionTokenIds:
+  - kaizen-o
+  - onegai-shimasu
+  feedback: Correct!
+- id: n4-96-slow-choice
+  type: multiple_choice
+  prompt: Which sentence means 'It is slow (and thus problematic)'?
+  options:
+  - id: slow-correct
+    choice:
+      kanji: 遅いので困ります。
+      hiragana: おそいのでこまります。
+      romaji: Osoi node komarimasu.
+      english: Because it is slow, I am troubled.
+    isCorrect: true
+    feedback: Correct!
+  - id: slow-distractor-1
+    choice:
+      kanji: 遅いです。
+      hiragana: おそいです。
+      romaji: Osoi desu.
+      english: It is slow.
+    isCorrect: false
+    feedback: This is just a statement.
+  - id: slow-distractor-2
+    choice:
+      kanji: 遅いほうがいいです。
+      hiragana: おそいほうがいいです。
+      romaji: Osoi hou ga ii desu.
+      english: It is better to be slow.
+    isCorrect: false
+    feedback: This is advice.
+- id: n4-96-noisy-sniper
+  type: particle_sniper
+  prompt: "Select the correct particle: 'The room [is] noisy.'"
+  target:
+    kanji: 部屋がうるさいです。
+    hiragana: へやがうるさいです。
+    romaji: Heya ga urusai desu.
+    english: The room is noisy.
+  beforeGap:
+    kanji: 部屋
+    hiragana: へや
+    romaji: Heya
+    english: room
+  afterGap:
+    kanji: がうるさいです。
+    hiragana: がうるさいです。
+    romaji: ga urusai desu.
+    english: is noisy.
+  choices:
+  - particle: が
+    romaji: ga
+    isCorrect: true
+    explanation: Correct! が marks the subject.
+    id: n4-96-sniper-0
+    feedback: Correct!
+  - particle: を
+    romaji: o
+    isCorrect: false
+    explanation: を marks an object.
+    id: n4-96-sniper-1
+    feedback: Try again.
+- id: n4-96-dirty-builder
+  type: sentence_builder
+  prompt: Build_ "The room is dirty."
+  target:
+    kanji: 部屋が汚いです。
+    hiragana: へやがきたないです。
+    romaji: Heya ga kitanai desu.
+    english: The room is dirty.
+  tokens:
+  - id: heya-ga
+    line:
+      kanji: 部屋が
+      hiragana: へやが
+      romaji: Heya ga
+      english: the room (subject)
+  - id: kitanai-desu
+    line:
+      kanji: 汚いです。
+      hiragana: きたないです。
+      romaji: kitanai desu.
+      english: is dirty.
+  solutionTokenIds:
+  - heya-ga
+  - kitanai-desu
+  feedback: Correct!
+- id: n4-96-fix-choice
+  type: multiple_choice
+  prompt: Which sentence means 'I want you to fix it'?
+  options:
+  - id: fix-correct
+    choice:
+      kanji: 直してほしいです。
+      hiragana: なおしてほしいです。
+      romaji: Naoshite hoshii desu.
+      english: I want you to fix it.
+    isCorrect: true
+    feedback: Correct!
+  - id: fix-distractor-1
+    choice:
+      kanji: 直してください。
+      hiragana: なおしてください。
+      romaji: Naoshite kudasai.
+      english: Please fix it.
+    isCorrect: false
+    feedback: This is a direct request, not a desire.
+  - id: fix-distractor-2
+    choice:
+      kanji: 直します。
+      hiragana: なおします。
+      romaji: Naoshimasu.
+      english: I will fix it.
+    isCorrect: false
+    feedback: This is an intention.

@@ -1,0 +1,409 @@
+id: N5-61
+level: N5
+title: Body Parts (体の部分)
+scenario: Expressing physical pain or discomfort in various parts of the body.
+canDoStatements:
+  - Express that a specific body part is hurting using (~ga itai desu).
+culturalNotes:
+  - When expressing pain to a doctor, using the (~ga itai desu) pattern is the
+    standard polite way.
+grammarDetails:
+  - pattern: ～が痛いです
+    meaning: (Something) hurts / is painful
+    example:
+      kanji: 頭が痛いです。
+      hiragana: あたまがいたいです。
+      english: My head hurts.
+      romaji: tbd
+grammarPoints:
+  - ～が痛いです
+vocabulary:
+  - kanji: 頭
+    hiragana: あたま
+    english: head
+    romaji: tbd
+  - kanji: 目
+    hiragana: め
+    english: eye
+    romaji: tbd
+  - kanji: 耳
+    hiragana: みみ
+    english: ear
+    romaji: tbd
+  - kanji: 口
+    hiragana: くち
+    english: mouth
+    romaji: tbd
+  - kanji: 鼻
+    hiragana: はな
+    english: nose
+    romaji: tbd
+  - kanji: 肩
+    hiragana: かた
+    english: shoulder
+    romaji: tbd
+  - kanji: 手
+    hiragana: て
+    english: hand
+    romaji: tbd
+  - kanji: 足
+    hiragana: あし
+    english: leg/foot
+    romaji: tbd
+  - kanji: お腹
+    hiragana: おなか
+    english: stomach
+    romaji: tbd
+  - kanji: 背中
+    hiragana: せなか
+    english: back
+    romaji: tbd
+  - kanji: 痛い
+    hiragana: いたい
+    english: painful/hurting
+    romaji: tbd
+  - kanji: が
+    hiragana: が
+    english: (subject marker)
+    romaji: tbd
+practiceLines:
+  - kanji: 頭が痛いです。
+    hiragana: あたまがいたいです。
+    english: My head hurts.
+    romaji: tbd
+  - kanji: 目が痛いです。
+    hiragana: めがいたいです。
+    english: My eyes hurt.
+    romaji: tbd
+  - kanji: 耳が痛いです。
+    hiragana: みみがいたいです。
+    english: My ears hurt.
+    romaji: tbd
+  - kanji: 口が痛いです。
+    hiragana: くちがいたいです。
+    english: My mouth hurts.
+    romaji: tbd
+  - kanji: 鼻が痛いです。
+    hiragana: はながいたいです。
+    english: My nose hurts.
+    romaji: tbd
+  - kanji: 肩が痛いです。
+    hiragana: かたがいたいです。
+    english: My shoulder hurts.
+    romaji: tbd
+  - kanji: 手が痛いです。
+    hiragana: てがいたいです。
+    english: My hand hurts.
+    romaji: tbd
+  - kanji: 足が痛いです。
+    hiragana: あしがいたいです。
+    english: My leg/foot hurts.
+    romaji: tbd
+  - kanji: お腹が痛いです。
+    hiragana: おなかがいたいです。
+    english: My stomach hurts.
+    romaji: tbd
+  - kanji: 背中が痛いです。
+    hiragana: せなかがいたいです。
+    english: My back hurts.
+    romaji: tbd
+activities:
+  - id: n5-61-head-choice
+    type: multiple_choice
+    prompt: How do you say "My head hurts?"
+    options:
+      - id: opt-1
+        choice:
+          kanji: 頭が痛いです。
+          hiragana: あたまがいたいです。
+          english: My head hurts.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 頭を痛いです。
+          hiragana: あたまをいたいです。
+          english: I hurt my head.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. Use が (ga) to indicate the part that is hurting.
+      - id: opt-3
+        choice:
+          kanji: 頭は痛いです。
+          hiragana: あたまはいたいです。
+          english: As for the head, it is painful.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. While grammatically possible in some contexts, が (ga) is
+          more natural for describing physical symptoms.
+  - id: n5-61-stomach-builder
+    type: sentence_builder
+    prompt: Build "My stomach hurts."
+    target:
+      kanji: お腹が痛いです。
+      hiragana: おなかがいたいです。
+      english: My stomach hurts.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: お腹が
+          hiragana: おなかが
+          english: stomach (subject)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 痛いです。
+          hiragana: いたいです。
+          english: hurts.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Well done!
+  - id: n5-61-hand-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "My hand hurts."
+    target:
+      kanji: 手が痛いです。
+      hiragana: てがいたいです。
+      english: My hand hurts.
+      romaji: tbd
+    beforeGap:
+      kanji: 手
+      hiragana: て
+      english: hand
+      romaji: tbd
+    afterGap:
+      kanji: 痛いです。
+      hiragana: いたいです。
+      english: hurts.
+      romaji: tbd
+    choices:
+      - particle: が
+        romaji: ga
+        isCorrect: true
+        explanation: が (ga) marks the subject of the sentence (the body part).
+        id: n5-61-p1-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を (o) marks the object.
+        id: n5-61-p1-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は (wa) marks the topic.
+        id: n5-61-p1-2
+        feedback: N/A
+  - id: n5-61-eye-choice
+    type: multiple_choice
+    prompt: Which one means "My eyes hurt?"
+    options:
+      - id: opt-1
+        choice:
+          kanji: 目が痛いです。
+          hiragana: めがいたいです。
+          english: My eyes hurt.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 目を痛いです。
+          hiragana: めをいたいです。
+          english: I hurt my eyes.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. Use が (ga) for symptoms.
+      - id: opt-3
+        choice:
+          kanji: 目が痛い。
+          hiragana: めがいたい。
+          english: My eyes hurt (informal).
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is too informal for most polite situations.
+  - id: n5-61-shoulder-builder
+    type: sentence_builder
+    prompt: Build "My shoulder hurts."
+    target:
+      kanji: 肩が痛いです。
+      hiragana: かたがいたいです。
+      english: My shoulder hurts.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 肩が
+          hiragana: かたが
+          english: shoulder (subject)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 痛いです。
+          hiragana: いたいです。
+          english: hurts.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Great job!
+  - id: n5-61-leg-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "My leg hurts."
+    target:
+      kanji: 足が痛いです。
+      hiragana: あしがいたいです。
+      english: My leg hurts.
+      romaji: tbd
+    beforeGap:
+      kanji: 足
+      hiragana: あし
+      english: leg/foot
+      romaji: tbd
+    afterGap:
+      kanji: 痛いです。
+      hiragana: いたいです。
+      english: hurts.
+      romaji: tbd
+    choices:
+      - particle: が
+        romaji: ga
+        isCorrect: true
+        explanation: が (ga) marks the subject.
+        id: n5-61-p2-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を (o) marks the object.
+        id: n5-61-p2-1
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に (ni) marks a location or time.
+        id: n5-61-p2-2
+        feedback: N/A
+  - id: n5-61-ear-choice
+    type: multiple_choice
+    prompt: Which sentence means "My ears hurt?"
+    options:
+      - id: opt-1
+        choice:
+          kanji: 耳が痛いです。
+          hiragana: みみがいたいです。
+          english: My ears hurt.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 耳は痛いです。
+          hiragana: みみはいたいです。
+          english: As for the ears, they are painful.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. が (ga) is more natural here.
+      - id: opt-3
+        choice:
+          kanji: 耳が痛かった。
+          hiragana: みみがいたかった。
+          english: My ears hurt (past, informal).
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is past tense and informal.
+  - id: n5-61-back-builder
+    type: sentence_builder
+    prompt: Build "My back hurts."
+    target:
+      kanji: 背中が痛いです。
+      hiragana: せなかがいたいです。
+      english: My back hurts.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 背中が
+          hiragana: せなかが
+          english: back (subject)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 痛いです。
+          hiragana: いたいです。
+          english: hurts.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Nice!
+  - id: n5-61-nose-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "My nose hurts."
+    target:
+      kanji: 鼻が痛いです。
+      hiragana: はながいたいです。
+      english: My nose hurts.
+      romaji: tbd
+    beforeGap:
+      kanji: 鼻
+      hiragana: はな
+      english: nose
+      romaji: tbd
+    afterGap:
+      kanji: 痛いです。
+      hiragana: いたいです。
+      english: hurts.
+      romaji: tbd
+    choices:
+      - particle: が
+        romaji: ga
+        isCorrect: true
+        explanation: が (ga) marks the subject.
+        id: n5-61-p3-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を (o) marks the object.
+        id: n5-61-p3-1
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に (ni) marks a location or time.
+        id: n5-61-p3-2
+        feedback: N/A
+  - id: n5-61-mouth-choice
+    type: multiple_choice
+    prompt: Which one means "My mouth hurts?"
+    options:
+      - id: opt-1
+        choice:
+          kanji: 口が痛いです。
+          hiragana: くちがいたいです。
+          english: My mouth hurts.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 口は痛いです。
+          hiragana: くちはいたいです。
+          english: As for the mouth, it is painful.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. Use が (ga) for symptoms.
+      - id: opt-3
+        choice:
+          kanji: 口が痛い。
+          hiragana: くちがいたい。
+          english: My mouth hurts (informal).
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is too informal.

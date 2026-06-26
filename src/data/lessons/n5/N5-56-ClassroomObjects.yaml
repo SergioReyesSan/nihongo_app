@@ -1,0 +1,442 @@
+id: N5-56
+level: N5
+title: Classroom Objects (教室の物)
+scenario: Identifying objects in a classroom using the (This is...) pattern.
+canDoStatements:
+  - Identify common classroom objects.
+  - Use the (Kore wa ... desu) pattern to name things.
+culturalNotes:
+  - When pointing at things in Japan, it is polite to use your whole hand or a
+    gentle gesture rather than just a finger.
+grammarDetails:
+  - pattern: これは～です
+    meaning: This is (something).
+    example:
+      kanji: これは机です。
+      hiragana: これはつくえです。
+      english: This is a desk.
+      romaji: tbd
+grammarPoints:
+  - これは～です
+vocabulary:
+  - kanji: 机
+    hiragana: つくえ
+    english: desk
+    romaji: tbd
+  - kanji: 椅子
+    hiragana: いす
+    english: chair
+    romaji: tbd
+  - kanji: 本
+    hiragana: ほん
+    english: book
+    romaji: tbd
+  - kanji: ペン
+    hiragana: ぺん
+    english: pen
+    romaji: tbd
+  - kanji: 消しゴム
+    hiragana: けしごむ
+    english: eraser
+    romaji: tbd
+  - kanji: ノート
+    hiragana: のーと
+    english: notebook
+    romaji: tbd
+  - kanji: 時計
+    hiragana: とけい
+    english: clock
+    romaji: tbd
+  - kanji: 窓
+    hiragana: まど
+    english: window
+    romaji: tbd
+  - kanji: ドア
+    hiragana: どあ
+    english: door
+    romaji: tbd
+  - kanji: 辞書
+    hiragana: じしょ
+    english: dictionary
+    romaji: tbd
+  - kanji: 鉛筆
+    hiragana: えんぴつ
+    english: pencil
+    romaji: tbd
+  - kanji: カバン
+    hiragana: かばん
+    english: bag
+    romaji: tbd
+  - kanji: これ
+    hiragana: これ
+    english: this
+    romaji: tbd
+  - kanji: は
+    hiragana: は
+    english: topic marker
+    romaji: tbd
+  - kanji: です
+    hiragana: です
+    english: is (polite)
+    romaji: tbd
+practiceLines:
+  - kanji: これは机です。
+    hiragana: これはつくえです。
+    english: This is a desk.
+    romaji: tbd
+  - kanji: これは椅子です。
+    hiragana: これはいすです。
+    english: This is a chair.
+    romaji: tbd
+  - kanji: これは本です。
+    hiragana: これはほんです。
+    english: This is a book.
+    romaji: tbd
+  - kanji: これはペンです。
+    hiragana: これはぺんです。
+    english: This is a pen.
+    romaji: tbd
+  - kanji: これは消しゴムです。
+    hiragana: これはけしごむです。
+    english: This is an eraser.
+    romaji: tbd
+  - kanji: これはノートです。
+    hiragana: これはのーとです。
+    english: This is a notebook.
+    romaji: tbd
+  - kanji: これは時計です。
+    hiragana: これはとけいです。
+    english: This is a clock.
+    romaji: tbd
+  - kanji: これは窓です。
+    hiragana: これはまどです。
+    english: This is a window.
+    romaji: tbd
+  - kanji: これはドアです。
+    hiragana: これはどあです。
+    english: This is a door.
+    romaji: tbd
+  - kanji: これは辞書です。
+    hiragana: これはじしょです。
+    english: This is a dictionary.
+    romaji: tbd
+activities:
+  - id: n5-56-desk-choice
+    type: multiple_choice
+    prompt: How do you say "This is a desk"?
+    options:
+      - id: opt-1
+        choice:
+          kanji: これは机です。
+          hiragana: これはつくえです。
+          english: This is a desk.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: これは椅子です。
+          hiragana: これはいすです。
+          english: This is a chair.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This means "This is a chair."
+      - id: opt-3
+        choice:
+          kanji: これは本です。
+          hiragana: これはほんです。
+          english: This is a book.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This means "This is a book."
+  - id: n5-56-eraser-builder
+    type: sentence_builder
+    prompt: Build "This is an eraser."
+    target:
+      kanji: これは消しゴムです。
+      hiragana: これはけしごむです。
+      english: This is an eraser.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: これは
+          hiragana: これは
+          english: this (topic)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 消しゴム
+          hiragana: けしごむ
+          english: eraser
+          romaji: tbd
+      - id: t3
+        line:
+          kanji: です。
+          hiragana: です。
+          english: is.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Great job!
+  - id: n5-56-pen-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "This is a pen."
+    target:
+      kanji: これはペンです。
+      hiragana: これはぺんです。
+      english: This is a pen.
+      romaji: tbd
+    beforeGap:
+      kanji: これ
+      hiragana: これ
+      english: this
+      romaji: tbd
+    afterGap:
+      kanji: ペンです。
+      hiragana: ぺんです。
+      english: is a pen.
+      romaji: tbd
+    choices:
+      - particle: は
+        romaji: wa
+        isCorrect: true
+        explanation: は (wa) marks the topic.
+        id: n5-56-p1-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を (o) marks an object.
+        id: n5-56-p1-1
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が (ga) marks a subject.
+        id: n5-56-p1-2
+        feedback: N/A
+  - id: n5-56-clock-choice
+    type: multiple_choice
+    prompt: Which sentence means "This is a clock"?
+    options:
+      - id: opt-1
+        choice:
+          kanji: これは時計です。
+          hiragana: これはとけいです。
+          english: This is a clock.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: これは窓です。
+          hiragana: これはまどです。
+          english: This is a window.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This means "This is a window."
+      - id: opt-3
+        choice:
+          kanji: これはドアです。
+          hiragana: これはどあです。
+          english: This is a door.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This means "This is a door."
+  - id: n5-56-notebook-builder
+    type: sentence_builder
+    prompt: Build "This is a notebook."
+    target:
+      kanji: これはノートです。
+      hiragana: これはのーとです。
+      english: This is a notebook.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: これは
+          hiragana: これは
+          english: this (topic)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: ノート
+          hiragana: のーと
+          english: notebook
+          romaji: tbd
+      - id: t3
+        line:
+          kanji: です。
+          hiragana: です。
+          english: is.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Well done!
+  - id: n5-56-dictionary-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "This is a dictionary."
+    target:
+      kanji: これは辞書です。
+      hiragana: これはじしょです。
+      english: This is a dictionary.
+      romaji: tbd
+    beforeGap:
+      kanji: これ
+      hiragana: これ
+      english: this
+      romaji: tbd
+    afterGap:
+      kanji: 辞書です。
+      hiragana: じしょです。
+      english: is a dictionary.
+      romaji: tbd
+    choices:
+      - particle: は
+        romaji: wa
+        isCorrect: true
+        explanation: は (wa) marks the topic.
+        id: n5-56-p2-0
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に (ni) is for time/location.
+        id: n5-56-p2-1
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を (o) marks an object.
+        id: n5-56-p2-2
+        feedback: N/A
+  - id: n5-56-pencil-choice
+    type: multiple_choice
+    prompt: How do you say "This is a pencil"?
+    options:
+      - id: opt-1
+        choice:
+          kanji: これは鉛筆です。
+          hiragana: これはえんぴつです。
+          english: This is a pencil.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: これはペンです。
+          hiragana: これはぺんです。
+          english: This is a pen.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This means "This is a pen."
+      - id: opt-3
+        choice:
+          kanji: これは本です。
+          hiragana: これはほんです。
+          english: This is a book.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This means "This is a book."
+  - id: n5-56-bag-builder
+    type: sentence_builder
+    prompt: Build "This is a bag."
+    target:
+      kanji: これはカバンです。
+      hiragana: これはかばんです。
+      english: This is a bag.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: これは
+          hiragana: これは
+          english: this (topic)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: カバン
+          hiragana: かばん
+          english: bag
+          romaji: tbd
+      - id: t3
+        line:
+          kanji: です。
+          hiragana: です。
+          english: is.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Nice!
+  - id: n5-56-window-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "This is a window."
+    target:
+      kanji: これは窓です。
+      hiragana: これはまどです。
+      english: This is a window.
+      romaji: tbd
+    beforeGap:
+      kanji: これ
+      hiragana: これ
+      english: this
+      romaji: tbd
+    afterGap:
+      kanji: 窓です。
+      hiragana: まどです。
+      english: is a window.
+      romaji: tbd
+    choices:
+      - particle: は
+        romaji: wa
+        isCorrect: true
+        explanation: は (wa) marks the topic.
+        id: n5-56-p3-0
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が (ga) marks a subject.
+        id: n5-56-p3-1
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を (o) marks an object.
+        id: n5-56-p3-2
+        feedback: N/A
+  - id: n5-56-door-choice
+    type: multiple_choice
+    prompt: Which sentence means "This is a door"?
+    options:
+      - id: opt-1
+        choice:
+          kanji: これはドアです。
+          hiragana: これはどあです。
+          english: This is a door.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: これは窓です。
+          hiragana: これはまどです。
+          english: This is a window.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This means "This is a window."
+      - id: opt-3
+        choice:
+          kanji: これは椅子です。
+          hiragana: これはいすです。
+          english: This is a chair.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This means "This is a chair."

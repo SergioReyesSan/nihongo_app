@@ -1,0 +1,413 @@
+id: N5-63
+level: N5
+title: Buying Medicine (薬を買う)
+scenario: Asking a pharmacist for specific medicine to treat symptoms.
+canDoStatements:
+  - Request specific medicine using (~no kusuri o kudasai).
+culturalNotes:
+  - In a pharmacy, it is polite to clearly state your symptoms before asking for
+    medicine.
+grammarDetails:
+  - pattern: ～の薬をください
+    meaning: Please give me medicine for (something)
+    example:
+      kanji: 風邪の薬をください。
+      hiragana: かぜのくすりをください。
+      english: Please give me medicine for a cold.
+      romaji: tbd
+grammarPoints:
+  - ～の薬をください
+vocabulary:
+  - kanji: 薬
+    hiragana: くすり
+    english: medicine
+    romaji: tbd
+  - kanji: ください
+    hiragana: ください
+    english: please give me
+    romaji: tbd
+  - kanji: 風邪
+    hiragana: かぜ
+    english: cold
+    romaji: tbd
+  - kanji: 頭痛
+    hiragana: ずつう
+    english: headache
+    romaji: tbd
+  - kanji: 腹痛
+    hiragana: ふくつう
+    english: stomachache
+    romaji: tbd
+  - kanji: 熱
+    hiragana: ねつ
+    english: fever
+    romaji: tbd
+  - kanji: 咳
+    hiragana: せき
+    english: cough
+    romaji: tbd
+  - kanji: 喉
+    hiragana: のど
+    english: throat
+    romaji: tbd
+  - kanji: 鼻水
+    hiragana: はなみず
+    english: runny nose
+    romaji: tbd
+  - kanji: 痛み
+    hiragana: いたみ
+    english: pain
+    romaji: tbd
+  - kanji: 胃
+    hiragana: い
+    english: stomach
+    romaji: tbd
+  - kanji: の
+    hiragana: の
+    english: (possessive/linking particle)
+    romaji: tbd
+  - kanji: を
+    hiragana: を
+    english: (object marker)
+    romaji: tbd
+practiceLines:
+  - kanji: 風邪の薬をください。
+    hiragana: かぜのくすりをください。
+    english: Please give me medicine for a cold.
+    romaji: tbd
+  - kanji: 頭痛の薬をください。
+    hiragana: ずつうのくすりをください。
+    english: Please give me medicine for a headache.
+    romaji: tbd
+  - kanji: 腹痛の薬をください。
+    hiragana: ふくつうのくすりをください。
+    english: Please give me medicine for a stomachache.
+    romaji: tbd
+  - kanji: 熱の薬をください。
+    hiragana: ねつのくすりをください。
+    english: Please give me medicine for a fever.
+    romaji: tbd
+  - kanji: 咳の薬をください。
+    hiragana: せきのくすりをください。
+    english: Please give me medicine for a cough.
+    romaji: tbd
+  - kanji: 喉の薬をください。
+    hiragana: のどのくすりをください。
+    english: Please give me medicine for a sore throat.
+    romaji: tbd
+  - kanji: 鼻水の薬をください。
+    hiragana: はなみずのくすりをください。
+    english: Please give me medicine for a runny nose.
+    romaji: tbd
+  - kanji: 痛みの薬をください。
+    hiragana: いたみのくすりをください。
+    english: Please give me medicine for pain.
+    romaji: tbd
+  - kanji: 胃の薬をください。
+    hiragana: いのくすりをください。
+    english: Please give me medicine for my stomach.
+    romaji: tbd
+  - kanji: 薬をください。
+    hiragana: くすりをください。
+    english: Please give me medicine.
+    romaji: tbd
+activities:
+  - id: n5-63-cold-medicine-choice
+    type: multiple_choice
+    prompt: How do you say "Please give me medicine for a cold?"
+    options:
+      - id: opt-1
+        choice:
+          kanji: 風邪の薬をください。
+          hiragana: かぜのくすりをください。
+          english: Please give me medicine for a cold.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 風邪を薬をください。
+          hiragana: かぜをくすりをください。
+          english: Please give me cold medicine. (incorrect particle)
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. Use の (no) to connect the symptom to the medicine.
+      - id: opt-3
+        choice:
+          kanji: 風邪の薬をします。
+          hiragana: かぜのくすりをします。
+          english: I do cold medicine.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This uses "do" instead of "please give me."
+  - id: n5-63-headache-builder
+    type: sentence_builder
+    prompt: Build "Please give me medicine for a headache."
+    target:
+      kanji: 頭痛の薬をください。
+      hiragana: ずつうのくすりをください。
+      english: Please give me medicine for a headache.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 頭痛の
+          hiragana: ずつうの
+          english: headache (modifier)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 薬をください。
+          hiragana: くすりをください。
+          english: please give me medicine.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Well done!
+  - id: n5-63-fever-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "Please give me medicine for a fever."
+    target:
+      kanji: 熱の薬をください。
+      hiragana: ねつのくすりをください。
+      english: Please give me medicine for a fever.
+      romaji: tbd
+    beforeGap:
+      kanji: 熱
+      hiragana: ねつ
+      english: fever
+      romaji: tbd
+    afterGap:
+      kanji: 薬をください。
+      hiragana: くすりをください。
+      english: please give me medicine.
+      romaji: tbd
+    choices:
+      - particle: の
+        romaji: no
+        isCorrect: true
+        explanation: の (no) connects the noun (fever) to the next noun (medicine).
+        id: n5-63-p1-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を (o) marks the object.
+        id: n5-63-p1-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は (wa) marks the topic.
+        id: n5-63-p1-2
+        feedback: N/A
+  - id: n5-63-cough-choice
+    type: multiple_choice
+    prompt: Which one means "Please give me medicine for a cough?"
+    options:
+      - id: opt-1
+        choice:
+          kanji: 咳の薬をください。
+          hiragana: せきのくすりをください。
+          english: Please give me medicine for a cough.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 咳を薬をください。
+          hiragana: せきをくすりをください。
+          english: Please give me cough medicine. (incorrect particle)
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. Use の (no) to link the symptom.
+      - id: opt-3
+        choice:
+          kanji: 咳の薬をします。
+          hiragana: せきのくすりをします。
+          english: I do cough medicine.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This uses "do" instead of "please give me."
+  - id: n5-63-stomachache-builder
+    type: sentence_builder
+    prompt: Build "Please give me medicine for a stomachache."
+    target:
+      kanji: 腹痛の薬をください。
+      hiragana: ふくつうのくすりをください。
+      english: Please give me medicine for a stomachache.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 腹痛の
+          hiragana: ふくつうの
+          english: stomachache (modifier)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 薬をください。
+          hiragana: くすりをください。
+          english: please give me medicine.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Great job!
+  - id: n5-63-sore-throat-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "Please give me medicine for a sore
+      throat."
+    target:
+      kanji: 喉の薬をください。
+      hiragana: のどのくすりをください。
+      english: Please give me medicine for a sore throat.
+      romaji: tbd
+    beforeGap:
+      kanji: 喉
+      hiragana: のど
+      english: throat
+      romaji: tbd
+    afterGap:
+      kanji: 薬をください。
+      hiragana: くすりをください。
+      english: please give me medicine.
+      romaji: tbd
+    choices:
+      - particle: の
+        romaji: no
+        isCorrect: true
+        explanation: の (no) connects the noun (throat) to the next noun (medicine).
+        id: n5-63-p2-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を (o) marks the object.
+        id: n5-63-p2-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は (wa) marks the topic.
+        id: n5-63-p2-2
+        feedback: N/A
+  - id: n5-63-runny-nose-choice
+    type: multiple_choice
+    prompt: Which sentence means "Please give me medicine for a runny nose?"
+    options:
+      - id: opt-1
+        choice:
+          kanji: 鼻水の薬をください。
+          hiragana: はなみずのくすりをください。
+          english: Please give me medicine for a runny nose.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 鼻水を薬をください。
+          hiragana: はなみずをくすりをください。
+          english: Please give me runny nose medicine. (incorrect particle)
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. Use の (no) to link the symptom.
+      - id: opt-3
+        choice:
+          kanji: 鼻水の薬をします。
+          hiragana: はなみずのくすりをします。
+          english: I do runny nose medicine.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This uses "do" instead of "please give me."
+  - id: n5-63-pain-builder
+    type: sentence_builder
+    prompt: Build "Please give me medicine for pain."
+    target:
+      kanji: 痛みの薬をください。
+      hiragana: いたみのくすりをください。
+      english: Please give me medicine for pain.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 痛みの
+          hiragana: いたみの
+          english: pain (modifier)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 薬をください。
+          hiragana: くすりをください。
+          english: please give me medicine.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Well done!
+  - id: n5-63-stomach-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "Please give me medicine for my stomach."
+    target:
+      kanji: 胃の薬をください。
+      hiragana: いのくすりをください。
+      english: Please give me medicine for my stomach.
+      romaji: tbd
+    beforeGap:
+      kanji: 胃
+      hiragana: い
+      english: stomach
+      romaji: tbd
+    afterGap:
+      kanji: 薬をください。
+      hiragana: くすりをください。
+      english: please give me medicine.
+      romaji: tbd
+    choices:
+      - particle: の
+        romaji: no
+        isCorrect: true
+        explanation: の (no) connects the noun (stomach) to the next noun (medicine).
+        id: n5-63-p3-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を (o) marks the object.
+        id: n5-63-p3-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は (wa) marks the topic.
+        id: n5-63-p3-2
+        feedback: N/A
+  - id: n5-63-medicine-choice
+    type: multiple_choice
+    prompt: Which one means "Please give me medicine?"
+    options:
+      - id: opt-1
+        choice:
+          kanji: 薬をください。
+          hiragana: くすりをください。
+          english: Please give me medicine.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 薬をします。
+          hiragana: くすりをします。
+          english: I do medicine.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This uses "do" instead of "please give me."
+      - id: opt-3
+        choice:
+          kanji: 薬です。
+          hiragana: くすりです。
+          english: It is medicine.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is a statement of identity.

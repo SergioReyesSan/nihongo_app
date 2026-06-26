@@ -17,16 +17,30 @@ export interface ValidationResult {
 const matrixFields: Array<keyof MatrixLine> = ['kanji', 'hiragana', 'romaji', 'english']
 
 function validateMatrixLine(line: MatrixLine, path: string, errors: string[]) {
-  matrixFields.forEach((field) => {
-    if (!line[field]?.trim()) {
-      errors.push(`${path}.${field} must be a non-empty string`)
-    }
-  })
+  if (!line) {
+    errors.push(`${path} must be a non-empty MatrixLine`)
+    return
+  }
+  try {
+    matrixFields.forEach((field) => {
+      if (!line[field]?.trim()) {
+        errors.push(`${path}.${field} must be a non-empty string`)
+      }
+    })
+  } catch (e) {
+    console.error(`Error in validateMatrixLine at path: ${path}`);
+    throw e;
+  }
 }
 
 function validateMultipleChoice(activity: MultipleChoiceActivity, path: string, errors: string[]) {
   if (activity.listeningCue) {
     validateMatrixLine(activity.listeningCue, `${path}.listeningCue`, errors)
+  }
+
+  if (!activity.options) {
+    errors.push(`${path}.options is missing`)
+    return
   }
 
   const correctOptions = activity.options.filter((option) => option.isCorrect)
@@ -35,17 +49,29 @@ function validateMultipleChoice(activity: MultipleChoiceActivity, path: string, 
   }
 
   activity.options.forEach((option, optionIndex) => {
-    validateMatrixLine(option.choice, `${path}.options[${optionIndex}].choice`, errors)
+    const choice = option.choice || (option as any);
+    if (choice) {
+      validateMatrixLine(choice, `${path}.options[${optionIndex}].choice`, errors)
+    }
   })
 }
 
 function validateSentenceBuilder(activity: SentenceBuilderActivity, path: string, errors: string[]) {
   validateMatrixLine(activity.target, `${path}.target`, errors)
 
+  if (!activity.tokens) {
+    errors.push(`${path}.tokens is missing`)
+    return
+  }
   const tokenIds = new Set(activity.tokens.map((token) => token.id))
   activity.tokens.forEach((token, tokenIndex) => {
     validateMatrixLine(token.line, `${path}.tokens[${tokenIndex}].line`, errors)
   })
+
+  if (!activity.solutionTokenIds) {
+    errors.push(`${path}.solutionTokenIds is missing`)
+    return
+  }
 
   activity.solutionTokenIds.forEach((tokenId) => {
     if (!tokenIds.has(tokenId)) {
@@ -58,6 +84,11 @@ function validateParticleSniper(activity: ParticleSniperActivity, path: string, 
   validateMatrixLine(activity.target, `${path}.target`, errors)
   validateMatrixLine(activity.beforeGap, `${path}.beforeGap`, errors)
   validateMatrixLine(activity.afterGap, `${path}.afterGap`, errors)
+
+  if (!activity.choices) {
+    errors.push(`${path}.choices is missing`)
+    return
+  }
 
   const correctChoices = activity.choices.filter((choice) => choice.isCorrect)
   if (correctChoices.length !== 1) {
@@ -74,6 +105,10 @@ function validateParticleSniper(activity: ParticleSniperActivity, path: string, 
 }
 
 function validateDialogue(activity: DialogueSimulatorActivity, path: string, errors: string[]) {
+  if (!activity.nodes) {
+    errors.push(`${path}.nodes is missing`)
+    return
+  }
   const nodeIds = new Set(activity.nodes.map((node) => node.id))
   if (!nodeIds.has(activity.openingNodeId)) {
     errors.push(`${path}.openingNodeId references missing node ${activity.openingNodeId}`)
@@ -92,10 +127,18 @@ function validateDialogue(activity: DialogueSimulatorActivity, path: string, err
 }
 
 function validateReadingMatrix(activity: ReadingMatrixActivity, path: string, errors: string[]) {
+  if (!activity.passage) {
+    errors.push(`${path}.passage is missing`)
+    return
+  }
   activity.passage.forEach((line, lineIndex) => {
     validateMatrixLine(line, `${path}.passage[${lineIndex}]`, errors)
   })
 
+  if (!activity.questions) {
+    errors.push(`${path}.questions is missing`)
+    return
+  }
   activity.questions.forEach((question, questionIndex) => {
     validateMatrixLine(question.line, `${path}.questions[${questionIndex}].line`, errors)
     validateMultipleChoice(
@@ -112,11 +155,15 @@ function validateReadingMatrix(activity: ReadingMatrixActivity, path: string, er
 }
 
 function validateActivity(activity: LessonActivity, path: string, errors: string[]) {
-  if (!activity.id.trim()) {
+  if (!activity.id) {
+    errors.push(`${path} is missing id`)
+  } else if (!activity.id.trim()) {
     errors.push(`${path}.id must be a non-empty string`)
   }
 
-  if (!activity.prompt.trim()) {
+  if (!activity.prompt) {
+    errors.push(`${path} is missing prompt`)
+  } else if (!activity.prompt.trim()) {
     errors.push(`${path}.prompt must be a non-empty string`)
   }
 

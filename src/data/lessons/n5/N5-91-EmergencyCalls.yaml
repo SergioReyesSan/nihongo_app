@@ -1,0 +1,400 @@
+id: N5-91
+level: N5
+title: Emergency Calls (緊急電話)
+scenario: You need to call emergency services to report an urgent situation.
+canDoStatements:
+  - Call emergency services and report a situation.
+  - Use basic phrases like (Help!) or (There is an accident).
+  - Provide basic information like location.
+culturalNotes:
+  - In Japan, 110 is for the police and 119 is for fire and ambulance.
+grammarDetails:
+  - pattern: ～をお願いします
+    meaning: Please (do something) or (give me something).
+    example:
+      kanji: 警察をお願いします。
+      hiragana: けいさつをおねがいします。
+      english: Police, please.
+      romaji: tbd
+  - pattern: ～が あります
+    meaning: There is (something).
+    example:
+      kanji: 事故があります。
+      hiragana: じこがあります。
+      english: There is an accident.
+      romaji: tbd
+grammarPoints:
+  - ～をお願いします
+  - ～が あります
+vocabulary:
+  - kanji: 警察
+    hiragana: けいさつ
+    english: police
+    romaji: tbd
+  - kanji: 救急車
+    hiragana: きゅうきゅうしゃ
+    english: ambulance
+    romaji: tbd
+  - kanji: 火事
+    hiragana: かじ
+    english: fire
+    romaji: tbd
+  - kanji: 助けて
+    hiragana: たすけて
+    english: help
+    romaji: tbd
+  - kanji: 事件
+    hiragana: じけん
+    english: incident
+    romaji: tbd
+  - kanji: 事故
+    hiragana: じこ
+    english: accident
+    romaji: tbd
+  - kanji: ここ
+    hiragana: ここ
+    english: here
+    romaji: tbd
+  - kanji: どこ
+    hiragana: どこ
+    english: where
+    romaji: tbd
+  - kanji: います
+    hiragana: います
+    english: there is (living)
+    romaji: tbd
+  - kanji: あります
+    hiragana: あります
+    english: there is (non-living)
+    romaji: tbd
+practiceLines:
+  - kanji: 警察をお願いします。
+    hiragana: けいさつをおねがいします。
+    english: Police, please.
+    romaji: tbd
+  - kanji: 救急車をお願いします。
+    hiragana: きゅうきゅうしゃをおねがいします。
+    english: Ambulance, please.
+    romaji: tbd
+  - kanji: 火事です。
+    hiragana: かじです。
+    english: It is a fire.
+    romaji: tbd
+  - kanji: 事故があります。
+    hiragana: じこがあります。
+    english: There is an accident.
+    romaji: tbd
+  - kanji: 助けてください。
+    hiragana: たすけてください。
+    english: Please help me.
+    romaji: tbd
+  - kanji: ここです。
+    hiragana: ここです。
+    english: It is here.
+    romaji: tbd
+  - kanji: どこですか。
+    hiragana: どこですか。
+    english: Where is it?
+    romaji: tbd
+  - kanji: 警察がいます。
+    hiragana: けいさつがいます。
+    english: The police are here.
+    romaji: tbd
+  - kanji: 救急車が来ます。
+    hiragana: きゅうきゅうしゃがきます。
+    english: An ambulance is coming.
+    romaji: tbd
+  - kanji: 事件があります。
+    hiragana: じけんがあります。
+    english: There is an incident.
+    romaji: tbd
+activities:
+  - id: n5-91-police-choice
+    type: multiple_choice
+    prompt: Which sentence means (Police, please)?
+    options:
+      - id: correct
+        choice:
+          kanji: 警察をお願いします。
+          hiragana: けいさつをおねがいします。
+          english: Police, please.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct! を marks the object and お願いします means please.
+      - id: distractor1
+        choice:
+          kanji: 警察がいます。
+          hiragana: けいさつがいます。
+          english: The police are here.
+          romaji: tbd
+        isCorrect: false
+        feedback: This means the police are present.
+      - id: distractor2
+        choice:
+          kanji: 警察はどこですか。
+          hiragana: けいさつわどこですか。
+          english: Where is the police?
+          romaji: tbd
+        isCorrect: false
+        feedback: This is asking for the location.
+  - id: n5-91-fire-choice
+    type: multiple_choice
+    prompt: Which sentence means (There is a fire)?
+    options:
+      - id: correct
+        choice:
+          kanji: 火事です。
+          hiragana: かじです。
+          english: It is a fire.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 火事が来ます。
+          hiragana: かじがきます。
+          english: A fire is coming.
+          romaji: tbd
+        isCorrect: false
+        feedback: This sounds like a fire is approaching.
+      - id: distractor2
+        choice:
+          kanji: 火事があります。
+          hiragana: かじがあります。
+          english: There is a fire.
+          romaji: tbd
+        isCorrect: false
+        feedback: While possible, 火事です is the standard way to report it.
+  - id: n5-91-ambulance-builder
+    type: sentence_builder
+    prompt: Build the sentence (Ambulance, please.)
+    target:
+      kanji: 救急車をお願いします。
+      hiragana: きゅうきゅうしゃをおねがいします。
+      english: Ambulance, please.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 救急車を
+          hiragana: きゅうきゅうしゃを
+          english: ambulance (object)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: お願いします。
+          hiragana: おねがいします。
+          english: please.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-91-police-sniper
+    type: particle_sniper
+    prompt: Select the correct particle for (警察 ( ) います。)
+    target:
+      kanji: 警察がいます。
+      hiragana: けいさつがいます。
+      english: The police are here.
+      romaji: tbd
+    beforeGap:
+      kanji: 警察
+      hiragana: けいさつ
+      english: police
+      romaji: tbd
+    afterGap:
+      kanji: います。
+      hiragana: います。
+      english: are here.
+      romaji: tbd
+    choices:
+      - particle: が
+        romaji: ga
+        isCorrect: true
+        explanation: が marks the subject of the verb います.
+        id: n5-91-police-sniper-choice-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を marks the object.
+        id: n5-91-police-sniper-choice-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は marks the topic.
+        id: n5-91-police-sniper-choice-2
+        feedback: N/A
+  - id: n5-91-accident-sniper
+    type: particle_sniper
+    prompt: Select the correct particle for (事故 ( ) あります。)
+    target:
+      kanji: 事故があります。
+      hiragana: じこがあります。
+      english: There is an accident.
+      romaji: tbd
+    beforeGap:
+      kanji: 事故
+      hiragana: じこ
+      english: accident
+      romaji: tbd
+    afterGap:
+      kanji: あります。
+      hiragana: あります。
+      english: there is.
+      romaji: tbd
+    choices:
+      - particle: が
+        romaji: ga
+        isCorrect: true
+        explanation: が marks the subject of existence.
+        id: n5-91-accident-sniper-choice-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を marks the object.
+        id: n5-91-accident-sniper-choice-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は marks the topic.
+        id: n5-91-accident-sniper-choice-2
+        feedback: N/A
+  - id: n5-91-help-builder
+    type: sentence_builder
+    prompt: Build the sentence (Please help me.)
+    target:
+      kanji: 助けてください。
+      hiragana: たすけてください。
+      english: Please help me.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 助けて
+          hiragana: たすけて
+          english: help (request)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: ください。
+          hiragana: ください。
+          english: please.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-91-where-choice
+    type: multiple_choice
+    prompt: Which sentence means (Where is it)?
+    options:
+      - id: correct
+        choice:
+          kanji: どこですか。
+          hiragana: どこですか。
+          english: Where is it?
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: ここですか。
+          hiragana: ここですか。
+          english: Is it here?
+          romaji: tbd
+        isCorrect: false
+        feedback: This is asking if it is here.
+      - id: distractor2
+        choice:
+          kanji: どこに。
+          hiragana: どこに。
+          english: To where.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is incomplete.
+  - id: n5-91-accident-builder
+    type: sentence_builder
+    prompt: Build the sentence (There is an accident.)
+    target:
+      kanji: 事故があります。
+      hiragana: じこがあります。
+      english: There is an accident.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 事故が
+          hiragana: じこが
+          english: accident (subject)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: あります。
+          hiragana: あります。
+          english: exists.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-91-here-choice
+    type: multiple_choice
+    prompt: Which sentence means (It is here)?
+    options:
+      - id: correct
+        choice:
+          kanji: ここです。
+          hiragana: ここです。
+          english: It is here.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: どこですか。
+          hiragana: どこですか。
+          english: Where is it?
+          romaji: tbd
+        isCorrect: false
+        feedback: This is asking for the location.
+      - id: distractor2
+        choice:
+          kanji: ここに。
+          hiragana: ここに。
+          english: At here.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is incomplete.
+  - id: n5-91-incident-choice
+    type: multiple_choice
+    prompt: Which sentence means (There is an incident)?
+    options:
+      - id: correct
+        choice:
+          kanji: 事件があります。
+          hiragana: じけんがあります。
+          english: There is an incident.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: distractor1
+        choice:
+          kanji: 事件です。
+          hiragana: じけんです。
+          english: It is an incident.
+          romaji: tbd
+        isCorrect: false
+        feedback: While possible, "There is an incident" uses あります.
+      - id: distractor2
+        choice:
+          kanji: 事件を。
+          hiragana: じけんを。
+          english: Incident (object).
+          romaji: tbd
+        isCorrect: false
+        feedback: This is incomplete.

@@ -1,0 +1,409 @@
+id: N4-90
+level: N4
+title: "Explaining Lost Directions (道に迷った説明)"
+scenario: "A review of N4 grammar used to explain getting lost, making mistakes with directions, and asking for help finding the way."
+canDoStatements:
+- "Use '～てしまいました' to express accidentally getting lost or making a wrong turn."
+- "Use '～ので' to explain why you are lost or late."
+- "Use '～ていただけませんか' to politely ask for directions or help."
+- "Understand vocabulary related to directions and maps."
+culturalNotes:
+- "When asking for directions in Japan, starting with \"Sumimasen\" (Excuse me) and explaining your situation politely is crucial for getting helpful responses."
+grammarDetails:
+- pattern: "～てしまいました (regret), ～ので (reason), ～ていただけませんか (polite request)"
+  meaning: "did unintentionally/regrettably, because..., could you please..."
+  example:
+    kanji: 道を間違えてしまいました。
+    hiragana: みちをまちがえてしまいました。
+    romaji: Michi o machigaete shimaimashita.
+    english: "I accidentally took the wrong way."
+grammarPoints:
+- regret, reason, polite requests
+vocabulary:
+- kanji: 迷う
+  hiragana: まよう
+  romaji: mayou
+  english: "to get lost/be lost"
+- kanji: 曲がる
+  hiragana: まがる
+  romaji: magaru
+  english: "to turn"
+- kanji: 道
+  hiragana: みち
+  romaji: michi
+  english: "road/way"
+- kanji: 地図
+  hiragana: ちず
+  romaji: chizu
+  english: "map"
+- kanji: 間違える
+  hiragana: まちがえる
+  romaji: machigaeru
+  english: "to make a mistake"
+- kanji: 右
+  hiragana: みぎ
+  romaji: migi
+  english: "right"
+- kanji: 左
+  hiragana: ひだり
+  romaji: hidari
+  english: "left"
+- kanji: 直進
+  hiragana: ちょくしん
+  romaji: chokushin
+  english: "straight ahead"
+- kanji: 角
+  hiragana: かど
+  romaji: kado
+  english: "corner"
+- kanji: 場所
+  hiragana: ばしょ
+  romaji: basho
+  english: "place/location"
+- kanji: 案内
+  hiragana: あんない
+  romaji: annai
+  english: "guidance"
+practiceLines:
+- kanji: 道を間違えてしまいました。
+  hiragana: みちをまちがえてしまいました。
+  romaji: Michi o machigaete shimaimashita.
+  english: "I accidentally took the wrong way."
+- kanji: 迷ってしまいました。
+  hiragana: まよってしまいました。
+  romaji: Mayotte shimaimashita.
+  english: "I accidentally got lost."
+- kanji: 右に曲がるのを間違えました。
+  hiragana: みぎにまがるのをまちがえました。
+  romaji: Migi ni magaru no o machigaemashita.
+  english: "I made a mistake turning right."
+- kanji: 地図を見てください。
+  hiragana: ちずをみてください。
+  romaji: Chizu o mite kudasai.
+  english: "Please look at the map."
+- kanji: ここはどこですか。
+  hiragana: ここはどこですか。
+  romaji: Koko wa doko desu ka.
+  english: "Where is this place?"
+- kanji: 道を教えていただけませんか。
+  hiragana: みちをおしえていただけませんか。
+  romaji: Michi o oshiete itadakemasen ka.
+  english: "Could you please tell me the way?"
+- kanji: 角を曲がってください。
+  hiragana: かどをまがってください。
+  romaji: Kado o magatte kudasai.
+  english: "Please turn at the corner."
+- kanji: 迷子になりました。
+  hiragana: まいごになりました。
+  romaji: Maigo ni narimashita.
+  english: "I became lost."
+- kanji: 案内をお願いします。
+  hiragana: あんないをおねがいします。
+  romaji: Annai o onegai shimasu.
+  english: "Guidance, please."
+- kanji: 直進してください。
+  hiragana: ちょくしんしてください。
+  romaji: Chokushin shite kudasai.
+  english: "Please go straight."
+activities:
+- id: n4-90-regret-choice
+  type: multiple_choice
+  prompt: "Which sentence expresses accidentally getting lost?"
+  options:
+  - id: regret-correct
+    choice:
+      kanji: 道に迷ってしまいました。
+      hiragana: みちにまよってしまいました。
+      romaji: Michi ni mayotte shimaimashita.
+      english: "I accidentally got lost on the way."
+    isCorrect: true
+    feedback: "Correct!"
+  - id: regret-distractor-1
+    choice:
+      kanji: 道に迷います。
+      hiragana: みちにまよいます。
+      romaji: Michi ni mayoimasu.
+      english: "I will get lost."
+    isCorrect: false
+    feedback: "This is a simple future/habitual statement."
+  - id: regret-distractor-2
+    choice:
+      kanji: 道に迷いました。
+      hiragana: みちにまよいました。
+      romaji: Michi ni mayoimashita.
+      english: "I got lost."
+    isCorrect: false
+    feedback: "This is a factual past action, but lacks the nuance of regret/accident."
+- id: n4-90-request-builder
+  type: sentence_builder
+  prompt: 'Build_ "Could you please tell me the way?"'
+  target:
+    kanji: 道を教えていただけませんか。
+    hiragana: みちをおしえていただけませんか。
+    romaji: Michi o oshiete itadakemasen ka.
+    english: "Could you please tell me the way?"
+  tokens:
+  - id: michi-o
+    line:
+      kanji: 道を
+      hiragana: みちを
+      romaji: Michi o
+      english: "the way (object)"
+  - id: oshiete-itadakemasen
+    line:
+      kanji: 教えていただけませんか。
+      hiragana: おしえていただけませんか。
+      romaji: oshiete itadakemasen ka.
+      english: "could you please tell me"
+  solutionTokenIds:
+  - michi-o
+  - oshiete-itadakemasen
+  feedback: "Correct!"
+- id: n4-90-corner-turn-sniper
+  type: particle_sniper
+  prompt: "Select the correct particle: 'Turn [at] the corner.'"
+  target:
+    kanji: 角を曲がってください。
+    hiragana: かどをまがってください。
+    romaji: Kado o magatte kudasai.
+    english: "Please turn at the corner."
+  beforeGap:
+    kanji: 角
+    hiragana: かど
+    romaji: Kado
+    english: "corner"
+  afterGap:
+    kanji: を曲がってください。
+    hiragana: をまがってください。
+    romaji: o magatte kudasai.
+    english: "please turn."
+  choices:
+  - particle: を
+    romaji: o
+    isCorrect: true
+    explanation: "Correct! を marks the corner as the object/point of turning."
+    id: n4-90-sniper-0
+    feedback: "Correct!"
+  - particle: に
+    romaji: ni
+    isCorrect: false
+    explanation: "に is for destination."
+    id: n4-90-sniper-1
+    feedback: "Try again."
+- id: n4-90-reason-dialogue
+  type: dialogue_branch
+  prompt: "Explaining why you are lost."
+  openingNodeId: node-start
+  nodes:
+  - id: node-start
+    speaker: "You"
+    line:
+      kanji: すみません、迷ってしまいました。
+      hiragana: すみません、まよってしまいました。
+      romaji: Sumimasen, mayotte shimaimashita.
+      english: "Excuse me, I've accidentally gotten lost."
+    choices:
+    - id: choice-reason
+      response:
+        kanji: 地図が読めないので、迷いました。
+        hiragana: ちずがよめないので、まよいました。
+        romaji: Chizu ga yomenai node, mayoimashita.
+        english: "Because I can't read the map, I got lost."
+      feedback: "Good explanation."
+      nextNodeId: node-end
+      scoreModifier:
+        hearts: 1
+        xp: 15
+    - id: choice-ask-location
+      response:
+        kanji: ここはどこですか。
+        hiragana: ここはどこですか。
+        romaji: Koko wa doko desu ka.
+        english: "Where am I?"
+      feedback: "Direct and useful."
+      nextNodeId: node-end
+      scoreModifier:
+        hearts: 1
+        xp: 10
+  - id: node-end
+    speaker: "Passerby"
+    line:
+      kanji: 駅はあそこですよ。
+      hiragana: えきはあそこですよ。
+      romaji: Eki wa asoko desu yo.
+      english: "The station is over there."
+    choices: []
+- id: n4-90-map-reading
+  type: reading_matrix
+  prompt: "Read the directions and answer."
+  passage:
+  - kanji: 次の角を右に曲がってください。
+    hiragana: つぎのかどをみぎにまがってください。
+    romaji: Tsugi no kado o migi ni magatte kudasai.
+    english: "Please turn right at the next corner."
+  - kanji: そのまま直進してください。
+    hiragana: そのままちょくしんしてください。
+    romaji: Sono mama chokushin shite kudasai.
+    english: "Please go straight."
+  questions:
+  - id: read-q1
+    prompt: "What should you do at the next corner?"
+    line:
+      kanji: 角で何をしますか。
+      hiragana: かどでなにをしますか。
+      romaji: Kado de nani o shimasu ka.
+      english: "What should you do at the corner?"
+    options:
+    - id: opt-right
+      choice:
+        kanji: 右に曲がる
+        hiragana: みぎにまがる
+        romaji: Migi ni magaru
+        english: "Turn right"
+      isCorrect: true
+      feedback: "Correct!"
+    - id: opt-straight
+      choice:
+        kanji: 直進する
+        hiragana: ちょくしんする
+        romaji: Chokushin suru
+        english: "Go straight"
+      isCorrect: false
+      feedback: "Incorrect."
+- id: n4-90-mistake-builder
+  type: sentence_builder
+  prompt: 'Build_ "I accidentally made a mistake."'
+  target:
+    kanji: 間違えてしまいました。
+    hiragana: まちがえてしまいました。
+    romaji: Machigaete shimaimashita.
+    english: "I accidentally made a mistake."
+  tokens:
+  - id: machigaete
+    line:
+      kanji: 間違えて
+      hiragana: まちがえて
+      romaji: machigaete
+      english: "making a mistake (te-form)"
+  - id: shimaimashita
+    line:
+      kanji: しまいました。
+      hiragana: しまいました。
+      romaji: shimaimashita.
+      english: "(regretful/accidental past)"
+  solutionTokenIds:
+  - machigaete
+  - shimaimashita
+  feedback: "Correct!"
+- id: n4-90-lost-choice
+  type: multiple_choice
+  prompt: "Which sentence means 'I am lost'?"
+  options:
+  - id: lost-correct
+    choice:
+      kanji: 迷子になりました。
+      hiragana: まいごになりました。
+      romaji: Maigo ni narimashita.
+      english: "I became lost."
+    isCorrect: true
+    feedback: "Correct!"
+  - id: lost-distractor-1
+    choice:
+      kanji: 迷っています。
+      hiragana: まよっています。
+      romaji: Mayotte imasu.
+      english: "I am lost (in thought/hesitating)."
+    isCorrect: false
+    feedback: "This is more about hesitation."
+  - id: lost-distractor-2
+    choice:
+      kanji: 迷子をさがしています。
+      hiragana: まいごをさがしています。
+      romaji: Maigo o sagashite imasu.
+      english: "I am looking for a lost child."
+    isCorrect: false
+    feedback: "This is looking for someone else."
+- id: n4-90-left-turn-sniper
+  type: particle_sniper
+  prompt: "Select the correct particle: 'Turn [to] the left.'"
+  target:
+    kanji: 左に曲がってください。
+    hiragana: ひだりにまがってください。
+    romaji: Hidari ni magatte kudasai.
+    english: "Please turn to the left."
+  beforeGap:
+    kanji: 左
+    hiragana: ひだり
+    romaji: Hidari
+    english: "left"
+  afterGap:
+    kanji: に曲がってください。
+    hiragana: にまがってください。
+    romaji: ni magatte kudasai.
+    english: "please turn to."
+  choices:
+  - particle: に
+    romaji: ni
+    isCorrect: true
+    explanation: "Correct! に indicates direction."
+    id: n4-90-sniper-0
+    feedback: "Correct!"
+  - particle: を
+    romaji: o
+    isCorrect: false
+    explanation: "を marks an object."
+    id: n4-90-sniper-1
+    feedback: "Try again."
+- id: n4-90-map-builder
+  type: sentence_builder
+  prompt: 'Build_ "Please look at the map."'
+  target:
+    kanji: 地図を見てください。
+    hiragana: ちずをみてください。
+    romaji: Chizu o mite kudasai.
+    english: "Please look at the map."
+  tokens:
+  - id: chizu-o
+    line:
+      kanji: 地図を
+      hiragana: ちずを
+      romaji: Chizu o
+      english: "the map (object)"
+  - id: mite-kudasai
+    line:
+      kanji: 見てください。
+      hiragana: みてください。
+      romaji: mite kudasai.
+      english: "please look."
+  solutionTokenIds:
+  - chizu-o
+  - mite-kudasai
+  feedback: "Correct!"
+- id: n4-90-place-question-choice
+  type: multiple_choice
+  prompt: "Which sentence asks 'Where is the place?'"
+  options:
+  - id: loc-correct
+    choice:
+      kanji: 場所はどこですか。
+      hiragana: ばしょはどこですか。
+      romaji: Basho wa doko desu ka.
+      english: "Where is the place?"
+    isCorrect: true
+    feedback: "Correct!"
+  - id: loc-distractor-1
+    choice:
+      kanji: どこにありますか。
+      hiragana: どこにありますか。
+      romaji: Doko ni arimasu ka.
+      english: "Where is it?"
+    isCorrect: false
+    feedback: "While correct, 'Basho wa...' is the direct translation for 'Where is the place?'."
+  - id: loc-distractor-2
+    choice:
+      kanji: ここはどこですか。
+      hiragana: ここはどこですか。
+      romaji: Koko wa doko desu ka.
+      english: "Where is this?"
+    isCorrect: false
+    feedback: "This asks about the current location."

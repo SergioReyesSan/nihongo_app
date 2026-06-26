@@ -1,0 +1,431 @@
+id: N4-50
+level: N4
+title: Expressing Intentions (～つもりです)
+scenario: Discussing personal intentions and plans for the future, such as what
+  you intend to do during your next vacation or after graduation.
+canDoStatements:
+  - Express an intention to do something using ～つもりです.
+  - Talk about your future plans and goals.
+culturalNotes:
+  - ～つもりです expresses a personal intention that the speaker has already decided
+    on. For more formal, scheduled plans, ～予定です (yotei desu) is often used
+    instead.
+grammarDetails:
+  - pattern: ～つもりです
+    meaning: Indicates an intention to do an action (intend to...).
+    example:
+      kanji: 来月、日本へ行くつもりです。
+      hiragana: らいげつ、にほんへいくつもりです。
+      english: I intend to go to Japan next month.
+      romaji: tbd
+grammarPoints:
+  - ～つもりです
+vocabulary:
+  - kanji: つもり
+    hiragana: つもり
+    english: intention
+    romaji: tbd
+  - kanji: 予定
+    hiragana: よてい
+    english: plan/schedule
+    romaji: tbd
+  - kanji: 来月
+    hiragana: らいげつ
+    english: next month
+    romaji: tbd
+  - kanji: 来年
+    hiragana: らいねん
+    english: next year
+    romaji: tbd
+  - kanji: 旅行
+    hiragana: りょこう
+    english: travel
+    romaji: tbd
+  - kanji: 勉強
+    hiragana: べんきょう
+    english: study
+    romaji: tbd
+  - kanji: 結婚
+    hiragana: けっこん
+    english: marriage
+    romaji: tbd
+  - kanji: 仕事
+    hiragana: しごと
+    english: work
+    romaji: tbd
+  - kanji: 辞める
+    hiragana: やめる
+    english: to quit
+    romaji: tbd
+  - kanji: 買う
+    hiragana: かう
+    english: to buy
+    romaji: tbd
+  - kanji: 休む
+    hiragana: やすむ
+    english: to rest/take a day off
+    romaji: tbd
+  - kanji: 会う
+    hiragana: あう
+    english: to meet
+    romaji: tbd
+  - kanji: 読む
+    hiragana: よむ
+    english: to read
+    romaji: tbd
+  - kanji: 泳ぐ
+    hiragana: およぐ
+    english: to swim
+    romaji: tbd
+  - kanji: 帰る
+    hiragana: かえる
+    english: to return/go home
+    romaji: tbd
+practiceLines:
+  - kanji: 来月、日本へ行くつもりです。
+    hiragana: らいげつ、にほんへいくつもりです。
+    english: I intend to go to Japan next month.
+    romaji: tbd
+  - kanji: 夏休みに、旅行するつもりです。
+    hiragana: なつやすみに、りょこうするつもりです。
+    english: I intend to travel during summer vacation.
+    romaji: tbd
+  - kanji: 毎日、勉強するつもりです。
+    hiragana: まいにち、べんきょうするつもりです。
+    english: I intend to study every day.
+    romaji: tbd
+  - kanji: 来年、結婚するつもりです。
+    hiragana: らいねん、けっこんするつもりです。
+    english: I intend to get married next year.
+    romaji: tbd
+  - kanji: 仕事を辞めるつもりです。
+    hiragana: しごとをやめるつもりです。
+    english: I intend to quit my job.
+    romaji: tbd
+  - kanji: 新しい車を買うつもりです。
+    hiragana: あたらしいくるまをかうつもりです。
+    english: I intend to buy a new car.
+    romaji: tbd
+  - kanji: 週末は家で休むつもりです。
+    hiragana: しゅうまつはいえでやすむつもりです。
+    english: I intend to rest at home this weekend.
+    romaji: tbd
+  - kanji: 友達に会うつもりです。
+    hiragana: ともだちにあうつもりです。
+    english: I intend to meet my friend.
+    romaji: tbd
+  - kanji: 日本語を話せるようになるつもりです。
+    hiragana: にほんごをはなせるようになるつもりです。
+    english: I intend to become able to speak Japanese.
+    romaji: tbd
+  - kanji: 会社に帰るつもりです。
+    hiragana: かいしゃにかえるつもりです。
+    english: I intend to return to the company.
+    romaji: tbd
+activities:
+  - id: n4-50-intention-builder
+    type: sentence_builder
+    prompt: Build_ "I intend to go to Japan next month."
+    target:
+      kanji: 来月、日本へ行くつもりです。
+      hiragana: らいげつ、にほんへいくつもりです。
+      english: I intend to go to Japan next month.
+      romaji: tbd
+    tokens:
+      - id: raigetsu-nihon-iku
+        line:
+          kanji: 来月、日本へ行く
+          hiragana: らいげつ、にほんへいく
+          english: next month, go to Japan
+          romaji: tbd
+      - id: tsumori-desu
+        line:
+          kanji: つもりです。
+          hiragana: つもりです。
+          english: intend to.
+          romaji: tbd
+    solutionTokenIds:
+      - raigetsu-nihon-iku
+      - tsumori-desu
+    feedback: Excellent!
+  - id: n4-50-plan-choice
+    type: multiple_choice
+    prompt: Which sentence means 'I intend to study every day'?
+    options:
+      - id: n4-50-plan-correct
+        choice:
+          kanji: 毎日、勉強するつもりです。
+          hiragana: まいにち、べんきょうするつもりです。
+          english: I intend to study every day.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-50-plan-distractor-1
+        choice:
+          kanji: 毎日、勉強します。
+          hiragana: まいにち、べんきょうします。
+          english: I study every day.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a statement of fact, not an intention.
+      - id: n4-50-plan-distractor-2
+        choice:
+          kanji: 毎日、勉強したかったです。
+          hiragana: まいにち、べんきょうしたかったです。
+          english: I wanted to study every day.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a past desire, not an intention.
+  - id: n4-50-intention-sniper
+    type: particle_sniper
+    prompt: Select the correct part of the sentence for 'intend to'.
+    target:
+      kanji: 来年、結婚するつもりです。
+      hiragana: らいねん、けっこんするつもりです。
+      english: I intend to get married next year.
+      romaji: tbd
+    beforeGap:
+      kanji: 来年、結婚する
+      hiragana: らいねん、けっこんする
+      english: next year, marry
+      romaji: tbd
+    afterGap:
+      kanji: つもりです。
+      hiragana: つもりです。
+      english: intend to.
+      romaji: tbd
+    choices:
+      - particle: つもり
+        romaji: tsumori
+        isCorrect: true
+        explanation: Correct! ～つもり means 'intention'.
+        id: n4-50-intention-sniper-0
+        feedback: Correct!
+      - particle: 予定
+        romaji: yotei
+        isCorrect: false
+        explanation: ～予定 means 'plan/schedule', which is more formal.
+        id: n4-50-intention-sniper-1
+        feedback: Try again.
+      - particle: 考え
+        romaji: kangae
+        isCorrect: false
+        explanation: ～考え means 'thought'.
+        id: n4-50-intention-sniper-2
+        feedback: Try again.
+  - id: n4-50-intention-dialogue
+    type: dialogue_branch
+    prompt: Discuss your summer plans.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: A
+        line:
+          kanji: 夏休み、何をしますか。
+          hiragana: なつやすみ、なにをしますか。
+          romaji: Natsuyasumi, nani o shimasu ka.
+          english: What will you do during summer vacation?
+        choices:
+          - id: choice-travel
+            response:
+              kanji: 旅行するつもりです。
+              hiragana: りょこうするつもりです。
+              romaji: Ryokou suru tsumori desu.
+              english: I intend to travel.
+            feedback: Sounds fun!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 15
+          - id: choice-study
+            response:
+              kanji: 日本語を勉強するつもりです。
+              hiragana: にほんごをべんきょうするつもりです。
+              romaji: Nihongo o benkyou suru tsumori desu.
+              english: I intend to study Japanese.
+            feedback: That's great!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 15
+      - id: node-end
+        speaker: B
+        line:
+          kanji: いいですね。
+          hiragana: いいですね。
+          romaji: Ii desu ne.
+          english: That's nice.
+        choices: []
+  - id: n4-50-intention-builder-2
+    type: sentence_builder
+    prompt: Build_ "I intend to buy a new car."
+    target:
+      kanji: 新しい車を買うつもりです。
+      hiragana: あたらしいくるまをかうつもりです。
+      english: I intend to buy a new car.
+      romaji: tbd
+    tokens:
+      - id: atarashii-kuruma-kau
+        line:
+          kanji: 新しい車を買う
+          hiragana: あたらしいくるまをかう
+          english: buy a new car
+          romaji: tbd
+      - id: tsumori-desu
+        line:
+          kanji: つもりです。
+          hiragana: つもりです。
+          english: intend to.
+          romaji: tbd
+    solutionTokenIds:
+      - atarashii-kuruma-kau
+      - tsumori-desu
+    feedback: Nice!
+  - id: n4-50-plan-reading
+    type: reading_matrix
+    prompt: Read the passage and answer the question.
+    passage:
+      - kanji: 田中さんは来月、結婚するつもりです。
+        hiragana: たなかさんはらいげつ、けっこんするつもりです。
+        english: Mr. Tanaka intends to get married next month.
+        romaji: tbd
+      - kanji: とても幸せそうです。
+        hiragana: とてもしあわせそうです。
+        english: He looks very happy.
+        romaji: tbd
+    questions:
+      - id: read-q1
+        prompt: What is Mr. Tanaka's intention?
+        line:
+          kanji: 田中さんは何をしますか。
+          hiragana: たなかさんはなにをしますか。
+          english: What will Mr. Tanaka do?
+          romaji: tbd
+        options:
+          - id: opt-marriage
+            choice:
+              kanji: 結婚する
+              hiragana: けっこんする
+              english: to get married
+              romaji: tbd
+            isCorrect: true
+            feedback: Correct!
+          - id: opt-travel
+            choice:
+              kanji: 旅行する
+              hiragana: りょこうする
+              english: to travel
+              romaji: tbd
+            isCorrect: false
+            feedback: Incorrect.
+          - id: opt-study
+            choice:
+              kanji: 勉強する
+              hiragana: べんきょうする
+              english: to study
+              romaji: tbd
+            isCorrect: false
+            feedback: Incorrect.
+  - id: n4-50-intention-choice
+    type: multiple_choice
+    prompt: Which sentence means 'I intend to quit my job'?
+    options:
+      - id: n4-50-intention-correct
+        choice:
+          kanji: 仕事を辞めるつもりです。
+          hiragana: しごとをやめるつもりです。
+          english: I intend to quit my job.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-50-intention-distractor-1
+        choice:
+          kanji: 仕事を辞めました。
+          hiragana: しごとをやめました。
+          english: I quit my job.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a past action, not an intention.
+      - id: n4-50-intention-distractor-2
+        choice:
+          kanji: 仕事を辞めます。
+          hiragana: しごとをやめます。
+          english: I will quit my job.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a simple future/habitual statement, not expressing intention.
+  - id: n4-50-intention-builder-3
+    type: sentence_builder
+    prompt: Build_ "I intend to meet my friend."
+    target:
+      kanji: 友達に会うつもりです。
+      hiragana: ともだちにあうつもりです。
+      english: I intend to meet my friend.
+      romaji: tbd
+    tokens:
+      - id: tomodachi-au
+        line:
+          kanji: 友達に会う
+          hiragana: ともだちにあう
+          english: meet friend
+          romaji: tbd
+      - id: tsumori-desu
+        line:
+          kanji: つもりです。
+          hiragana: つもりです。
+          english: intend to.
+          romaji: tbd
+    solutionTokenIds:
+      - tomodachi-au
+      - tsumori-desu
+    feedback: Great!
+  - id: n4-50-intention-builder-4
+    type: sentence_builder
+    prompt: Build_ "I intend to read a book."
+    target:
+      kanji: 本を読むつもりです。
+      hiragana: ほんをよむつもりです。
+      english: I intend to read a book.
+      romaji: tbd
+    tokens:
+      - id: hon-yomu
+        line:
+          kanji: 本を読む
+          hiragana: ほんをよむ
+          english: read a book
+          romaji: tbd
+      - id: tsumori-desu
+        line:
+          kanji: つもりです。
+          hiragana: つもりです。
+          english: intend to.
+          romaji: tbd
+    solutionTokenIds:
+      - hon-yomu
+      - tsumori-desu
+    feedback: Nice!
+  - id: n4-50-intention-builder-5
+    type: sentence_builder
+    prompt: Build_ "I intend to swim."
+    target:
+      kanji: 泳ぐつもりです。
+      hiragana: およぐつもりです。
+      english: I intend to swim.
+      romaji: tbd
+    tokens:
+      - id: oyogu
+        line:
+          kanji: 泳ぐ
+          hiragana: およぐ
+          english: swim
+          romaji: tbd
+      - id: tsumori-desu
+        line:
+          kanji: つもりです。
+          hiragana: つもりです。
+          english: intend to.
+          romaji: tbd
+    solutionTokenIds:
+      - oyogu
+      - tsumori-desu
+    feedback: Well done!

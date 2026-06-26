@@ -1,0 +1,448 @@
+id: N4-33
+level: N4
+title: Explaining Reasons and Causes (理由と原因の説明)
+scenario: Providing explanations for why things happened, such as being late,
+  missing an event, or achieving a goal.
+canDoStatements:
+  - Explain a reason using ～から (subjective/personal).
+  - Explain a reason using ～ので (objective/polite).
+  - State a purpose or reason using ～ために.
+culturalNotes:
+  - Using ～ので is generally more polite and less confrontational than ～から when
+    explaining mistakes or reasons to superiors.
+grammarDetails:
+  - pattern: ～から
+    meaning: Indicates a reason or cause (more subjective or personal).
+    example:
+      kanji: 忙しいから、行けません。
+      hiragana: いそがしいから、いけません。
+      english: Because I am busy, I cannot go.
+      romaji: tbd
+  - pattern: ～ので
+    meaning: Indicates a reason or cause (more objective, polite, or formal).
+    example:
+      kanji: 雨が降っているので、遅れました。
+      hiragana: あめがふっているので、おくれました。
+      english: Because it is raining, I was late.
+      romaji: tbd
+  - pattern: ～ために
+    meaning: Indicates a purpose ('in order to') or a cause ('because of').
+    example:
+      kanji: 日本へ行くために、日本語を勉強しています。
+      hiragana: にほんへいくために、にほんごをべんきょうしています。
+      english: I am studying Japanese in order to go to Japan.
+      romaji: tbd
+grammarPoints:
+  - ～から
+  - ～ので
+  - ～ために
+vocabulary:
+  - kanji: 理由
+    hiragana: りゆう
+    english: reason
+    romaji: tbd
+  - kanji: 遅れる
+    hiragana: おくれる
+    english: to be late
+    romaji: tbd
+  - kanji: 雨
+    hiragana: あめ
+    english: rain
+    romaji: tbd
+  - kanji: 電車
+    hiragana: でんしゃ
+    english: train
+    romaji: tbd
+  - kanji: 事故
+    hiragana: じこ
+    english: accident
+    romaji: tbd
+  - kanji: 病気
+    hiragana: びょうき
+    english: illness
+    romaji: tbd
+  - kanji: 忙しい
+    hiragana: いそがしい
+    english: busy
+    romaji: tbd
+  - kanji: 勉強する
+    hiragana: べんきょうする
+    english: to study
+    romaji: tbd
+  - kanji: 試験
+    hiragana: しけん
+    english: exam
+    romaji: tbd
+  - kanji: 成功
+    hiragana: せいこう
+    english: success
+    romaji: tbd
+  - kanji: 失敗
+    hiragana: しっぱい
+    english: failure
+    romaji: tbd
+  - kanji: 行く
+    hiragana: いく
+    english: to go
+    romaji: tbd
+  - kanji: 来る
+    hiragana: くる
+    english: to come
+    romaji: tbd
+practiceLines:
+  - kanji: 時間がありませんから、早く帰ります。
+    hiragana: じかんがありませんから、はやくかえります。
+    english: Because I don't have time, I will return early.
+    romaji: tbd
+  - kanji: 雨が降っているので、傘を持っています。
+    hiragana: あめがふっているので、かさをもっています。
+    english: Because it is raining, I have an umbrella.
+    romaji: tbd
+  - kanji: 日本へ行くために、貯金しています。
+    hiragana: にほんへいくために、ちょきんしています。
+    english: I am saving money in order to go to Japan.
+    romaji: tbd
+  - kanji: 事故があったので、電車が遅れました。
+    hiragana: じこがあったので、でんしゃがおくれました。
+    english: Because there was an accident, the train was late.
+    romaji: tbd
+  - kanji: 病気ですから、学校を休みます。
+    hiragana: びょうきですから、がっこうをやすみます。
+    english: Because I am sick, I will be absent from school.
+    romaji: tbd
+  - kanji: 合格するために、毎日勉強します。
+    hiragana: ごうかくするために、まいにちべんきょうします。
+    english: I study every day in order to pass.
+    romaji: tbd
+  - kanji: 忙しいので、パーティーに行けません。
+    hiragana: いそがしいので、ぱーてぃーにいけません。
+    english: Since I am busy, I cannot go to the party.
+    romaji: tbd
+  - kanji: 試験が難しいから、勉強しました。
+    hiragana: しけんがむずかしいから、べんきょうしました。
+    english: Because the exam was difficult, I studied.
+    romaji: tbd
+  - kanji: 料理を作るために、スーパーへ行きます。
+    hiragana: りょうりをつくるために、すーぱーへいきます。
+    english: I go to the supermarket in order to cook.
+    romaji: tbd
+  - kanji: 電車が遅れたので、遅刻しました。
+    hiragana: でんしゃがおくれたので、ちこくしました。
+    english: Because the train was late, I was late.
+    romaji: tbd
+activities:
+  - id: n4-33-late-builder
+    type: sentence_builder
+    prompt: Build_ "I am late because the train was delayed."
+    target:
+      kanji: 電車が遅れたので、遅れました。
+      hiragana: でんしゃがおくれたので、おくれました。
+      english: Because the train was late, I was late.
+      romaji: tbd
+    tokens:
+      - id: densha-ga-okureta-node
+        line:
+          kanji: 電車が遅れたので
+          hiragana: でんしゃがおくれたので
+          english: because the train was late
+          romaji: tbd
+      - id: okuremashita
+        line:
+          kanji: 遅れました。
+          hiragana: おくれました。
+          english: was late.
+          romaji: tbd
+    solutionTokenIds:
+      - densha-ga-okureta-node
+      - okuremashita
+    feedback: Excellent!
+  - id: n4-33-polite-choice
+    type: multiple_choice
+    prompt: Choose the most polite way to explain why you are late to a teacher.
+    listeningCue:
+      kanji: 電車が遅れたので、遅れました。
+      hiragana: でんしゃがおくれたので、おくれました。
+      english: Because the train was late, I was late.
+      romaji: tbd
+    options:
+      - id: n4-33-polite-correct
+        choice:
+          kanji: 電車が遅れたので、遅れました。
+          hiragana: でんしゃがおくれたので、おくれました。
+          english: Because the train was late, I was late.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct! ～ので is more polite for explanations.
+      - id: n4-33-polite-distractor-1
+        choice:
+          kanji: 電車が遅れたから、遅れました。
+          hiragana: でんしゃがおくれたから、おくれました。
+          english: Because the train was late, I was late.
+          romaji: tbd
+        isCorrect: false
+        feedback: ～から is acceptable but less formal than ～ので.
+      - id: n4-33-polite-distractor-2
+        choice:
+          kanji: 電車が遅れた。遅れました。
+          hiragana: でんしゃがおくれた。おくれました。
+          english: The train was late. I was late.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is two separate sentences, not a connected explanation.
+  - id: n4-33-purpose-sniper
+    type: particle_sniper
+    prompt: Select the correct particle for 'in order to'.
+    target:
+      kanji: 日本へ行くために、勉強します。
+      hiragana: にほんへいくために、べんきょうします。
+      english: I study in order to go to Japan.
+      romaji: tbd
+    beforeGap:
+      kanji: 行く
+      hiragana: いく
+      english: to go
+      romaji: tbd
+    afterGap:
+      kanji: 勉強します。
+      hiragana: べんきょうします。
+      english: will study
+      romaji: tbd
+    choices:
+      - particle: ために
+        romaji: tame ni
+        isCorrect: true
+        explanation: Correct! ～ために means 'in order to'.
+        id: n4-33-purpose-sniper-0
+        feedback: Correct!
+      - particle: ので
+        romaji: node
+        isCorrect: false
+        explanation: This would mean 'because I go', not 'in order to go'.
+        id: n4-33-purpose-sniper-1
+        feedback: Try again.
+      - particle: から
+        romaji: kara
+        isCorrect: false
+        explanation: This would mean 'because I go'.
+        id: n4-33-purpose-sniper-2
+        feedback: Try again.
+  - id: n4-33-explanation-dialogue
+    type: dialogue_branch
+    prompt: Explain why you cannot attend a meeting.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: Boss
+        line:
+          kanji: 今日の会議に来られますか。
+          hiragana: きょうのかいぎにこられますか。
+          romaji: Kyou no kaigi ni koraremasu ka.
+          english: Can you come to today's meeting?
+        choices:
+          - id: choice-sick
+            response:
+              kanji: すみません、病気なので、行けません。
+              hiragana: すみません、びょうきなので、いけません。
+              romaji: Sumimasen, byouki na node, ikemasen.
+              english: Sorry, because I am sick, I cannot go.
+            feedback: Polite and clear.
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 0
+              xp: 10
+          - id: choice-busy
+            response:
+              kanji: すみません、忙しいから、行けません。
+              hiragana: すみません、いそがしいから、いけません。
+              romaji: Sumimasen, isogashii kara, ikemasen.
+              english: Sorry, because I am busy, I cannot go.
+            feedback: A bit direct/casual for a boss.
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: -1
+              xp: 5
+      - id: node-end
+        speaker: Boss
+        line:
+          kanji: わかりました。お大事に。
+          hiragana: わかりました。おだいじに。
+          romaji: Wakarimashita. Odaiji ni.
+          english: Understood. Take care.
+        choices: []
+  - id: n4-33-reason-reading
+    type: reading_matrix
+    prompt: Read the passage and answer the question.
+    passage:
+      - kanji: 田中さんは遅れました。
+        hiragana: たなかさんはおくれました。
+        english: Tanaka-san was late.
+        romaji: tbd
+      - kanji: 電車に事故があったからです。
+        hiragana: でんしゃにじこがあったからです。
+        english: It is because there was an accident on the train.
+        romaji: tbd
+    questions:
+      - id: read-q1
+        prompt: Why was Tanaka-san late?
+        line:
+          kanji: 田中さんはなぜ遅れましたか。
+          hiragana: たなかさんはなぜおくれましたか。
+          english: Why was Tanaka-san late?
+          romaji: tbd
+        options:
+          - id: opt-accident
+            choice:
+              kanji: 事故
+              hiragana: じこ
+              english: an accident
+              romaji: tbd
+            isCorrect: true
+            feedback: Correct!
+          - id: opt-rain
+            choice:
+              kanji: 雨
+              hiragana: あめ
+              english: rain
+              romaji: tbd
+            isCorrect: false
+            feedback: Incorrect.
+          - id: opt-sick
+            choice:
+              kanji: 病気
+              hiragana: びょうき
+              english: illness
+              romaji: tbd
+            isCorrect: false
+            feedback: Incorrect.
+  - id: n4-33-reason-builder
+    type: sentence_builder
+    prompt: Build_ "I am late because of the rain."
+    target:
+      kanji: 雨だったので、遅れました。
+      hiragana: あめだったので、おくれました。
+      english: Because it was rain, I was late.
+      romaji: tbd
+    tokens:
+      - id: ame-datta-node
+        line:
+          kanji: 雨だったので
+          hiragana: あめだったので
+          english: because it was rain
+          romaji: tbd
+      - id: okuremashita
+        line:
+          kanji: 遅れました。
+          hiragana: おくれました。
+          english: was late.
+          romaji: tbd
+    solutionTokenIds:
+      - ame-datta-node
+      - okuremashita
+    feedback: Excellent!
+  - id: n4-33-purpose-builder
+    type: sentence_builder
+    prompt: Build_ "I study in order to pass the exam."
+    target:
+      kanji: 試験に合格するために、勉強します。
+      hiragana: しけんにごうかくするために、べんきょうします。
+      english: I study in order to pass the exam.
+      romaji: tbd
+    tokens:
+      - id: shiken-goukaku-tame-ni
+        line:
+          kanji: 試験に合格するために
+          hiragana: しけんにごうかくするために
+          english: in order to pass the exam
+          romaji: tbd
+      - id: benkyou-shimasu
+        line:
+          kanji: 勉強します。
+          hiragana: べんきょうします。
+          english: will study.
+          romaji: tbd
+    solutionTokenIds:
+      - shiken-goukaku-tame-ni
+      - benkyou-shimasu
+    feedback: Perfect!
+  - id: n4-33-because-choice-distractor
+    type: multiple_choice
+    prompt: Choose the sentence that uses 'node' to explain a reason politely.
+    options:
+      - id: n4-33-node-correct
+        choice:
+          kanji: 忙しいので、行けません。
+          hiragana: いそがしいので、いけません。
+          english: Since I am busy, I cannot go.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct! ～ので is polite for explaining reasons.
+      - id: n4-33-node-distractor-1
+        choice:
+          kanji: 忙しいから、行けません。
+          hiragana: いそがしいから、いけません。
+          english: Because I am busy, I cannot go.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is less formal than ～ので.
+      - id: n4-33-node-distractor-2
+        choice:
+          kanji: 忙しいために、行けません。
+          hiragana: いそがしいために、いけません。
+          english: Because I am busy, I cannot go (awkward/incorrect).
+          romaji: tbd
+        isCorrect: false
+        feedback: ～ために is usually for purpose or a specific cause, not for a simple
+          personal state like being busy.
+  - id: n4-33-reason-choice-distractor
+    type: multiple_choice
+    prompt: Choose the correct particle to express 'because' in a polite way.
+    options:
+      - id: n4-33-reason-correct
+        choice:
+          kanji: 雨なので、遅れました。
+          hiragana: あめなので、おくれました。
+          english: Because it was rain, I was late.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-33-reason-distractor-1
+        choice:
+          kanji: 雨を、遅れました。
+          hiragana: あめを、おくれました。
+          english: Rain (object), was late (incorrect).
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect particle.
+      - id: n4-33-reason-distractor-2
+        choice:
+          kanji: 雨に、遅れました。
+          hiragana: あめに、おくれました。
+          english: In/at rain, was late (incorrect).
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect particle.
+  - id: n4-33-purpose-builder-2
+    type: sentence_builder
+    prompt: Build_ "I am saving money to go to Japan."
+    target:
+      kanji: 日本へ行くために、貯金しています。
+      hiragana: にほんへいくために、ちょきんしています。
+      english: I am saving money in order to go to Japan.
+      romaji: tbd
+    tokens:
+      - id: nihon-iku-tame-ni
+        line:
+          kanji: 日本へ行くために
+          hiragana: にほんへいくために
+          english: in order to go to Japan
+          romaji: tbd
+      - id: chokin-shite-imasu
+        line:
+          kanji: 貯金しています。
+          hiragana: ちょきんしています。
+          english: am saving money.
+          romaji: tbd
+    solutionTokenIds:
+      - nihon-iku-tame-ni
+      - chokin-shite-imasu
+    feedback: Great!

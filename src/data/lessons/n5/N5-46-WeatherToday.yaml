@@ -13,96 +13,96 @@ grammarDetails:
     example:
       kanji: 今日は暑いです。
       hiragana: きょうはあついです。
-      romaji: kyou wa atsui desu.
       english: It is hot today.
+      romaji: tbd
   - pattern: ～が降ります
     meaning: Used for precipitation like rain or snow.
     example:
       kanji: 雨が降ります。
       hiragana: あめがふります。
-      romaji: ame ga furimasu.
       english: It rains.
+      romaji: tbd
 grammarPoints:
   - ～です
   - ～が降ります
 vocabulary:
   - kanji: 天気
     hiragana: てんき
-    romaji: tenki
     english: weather
+    romaji: tbd
   - kanji: 暑い
     hiragana: あつい
-    romaji: atsui
     english: hot
+    romaji: tbd
   - kanji: 寒い
     hiragana: さむい
-    romaji: samui
     english: cold
+    romaji: tbd
   - kanji: 雨
     hiragana: あめ
-    romaji: ame
     english: rain
+    romaji: tbd
   - kanji: 雪
     hiragana: ゆき
-    romaji: yuki
     english: snow
+    romaji: tbd
   - kanji: 春
     hiragana: はる
-    romaji: haru
     english: spring
+    romaji: tbd
   - kanji: 夏
     hiragana: なつ
-    romaji: natsu
     english: summer
+    romaji: tbd
   - kanji: 秋
     hiragana: あき
-    romaji: aki
     english: autumn
+    romaji: tbd
   - kanji: 冬
     hiragana: ふゆ
-    romaji: fuyu
     english: winter
+    romaji: tbd
 practiceLines:
   - kanji: 今日はとても暑いです。
     hiragana: きょうはとてもあついです。
-    romaji: kyou wa totemo atsui desu.
     english: It is very hot today.
+    romaji: tbd
   - kanji: 今日は雪が降っています。
     hiragana: きょうはゆきがふっています。
-    romaji: kyou wa yuki ga futte imasu.
     english: It is snowing today.
+    romaji: tbd
   - kanji: 今日は寒いです。
     hiragana: きょうはさむいです。
-    romaji: kyou wa samui desu.
     english: It is cold today.
+    romaji: tbd
   - kanji: 春です。
     hiragana: はるです。
-    romaji: haru desu.
     english: It is spring.
+    romaji: tbd
   - kanji: 夏です。
     hiragana: なつです。
-    romaji: natsu desu.
     english: It is summer.
+    romaji: tbd
   - kanji: 秋です。
     hiragana: あきです。
-    romaji: aki desu.
     english: It is autumn.
+    romaji: tbd
   - kanji: 冬です。
     hiragana: ふゆです。
-    romaji: fuyu desu.
     english: It is winter.
+    romaji: tbd
   - kanji: 雨が降ります。
     hiragana: あめがふります。
-    romaji: ame ga furimasu.
     english: It rains.
+    romaji: tbd
   - kanji: 雪が降ります。
     hiragana: ゆきがふります。
-    romaji: yuki ga furimasu.
     english: It snows.
+    romaji: tbd
   - kanji: 天気はいいです。
     hiragana: てんきはいいです。
-    romaji: tenki wa ii desu.
     english: The weather is good.
+    romaji: tbd
 activities:
   - id: n5-46-season-choice
     type: multiple_choice
@@ -112,53 +112,53 @@ activities:
         choice:
           kanji: 春
           hiragana: はる
-          romaji: haru
           english: spring
+          romaji: tbd
         isCorrect: true
         feedback: Correct! 春 (haru) is spring.
       - id: opt-2
         choice:
           kanji: 夏
           hiragana: なつ
-          romaji: natsu
           english: summer
+          romaji: tbd
         isCorrect: false
         feedback: Incorrect. 夏 (natsu) is summer.
       - id: opt-3
         choice:
           kanji: 冬
           hiragana: ふゆ
-          romaji: fuyu
           english: winter
+          romaji: tbd
         isCorrect: false
         feedback: Incorrect. 冬 (fuyu) is winter.
   - id: n5-46-weather-builder
     type: sentence_builder
-    prompt: "Build_  It is hot today."
+    prompt: Build_  It is hot today.
     target:
       kanji: 今日は暑いです。
       hiragana: きょうはあついです。
-      romaji: kyou wa atsui desu.
       english: It is hot today.
+      romaji: tbd
     tokens:
       - id: t1
         line:
           kanji: 今日は
           hiragana: きょうは
-          romaji: kyou wa
           english: today is
+          romaji: tbd
       - id: t2
         line:
           kanji: 暑いです。
           hiragana: あついです。
-          romaji: atsui desu.
           english: is hot.
+          romaji: tbd
       - id: t3
         line:
           kanji: 寒いです。
           hiragana: さむいです。
-          romaji: samui desu.
           english: is cold.
+          romaji: tbd
     solutionTokenIds:
       - t1
       - t2
@@ -169,18 +169,18 @@ activities:
     target:
       kanji: 雨が降ります。
       hiragana: あめがふります。
-      romaji: ame ga furimasu.
       english: It rains.
+      romaji: tbd
     beforeGap:
       kanji: 雨
       hiragana: あめ
-      romaji: ame
       english: rain
+      romaji: tbd
     afterGap:
       kanji: 降ります。
       hiragana: ふります。
-      romaji: furimasu.
       english: falls
+      romaji: tbd
     choices:
       - particle: が
         romaji: ga
@@ -208,24 +208,24 @@ activities:
         choice:
           kanji: 雪が降っています。
           hiragana: ゆきがふっています。
-          romaji: yuki ga futte imasu.
           english: It is snowing.
+          romaji: tbd
         isCorrect: true
         feedback: Correct! 雪 (yuki) is snow.
       - id: opt-2
         choice:
           kanji: 雨が降っています。
           hiragana: あめがふっています。
-          romaji: ame ga futte imasu.
           english: It is raining.
+          romaji: tbd
         isCorrect: false
         feedback: Incorrect. 雨 (ame) is rain.
       - id: opt-3
         choice:
           kanji: 暑いです。
           hiragana: あついです。
-          romaji: atsui desu.
           english: It is hot.
+          romaji: tbd
         isCorrect: false
         feedback: Incorrect. This describes temperature, not precipitation.
   - id: n5-46-summer-choice
@@ -236,24 +236,24 @@ activities:
         choice:
           kanji: 夏
           hiragana: なつ
-          romaji: natsu
           english: summer
+          romaji: tbd
         isCorrect: true
         feedback: Correct!
       - id: distractor1
         choice:
           kanji: 春
           hiragana: はる
-          romaji: haru
           english: spring
+          romaji: tbd
         isCorrect: false
         feedback: Incorrect.
       - id: distractor2
         choice:
           kanji: 冬
           hiragana: ふゆ
-          romaji: fuyu
           english: winter
+          romaji: tbd
         isCorrect: false
         feedback: Incorrect.
   - id: n5-46-winter-choice
@@ -264,24 +264,24 @@ activities:
         choice:
           kanji: 冬
           hiragana: ふゆ
-          romaji: fuyu
           english: winter
+          romaji: tbd
         isCorrect: true
         feedback: Correct!
       - id: distractor1
         choice:
           kanji: 秋
           hiragana: あき
-          romaji: aki
           english: autumn
+          romaji: tbd
         isCorrect: false
         feedback: Incorrect.
       - id: distractor2
         choice:
           kanji: 夏
           hiragana: なつ
-          romaji: natsu
           english: summer
+          romaji: tbd
         isCorrect: false
         feedback: Incorrect.
   - id: n5-46-autumn-choice
@@ -292,24 +292,24 @@ activities:
         choice:
           kanji: 秋
           hiragana: あき
-          romaji: aki
           english: autumn
+          romaji: tbd
         isCorrect: true
         feedback: Correct!
       - id: distractor1
         choice:
           kanji: 春
           hiragana: はる
-          romaji: haru
           english: spring
+          romaji: tbd
         isCorrect: false
         feedback: Incorrect.
       - id: distractor2
         choice:
           kanji: 冬
           hiragana: ふゆ
-          romaji: fuyu
           english: winter
+          romaji: tbd
         isCorrect: false
         feedback: Incorrect.
   - id: n5-46-spring-choice
@@ -320,72 +320,72 @@ activities:
         choice:
           kanji: 春
           hiragana: はる
-          romaji: haru
           english: spring
+          romaji: tbd
         isCorrect: true
         feedback: Correct!
       - id: distractor1
         choice:
           kanji: 夏
           hiragana: なつ
-          romaji: natsu
           english: summer
+          romaji: tbd
         isCorrect: false
         feedback: Incorrect.
       - id: distractor2
         choice:
           kanji: 秋
           hiragana: あき
-          romaji: aki
           english: autumn
+          romaji: tbd
         isCorrect: false
         feedback: Incorrect.
   - id: n5-46-cold-builder
     type: sentence_builder
-    prompt: 'Build the sentence "It is cold today."'
+    prompt: Build the sentence "It is cold today."
     target:
       kanji: 今日は寒いです。
       hiragana: きょうはさむいです。
-      romaji: kyou wa samui desu.
       english: It is cold today.
+      romaji: tbd
     tokens:
       - id: t1
         line:
           kanji: 今日は
           hiragana: きょうは
-          romaji: kyou wa
           english: today is
+          romaji: tbd
       - id: t2
         line:
           kanji: 寒いです
           hiragana: さむいです
-          romaji: samui desu.
           english: is cold.
+          romaji: tbd
     solutionTokenIds:
       - t1
       - t2
     feedback: Correct!
   - id: n5-46-rain-builder
     type: sentence_builder
-    prompt: 'Build the sentence "It rains."'
+    prompt: Build the sentence "It rains."
     target:
       kanji: 雨が降ります。
       hiragana: あめがふります。
-      romaji: ame ga furimasu.
       english: It rains.
+      romaji: tbd
     tokens:
       - id: t1
         line:
           kanji: 雨が
           hiragana: あめが
-          romaji: ame ga
           english: rain (subject)
+          romaji: tbd
       - id: t2
         line:
           kanji: 降ります
           hiragana: ふります
-          romaji: furimasu.
           english: falls.
+          romaji: tbd
     solutionTokenIds:
       - t1
       - t2

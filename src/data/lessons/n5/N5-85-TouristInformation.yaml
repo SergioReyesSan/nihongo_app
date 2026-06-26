@@ -1,0 +1,396 @@
+id: N5-85
+level: N5
+title: Tourist Information (観光案内)
+scenario: You are asking for recommendations while sightseeing.
+canDoStatements:
+  - Ask for recommendations in a tourist spot.
+  - Understand basic sightseeing questions.
+culturalNotes:
+  - When asking for recommendations, using (おすすめは何ですか) is a polite and natural
+    way to start a conversation.
+grammarDetails:
+  - pattern: (Noun) + は + 何ですか
+    meaning: What is (Noun)?
+    example:
+      kanji: おすすめは何ですか。
+      hiragana: おすすめはなんですか。
+      english: What is your recommendation?
+      romaji: tbd
+grammarPoints:
+  - ～は何ですか
+vocabulary:
+  - kanji: おすすめ
+    hiragana: おすすめ
+    english: recommendation
+    romaji: tbd
+  - kanji: 観光
+    hiragana: かんこう
+    english: sightseeing
+    romaji: tbd
+  - kanji: 場所
+    hiragana: ばしょ
+    english: place
+    romaji: tbd
+  - kanji: 有名
+    hiragana: ゆうめい
+    english: famous
+    romaji: tbd
+  - kanji: 地図
+    hiragana: ちず
+    english: map
+    romaji: tbd
+  - kanji: 案内所
+    hiragana: あんないじょ
+    english: information center
+    romaji: tbd
+  - kanji: どこ
+    hiragana: どこ
+    english: where
+    romaji: tbd
+  - kanji: ここ
+    hiragana: ここ
+    english: here
+    romaji: tbd
+  - kanji: あそこ
+    hiragana: あそこ
+    english: over there
+    romaji: tbd
+  - kanji: 食べ物
+    hiragana: たべもの
+    english: food
+    romaji: tbd
+practiceLines:
+  - kanji: おすすめは何ですか。
+    hiragana: おすすめはなんですか。
+    english: What is your recommendation?
+    romaji: tbd
+  - kanji: 観光案内所はどこですか。
+    hiragana: かんこうあんないじょはどこですか。
+    english: Where is the tourist information center?
+    romaji: tbd
+  - kanji: ここは有名ですか。
+    hiragana: ここはゆうめいですか。
+    english: Is this place famous?
+    romaji: tbd
+  - kanji: おすすめの場所はどこですか。
+    hiragana: おすすめのばしょはどこですか。
+    english: Where is a recommended place?
+    romaji: tbd
+  - kanji: 地図はありますか。
+    hiragana: ちずはありますか。
+    english: Do you have a map?
+    romaji: tbd
+  - kanji: 食べ物はどこですか。
+    hiragana: たべものはどこですか。
+    english: Where is the food?
+    romaji: tbd
+  - kanji: あそこは観光地ですか。
+    hiragana: あそこはかんこうちですか。
+    english: Is that place a sightseeing spot?
+    romaji: tbd
+  - kanji: 有名な場所はどこですか。
+    hiragana: ゆうめいなばしょはどこですか。
+    english: Where is a famous place?
+    romaji: tbd
+  - kanji: おすすめの食べ物は何ですか。
+    hiragana: おすすめのたべものはなんですか。
+    english: What is the recommended food?
+    romaji: tbd
+  - kanji: 案内所はどこにありますか。
+    hiragana: あんないじょはどこにありますか。
+    english: Where is the information center located?
+    romaji: tbd
+activities:
+  - id: n5-85-recommend-choice
+    type: multiple_choice
+    prompt: Which one means (What is your recommendation)?
+    options:
+      - id: opt-1
+        choice:
+          kanji: おすすめは何ですか。
+          hiragana: おすすめはなんですか。
+          english: What is your recommendation?
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: おすすめがあります。
+          hiragana: おすすめがあります。
+          english: There is a recommendation.
+          romaji: tbd
+        isCorrect: false
+        feedback: This means (There is a recommendation).
+      - id: opt-3
+        choice:
+          kanji: おすすめをします。
+          hiragana: おすすめをします。
+          english: I will recommend.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a verb phrase.
+  - id: n5-85-tourist-builder
+    type: sentence_builder
+    prompt: Build (Where is the tourist information center?).
+    target:
+      kanji: 観光案内所はどこですか。
+      hiragana: かんこうあんないじょはどこですか。
+      english: Where is the tourist information center?
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 観光案内所は
+          hiragana: かんこうあんないじょは
+          english: tourist information center (topic)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: どこですか。
+          hiragana: どこですか。
+          english: where is it?
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Well done!
+  - id: n5-85-famous-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for (Is this place famous?).
+    target:
+      kanji: ここは有名ですか。
+      hiragana: ここはゆうめいですか。
+      english: Is this place famous?
+      romaji: tbd
+    beforeGap:
+      kanji: ここ
+      hiragana: ここ
+      english: here
+      romaji: tbd
+    afterGap:
+      kanji: 有名ですか。
+      hiragana: ゆうめいですか。
+      english: is it famous?
+      romaji: tbd
+    choices:
+      - particle: は
+        romaji: wa
+        isCorrect: true
+        explanation: は (wa) marks the topic (here).
+        id: n5-85-p1-0
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が (ga) marks the subject.
+        id: n5-85-p1-1
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を (o) marks the object.
+        id: n5-85-p1-2
+        feedback: N/A
+  - id: n5-85-food-choice
+    type: multiple_choice
+    prompt: Which one means (What is the recommended food)?
+    options:
+      - id: opt-1
+        choice:
+          kanji: おすすめの食べ物は何ですか。
+          hiragana: おすすめのたべものはなんですか。
+          english: What is the recommended food?
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 食べ物は何ですか。
+          hiragana: たべものはなんですか。
+          english: What is the food?
+          romaji: tbd
+        isCorrect: false
+        feedback: This is (What is the food?).
+      - id: opt-3
+        choice:
+          kanji: 食べ物をします。
+          hiragana: たべものをします。
+          english: I will eat food.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is incorrect.
+  - id: n5-85-map-builder
+    type: sentence_builder
+    prompt: Build (Do you have a map?).
+    target:
+      kanji: 地図はありますか。
+      hiragana: ちずはありますか。
+      english: Do you have a map?
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 地図は
+          hiragana: ちずは
+          english: map (topic)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: ありますか。
+          hiragana: ありますか。
+          english: is there?
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Great!
+  - id: n5-85-place-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for (Where is a recommended place?).
+    target:
+      kanji: おすすめの場所はどこですか。
+      hiragana: おすすめのばしょはどこですか。
+      english: Where is a recommended place?
+      romaji: tbd
+    beforeGap:
+      kanji: おすすめの場所
+      hiragana: おすすめのばしょ
+      english: recommended place
+      romaji: tbd
+    afterGap:
+      kanji: どこですか。
+      hiragana: どこですか。
+      english: where is it?
+      romaji: tbd
+    choices:
+      - particle: は
+        romaji: wa
+        isCorrect: true
+        explanation: は (wa) marks the topic.
+        id: n5-85-p2-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を (o) marks the object.
+        id: n5-85-p2-1
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に (ni) marks destination.
+        id: n5-85-p2-2
+        feedback: N/A
+  - id: n5-85-famous-choice
+    type: multiple_choice
+    prompt: Which one means (Is that place a sightseeing spot?)
+    options:
+      - id: opt-1
+        choice:
+          kanji: あそこは観光地ですか。
+          hiragana: あそこはかんこうちですか。
+          english: Is that place a sightseeing spot?
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: あそこは観光地です。
+          hiragana: あそこはかんこうちです。
+          english: That is a sightseeing spot.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a statement, not a question.
+      - id: opt-3
+        choice:
+          kanji: あそこに観光地があります。
+          hiragana: あそこにかんこうちがあります。
+          english: There is a sightseeing spot there.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a statement of existence.
+  - id: n5-85-info-builder
+    type: sentence_builder
+    prompt: Build (Where is the information center located?).
+    target:
+      kanji: 案内所はどこにありますか。
+      hiragana: あんないじょはどこにありますか。
+      english: Where is the information center located?
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 案内所は
+          hiragana: あんないじょは
+          english: information center (topic)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: どこに
+          hiragana: どこに
+          english: where (location)
+          romaji: tbd
+      - id: t3
+        line:
+          kanji: ありますか。
+          hiragana: ありますか。
+          english: is there?
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Excellent!
+  - id: n5-85-here-choice
+    type: multiple_choice
+    prompt: Which one means (Is this place famous?)
+    options:
+      - id: opt-1
+        choice:
+          kanji: ここは有名ですか。
+          hiragana: ここはゆうめいですか。
+          english: Is this place famous?
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: ここが有名です。
+          hiragana: ここがゆうめいです。
+          english: This place is famous.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a statement.
+      - id: opt-3
+        choice:
+          kanji: ここを有名です。
+          hiragana: ここをゆうめいです。
+          english: (Incorrect grammar)
+          romaji: tbd
+        isCorrect: false
+        feedback: This is grammatically incorrect.
+  - id: n5-85-recommendation-builder
+    type: sentence_builder
+    prompt: Build (What is your recommendation?).
+    target:
+      kanji: おすすめは何ですか。
+      hiragana: おすすめはなんですか。
+      english: What is your recommendation?
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: おすすめは
+          hiragana: おすすめは
+          english: recommendation (topic)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 何ですか。
+          hiragana: なんですか。
+          english: what is it?
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!

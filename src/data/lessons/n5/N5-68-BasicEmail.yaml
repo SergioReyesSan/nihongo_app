@@ -1,0 +1,402 @@
+id: N5-68
+level: N5
+title: Basic Email (メールの基本)
+scenario: Communicating basic email actions and recipients.
+canDoStatements:
+  - Use the particle (に) to indicate the recipient of an email.
+culturalNotes:
+  - When writing an email in a professional context, always include a clear
+    subject (件名) and a polite greeting.
+grammarDetails:
+  - pattern: ～に送ります
+    meaning: Send (something) to (someone).
+    example:
+      kanji: 田中さんにメールを送ります。
+      hiragana: たなかさんにめーるをおくります。
+      english: I will send an email to Mr. Tanaka.
+      romaji: tbd
+grammarPoints:
+  - ～に送ります
+vocabulary:
+  - kanji: メール
+    hiragana: めーる
+    english: email
+    romaji: tbd
+  - kanji: 件名
+    hiragana: けんめい
+    english: subject
+    romaji: tbd
+  - kanji: 名前
+    hiragana: なまえ
+    english: name
+    romaji: tbd
+  - kanji: 送る
+    hiragana: おくる
+    english: to send
+    romaji: tbd
+  - kanji: 書く
+    hiragana: かく
+    english: to write
+    romaji: tbd
+  - kanji: 読む
+    hiragana: よむ
+    english: to read
+    romaji: tbd
+  - kanji: 人
+    hiragana: ひと
+    english: person
+    romaji: tbd
+  - kanji: 誰
+    hiragana: だれ
+    english: who
+    romaji: tbd
+  - kanji: 宛先
+    hiragana: あてさき
+    english: recipient
+    romaji: tbd
+  - kanji: 田中
+    hiragana: たなか
+    english: Tanaka (common name)
+    romaji: tbd
+practiceLines:
+  - kanji: 田中さんにメールを送ります。
+    hiragana: たなかさんにめーるをおくります。
+    english: I will send an email to Mr. Tanaka.
+    romaji: tbd
+  - kanji: 誰に送りますか。
+    hiragana: だれにおくりますか。
+    english: Who will you send it to?
+    romaji: tbd
+  - kanji: メールを読みます。
+    hiragana: めーるをよみます。
+    english: I will read the email.
+    romaji: tbd
+  - kanji: 件名を書きます。
+    hiragana: けんめいをかきます。
+    english: I will write the subject.
+    romaji: tbd
+  - kanji: 名前を書きます。
+    hiragana: なまえをかきます。
+    english: I will write the name.
+    romaji: tbd
+  - kanji: 宛先に送ります。
+    hiragana: あてさきにおくります。
+    english: I will send it to the recipient.
+    romaji: tbd
+  - kanji: メールを送ります。
+    hiragana: めーるをおくります。
+    english: I will send an email.
+    romaji: tbd
+  - kanji: 誰にメールを送りますか。
+    hiragana: だれにめーるをおくりますか。
+    english: Who will you send the email to?
+    romaji: tbd
+  - kanji: 今メールを読みます。
+    hiragana: いまめーるをよみます。
+    english: I will read the email now.
+    romaji: tbd
+  - kanji: 田中さんにメールを書きます。
+    hiragana: たなかさんにめーるをかきます。
+    english: I will write an email to Mr. Tanaka.
+    romaji: tbd
+activities:
+  - id: n5-68-send-to-tanaka-choice
+    type: multiple_choice
+    prompt: Which one means "I will send an email to Mr. Tanaka."?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 田中さんにメールを送ります。
+          hiragana: たなかさんにめーるをおくります。
+          english: I will send an email to Mr. Tanaka.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 田中さんをメールを送ります。
+          hiragana: たなかさんをめーるをおくります。
+          english: I will send an email to Mr. Tanaka. (incorrect particle)
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. Use に (ni) for the recipient.
+      - id: opt-3
+        choice:
+          kanji: 田中さんにメールを送りますか。
+          hiragana: たなかさんにめーるをおくりますか。
+          english: Will you send an email to Mr. Tanaka?
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is a question.
+  - id: n5-68-recipient-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "Send it to Mr. Tanaka."
+    target:
+      kanji: 田中さんに送ります。
+      hiragana: たなかさんにおくります。
+      english: I will send it to Mr. Tanaka.
+      romaji: tbd
+    beforeGap:
+      kanji: 田中さん
+      hiragana: たなかさん
+      english: Mr. Tanaka
+      romaji: tbd
+    afterGap:
+      kanji: 送ります。
+      hiragana: おくります。
+      english: will send.
+      romaji: tbd
+    choices:
+      - particle: に
+        romaji: ni
+        isCorrect: true
+        explanation: に (ni) marks the recipient.
+        id: n5-68-p1-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を (o) marks the object.
+        id: n5-68-p1-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は (wa) marks the topic.
+        id: n5-68-p1-2
+        feedback: N/A
+  - id: n5-68-email-object-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "I send an email."
+    target:
+      kanji: メールを送ります。
+      hiragana: めーるをおくります。
+      english: I send an email.
+      romaji: tbd
+    beforeGap:
+      kanji: メール
+      hiragana: めーる
+      english: email
+      romaji: tbd
+    afterGap:
+      kanji: 送ります。
+      hiragana: おくります。
+      english: to send.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を (o) marks the object (email).
+        id: n5-68-p2-0
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に (ni) is a direction or time particle.
+        id: n5-68-p2-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は (wa) marks the topic.
+        id: n5-68-p2-2
+        feedback: N/A
+  - id: n5-68-who-builder
+    type: sentence_builder
+    prompt: Build "Who will you send the email to?"
+    target:
+      kanji: 誰にメールを送りますか。
+      hiragana: だれにめーるをおくりますか。
+      english: Who will you send the email to?
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 誰に
+          hiragana: だれに
+          english: to whom
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: メールを
+          hiragana: めーるを
+          english: email (object)
+          romaji: tbd
+      - id: t3
+        line:
+          kanji: 送りますか。
+          hiragana: おくりますか。
+          english: will you send?
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Good!
+  - id: n5-68-subject-builder
+    type: sentence_builder
+    prompt: Build "I will write the subject."
+    target:
+      kanji: 件名を書きます。
+      hiragana: けんめいをかきます。
+      english: I will write the subject.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 件名を
+          hiragana: けんめいを
+          english: subject (object)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 書きます。
+          hiragana: かきます。
+          english: will write.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Well done!
+  - id: n5-68-read-choice
+    type: multiple_choice
+    prompt: Which one means "I will read the email."?
+    options:
+      - id: opt-1
+        choice:
+          kanji: メールを読みます。
+          hiragana: めーるをよみます。
+          english: I will read the email.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: メールを読みました。
+          hiragana: めーるをよみました。
+          english: I read the email.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is past tense.
+      - id: opt-3
+        choice:
+          kanji: メールが読みます。
+          hiragana: めーるがよみます。
+          english: The email reads. (incorrect particle)
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-68-name-builder
+    type: sentence_builder
+    prompt: Build "I will write the name."
+    target:
+      kanji: 名前を書きます。
+      hiragana: なまえをかきます。
+      english: I will write the name.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 名前を
+          hiragana: なまえを
+          english: name (object)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 書きます。
+          hiragana: かきます。
+          english: will write.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Great job!
+  - id: n5-68-recipient-choice
+    type: multiple_choice
+    prompt: Which one means "I will send it to the recipient."?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 宛先に送ります。
+          hiragana: あてさきにおくります。
+          english: I will send it to the recipient.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 宛先を送ります。
+          hiragana: あてさきをおくります。
+          english: I will send the recipient. (incorrect particle)
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. You send *to* the recipient.
+      - id: opt-3
+        choice:
+          kanji: 宛先が送ります。
+          hiragana: あてさきがおくります。
+          english: The recipient sends it.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-68-now-email-choice
+    type: multiple_choice
+    prompt: Which one means "I will read the email now."?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 今メールを読みます。
+          hiragana: いまめーるをよみます。
+          english: I will read the email now.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 今メールを読みました。
+          hiragana: いまめーるをよみました。
+          english: I read the email now.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect.
+      - id: opt-3
+        choice:
+          kanji: 今、メールです。
+          hiragana: いま、めーるです。
+          english: It is an email now.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-68-tanaka-email-builder
+    type: sentence_builder
+    prompt: Build "I will write an email to Mr. Tanaka."
+    target:
+      kanji: 田中さんにメールを書きます。
+      hiragana: たなかさんにめーるをかきます。
+      english: I will write an email to Mr. Tanaka.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 田中さんに
+          hiragana: たなかさんに
+          english: to Mr. Tanaka
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: メールを
+          hiragana: めーるを
+          english: email (object)
+          romaji: tbd
+      - id: t3
+        line:
+          kanji: 書きます。
+          hiragana: かきます。
+          english: will write.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Excellent!

@@ -171,24 +171,27 @@ Distractors must be plausible learner mistakes, not absurd answers. Good distrac
 - For N2/N1, subtly incorrect keigo or mixed humble/honorific forms
  
 ## JLPT Level Guardrails
- 
+
 N5 and N4:
- 
+
 - Keep grammar and register beginner-friendly.
 - Use neutral polite `です` / `ます` forms.
 - Avoid high-level humble or honorific speech except unavoidable fixed phrases.
 - Prefer daily survival contexts and clear sentence patterns.
- 
+- Focus on foundational patterns and immediate needs.
+
 N3:
- 
-- Introduce longer sentence connections and everyday problem-solving.
-- Use realistic social friction: housing, repairs, medical visits, scheduling.
+
+- **Increased Complexity**: Introduce longer sentence connections and everyday problem-solving.
+- **Scenario Depth**: Use realistic social friction: housing, repairs, medical visits, scheduling.
+- **Content Richness**: Lessons should be more content-rich with deeper vocabulary and grammar integration.
 - Distractors can test nuance, but should remain understandable.
- 
+
 N2 and N1:
- 
-- Include honorific and humble transitions where appropriate.
-- Use professional, administrative, legal, or high-context situations.
+
+- **High Complexity**: Include honorific and humble transitions where appropriate.
+- **Advanced Scenarios**: Use professional, administrative, legal, or high-context situations.
+- **Challenge**: Activities should be more challenging, requiring higher-order thinking and semantic precision.
 - Distractors should test nuanced register, policy wording, or semantic precision.
  
 ## YAML Syntax Safety

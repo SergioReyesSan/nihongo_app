@@ -1,0 +1,402 @@
+id: N5-79
+level: N5
+title: Wants (欲しい物)
+scenario: You are expressing things you want to have.
+canDoStatements:
+  - Express desire for an object using (～が欲しいです).
+  - Describe the desired object with simple adjectives.
+culturalNotes:
+  - When expressing what you want, you use (欲しい - hoshii) for objects. To
+    express wanting to *do* something, you use a different grammar pattern (～たい
+    - tai).
+grammarDetails:
+  - pattern: (Noun) + が欲しいです
+    meaning: I want [noun].
+    example:
+      kanji: 本が欲しいです。
+      hiragana: ほんがほしいです。
+      english: I want a book.
+      romaji: tbd
+grammarPoints:
+  - ～が欲しいです
+vocabulary:
+  - kanji: 欲しい
+    hiragana: ほしい
+    english: want (something)
+    romaji: tbd
+  - kanji: 新しい
+    hiragana: あたらしい
+    english: new
+    romaji: tbd
+  - kanji: 靴
+    hiragana: くつ
+    english: shoes
+    romaji: tbd
+  - kanji: 本
+    hiragana: ほん
+    english: book
+    romaji: tbd
+  - kanji: チケット
+    hiragana: ちけっと
+    english: ticket
+    romaji: tbd
+  - kanji: 時間
+    hiragana: じかん
+    english: time
+    romaji: tbd
+  - kanji: 車
+    hiragana: くるま
+    english: car
+    romaji: tbd
+  - kanji: 時計
+    hiragana: とけい
+    english: watch/clock
+    romaji: tbd
+  - kanji: お金
+    hiragana: おかね
+    english: money
+    romaji: tbd
+  - kanji: カメラ
+    hiragana: かめら
+    english: camera
+    romaji: tbd
+practiceLines:
+  - kanji: 本が欲しいです。
+    hiragana: ほんがほしいです。
+    english: I want a book.
+    romaji: tbd
+  - kanji: 靴が欲しいです。
+    hiragana: くつがほしいです。
+    english: I want shoes.
+    romaji: tbd
+  - kanji: 新しい靴が欲しいです。
+    hiragana: あたらしいくつがほしいです。
+    english: I want new shoes.
+    romaji: tbd
+  - kanji: チケットが欲しいです。
+    hiragana: ちけっとがほしいです。
+    english: I want a ticket.
+    romaji: tbd
+  - kanji: 時間が欲しいです。
+    hiragana: じかんがほしいです。
+    english: I want time.
+    romaji: tbd
+  - kanji: 車が欲しいです。
+    hiragana: くるまがほしいです。
+    english: I want a car.
+    romaji: tbd
+  - kanji: 時計が欲しいです。
+    hiragana: とけいがほしいです。
+    english: I want a watch.
+    romaji: tbd
+  - kanji: お金が欲しいです。
+    hiragana: おかねがほしいです。
+    english: I want money.
+    romaji: tbd
+  - kanji: カメラが欲しいです。
+    hiragana: かめらがほしいです。
+    english: I want a camera.
+    romaji: tbd
+  - kanji: 新しい本が欲しいです。
+    hiragana: あたらしいほんがほしいです。
+    english: I want a new book.
+    romaji: tbd
+activities:
+  - id: n5-79-book-choice
+    type: multiple_choice
+    prompt: Which one means "I want a book"?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 本が欲しいです。
+          hiragana: ほんがほしいです。
+          english: I want a book.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct! (が) marks the thing you want.
+      - id: opt-2
+        choice:
+          kanji: 本を欲しいです。
+          hiragana: ほんをほしいです。
+          english: I want a book.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. (が) is used with (欲しい).
+      - id: opt-3
+        choice:
+          kanji: 本が欲しいでした。
+          hiragana: ほんがほしかったでした。
+          english: I wanted a book.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is past tense.
+  - id: n5-79-shoes-builder
+    type: sentence_builder
+    prompt: Build "I want new shoes."
+    target:
+      kanji: 新しい靴が欲しいです。
+      hiragana: あたらしいくつがほしいです。
+      english: I want new shoes.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 新しい靴が
+          hiragana: あたらしいくつが
+          english: new shoes (subject marker)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 欲しいです。
+          hiragana: ほしいです。
+          english: want.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Well done!
+  - id: n5-79-car-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "I want a car."
+    target:
+      kanji: 車が欲しいです。
+      hiragana: くるまがほしいです。
+      english: I want a car.
+      romaji: tbd
+    beforeGap:
+      kanji: 車
+      hiragana: くるま
+      english: car
+      romaji: tbd
+    afterGap:
+      kanji: 欲しいです。
+      hiragana: ほしいです。
+      english: want.
+      romaji: tbd
+    choices:
+      - particle: が
+        romaji: ga
+        isCorrect: true
+        explanation: が (ga) marks the object of desire with (欲しい).
+        id: n5-79-p1-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を (o) marks a direct object.
+        id: n5-79-p1-1
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に (ni) marks a destination or time.
+        id: n5-79-p1-2
+        feedback: N/A
+  - id: n5-79-money-choice
+    type: multiple_choice
+    prompt: Which one means "I want money"?
+    options:
+      - id: opt-1
+        choice:
+          kanji: お金が欲しいです。
+          hiragana: おかねがほしいです。
+          english: I want money.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: お金を欲しいです。
+          hiragana: おかねをほしいです。
+          english: I want money.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect particle.
+      - id: opt-3
+        choice:
+          kanji: お金が欲しい。
+          hiragana: おかねがほしい。
+          english: I want money (casual).
+          romaji: tbd
+        isCorrect: false
+        feedback: This is casual, and the lesson focuses on polite forms.
+  - id: n5-79-camera-builder
+    type: sentence_builder
+    prompt: Build "I want a camera."
+    target:
+      kanji: カメラが欲しいです。
+      hiragana: かめらがほしいです。
+      english: I want a camera.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: カメラが
+          hiragana: かめらが
+          english: camera (subject marker)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 欲しいです。
+          hiragana: ほしいです。
+          english: want.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Good!
+  - id: n5-79-ticket-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "I want a ticket."
+    target:
+      kanji: チケットが欲しいです。
+      hiragana: ちけっとがほしいです。
+      english: I want a ticket.
+      romaji: tbd
+    beforeGap:
+      kanji: チケット
+      hiragana: ちけっと
+      english: ticket
+      romaji: tbd
+    afterGap:
+      kanji: 欲しいです。
+      hiragana: ほしいです。
+      english: want.
+      romaji: tbd
+    choices:
+      - particle: が
+        romaji: ga
+        isCorrect: true
+        explanation: が (ga) marks the object of desire.
+        id: n5-79-p2-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を (o) marks an object.
+        id: n5-79-p2-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は (wa) marks the topic.
+        id: n5-79-p2-2
+        feedback: N/A
+  - id: n5-79-new-book-choice
+    type: multiple_choice
+    prompt: Choose the translation for "I want a new book."
+    options:
+      - id: opt-1
+        choice:
+          kanji: 新しい本が欲しいです。
+          hiragana: あたらしいほんがほしいです。
+          english: I want a new book.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 本が新しい欲しいです。
+          hiragana: ほんがあたらしいほしいです。
+          english: I want a book is new.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect word order.
+      - id: opt-3
+        choice:
+          kanji: 新しい本を欲しいです。
+          hiragana: あたらしいほんをほしいです。
+          english: I want a new book.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect particle.
+  - id: n5-79-time-builder
+    type: sentence_builder
+    prompt: Build "I want time."
+    target:
+      kanji: 時間が欲しいです。
+      hiragana: じかんがほしいです。
+      english: I want time.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 時間が
+          hiragana: じかんが
+          english: time (subject marker)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 欲しいです。
+          hiragana: ほしいです。
+          english: want.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Well done!
+  - id: n5-79-watch-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "I want a watch."
+    target:
+      kanji: 時計が欲しいです。
+      hiragana: とけいがほしいです。
+      english: I want a watch.
+      romaji: tbd
+    beforeGap:
+      kanji: 時計
+      hiragana: とけい
+      english: watch
+      romaji: tbd
+    afterGap:
+      kanji: 欲しいです。
+      hiragana: ほしいです。
+      english: want.
+      romaji: tbd
+    choices:
+      - particle: が
+        romaji: ga
+        isCorrect: true
+        explanation: が (ga) marks the object of desire.
+        id: n5-79-p3-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を (o) marks an object.
+        id: n5-79-p3-1
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に (ni) marks a destination.
+        id: n5-79-p3-2
+        feedback: N/A
+  - id: n5-79-clock-choice
+    type: multiple_choice
+    prompt: Which one means "I want a watch"?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 時計が欲しいです。
+          hiragana: とけいがほしいです。
+          english: I want a watch.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 時計を欲しいです。
+          hiragana: とけいをほしいです。
+          english: I want a watch.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect particle.
+      - id: opt-3
+        choice:
+          kanji: 時計が好きです。
+          hiragana: とけいがすきです。
+          english: I like watches.
+          romaji: tbd
+        isCorrect: false
+        feedback: This means you like them, not that you want them.

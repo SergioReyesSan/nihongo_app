@@ -14,76 +14,76 @@ grammarDetails:
     example:
       kanji: 駅の出口で会います。
       hiragana: えきのでぐちであいます。
-      romaji: eki no deguchi de aimasu.
       english: I will meet you at the station exit.
+      romaji: tbd
 grammarPoints:
   - ～で会います
 vocabulary:
   - kanji: 入口
     hiragana: いりぐち
-    romaji: iriguchi
     english: entrance
+    romaji: tbd
   - kanji: 出口
     hiragana: でぐち
-    romaji: deguchi
     english: exit
+    romaji: tbd
   - kanji: 前
     hiragana: まえ
-    romaji: mae
     english: front
+    romaji: tbd
   - kanji: 後ろ
     hiragana: うしろ
-    romaji: ushiro
     english: back/behind
+    romaji: tbd
   - kanji: 中
     hiragana: なか
-    romaji: naka
     english: inside
+    romaji: tbd
   - kanji: 外
     hiragana: そと
-    romaji: soto
     english: outside
+    romaji: tbd
 practiceLines:
   - kanji: 入口で待ち合わせます。
     hiragana: いりぐちでまちあわせます。
-    romaji: iriguchi de machiawasemasu.
     english: Let's meet at the entrance.
+    romaji: tbd
   - kanji: 出口の前で会います。
     hiragana: でぐちのまえであいます。
-    romaji: deguchi no mae de aimasu.
     english: I will meet you in front of the exit.
+    romaji: tbd
   - kanji: 駅の入口で会います。
     hiragana: えきのいりぐちであいます。
-    romaji: eki no iriguchi de aimasu.
     english: I will meet you at the station entrance.
+    romaji: tbd
   - kanji: 駅の出口で会います。
     hiragana: えきのでぐちであいます。
-    romaji: eki no deguchi de aimasu.
     english: I will meet you at the station exit.
+    romaji: tbd
   - kanji: 公園の中で会います。
     hiragana: こうえんのなかであいます。
-    romaji: kouen no naka de aimasu.
     english: I will meet you inside the park.
+    romaji: tbd
   - kanji: 店の外で待ち合わせます。
     hiragana: みせのそとでまちあわせます。
-    romaji: mise no soto de machiawasemasu.
     english: Let's meet outside the shop.
+    romaji: tbd
   - kanji: 学校の後ろで会います。
     hiragana: がっこうのうしろであいます。
-    romaji: gakkou no ushiro de aimasu.
     english: I will meet you behind the school.
+    romaji: tbd
   - kanji: 銀行の前で待ち合わせます。
     hiragana: ぎんこうのまえでまちあわせます。
-    romaji: ginkou no mae de machiawasemasu.
     english: Let's meet in front of the bank.
+    romaji: tbd
   - kanji: 中で会います。
     hiragana: なかであいます。
-    romaji: naka de aimasu.
     english: I will meet you inside.
+    romaji: tbd
   - kanji: 外で待ち合わせます。
     hiragana: そとでまちあわせます。
-    romaji: soto de machiawasemasu.
     english: Let's meet outside.
+    romaji: tbd
 activities:
   - id: n5-38-meeting-place-sniper
     type: particle_sniper
@@ -91,18 +91,18 @@ activities:
     target:
       kanji: 出口で会います。
       hiragana: でぐちであいます。
-      romaji: deguchi de aimasu.
       english: I will meet you at the exit.
+      romaji: tbd
     beforeGap:
       kanji: 出口
       hiragana: でぐち
-      romaji: deguchi
       english: exit
+      romaji: tbd
     afterGap:
       kanji: 会います。
       hiragana: あいます。
-      romaji: aimasu.
       english: I will meet.
+      romaji: tbd
     choices:
       - particle: で
         romaji: de
@@ -119,50 +119,50 @@ activities:
         feedback: N/A
   - id: n5-38-entrance-builder
     type: sentence_builder
-    prompt: "Build the sentence \"Let's meet at the entrance.\""
+    prompt: Build the sentence "Let's meet at the entrance."
     target:
       kanji: 入口で待ち合わせます。
       hiragana: いりぐちでまちあわせます。
-      romaji: iriguchi de machiawasemasu.
       english: Let's meet at the entrance.
+      romaji: tbd
     tokens:
       - id: t1
         line:
           kanji: 入口で
           hiragana: いりぐちで
-          romaji: iriguchi de
           english: at the entrance
+          romaji: tbd
       - id: t2
         line:
           kanji: 待ち合わせます
           hiragana: まちあわせます
-          romaji: machiawasemasu.
           english: let's meet
+          romaji: tbd
     solutionTokenIds:
       - t1
       - t2
     feedback: Correct!
   - id: n5-38-exit-builder
     type: sentence_builder
-    prompt: 'Build the sentence "I will meet you at the exit."'
+    prompt: Build the sentence "I will meet you at the exit."
     target:
       kanji: 出口で会います。
       hiragana: でぐちであいます。
-      romaji: deguchi de aimasu.
       english: I will meet you at the exit.
+      romaji: tbd
     tokens:
       - id: t1
         line:
           kanji: 出口で
           hiragana: でぐちで
-          romaji: deguchi de
           english: at the exit
+          romaji: tbd
       - id: t2
         line:
           kanji: 会います
           hiragana: あいます
-          romaji: aimasu.
           english: will meet
+          romaji: tbd
     solutionTokenIds:
       - t1
       - t2
@@ -175,24 +175,24 @@ activities:
         choice:
           kanji: 中で会います。
           hiragana: なかであいます。
-          romaji: naka de aimasu.
           english: I will meet you inside.
+          romaji: tbd
         isCorrect: true
         feedback: Correct!
       - id: distractor1
         choice:
           kanji: 外で会います。
           hiragana: そとであいます。
-          romaji: soto de aimasu.
           english: I will meet you outside.
+          romaji: tbd
         isCorrect: false
         feedback: Incorrect.
       - id: distractor2
         choice:
           kanji: 中へ行きます。
           hiragana: なかへいきます。
-          romaji: naka e ikimasu.
           english: I go inside.
+          romaji: tbd
         isCorrect: false
         feedback: Incorrect.
   - id: n5-38-outside-choice
@@ -203,53 +203,53 @@ activities:
         choice:
           kanji: 外で待ち合わせます。
           hiragana: そとでまちあわせます。
-          romaji: soto de machiawasemasu.
           english: Let's meet outside.
+          romaji: tbd
         isCorrect: true
         feedback: Correct!
       - id: distractor1
         choice:
           kanji: 中で待ち合わせます。
           hiragana: なかでまちあわせます。
-          romaji: naka de machiawasemasu.
           english: Let's meet inside.
+          romaji: tbd
         isCorrect: false
         feedback: Incorrect.
       - id: distractor2
         choice:
           kanji: 外へ行きます。
           hiragana: そとへいきます。
-          romaji: soto e ikimasu.
           english: I go outside.
+          romaji: tbd
         isCorrect: false
         feedback: Incorrect.
   - id: n5-38-front-builder
     type: sentence_builder
-    prompt: 'Build the sentence "I will meet you in front of the exit."'
+    prompt: Build the sentence "I will meet you in front of the exit."
     target:
       kanji: 出口の前で会います。
       hiragana: でぐちのまえであいます。
-      romaji: deguchi no mae de aimasu.
       english: I will meet you in front of the exit.
+      romaji: tbd
     tokens:
       - id: t1
         line:
           kanji: 出口の
           hiragana: でぐちの
-          romaji: deguchi no
           english: the exit's
+          romaji: tbd
       - id: t2
         line:
           kanji: 前で
           hiragana: まえで
-          romaji: mae de
           english: in front
+          romaji: tbd
       - id: t3
         line:
           kanji: 会います
           hiragana: あいます
-          romaji: aimasu.
           english: will meet
+          romaji: tbd
     solutionTokenIds:
       - t1
       - t2
@@ -257,31 +257,31 @@ activities:
     feedback: Correct!
   - id: n5-38-back-builder
     type: sentence_builder
-    prompt: 'Build the sentence "I will meet you behind the school."'
+    prompt: Build the sentence "I will meet you behind the school."
     target:
       kanji: 学校の後ろで会います。
       hiragana: がっこうのうしろであいます。
-      romaji: gakkou no ushiro de aimasu.
       english: I will meet you behind the school.
+      romaji: tbd
     tokens:
       - id: t1
         line:
           kanji: 学校の
           hiragana: がっこうの
-          romaji: gakkou no
           english: the school's
+          romaji: tbd
       - id: t2
         line:
           kanji: 後ろで
           hiragana: うしろで
-          romaji: ushiro de
           english: behind
+          romaji: tbd
       - id: t3
         line:
           kanji: 会います
           hiragana: あいます
-          romaji: aimasu.
           english: will meet
+          romaji: tbd
     solutionTokenIds:
       - t1
       - t2
@@ -295,53 +295,53 @@ activities:
         choice:
           kanji: 駅の出口で会います。
           hiragana: えきのでぐちであいます。
-          romaji: eki no deguchi de aimasu.
           english: I will meet you at the station exit.
+          romaji: tbd
         isCorrect: true
         feedback: Correct!
       - id: distractor1
         choice:
           kanji: 駅の入口で会います。
           hiragana: えきのいりぐちであいます。
-          romaji: eki no iriguchi de aimasu.
           english: I will meet you at the station entrance.
+          romaji: tbd
         isCorrect: false
         feedback: Incorrect.
       - id: distractor2
         choice:
           kanji: 駅の出口へ行きます。
           hiragana: えきのでぐちへいきます。
-          romaji: eki no deguchi e ikimasu.
           english: I go to the station exit.
+          romaji: tbd
         isCorrect: false
         feedback: Incorrect.
   - id: n5-38-station-exit-builder
     type: sentence_builder
-    prompt: 'Build the sentence "I will meet you at the station exit."'
+    prompt: Build the sentence "I will meet you at the station exit."
     target:
       kanji: 駅の出口で会います。
       hiragana: えきのでぐちであいます。
-      romaji: eki no deguchi de aimasu.
       english: I will meet you at the station exit.
+      romaji: tbd
     tokens:
       - id: t1
         line:
           kanji: 駅の
           hiragana: えきの
-          romaji: eki no
           english: the station's
+          romaji: tbd
       - id: t2
         line:
           kanji: 出口で
           hiragana: でぐちで
-          romaji: deguchi de
           english: at the exit
+          romaji: tbd
       - id: t3
         line:
           kanji: 会います
           hiragana: あいます
-          romaji: aimasu.
           english: will meet
+          romaji: tbd
     solutionTokenIds:
       - t1
       - t2
@@ -349,31 +349,31 @@ activities:
     feedback: Correct!
   - id: n5-38-station-entrance-builder
     type: sentence_builder
-    prompt: 'Build the sentence "I will meet you at the station entrance."'
+    prompt: Build the sentence "I will meet you at the station entrance."
     target:
       kanji: 駅の入口で会います。
       hiragana: えきのいりぐちであいます。
-      romaji: eki no iriguchi de aimasu.
       english: I will meet you at the station entrance.
+      romaji: tbd
     tokens:
       - id: t1
         line:
           kanji: 駅の
           hiragana: えきの
-          romaji: eki no
           english: the station's
+          romaji: tbd
       - id: t2
         line:
           kanji: 入口で
           hiragana: いりぐちで
-          romaji: iriguchi de
           english: at the entrance
+          romaji: tbd
       - id: t3
         line:
           kanji: 会います
           hiragana: あいます
-          romaji: aimasu.
           english: will meet
+          romaji: tbd
     solutionTokenIds:
       - t1
       - t2

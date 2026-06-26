@@ -1,0 +1,395 @@
+id: N5-83
+level: N5
+title: Room Problems (部屋の問題)
+scenario: You are reporting problems in your hotel room.
+canDoStatements:
+  - State that something is not present or does not work using the negative form
+    (～ません).
+  - Describe common room issues simply.
+culturalNotes:
+  - When reporting a problem to staff, being direct but polite is key. Use
+    (～ません) for a simple negative statement.
+grammarDetails:
+  - pattern: (Verb Stem) + ません
+    meaning: (verb) does not (do).
+    example:
+      kanji: 動きません。
+      hiragana: うごきません。
+      english: It does not move.
+      romaji: tbd
+grammarPoints:
+  - ～ません
+vocabulary:
+  - kanji: ない
+    hiragana: ない
+    english: not (adjective)
+    romaji: tbd
+  - kanji: 動きません
+    hiragana: うごきません。
+    english: does not move.
+    romaji: tbd
+  - kanji: 使えません
+    hiragana: つかえません。
+    english: cannot use.
+    romaji: tbd
+  - kanji: 冷えません
+    hiragana: ひえません。
+    english: does not cool.
+    romaji: tbd
+  - kanji: 暑い
+    hiragana: あつい
+    english: hot
+    romaji: tbd
+  - kanji: 寒い
+    hiragana: さむい
+    english: cold
+    romaji: tbd
+  - kanji: 壊れていません
+    hiragana: こわれていません。
+    english: is not broken.
+    romaji: tbd
+  - kanji: ありません
+    hiragana: ありません。
+    english: there is not.
+    romaji: tbd
+  - kanji: できません
+    hiragana: できません。
+    english: cannot do.
+    romaji: tbd
+  - kanji: わかりません
+    hiragana: わかりません。
+    english: I don't understand.
+    romaji: tbd
+practiceLines:
+  - kanji: ありません。
+    hiragana: ありません。
+    english: There is not.
+    romaji: tbd
+  - kanji: できません。
+    hiragana: できません。
+    english: Cannot do.
+    romaji: tbd
+  - kanji: わかりません。
+    hiragana: わかりません。
+    english: I don't understand.
+    romaji: tbd
+  - kanji: 動きません。
+    hiragana: うごきません。
+    english: It does not move.
+    romaji: tbd
+  - kanji: 使えません。
+    hiragana: つかえません。
+    english: Cannot use.
+    romaji: tbd
+  - kanji: 冷えません。
+    hiragana: ひえません。
+    english: It does not cool.
+    romaji: tbd
+  - kanji: 寒くありません。
+    hiragana: さむくありません。
+    english: It is not cold.
+    romaji: tbd
+  - kanji: 暑くありません。
+    hiragana: あつくありません。
+    english: It is not hot.
+    romaji: tbd
+  - kanji: 壊れていません。
+    hiragana: こわれていません。
+    english: It is not broken.
+    romaji: tbd
+  - kanji: 見えません。
+    hiragana: みえません。
+    english: I cannot see.
+    romaji: tbd
+activities:
+  - id: n5-83-not-exist-choice
+    type: multiple_choice
+    prompt: Which one means (There is not)?
+    options:
+      - id: opt-1
+        choice:
+          kanji: あります。
+          hiragana: あります。
+          english: There is.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is the positive form.
+      - id: opt-2
+        choice:
+          kanji: ありません。
+          hiragana: ありません。
+          english: There is not.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-3
+        choice:
+          kanji: ありました。
+          hiragana: ありました。
+          english: There was.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is past tense.
+  - id: n5-83-cannot-do-builder
+    type: sentence_builder
+    prompt: Build (I cannot do it).
+    target:
+      kanji: できません。
+      hiragana: できません。
+      english: I cannot do it.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: でき
+          hiragana: でき
+          english: can (stem)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: ません。
+          hiragana: ません。
+          english: not.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Good!
+  - id: n5-83-not-moving-particle
+    type: particle_sniper
+    prompt: "Choose the correct particle for (The machine does not move).
+      (Simplified: (It does not move).)"
+    target:
+      kanji: 動きません。
+      hiragana: うごきません。
+      english: It does not move.
+      romaji: tbd
+    beforeGap:
+      kanji: ​
+      hiragana: ​
+      english: ​
+      romaji: tbd
+    afterGap:
+      kanji: 動きません。
+      hiragana: うごきません。
+      english: does not move.
+      romaji: tbd
+    choices:
+      - particle: ​
+        romaji: ​
+        isCorrect: true
+        explanation: No particle needed.
+        id: n5-83-p1-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: No object.
+        id: n5-83-p1-1
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: No destination.
+        id: n5-83-p1-2
+        feedback: N/A
+  - id: n5-83-cannot-use-choice
+    type: multiple_choice
+    prompt: Which one means (I cannot use it)?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 使います。
+          hiragana: つかいます。
+          english: I use it.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is the positive form.
+      - id: opt-2
+        choice:
+          kanji: 使えません。
+          hiragana: つかえません。
+          english: I cannot use it.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-3
+        choice:
+          kanji: 使わないです。
+          hiragana: つかわないです。
+          english: I don't use it.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is casual/different.
+  - id: n5-83-not-working-builder
+    type: sentence_builder
+    prompt: Build (It does not move).
+    target:
+      kanji: 動きません。
+      hiragana: うごきません。
+      english: It does not move.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 動き
+          hiragana: うごき
+          english: move (stem)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: ません。
+          hiragana: ません。
+          english: not.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-83-not-cold-choice
+    type: multiple_choice
+    prompt: Which one means (It is not cold)?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 寒くないです。
+          hiragana: さむくないです。
+          english: It is not cold.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct, but we are learning (ません) for verbs/polite adjectives.
+      - id: opt-2
+        choice:
+          kanji: 寒くありません。
+          hiragana: さむくありません。
+          english: It is not cold.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is the polite form.
+      - id: opt-3
+        choice:
+          kanji: 寒い。
+          hiragana: さむい。
+          english: It is cold.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is positive and casual.
+  - id: n5-83-not-understand-particle
+    type: particle_sniper
+    prompt: "Choose the correct particle for (I don't understand the meaning).
+      (Simplified: (I don't understand).)"
+    target:
+      kanji: わかりません。
+      hiragana: わかりません。
+      english: I don't understand.
+      romaji: tbd
+    beforeGap:
+      kanji: ​
+      hiragana: ​
+      english: ​
+      romaji: tbd
+    afterGap:
+      kanji: わかりません。
+      hiragana: わかりません。
+      english: don't understand.
+      romaji: tbd
+    choices:
+      - particle: ​
+        romaji: ​
+        isCorrect: true
+        explanation: No particle needed.
+        id: n5-83-p2-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: No object.
+        id: n5-83-p2-1
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: No subject.
+        id: n5-83-p2-2
+        feedback: N/A
+  - id: n5-83-not-broken-choice
+    type: multiple_choice
+    prompt: Which one means (It is not broken)?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 壊れています。
+          hiragana: こわれています。
+          english: It is broken.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is positive.
+      - id: opt-2
+        choice:
+          kanji: 壊れていません。
+          hiragana: こわれていません。
+          english: It is not broken.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-3
+        choice:
+          kanji: 壊れません。
+          hiragana: こわれません。
+          english: It will not break.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is future/habitual negative.
+  - id: n5-83-not-see-builder
+    type: sentence_builder
+    prompt: Build (I cannot see).
+    target:
+      kanji: 見えません。
+      hiragana: みえません。
+      english: I cannot see.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 見え
+          hiragana: みえ
+          english: see (stem)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: ません。
+          hiragana: ません。
+          english: not.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Good!
+  - id: n5-83-not-cold-choice-2
+    type: multiple_choice
+    prompt: Which one means (It is not hot)?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 暑いです。
+          hiragana: あついです。
+          english: It is hot.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is positive.
+      - id: opt-2
+        choice:
+          kanji: 暑くありません。
+          hiragana: あつくありません。
+          english: It is not hot.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-3
+        choice:
+          kanji: 暑くないです。
+          hiragana: あたくないです。
+          english: It is not hot.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is the (～くないです) form, not the target.

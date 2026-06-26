@@ -1,0 +1,411 @@
+id: N5-72
+level: N5
+title: Accepting Invitations (誘いを受ける)
+scenario: A friend invites you to do something, and you enthusiastically accept.
+canDoStatements:
+  - Enthusiastically accept an invitation using (ぜひ) and (～ましょう).
+  - Suggest an activity using the (～ましょう) form.
+culturalNotes:
+  - When accepting an invitation in Japan, showing enthusiasm with words like
+    (ぜひ) makes the interaction more positive.
+grammarDetails:
+  - pattern: ぜひ～ましょう
+    meaning: By all means, let's ~!
+    example:
+      kanji: ぜひ行きましょう。
+      hiragana: ぜひいきましょう。
+      english: Let's definitely go!
+      romaji: tbd
+grammarPoints:
+  - ぜひ～ましょう
+vocabulary:
+  - kanji: ぜひ
+    hiragana: ぜひ
+    english: by all means / certainly
+    romaji: tbd
+  - kanji: 行く
+    hiragana: いく
+    english: to go
+    romaji: tbd
+  - kanji: 食べる
+    hiragana: たべる
+    english: to eat
+    romaji: tbd
+  - kanji: 飲む
+    hiragana: のむ
+    english: to drink
+    romaji: tbd
+  - kanji: 映画
+    hiragana: えいが
+    english: movie
+    romaji: tbd
+  - kanji: ご飯
+    hiragana: ごはん
+    english: meal / rice
+    romaji: tbd
+  - kanji: お茶
+    hiragana: おちゃ
+    english: tea
+    romaji: tbd
+  - kanji: コーヒー
+    hiragana: こーひー
+    english: coffee
+    romaji: tbd
+  - kanji: 見る
+    hiragana: みる
+    english: to see / to watch
+    romaji: tbd
+  - kanji: 行きましょう
+    hiragana: いきましょう
+    english: let's go
+    romaji: tbd
+  - kanji: 食べましょう
+    hiragana: たべましょう
+    english: let's eat
+    romaji: tbd
+  - kanji: 飲みましょう
+    hiragana: のみましょう
+    english: let's drink
+    romaji: tbd
+practiceLines:
+  - kanji: ぜひ行きましょう。
+    hiragana: ぜひいきましょう。
+    english: Let's definitely go.
+    romaji: tbd
+  - kanji: ぜひ食べましょう。
+    hiragana: ぜひたべましょう。
+    english: Let's definitely eat.
+    romaji: tbd
+  - kanji: ぜひ飲みましょう。
+    hiragana: ぜひのみましょう。
+    english: Let's definitely drink.
+    romaji: tbd
+  - kanji: 映画を見に行きましょう。
+    hiragana: えいがをみにいきましょう。
+    english: Let's go see a movie.
+    romaji: tbd
+  - kanji: ご飯を食べに行きましょう。
+    hiragana: ごはんをたべにいきましょう。
+    english: Let's go eat a meal.
+    romaji: tbd
+  - kanji: お茶を飲みましょう。
+    hiragana: おちゃをのみましょう。
+    english: Let's drink tea.
+    romaji: tbd
+  - kanji: コーヒーを飲みましょう。
+    hiragana: こーひーをのみましょう。
+    english: Let's drink coffee.
+    romaji: tbd
+  - kanji: ぜひ、行きましょう。
+    hiragana: ぜひ、いきましょう。
+    english: Yes, let's go.
+    romaji: tbd
+  - kanji: ぜひ、食べましょう。
+    hiragana: ぜひ、たべましょう。
+    english: Yes, let's eat.
+    romaji: tbd
+  - kanji: ぜひ、飲みましょう。
+    hiragana: ぜひ、のみましょう。
+    english: Yes, let's drink.
+    romaji: tbd
+activities:
+  - id: n5-72-go-choice
+    type: multiple_choice
+    prompt: Which one means "Let's definitely go."?
+    options:
+      - id: opt-1
+        choice:
+          kanji: ぜひ行きましょう。
+          hiragana: ぜひいきましょう。
+          english: Let's definitely go.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: ぜひ行きます。
+          hiragana: ぜひいきます。
+          english: I will definitely go.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a statement of intent, not an invitation/suggestion.
+      - id: opt-3
+        choice:
+          kanji: ぜひ行きました。
+          hiragana: ぜひいきました。
+          english: I definitely went.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is past tense.
+  - id: n5-72-eat-builder
+    type: sentence_builder
+    prompt: Build "Let's definitely eat."
+    target:
+      kanji: ぜひ食べましょう。
+      hiragana: ぜひたべましょう。
+      english: Let's definitely eat.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: ぜひ
+          hiragana: ぜひ
+          english: by all means
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 食べましょう。
+          hiragana: たべましょう。
+          english: let's eat.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Great!
+  - id: n5-72-movie-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "Let's go see a movie."
+    target:
+      kanji: 映画を見に行きましょう。
+      hiragana: えいがをみにいきましょう。
+      english: Let's go see a movie.
+      romaji: tbd
+    beforeGap:
+      kanji: 映画
+      hiragana: えいが
+      english: movie
+      romaji: tbd
+    afterGap:
+      kanji: 見に行きましょう。
+      hiragana: みにいきましょう。
+      english: let's go see.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を (o) marks the object (movie).
+        id: n5-72-p1-0
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が (ga) can be used, but を (o) is more common here.
+        id: n5-72-p1-1
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に (ni) marks destination/time.
+        id: n5-72-p1-2
+        feedback: N/A
+  - id: n5-72-tea-choice
+    type: multiple_choice
+    prompt: Which one means "Let's drink tea."?
+    options:
+      - id: opt-1
+        choice:
+          kanji: お茶を飲みましょう。
+          hiragana: おちゃをのみましょう。
+          english: Let's drink tea.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: お茶を飲みます。
+          hiragana: おちゃをのみます。
+          english: I will drink tea.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a statement.
+      - id: opt-3
+        choice:
+          kanji: お茶を飲みました。
+          hiragana: おちゃをのみました。
+          english: I drank tea.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is past tense.
+  - id: n5-72-coffee-builder
+    type: sentence_builder
+    prompt: Build "Let's definitely drink coffee."
+    target:
+      kanji: ぜひコーヒーを飲みましょう。
+      hiragana: ぜひこーひーをのみましょう。
+      english: Let's definitely drink coffee.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: ぜひ
+          hiragana: ぜひ
+          english: by all means
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: コーヒーを
+          hiragana: こーひーを
+          english: coffee (object)
+          romaji: tbd
+      - id: t3
+        line:
+          kanji: 飲みましょう。
+          hiragana: のみましょう。
+          english: let's drink.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Excellent!
+  - id: n5-72-gohan-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "Let's eat a meal."
+    target:
+      kanji: ご飯を食べましょう。
+      hiragana: ごはんをたべましょう。
+      english: Let's eat a meal.
+      romaji: tbd
+    beforeGap:
+      kanji: ご飯
+      hiragana: ごはん
+      english: meal
+      romaji: tbd
+    afterGap:
+      kanji: 食べましょう。
+      hiragana: たべましょう。
+      english: let's eat.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を (o) marks the object (meal).
+        id: n5-72-p2-0
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は (wa) marks the topic.
+        id: n5-72-p2-1
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に (ni) marks time/direction.
+        id: n5-72-p2-2
+        feedback: N/A
+  - id: n5-72-drink-choice
+    type: multiple_choice
+    prompt: Which one means "Let's definitely drink."?
+    options:
+      - id: opt-1
+        choice:
+          kanji: ぜひ飲みましょう。
+          hiragana: ぜひのみましょう。
+          english: Let's definitely drink.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: ぜひ飲みます。
+          hiragana: ぜひのみます。
+          english: I will definitely drink.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect.
+      - id: opt-3
+        choice:
+          kanji: ぜひ飲みました。
+          hiragana: ぜひのみました。
+          english: I definitely drank.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-72-go-builder
+    type: sentence_builder
+    prompt: Build "Let's go see a movie."
+    target:
+      kanji: 映画を見に行きましょう。
+      hiragana: えいがをみにいきましょう。
+      english: Let's go see a movie.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 映画を
+          hiragana: えいがを
+          english: movie (object)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 見に
+          hiragana: みに
+          english: to see (purpose)
+          romaji: tbd
+      - id: t3
+        line:
+          kanji: 行きましょう。
+          hiragana: いきましょう。
+          english: let's go.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Good!
+  - id: n5-72-tea-builder
+    type: sentence_builder
+    prompt: Build "Let's drink tea."
+    target:
+      kanji: お茶を飲みましょう。
+      hiragana: おちゃをのみましょう。
+      english: Let's drink tea.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: お茶を
+          hiragana: おちゃを
+          english: tea (object)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 飲みましょう。
+          hiragana: のみましょう。
+          english: let's drink.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Well done!
+  - id: n5-72-coffee-choice
+    type: multiple_choice
+    prompt: Which one means "Let's drink coffee."?
+    options:
+      - id: opt-1
+        choice:
+          kanji: コーヒーを飲みましょう。
+          hiragana: こーひーをのみましょう。
+          english: Let's drink coffee.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: コーヒーを飲みます。
+          hiragana: こーひーをのみます。
+          english: I will drink coffee.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect.
+      - id: opt-3
+        choice:
+          kanji: コーヒーを飲みました。
+          hiragana: こーひーをのみました。
+          english: I drank coffee.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect.

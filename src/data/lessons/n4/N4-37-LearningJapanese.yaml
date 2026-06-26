@@ -1,0 +1,453 @@
+id: N4-37
+level: N4
+title: Learning/Studying Japanese (日本語の学習)
+scenario: Talking about the experience of studying Japanese, including
+  challenges, methods, and progress.
+canDoStatements:
+  - Express difficulty or ease using ～のが難しいです / 易しいです.
+  - Describe progress in ability using ～ようになります.
+  - Discuss the purpose of study using ～ために.
+culturalNotes:
+  - "Studying Japanese involves mastering three writing systems: Hiragana,
+    Katakana, and Kanji, which is a common topic of conversation among
+    learners."
+grammarDetails:
+  - pattern: ～のが難しいです
+    meaning: Expresses that doing an action is difficult.
+    example:
+      kanji: 漢字を書くのが難しいです。
+      hiragana: かんじをかくのがむずかしいです。
+      english: Writing Kanji is difficult.
+      romaji: tbd
+  - pattern: ～ようになります
+    meaning: Indicates a change in ability or habit (come to...).
+    example:
+      kanji: 日本語が話せるようになりました。
+      hiragana: にほんごがはなせるようになりました。
+      english: I have come to be able to speak Japanese.
+      romaji: tbd
+  - pattern: ～ために
+    meaning: Indicates a purpose ('in order to').
+    example:
+      kanji: JLPTに合格するために、勉強しています。
+      hiragana: JLPTにごうかくするために、べんきょうしています。
+      english: I am studying in order to pass the JLPT.
+      romaji: tbd
+grammarPoints:
+  - ～のが難しいです
+  - ～ようになります
+  - ～ために
+vocabulary:
+  - kanji: 日本語
+    hiragana: にほんご
+    english: Japanese language
+    romaji: tbd
+  - kanji: 勉強
+    hiragana: べんきょう
+    english: study
+    romaji: tbd
+  - kanji: 難しい
+    hiragana: むずかしい
+    english: difficult
+    romaji: tbd
+  - kanji: 易しい
+    hiragana: やさしい
+    english: easy
+    romaji: tbd
+  - kanji: 漢字
+    hiragana: かんじ
+    english: Kanji
+    romaji: tbd
+  - kanji: 文法
+    hiragana: ぶんぽう
+    english: grammar
+    romaji: tbd
+  - kanji: 練習
+    hiragana: れんしゅう
+    english: practice
+    romaji: tbd
+  - kanji: 覚える
+    hiragana: おぼえる
+    english: to remember/memorize
+    romaji: tbd
+  - kanji: 話す
+    hiragana: はなす
+    english: to speak
+    romaji: tbd
+  - kanji: 読む
+    hiragana: よむ
+    english: to read
+    romaji: tbd
+  - kanji: 書く
+    hiragana: かく
+    english: to write
+    romaji: tbd
+  - kanji: 毎日
+    hiragana: まいにち
+    english: every day
+    romaji: tbd
+  - kanji: 独学
+    hiragana: どくがく
+    english: self-study
+    romaji: tbd
+  - kanji: 先生
+    hiragana: せんせい
+    english: teacher
+    romaji: tbd
+practiceLines:
+  - kanji: 漢字を覚えるのが難しいです。
+    hiragana: かんじをおぼえるのがむずかしいです。
+    english: It is difficult to remember Kanji.
+    romaji: tbd
+  - kanji: 日本語が話せるようになりました。
+    hiragana: にほんごがはなせるようになりました。
+    english: I have come to be able to speak Japanese.
+    romaji: tbd
+  - kanji: JLPTに合格するために、毎日勉強しています。
+    hiragana: JLPTにごうかくするために、まいにちべんきょうしています。
+    english: I am studying every day in order to pass the JLPT.
+    romaji: tbd
+  - kanji: 文法を勉強するのは楽しいです。
+    hiragana: ぶんぽうをべんきょうするのはたのしいです。
+    english: Studying grammar is fun.
+    romaji: tbd
+  - kanji: 毎日、単語を練習しています。
+    hiragana: まいにち、たんごをれんしゅうしています。
+    english: I am practicing vocabulary every day.
+    romaji: tbd
+  - kanji: 漢字を読むのが易しいです。
+    hiragana: かんじをよむのがやさしいです。
+    english: It is easy to read Kanji.
+    romaji: tbd
+  - kanji: 独学で日本語を勉強しています。
+    hiragana: どくがくでにほんごをべんきょうしています。
+    english: I am studying Japanese through self-study.
+    romaji: tbd
+  - kanji: 先生に教えてもらっています。
+    hiragana: せんせいにおしえてもらっています。
+    english: I am being taught by a teacher.
+    romaji: tbd
+  - kanji: 日本語の単語を覚えるのは大変です。
+    hiragana: にほんごのたんごをおぼえるのはたいへんです。
+    english: Memorizing Japanese words is hard.
+    romaji: tbd
+  - kanji: もっと上手になりたいです。
+    hiragana: もっとじょうずになりたいです。
+    english: I want to become more skillful.
+    romaji: tbd
+activities:
+  - id: n4-37-difficulty-builder
+    type: sentence_builder
+    prompt: Build_ "It is difficult to remember Kanji."
+    target:
+      kanji: 漢字を覚えるのが難しいです。
+      hiragana: かんじをおぼえるのがむずかしいです。
+      english: It is difficult to remember Kanji.
+      romaji: tbd
+    tokens:
+      - id: kanji-o-oboeru-no-ga
+        line:
+          kanji: 漢字を覚えるのが
+          hiragana: かんじをおぼえるのが
+          english: remembering Kanji
+          romaji: tbd
+      - id: muzukashii-desu
+        line:
+          kanji: 難しいです。
+          hiragana: むずかしいです。
+          english: is difficult.
+          romaji: tbd
+    solutionTokenIds:
+      - kanji-o-oboeru-no-ga
+      - muzukashii-desu
+    feedback: Excellent!
+  - id: n4-37-ability-choice
+    type: multiple_choice
+    prompt: Choose the correct way to say "I have become able to speak Japanese."
+    listeningCue:
+      kanji: 日本語が話せるようになりました。
+      hiragana: にほんごがはなせるようになりました。
+      english: I have come to be able to speak Japanese.
+      romaji: tbd
+    options:
+      - id: n4-37-ability-correct
+        choice:
+          kanji: 日本語が話せるようになりました。
+          hiragana: にほんごがはなせるようになりました。
+          english: I have come to be able to speak Japanese.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct! ～ようになります describes a change in ability.
+      - id: n4-37-ability-distractor-1
+        choice:
+          kanji: 日本語が話すようになりました。
+          hiragana: にほんごがはなすようになりました。
+          english: I have come to speak Japanese (dictionary form).
+          romaji: tbd
+        isCorrect: false
+        feedback: Use the potential form (話せる) for ability changes.
+      - id: n4-37-ability-distractor-2
+        choice:
+          kanji: 日本語を話せます。
+          hiragana: にほんごをはなせます。
+          english: I can speak Japanese.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is just current ability, not the change to it.
+  - id: n4-37-study-sniper
+    type: particle_sniper
+    prompt: Select the correct particle for 'study Japanese'.
+    target:
+      kanji: 日本語を勉強しています。
+      hiragana: にほんごをべんきょうしています。
+      english: I am studying Japanese.
+      romaji: tbd
+    beforeGap:
+      kanji: 日本語
+      hiragana: にほんご
+      english: Japanese language
+      romaji: tbd
+    afterGap:
+      kanji: 勉強しています。
+      hiragana: べんきょうしています。
+      english: am studying.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: Correct! を marks the direct object of study.
+        id: n4-37-study-sniper-0
+        feedback: Correct!
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject, but study is an action performed on an object.
+        id: n4-37-study-sniper-1
+        feedback: Try again.
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に is for destination or time.
+        id: n4-37-study-sniper-2
+        feedback: Try again.
+  - id: n4-37-progress-dialogue
+    type: dialogue_branch
+    prompt: Talk about your Japanese study progress.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: Tanaka
+        line:
+          kanji: 日本語の勉強はどうですか。
+          hiragana: にほんごのべんきょうはどうですか。
+          romaji: Nihongo no benkyou wa dou desu ka.
+          english: How is your Japanese study going?
+        choices:
+          - id: choice-difficult
+            response:
+              kanji: 漢字がとても難しいです。
+              hiragana: かんじがとてもむずかしいです。
+              romaji: Kanji ga totemo muzukashii desu.
+              english: Kanji is very difficult.
+            feedback: Yes, it can be hard!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 0
+              xp: 10
+          - id: choice-progress
+            response:
+              kanji: 少しずつ上手になってきました。
+              hiragana: すこしずつじょうずになってきました。
+              romaji: Sukoshizutsu jouzu ni natte kimashita.
+              english: I have gradually become better.
+            feedback: That's great progress!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 15
+      - id: node-end
+        speaker: Tanaka
+        line:
+          kanji: 頑張ってください！
+          hiragana: がんばってください！
+          romaji: Ganbatte kudasai!
+          english: Good luck / Do your best!
+        choices: []
+  - id: n4-37-study-reading
+    type: reading_matrix
+    prompt: Read the passage and answer the question.
+    passage:
+      - kanji: 私は毎日、漢字を練習しています。
+        hiragana: わたしはまいにち、かんじをれんしゅうしています。
+        english: I am practicing Kanji every day.
+        romaji: tbd
+      - kanji: 漢字は難しいですが、楽しいです。
+        hiragana: かんじはむずかしいですが、たのしいです。
+        english: Kanji is difficult, but it is fun.
+        romaji: tbd
+    questions:
+      - id: read-q1
+        prompt: What is the speaker practicing every day?
+        line:
+          kanji: 毎日、何を練習していますか。
+          hiragana: まいにち、なにをれんしゅうしていますか。
+          english: What is the speaker practicing every day?
+          romaji: tbd
+        options:
+          - id: opt-kanji
+            choice:
+              kanji: 漢字
+              hiragana: かんじ
+              english: Kanji
+              romaji: tbd
+            isCorrect: true
+            feedback: Correct!
+          - id: opt-grammar
+            choice:
+              kanji: 文法
+              hiragana: ぶんぽう
+              english: grammar
+              romaji: tbd
+            isCorrect: false
+            feedback: Incorrect.
+          - id: opt-words
+            choice:
+              kanji: 単語
+              hiragana: たんご
+              english: words
+              romaji: tbd
+            isCorrect: false
+            feedback: Incorrect.
+  - id: n4-37-purpose-builder
+    type: sentence_builder
+    prompt: Build_ "I study in order to pass the exam."
+    target:
+      kanji: 試験に合格するために、勉強します。
+      hiragana: しけんにごうかくするために、べんきょうします。
+      english: I study in order to pass the exam.
+      romaji: tbd
+    tokens:
+      - id: shiken-goukaku-tame-ni
+        line:
+          kanji: 試験に合格するために
+          hiragana: しけんにごうかくするために
+          english: in order to pass the exam
+          romaji: tbd
+      - id: benkyou-shimasu
+        line:
+          kanji: 勉強します。
+          hiragana: べんきょうします。
+          english: will study.
+          romaji: tbd
+    solutionTokenIds:
+      - shiken-goukaku-tame-ni
+      - benkyou-shimasu
+    feedback: Perfect!
+  - id: n4-37-difficult-builder
+    type: sentence_builder
+    prompt: Build_ "It is difficult to read Kanji."
+    target:
+      kanji: 漢字を読むのが難しいです。
+      hiragana: かんじをよむのがむずかしいです。
+      english: It is difficult to read Kanji.
+      romaji: tbd
+    tokens:
+      - id: kanji-yomu-no-ga
+        line:
+          kanji: 漢字を読むのが
+          hiragana: かんじをよむのが
+          english: reading Kanji
+          romaji: tbd
+      - id: muzukashii-desu
+        line:
+          kanji: 難しいです。
+          hiragana: むずかしいです。
+          english: is difficult.
+          romaji: tbd
+    solutionTokenIds:
+      - kanji-yomu-no-ga
+      - muzukashii-desu
+    feedback: Great job!
+  - id: n4-37-ability-choice-distractor
+    type: multiple_choice
+    prompt: Choose the sentence that describes a change in ability.
+    options:
+      - id: n4-37-ability-correct
+        choice:
+          kanji: 漢字が書けるようになりました。
+          hiragana: かんじがかけるようになりました。
+          english: I have come to be able to write Kanji.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct! ～ようになります describes a change in ability.
+      - id: n4-37-ability-distractor-1
+        choice:
+          kanji: 漢字を書きます。
+          hiragana: かんじをかきます。
+          english: I write Kanji.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a simple action, not a change.
+      - id: n4-37-ability-distractor-2
+        choice:
+          kanji: 漢字を書きました。
+          hiragana: かんじをかきました。
+          english: I wrote Kanji.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is just the past tense.
+  - id: n4-37-study-builder-2
+    type: sentence_builder
+    prompt: Build_ "I am studying Japanese every day."
+    target:
+      kanji: 毎日、日本語を勉強しています。
+      hiragana: まいにち、にほんごをべんきょうしています。
+      english: I am studying Japanese every day.
+      romaji: tbd
+    tokens:
+      - id: mainichi-nihongo-o
+        line:
+          kanji: 毎日、日本語を
+          hiragana: まいにち、にほんごを
+          english: Every day, Japanese
+          romaji: tbd
+      - id: benkyou-shite-imasu
+        line:
+          kanji: 勉強しています。
+          hiragana: べんきょうしています。
+          english: am studying.
+          romaji: tbd
+    solutionTokenIds:
+      - mainichi-nihongo-o
+      - benkyou-shite-imasu
+    feedback: Perfect!
+  - id: n4-37-difficulty-choice-distractor
+    type: multiple_choice
+    prompt: Choose the correct way to say 'It is difficult to read Kanji'.
+    options:
+      - id: n4-37-difficulty-correct
+        choice:
+          kanji: 漢字を読むのが難しいです。
+          hiragana: かんじをよむのがむずかしいです。
+          english: It is difficult to read Kanji.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct! ～のが難しい is used for difficulty in doing something.
+      - id: n4-37-difficulty-distractor-1
+        choice:
+          kanji: 漢字を読みます。
+          hiragana: かんじをよみます。
+          english: I read Kanji.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is just a simple action.
+      - id: n4-37-difficulty-distractor-2
+        choice:
+          kanji: 漢字が難しいです。
+          hiragana: かんじがむずかしいです。
+          english: Kanji is difficult.
+          romaji: tbd
+        isCorrect: false
+        feedback: This says the Kanji itself is difficult, not the *action* of reading
+          it.

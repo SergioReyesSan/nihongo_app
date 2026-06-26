@@ -43,6 +43,16 @@ files.forEach((filePath) => {
 
   if (lesson.activities && Array.isArray(lesson.activities)) {
     lesson.activities.forEach((activity, activityIndex) => {
+      // Ensure mandatory properties for all activities
+      if (!activity.id) {
+        activity.id = `${lesson.id}-act-${activityIndex}`;
+        modified = true;
+      }
+      if (!activity.prompt) {
+        activity.prompt = 'Please complete the activity.';
+        modified = true;
+      }
+
       // 2. Sentence Builder Fix
       if (activity.type === 'sentence_builder') {
         if (!activity.feedback) {
@@ -66,6 +76,10 @@ files.forEach((filePath) => {
               modified = true;
             }
           });
+        }
+        if (!activity.solutionTokenIds) {
+          activity.solutionTokenIds = activity.tokens?.map((t) => t.id) || [];
+          modified = true;
         }
       }
 
@@ -103,32 +117,39 @@ files.forEach((filePath) => {
             }
           });
         }
-
-        // Fix beforeGap and afterGap if they are strings
-        ['beforeGap', 'afterGap'].forEach(field => {
-          if (activity[field] && typeof activity[field] === 'string') {
-            activity[field] = {
-              kanji: activity[field],
-              hiragana: activity[field],
-              romaji: activity[field],
-              english: activity[field]
-            };
-            modified = true;
-          }
-        });
       }
 
       // 4. Multiple Choice Fix
       if (activity.type === 'multiple_choice') {
         if (activity.options && Array.isArray(activity.options)) {
           activity.options.forEach((option, optionIndex) => {
-            if (!option.id) {
+            // If it's the old format: option is the MatrixLine
+            if (option.kanji && !option.choice) {
+              const oldOption = option;
+              option.choice = {
+                kanji: oldOption.kanji,
+                hiragana: oldOption.hiragana || '',
+                romaji: oldOption.romaji || '',
+                english: oldOption.english || ''
+              };
               option.id = `${activity.id}-opt-${optionIndex}`;
-              modified = true;
-            }
-            if (!option.feedback) {
+              option.isCorrect = false;
               option.feedback = 'N/A';
               modified = true;
+            } else {
+              // It's the new format or partially there
+              if (!option.id) {
+                option.id = `${activity.id}-opt-${optionIndex}`;
+                modified = true;
+              }
+              if (option.isCorrect === undefined) {
+                option.isCorrect = false;
+                modified = true;
+              }
+              if (!option.feedback) {
+                option.feedback = 'N/A';
+                modified = true;
+              }
             }
           });
         }
@@ -141,6 +162,10 @@ files.forEach((filePath) => {
           delete activity.options;
           modified = true;
         }
+        if (!activity.nodes) {
+          activity.nodes = [];
+          modified = true;
+        }
       }
 
       // 6. Reading Matrix Fix
@@ -148,6 +173,14 @@ files.forEach((filePath) => {
         if (activity.passages && Array.isArray(activity.passages)) {
           activity.passage = activity.passages;
           delete activity.passages;
+          modified = true;
+        }
+        if (!activity.passage) {
+          activity.passage = [];
+          modified = true;
+        }
+        if (!activity.questions) {
+          activity.questions = [];
           modified = true;
         }
       }

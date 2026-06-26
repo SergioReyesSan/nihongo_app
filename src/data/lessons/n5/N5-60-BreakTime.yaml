@@ -1,0 +1,403 @@
+id: N5-60
+level: N5
+title: Break Time (休憩時間)
+scenario: Suggesting activities or taking a break during work or study.
+canDoStatements:
+  - Suggest taking a break or doing an action using (~mashou).
+culturalNotes:
+  - Using (~mashou) is a polite way to suggest doing something together.
+grammarDetails:
+  - pattern: ～ましょう
+    meaning: Let's (do something)
+    example:
+      kanji: 休憩しましょう。
+      hiragana: きゅうけいしましょう。
+      english: Let's take a break.
+      romaji: tbd
+grammarPoints:
+  - ～ましょう
+vocabulary:
+  - kanji: 休憩
+    hiragana: きゅうけい
+    english: break/rest
+    romaji: tbd
+  - kanji: 休み
+    hiragana: やすみ
+    english: rest/holiday
+    romaji: tbd
+  - kanji: 飲み物
+    hiragana: のみもの
+    english: drink
+    romaji: tbd
+  - kanji: 食べ物
+    hiragana: たべもの
+    english: food
+    romaji: tbd
+  - kanji: 行く
+    hiragana: いく
+    english: to go
+    romaji: tbd
+  - kanji: 帰る
+    hiragana: かえる
+    english: to return/go home
+    romaji: tbd
+  - kanji: 座る
+    hiragana: すわる
+    english: to sit
+    romaji: tbd
+  - kanji: 話す
+    hiragana: はなす
+    english: to talk
+    romaji: tbd
+  - kanji: 見る
+    hiragana: みる
+    english: to see/watch
+    romaji: tbd
+  - kanji: 聞く
+    hiragana: きく
+    english: to listen/hear
+    romaji: tbd
+  - kanji: を
+    hiragana: を
+    english: (object marker)
+    romaji: tbd
+practiceLines:
+  - kanji: 休憩しましょう。
+    hiragana: きゅうけいしましょう。
+    english: Let's take a break.
+    romaji: tbd
+  - kanji: 休みましょう。
+    hiragana: やすみましょう。
+    english: Let's rest.
+    romaji: tbd
+  - kanji: 飲みましょう。
+    hiragana: のみましょう。
+    english: Let's drink.
+    romaji: tbd
+  - kanji: 食べましょう。
+    hiragana: たべましょう。
+    english: Let's eat.
+    romaji: tbd
+  - kanji: 行きましょう。
+    hiragana: いきましょう。
+    english: Let's go.
+    romaji: tbd
+  - kanji: 帰りましょう。
+    hiragana: かえりましょう。
+    english: Let's go home.
+    romaji: tbd
+  - kanji: 座りましょう。
+    hiragana: すわりましょう。
+    english: Let's sit down.
+    romaji: tbd
+  - kanji: 話しましょう。
+    hiragana: はなしましょう。
+    english: Let's talk.
+    romaji: tbd
+  - kanji: 見ましょう。
+    hiragana: みましょう。
+    english: Let's look.
+    romaji: tbd
+  - kanji: 聞きましょう。
+    hiragana: ききましょう。
+    english: Let's listen.
+    romaji: tbd
+activities:
+  - id: n5-60-break-choice
+    type: multiple_choice
+    prompt: How do you say "Let's take a break?"
+    options:
+      - id: opt-1
+        choice:
+          kanji: 休憩しましょう。
+          hiragana: きゅうけいしましょう。
+          english: Let's take a break.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 休憩します。
+          hiragana: きゅうけいします。
+          english: I take a break.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is a statement of fact, not a suggestion.
+      - id: opt-3
+        choice:
+          kanji: 休憩でした。
+          hiragana: きゅうけいでした。
+          english: It was a break.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is past tense.
+  - id: n5-60-drink-builder
+    type: sentence_builder
+    prompt: Build "Let's drink."
+    target:
+      kanji: 飲みましょう。
+      hiragana: のみましょう。
+      english: Let's drink.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 飲み
+          hiragana: のみ
+          english: drink
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: ましょう。
+          hiragana: ましょう。
+          english: let's.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Great job!
+  - id: n5-60-eat-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "Let's eat food."
+    target:
+      kanji: 食べ物を食べましょう。
+      hiragana: たべものをたべましょう。
+      english: Let's eat food.
+      romaji: tbd
+    beforeGap:
+      kanji: 食べ物
+      hiragana: たべもの
+      english: food
+      romaji: tbd
+    afterGap:
+      kanji: 食べましょう。
+      hiragana: たべましょう。
+      english: let's eat.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を (o) marks the object.
+        id: n5-60-p1-0
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は (wa) marks the topic.
+        id: n5-60-p1-1
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が (ga) marks the subject.
+        id: n5-60-p1-2
+        feedback: N/A
+  - id: n5-60-go-home-choice
+    type: multiple_choice
+    prompt: Which one means "Let's go home?"
+    options:
+      - id: opt-1
+        choice:
+          kanji: 帰りましょう。
+          hiragana: かえりましょう。
+          english: Let's go home.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 行きましょう。
+          hiragana: いきましょう。
+          english: Let's go.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This means "Let's go."
+      - id: opt-3
+        choice:
+          kanji: 帰ります。
+          hiragana: かえります。
+          english: I go home.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is a statement of intent.
+  - id: n5-60-talk-builder
+    type: sentence_builder
+    prompt: Build "Let's talk."
+    target:
+      kanji: 話しましょう。
+      hiragana: はなしましょう。
+      english: Let's talk.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 話し
+          hiragana: はなし
+          english: talk
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: ましょう。
+          hiragana: ましょう。
+          english: let's.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Well done!
+  - id: n5-60-look-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "Let's look at the book."
+    target:
+      kanji: 本を見ましょう。
+      hiragana: ほんをみましょう。
+      english: Let's look at the book.
+      romaji: tbd
+    beforeGap:
+      kanji: 本
+      hiragana: ほん
+      english: book
+      romaji: tbd
+    afterGap:
+      kanji: 見ましょう。
+      hiragana: みましょう。
+      english: let's look.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を (o) marks the object.
+        id: n5-60-p2-0
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に (ni) marks a destination or time.
+        id: n5-60-p2-1
+        feedback: N/A
+      - particle: へ
+        romaji: e
+        isCorrect: false
+        explanation: へ (e) marks direction.
+        id: n5-60-p2-2
+        feedback: N/A
+  - id: n5-60-sit-choice
+    type: multiple_choice
+    prompt: Choose "Let's sit down."
+    options:
+      - id: opt-1
+        choice:
+          kanji: 座りましょう。
+          hiragana: すわりましょう。
+          english: Let's sit down.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 座っています。
+          hiragana: すわっています。
+          english: I am sitting.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is the continuous form.
+      - id: opt-3
+        choice:
+          kanji: 座ってください。
+          hiragana: すわってください。
+          english: Please sit down.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is a request, not a suggestion.
+  - id: n5-60-listen-builder
+    type: sentence_builder
+    prompt: Build "Let's listen."
+    target:
+      kanji: 聞きましょう。
+      hiragana: ききましょう。
+      english: Let's listen.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 聞き
+          hiragana: きき
+          english: listen
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: ましょう。
+          hiragana: ましょう。
+          english: let's.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Excellent!
+  - id: n5-60-rest-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "Let's take a break."
+    target:
+      kanji: 休憩をしましょう。
+      hiragana: きゅうけいをしましょう。
+      english: Let's take a break.
+      romaji: tbd
+    beforeGap:
+      kanji: 休憩
+      hiragana: きゅうけい
+      english: break
+      romaji: tbd
+    afterGap:
+      kanji: しましょう。
+      hiragana: しましょう。
+      english: let's do.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を (o) marks the object.
+        id: n5-60-p3-0
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が (ga) marks the subject.
+        id: n5-60-p3-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は (wa) marks the topic.
+        id: n5-60-p3-2
+        feedback: N/A
+  - id: n5-60-go-choice
+    type: multiple_choice
+    prompt: Which one means "Let's go?"
+    options:
+      - id: opt-1
+        choice:
+          kanji: 行きましょう。
+          hiragana: いきましょう。
+          english: Let's go.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 行きます。
+          hiragana: いきます。
+          english: I go.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is a statement of fact.
+      - id: opt-3
+        choice:
+          kanji: 行きました。
+          hiragana: いきました。
+          english: I went.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is past tense.

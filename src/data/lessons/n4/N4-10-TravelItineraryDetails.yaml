@@ -1,0 +1,483 @@
+id: N4-10
+level: N4
+title: Travel Itinerary Details (旅行日程の詳細)
+scenario: Discussing travel plans, schedules, and changes to itineraries.
+canDoStatements:
+  - Express plans using ～予定です.
+  - Express intention using ～つもりです.
+culturalNotes:
+  - In Japan, being punctual is very important, especially when following a
+    travel itinerary.
+grammarDetails:
+  - pattern: ～予定です
+    meaning: To be scheduled to...
+    example:
+      kanji: 明日、京都へ行く予定です。
+      hiragana: あした、きょうとへいくよていです。
+      english: I am scheduled to go to Kyoto tomorrow.
+      romaji: tbd
+  - pattern: ～つもりです
+    meaning: Intend to...
+    example:
+      kanji: 来月、日本へ行くつもりです。
+      hiragana: らいげつ、にほんへいくつもりです。
+      english: I intend to go to Japan next month.
+      romaji: tbd
+grammarPoints:
+  - ～予定です
+  - ～つもりです
+vocabulary:
+  - kanji: 日程
+    hiragana: にってい
+    english: itinerary / schedule
+    romaji: tbd
+  - kanji: 出発
+    hiragana: しゅっぱつ
+    english: departure
+    romaji: tbd
+  - kanji: 到着
+    hiragana: とうちゃく
+    english: arrival
+    romaji: tbd
+  - kanji: 予定
+    hiragana: よてい
+    english: plan / schedule
+    romaji: tbd
+  - kanji: 変更
+    hiragana: へんこう
+    english: change
+    romaji: tbd
+  - kanji: 確認
+    hiragana: かくにん
+    english: confirmation
+    romaji: tbd
+  - kanji: 来月
+    hiragana: らいげつ
+    english: next month
+    romaji: tbd
+  - kanji: 明日
+    hiragana: あした
+    english: tomorrow
+    romaji: tbd
+  - kanji: 旅行
+    hiragana: りょこう
+    english: travel / trip
+    romaji: tbd
+  - kanji: 行く
+    hiragana: いく
+    english: to go
+    romaji: tbd
+practiceLines:
+  - kanji: 明日、京都へ行く予定です。
+    hiragana: あした、きょうとへいくよていです。
+    english: I am scheduled to go to Kyoto tomorrow.
+    romaji: tbd
+  - kanji: 来月、日本へ行くつもりです。
+    hiragana: らいげつ、にほんへいくつもりです。
+    english: I intend to go to Japan next month.
+    romaji: tbd
+  - kanji: 出発の時間を変更しました。
+    hiragana: しゅっぱつのじかんをへんこうしました。
+    english: I changed the departure time.
+    romaji: tbd
+  - kanji: 到着の予定を確認してください。
+    hiragana: とうちゃくのよていをかくにんしてください。
+    english: Please confirm the arrival schedule.
+    romaji: tbd
+  - kanji: 日程が決まりました。
+    hiragana: にっていがきまりました。
+    english: The itinerary has been decided.
+    romaji: tbd
+  - kanji: 飛行機の時間が変更になりました。
+    hiragana: ひこうきのじかんがへんこうになりました。
+    english: The flight time has been changed.
+    romaji: tbd
+  - kanji: 予定を確認します。
+    hiragana: よていをかくにんします。
+    english: I will confirm the plan.
+    romaji: tbd
+  - kanji: 来週、旅行に行くつもりです。
+    hiragana: らいしゅう、りょこうにいくつもりです。
+    english: I intend to go on a trip next week.
+    romaji: tbd
+  - kanji: 出発は十時です。
+    hiragana: しゅっぱつはじゅうじです。
+    english: Departure is at 10:00.
+    romaji: tbd
+  - kanji: 到着は三時です。
+    hiragana: とうちゃくはさんじです。
+    english: Arrival is at 3:00.
+    romaji: tbd
+activities:
+  - id: n4-10-kyoto-builder
+    type: sentence_builder
+    prompt: Build_ I am scheduled to go to Kyoto tomorrow.
+    target:
+      kanji: 明日、京都へ行く予定です。
+      hiragana: あした、きょうとへいくよていです。
+      english: I am scheduled to go to Kyoto tomorrow.
+      romaji: tbd
+    tokens:
+      - id: n4-10-kyo-1
+        line:
+          kanji: 明日、
+          hiragana: あした、
+          english: tomorrow,
+          romaji: tbd
+      - id: n4-10-kyo-2
+        line:
+          kanji: 京都へ
+          hiragana: きょうとへ
+          english: to Kyoto
+          romaji: tbd
+      - id: n4-10-kyo-3
+        line:
+          kanji: 行く
+          hiragana: いく
+          english: go
+          romaji: tbd
+      - id: n4-10-kyo-4
+        line:
+          kanji: 予定です。
+          hiragana: よていです。
+          english: is scheduled.
+          romaji: tbd
+      - id: n4-10-kyo-x
+        line:
+          kanji: つもりです。
+          hiragana: つもりです。
+          english: intend to.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-10-kyo-1
+      - n4-10-kyo-2
+      - n4-10-kyo-3
+      - n4-10-kyo-4
+    feedback: Correct!
+  - id: n4-10-japan-builder
+    type: sentence_builder
+    prompt: Build_ I intend to go to Japan next month.
+    target:
+      kanji: 来月、日本へ行くつもりです。
+      hiragana: らいげつ、にほんへいくつもりです。
+      english: I intend to go to Japan next month.
+      romaji: tbd
+    tokens:
+      - id: n4-10-jp-1
+        line:
+          kanji: 来月、
+          hiragana: らいげつ、
+          english: next month,
+          romaji: tbd
+      - id: n4-10-jp-2
+        line:
+          kanji: 日本へ
+          hiragana: にほんへ
+          english: to Japan
+          romaji: tbd
+      - id: n4-10-jp-3
+        line:
+          kanji: 行く
+          hiragana: いく
+          english: go
+          romaji: tbd
+      - id: n4-10-jp-4
+        line:
+          kanji: つもりです。
+          hiragana: つもりです。
+          english: intend to.
+          romaji: tbd
+      - id: n4-10-jp-x
+        line:
+          kanji: 予定です。
+          hiragana: よていです。
+          english: scheduled.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-10-jp-1
+      - n4-10-jp-2
+      - n4-10-jp-3
+      - n4-10-jp-4
+    feedback: Great job!
+  - id: n4-10-change-particle
+    type: particle_sniper
+    prompt: "Choose the particle: I changed [ ] the departure time."
+    target:
+      kanji: 出発の時間を変更しました。
+      hiragana: しゅっぱつのじかんをへんこうしました。
+      english: I changed the departure time.
+      romaji: tbd
+    beforeGap:
+      kanji: 出発の時間を
+      hiragana: しゅっぱつのじかんを
+      english: departure time (object)
+      romaji: tbd
+    afterGap:
+      kanji: 変更しました。
+      hiragana: へんこうしました。
+      english: changed.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を marks the object.
+        id: n4-10-ch-p-0
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n4-10-ch-p-1
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に marks destination/time.
+        id: n4-10-ch-p-2
+        feedback: N/A
+  - id: n4-10-confirm-choice
+    type: multiple_choice
+    prompt: Which is the correct way to ask to confirm the arrival time?
+    listeningCue:
+      kanji: 到着の予定を確認してください。
+      hiragana: とうちゃくのよていをかくにんしてください。
+      english: Please confirm the arrival schedule.
+      romaji: tbd
+    options:
+      - id: n4-10-con-c-0
+        choice:
+          kanji: 到着の予定を確認してください。
+          hiragana: とうちゃくのよていをかくにんしてください。
+          english: Please confirm the arrival schedule.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-10-con-c-1
+        choice:
+          kanji: 到着の予定をしてください。
+          hiragana: とうちゃくのよていをしてください。
+          english: Please do the arrival schedule.
+          romaji: tbd
+        isCorrect: false
+        feedback: This doesn't make sense.
+      - id: n4-10-con-c-2
+        choice:
+          kanji: 到着の予定を確認します。
+          hiragana: とうちゃくのよていをかくにんします。
+          english: I will confirm the arrival schedule.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a statement of intent, not a request.
+  - id: n4-10-itinerary-builder
+    type: sentence_builder
+    prompt: Build_ The itinerary has been decided.
+    target:
+      kanji: 日程が決まりました。
+      hiragana: にっていがきまりました。
+      english: The itinerary has been decided.
+      romaji: tbd
+    tokens:
+      - id: n4-10-it-1
+        line:
+          kanji: 日程が
+          hiragana: にっていが
+          english: itinerary (subject)
+          romaji: tbd
+      - id: n4-10-it-2
+        line:
+          kanji: 決まりました。
+          hiragana: きまりました。
+          english: was decided.
+          romaji: tbd
+      - id: n4-10-it-x
+        line:
+          kanji: 決まります。
+          hiragana: きまります。
+          english: will be decided.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-10-it-1
+      - n4-10-it-2
+    feedback: Nice!
+  - id: n4-10-flight-choice
+    type: multiple_choice
+    prompt: Choose the correct sentence for 'The flight time has been changed'.
+    listeningCue:
+      kanji: 飛行機の時間が変更になりました。
+      hiragana: ひこうきのじかんがへんこうになりました。
+      english: The flight time has been changed.
+      romaji: tbd
+    options:
+      - id: n4-10-fl-c-0
+        choice:
+          kanji: 飛行機の時間が変更になりました。
+          hiragana: ひこうきのじかんがへんこうになりました。
+          english: The flight time has been changed.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-10-fl-c-1
+        choice:
+          kanji: 飛行機の時間が変更します。
+          hiragana: ひこうきのじかんがへんこうします。
+          english: The flight time changes.
+          romaji: tbd
+        isCorrect: false
+        feedback: This doesn't use the passive/resultative form correctly for a change
+          that occurred.
+      - id: n4-10-fl-c-2
+        choice:
+          kanji: 飛行機が変更になりました。
+          hiragana: ひこうきがへんこうになりました。
+          english: The airplane has been changed.
+          romaji: tbd
+        isCorrect: false
+        feedback: The airplane itself didn't change, the time did.
+  - id: n4-10-confirm-builder
+    type: sentence_builder
+    prompt: Build_ I will confirm the plan.
+    target:
+      kanji: 予定を確認します。
+      hiragana: よていをかくにんします。
+      english: I will confirm the plan.
+      romaji: tbd
+    tokens:
+      - id: n4-10-cf-1
+        line:
+          kanji: 予定を
+          hiragana: よていを
+          english: plan (object)
+          romaji: tbd
+      - id: n4-10-cf-2
+        line:
+          kanji: 確認
+          hiragana: かくにん
+          english: confirmation
+          romaji: tbd
+      - id: n4-10-cf-3
+        line:
+          kanji: します。
+          hiragana: します。
+          english: will do.
+          romaji: tbd
+      - id: n4-10-cf-x
+        line:
+          kanji: します。
+          hiragana: します。
+          english: do.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-10-cf-1
+      - n4-10-cf-2
+      - n4-10-cf-3
+    feedback: Good.
+  - id: n4-10-next-week-builder
+    type: sentence_builder
+    prompt: Build_ I intend to go on a trip next week.
+    target:
+      kanji: 来週、旅行に行くつもりです。
+      hiragana: らいしゅう、りょこうにいくつもりです。
+      english: I intend to go on a trip next week.
+      romaji: tbd
+    tokens:
+      - id: n4-10-nw-1
+        line:
+          kanji: 来週、
+          hiragana: らいしゅう、
+          english: next week,
+          romaji: tbd
+      - id: n4-10-nw-2
+        line:
+          kanji: 旅行に
+          hiragana: りょこうに
+          english: on a trip
+          romaji: tbd
+      - id: n4-10-nw-3
+        line:
+          kanji: 行く
+          hiragana: いく
+          english: go
+          romaji: tbd
+      - id: n4-10-nw-4
+        line:
+          kanji: つもりです。
+          hiragana: つもりです。
+          english: intend to.
+          romaji: tbd
+      - id: n4-10-nw-x
+        line:
+          kanji: 予定です。
+          hiragana: よていです。
+          english: scheduled.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-10-nw-1
+      - n4-10-nw-2
+      - n4-10-nw-3
+      - n4-10-nw-4
+    feedback: Excellent!
+  - id: n4-10-departure-builder
+    type: sentence_builder
+    prompt: Build_ Departure is at 10:00.
+    target:
+      kanji: 出発は十時です。
+      hiragana: しゅっぱつはじゅうじです。
+      english: Departure is at 10:00.
+      romaji: tbd
+    tokens:
+      - id: n4-10-dp-1
+        line:
+          kanji: 出発は
+          hiragana: しゅっぱつは
+          english: departure (topic)
+          romaji: tbd
+      - id: n4-10-dp-2
+        line:
+          kanji: 十時です。
+          hiragana: じゅうじです。
+          english: is 10:00.
+          romaji: tbd
+      - id: n4-10-dp-x
+        line:
+          kanji: 九時です。
+          hiragana: くじです。
+          english: is 9:00.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-10-dp-1
+      - n4-10-dp-2
+    feedback: Correct!
+  - id: n4-10-arrival-choice
+    type: multiple_choice
+    prompt: Which sentence says 'Arrival is at 3:00'?
+    listeningCue:
+      kanji: 到着は三時です。
+      hiragana: とうちゃくはさんじです。
+      english: Arrival is at 3:00.
+      romaji: tbd
+    options:
+      - id: n4-10-ar-c-0
+        choice:
+          kanji: 到着は三時です。
+          hiragana: とうちゃくはさんじです。
+          english: Arrival is at 3:00.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-10-ar-c-1
+        choice:
+          kanji: 出発は三時です。
+          hiragana: しゅっぱつはさんじです。
+          english: Departure is at 3:00.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is departure, not arrival.
+      - id: n4-10-ar-c-2
+        choice:
+          kanji: 三時に到着します。
+          hiragana: さんじにとうちゃくします。
+          english: I will arrive at 3:00.
+          romaji: tbd
+        isCorrect: false
+        feedback: While correct, it's not the sentence given.

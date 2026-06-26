@@ -1,0 +1,381 @@
+id: N4-46
+level: N4
+title: Volitional Form (意向形 - いこうけい)
+scenario: Discussing plans, making suggestions, or expressing determination to
+  do something.
+canDoStatements:
+  - Express an intention or a casual suggestion using the volitional form
+    (～おう/よう).
+  - Talk about things you are thinking of doing using ～ようと思っています.
+  - Make suggestions to others in a casual way.
+culturalNotes:
+  - The volitional form is used in casual conversations to suggest doing
+    something together ('let's do this'). In more formal settings, you would use
+    ～ましょう.
+grammarDetails:
+  - pattern: ～おう/よう
+    meaning: The volitional form, used for casual suggestions ('let's...') or
+      expressing intention.
+    example:
+      kanji: 一緒に食べよう。
+      hiragana: いっしょにたべよう。
+      english: Let's eat together.
+      romaji: tbd
+  - pattern: ～ようと思っています
+    meaning: Expresses a plan or intention that the speaker has been thinking about
+      for a while.
+    example:
+      kanji: 来年、日本へ行こうと思っています。
+      hiragana: らいねん、にほんへいこうとおもっています。
+      english: I am thinking of going to Japan next year.
+      romaji: tbd
+grammarPoints:
+  - ～おう/よう
+  - ～ようと思っています
+vocabulary:
+  - kanji: 行こう
+    hiragana: いこう
+    english: let's go
+    romaji: tbd
+  - kanji: 食べよう
+    hiragana: たべよう
+    english: let's eat
+    romaji: tbd
+  - kanji: しよう
+    hiragana: しよう
+    english: let's do
+    romaji: tbd
+  - kanji: 勉強しよう
+    hiragana: べんきょうしよう
+    english: let's study
+    romaji: tbd
+  - kanji: 遊ぼう
+    hiragana: あそぼう
+    english: let's play
+    romaji: tbd
+  - kanji: 帰ろう
+    hiragana: かえろう
+    english: let's go home
+    romaji: tbd
+  - kanji: 会おう
+    hiragana: あおう
+    english: let's meet
+    romaji: tbd
+  - kanji: 飲もう
+    hiragana: のもう
+    english: let's drink
+    romaji: tbd
+  - kanji: 週末
+    hiragana: しゅうまつ
+    english: weekend
+    romaji: tbd
+  - kanji: 一緒に
+    hiragana: いっしょに
+    english: together
+    romaji: tbd
+  - kanji: 来年
+    hiragana: らいねん
+    english: next year
+    romaji: tbd
+  - kanji: 将来
+    hiragana: しょうらい
+    english: future
+    romaji: tbd
+practiceLines:
+  - kanji: 一緒に食べよう。
+    hiragana: いっしょにたべよう。
+    english: Let's eat together.
+    romaji: tbd
+  - kanji: 明日、勉強しよう。
+    hiragana: あした、べんきょうしよう。
+    english: Let's study tomorrow.
+    romaji: tbd
+  - kanji: 一緒に遊びに行こう。
+    hiragana: いっしょにあそびにいこう。
+    english: Let's go out to play together.
+    romaji: tbd
+  - kanji: 今から帰ろう。
+    hiragana: いまからかえろう。
+    english: Let's go home now.
+    romaji: tbd
+  - kanji: 週末、映画を見よう。
+    hiragana: しゅうまつ、えいがをみよう。
+    english: Let's watch a movie this weekend.
+    romaji: tbd
+  - kanji: 来年、日本へ行こうと思っています。
+    hiragana: らいねん、にほんへいこうとおもっています。
+    english: I am thinking of going to Japan next year.
+    romaji: tbd
+  - kanji: 新しい車を買おうと思っています。
+    hiragana: あたらしいくるまをかおうとおもっています。
+    english: I am thinking of buying a new car.
+    romaji: tbd
+  - kanji: 明日、友達に会おうと思っています。
+    hiragana: あした、ともだちにあおうとおもっています。
+    english: I am thinking of meeting my friend tomorrow.
+    romaji: tbd
+  - kanji: もっと日本語を勉強しよう。
+    hiragana: もっとにほんごをべんきょうしよう。
+    english: Let's study Japanese more.
+    romaji: tbd
+  - kanji: 一緒にコーヒーを飲もう。
+    hiragana: いっしょにこーひーをのもう。
+    english: Let's drink coffee together.
+    romaji: tbd
+activities:
+  - id: n4-46-let-eat-builder
+    type: sentence_builder
+    prompt: Build_ "Let's eat together."
+    target:
+      kanji: 一緒に食べよう。
+      hiragana: いっしょにたべよう。
+      english: Let's eat together.
+      romaji: tbd
+    tokens:
+      - id: issho-ni
+        line:
+          kanji: 一緒に
+          hiragana: いっしょに
+          english: together
+          romaji: tbd
+      - id: tabeyou
+        line:
+          kanji: 食べよう。
+          hiragana: たべよう。
+          english: let's eat.
+          romaji: tbd
+    solutionTokenIds:
+      - issho-ni
+      - tabeyou
+    feedback: Excellent!
+  - id: n4-46-study-builder
+    type: sentence_builder
+    prompt: Build_ "Let's study tomorrow."
+    target:
+      kanji: 明日、勉強しよう。
+      hiragana: あした、べんきょうしよう。
+      english: Let's study tomorrow.
+      romaji: tbd
+    tokens:
+      - id: ashita-benkyou
+        line:
+          kanji: 明日、勉強
+          hiragana: あした、べんきょう
+          english: tomorrow, study
+          romaji: tbd
+      - id: shiyou
+        line:
+          kanji: しよう。
+          hiragana: しよう。
+          english: let's do.
+          romaji: tbd
+    solutionTokenIds:
+      - ashita-benkyou
+      - shiyou
+    feedback: Great!
+  - id: n4-46-play-choice
+    type: multiple_choice
+    prompt: Which sentence means 'Let's go play together'?
+    options:
+      - id: n4-46-play-correct
+        choice:
+          kanji: 一緒に遊びに行こう。
+          hiragana: いっしょにあそびにいこう。
+          english: Let's go out to play together.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-46-play-distractor-1
+        choice:
+          kanji: 一緒に遊びます。
+          hiragana: いっしょにあそびます。
+          english: We play together.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a statement, not a suggestion.
+      - id: n4-46-play-distractor-2
+        choice:
+          kanji: 一緒に遊びたいです。
+          hiragana: いっしょにあそびたいです。
+          english: I want to play together.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a desire, not a suggestion.
+  - id: n4-46-go-home-builder
+    type: sentence_builder
+    prompt: Build_ "Let's go home now."
+    target:
+      kanji: 今から帰ろう。
+      hiragana: いまからかえろう。
+      english: Let's go home now.
+      romaji: tbd
+    tokens:
+      - id: ima-kara
+        line:
+          kanji: 今から
+          hiragana: いまから
+          english: from now
+          romaji: tbd
+      - id: kaerou
+        line:
+          kanji: 帰ろう。
+          hiragana: かえろう。
+          english: let's go home.
+          romaji: tbd
+    solutionTokenIds:
+      - ima-kara
+      - kaerou
+    feedback: Nice!
+  - id: n4-46-think-builder
+    type: sentence_builder
+    prompt: Build_ "I am thinking of going to Japan next year."
+    target:
+      kanji: 来年、日本へ行こうと思っています。
+      hiragana: らいねん、にほんへいこうとおもっています。
+      english: I am thinking of going to Japan next year.
+      romaji: tbd
+    tokens:
+      - id: rainen-nihon-ikou
+        line:
+          kanji: 来年、日本へ行こう
+          hiragana: らいねん、にほんへいこう
+          english: next year, go to Japan
+          romaji: tbd
+      - id: to-omotte-imasu
+        line:
+          kanji: と思っています。
+          hiragana: とおもっています。
+          english: thinking of.
+          romaji: tbd
+    solutionTokenIds:
+      - rainen-nihon-ikou
+      - to-omotte-imasu
+    feedback: Excellent!
+  - id: n4-46-car-builder
+    type: sentence_builder
+    prompt: Build_ "I am thinking of buying a new car."
+    target:
+      kanji: 新しい車を買おうと思っています。
+      hiragana: あたらしいくるまをかおうとおもっています。
+      english: I am thinking of buying a new car.
+      romaji: tbd
+    tokens:
+      - id: atarashii-kuruma-kaou
+        line:
+          kanji: 新しい車を買おう
+          hiragana: あたらしいくるまをかおう
+          english: buy a new car
+          romaji: tbd
+      - id: to-omotte-imasu
+        line:
+          kanji: と思っています。
+          hiragana: とおもっています。
+          english: thinking of.
+          romaji: tbd
+    solutionTokenIds:
+      - atarashii-kuruma-kaou
+      - to-omotte-imasu
+    feedback: Great!
+  - id: n4-46-friend-builder
+    type: sentence_builder
+    prompt: Build_ "I am thinking of meeting my friend tomorrow."
+    target:
+      kanji: 明日、友達に会おうと思っています。
+      hiragana: あした、ともだちにあおうとおもっています。
+      english: I am thinking of meeting my friend tomorrow.
+      romaji: tbd
+    tokens:
+      - id: ashita-tomodachi-aou
+        line:
+          kanji: 明日、友達に会おう
+          hiragana: あした、ともだちにあおう
+          english: tomorrow, meet friend
+          romaji: tbd
+      - id: to-omotte-imasu
+        line:
+          kanji: と思っています。
+          hiragana: とおもっています。
+          english: thinking of.
+          romaji: tbd
+    solutionTokenIds:
+      - ashita-tomodachi-aou
+      - to-omotte-imasu
+    feedback: Good!
+  - id: n4-46-study-more-builder
+    type: sentence_builder
+    prompt: Build_ "Let's study Japanese more."
+    target:
+      kanji: もっと日本語を勉強しよう。
+      hiragana: もっとにほんごをべんきょうしよう。
+      english: Let's study Japanese more.
+      romaji: tbd
+    tokens:
+      - id: motto-nihongo-benkyou
+        line:
+          kanji: もっと日本語を勉強
+          hiragana: もっとにほんごをべんきょう
+          english: study Japanese more
+          romaji: tbd
+      - id: shiyou
+        line:
+          kanji: しよう。
+          hiragana: しよう。
+          english: let's do.
+          romaji: tbd
+    solutionTokenIds:
+      - motto-nihongo-benkyou
+      - shiyou
+    feedback: Nice!
+  - id: n4-46-coffee-builder
+    type: sentence_builder
+    prompt: Build_ "Let's drink coffee together."
+    target:
+      kanji: 一緒にコーヒーを飲もう。
+      hiragana: いっしょにこーひーをのもう。
+      english: Let's drink coffee together.
+      romaji: tbd
+    tokens:
+      - id: issho-ni-koohii
+        line:
+          kanji: 一緒にコーヒーを
+          hiragana: いっしょにこーひーを
+          english: coffee together
+          romaji: tbd
+      - id: nomou
+        line:
+          kanji: 飲もう。
+          hiragana: のもう。
+          english: let's drink.
+          romaji: tbd
+    solutionTokenIds:
+      - issho-ni-koohii
+      - nomou
+    feedback: Great!
+  - id: n4-46-weekend-choice
+    type: multiple_choice
+    prompt: Which sentence is a casual suggestion to watch a movie this weekend?
+    options:
+      - id: n4-46-weekend-correct
+        choice:
+          kanji: 週末、映画を見よう。
+          hiragana: しゅうまつ、えいがをみよう。
+          english: Let's watch a movie this weekend.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-46-weekend-distractor-1
+        choice:
+          kanji: 週末、映画を見ます。
+          hiragana: しゅうまつ、えいがをみます。
+          english: I will watch a movie this weekend.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a statement, not a suggestion.
+      - id: n4-46-weekend-distractor-2
+        choice:
+          kanji: 週末、映画を見たいです。
+          hiragana: しゅうまつ、えいがをみたいです。
+          english: I want to watch a movie this weekend.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a desire, not a suggestion.

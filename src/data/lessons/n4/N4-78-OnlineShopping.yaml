@@ -1,0 +1,419 @@
+id: N4-78
+level: N4
+title: Online Shopping (ネットショッピング)
+scenario: Managing online orders, checking delivery statuses, and ensuring details like addresses are correctly entered using the '～てあります' pattern.
+canDoStatements:
+- Use '～てあります' to describe a state resulting from an intentional action (e. la. 'The address is written').
+- Confirm order and shipping statuses.
+- Handle basic online shopping vocabulary and procedural steps.
+culturalNotes:
+- Online shopping is extremely common in Japan, and precise information like addresses and phone numbers is critical for successful delivery.
+grammarDetails:
+- pattern: ～てあります
+  meaning: Something has been done (and the state remains)
+  example:
+    kanji: 住所が書いてあります。
+    hiragana: じゅうしょがかいてあります。
+    romaji: Juusho ga kaite arimasu.
+    english: The address is written.
+grammarPoints:
+- ～てあります
+vocabulary:
+- kanji: 注文
+  hiragana: ちゅうもん
+  romaji: chuumon
+  english: order
+- kanji: 配送
+  hiragana: はいそう
+  romaji: haisou
+  english: delivery
+- kanji: 返品
+  hiragana: へんぴん
+  romaji: henpin
+  english: return
+- kanji: 支払い
+  hiragana: しはらい
+  romaji: shiharai
+  english: payment
+- kanji: 届く
+  hiragana: とどく
+  romaji: todoku
+  english: to arrive
+- kanji: 選ぶ
+  hiragana: えらぶ
+  romaji: erabu
+  english: to choose
+- kanji: 確認
+  hiragana: かくにん
+  romaji: kakunin
+  english: confirmation
+- kanji: 送る
+  hiragana: おくる
+  romaji: okuru
+  english: to send
+- kanji: 買う
+  hiragana: かう
+  romaji: kau
+  english: to buy
+- kanji: 書く
+  hiragana: かく
+  romaji: kaku
+  english: to write
+- kanji: 入れる
+  hiragana: いれる
+  romaji: ireru
+  english: to put in
+- kanji: 準備
+  hiragana: じゅんび
+  romaji: junbi
+  english: preparation
+practiceLines:
+- kanji: 注文してあります。
+  hiragana: ちゅうもんしてあります。
+  romaji: Chuumon shite arimasu.
+  english: The order has been made.
+- kanji: 住所が書いてあります。
+  hiragana: じゅうしょがかいてあります。
+  romaji: Juusho ga kaite arimasu.
+  english: The address is written.
+- kanji: 荷物が送ってあります。
+  hiragana: にもつがおくってあります。
+  romaji: Nimotsu ga okutte arimasu.
+  english: The package has been sent.
+- kanji: 商品が準備してあります。
+  hiragana: しょうひんがじゅんびしてあります。
+  romaji: Shouhin ga junbi shite arimasu.
+  english: The product has been prepared.
+- kanji: 名前が書いてあります。
+  hiragana: なまえがかいてあります。
+  romaji: Namae ga kaite arimasu.
+  english: The name is written.
+- kanji: メールが送ってあります。
+  hiragana: めーるがおくってあります。
+  romaji: Meeru ga okutte arimasu.
+  english: The email has been sent.
+- kanji: 品物がカートに入れてあります。
+  hiragana: しなものがかーとにいれてあります。
+  romaji: Shinamono ga kaato ni irete arimasu.
+  english: The item has been put in the cart.
+- kanji: 住所が入力してあります。
+  hiragana: じゅうしょがにゅうりょくしてあります。
+  romaji: Juusho ga nyuuryoku shite arimasu.
+  english: The address has been entered.
+- kanji: 確認がしてあります。
+  hiragana: かくにんがしてあります。
+  romaji: Kakunin ga shite arimasu.
+  english: The confirmation has been done.
+- kanji: お金が入れられてあります。
+  hiragana: おかねがいれられてあります。
+  romaji: Okane ga irerarete arimasu.
+  english: The money has been put in.
+activities:
+- id: n4-78-order-builder
+  type: sentence_builder
+  prompt: Build_ "The order has been made."
+  target:
+    kanji: 注文してあります。
+    hiragana: ちゅうもんしてあります。
+    romaji: Chuumon shite arimasu.
+    english: The order has been made.
+  tokens:
+  - id: chuumon-shite
+    line:
+      kanji: 注文して
+      hiragana: ちゅうもんして
+      romaji: chuumon shite
+      english: having ordered
+  - id: arimasu
+    line:
+      kanji: あります。
+      hiragana: あります。
+      romaji: arimasu.
+      english: it exists/is.
+  solutionTokenIds:
+  - chuumon-shite
+  - arimasu
+  feedback: Correct!
+- id: n4-78-address-choice
+  type: multiple_choice
+  prompt: Which sentence means 'The address is written'?
+  options:
+  - id: address-correct
+    choice:
+      kanji: 住所が書いてあります。
+      hiragana: じゅうしょがかいてあります。
+      romaji: Juusho ga kaite arimasu.
+      english: The address is written.
+    isCorrect: true
+    feedback: Correct!
+  - id: address-distractor-1
+    choice:
+      kanji: 住所を書きます。
+      hiragana: じゅうしょをかきます。
+      romaji: Juusho o kakimasu.
+      english: I will write the address.
+    isCorrect: false
+    feedback: This is an action, not a resulting state.
+  - id: address-distractor-2
+    choice:
+      kanji: 住所が書きました。
+      hiragana: じゅうしょがかきました。
+      romaji: Juusho ga kakimashita.
+      english: The address wrote.
+    isCorrect: false
+    feedback: This is grammatically incorrect.
+- id: n4-78-shipping-sniper
+  type: particle_sniper
+  prompt: "Select the correct particle: 'The package [has been] sent.'"
+  target:
+    kanji: 荷物が送ってあります。
+    hiragana: にもつがおくってあります。
+    romaji: Nimotsu ga okutte arimasu.
+    english: The package has been sent.
+  beforeGap:
+    kanji: 荷物
+    hiragana: にもつ
+    romaji: Nimotsu
+    english: package
+  afterGap:
+    kanji: 送ってあります。
+    hiragana: おくってあります。
+    romaji: okutte arimasu.
+    english: has been sent.
+  choices:
+  - particle: が
+    romaji: ga
+    isCorrect: true
+    explanation: Correct! が marks the subject of the state.
+    id: n4-78-sniper-0
+    feedback: Correct!
+  - particle: を
+    romaji: o
+    isCorrect: false
+    explanation: を marks an object of an active verb.
+    id: n4-78-sniper-1
+    feedback: Try again.
+- id: n4-78-preparation-dialogue
+  type: dialogue_branch
+  prompt: Check if the items are ready.
+  openingNodeId: node-start
+  nodes:
+  - id: node-start
+    speaker: You
+    line:
+      kanji: 商品は準備してありますか。
+      hiragana: しょうひんはじゅんびしてありますか。
+      romaji: Shouhin wa junbi shite arimasu ka.
+      english: Are the products prepared?
+    choices:
+    - id: choice-yes
+      response:
+        kanji: はい、準備してあります。
+        hiragana: はい、じゅんびしてあります。
+        romaji: Hai, junbi shite arimasu.
+        english: Yes, they are prepared.
+      feedback: Great!
+      nextNodeId: node-end
+      scoreModifier:
+        hearts: 1
+        xp: 15
+    - id: choice-no
+      response:
+        kanji: いいえ、まだです。
+        hiragana: いいえ、まだです。
+        romaji: Iie, mada desu.
+        english: No, not yet.
+      feedback: Good.
+      nextNodeId: node-end
+      scoreModifier:
+        hearts: 1
+        xp: 5
+  - id: node-end
+    speaker: Clerk
+    line:
+      kanji: 少々お待ちください。
+      hiragana: しょうしょうおまちください。
+      romaji: Shoushou omachi kudasai.
+      english: Please wait a moment.
+    choices: []
+- id: n4-78-status-reading
+  type: reading_matrix
+  prompt: Read the order status and answer.
+  passage:
+  - kanji: 注文は確認してあります。
+    hiragana: ちゅうもんはかくにんしてあります。
+    romaji: Chuumon wa kakunin shite arimasu.
+    english: The order has been confirmed.
+  - kanji: 住所は入力してあります。
+    hiragana: じゅうしょはにゅうりょくしてあります。
+    romaji: Juusho wa nyuuryoku shite arimasu.
+    english: The address has been entered.
+  questions:
+  - id: read-q1
+    prompt: What has been confirmed?
+    line:
+      kanji: 何が確認してありますか。
+      hiragana: なにがかくにんしてありますか。
+      romaji: Nani ga kakunin shite arimasu ka.
+      english: What has been confirmed?
+    options:
+    - id: opt-order
+      choice:
+        kanji: 注文
+        hiragana: ちゅうもん
+        romaji: Chuumon
+        english: The order
+      isCorrect: true
+      feedback: Correct!
+    - id: opt-address
+      choice:
+        kanji: 住所
+        hiragana: じゅうしょ
+        romaji: Juusho
+        english: The address
+      isCorrect: false
+      feedback: The address has been entered, not confirmed.
+- id: n4-78-cart-builder
+  type: sentence_builder
+  prompt: Build_ "The item has been put in the cart."
+  target:
+    kanji: 品物がカートに入れてあります。
+    hiragana: しなものがかーとにいれてあります。
+    romaji: Shinamono ga kaato ni irete arimasu.
+    english: The item has been put in the cart.
+  tokens:
+  - id: shinamono-ga
+    line:
+      kanji: 品物が
+      hiragana: しなものが
+      romaji: Shinamono ga
+      english: the item (subject)
+  - id: kaato-ni
+    line:
+      kanji: カートに
+      hiragana: かーとに
+      romaji: kaato ni
+      english: in the cart
+  - id: irete-arimasu
+    line:
+      kanji: 入れてあります。
+      hiragana: いれてあります。
+      romaji: irete arimasu.
+      english: has been put.
+  solutionTokenIds:
+  - shinamono-ga
+  - kaato-ni
+  - irete-arimasu
+  feedback: Correct!
+- id: n4-78-name-choice
+  type: multiple_choice
+  prompt: Which sentence means 'The name is written on the package'?
+  options:
+  - id: name-correct
+    choice:
+      kanji: 名前が書いてあります。
+      hiragana: なまえがかいてあります。
+      romaji: Namae ga kaite arimasu.
+      english: The name is written.
+    isCorrect: true
+    feedback: Correct!
+  - id: name-distractor-1
+    choice:
+      kanji: 名前を書きました。
+      hiragana: なまえをかきました。
+      romaji: Namae o kakimashita.
+      english: I wrote the name.
+    isCorrect: false
+    feedback: This is an active past action, not a state.
+  - id: name-distractor-2
+    choice:
+      kanji: 名前は書きます。
+      hiragana: なまえはかきます。
+      romaji: Namae wa kakimasu.
+      english: I will write the name.
+    isCorrect: false
+    feedback: This is future intent.
+- id: n4-78-email-builder
+  type: sentence_builder
+  prompt: Build_ "The confirmation email has been sent."
+  target:
+    kanji: メールが送ってあります。
+    hiragana: めーるがおくってあります。
+    romaji: Meeru ga okutte arimasu.
+    english: The email has been sent.
+  tokens:
+  - id: meeru-ga
+    line:
+      kanji: メールが
+      hiragana: めーるが
+      romaji: Meeru ga
+      english: the email (subject)
+  - id: okutte-arimasu
+    line:
+      kanji: 送ってあります。
+      hiragana: おくってあります。
+      romaji: okutte arimasu.
+      english: has been sent.
+  solutionTokenIds:
+  - meeru-ga
+  - okutte-arimasu
+  feedback: Correct!
+- id: n4-78-input-sniper
+  type: particle_sniper
+  prompt: "Select the correct particle: 'The package [has been] sent.'"
+  target:
+    kanji: 住所が入力してあります。
+    hiragana: じゅうしょがにゅうりょくしてあります。
+    romaji: Juusho ga nyuuryoku shite arimasu.
+    english: The address has been entered.
+  beforeGap:
+    kanji: 住所
+    hiragana: じゅうしょ
+    romaji: Juusho
+    english: address
+  afterGap:
+    kanji: 入力してあります。
+    hiragana: にゅうりょくしてあります。
+    romaji: nyuuryoku shite arimasu.
+    english: has been entered.
+  choices:
+  - particle: が
+    romaji: ga
+    isCorrect: true
+    explanation: Correct! が marks the subject.
+    id: n4-78-sniper-0
+    feedback: Correct!
+  - particle: を
+    romaji: o
+    isCorrect: false
+    explanation: を is used for the object of an action.
+    id: n4-78-sniper-1
+    feedback: Try again.
+- id: n4-78-payment-choice
+  type: multiple_choice
+  prompt: "Which sentence means 'Is the money already put in?'"
+  options:
+  - id: payment-correct
+    choice:
+      kanji: お金が入れられてありますか。
+      hiragana: おかねがいれられてありますか。
+      romaji: Okane ga irerarete arimasu ka.
+      english: Has the money been put in?
+    isCorrect: true
+    feedback: Correct!
+  - id: payment-distractor-1
+    choice:
+      kanji: お金を入れましたか。
+      hiragana: おかねをいれましたか。
+      romaji: Okane o iremashita ka.
+      english: Did you put the money in?
+    isCorrect: false
+    feedback: This asks about a past action, not the current state.
+  - id: payment-distractor-2
+    choice:
+      kanji: お金がありますか。
+      hiragana: おかねがありますか。
+      romaji: Okane ga arimasu ka.
+      english: Is there money?
+    isCorrect: false
+    feedback: This just asks about existence.

@@ -1,0 +1,427 @@
+id: N4-41
+level: N4
+title: Expressing Probability and Guessing (推測と可能性)
+scenario: Discussing possibilities, such as weather forecasts, predicting
+  outcomes, or guessing someone's intentions.
+canDoStatements:
+  - Express a possibility using ～かもしれない.
+  - Express a stronger probability or conjecture using ～でしょう.
+  - Talk about uncertain situations.
+culturalNotes:
+  - In Japanese conversation, using ～かもしれない or ～でしょう can help soften a statement
+    when you are not 100% sure, making your communication more polite and less
+    assertive.
+grammarDetails:
+  - pattern: ～かもしれない
+    meaning: Expresses a possibility (might / may).
+    example:
+      kanji: 明日は雨が降るかもしれません。
+      hiragana: あしたはあめがふるかもしれません。
+      english: It might rain tomorrow.
+      romaji: tbd
+  - pattern: ～でしょう
+    meaning: Expresses a higher degree of probability or a polite conjecture
+      (probably / will likely).
+    example:
+      kanji: 明日は晴れるでしょう。
+      hiragana: あしたははれるでしょう。
+      english: It will probably be sunny tomorrow.
+      romaji: tbd
+grammarPoints:
+  - ～かもしれない
+  - ～でしょう
+vocabulary:
+  - kanji: 雨
+    hiragana: あめ
+    english: rain
+    romaji: tbd
+  - kanji: 明日
+    hiragana: あした
+    english: tomorrow
+    romaji: tbd
+  - kanji: おそらく
+    hiragana: おそらく
+    english: probably
+    romaji: tbd
+  - kanji: 降る
+    hiragana: ふる
+    english: to fall (rain/snow)
+    romaji: tbd
+  - kanji: 忙しい
+    hiragana: いそがしい
+    english: busy
+    romaji: tbd
+  - kanji: 休み
+    hiragana: やすみ
+    english: holiday / rest
+    romaji: tbd
+  - kanji: 難しい
+    hiragana: むずかしい
+    english: difficult
+    romaji: tbd
+  - kanji: 簡単
+    hiragana: かんたん
+    english: easy
+    romaji: tbd
+  - kanji: 成功する
+    hiragana: せいこうする
+    english: to succeed
+    romaji: tbd
+  - kanji: 失敗する
+    hiragana: しっぱいする
+    english: to fail
+    romaji: tbd
+  - kanji: 嘘
+    hiragana: うそ
+    english: lie
+    romaji: tbd
+  - kanji: 本当
+    hiragana: ほんとう
+    english: truth / real
+    romaji: tbd
+  - kanji: 予報
+    hiragana: よほう
+    english: forecast
+    romaji: tbd
+  - kanji: 天気
+    hiragana: てんき
+    english: weather
+    romaji: tbd
+practiceLines:
+  - kanji: 明日は雨が降るかもしれません。
+    hiragana: あしたはあめがふるかもしれません。
+    english: It might rain tomorrow.
+    romaji: tbd
+  - kanji: 明日は晴れるでしょう。
+    hiragana: あしたははれるでしょう。
+    english: It will probably be sunny tomorrow.
+    romaji: tbd
+  - kanji: 彼は忙しいかもしれません。
+    hiragana: かれはいそがしいかもしれません。
+    english: He might be busy.
+    romaji: tbd
+  - kanji: 試験は難しいでしょう。
+    hiragana: しけんはむずかしいでしょう。
+    english: The exam will probably be difficult.
+    romaji: tbd
+  - kanji: それは本当かもしれません。
+    hiragana: それはほんとうかもしれません。
+    english: That might be true.
+    romaji: tbd
+  - kanji: 明日は休みでしょう。
+    hiragana: あしたはやすみでしょう。
+    english: Tomorrow will probably be a holiday.
+    romaji: tbd
+  - kanji: 彼女は成功するでしょう。
+    hiragana: かのじょはせいこうするでしょう。
+    english: She will probably succeed.
+    romaji: tbd
+  - kanji: 間違いかもしれません。
+    hiragana: まちがいかもしれません。
+    english: It might be a mistake.
+    romaji: tbd
+  - kanji: 雨が降るでしょう。
+    hiragana: あめがふるでしょう。
+    english: It will probably rain.
+    romaji: tbd
+  - kanji: 彼は嘘をついているかもしれません。
+    hiragana: かれはうそをついているかもしれません。
+    english: He might be telling a lie.
+    romaji: tbd
+activities:
+  - id: n4-41-weather-builder
+    type: sentence_builder
+    prompt: Build_ "It might rain tomorrow."
+    target:
+      kanji: 明日は雨が降るかもしれません。
+      hiragana: あしたはあめがふるかもしれません。
+      english: It might rain tomorrow.
+      romaji: tbd
+    tokens:
+      - id: ashita-ame
+        line:
+          kanji: 明日は雨が
+          hiragana: あしたはあめが
+          english: tomorrow, rain
+          romaji: tbd
+      - id: furu-kamoshiremasen
+        line:
+          kanji: 降るかもしれません。
+          hiragana: ふるかもしれません。
+          english: might fall.
+          romaji: tbd
+    solutionTokenIds:
+      - ashita-ame
+      - furu-kamoshiremasen
+    feedback: Excellent!
+  - id: n4-41-sunny-builder
+    type: sentence_builder
+    prompt: Build_ "It will probably be sunny tomorrow."
+    target:
+      kanji: 明日は晴れるでしょう。
+      hiragana: あしたははれるでしょう。
+      english: It will probably be sunny tomorrow.
+      romaji: tbd
+    tokens:
+      - id: ashita-hareru
+        line:
+          kanji: 明日は晴れる
+          hiragana: あしたははれる
+          english: tomorrow, will be sunny
+          romaji: tbd
+      - id: deshou
+        line:
+          kanji: でしょう。
+          hiragana: でしょう。
+          english: probably.
+          romaji: tbd
+    solutionTokenIds:
+      - ashita-hareru
+      - deshou
+    feedback: Great!
+  - id: n4-41-busy-choice
+    type: multiple_choice
+    prompt: Which sentence means 'He might be busy'?
+    options:
+      - id: n4-41-busy-correct
+        choice:
+          kanji: 彼は忙しいかもしれません。
+          hiragana: かれはいそがしいかもしれません。
+          english: He might be busy.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-41-busy-distractor-1
+        choice:
+          kanji: 彼は忙しいでしょう。
+          hiragana: かれはいそがしいでしょう。
+          english: He will probably be busy.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a stronger probability than 'might'.
+      - id: n4-41-busy-distractor-2
+        choice:
+          kanji: 彼は忙しいです。
+          hiragana: かれはいそがしいです。
+          english: He is busy.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a certain statement.
+  - id: n4-41-mistake-builder
+    type: sentence_builder
+    prompt: Build_ "It might be a mistake."
+    target:
+      kanji: 間違いかもしれません。
+      hiragana: まちがいかもしれません。
+      english: It might be a mistake.
+      romaji: tbd
+    tokens:
+      - id: machigai
+        line:
+          kanji: 間違い
+          hiragana: まちがい
+          english: mistake
+          romaji: tbd
+      - id: kamoshiremasen
+        line:
+          kanji: かもしれません。
+          hiragana: かもしれません。
+          english: might be.
+          romaji: tbd
+    solutionTokenIds:
+      - machigai
+      - kamoshiremasen
+    feedback: Nice!
+  - id: n4-41-success-choice
+    type: multiple_choice
+    prompt: Choose the sentence that means 'She will probably succeed'.
+    options:
+      - id: n4-41-success-correct
+        choice:
+          kanji: 彼女は成功するでしょう。
+          hiragana: かのじょはせいこうするでしょう。
+          english: She will probably succeed.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-41-success-distractor-1
+        choice:
+          kanji: 彼女は成功するかもしれません。
+          hiragana: かのじょはせいこうするかもしれません。
+          english: She might succeed.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is 'might succeed', which is less certain than 'will probably
+          succeed'.
+      - id: n4-41-success-distractor-2
+        choice:
+          kanji: 彼女は成功しました。
+          hiragana: かのじょはせいこうしました。
+          english: She succeeded.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is past tense.
+  - id: n4-41-weather-dialogue
+    type: dialogue_branch
+    prompt: Discuss the weather forecast.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: A
+        line:
+          kanji: 明日の天気はどうでしょうか。
+          hiragana: あしたのてんきはどうでしょうか。
+          romaji: Ashita no tenki wa dou deshou ka.
+          english: How will the weather be tomorrow?
+        choices:
+          - id: choice-rain
+            response:
+              kanji: 雨が降るかもしれません。
+              hiragana: あめがふるかもしれません。
+              romaji: Ame ga furu kamoshiremasen.
+              english: It might rain.
+            feedback: Better bring an umbrella!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 10
+          - id: choice-sunny
+            response:
+              kanji: 晴れるでしょう。
+              hiragana: はれるでしょう。
+              romaji: Hareru deshou.
+              english: It will probably be sunny.
+            feedback: Great, let's go out!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 15
+      - id: node-end
+        speaker: B
+        line:
+          kanji: そうですね。
+          hiragana: そうですね。
+          romaji: Sou desu ne.
+          english: I see.
+        choices: []
+  - id: n4-41-lie-builder
+    type: sentence_builder
+    prompt: Build_ "He might be telling a lie."
+    target:
+      kanji: 彼は嘘をついているかもしれません。
+      hiragana: かれはうそをついているかもしれません。
+      english: He might be telling a lie.
+      romaji: tbd
+    tokens:
+      - id: kare-uso
+        line:
+          kanji: 彼は嘘を
+          hiragana: かれはうそを
+          english: he, a lie
+          romaji: tbd
+      - id: tsuite-iru-kamoshiremasen
+        line:
+          kanji: ついているかもしれません。
+          hiragana: ついているかもしれません。
+          english: might be telling.
+          romaji: tbd
+    solutionTokenIds:
+      - kare-uso
+      - tsuite-iru-kamoshiremasen
+    feedback: Correct!
+  - id: n4-41-truth-choice
+    type: multiple_choice
+    prompt: Which sentence means 'That might be true'?
+    options:
+      - id: n4-41-truth-correct
+        choice:
+          kanji: それは本当かもしれません。
+          hiragana: それはほんとうかもしれません。
+          english: That might be true.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-41-truth-distractor-1
+        choice:
+          kanji: それは本当でしょう。
+          hiragana: それはほんとうでしょう。
+          english: That will probably be true.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is 'probably true', not 'might be true'.
+      - id: n4-41-truth-distractor-2
+        choice:
+          kanji: それは本当です。
+          hiragana: それはほんとうです。
+          english: That is true.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a certain statement.
+  - id: n4-41-difficulty-builder
+    type: sentence_builder
+    prompt: Build_ "The exam will probably be difficult."
+    target:
+      kanji: 試験は難しいでしょう。
+      hiragana: しけんはむずかしいでしょう。
+      english: The exam will probably be difficult.
+      romaji: tbd
+    tokens:
+      - id: shiken-muzukashii
+        line:
+          kanji: 試験は難しい
+          hiragana: しけんはむずかしい
+          english: exam is difficult
+          romaji: tbd
+      - id: deshou
+        line:
+          kanji: でしょう。
+          hiragana: でしょう。
+          english: probably.
+          romaji: tbd
+    solutionTokenIds:
+      - shiken-muzukashii
+      - deshou
+    feedback: Good luck with the exam!
+  - id: n4-41-forecast-dialogue
+    type: dialogue_branch
+    prompt: Discuss the weather forecast.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: A
+        line:
+          kanji: 天気予報を見ましたか。
+          hiragana: てんきよほうをみましたか。
+          romaji: Tenki yohou o mimashita ka.
+          english: Did you see the weather forecast?
+        choices:
+          - id: choice-yes
+            response:
+              kanji: はい、明日は晴れるでしょう。
+              hiragana: はい、あしたははれるでしょう。
+              romaji: Hai, ashita wa hareru deshou.
+              english: Yes, it will probably be sunny tomorrow.
+            feedback: That's good news!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 15
+          - id: choice-no
+            response:
+              kanji: いいえ、まだ見ていません。
+              hiragana: いいえ、まだみていません。
+              romaji: Iie, mada mite imasen.
+              english: No, I haven't seen it yet.
+            feedback: You should check it!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 0
+              xp: 5
+      - id: node-end
+        speaker: A
+        line:
+          kanji: そうですか。
+          hiragana: そうですか。
+          romaji: Sou desu ka.
+          english: I see.
+        choices: []

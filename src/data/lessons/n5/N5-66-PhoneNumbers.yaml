@@ -1,0 +1,401 @@
+id: N5-66
+level: N5
+title: Phone Numbers (電話番号)
+scenario: Learning how to state and ask for phone numbers in a simple conversation.
+canDoStatements:
+  - State your own phone number using (電話番号は～です).
+  - Ask someone else for their phone number using (電話番号は～ですか).
+culturalNotes:
+  - When answering the phone in Japan, it is customary to say "Moshi moshi."
+grammarDetails:
+  - pattern: ～は～です
+    meaning: Marks the topic and identifies it.
+    example:
+      kanji: 電話番号は123です。
+      hiragana: でんわばんごうは123です。
+      english: My phone number is 123.
+      romaji: tbd
+grammarPoints:
+  - 電話番号は～です
+vocabulary:
+  - kanji: 電話
+    hiragana: でんわ
+    english: telephone
+    romaji: tbd
+  - kanji: 番号
+    hiragana: ばんごう
+    english: number
+    romaji: tbd
+  - kanji: 何番
+    hiragana: なんばん
+    english: what number
+    romaji: tbd
+  - kanji: かける
+    hiragana: かける
+    english: to call
+    romaji: tbd
+  - kanji: 出る
+    hiragana: でる
+    english: to answer (the phone)
+    romaji: tbd
+  - kanji: もしもし
+    hiragana: もしもし
+    english: hello (on the phone)
+    romaji: tbd
+  - kanji: 私
+    hiragana: わたし
+    english: I
+    romaji: tbd
+  - kanji: これ
+    hiragana: これ
+    english: this
+    romaji: tbd
+  - kanji: 携帯
+    hiragana: けいたい
+    english: mobile phone
+    romaji: tbd
+  - kanji: です
+    hiragana: です
+    english: is/am/are
+    romaji: tbd
+practiceLines:
+  - kanji: 電話番号は090-1234-5678です。
+    hiragana: でんわばんごうは090-1234-5678です。
+    english: My phone number is 090-1234-5678.
+    romaji: tbd
+  - kanji: 電話番号は何番ですか。
+    hiragana: でんわばんごうはなんばんですか。
+    english: What is the phone number?
+    romaji: tbd
+  - kanji: もしもし。
+    hiragana: もしもし。
+    english: Hello (on the phone).
+    romaji: tbd
+  - kanji: これは何番ですか。
+    hiragana: これわなんばんですか。
+    english: What number is this?
+    romaji: tbd
+  - kanji: 私の電話番号は080です。
+    hiragana: わたしのでんわばんごうは080です。
+    english: My phone number is 080.
+    romaji: tbd
+  - kanji: 携帯の番号は何番ですか。
+    hiragana: けいたいのばんごうはなんばんですか。
+    english: What is the mobile phone number?
+    romaji: tbd
+  - kanji: 電話をかけます。
+    hiragana: でんわをかけます。
+    english: I make a phone call.
+    romaji: tbd
+  - kanji: 電話に出ます。
+    hiragana: でんわにでます。
+    english: I answer the phone.
+    romaji: tbd
+  - kanji: 番号を教えてください。
+    hiragana: ばんごうをおしえてください。
+    english: Please tell me the number.
+    romaji: tbd
+  - kanji: これは私の番号です。
+    hiragana: これはわたしのばんごうです。
+    english: This is my number.
+    romaji: tbd
+activities:
+  - id: n5-66-number-choice
+    type: multiple_choice
+    prompt: Which one means "My phone number is 090-1234-5678."?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 電話番号は090-1234-5678です。
+          hiragana: でんわばんごうは090-1234-5678です。
+          english: My phone number is 090-1234-5678.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 電話番号が090-1234-5678です。
+          hiragana: でんわばんごうが090-1234-5678です。
+          english: The phone number is 090-1234-5678. (using が instead of は)
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. While possible, は (wa) is the standard way to introduce
+          your phone number as a topic.
+      - id: opt-3
+        choice:
+          kanji: 電話番号は090-1234-5678ます。
+          hiragana: でんわばんごうは090-1234-5678ます。
+          english: My phone number is 090-1234-5678. (incorrect verb)
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. You should use です (desu) for nouns.
+  - id: n5-66-what-number-builder
+    type: sentence_builder
+    prompt: Build "What is the phone number?"
+    target:
+      kanji: 電話番号は何番ですか。
+      hiragana: でんわばんごうはなんばんですか。
+      english: What is the phone number?
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 電話番号は
+          hiragana: でんわばんごうは
+          english: phone number (topic)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 何番ですか。
+          hiragana: なんばんですか。
+          english: what number is it?
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Good job!
+  - id: n5-66-moshi-moshi-choice
+    type: multiple_choice
+    prompt: How do you say "Hello" on the phone?
+    options:
+      - id: opt-1
+        choice:
+          kanji: こんにちは。
+          hiragana: こんにちは。
+          english: Hello (general).
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. こんにちは is a general greeting.
+      - id: opt-2
+        choice:
+          kanji: もしもし。
+          hiragana: もしもし。
+          english: Hello (phone).
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-3
+        choice:
+          kanji: はい。
+          hiragana: はい。
+          english: Yes.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-66-call-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "I make a phone call."
+    target:
+      kanji: 電話をかけます。
+      hiragana: でんわをかけます。
+      english: I make a phone call.
+      romaji: tbd
+    beforeGap:
+      kanji: 電話
+      hiragana: でんわ
+      english: telephone
+      romaji: tbd
+    afterGap:
+      kanji: かけます。
+      hiragana: かけます。
+      english: to call.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を (o) marks the object (telephone).
+        id: n5-66-p1-0
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は (wa) marks the topic.
+        id: n5-66-p1-1
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に (ni) is a direction or time particle.
+        id: n5-66-p1-2
+        feedback: N/A
+  - id: n5-66-answer-builder
+    type: sentence_builder
+    prompt: Build "I answer the phone."
+    target:
+      kanji: 電話に出ます。
+      hiragana: でんわにでます。
+      english: I answer the phone.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 電話に
+          hiragana: でんわに
+          english: to the phone
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 出ます。
+          hiragana: でます。
+          english: answer.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-66-mobile-choice
+    type: multiple_choice
+    prompt: Which one means "What is the mobile phone number?"?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 携帯の番号は何番ですか。
+          hiragana: けいたいのばんごうはなんばんですか。
+          english: What is the mobile phone number?
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 携帯は番号ですか。
+          hiragana: けいたいはばんごうですか。
+          english: Is the mobile phone a number?
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect.
+      - id: opt-3
+        choice:
+          kanji: 携帯の番号は何です。
+          hiragana: けいたいのばんごうはなんです。
+          english: The mobile phone number is what.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is not a question.
+  - id: n5-66-tell-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "Please tell me the number."
+    target:
+      kanji: 番号を教えてください。
+      hiragana: ばんごうをおしえてください。
+      english: Please tell me the number.
+      romaji: tbd
+    beforeGap:
+      kanji: 番号
+      hiragana: ばんごう
+      english: number
+      romaji: tbd
+    afterGap:
+      kanji: 教えてください。
+      hiragana: おしえてください。
+      english: please tell me.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を (o) marks the object (number).
+        id: n5-66-p2-0
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が (ga) marks the subject.
+        id: n5-66-p2-1
+        feedback: N/A
+      - particle: は
+        romaji: wa
+        isCorrect: false
+        explanation: は (wa) marks the topic.
+        id: n5-66-p2-2
+        feedback: N/A
+  - id: n5-66-this-number-builder
+    type: sentence_builder
+    prompt: Build "This is my number."
+    target:
+      kanji: これは私の番号です。
+      hiragana: これはわたしのばんごうです。
+      english: This is my number.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: これは私の
+          hiragana: これはわたしの
+          english: this is my
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 番号です。
+          hiragana: ばんごうです。
+          english: number.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Well done!
+  - id: n5-66-my-number-choice
+    type: multiple_choice
+    prompt: Which one means "My phone number is 080..."?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 私の電話番号は080です。
+          hiragana: わたしのでんわばんごうは080です。
+          english: My phone number is 080.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 私が電話番号は080です。
+          hiragana: わたしがでんわばんごうは080です。
+          english: I am the phone number 080. (incorrect particle)
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. Use 私の (watashi no) for "my".
+      - id: opt-3
+        choice:
+          kanji: 私の電話番号は080ます。
+          hiragana: わたしのでんわばんごうは080ます。
+          english: My phone number is 080 (incorrect verb).
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect.
+  - id: n5-66-number-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "The number is 123."
+    target:
+      kanji: 番号は123です。
+      hiragana: ばんごうは123です。
+      english: The number is 123.
+      romaji: tbd
+    beforeGap:
+      kanji: 番号
+      hiragana: ばんごう
+      english: number
+      romaji: tbd
+    afterGap:
+      kanji: 123です。
+      hiragana: 123です。
+      english: is 123.
+      romaji: tbd
+    choices:
+      - particle: は
+        romaji: wa
+        isCorrect: true
+        explanation: は (wa) marks the topic.
+        id: n5-66-p3-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を (o) marks the object.
+        id: n5-66-p3-1
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が (ga) marks the subject.
+        id: n5-66-p3-2
+        feedback: N/A

@@ -1,0 +1,389 @@
+id: N5-84
+level: N5
+title: Checking Out (チェックアウト)
+scenario: You are checking out of a hotel and making requests.
+canDoStatements:
+  - Request something politely using (～をお願いします).
+  - Handle the check-out process.
+culturalNotes:
+  - (お願いします - onegaishimasu) is a very versatile and polite way to make requests
+    in Japan.
+grammarDetails:
+  - pattern: (Noun) + をお願いします
+    meaning: (Noun), please.
+    example:
+      kanji: チェックアウトをお願いします。
+      hiragana: ちぇっくあうとおねがいします。
+      english: Check-out, please.
+      romaji: tbd
+grammarPoints:
+  - ～をお願いします
+vocabulary:
+  - kanji: チェックアウト
+    hiragana: ちぇっくあうと
+    english: check-out
+    romaji: tbd
+  - kanji: お願いします
+    hiragana: おねがいします。
+    english: please
+    romaji: tbd
+  - kanji: 領収書
+    hiragana: りょうしゅうしょ
+    english: receipt
+    romaji: tbd
+  - kanji: 伝票
+    hiragana: でんぴょう
+    english: bill/slip
+    romaji: tbd
+  - kanji: タクシー
+    hiragana: たくしー
+    english: taxi
+    romaji: tbd
+  - kanji: 袋
+    hiragana: ふくろ
+    english: bag
+    romaji: tbd
+  - kanji: 水
+    hiragana: みず
+    english: water
+    romaji: tbd
+  - kanji: 手伝い
+    hiragana: てつだい
+    english: help
+    romaji: tbd
+  - kanji: 荷物
+    hiragana: にもつ
+    english: luggage
+    romaji: tbd
+  - kanji: カバン
+    hiragana: かばん
+    english: bag
+    romaji: tbd
+practiceLines:
+  - kanji: チェックアウトをお願いします。
+    hiragana: ちぇっくあうとおねがいします。
+    english: Check-out, please.
+    romaji: tbd
+  - kanji: 領収書をお願いします。
+    hiragana: りょうしゅうしょをおねがいします。
+    english: Receipt, please.
+    romaji: tbd
+  - kanji: タクシーをお願いします。
+    hiragana: たくしーをおねがいします。
+    english: A taxi, please.
+    romaji: tbd
+  - kanji: 荷物をお願いします。
+    hiragana: にもつをおねがいします。
+    english: Luggage, please.
+    romaji: tbd
+  - kanji: 水をお願いします。
+    hiragana: みずをおねがいします。
+    english: Water, please.
+    romaji: tbd
+  - kanji: 袋をお願いします。
+    hiragana: ふくろをおねがいします。
+    english: A bag, please.
+    romaji: tbd
+  - kanji: 伝票をお願いします。
+    hiragana: でんぴょうをおねがいします。
+    english: The bill, please.
+    romaji: tbd
+  - kanji: カバンをお願いします。
+    hiragana: かばんをおねがいします。
+    english: A bag, please.
+    romaji: tbd
+  - kanji: 手伝いをお願いします。
+    hiragana: てつだいをおねがいします。
+    english: Help, please.
+    romaji: tbd
+  - kanji: 領収書をお願いします。
+    hiragana: りょうしゅうしょをおねがいします。
+    english: Receipt, please.
+    romaji: tbd
+activities:
+  - id: n5-84-checkout-choice
+    type: multiple_choice
+    prompt: Which one means (Check-out, please)?
+    options:
+      - id: opt-1
+        choice:
+          kanji: チェックアウトをお願いします。
+          hiragana: ちぇっくあうとおねがいします。
+          english: Check-out, please.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: チェックアウトがあります。
+          hiragana: ちぇっくあうとがあります。
+          english: There is a check-out.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a statement of existence.
+      - id: opt-3
+        choice:
+          kanji: チェックアウトします。
+          hiragana: ちぇっくあうとします。
+          english: I will check out.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is (I will check out), not a request.
+  - id: n5-84-taxi-builder
+    type: sentence_builder
+    prompt: Build (A taxi, please).
+    target:
+      kanji: タクシーをお願いします。
+      hiragana: たくしーをおねがいします。
+      english: A taxi, please.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: タクシーを
+          hiragana: たくしーを
+          english: taxi (object marker)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: お願いします。
+          hiragana: おねがいします。
+          english: please.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Great!
+  - id: n5-84-receipt-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for (Receipt, please).
+    target:
+      kanji: 領収書をお願いします。
+      hiragana: りょうしゅうしょをおねがいします。
+      english: Receipt, please.
+      romaji: tbd
+    beforeGap:
+      kanji: 領収書
+      hiragana: りょうしゅうしょ
+      english: receipt
+      romaji: tbd
+    afterGap:
+      kanji: お願いします。
+      hiragana: おねがいします。
+      english: please.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を (o) marks the object of your request.
+        id: n5-84-p1-0
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が (ga) marks the subject.
+        id: n5-84-p1-1
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に (ni) marks destination.
+        id: n5-84-p1-2
+        feedback: N/A
+  - id: n5-84-bag-choice
+    type: multiple_choice
+    prompt: Which one means (A bag, please)?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 袋をお願いします。
+          hiragana: ふくろをおねがいします。
+          english: A bag, please.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 袋があります。
+          hiragana: ふくろがあります。
+          english: There is a bag.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is (There is a bag).
+      - id: opt-3
+        choice:
+          kanji: 袋をしました。
+          hiragana: ふくろをしました。
+          english: I did a bag.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is incorrect.
+  - id: n5-84-water-builder
+    type: sentence_builder
+    prompt: Build (Water, please).
+    target:
+      kanji: 水をお願いします。
+      hiragana: みずをおねがいします。
+      english: Water, please.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 水を
+          hiragana: みずを
+          english: water (object marker)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: お願いします。
+          hiragana: おねがいします。
+          english: please.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-84-luggage-choice
+    type: multiple_choice
+    prompt: Which one means (Luggage, please)?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 荷物をお願いします。
+          hiragana: にもつをおねがいします。
+          english: Luggage, please.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 荷物があります。
+          hiragana: にもつがあります。
+          english: There is luggage.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is (There is luggage).
+      - id: opt-3
+        choice:
+          kanji: 荷物をしました。
+          hiragana: にもつをしました。
+          english: I did luggage.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is incorrect.
+  - id: n5-84-bill-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for (The bill, please).
+    target:
+      kanji: 伝票をお願いします。
+      hiragana: でんぴょうをおねがいします。
+      english: The bill, please.
+      romaji: tbd
+    beforeGap:
+      kanji: 伝票
+      hiragana: でんぴょう
+      english: bill
+      romaji: tbd
+    afterGap:
+      kanji: お願いします。
+      hiragana: おねがいします。
+      english: please.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を (o) marks the object of your request.
+        id: n5-84-p2-0
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が (ga) marks the subject.
+        id: n5-84-p2-1
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に (ni) marks destination.
+        id: n5-84-p2-2
+        feedback: N/A
+  - id: n5-84-help-builder
+    type: sentence_builder
+    prompt: Build (Help, please).
+    target:
+      kanji: 手伝いをお願いします。
+      hiragana: てつだいをおねがいします。
+      english: Help, please.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 手伝いを
+          hiragana: てつだいを
+          english: help (object marker)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: お願いします。
+          hiragana: おねがいします。
+          english: please.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Well done!
+  - id: n5-84-receipt-choice
+    type: multiple_choice
+    prompt: Which one means (Receipt, please)?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 領収書をお願いします。
+          hiragana: りょうしゅうしょをおねがいします。
+          english: Receipt, please.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 領収書があります。
+          hiragana: りょうしゅうしょがあります。
+          english: There is a receipt.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is (There is a receipt).
+      - id: opt-3
+        choice:
+          kanji: 領収書をしました。
+          hiragana: りょうしゅうしょをしました。
+          english: I did a receipt.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is incorrect.
+  - id: n5-84-bag-builder
+    type: sentence_builder
+    prompt: Build (A bag, please).
+    target:
+      kanji: 袋をお願いします。
+      hiragana: ふくろをおねがいします。
+      english: A bag, please.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 袋を
+          hiragana: ふくろを
+          english: bag (object marker)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: お願いします。
+          hiragana: おねがいします。
+          english: please.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!

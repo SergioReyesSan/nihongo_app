@@ -1,0 +1,416 @@
+id: N5-52
+level: N5
+title: Weekend Activities (週末の活動)
+scenario: Talking about what you do on the weekend.
+canDoStatements:
+  - State what you do on the weekend.
+  - Use "shuumatsu ni" to specify when activities happen.
+culturalNotes:
+  - In Japan, the weekend is often a time for "kaimono" (shopping) or meeting
+    friends.
+grammarDetails:
+  - pattern: 週末に～ます
+    meaning: To do something on the weekend.
+    example:
+      kanji: 週末に買い物をします。
+      hiragana: しゅうまつにかいものをします。
+      english: I go shopping on the weekend.
+      romaji: tbd
+  - pattern: ～をします
+    meaning: To do an activity.
+    example:
+      kanji: 掃除をします。
+      hiragana: そうじをします。
+      english: I do cleaning.
+      romaji: tbd
+grammarPoints:
+  - 週末に～ます
+  - ～をします
+vocabulary:
+  - kanji: 週末
+    hiragana: しゅうまつ
+    english: weekend
+    romaji: tbd
+  - kanji: 買い物
+    hiragana: かいもの
+    english: shopping
+    romaji: tbd
+  - kanji: 掃除
+    hiragana: そうじ
+    english: cleaning
+    romaji: tbd
+  - kanji: 友達
+    hiragana: ともだち
+    english: friend
+    romaji: tbd
+  - kanji: 会う
+    hiragana: あう
+    english: to meet
+    romaji: tbd
+  - kanji: 映画
+    hiragana: えいが
+    english: movie
+    romaji: tbd
+  - kanji: 見る
+    hiragana: みる
+    english: to watch
+    romaji: tbd
+  - kanji: 公園
+    hiragana: こうえん
+    english: park
+    romaji: tbd
+  - kanji: 行く
+    hiragana: いく
+    english: to go
+    romaji: tbd
+  - kanji: 寝る
+    hiragana: ねる
+    english: to sleep
+    romaji: tbd
+practiceLines:
+  - kanji: 週末に買い物をします。
+    hiragana: しゅうまつにかいものをします。
+    english: I go shopping on the weekend.
+    romaji: tbd
+  - kanji: 週末に掃除をします。
+    hiragana: しゅうまつにそうじをします。
+    english: I do cleaning on the weekend.
+    romaji: tbd
+  - kanji: 週末に映画を見ます。
+    hiragana: しゅうまつにえいがをみます。
+    english: I watch a movie on the weekend.
+    romaji: tbd
+  - kanji: 週末に友達に会います。
+    hiragana: しゅうまつにともだちにあいます。
+    english: I meet a friend on the weekend.
+    romaji: tbd
+  - kanji: 週末に公園に行きます。
+    hiragana: しゅうまつにこうえんにいきます。
+    english: I go to the park on the weekend.
+    romaji: tbd
+  - kanji: 週末に寝ます。
+    hiragana: しゅうまつにねます。
+    english: I sleep on the weekend.
+    romaji: tbd
+  - kanji: 週末に本を読みます。
+    hiragana: しゅうまつにほんをよみます。
+    english: I read a book on the weekend.
+    romaji: tbd
+  - kanji: 週末に音楽を聴きます。
+    hiragana: しゅうまつにおんがくをききます。
+    english: I listen to music on the weekend.
+    romaji: tbd
+  - kanji: 週末に料理をします。
+    hiragana: しゅうまつにりょうりをします。
+    english: I do cooking on the weekend.
+    romaji: tbd
+  - kanji: 週末にテレビを見ます。
+    hiragana: しゅうまつにてれびをみます。
+    english: I watch TV on the weekend.
+    romaji: tbd
+activities:
+  - id: n5-52-weekend-choice
+    type: multiple_choice
+    prompt: How do you say "I go shopping on the weekend"?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 週末に買い物をします。
+          hiragana: しゅうまつにかいものをします。
+          english: I go shopping on the weekend.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct! 週末 (shuumatsu) is weekend and 買い物 (kaimono) is shopping.
+      - id: opt-2
+        choice:
+          kanji: 週末に買い物をしますか。
+          hiragana: しゅうまつにかいものをしますか。
+          english: Do you go shopping on the weekend?
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is a question, but the prompt asks for a statement.
+      - id: opt-3
+        choice:
+          kanji: 週末に買い物をしました。
+          hiragana: しゅうまつにかいものをしました。
+          english: I went shopping on the weekend.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is past tense, but the prompt is in present tense.
+  - id: n5-52-weekend-builder
+    type: sentence_builder
+    prompt: Build the sentence "I watch a movie on the weekend."
+    target:
+      kanji: 週末に映画を見ます。
+      hiragana: しゅうまつにえいがをみます。
+      english: I watch a movie on the weekend.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 週末に
+          hiragana: しゅうまつに
+          english: on the weekend
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 映画を
+          hiragana: えいがを
+          english: movie (object)
+          romaji: tbd
+      - id: t3
+        line:
+          kanji: 見ます。
+          hiragana: みます。
+          english: watch.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Great job!
+  - id: n5-52-weekend-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for "I go to the park on the weekend."
+    target:
+      kanji: 週末に公園に行きます。
+      hiragana: しゅうまつにこうえんにいきます。
+      english: I go to the park on the weekend.
+      romaji: tbd
+    beforeGap:
+      kanji: 週末に公園
+      hiragana: しゅうまつにこうえん
+      english: on the weekend the park
+      romaji: tbd
+    afterGap:
+      kanji: 行きます。
+      hiragana: いきます。
+      english: go.
+      romaji: tbd
+    choices:
+      - particle: に
+        romaji: ni
+        isCorrect: true
+        explanation: に marks the destination or direction.
+        id: n5-52-particle-choice-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を is for direct objects, but 公園 is a destination here.
+        id: n5-52-particle-choice-1
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject, but に is used for destination.
+        id: n5-52-particle-choice-2
+        feedback: N/A
+  - id: n5-52-cleaning-choice
+    type: multiple_choice
+    prompt: Which sentence means "I do cleaning on the weekend"?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 週末に掃除をします。
+          hiragana: しゅうまつにそうじをします。
+          english: I do cleaning on the weekend.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 週末に掃除がします。
+          hiragana: しゅうまつにそうじがします。
+          english: I do cleaning on the weekend.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. を is used for the object of します.
+      - id: opt-3
+        choice:
+          kanji: 週末に掃除をしました。
+          hiragana: しゅうまつにそうじをしました。
+          english: I did cleaning on the weekend.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is past tense.
+  - id: n5-52-meeting-builder
+    type: sentence_builder
+    prompt: Build the sentence "I meet a friend on the weekend."
+    target:
+      kanji: 週末に友達に会います。
+      hiragana: しゅうまつにともだちにあいます。
+      english: I meet a friend on the weekend.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 週末に
+          hiragana: しゅうまつに
+          english: on the weekend
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 友達に
+          hiragana: ともだちに
+          english: friend (target of meeting)
+          romaji: tbd
+      - id: t3
+        line:
+          kanji: 会います。
+          hiragana: あいます。
+          english: meet.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Perfect!
+  - id: n5-52-sleep-choice
+    type: multiple_choice
+    prompt: How do you say "I sleep on the weekend"?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 週末に寝ます。
+          hiragana: しゅうまつにねます。
+          english: I sleep on the weekend.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 週末に寝ますか。
+          hiragana: しゅうまつにねますか。
+          english: Do you sleep on the weekend?
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is a question.
+      - id: opt-3
+        choice:
+          kanji: 週末に寝ました。
+          hiragana: しゅうまつにねました。
+          english: I slept on the weekend.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is past tense.
+  - id: n5-52-book-builder
+    type: sentence_builder
+    prompt: Build the sentence "I read a book on the weekend."
+    target:
+      kanji: 週末に本を読みます。
+      hiragana: しゅうまつにほんをよみます。
+      english: I read a book on the weekend.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 週末に
+          hiragana: しゅうまつに
+          english: on the weekend
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 本を
+          hiragana: ほんを
+          english: book (object)
+          romaji: tbd
+      - id: t3
+        line:
+          kanji: 読みます。
+          hiragana: よみます。
+          english: read.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Well done!
+  - id: n5-52-music-choice
+    type: multiple_choice
+    prompt: Which sentence means "I listen to music on the weekend"?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 週末に音楽を聴きます。
+          hiragana: しゅうまつにおんがくをききます。
+          english: I listen to music on the weekend.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 週末に音楽が聴きます。
+          hiragana: しゅうまつにおんがくがききます。
+          english: I listen to music on the weekend.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. を is the object marker for 聴きます.
+      - id: opt-3
+        choice:
+          kanji: 週末に音楽を聴きました。
+          hiragana: しゅうまつにおんがくをききました。
+          english: I listened to music on the weekend.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is past tense.
+  - id: n5-52-tv-builder
+    type: sentence_builder
+    prompt: Build the sentence "I watch TV on the weekend."
+    target:
+      kanji: 週末にテレビを見ます。
+      hiragana: しゅうまつにてれびをみます。
+      english: I watch TV on the weekend.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 週末に
+          hiragana: しゅうまつに
+          english: on the weekend
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: テレビを
+          hiragana: てれびを
+          english: TV (object)
+          romaji: tbd
+      - id: t3
+        line:
+          kanji: 見ます。
+          hiragana: みます。
+          english: watch.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+      - t3
+    feedback: Correct!
+  - id: n5-52-cooking-choice
+    type: multiple_choice
+    prompt: How do you say "I do cooking on the weekend"?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 週末に料理をします。
+          hiragana: しゅうまつにりょうりをします。
+          english: I do cooking on the weekend.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 週末に料理をしました。
+          hiragana: しゅうまつにりょうりをしました。
+          english: I did cooking on the weekend.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. This is past tense.
+      - id: opt-3
+        choice:
+          kanji: 週末に料理がします。
+          hiragana: しゅうまつにりょうりがします。
+          english: I do cooking on the weekend.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect. を is used for the object.

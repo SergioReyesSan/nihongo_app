@@ -1,0 +1,425 @@
+id: N4-77
+level: N4
+title: Event Postponement (イベント延期)
+scenario: Learning how to announce or react to changes in event schedules, such as postponements or cancellations, using the '～ことになりました' pattern.
+canDoStatements:
+- Use '～ことになりました' to express decisions or outcomes made by others or external circumstances.
+- Announce postponements and cancellations clearly.
+- Express regret or acknowledge changes in a professional or social context.
+culturalNotes:
+- In Japan, when an event is changed or cancelled, formal notices (oshirase) are sent out to ensure everyone is informed of the new schedule or outcome.
+grammarDetails:
+- pattern: ～ことになりました
+  meaning: It has been decided that... / It turned out that... (used for decisions made by a group or external factors)
+  example:
+    kanji: 会は来週に延期することになりました。
+    hiragana: かいはらいしゅうにえんきすることになりました。
+    romaji: Kai wa raishuu ni enki suru koto ni narimashita.
+    english: The meeting has been postponed to next week.
+grammarPoints:
+- ～ことになりました
+vocabulary:
+- kanji: 延期
+  hiragana: えんき
+  romaji: enki
+  english: postponement
+- kanji: 中止
+  hiragana: ちゅうし
+  romaji: chuushi
+  english: cancellation
+- kanji: 連絡
+  hiragana: れんらく
+  romaji: renraku
+  english: contact/notice
+- kanji: 参加
+  hiragana: さんか
+  romaji: sanka
+  english: participation
+- kanji: 残念
+  hiragana: ざんねん
+  romaji: zannen
+  english: regrettable/unfortunate
+- kanji: 次回
+  hiragana: じかい
+  romaji: jikai
+  english: next time
+- kanji: 会
+  hiragana: かい
+  romaji: kai
+  english: meeting/gathering
+- kanji: 天候
+  hiragana: てんこう
+  romaji: tenkou
+  english: weather
+- kanji: 変更
+  hiragana: へんこう
+  romaji: henkou
+  english: change
+- kanji: お知らせ
+  hiragana: おしらせ
+  romaji: oshirase
+  english: notice
+practiceLines:
+- kanji: 会は来週に延期することになりました。
+  hiragana: かいはらいしゅうにえんきすることになりました。
+  romaji: Kai wa raishuu ni enki suru koto ni narimashita.
+  english: The meeting has been postponed to next week.
+- kanji: 雨でイベントは中止になりました。
+  hiragana: あめでいべんとはちゅうしになりました。
+  romaji: Ame de ibento wa chuushi ni narimashita.
+  english: The event was cancelled due to rain.
+- kanji: 来月の旅行は中止になりました。
+  hiragana: らいげつのりょこうはちゅうしになりました。
+  romaji: Raigetsu no ryokou wa chuushi ni narimashita.
+  english: Next month's trip was cancelled.
+- kanji: 予定が変更になりました。
+  hiragana: よていがへんこうになりました。
+  romaji: Yotei ga henkou ni narimashita.
+  english: The schedule has been changed.
+- kanji: 参加することになりました。
+  hiragana: さんかすることになりました。
+  romaji: Sanka suru koto ni narimashita.
+  english: It has been decided that I will participate.
+- kanji: 次回に延期することになりました。
+  hiragana: じかいにえんきすることになりました。
+  romaji: Jikai ni enki suru koto ni narimashita.
+  english: It has been decided to postpone to next time.
+- kanji: ニュースで中止のお知らせがありました。
+  hiragana: にゅーすでちゅうしのおしらせがありました。
+  romaji: Nyuusu de chuushi no oshirase ga arimashita.
+  english: There was a notice of cancellation on the news.
+- kanji: 会の日は変更になりました。
+  hiragana: かいのひはへんこうになりました。
+  romaji: Kai no hi wa henkou ni narimashita.
+  english: The day of the meeting has been changed.
+- kanji: 延期することになりました。
+  hiragana: えんきすることになりました。
+  romaji: Enki suru koto ni narimashita.
+  english: It has been decided to postpone.
+- kanji: 参加できないことになりました。
+  hiragana: さんかできないことになりました。
+  romaji: Sanka dekinai koto ni narimashita.
+  english: It has been decided that I cannot participate.
+activities:
+- id: n4-77-postpone-builder
+  type: sentence_builder
+  prompt: Build_ "The meeting has been postponed to next week."
+  target:
+    kanji: 会は来週に延期することになりました。
+    hiragana: かいはらいしゅうにえんきすることになりました。
+    romaji: Kai wa raishuu ni enki suru koto ni narimashita.
+    english: The meeting has been postponed to next week.
+  tokens:
+  - id: kai-wa
+    line:
+      kanji: 会は
+      hiragana: かいは
+      romaji: Kai wa
+      english: the meeting (topic)
+  - id: raishuu-ni
+    line:
+      kanji: 来週に
+      hiragana: らいしゅうに
+      romaji: raishuu ni
+      english: to next week
+  - id: enki-suru-koto
+    line:
+      kanji: 延期すること
+      hiragana: えんきすること
+      romaji: enki suru koto
+      english: postponing (the thing that)
+  - id: ni-narimashita
+    line:
+      kanji: になりました。
+      hiragana: になりました。
+      romaji: ni narimashita.
+      english: became/has been.
+  solutionTokenIds:
+  - kai-wa
+  - raishuu-ni
+  - enki-suru-koto
+  - ni-narimashita
+  feedback: Correct! Using '～ことになりました' for an external decision.
+- id: n4-77-cancellation-choice
+  type: multiple_choice
+  prompt: Which sentence means 'The event was cancelled due to rain'?
+  options:
+  - id: rain-correct
+    choice:
+      kanji: 雨でイベントは中止になりました。
+      hiragana: あめでいべんとはちゅうしになりました。
+      romaji: Ame de ibento wa chuushi ni narimashita.
+      english: The event was cancelled due to rain.
+    isCorrect: true
+    feedback: Correct!
+  - id: rain-distractor-1
+    choice:
+      kanji: 雨だからイベントは中止です。
+      hiragana: あめだからいべんとはちゅうしです。
+      romaji: Ame dakara ibento wa chuushi desu.
+      english: Because it is rain, the event is cancelled.
+    isCorrect: false
+    feedback: This is too direct and doesn't use the '～ことになりました' nuance of an outcome.
+  - id: rain-distractor-2
+    choice:
+      kanji: 雨でイベントを中止しました。
+      hiragana: あめでいべんとをちゅうししました。
+      romaji: Ame de ibento o chuushi shimashita.
+      english: We cancelled the event due to rain.
+    isCorrect: false
+    feedback: This implies a direct active action (we did it), whereas '～になりました' implies the outcome.
+- id: n4-77-change-sniper
+  type: particle_sniper
+  prompt: Select the correct particle for 'The schedule has been changed'.
+  target:
+    kanji: 予定が変更になりました。
+    hiragana: よていがへんこうになりました。
+    romaji: Yotei ga henkou ni narimashita.
+    english: The schedule has been changed.
+  beforeGap:
+    kanji: 予定
+    hiragana: よてい
+    romaji: Yotei
+    english: schedule
+  afterGap:
+    kanji: 変更になりました。
+    hiragana: へんこうになりました。
+    romaji: henkou ni narimashita.
+    english: has been changed.
+  choices:
+  - particle: が
+    romaji: ga
+    isCorrect: true
+    explanation: Correct! が marks the subject that underwent the change.
+    id: n4-77-sniper-0
+    feedback: Correct!
+  - particle: を
+    romaji: o
+    isCorrect: false
+    explanation: を marks a direct object of an action, but here we are describing a state change.
+    id: n4-77-sniper-1
+    feedback: Try again.
+- id: n4-77-participation-dialogue
+  type: dialogue_branch
+  prompt: Reacting to a meeting change.
+  openingNodeId: node-start
+  nodes:
+  - id: node-start
+    speaker: A
+    line:
+      kanji: 来週の会議は延期になりました。
+      hiragana: らいしゅうのかいぎはえんきになりました。
+      romaji: Raishuu no kaigi wa enki ni narimashita.
+      english: Next week's meeting has been postponed.
+    choices:
+    - id: choice-regret
+      response:
+        kanji: 残念ですね。いつになりますか。
+        hiragana: ざんねんですね。いつになりますか。
+        romaji: Zannen desu ne. Itsu ni narimasu ka.
+        english: That's unfortunate. When will it be?
+      feedback: Great!
+      nextNodeId: node-end
+      scoreModifier:
+        hearts: 1
+        xp: 15
+    - id: choice-okay
+      response:
+        kanji: わかりました。
+        hiragana: わかりました。
+        romaji: Wakarimashita.
+        english: Understood.
+      feedback: A bit too short.
+      nextNodeId: node-end
+      scoreModifier:
+        hearts: 1
+        xp: 5
+  - id: node-end
+    speaker: B
+    line:
+      kanji: 来月の初めになる予定です。
+      hiragana: らいげつのはじめになるよていです。
+      romaji: Raigetsu no hajime ni naru yotei desu.
+      english: It is planned for the beginning of next month.
+    choices: []
+- id: n4-77-notice-reading
+  type: reading_matrix
+  prompt: Read the notice and answer.
+  passage:
+  - kanji: "お知らせ：明日のパーティーは中止になりました。"
+    hiragana: "おしらせ：あしたのぱーてぃーはちゅうしになりました。"
+    romaji: "Oshirase: Ashita no paatii wa chuushi ni narimashita."
+    english: "Notice: Tomorrow's party has been cancelled."
+  - kanji: 天候が悪いため、延期することになりました。
+    hiragana: てんこうがわるいため、えんきすることになりました。
+    romaji: Tenkou ga warui tame, enki suru koto ni narimashita.
+    english: Due to bad weather, it has been decided to postpone.
+  questions:
+  - id: read-q1
+    prompt: Why was the party cancelled/postponed?
+    line:
+      kanji: どうして中止・延期になりましたか。
+      hiragana: どうしてちゅうし・えんきになりましたか。
+      romaji: Doushite chuushi/enki ni narimashita ka.
+      english: Why was it cancelled/postponed?
+    options:
+    - id: opt-weather
+      choice:
+        kanji: 天候が悪いため
+        hiragana: てんこうがわるいため
+        romaji: Tenkou ga warui tame
+        english: Because the weather is bad
+      isCorrect: true
+      feedback: Correct!
+    - id: opt-other
+      choice:
+        kanji: 予定が違うため
+        hiragana: よていがちがうため
+        romaji: Yotei ga chigau tame
+        english: Because the schedule is different
+      isCorrect: false
+      feedback: Incorrect.
+- id: n4-77-next-time-builder
+  type: sentence_builder
+  prompt: Build_ "It has been decided to postpone to next time."
+  target:
+    kanji: 次回に延期することになりました。
+    hiragana: じかいにえんきすることになりました。
+    romaji: Jikai ni enki suru koto ni narimashita.
+    english: It has been decided to postpone to next time.
+  tokens:
+  - id: jikai-ni
+    line:
+      kanji: 次回に
+      hiragana: じかいに
+      romaji: Jikai ni
+      english: to next time
+  - id: enki-suru-koto
+    line:
+      kanji: 延期すること
+      hiragana: えんきすること
+      romaji: enki suru koto
+      english: postponing (the thing that)
+  - id: ni-narimashita
+    line:
+      kanji: になりました。
+      hiragana: になりました。
+      romaji: ni narimashita.
+      english: became/has been.
+  solutionTokenIds:
+  - jikai-ni
+  - enki-suru-koto
+  - ni-narimashita
+  feedback: Well done!
+- id: n4-77-regret-choice
+  type: multiple_choice
+  prompt: How do you most naturally express regret about a cancellation?
+  options:
+  - id: regret-correct
+    choice:
+      kanji: それは残念ですね。
+      hiragana: それはざんねんですね。
+      romaji: Sore wa zannen desu ne.
+      english: That's unfortunate.
+    isCorrect: true
+    feedback: Correct!
+  - id: regret-distractor-1
+    choice:
+      kanji: それは中止です。
+      hiragana: それはちゅうしです。
+      romaji: Sore wa chuushi desu.
+      english: That is cancellation.
+    isCorrect: false
+    feedback: This is just a statement of fact, not an expression of regret.
+  - id: regret-distractor-2
+    choice:
+      kanji: 残念に決まりました。
+      hiragana: ざんねんにきまりました。
+      romaji: Zannen ni kimarimashita.
+      english: It was decided regretfully.
+    isCorrect: false
+    feedback: This is grammatically odd.
+- id: n4-77-decision-builder
+  type: sentence_builder
+  prompt: Build_ "It has been decided that I will participate."
+  target:
+    kanji: 参加することになりました。
+    hiragana: さんかすることになりました。
+    romaji: Sanka suru koto ni narimashita.
+    english: It has been decided that I will participate.
+  tokens:
+  - id: sanka-suru-koto
+    line:
+      kanji: 参加すること
+      hiragana: さんかすること
+      romaji: sanka suru koto
+      english: participating (the thing that)
+  - id: ni-narimashita
+    line:
+      kanji: になりました。
+      hiragana: になりました。
+      romaji: ni narimashita.
+      english: became/has been.
+  solutionTokenIds:
+  - sanka-suru-koto
+  - ni-narimashita
+  feedback: Correct!
+- id: n4-77-event-sniper
+  type: particle_sniper
+  prompt: Select the correct particle for 'The event was cancelled'.
+  target:
+    kanji: イベントは中止になりました。
+    hiragana: いべんとはちゅうしになりました。
+    romaji: Ibento wa chuushi ni narimashita.
+    english: The event was cancelled.
+  beforeGap:
+    kanji: イベント
+    hiragana: いべんと
+    romaji: Ibento
+    english: event
+  afterGap:
+    kanji: 中止になりました。
+    hiragana: ちゅうしになりました。
+    romaji: chuushi ni narimashita.
+    english: was cancelled.
+  choices:
+  - particle: は
+    romaji: wa
+    isCorrect: true
+    explanation: Correct! は marks the event as the topic.
+    id: n4-77-sniper-0
+    feedback: Correct!
+  - particle: が
+    romaji: ga
+    isCorrect: false
+    explanation: While 'ga' could work in some contexts, 'wa' is more natural for stating a topic's status.
+    id: n4-77-sniper-1
+    feedback: Try again.
+- id: n4-77-outcome-choice
+  type: multiple_choice
+  prompt: Which pattern is used to describe an outcome or decision made by others?
+  options:
+  - id: outcome-correct
+    choice:
+      kanji: ～ことになりました
+      hiragana: ～ことになりました
+      romaji: ~koto ni narimashita
+      english: It has been decided that...
+    isCorrect: true
+    feedback: Correct!
+  - id: outcome-distractor-1
+    choice:
+      kanji: ～ことにしました
+      hiragana: ～ことにしました
+      romaji: ~koto ni shimashita
+      english: I have decided to...
+    isCorrect: false
+    feedback: "This is used for decisions made by the speaker themselves."
+  - id: outcome-distractor-2
+    choice:
+      kanji: ～ことになります
+      hiragana: ～ことになります
+      romaji: ~koto ni narimasu
+      english: It will be decided that...
+    isCorrect: false
+    feedback: This is future tense, but the lesson is about describing an outcome that has occurred.

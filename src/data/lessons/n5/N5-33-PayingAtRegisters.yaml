@@ -14,76 +14,76 @@ grammarDetails:
     example:
       kanji: カードで払います。
       hiragana: かーどではらいます。
-      romaji: kaado de haraimasu.
       english: I will pay by card.
+      romaji: tbd
 grammarPoints:
   - ～で払います
 vocabulary:
   - kanji: 現金
     hiragana: げんきん
-    romaji: genkin
     english: cash
+    romaji: tbd
   - kanji: カード
     hiragana: かーど
-    romaji: kaado
     english: card
+    romaji: tbd
   - kanji: レシート
     hiragana: れしーと
-    romaji: reshiito
     english: receipt
+    romaji: tbd
   - kanji: 会計
     hiragana: かいけい
-    romaji: kaikei
     english: payment/bill
+    romaji: tbd
   - kanji: 支払い
     hiragana: しはらい
-    romaji: shiharai
     english: payment
+    romaji: tbd
   - kanji: おつり
     hiragana: おつり
-    romaji: otsuri
     english: change
+    romaji: tbd
 practiceLines:
   - kanji: 現金で払います。
     hiragana: げんきんではらいます。
-    romaji: genkin de haraimasu.
     english: I will pay in cash.
+    romaji: tbd
   - kanji: カードで払います。
     hiragana: かーどではらいます。
-    romaji: kaado de haraimasu.
     english: I will pay by card.
+    romaji: tbd
   - kanji: 現金でお願いします。
     hiragana: げんきんでおねがいします。
-    romaji: genkin de onegaishimasu.
     english: Cash, please.
+    romaji: tbd
   - kanji: カードでお願いします。
     hiragana: かーどでおねがいします。
-    romaji: kaado de onegaishimasu.
     english: Card, please.
+    romaji: tbd
   - kanji: おつりをください。
     hiragana: おつりをください。
-    romaji: otsuri o kudasai.
     english: Change, please.
+    romaji: tbd
   - kanji: レシートをください。
     hiragana: れしーとをください。
-    romaji: reshiito o kudasai.
     english: Receipt, please.
+    romaji: tbd
   - kanji: 会計をお願いします。
     hiragana: かいけいをおねがいします。
-    romaji: kaikei o onegaishimasu.
     english: Payment, please.
+    romaji: tbd
   - kanji: 支払いをお願いします。
     hiragana: しはらいをおねがいします。
-    romaji: shiharai o onegaishimasu.
     english: Payment, please.
+    romaji: tbd
   - kanji: 現金で払います。
     hiragana: げんきんではらいます。
-    romaji: genkin de haraimasu.
     english: I will pay in cash.
+    romaji: tbd
   - kanji: カードで払います。
     hiragana: かーどではらいます。
-    romaji: kaado de haraimasu.
     english: I will pay by card.
+    romaji: tbd
 activities:
   - id: n5-33-payment-method-sniper
     type: particle_sniper
@@ -91,18 +91,18 @@ activities:
     target:
       kanji: 現金で払います。
       hiragana: げんきんではらいます。
-      romaji: genkin de haraimasu.
       english: I will pay in cash.
+      romaji: tbd
     beforeGap:
       kanji: 現金
       hiragana: げんきん
-      romaji: genkin
       english: cash
+      romaji: tbd
     afterGap:
       kanji: 払います。
       hiragana: はらいます。
-      romaji: haraimasu.
       english: I will pay.
+      romaji: tbd
     choices:
       - particle: で
         romaji: de
@@ -124,50 +124,50 @@ activities:
         feedback: N/A
   - id: n5-33-cash-builder
     type: sentence_builder
-    prompt: 'Build the sentence "I will pay in cash."'
+    prompt: Build the sentence "I will pay in cash."
     target:
       kanji: 現金で払います。
       hiragana: げんきんではらいます。
-      romaji: genkin de haraimasu.
       english: I will pay in cash.
+      romaji: tbd
     tokens:
       - id: t1
         line:
           kanji: 現金で
           hiragana: げんきんで
-          romaji: genkin de
           english: in cash
+          romaji: tbd
       - id: t2
         line:
           kanji: 払います
           hiragana: はらいます
-          romaji: haraimasu.
           english: will pay
+          romaji: tbd
     solutionTokenIds:
       - t1
       - t2
     feedback: Correct!
   - id: n5-33-card-builder
     type: sentence_builder
-    prompt: 'Build the sentence "I will pay by card."'
+    prompt: Build the sentence "I will pay by card."
     target:
       kanji: カードで払います。
       hiragana: かーどではらいます。
-      romaji: kaado de haraimasu.
       english: I will pay by card.
+      romaji: tbd
     tokens:
       - id: t1
         line:
           kanji: カードで
           hiragana: かーどで
-          romaji: kaado de
           english: by card
+          romaji: tbd
       - id: t2
         line:
           kanji: 払います
           hiragana: はらいます
-          romaji: haraimasu.
           english: will pay
+          romaji: tbd
     solutionTokenIds:
       - t1
       - t2
@@ -180,47 +180,47 @@ activities:
         choice:
           kanji: レシートをください。
           hiragana: れしーとをください。
-          romaji: reshiito o kudasai.
           english: Receipt, please.
+          romaji: tbd
         isCorrect: true
         feedback: Correct!
       - id: distractor1
         choice:
           kanji: レシートでください。
           hiragana: れしーとでください。
-          romaji: reshiito de kudasai.
           english: By receipt, please. (Incorrect particle)
+          romaji: tbd
         isCorrect: false
         feedback: Incorrect. Use "を" for the object you want.
       - id: distractor2
         choice:
           kanji: レシートにください。
           hiragana: れしーとにください。
-          romaji: reshiito ni kudasai.
           english: To the receipt, please. (Incorrect particle)
+          romaji: tbd
         isCorrect: false
         feedback: Incorrect.
   - id: n5-33-change-builder
     type: sentence_builder
-    prompt: 'Build the sentence "Change, please."'
+    prompt: Build the sentence "Change, please."
     target:
       kanji: おつりをください。
       hiragana: おつりをください。
-      romaji: otsuri o kudasai.
       english: Change, please.
+      romaji: tbd
     tokens:
       - id: t1
         line:
           kanji: おつりを
           hiragana: おつりを
-          romaji: otsuri o
           english: change
+          romaji: tbd
       - id: t2
         line:
           kanji: ください
           hiragana: ください
-          romaji: kudasai.
           english: please
+          romaji: tbd
     solutionTokenIds:
       - t1
       - t2
@@ -233,24 +233,24 @@ activities:
         choice:
           kanji: 会計をお願いします。
           hiragana: かいけいをおねがいします。
-          romaji: kaikei o onegaishimasu.
           english: Payment, please.
+          romaji: tbd
         isCorrect: true
         feedback: Correct!
       - id: distractor1
         choice:
           kanji: 会計でお願いします。
           hiragana: かいけいでおねがいします。
-          romaji: kaikei de onegaishimasu.
           english: By payment, please. (Incorrect particle)
+          romaji: tbd
         isCorrect: false
         feedback: Incorrect. Use "を" for the object of the request.
       - id: distractor2
         choice:
           kanji: 会計にお願いします。
           hiragana: かいけいにねがいします。
-          romaji: kaikei ni onegaishimasu.
           english: To the payment, please. (Incorrect particle)
+          romaji: tbd
         isCorrect: false
         feedback: Incorrect.
   - id: n5-33-card-sniper
@@ -259,18 +259,18 @@ activities:
     target:
       kanji: カードで払います。
       hiragana: かーどではらいます。
-      romaji: kaado de haraimasu.
       english: I will pay by card.
+      romaji: tbd
     beforeGap:
       kanji: カード
       hiragana: かーど
-      romaji: kaado
       english: card
+      romaji: tbd
     afterGap:
       kanji: 払います。
       hiragana: はらいます。
-      romaji: haraimasu.
       english: will pay.
+      romaji: tbd
     choices:
       - particle: で
         romaji: de
@@ -298,47 +298,48 @@ activities:
         choice:
           kanji: 現金で払います。
           hiragana: げんきんではらいます。
-          romaji: genkin de haraimasu.
           english: I will pay in cash.
+          romaji: tbd
         isCorrect: true
         feedback: Correct!
       - id: distractor1
         choice:
           kanji: 現金に払います。
           hiragana: げんきんにはらいます。
-          romaji: genkin ni haraimasu.
           english: I will pay to cash. (Incorrect particle)
+          romaji: tbd
         isCorrect: false
         feedback: Incorrect.
       - id: distractor2
         choice:
           kanji: 現金を払います。
           hiragana: げんきんをはらいます。
-          romaji: genkin o haraimasu.
-          english: I will pay cash. (Technically okay in some contexts, but 'de' is the grammar point)
+          english: I will pay cash. (Technically okay in some contexts, but 'de' is the
+            grammar point)
+          romaji: tbd
         isCorrect: false
         feedback: Incorrect. Use "で" for the means.
   - id: n5-33-receipt-builder
     type: sentence_builder
-    prompt: 'Build the sentence "Receipt, please."'
+    prompt: Build the sentence "Receipt, please."
     target:
       kanji: レシートをください。
       hiragana: れしーとをください。
-      romaji: reshiito o kudasai.
       english: Receipt, please.
+      romaji: tbd
     tokens:
       - id: t1
         line:
           kanji: レシートを
           hiragana: れしーとを
-          romaji: reshiito o
           english: receipt
+          romaji: tbd
       - id: t2
         line:
           kanji: ください
           hiragana: ください
-          romaji: kudasai.
           english: please
+          romaji: tbd
     solutionTokenIds:
       - t1
       - t2
@@ -351,23 +352,23 @@ activities:
         choice:
           kanji: おつりをください。
           hiragana: おつりをください。
-          romaji: otsuri o kudasai.
           english: Change, please.
+          romaji: tbd
         isCorrect: true
         feedback: Correct!
       - id: distractor1
         choice:
           kanji: おつりでください。
           hiragana: おつりでください。
-          romaji: otsuri de kudasai.
           english: By change, please. (Incorrect particle)
+          romaji: tbd
         isCorrect: false
         feedback: Incorrect. Use "を" for the object you want.
       - id: distractor2
         choice:
           kanji: おつりにください。
           hiragana: おつりにください。
-          romaji: otsuri ni kudasai.
           english: To the change, please. (Incorrect particle)
+          romaji: tbd
         isCorrect: false
         feedback: Incorrect.

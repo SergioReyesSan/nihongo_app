@@ -1,0 +1,390 @@
+id: N5-81
+level: N5
+title: Hotel Room Basics (ホテルの部屋)
+scenario: You are booking a hotel room and discussing basic room features.
+canDoStatements:
+  - Express that you have reserved something using (～を予約しました).
+  - Identify basic hotel amenities.
+culturalNotes:
+  - In Japan, it is polite to confirm your reservation clearly when arriving at
+    a hotel.
+grammarDetails:
+  - pattern: (Noun) + を予約しました
+    meaning: I reserved (Noun).
+    example:
+      kanji: ホテルを予約しました。
+      hiragana: ほてるをよやくしました。
+      english: I reserved a hotel.
+      romaji: tbd
+grammarPoints:
+  - ～を予約しました
+vocabulary:
+  - kanji: 予約
+    hiragana: よやく
+    english: reservation
+    romaji: tbd
+  - kanji: 部屋
+    hiragana: へや
+    english: room
+    romaji: tbd
+  - kanji: 鍵
+    hiragana: かぎ
+    english: key
+    romaji: tbd
+  - kanji: 窓
+    hiragana: まど
+    english: window
+    romaji: tbd
+  - kanji: ベッド
+    hiragana: べっど
+    english: bed
+    romaji: tbd
+  - kanji: 荷物
+    hiragana: にもつ
+    english: luggage
+    romaji: tbd
+  - kanji: フロント
+    hiragana: ふろんと
+    english: front desk
+    romaji: tbd
+  - kanji: 名前
+    hiragana: なまえ
+    english: name
+    romaji: tbd
+  - kanji: 宿泊
+    hiragana: しゅくはく
+    english: stay/accommodation
+    romaji: tbd
+  - kanji: 予約
+    hiragana: よやく
+    english: reservation
+    romaji: tbd
+practiceLines:
+  - kanji: 部屋を予約しました。
+    hiragana: へやをよやくしました。
+    english: I reserved a room.
+    romaji: tbd
+  - kanji: ホテルを予約しました。
+    hiragana: ほてるをよやくしました。
+    english: I reserved a hotel.
+    romaji: tbd
+  - kanji: 鍵を予約しました。
+    hiragana: かぎをよやくしました。
+    english: I reserved a key.
+    romaji: tbd
+  - kanji: 名前を予約しました。
+    hiragana: なまえをよやくしました。
+    english: I reserved a name.
+    romaji: tbd
+  - kanji: 荷物を予約しました。
+    hiragana: にもつをよやくしました。
+    english: I reserved luggage.
+    romaji: tbd
+  - kanji: ベッドを予約しました。
+    hiragana: べっどをよやくしました。
+    english: I reserved a bed.
+    romaji: tbd
+  - kanji: 窓を予約しました。
+    hiragana: まどをよやくしました。
+    english: I reserved a window.
+    romaji: tbd
+  - kanji: 宿泊を予約しました。
+    hiragana: しゅくはくをよやくしました。
+    english: I reserved accommodation.
+    romaji: tbd
+  - kanji: フロントを予約しました。
+    hiragana: ふろんとをよやくしました。
+    english: I reserved the front desk.
+    romaji: tbd
+  - kanji: 部屋を予約しました。
+    hiragana: へやをよやくしました。
+    english: I reserved a room.
+    romaji: tbd
+activities:
+  - id: n5-81-reserve-choice
+    type: multiple_choice
+    prompt: Which one means (I reserved a room)?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 部屋を予約しました。
+          hiragana: へやをよやくしました。
+          english: I reserved a room.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct! (を) marks the object being reserved.
+      - id: opt-2
+        choice:
+          kanji: 部屋が予約しました。
+          hiragana: へやがよやくしました。
+          english: A room reserved.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect particle. (を) should be used for the object.
+      - id: opt-3
+        choice:
+          kanji: 部屋を予約します。
+          hiragana: へやをよやくします。
+          english: I reserve a room.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is present tense, not past tense.
+  - id: n5-81-hotel-builder
+    type: sentence_builder
+    prompt: Build (I reserved a hotel).
+    target:
+      kanji: ホテルを予約しました。
+      hiragana: ほてるをよやくしました。
+      english: I reserved a hotel.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: ホテルを
+          hiragana: ほてるを
+          english: hotel (object marker)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 予約しました。
+          hiragana: よやくしました。
+          english: reserved.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Good!
+  - id: n5-81-name-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for (I reserved a room under my name).
+      (Simplified to (I reserved a name).)
+    target:
+      kanji: 名前を予約しました。
+      hiragana: なまえをよやくしました。
+      english: I reserved a name.
+      romaji: tbd
+    beforeGap:
+      kanji: 名前
+      hiragana: なまえ
+      english: name
+      romaji: tbd
+    afterGap:
+      kanji: 予約しました。
+      hiragana: よやくしました。
+      english: reserved.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を (o) marks the object of reservation.
+        id: n5-81-p1-0
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が (ga) marks the subject.
+        id: n5-81-p1-1
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に (ni) marks destination.
+        id: n5-81-p1-2
+        feedback: N/A
+  - id: n5-81-luggage-choice
+    type: multiple_choice
+    prompt: Which one means (I reserved luggage)?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 荷物を予約しました。
+          hiragana: にもつをよやくしました。
+          english: I reserved luggage.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 荷物が予約しました。
+          hiragana: にもつがよやくしました。
+          english: Luggage reserved.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect particle.
+      - id: opt-3
+        choice:
+          kanji: 荷物を予約します。
+          hiragana: にもつをよやくします。
+          english: I reserve luggage.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is present tense.
+  - id: n5-81-bed-builder
+    type: sentence_builder
+    prompt: Build (I reserved a bed).
+    target:
+      kanji: ベッドを予約しました。
+      hiragana: べっどをよやくしました。
+      english: I reserved a bed.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: ベッドを
+          hiragana: べっどを
+          english: bed (object marker)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 予約しました。
+          hiragana: よやくしました。
+          english: reserved.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Well done!
+  - id: n5-81-window-choice
+    type: multiple_choice
+    prompt: Which one means (I reserved a window)?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 窓を予約しました。
+          hiragana: まどをよやくしました。
+          english: I reserved a window.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: 窓が予約しました。
+          hiragana: まどがよやくしました。
+          english: A window reserved.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect particle.
+      - id: opt-3
+        choice:
+          kanji: 窓を予約します。
+          hiragana: まどをよやくします。
+          english: I reserve a window.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is present tense.
+  - id: n5-81-key-particle
+    type: particle_sniper
+    prompt: Choose the correct particle for (I reserved a key).
+    target:
+      kanji: 鍵を予約しました。
+      hiragana: かぎをよやくしました。
+      english: I reserved a key.
+      romaji: tbd
+    beforeGap:
+      kanji: 鍵
+      hiragana: かぎ
+      english: key
+      romaji: tbd
+    afterGap:
+      kanji: 予約しました。
+      hiragana: よやくしました。
+      english: reserved.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: o
+        isCorrect: true
+        explanation: を (o) marks the object.
+        id: n5-81-p2-0
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が (ga) marks the subject.
+        id: n5-81-p2-1
+        feedback: N/A
+      - particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に (ni) marks destination.
+        id: n5-81-p2-2
+        feedback: N/A
+  - id: n5-81-accommodation-builder
+    type: sentence_builder
+    prompt: Build (I reserved accommodation).
+    target:
+      kanji: 宿泊を予約しました。
+      hiragana: しゅくはくをよやくしました。
+      english: I reserved accommodation.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 宿泊を
+          hiragana: しゅくはくを
+          english: accommodation (object marker)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 予約しました。
+          hiragana: よやくしました。
+          english: reserved.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Correct!
+  - id: n5-81-front-choice
+    type: multiple_choice
+    prompt: Which one means (I reserved the front desk)?
+    options:
+      - id: opt-1
+        choice:
+          kanji: フロントを予約しました。
+          hiragana: ふろんとをよやくしました。
+          english: I reserved the front desk.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: opt-2
+        choice:
+          kanji: フロントが予約しました。
+          hiragana: ふろんとがよやくしました。
+          english: The front desk reserved.
+          romaji: tbd
+        isCorrect: false
+        feedback: This means the desk did the reserving.
+      - id: opt-3
+        choice:
+          kanji: フロントを予約します。
+          hiragana: ふろんとをよやくします。
+          english: I reserve the front desk.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is present tense.
+  - id: n5-81-room-builder
+    type: sentence_builder
+    prompt: Build (I reserved a room).
+    target:
+      kanji: 部屋を予約しました。
+      hiragana: へやをよやくしました。
+      english: I reserved a room.
+      romaji: tbd
+    tokens:
+      - id: t1
+        line:
+          kanji: 部屋を
+          hiragana: へやを
+          english: room (object marker)
+          romaji: tbd
+      - id: t2
+        line:
+          kanji: 予約しました。
+          hiragana: よやくしました。
+          english: reserved.
+          romaji: tbd
+    solutionTokenIds:
+      - t1
+      - t2
+    feedback: Great!

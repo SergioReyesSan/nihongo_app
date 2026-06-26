@@ -1,0 +1,422 @@
+id: N4-16
+level: N4
+title: Dietary Restrictions (食事制限)
+scenario: Asking about ingredients to manage allergies or dietary preferences.
+canDoStatements:
+  - Ask if an ingredient is present using ～が入っていますか.
+  - Inquire about specific ingredients for allergy reasons.
+culturalNotes:
+  - In Japan, being careful about allergies is highly respected. It's common to
+    ask "Is there [ingredient] in this?" to ensure safety.
+grammarDetails:
+  - pattern: ～が入っていますか
+    meaning: Does it contain [something]?
+    example:
+      kanji: 肉が入っていますか。
+      hiragana: にくがはいっていますか。
+      english: Does it contain meat?
+      romaji: tbd
+grammarPoints:
+  - ～が入っていますか
+vocabulary:
+  - kanji: アレルギー
+    hiragana: あれるぎー
+    english: allergy
+    romaji: tbd
+  - kanji: 肉
+    hiragana: にく
+    english: meat
+    romaji: tbd
+  - kanji: 魚
+    hiragana: さかな
+    english: fish
+    romaji: tbd
+  - kanji: 乳製品
+    hiragana: にゅうせいひん
+    english: dairy products
+    romaji: tbd
+  - kanji: 入っている
+    hiragana: はいっている
+    english: to be inside / to contain
+    romaji: tbd
+  - kanji: 抜く
+    hiragana: ぬく
+    english: to remove / to extract
+    romaji: tbd
+  - kanji: 牛乳
+    hiragana: ぎゅうにゅう
+    english: milk
+    romaji: tbd
+  - kanji: 卵
+    hiragana: たまご
+    english: egg
+    romaji: tbd
+  - kanji: 食べ物
+    hiragana: たべもの
+    english: food
+    romaji: tbd
+  - kanji: 質問
+    hiragana: しつもん
+    english: question
+    romaji: tbd
+practiceLines:
+  - kanji: 肉が入っていますか。
+    hiragana: にくがはいっていますか。
+    english: Does it contain meat?
+    romaji: tbd
+  - kanji: 卵は入っていますか。
+    hiragana: たまごははいっていますか。
+    english: Does it contain eggs?
+    romaji: tbd
+  - kanji: 乳製品は入っていません。
+    hiragana: にゅうせいひんははいっていません。
+    english: It does not contain dairy products.
+    romaji: tbd
+  - kanji: 魚のアレルギーがあります。
+    hiragana: さかなのあれるぎーがあります。
+    english: I have a fish allergy.
+    romaji: tbd
+  - kanji: 野菜を抜いてください。
+    hiragana: やさいをぬいてください。
+    english: Please remove the vegetables.
+    romaji: tbd
+  - kanji: 牛乳は入っていますか。
+    hiragana: ぎゅうにゅうははいっていますか。
+    english: Does it contain milk?
+    romaji: tbd
+  - kanji: これは肉ですか。
+    hiragana: これはにくですか。
+    english: Is this meat?
+    romaji: tbd
+  - kanji: アレルギーについて質問します。
+    hiragana: あれるぎーについてしつもんします。
+    english: I will ask about allergies.
+    romaji: tbd
+  - kanji: 卵は抜きでお願いします。
+    hiragana: たまごはぬきでおねがいします。
+    english: Without eggs, please.
+    romaji: tbd
+  - kanji: 魚が入っています。
+    hiragana: さかながはいっています。
+    english: It contains fish.
+    romaji: tbd
+activities:
+  - id: n4-16-meat-builder
+    type: sentence_builder
+    prompt: Build_ Does it contain meat?
+    target:
+      kanji: 肉が入っていますか。
+      hiragana: にくがはいっていますか。
+      english: Does it contain meat?
+      romaji: tbd
+    tokens:
+      - id: n4-16-mt-1
+        line:
+          kanji: 肉が
+          hiragana: にくが
+          english: meat (subject)
+          romaji: tbd
+      - id: n4-16-mt-2
+        line:
+          kanji: 入っていますか。
+          hiragana: はいっていますか。
+          english: is it in?
+          romaji: tbd
+      - id: n4-16-mt-x
+        line:
+          kanji: 入っています。
+          hiragana: はいっています。
+          english: is in.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-16-mt-1
+      - n4-16-mt-2
+    feedback: Correct!
+  - id: n4-16-egg-particle
+    type: particle_sniper
+    prompt: "Choose the particle: [ ] eggs are in it?"
+    target:
+      kanji: 卵は入っていますか。
+      hiragana: たまごははいっていますか。
+      english: Does it contain eggs?
+      romaji: tbd
+    beforeGap:
+      kanji: 卵
+      hiragana: たまご
+      english: egg
+      romaji: tbd
+    afterGap:
+      kanji: 入っていますか。
+      hiragana: はいっていますか。
+      english: is it in?
+      romaji: tbd
+    choices:
+      - particle: は
+        romaji: wa
+        isCorrect: true
+        explanation: は marks the topic.
+        id: n4-16-eg-p-0
+        feedback: N/A
+      - particle: を
+        romaji: o
+        isCorrect: false
+        explanation: を marks the object.
+        id: n4-16-eg-p-1
+        feedback: N/A
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n4-16-eg-p-2
+        feedback: N/A
+  - id: n4-16-allergy-choice
+    type: multiple_choice
+    prompt: Which sentence means 'I have a fish allergy'?
+    listeningCue:
+      kanji: 魚のアレルギーがあります。
+      hiragana: さかなのあれるぎーがあります。
+      english: I have a fish allergy.
+      romaji: tbd
+    options:
+      - id: n4-16-al-c-0
+        choice:
+          kanji: 魚のアレルギーがあります。
+          hiragana: さかなのあれるぎーがあります。
+          english: I have a fish allergy.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-16-al-c-1
+        choice:
+          kanji: 魚が好きです。
+          hiragana: さかながすきです。
+          english: I like fish.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is the opposite.
+      - id: n4-16-al-c-2
+        choice:
+          kanji: 魚を食べます。
+          hiragana: さかなをたべます。
+          english: I eat fish.
+          romaji: tbd
+        isCorrect: false
+        feedback: This doesn't mention an allergy.
+  - id: n4-16-remove-builder
+    type: sentence_builder
+    prompt: Build_ Please remove the vegetables.
+    target:
+      kanji: 野菜を抜いてください。
+      hiragana: やさいをぬいてください。
+      english: Please remove the vegetables.
+      romaji: tbd
+    tokens:
+      - id: n4-16-rv-1
+        line:
+          kanji: 野菜を
+          hiragana: やさいを
+          english: vegetables (object)
+          romaji: tbd
+      - id: n4-16-rv-2
+        line:
+          kanji: 抜いて
+          hiragana: ぬいて
+          english: removing
+          romaji: tbd
+      - id: n4-16-rv-3
+        line:
+          kanji: ください。
+          hiragana: ください。
+          english: please.
+          romaji: tbd
+      - id: n4-16-rv-x
+        line:
+          kanji: 抜きます。
+          hiragana: ぬきます。
+          english: will remove.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-16-rv-1
+      - n4-16-rv-2
+      - n4-16-rv-3
+    feedback: Correct!
+  - id: n4-16-milk-choice
+    type: multiple_choice
+    prompt: Which question asks if there is milk in it?
+    listeningCue:
+      kanji: 牛乳は入っていますか。
+      hiragana: ぎゅうにゅうははいっていますか。
+      english: Does it contain milk?
+      romaji: tbd
+    options:
+      - id: n4-16-mk-c-0
+        choice:
+          kanji: 牛乳は入っていますか。
+          hiragana: ぎゅうにゅうははいっていますか。
+          english: Does it contain milk?
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-16-mk-c-1
+        choice:
+          kanji: 牛乳がありますか。
+          hiragana: ぎゅうにゅうがありますか。
+          english: Is there milk?
+          romaji: tbd
+        isCorrect: false
+        feedback: This asks if milk exists, not if it's an ingredient.
+      - id: n4-16-mk-c-2
+        choice:
+          kanji: 牛乳を飲みますか。
+          hiragana: ぎゅうにゅうをのみますか。
+          english: Will you drink milk?
+          romaji: tbd
+        isCorrect: false
+        feedback: This asks about an action.
+  - id: n4-16-question-builder
+    type: sentence_builder
+    prompt: Build_ I will ask about allergies.
+    target:
+      kanji: アレルギーについて質問します。
+      hiragana: あれるぎーについてしつもんします。
+      english: I will ask about allergies.
+      romaji: tbd
+    tokens:
+      - id: n4-16-qs-1
+        line:
+          kanji: アレルギーに
+          hiragana: あれるぎーに
+          english: about allergy
+          romaji: tbd
+      - id: n4-16-qs-2
+        line:
+          kanji: ついて
+          hiragana: ついて
+          english: regarding
+          romaji: tbd
+      - id: n4-16-qs-3
+        line:
+          kanji: 質問します。
+          hiragana: しつもんします。
+          english: will ask.
+          romaji: tbd
+      - id: n4-16-qs-x
+        line:
+          kanji: 質問します。
+          hiragana: しつもんします。
+          english: ask.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-16-qs-1
+      - n4-16-qs-2
+      - n4-16-qs-3
+    feedback: Correct!
+  - id: n4-16-egg-builder
+    type: sentence_builder
+    prompt: Build_ Without eggs, please.
+    target:
+      kanji: 卵は抜きでお願いします。
+      hiragana: たまごはぬきでおねがいします。
+      english: Without eggs, please.
+      romaji: tbd
+    tokens:
+      - id: n4-16-eg-b-1
+        line:
+          kanji: 卵は
+          hiragana: たまごは
+          english: eggs (topic)
+          romaji: tbd
+      - id: n4-16-eg-b-2
+        line:
+          kanji: 抜きで
+          hiragana: ぬきで
+          english: without
+          romaji: tbd
+      - id: n4-16-eg-b-3
+        line:
+          kanji: お願いします。
+          hiragana: おねがいします。
+          english: please.
+          romaji: tbd
+      - id: n4-16-eg-b-x
+        line:
+          kanji: ください。
+          hiragana: ください。
+          english: please.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-16-eg-b-1
+      - n4-16-eg-b-2
+      - n4-16-eg-b-3
+    feedback: Good!
+  - id: n4-16-fish-choice
+    type: multiple_choice
+    prompt: Which sentence means 'It contains fish'?
+    listeningCue:
+      kanji: 魚が入っています。
+      hiragana: さかながはいっています。
+      english: It contains fish.
+      romaji: tbd
+    options:
+      - id: n4-16-fs-c-0
+        choice:
+          kanji: 魚が入っています。
+          hiragana: さかながはいっています。
+          english: It contains fish.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-16-fs-c-1
+        choice:
+          kanji: 魚を食べます。
+          hiragana: さかなをたべます。
+          english: I eat fish.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is an action.
+      - id: n4-16-fs-c-2
+        choice:
+          kanji: 魚が好きです。
+          hiragana: さかながすきです。
+          english: I like fish.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a preference.
+  - id: n4-16-dairy-builder
+    type: sentence_builder
+    prompt: Build_ It does not contain dairy products.
+    target:
+      kanji: 乳製品は入っていません。
+      hiragana: にゅうせいひんははいっていません。
+      english: It does not contain dairy products.
+      romaji: tbd
+    tokens:
+      - id: n4-16-dy-1
+        line:
+          kanji: 乳製品は
+          hiragana: にゅうせいひんは
+          english: dairy products (topic)
+          romaji: tbd
+      - id: n4-16-dy-2
+        line:
+          kanji: 入って
+          hiragana: はいって
+          english: being in
+          romaji: tbd
+      - id: n4-16-dy-3
+        line:
+          kanji: いません。
+          hiragana: いません。
+          english: is not.
+          romaji: tbd
+      - id: n4-16-dy-x
+        line:
+          kanji: あります。
+          hiragana: あります。
+          english: is.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-16-dy-1
+      - n4-16-dy-2
+      - n4-16-dy-3
+    feedback: Correct!

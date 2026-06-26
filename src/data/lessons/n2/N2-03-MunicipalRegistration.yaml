@@ -15,48 +15,48 @@ grammarDetails:
     example:
       kanji: 手続きをめぐって確認が必要です。
       hiragana: てつづきをめぐってかくにんがひつようです。
-      romaji: tetsuzuki o megutte kakunin ga hitsuyo desu.
       english: Confirmation is needed regarding the procedure.
+      romaji: tbd
   - pattern: ～を契機に
     meaning: Taking an event as a trigger.
     example:
       kanji: 転入を契機に住所を変更します。
       hiragana: てんにゅうをけいきにじゅうしょをへんこうします。
-      romaji: tennyu o keiki ni jusho o henko shimasu.
       english: I will change my address due to moving in.
+      romaji: tbd
 grammarPoints:
   - ～をめぐって
   - ～を契機に
 vocabulary:
   - kanji: 住民票
     hiragana: じゅうみんひょう
-    romaji: juminhyo
     english: residence certificate
+    romaji: tbd
   - kanji: 転入届
     hiragana: てんにゅうとどけ
-    romaji: tennyu todoke
     english: moving-in notification
+    romaji: tbd
   - kanji: マイナンバー
     hiragana: まいなんばー
-    romaji: mainanba
     english: My Number
+    romaji: tbd
   - kanji: 手続き
     hiragana: てつづき
-    romaji: tetsuzuki
     english: procedure
+    romaji: tbd
   - kanji: 印鑑
     hiragana: いんかん
-    romaji: inkan
     english: personal seal
+    romaji: tbd
   - kanji: 発行
     hiragana: はっこう
-    romaji: hakko
     english: issuance
+    romaji: tbd
 practiceLines:
   - kanji: 必要な書類を確認させていただけますか。
     hiragana: ひつようなしょるいをかくにんさせていただけますか。
-    romaji: hitsuyo na shorui o kakunin sasete itadakemasu ka.
     english: May I confirm the required documents?
+    romaji: tbd
 activities:
   - id: n2-transfer-form-dialogue
     type: dialogue_branch
@@ -280,18 +280,18 @@ activities:
     target:
       kanji: 住民票を発行します。
       hiragana: じゅうみんひょうをはっこうします。
-      romaji: juminhyo o hakko shimasu.
       english: I issue a residence certificate.
+      romaji: tbd
     beforeGap:
       kanji: 住民票
       hiragana: じゅうみんひょう
-      romaji: juminhyo
       english: residence certificate
+      romaji: tbd
     afterGap:
       kanji: 発行します。
       hiragana: はっこうします。
-      romaji: hakko shimasu.
       english: issue
+      romaji: tbd
     choices:
       - particle: を
         romaji: o
@@ -317,18 +317,18 @@ activities:
     target:
       kanji: 手続きをめぐって確認が必要です。
       hiragana: てつづきをめぐってかくにんがひつようです。
-      romaji: tetsuzuki o megutte kakunin ga hitsuyo desu.
       english: Confirmation is needed regarding the procedure.
+      romaji: tbd
     beforeGap:
       kanji: 手続き
       hiragana: てつづき
-      romaji: tetsuzuki
       english: procedure
+      romaji: tbd
     afterGap:
       kanji: めぐって確認が必要です。
       hiragana: めぐってかくにんがひつようです。
-      romaji: megutte kakunin ga hitsuyo desu.
       english: regarding it, confirmation is needed
+      romaji: tbd
     choices:
       - particle: を
         romaji: o
@@ -354,41 +354,40 @@ activities:
     passage:
       - kanji: 転入届には、本人確認書類とマイナンバーカードが必要です。
         hiragana: てんにゅうとどけには、ほんにんかくにんしょるいとまいなんばーかーどがひつようです。
-        romaji: tennyu todoke ni wa, honnin kakunin shorui to mainanba kado ga hitsuyo
-          desu.
         english: For a moving-in notification, identity documents and a My Number card
           are required.
+        romaji: tbd
     questions:
       - id: n2-city-hall-reading-question
         line:
           kanji: 何が必要ですか。
           hiragana: なにがひつようですか。
-          romaji: nani ga hitsuyo desu ka.
           english: What is required?
+          romaji: tbd
         prompt: Identify documents needed for city hall.
         options:
           - id: n2-city-hall-reading-correct
             choice:
               kanji: 本人確認書類とマイナンバーカードです。
               hiragana: ほんにんかくにんしょるいとまいなんばーかーどです。
-              romaji: honnin kakunin shorui to mainanba kado desu.
               english: Identity documents and a My Number card.
+              romaji: tbd
             isCorrect: true
             feedback: Correct; both are required.
           - id: n2-city-hall-reading-distractor-1
             choice:
               kanji: 名刺と自己PRです。
               hiragana: めいしとじこぴーあーるです。
-              romaji: meishi to jiko piaru desu.
               english: Business cards and self-promotion.
+              romaji: tbd
             isCorrect: false
             feedback: These do not match the municipal form.
           - id: n2-city-hall-reading-distractor-2
             choice:
               kanji: 朝食券と鍵です。
               hiragana: ちょうしょくけんとかぎです。
-              romaji: choshokuken to kagi desu.
               english: A breakfast ticket and key.
+              romaji: tbd
             isCorrect: false
             feedback: These are hotel items.
   - id: n2-seal-reading
@@ -397,39 +396,38 @@ activities:
     passage:
       - kanji: 印鑑が必要な手続きもあるため、窓口で確認してください。
         hiragana: いんかんがひつようなてつづきもあるため、まどぐちでかくにんしてください。
-        romaji: inkan ga hitsuyo na tetsuzuki mo aru tame, madoguchi de kakunin shite
-          kudasai.
         english: Some procedures require a seal, so please confirm at the counter.
+        romaji: tbd
     questions:
       - id: n2-seal-reading-question
         line:
           kanji: どこで確認しますか。
           hiragana: どこでかくにんしますか。
-          romaji: doko de kakunin shimasu ka.
           english: Where should you confirm?
+          romaji: tbd
         prompt: Identify when a seal is needed.
         options:
           - id: n2-seal-reading-correct
             choice:
               kanji: 窓口で確認します。
               hiragana: まどぐちでかくにんします。
-              romaji: madoguchi de kakunin shimasu.
               english: Confirm at the counter.
+              romaji: tbd
             isCorrect: true
             feedback: Correct; 窓口で is stated.
           - id: n2-seal-reading-distractor-1
             choice:
               kanji: 面接で確認します。
               hiragana: めんせつでかくにんします。
-              romaji: mensetsu de kakunin shimasu.
               english: Confirm at the interview.
+              romaji: tbd
             isCorrect: false
             feedback: This is a different setting.
           - id: n2-seal-reading-distractor-2
             choice:
               kanji: 会議室で確認します。
               hiragana: かいぎしつでかくにんします。
-              romaji: kaigishitsu de kakunin shimasu.
               english: Confirm in the meeting room.
+              romaji: tbd
             isCorrect: false
             feedback: The passage says counter, not meeting room.
