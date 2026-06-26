@@ -464,6 +464,7 @@
     - *Vocabulary:* 今日, 明日, 何時, 会う, 行く, 忙しい
     - *Grammar:* review of time marker `に` and invitations
     - *Activity:* Dialogue branch making, accepting, or declining a simple plan.
+- [x] Standardize romaji spacing in all lesson files using pykakasi
 
 
 ### 🟨 LEVEL N4: Conversational Continuity & Travel Agency
