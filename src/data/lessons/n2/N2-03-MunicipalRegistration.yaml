@@ -1,433 +1,433 @@
 id: N2-03
 level: N2
 title: Municipal Registration at the City Hall (区役所の窓口)
-scenario: City hall procedures for moving-in forms, certificates, seals, and
-  document checks.
+scenario: City hall procedures for moving-in forms, certificates, seals, and document
+  checks.
 canDoStatements:
-  - Parse official document requirements.
-  - Ask formal counter-service questions.
+- Parse official document requirements.
+- Ask formal counter-service questions.
 culturalNotes:
-  - Municipal procedures often require exact document names and patient
-    confirmation.
+- Municipal procedures often require exact document names and patient confirmation.
 grammarDetails:
-  - pattern: ～をめぐって
-    meaning: Centering around a topic.
-    example:
-      kanji: 手続きをめぐって確認が必要です。
-      hiragana: てつづきをめぐってかくにんがひつようです。
-      english: Confirmation is needed regarding the procedure.
-      romaji: tbd
-  - pattern: ～を契機に
-    meaning: Taking an event as a trigger.
-    example:
-      kanji: 転入を契機に住所を変更します。
-      hiragana: てんにゅうをけいきにじゅうしょをへんこうします。
-      english: I will change my address due to moving in.
-      romaji: tbd
+- pattern: ～をめぐって
+  meaning: Centering around a topic.
+  example:
+    kanji: 手続きをめぐって確認が必要です。
+    hiragana: てつづきをめぐってかくにんがひつようです。
+    english: Confirmation is needed regarding the procedure.
+    romaji: tetsuzuki womegutte kakunin ga hitsuyou desu.
+- pattern: ～を契機に
+  meaning: Taking an event as a trigger.
+  example:
+    kanji: 転入を契機に住所を変更します。
+    hiragana: てんにゅうをけいきにじゅうしょをへんこうします。
+    english: I will change my address due to moving in.
+    romaji: tennyuu wo keiki ni juusho wo henkou shimasu.
 grammarPoints:
-  - ～をめぐって
-  - ～を契機に
+- ～をめぐって
+- ～を契機に
 vocabulary:
-  - kanji: 住民票
+- kanji: 住民票
+  hiragana: じゅうみんひょう
+  english: residence certificate
+  romaji: juuminhyou
+- kanji: 転入届
+  hiragana: てんにゅうとどけ
+  english: moving-in notification
+  romaji: tennyuutodoke
+- kanji: マイナンバー
+  hiragana: まいなんばー
+  english: My Number
+  romaji: mainanbaa
+- kanji: 手続き
+  hiragana: てつづき
+  english: procedure
+  romaji: tetsuzuki
+- kanji: 印鑑
+  hiragana: いんかん
+  english: personal seal
+  romaji: inkan
+- kanji: 発行
+  hiragana: はっこう
+  english: issuance
+  romaji: hakkou
+practiceLines:
+- kanji: 必要な書類を確認させていただけますか。
+  hiragana: ひつようなしょるいをかくにんさせていただけますか。
+  english: May I confirm the required documents?
+  romaji: hitsuyou na shorui wo kakuninsa seteitadakemasuka.
+activities:
+- id: n2-transfer-form-dialogue
+  type: dialogue_branch
+  prompt: Ask about municipal registration documents.
+  openingNodeId: n2-transfer-form-dialogue-opening
+  nodes:
+  - id: n2-transfer-form-dialogue-opening
+    speaker: Clerk
+    line:
+      kanji: 転入届の手続きですね。
+      hiragana: てんにゅうとどけのてつづきですね。
+      romaji: tennyuutodoke no tetsuzuki desune.
+      english: This is for a moving-in notification procedure, correct?
+    choices:
+    - id: n2-transfer-form-dialogue-response-1
+      response:
+        kanji: 必要な書類を確認させていただけますか。
+        hiragana: ひつようなしょるいをかくにんさせていただけますか。
+        romaji: hitsuyou na shorui wo kakuninsa seteitadakemasuka.
+        english: May I confirm the required documents?
+      feedback: Appropriate humble request for administrative help.
+      nextNodeId: n2-transfer-form-dialogue-closing
+      scoreModifier:
+        hearts: 0
+        xp: 15
+    - id: n2-transfer-form-dialogue-response-2
+      response:
+        kanji: 書類をご確認させられますか。
+        hiragana: しょるいをごかくにんさせられますか。
+        romaji: shorui wogo kakuninsa seraremasuka.
+        english: Can I be made to honorifically confirm the documents?
+      feedback: This stacks honorific/humble/causative forms incorrectly.
+      nextNodeId: n2-transfer-form-dialogue-closing
+      scoreModifier:
+        hearts: -1
+        xp: 0
+  - id: n2-transfer-form-dialogue-closing
+    speaker: Clerk
+    line:
+      kanji: 確認しました。ありがとうございます。
+      hiragana: かくにんしました。ありがとうございます。
+      romaji: kakuninshi mashita. arigatougozaimasu.
+      english: I confirmed it. Thank you very much.
+    choices: []
+- id: n2-my-number-dialogue
+  type: dialogue_branch
+  prompt: Clarify a My Number card requirement.
+  openingNodeId: n2-my-number-dialogue-opening
+  nodes:
+  - id: n2-my-number-dialogue-opening
+    speaker: Clerk
+    line:
+      kanji: マイナンバーカードはお持ちですか。
+      hiragana: まいなんばーかーどはおもちですか。
+      romaji: mainanbaakaado hao mochi desuka.
+      english: Do you have your My Number card?
+    choices:
+    - id: n2-my-number-dialogue-response-1
+      response:
+        kanji: はい、こちらにございます。
+        hiragana: はい、こちらにございます。
+        romaji: hai , kochiranigozaimasu.
+        english: Yes, I have it here.
+      feedback: Polite and appropriate for the counter.
+      nextNodeId: n2-my-number-dialogue-closing
+      scoreModifier:
+        hearts: 0
+        xp: 15
+    - id: n2-my-number-dialogue-response-2
+      response:
+        kanji: はい、お持ちしております。
+        hiragana: はい、おもちしております。
+        romaji: hai , o mochi shiteorimasu.
+        english: Yes, I honorifically-humbly have it.
+      feedback: お持ち is often honorific for others; this self-reference is awkwardly
+        mixed.
+      nextNodeId: n2-my-number-dialogue-closing
+      scoreModifier:
+        hearts: -1
+        xp: 0
+  - id: n2-my-number-dialogue-closing
+    speaker: Clerk
+    line:
+      kanji: 確認しました。ありがとうございます。
+      hiragana: かくにんしました。ありがとうございます。
+      romaji: kakuninshi mashita. arigatougozaimasu.
+      english: I confirmed it. Thank you very much.
+    choices: []
+- id: n2-certificate-dialogue
+  type: dialogue_branch
+  prompt: Request a residence certificate.
+  openingNodeId: n2-certificate-dialogue-opening
+  nodes:
+  - id: n2-certificate-dialogue-opening
+    speaker: Clerk
+    line:
+      kanji: どの証明書が必要ですか。
+      hiragana: どのしょうめいしょがひつようですか。
+      romaji: dono shoumeisho ga hitsuyou desuka.
+      english: Which certificate do you need?
+    choices:
+    - id: n2-certificate-dialogue-response-1
+      response:
+        kanji: 住民票を一通お願いいたします。
+        hiragana: じゅうみんひょうをいっつうおねがいいたします。
+        romaji: juuminhyou wo ittsuu o negai itashimasu.
+        english: One copy of my residence certificate, please.
+      feedback: Clear and appropriately formal.
+      nextNodeId: n2-certificate-dialogue-closing
+      scoreModifier:
+        hearts: 0
+        xp: 15
+    - id: n2-certificate-dialogue-response-2
+      response:
+        kanji: 住民票を拝見してください。
+        hiragana: じゅうみんひょうをはいけんしてください。
+        romaji: juuminhyou wo haiken shitekudasai.
+        english: Please humbly look at the residence certificate.
+      feedback: 拝見 is humble for your own looking, not a command to staff.
+      nextNodeId: n2-certificate-dialogue-closing
+      scoreModifier:
+        hearts: -1
+        xp: 0
+  - id: n2-certificate-dialogue-closing
+    speaker: Clerk
+    line:
+      kanji: 確認しました。ありがとうございます。
+      hiragana: かくにんしました。ありがとうございます。
+      romaji: kakuninshi mashita. arigatougozaimasu.
+      english: I confirmed it. Thank you very much.
+    choices: []
+- id: n2-address-change-dialogue
+  type: dialogue_branch
+  prompt: Explain the occasion for a procedure.
+  openingNodeId: n2-address-change-dialogue-opening
+  nodes:
+  - id: n2-address-change-dialogue-opening
+    speaker: Clerk
+    line:
+      kanji: 住所変更のきっかけは転入ですか。
+      hiragana: じゅうしょへんこうのきっかけはてんにゅうですか。
+      romaji: juushohenkou nokikkakeha tennyuu desuka.
+      english: Is the trigger for the address change a move-in?
+    choices:
+    - id: n2-address-change-dialogue-response-1
+      response:
+        kanji: 転入を契機に住所を変更します。
+        hiragana: てんにゅうをけいきにじゅうしょをへんこうします。
+        romaji: tennyuu wo keiki ni juusho wo henkou shimasu.
+        english: I will change my address due to moving in.
+      feedback: Good use of を契機に.
+      nextNodeId: n2-address-change-dialogue-closing
+      scoreModifier:
+        hearts: 0
+        xp: 15
+    - id: n2-address-change-dialogue-response-2
+      response:
+        kanji: 転入にめぐって住所を変更します。
+        hiragana: てんにゅうにめぐってじゅうしょをへんこうします。
+        romaji: tennyuu nimegutte juusho wo henkou shimasu.
+        english: I change my address around moving in.
+      feedback: をめぐって needs を and is not ideal for this trigger relationship.
+      nextNodeId: n2-address-change-dialogue-closing
+      scoreModifier:
+        hearts: -1
+        xp: 0
+  - id: n2-address-change-dialogue-closing
+    speaker: Clerk
+    line:
+      kanji: 確認しました。ありがとうございます。
+      hiragana: かくにんしました。ありがとうございます。
+      romaji: kakuninshi mashita. arigatougozaimasu.
+      english: I confirmed it. Thank you very much.
+    choices: []
+- id: n2-document-check-dialogue
+  type: dialogue_branch
+  prompt: Politely ask staff to review a form.
+  openingNodeId: n2-document-check-dialogue-opening
+  nodes:
+  - id: n2-document-check-dialogue-opening
+    speaker: Clerk
+    line:
+      kanji: 記入が終わりましたか。
+      hiragana: きにゅうがおわりましたか。
+      romaji: kinyuu ga owari mashitaka.
+      english: Have you finished filling it in?
+    choices:
+    - id: n2-document-check-dialogue-response-1
+      response:
+        kanji: はい、ご確認いただけますでしょうか。
+        hiragana: はい、ごかくにんいただけますでしょうか。
+        romaji: hai , go kakunin itadakemasudeshouka.
+        english: Yes, could you please check it?
+      feedback: Formal request to the staff.
+      nextNodeId: n2-document-check-dialogue-closing
+      scoreModifier:
+        hearts: 0
+        xp: 15
+    - id: n2-document-check-dialogue-response-2
+      response:
+        kanji: はい、拝見いただけますでしょうか。
+        hiragana: はい、はいけんいただけますでしょうか。
+        romaji: hai , haiken itadakemasudeshouka.
+        english: Yes, could you humbly look at it for me?
+      feedback: 拝見 is humble for the speaker’s looking, not the staff’s action.
+      nextNodeId: n2-document-check-dialogue-closing
+      scoreModifier:
+        hearts: -1
+        xp: 0
+  - id: n2-document-check-dialogue-closing
+    speaker: Clerk
+    line:
+      kanji: 確認しました。ありがとうございます。
+      hiragana: かくにんしました。ありがとうございます。
+      romaji: kakuninshi mashita. arigatougozaimasu.
+      english: I confirmed it. Thank you very much.
+    choices: []
+- id: n2-city-doc-o-particle
+  type: particle_sniper
+  prompt: Choose the particle for issuing a certificate.
+  target:
+    kanji: 住民票を発行します。
+    hiragana: じゅうみんひょうをはっこうします。
+    english: I issue a residence certificate.
+    romaji: juuminhyou wo hakkoushi masu.
+  beforeGap:
+    kanji: 住民票
     hiragana: じゅうみんひょう
     english: residence certificate
+    romaji: juuminhyou
+  afterGap:
+    kanji: 発行します。
+    hiragana: はっこうします。
+    english: issue
+    romaji: hakkoushi masu.
+  choices:
+  - particle: を
     romaji: tbd
-  - kanji: 転入届
-    hiragana: てんにゅうとどけ
-    english: moving-in notification
+    isCorrect: true
+    explanation: を marks the document being issued.
+    id: n2-city-doc-o-particle-choice-0
+    feedback: N/A
+  - particle: に
     romaji: tbd
-  - kanji: マイナンバー
-    hiragana: まいなんばー
-    english: My Number
+    isCorrect: false
+    explanation: に would not mark the issued document.
+    id: n2-city-doc-o-particle-choice-1
+    feedback: N/A
+  - particle: から
     romaji: tbd
-  - kanji: 手続き
+    isCorrect: false
+    explanation: から marks a source.
+    id: n2-city-doc-o-particle-choice-2
+    feedback: N/A
+- id: n2-process-o-megutte-particle
+  type: particle_sniper
+  prompt: Choose the particle in をめぐって.
+  target:
+    kanji: 手続きをめぐって確認が必要です。
+    hiragana: てつづきをめぐってかくにんがひつようです。
+    english: Confirmation is needed regarding the procedure.
+    romaji: tetsuzuki womegutte kakunin ga hitsuyou desu.
+  beforeGap:
+    kanji: 手続き
     hiragana: てつづき
     english: procedure
+    romaji: tetsuzuki
+  afterGap:
+    kanji: めぐって確認が必要です。
+    hiragana: めぐってかくにんがひつようです。
+    english: regarding it, confirmation is needed
+    romaji: megutte kakunin ga hitsuyou desu.
+  choices:
+  - particle: を
     romaji: tbd
-  - kanji: 印鑑
-    hiragana: いんかん
-    english: personal seal
+    isCorrect: true
+    explanation: をめぐって is the pattern for “centering around.”
+    id: n2-process-o-megutte-particle-choice-0
+    feedback: N/A
+  - particle: に
     romaji: tbd
-  - kanji: 発行
-    hiragana: はっこう
-    english: issuance
+    isCorrect: false
+    explanation: にめぐって is not the standard expression.
+    id: n2-process-o-megutte-particle-choice-1
+    feedback: N/A
+  - particle: で
     romaji: tbd
-practiceLines:
-  - kanji: 必要な書類を確認させていただけますか。
-    hiragana: ひつようなしょるいをかくにんさせていただけますか。
-    english: May I confirm the required documents?
-    romaji: tbd
-activities:
-  - id: n2-transfer-form-dialogue
-    type: dialogue_branch
-    prompt: Ask about municipal registration documents.
-    openingNodeId: n2-transfer-form-dialogue-opening
-    nodes:
-      - id: n2-transfer-form-dialogue-opening
-        speaker: Clerk
-        line:
-          kanji: 転入届の手続きですね。
-          hiragana: てんにゅうとどけのてつづきですね。
-          romaji: tennyu todoke no tetsuzuki desu ne.
-          english: This is for a moving-in notification procedure, correct?
-        choices:
-          - id: n2-transfer-form-dialogue-response-1
-            response:
-              kanji: 必要な書類を確認させていただけますか。
-              hiragana: ひつようなしょるいをかくにんさせていただけますか。
-              romaji: hitsuyo na shorui o kakunin sasete itadakemasu ka.
-              english: May I confirm the required documents?
-            feedback: Appropriate humble request for administrative help.
-            nextNodeId: n2-transfer-form-dialogue-closing
-            scoreModifier:
-              hearts: 0
-              xp: 15
-          - id: n2-transfer-form-dialogue-response-2
-            response:
-              kanji: 書類をご確認させられますか。
-              hiragana: しょるいをごかくにんさせられますか。
-              romaji: shorui o gokakunin saseraremasu ka.
-              english: Can I be made to honorifically confirm the documents?
-            feedback: This stacks honorific/humble/causative forms incorrectly.
-            nextNodeId: n2-transfer-form-dialogue-closing
-            scoreModifier:
-              hearts: -1
-              xp: 0
-      - id: n2-transfer-form-dialogue-closing
-        speaker: Clerk
-        line:
-          kanji: 確認しました。ありがとうございます。
-          hiragana: かくにんしました。ありがとうございます。
-          romaji: kakunin shimashita. arigato gozaimasu.
-          english: I confirmed it. Thank you very much.
-        choices: []
-  - id: n2-my-number-dialogue
-    type: dialogue_branch
-    prompt: Clarify a My Number card requirement.
-    openingNodeId: n2-my-number-dialogue-opening
-    nodes:
-      - id: n2-my-number-dialogue-opening
-        speaker: Clerk
-        line:
-          kanji: マイナンバーカードはお持ちですか。
-          hiragana: まいなんばーかーどはおもちですか。
-          romaji: mainanba kado wa omochi desu ka.
-          english: Do you have your My Number card?
-        choices:
-          - id: n2-my-number-dialogue-response-1
-            response:
-              kanji: はい、こちらにございます。
-              hiragana: はい、こちらにございます。
-              romaji: hai, kochira ni gozaimasu.
-              english: Yes, I have it here.
-            feedback: Polite and appropriate for the counter.
-            nextNodeId: n2-my-number-dialogue-closing
-            scoreModifier:
-              hearts: 0
-              xp: 15
-          - id: n2-my-number-dialogue-response-2
-            response:
-              kanji: はい、お持ちしております。
-              hiragana: はい、おもちしております。
-              romaji: hai, omochi shite orimasu.
-              english: Yes, I honorifically-humbly have it.
-            feedback: お持ち is often honorific for others; this self-reference is awkwardly
-              mixed.
-            nextNodeId: n2-my-number-dialogue-closing
-            scoreModifier:
-              hearts: -1
-              xp: 0
-      - id: n2-my-number-dialogue-closing
-        speaker: Clerk
-        line:
-          kanji: 確認しました。ありがとうございます。
-          hiragana: かくにんしました。ありがとうございます。
-          romaji: kakunin shimashita. arigato gozaimasu.
-          english: I confirmed it. Thank you very much.
-        choices: []
-  - id: n2-certificate-dialogue
-    type: dialogue_branch
-    prompt: Request a residence certificate.
-    openingNodeId: n2-certificate-dialogue-opening
-    nodes:
-      - id: n2-certificate-dialogue-opening
-        speaker: Clerk
-        line:
-          kanji: どの証明書が必要ですか。
-          hiragana: どのしょうめいしょがひつようですか。
-          romaji: dono shomeisho ga hitsuyo desu ka.
-          english: Which certificate do you need?
-        choices:
-          - id: n2-certificate-dialogue-response-1
-            response:
-              kanji: 住民票を一通お願いいたします。
-              hiragana: じゅうみんひょうをいっつうおねがいいたします。
-              romaji: juminhyo o ittsu onegai itashimasu.
-              english: One copy of my residence certificate, please.
-            feedback: Clear and appropriately formal.
-            nextNodeId: n2-certificate-dialogue-closing
-            scoreModifier:
-              hearts: 0
-              xp: 15
-          - id: n2-certificate-dialogue-response-2
-            response:
-              kanji: 住民票を拝見してください。
-              hiragana: じゅうみんひょうをはいけんしてください。
-              romaji: juminhyo o haiken shite kudasai.
-              english: Please humbly look at the residence certificate.
-            feedback: 拝見 is humble for your own looking, not a command to staff.
-            nextNodeId: n2-certificate-dialogue-closing
-            scoreModifier:
-              hearts: -1
-              xp: 0
-      - id: n2-certificate-dialogue-closing
-        speaker: Clerk
-        line:
-          kanji: 確認しました。ありがとうございます。
-          hiragana: かくにんしました。ありがとうございます。
-          romaji: kakunin shimashita. arigato gozaimasu.
-          english: I confirmed it. Thank you very much.
-        choices: []
-  - id: n2-address-change-dialogue
-    type: dialogue_branch
-    prompt: Explain the occasion for a procedure.
-    openingNodeId: n2-address-change-dialogue-opening
-    nodes:
-      - id: n2-address-change-dialogue-opening
-        speaker: Clerk
-        line:
-          kanji: 住所変更のきっかけは転入ですか。
-          hiragana: じゅうしょへんこうのきっかけはてんにゅうですか。
-          romaji: jusho henko no kikkake wa tennyu desu ka.
-          english: Is the trigger for the address change a move-in?
-        choices:
-          - id: n2-address-change-dialogue-response-1
-            response:
-              kanji: 転入を契機に住所を変更します。
-              hiragana: てんにゅうをけいきにじゅうしょをへんこうします。
-              romaji: tennyu o keiki ni jusho o henko shimasu.
-              english: I will change my address due to moving in.
-            feedback: Good use of を契機に.
-            nextNodeId: n2-address-change-dialogue-closing
-            scoreModifier:
-              hearts: 0
-              xp: 15
-          - id: n2-address-change-dialogue-response-2
-            response:
-              kanji: 転入にめぐって住所を変更します。
-              hiragana: てんにゅうにめぐってじゅうしょをへんこうします。
-              romaji: tennyu ni megutte jusho o henko shimasu.
-              english: I change my address around moving in.
-            feedback: をめぐって needs を and is not ideal for this trigger relationship.
-            nextNodeId: n2-address-change-dialogue-closing
-            scoreModifier:
-              hearts: -1
-              xp: 0
-      - id: n2-address-change-dialogue-closing
-        speaker: Clerk
-        line:
-          kanji: 確認しました。ありがとうございます。
-          hiragana: かくにんしました。ありがとうございます。
-          romaji: kakunin shimashita. arigato gozaimasu.
-          english: I confirmed it. Thank you very much.
-        choices: []
-  - id: n2-document-check-dialogue
-    type: dialogue_branch
-    prompt: Politely ask staff to review a form.
-    openingNodeId: n2-document-check-dialogue-opening
-    nodes:
-      - id: n2-document-check-dialogue-opening
-        speaker: Clerk
-        line:
-          kanji: 記入が終わりましたか。
-          hiragana: きにゅうがおわりましたか。
-          romaji: kinyu ga owarimashita ka.
-          english: Have you finished filling it in?
-        choices:
-          - id: n2-document-check-dialogue-response-1
-            response:
-              kanji: はい、ご確認いただけますでしょうか。
-              hiragana: はい、ごかくにんいただけますでしょうか。
-              romaji: hai, gokakunin itadakemasu desho ka.
-              english: Yes, could you please check it?
-            feedback: Formal request to the staff.
-            nextNodeId: n2-document-check-dialogue-closing
-            scoreModifier:
-              hearts: 0
-              xp: 15
-          - id: n2-document-check-dialogue-response-2
-            response:
-              kanji: はい、拝見いただけますでしょうか。
-              hiragana: はい、はいけんいただけますでしょうか。
-              romaji: hai, haiken itadakemasu desho ka.
-              english: Yes, could you humbly look at it for me?
-            feedback: 拝見 is humble for the speaker’s looking, not the staff’s action.
-            nextNodeId: n2-document-check-dialogue-closing
-            scoreModifier:
-              hearts: -1
-              xp: 0
-      - id: n2-document-check-dialogue-closing
-        speaker: Clerk
-        line:
-          kanji: 確認しました。ありがとうございます。
-          hiragana: かくにんしました。ありがとうございます。
-          romaji: kakunin shimashita. arigato gozaimasu.
-          english: I confirmed it. Thank you very much.
-        choices: []
-  - id: n2-city-doc-o-particle
-    type: particle_sniper
-    prompt: Choose the particle for issuing a certificate.
-    target:
-      kanji: 住民票を発行します。
-      hiragana: じゅうみんひょうをはっこうします。
-      english: I issue a residence certificate.
-      romaji: tbd
-    beforeGap:
-      kanji: 住民票
-      hiragana: じゅうみんひょう
-      english: residence certificate
-      romaji: tbd
-    afterGap:
-      kanji: 発行します。
-      hiragana: はっこうします。
-      english: issue
-      romaji: tbd
-    choices:
-      - particle: を
-        romaji: o
-        isCorrect: true
-        explanation: を marks the document being issued.
-        id: n2-city-doc-o-particle-choice-0
-        feedback: N/A
-      - particle: に
-        romaji: ni
-        isCorrect: false
-        explanation: に would not mark the issued document.
-        id: n2-city-doc-o-particle-choice-1
-        feedback: N/A
-      - particle: から
-        romaji: kara
-        isCorrect: false
-        explanation: から marks a source.
-        id: n2-city-doc-o-particle-choice-2
-        feedback: N/A
-  - id: n2-process-o-megutte-particle
-    type: particle_sniper
-    prompt: Choose the particle in をめぐって.
-    target:
-      kanji: 手続きをめぐって確認が必要です。
-      hiragana: てつづきをめぐってかくにんがひつようです。
-      english: Confirmation is needed regarding the procedure.
-      romaji: tbd
-    beforeGap:
-      kanji: 手続き
-      hiragana: てつづき
-      english: procedure
-      romaji: tbd
-    afterGap:
-      kanji: めぐって確認が必要です。
-      hiragana: めぐってかくにんがひつようです。
-      english: regarding it, confirmation is needed
-      romaji: tbd
-    choices:
-      - particle: を
-        romaji: o
-        isCorrect: true
-        explanation: をめぐって is the pattern for “centering around.”
-        id: n2-process-o-megutte-particle-choice-0
-        feedback: N/A
-      - particle: に
-        romaji: ni
-        isCorrect: false
-        explanation: にめぐって is not the standard expression.
-        id: n2-process-o-megutte-particle-choice-1
-        feedback: N/A
-      - particle: で
-        romaji: de
-        isCorrect: false
-        explanation: で does not form をめぐって.
-        id: n2-process-o-megutte-particle-choice-2
-        feedback: N/A
-  - id: n2-city-hall-reading
-    type: reading_matrix
+    isCorrect: false
+    explanation: で does not form をめぐって.
+    id: n2-process-o-megutte-particle-choice-2
+    feedback: N/A
+- id: n2-city-hall-reading
+  type: reading_matrix
+  prompt: Identify documents needed for city hall.
+  passage:
+  - kanji: 転入届には、本人確認書類とマイナンバーカードが必要です。
+    hiragana: てんにゅうとどけには、ほんにんかくにんしょるいとまいなんばーかーどがひつようです。
+    english: For a moving-in notification, identity documents and a My Number card
+      are required.
+    romaji: tennyuutodoke niha , honnin kakuninsho rui to mainanbaakaado ga hitsuyou
+      desu.
+  questions:
+  - id: n2-city-hall-reading-question
+    line:
+      kanji: 何が必要ですか。
+      hiragana: なにがひつようですか。
+      english: What is required?
+      romaji: nani ga hitsuyou desuka.
     prompt: Identify documents needed for city hall.
-    passage:
-      - kanji: 転入届には、本人確認書類とマイナンバーカードが必要です。
-        hiragana: てんにゅうとどけには、ほんにんかくにんしょるいとまいなんばーかーどがひつようです。
-        english: For a moving-in notification, identity documents and a My Number card
-          are required.
-        romaji: tbd
-    questions:
-      - id: n2-city-hall-reading-question
-        line:
-          kanji: 何が必要ですか。
-          hiragana: なにがひつようですか。
-          english: What is required?
-          romaji: tbd
-        prompt: Identify documents needed for city hall.
-        options:
-          - id: n2-city-hall-reading-correct
-            choice:
-              kanji: 本人確認書類とマイナンバーカードです。
-              hiragana: ほんにんかくにんしょるいとまいなんばーかーどです。
-              english: Identity documents and a My Number card.
-              romaji: tbd
-            isCorrect: true
-            feedback: Correct; both are required.
-          - id: n2-city-hall-reading-distractor-1
-            choice:
-              kanji: 名刺と自己PRです。
-              hiragana: めいしとじこぴーあーるです。
-              english: Business cards and self-promotion.
-              romaji: tbd
-            isCorrect: false
-            feedback: These do not match the municipal form.
-          - id: n2-city-hall-reading-distractor-2
-            choice:
-              kanji: 朝食券と鍵です。
-              hiragana: ちょうしょくけんとかぎです。
-              english: A breakfast ticket and key.
-              romaji: tbd
-            isCorrect: false
-            feedback: These are hotel items.
-  - id: n2-seal-reading
-    type: reading_matrix
+    options:
+    - id: n2-city-hall-reading-correct
+      choice:
+        kanji: 本人確認書類とマイナンバーカードです。
+        hiragana: ほんにんかくにんしょるいとまいなんばーかーどです。
+        english: Identity documents and a My Number card.
+        romaji: honnin kakuninsho rui to mainanbaakaado desu.
+      isCorrect: true
+      feedback: Correct; both are required.
+    - id: n2-city-hall-reading-distractor-1
+      choice:
+        kanji: 名刺と自己PRです。
+        hiragana: めいしとじこぴーあーるです。
+        english: Business cards and self-promotion.
+        romaji: meishi to jiko PR desu.
+      isCorrect: false
+      feedback: These do not match the municipal form.
+    - id: n2-city-hall-reading-distractor-2
+      choice:
+        kanji: 朝食券と鍵です。
+        hiragana: ちょうしょくけんとかぎです。
+        english: A breakfast ticket and key.
+        romaji: choushoku ken to kagi desu.
+      isCorrect: false
+      feedback: These are hotel items.
+- id: n2-seal-reading
+  type: reading_matrix
+  prompt: Identify when a seal is needed.
+  passage:
+  - kanji: 印鑑が必要な手続きもあるため、窓口で確認してください。
+    hiragana: いんかんがひつようなてつづきもあるため、まどぐちでかくにんしてください。
+    english: Some procedures require a seal, so please confirm at the counter.
+    romaji: inkan ga hitsuyou na tetsuzuki moarutame , madoguchi de kakuninshi tekudasai.
+  questions:
+  - id: n2-seal-reading-question
+    line:
+      kanji: どこで確認しますか。
+      hiragana: どこでかくにんしますか。
+      english: Where should you confirm?
+      romaji: dokode kakuninshi masuka.
     prompt: Identify when a seal is needed.
-    passage:
-      - kanji: 印鑑が必要な手続きもあるため、窓口で確認してください。
-        hiragana: いんかんがひつようなてつづきもあるため、まどぐちでかくにんしてください。
-        english: Some procedures require a seal, so please confirm at the counter.
-        romaji: tbd
-    questions:
-      - id: n2-seal-reading-question
-        line:
-          kanji: どこで確認しますか。
-          hiragana: どこでかくにんしますか。
-          english: Where should you confirm?
-          romaji: tbd
-        prompt: Identify when a seal is needed.
-        options:
-          - id: n2-seal-reading-correct
-            choice:
-              kanji: 窓口で確認します。
-              hiragana: まどぐちでかくにんします。
-              english: Confirm at the counter.
-              romaji: tbd
-            isCorrect: true
-            feedback: Correct; 窓口で is stated.
-          - id: n2-seal-reading-distractor-1
-            choice:
-              kanji: 面接で確認します。
-              hiragana: めんせつでかくにんします。
-              english: Confirm at the interview.
-              romaji: tbd
-            isCorrect: false
-            feedback: This is a different setting.
-          - id: n2-seal-reading-distractor-2
-            choice:
-              kanji: 会議室で確認します。
-              hiragana: かいぎしつでかくにんします。
-              english: Confirm in the meeting room.
-              romaji: tbd
-            isCorrect: false
-            feedback: The passage says counter, not meeting room.
+    options:
+    - id: n2-seal-reading-correct
+      choice:
+        kanji: 窓口で確認します。
+        hiragana: まどぐちでかくにんします。
+        english: Confirm at the counter.
+        romaji: madoguchi de kakuninshi masu.
+      isCorrect: true
+      feedback: Correct; 窓口で is stated.
+    - id: n2-seal-reading-distractor-1
+      choice:
+        kanji: 面接で確認します。
+        hiragana: めんせつでかくにんします。
+        english: Confirm at the interview.
+        romaji: mensetsu de kakuninshi masu.
+      isCorrect: false
+      feedback: This is a different setting.
+    - id: n2-seal-reading-distractor-2
+      choice:
+        kanji: 会議室で確認します。
+        hiragana: かいぎしつでかくにんします。
+        english: Confirm in the meeting room.
+        romaji: kaigishitsu de kakuninshi masu.
+      isCorrect: false
+      feedback: The passage says counter, not meeting room.

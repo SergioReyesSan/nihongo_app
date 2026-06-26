@@ -3,407 +3,406 @@ level: N5
 title: Feeling Sick (体調不良)
 scenario: Describing various symptoms or illnesses when you are not feeling well.
 canDoStatements:
-  - Express that you have certain symptoms or illnesses using (~ga arimasu).
+- Express that you have certain symptoms or illnesses using (~ga arimasu).
 culturalNotes:
-  - When telling someone you are sick, it is common to list your symptoms
-    clearly.
+- When telling someone you are sick, it is common to list your symptoms clearly.
 grammarDetails:
-  - pattern: ～があります
-    meaning: To have (a symptom/illness)
-    example:
+- pattern: ～があります
+  meaning: To have (a symptom/illness)
+  example:
+    kanji: 熱があります。
+    hiragana: ねつがあります。
+    english: I have a fever.
+    romaji: netsu gaarimasu.
+grammarPoints:
+- ～があります
+vocabulary:
+- kanji: 風邪
+  hiragana: かぜ
+  english: cold
+  romaji: kaze
+- kanji: 熱
+  hiragana: ねつ
+  english: fever
+  romaji: netsu
+- kanji: 頭痛
+  hiragana: ずつう
+  english: headache
+  romaji: zutsuu
+- kanji: 腹痛
+  hiragana: ふくつう
+  english: stomachache
+  romaji: fukutsuu
+- kanji: 咳
+  hiragana: せき
+  english: cough
+  romaji: seki
+- kanji: 喉
+  hiragana: のど
+  english: throat
+  romaji: nodo
+- kanji: 痛み
+  hiragana: いたみ
+  english: pain
+  romaji: itami
+- kanji: 吐き気
+  hiragana: はきけ
+  english: nausea
+  romaji: hakike
+- kanji: 鼻水
+  hiragana: はなみず
+  english: runny nose
+  romaji: hanamizu
+- kanji: 筋肉痛
+  hiragana: きんにくつう
+  english: muscle pain
+  romaji: kinnikutsuu
+- kanji: 倦怠感
+  hiragana: けんたいかん
+  english: fatigue/malaise
+  romaji: kentaikan
+- kanji: が
+  hiragana: が
+  english: (subject marker)
+  romaji: ga
+practiceLines:
+- kanji: 熱があります。
+  hiragana: ねつがあります。
+  english: I have a fever.
+  romaji: netsu gaarimasu.
+- kanji: 風邪があります。
+  hiragana: かぜがあります。
+  english: I have a cold.
+  romaji: kaze gaarimasu.
+- kanji: 頭痛があります。
+  hiragana: ずつうがあります。
+  english: I have a headache.
+  romaji: zutsuu gaarimasu.
+- kanji: 腹痛があります。
+  hiragana: ふくつうがあります。
+  english: I have a stomachache.
+  romaji: fukutsuu gaarimasu.
+- kanji: 咳があります。
+  hiragana: せきがあります。
+  english: I have a cough.
+  romaji: seki gaarimasu.
+- kanji: 喉の痛みがあります。
+  hiragana: のどのいたみがあります。
+  english: I have a sore throat.
+  romaji: nodo no itami gaarimasu.
+- kanji: 吐き気があります。
+  hiragana: はきけがあります。
+  english: I have nausea.
+  romaji: hakike gaarimasu.
+- kanji: 鼻水があります。
+  hiragana: はなみずがあります。
+  english: I have a runny nose.
+  romaji: hanamizu gaarimasu.
+- kanji: 筋肉痛があります。
+  hiragana: きんにくつうがあります。
+  english: I have muscle pain.
+  romaji: kinnikutsuu gaarimasu.
+- kanji: 倦怠感があります。
+  hiragana: けんたいかんがあります。
+  english: I have fatigue.
+  romaji: kentaikan gaarimasu.
+activities:
+- id: n5-62-fever-choice
+  type: multiple_choice
+  prompt: How do you say "I have a fever?"
+  options:
+  - id: opt-1
+    choice:
       kanji: 熱があります。
       hiragana: ねつがあります。
       english: I have a fever.
-      romaji: tbd
-grammarPoints:
-  - ～があります
-vocabulary:
-  - kanji: 風邪
-    hiragana: かぜ
-    english: cold
-    romaji: tbd
-  - kanji: 熱
-    hiragana: ねつ
-    english: fever
-    romaji: tbd
-  - kanji: 頭痛
-    hiragana: ずつう
-    english: headache
-    romaji: tbd
-  - kanji: 腹痛
-    hiragana: ふくつう
-    english: stomachache
-    romaji: tbd
-  - kanji: 咳
-    hiragana: せき
-    english: cough
-    romaji: tbd
-  - kanji: 喉
-    hiragana: のど
-    english: throat
-    romaji: tbd
-  - kanji: 痛み
-    hiragana: いたみ
-    english: pain
-    romaji: tbd
-  - kanji: 吐き気
-    hiragana: はきけ
-    english: nausea
-    romaji: tbd
-  - kanji: 鼻水
-    hiragana: はなみず
-    english: runny nose
-    romaji: tbd
-  - kanji: 筋肉痛
-    hiragana: きんにくつう
-    english: muscle pain
-    romaji: tbd
-  - kanji: 倦怠感
-    hiragana: けんたいかん
-    english: fatigue/malaise
-    romaji: tbd
-  - kanji: が
-    hiragana: が
-    english: (subject marker)
-    romaji: tbd
-practiceLines:
-  - kanji: 熱があります。
-    hiragana: ねつがあります。
-    english: I have a fever.
-    romaji: tbd
-  - kanji: 風邪があります。
+      romaji: netsu gaarimasu.
+    isCorrect: true
+    feedback: Correct!
+  - id: opt-2
+    choice:
+      kanji: 熱をします。
+      hiragana: ねつをします。
+      english: I do fever.
+      romaji: netsu woshimasu.
+    isCorrect: false
+    feedback: Incorrect. Use が (ga) with あります (arimasu).
+  - id: opt-3
+    choice:
+      kanji: 熱です。
+      hiragana: ねつです。
+      english: It is a fever.
+      romaji: netsu desu.
+    isCorrect: false
+    feedback: Incorrect. While understandable, "I have a fever" is more natural with
+      あります.
+- id: n5-62-cold-builder
+  type: sentence_builder
+  prompt: Build "I have a cold."
+  target:
+    kanji: 風邪があります。
     hiragana: かぜがあります。
     english: I have a cold.
-    romaji: tbd
-  - kanji: 頭痛があります。
+    romaji: kaze gaarimasu.
+  tokens:
+  - id: t1
+    line:
+      kanji: 風邪が
+      hiragana: かぜが
+      english: cold (subject)
+      romaji: kaze ga
+  - id: t2
+    line:
+      kanji: あります。
+      hiragana: あります。
+      english: have/there is.
+      romaji: arimasu.
+  solutionTokenIds:
+  - t1
+  - t2
+  feedback: Good job!
+- id: n5-62-headache-particle
+  type: particle_sniper
+  prompt: Choose the correct particle for "I have a headache."
+  target:
+    kanji: 頭痛があります。
     hiragana: ずつうがあります。
     english: I have a headache.
+    romaji: zutsuu gaarimasu.
+  beforeGap:
+    kanji: 頭痛
+    hiragana: ずつう
+    english: headache
+    romaji: zutsuu
+  afterGap:
+    kanji: あります。
+    hiragana: あります。
+    english: have/there is.
+    romaji: arimasu.
+  choices:
+  - particle: が
     romaji: tbd
-  - kanji: 腹痛があります。
-    hiragana: ふくつうがあります。
-    english: I have a stomachache.
+    isCorrect: true
+    explanation: が (ga) marks the subject.
+    id: n5-62-p1-0
+    feedback: N/A
+  - particle: を
     romaji: tbd
-  - kanji: 咳があります。
+    isCorrect: false
+    explanation: を (o) marks the object.
+    id: n5-62-p1-1
+    feedback: N/A
+  - particle: は
+    romaji: tbd
+    isCorrect: false
+    explanation: は (wa) marks the topic.
+    id: n5-62-p1-2
+    feedback: N/A
+- id: n5-62-stomach-choice
+  type: multiple_choice
+  prompt: Which one means "I have a stomachache?"
+  options:
+  - id: opt-1
+    choice:
+      kanji: 腹痛があります。
+      hiragana: ふくつうがあります。
+      english: I have a stomachache.
+      romaji: fukutsuu gaarimasu.
+    isCorrect: true
+    feedback: Correct!
+  - id: opt-2
+    choice:
+      kanji: 腹痛をします。
+      hiragana: ふくつうをします。
+      english: I do a stomachache.
+      romaji: fukutsuu woshimasu.
+    isCorrect: false
+    feedback: Incorrect. Use が (ga) with あります (arimasu).
+  - id: opt-3
+    choice:
+      kanji: 腹痛です。
+      hiragana: ふくつうです。
+      english: It is a stomachache.
+      romaji: fukutsuu desu.
+    isCorrect: false
+    feedback: Incorrect. While understandable, あります is more common.
+- id: n5-62-cough-builder
+  type: sentence_builder
+  prompt: Build "I have a cough."
+  target:
+    kanji: 咳があります。
     hiragana: せきがあります。
     english: I have a cough.
-    romaji: tbd
-  - kanji: 喉の痛みがあります。
-    hiragana: のどのいたみがあります。
-    english: I have a sore throat.
-    romaji: tbd
-  - kanji: 吐き気があります。
+    romaji: seki gaarimasu.
+  tokens:
+  - id: t1
+    line:
+      kanji: 咳が
+      hiragana: せきが
+      english: cough (subject)
+      romaji: seki ga
+  - id: t2
+    line:
+      kanji: あります。
+      hiragana: あります。
+      english: have/there is.
+      romaji: arimasu.
+  solutionTokenIds:
+  - t1
+  - t2
+  feedback: Well done!
+- id: n5-62-nausea-particle
+  type: particle_sniper
+  prompt: Choose the correct particle for "I have nausea."
+  target:
+    kanji: 吐き気があります。
     hiragana: はきけがあります。
     english: I have nausea.
+    romaji: hakike gaarimasu.
+  beforeGap:
+    kanji: 吐き気
+    hiragana: はきけ
+    english: nausea
+    romaji: hakike
+  afterGap:
+    kanji: あります。
+    hiragana: あります。
+    english: have/there is.
+    romaji: arimasu.
+  choices:
+  - particle: が
     romaji: tbd
-  - kanji: 鼻水があります。
-    hiragana: はなみずがあります。
-    english: I have a runny nose.
+    isCorrect: true
+    explanation: が (ga) marks the subject.
+    id: n5-62-p2-0
+    feedback: N/A
+  - particle: を
     romaji: tbd
-  - kanji: 筋肉痛があります。
+    isCorrect: false
+    explanation: を (o) marks the object.
+    id: n5-62-p2-1
+    feedback: N/A
+  - particle: は
+    romaji: tbd
+    isCorrect: false
+    explanation: は (wa) marks the topic.
+    id: n5-62-p2-2
+    feedback: N/A
+- id: n5-62-runny-nose-choice
+  type: multiple_choice
+  prompt: Which sentence means "I have a runny nose?"
+  options:
+  - id: opt-1
+    choice:
+      kanji: 鼻水があります。
+      hiragana: はなみずがあります。
+      english: I have a runny nose.
+      romaji: hanamizu gaarimasu.
+    isCorrect: true
+    feedback: Correct!
+  - id: opt-2
+    choice:
+      kanji: 鼻水がいます。
+      hiragana: はなみずがいます。
+      english: There is a runny nose (living).
+      romaji: hanamizu gaimasu.
+    isCorrect: false
+    feedback: Incorrect. います (imasu) is for living things.
+  - id: opt-3
+    choice:
+      kanji: 鼻水がでした。
+      hiragana: はなみずがでした。
+      english: There was a runny nose.
+      romaji: hanamizu gadeshita.
+    isCorrect: false
+    feedback: Incorrect. This is not a common way to express it.
+- id: n5-62-muscle-builder
+  type: sentence_builder
+  prompt: Build "I have muscle pain."
+  target:
+    kanji: 筋肉痛があります。
     hiragana: きんにくつうがあります。
     english: I have muscle pain.
+    romaji: kinnikutsuu gaarimasu.
+  tokens:
+  - id: t1
+    line:
+      kanji: 筋肉痛が
+      hiragana: きんにくつうが
+      english: muscle pain (subject)
+      romaji: kinnikutsuu ga
+  - id: t2
+    line:
+      kanji: あります。
+      hiragana: あります。
+      english: have/there is.
+      romaji: arimasu.
+  solutionTokenIds:
+  - t1
+  - t2
+  feedback: Nice!
+- id: n5-62-sore-throat-particle
+  type: particle_sniper
+  prompt: Choose the correct particle for "I have a sore throat."
+  target:
+    kanji: 喉の痛みがあります。
+    hiragana: のどのいたみがあります。
+    english: I have a sore throat.
+    romaji: nodo no itami gaarimasu.
+  beforeGap:
+    kanji: 喉の痛み
+    hiragana: のどのいたみ
+    english: sore throat
+    romaji: nodo no itami
+  afterGap:
+    kanji: あります。
+    hiragana: あります。
+    english: have/there is.
+    romaji: arimasu.
+  choices:
+  - particle: が
     romaji: tbd
-  - kanji: 倦怠感があります。
-    hiragana: けんたいかんがあります。
-    english: I have fatigue.
+    isCorrect: true
+    explanation: が (ga) marks the subject.
+    id: n5-62-p3-0
+    feedback: N/A
+  - particle: を
     romaji: tbd
-activities:
-  - id: n5-62-fever-choice
-    type: multiple_choice
-    prompt: How do you say "I have a fever?"
-    options:
-      - id: opt-1
-        choice:
-          kanji: 熱があります。
-          hiragana: ねつがあります。
-          english: I have a fever.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: opt-2
-        choice:
-          kanji: 熱をします。
-          hiragana: ねつをします。
-          english: I do fever.
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect. Use が (ga) with あります (arimasu).
-      - id: opt-3
-        choice:
-          kanji: 熱です。
-          hiragana: ねつです。
-          english: It is a fever.
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect. While understandable, "I have a fever" is more natural with
-          あります.
-  - id: n5-62-cold-builder
-    type: sentence_builder
-    prompt: Build "I have a cold."
-    target:
-      kanji: 風邪があります。
-      hiragana: かぜがあります。
-      english: I have a cold.
-      romaji: tbd
-    tokens:
-      - id: t1
-        line:
-          kanji: 風邪が
-          hiragana: かぜが
-          english: cold (subject)
-          romaji: tbd
-      - id: t2
-        line:
-          kanji: あります。
-          hiragana: あります。
-          english: have/there is.
-          romaji: tbd
-    solutionTokenIds:
-      - t1
-      - t2
-    feedback: Good job!
-  - id: n5-62-headache-particle
-    type: particle_sniper
-    prompt: Choose the correct particle for "I have a headache."
-    target:
-      kanji: 頭痛があります。
-      hiragana: ずつうがあります。
-      english: I have a headache.
-      romaji: tbd
-    beforeGap:
-      kanji: 頭痛
-      hiragana: ずつう
-      english: headache
-      romaji: tbd
-    afterGap:
-      kanji: あります。
-      hiragana: あります。
-      english: have/there is.
-      romaji: tbd
-    choices:
-      - particle: が
-        romaji: ga
-        isCorrect: true
-        explanation: が (ga) marks the subject.
-        id: n5-62-p1-0
-        feedback: N/A
-      - particle: を
-        romaji: o
-        isCorrect: false
-        explanation: を (o) marks the object.
-        id: n5-62-p1-1
-        feedback: N/A
-      - particle: は
-        romaji: wa
-        isCorrect: false
-        explanation: は (wa) marks the topic.
-        id: n5-62-p1-2
-        feedback: N/A
-  - id: n5-62-stomach-choice
-    type: multiple_choice
-    prompt: Which one means "I have a stomachache?"
-    options:
-      - id: opt-1
-        choice:
-          kanji: 腹痛があります。
-          hiragana: ふくつうがあります。
-          english: I have a stomachache.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: opt-2
-        choice:
-          kanji: 腹痛をします。
-          hiragana: ふくつうをします。
-          english: I do a stomachache.
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect. Use が (ga) with あります (arimasu).
-      - id: opt-3
-        choice:
-          kanji: 腹痛です。
-          hiragana: ふくつうです。
-          english: It is a stomachache.
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect. While understandable, あります is more common.
-  - id: n5-62-cough-builder
-    type: sentence_builder
-    prompt: Build "I have a cough."
-    target:
-      kanji: 咳があります。
-      hiragana: せきがあります。
-      english: I have a cough.
-      romaji: tbd
-    tokens:
-      - id: t1
-        line:
-          kanji: 咳が
-          hiragana: せきが
-          english: cough (subject)
-          romaji: tbd
-      - id: t2
-        line:
-          kanji: あります。
-          hiragana: あります。
-          english: have/there is.
-          romaji: tbd
-    solutionTokenIds:
-      - t1
-      - t2
-    feedback: Well done!
-  - id: n5-62-nausea-particle
-    type: particle_sniper
-    prompt: Choose the correct particle for "I have nausea."
-    target:
-      kanji: 吐き気があります。
-      hiragana: はきけがあります。
-      english: I have nausea.
-      romaji: tbd
-    beforeGap:
-      kanji: 吐き気
-      hiragana: はきけ
-      english: nausea
-      romaji: tbd
-    afterGap:
-      kanji: あります。
-      hiragana: あります。
-      english: have/there is.
-      romaji: tbd
-    choices:
-      - particle: が
-        romaji: ga
-        isCorrect: true
-        explanation: が (ga) marks the subject.
-        id: n5-62-p2-0
-        feedback: N/A
-      - particle: を
-        romaji: o
-        isCorrect: false
-        explanation: を (o) marks the object.
-        id: n5-62-p2-1
-        feedback: N/A
-      - particle: は
-        romaji: wa
-        isCorrect: false
-        explanation: は (wa) marks the topic.
-        id: n5-62-p2-2
-        feedback: N/A
-  - id: n5-62-runny-nose-choice
-    type: multiple_choice
-    prompt: Which sentence means "I have a runny nose?"
-    options:
-      - id: opt-1
-        choice:
-          kanji: 鼻水があります。
-          hiragana: はなみずがあります。
-          english: I have a runny nose.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: opt-2
-        choice:
-          kanji: 鼻水がいます。
-          hiragana: はなみずがいます。
-          english: There is a runny nose (living).
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect. います (imasu) is for living things.
-      - id: opt-3
-        choice:
-          kanji: 鼻水がでした。
-          hiragana: はなみずがでした。
-          english: There was a runny nose.
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect. This is not a common way to express it.
-  - id: n5-62-muscle-builder
-    type: sentence_builder
-    prompt: Build "I have muscle pain."
-    target:
-      kanji: 筋肉痛があります。
-      hiragana: きんにくつうがあります。
-      english: I have muscle pain.
-      romaji: tbd
-    tokens:
-      - id: t1
-        line:
-          kanji: 筋肉痛が
-          hiragana: きんにくつうが
-          english: muscle pain (subject)
-          romaji: tbd
-      - id: t2
-        line:
-          kanji: あります。
-          hiragana: あります。
-          english: have/there is.
-          romaji: tbd
-    solutionTokenIds:
-      - t1
-      - t2
-    feedback: Nice!
-  - id: n5-62-sore-throat-particle
-    type: particle_sniper
-    prompt: Choose the correct particle for "I have a sore throat."
-    target:
-      kanji: 喉の痛みがあります。
-      hiragana: のどのいたみがあります。
-      english: I have a sore throat.
-      romaji: tbd
-    beforeGap:
-      kanji: 喉の痛み
-      hiragana: のどのいたみ
-      english: sore throat
-      romaji: tbd
-    afterGap:
-      kanji: あります。
-      hiragana: あります。
-      english: have/there is.
-      romaji: tbd
-    choices:
-      - particle: が
-        romaji: ga
-        isCorrect: true
-        explanation: が (ga) marks the subject.
-        id: n5-62-p3-0
-        feedback: N/A
-      - particle: を
-        romaji: o
-        isCorrect: false
-        explanation: を (o) marks the object.
-        id: n5-62-p3-1
-        feedback: N/A
-      - particle: に
-        romaji: ni
-        isCorrect: false
-        explanation: に (ni) marks a location or time.
-        id: n5-62-p3-2
-        feedback: N/A
-  - id: n5-62-fatigue-choice
-    type: multiple_choice
-    prompt: Which one means "I have fatigue?"
-    options:
-      - id: opt-1
-        choice:
-          kanji: 倦怠感があります。
-          hiragana: けんたいかんがあります。
-          english: I have fatigue.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: opt-2
-        choice:
-          kanji: 倦怠感をします。
-          hiragana: けんたいかんをします。
-          english: I do fatigue.
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect. Use が (ga) with あります (arimasu).
-      - id: opt-3
-        choice:
-          kanji: 倦怠感です。
-          hiragana: けんたいかんです。
-          english: It is fatigue.
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect. While understandable, あります is more common.
+    isCorrect: false
+    explanation: を (o) marks the object.
+    id: n5-62-p3-1
+    feedback: N/A
+  - particle: に
+    romaji: tbd
+    isCorrect: false
+    explanation: に (ni) marks a location or time.
+    id: n5-62-p3-2
+    feedback: N/A
+- id: n5-62-fatigue-choice
+  type: multiple_choice
+  prompt: Which one means "I have fatigue?"
+  options:
+  - id: opt-1
+    choice:
+      kanji: 倦怠感があります。
+      hiragana: けんたいかんがあります。
+      english: I have fatigue.
+      romaji: kentaikan gaarimasu.
+    isCorrect: true
+    feedback: Correct!
+  - id: opt-2
+    choice:
+      kanji: 倦怠感をします。
+      hiragana: けんたいかんをします。
+      english: I do fatigue.
+      romaji: kentaikan woshimasu.
+    isCorrect: false
+    feedback: Incorrect. Use が (ga) with あります (arimasu).
+  - id: opt-3
+    choice:
+      kanji: 倦怠感です。
+      hiragana: けんたいかんです。
+      english: It is fatigue.
+      romaji: kentaikan desu.
+    isCorrect: false
+    feedback: Incorrect. While understandable, あります is more common.

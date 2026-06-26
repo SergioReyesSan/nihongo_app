@@ -3,371 +3,371 @@ level: N5
 title: Seasons (季節)
 scenario: Talking about your favorite seasons and the weather associated with them.
 canDoStatements:
-  - Name the four seasons.
-  - Express preferences using ～が好きです.
+- Name the four seasons.
+- Express preferences using ～が好きです.
 culturalNotes:
-  - Japan has four distinct seasons, and people often talk about them.
+- Japan has four distinct seasons, and people often talk about them.
 grammarDetails:
-  - pattern: ～が好きです
-    meaning: To like ~
-    example:
-      kanji: 春が好きです。
-      hiragana: はるがすきです。
-      english: I like spring.
-      romaji: tbd
-grammarPoints:
-  - ～が好きです
-vocabulary:
-  - kanji: 春
-    hiragana: はる
-    english: spring
-    romaji: tbd
-  - kanji: 夏
-    hiragana: なつ
-    english: summer
-    romaji: tbd
-  - kanji: 秋
-    hiragana: あき
-    english: autumn
-    romaji: tbd
-  - kanji: 冬
-    hiragana: ふゆ
-    english: winter
-    romaji: tbd
-  - kanji: 暑い
-    hiragana: あつい
-    english: hot
-    romaji: tbd
-  - kanji: 寒い
-    hiragana: さむい
-    english: cold
-    romaji: tbd
-  - kanji: 好き
-    hiragana: すき
-    english: like
-    romaji: tbd
-  - kanji: 季節
-    hiragana: きせつ
-    english: season
-    romaji: tbd
-  - kanji: 天気
-    hiragana: てんき
-    english: weather
-    romaji: tbd
-  - kanji: 暖かい
-    hiragana: あたたかい
-    english: warm
-    romaji: tbd
-practiceLines:
-  - kanji: 春が好きです。
+- pattern: ～が好きです
+  meaning: To like ~
+  example:
+    kanji: 春が好きです。
     hiragana: はるがすきです。
     english: I like spring.
-    romaji: tbd
-  - kanji: 夏は暑いです。
+    romaji: haru ga suki desu.
+grammarPoints:
+- ～が好きです
+vocabulary:
+- kanji: 春
+  hiragana: はる
+  english: spring
+  romaji: haru
+- kanji: 夏
+  hiragana: なつ
+  english: summer
+  romaji: natsu
+- kanji: 秋
+  hiragana: あき
+  english: autumn
+  romaji: aki
+- kanji: 冬
+  hiragana: ふゆ
+  english: winter
+  romaji: fuyu
+- kanji: 暑い
+  hiragana: あつい
+  english: hot
+  romaji: atsui
+- kanji: 寒い
+  hiragana: さむい
+  english: cold
+  romaji: samui
+- kanji: 好き
+  hiragana: すき
+  english: like
+  romaji: suki
+- kanji: 季節
+  hiragana: きせつ
+  english: season
+  romaji: kisetsu
+- kanji: 天気
+  hiragana: てんき
+  english: weather
+  romaji: tenki
+- kanji: 暖かい
+  hiragana: あたたかい
+  english: warm
+  romaji: atatakai
+practiceLines:
+- kanji: 春が好きです。
+  hiragana: はるがすきです。
+  english: I like spring.
+  romaji: haru ga suki desu.
+- kanji: 夏は暑いです。
+  hiragana: なつはあついです。
+  english: Summer is hot.
+  romaji: natsu ha atsui desu.
+- kanji: 秋が好きです。
+  hiragana: あきがすきです。
+  english: I like autumn.
+  romaji: aki ga suki desu.
+- kanji: 冬は寒いです。
+  hiragana: ふゆはさむいです。
+  english: Winter is cold.
+  romaji: fuyu ha samui desu.
+- kanji: 夏は楽しいです。
+  hiragana: なつはたのしいです。
+  english: Summer is fun.
+  romaji: natsu ha tanoshii desu.
+- kanji: 春は暖かいです。
+  hiragana: はるはあたたかいです。
+  english: Spring is warm.
+  romaji: haru ha atatakai desu.
+- kanji: 私は秋が好きです。
+  hiragana: わたしはあきがすきです。
+  english: I like autumn.
+  romaji: watashi ha aki ga suki desu.
+- kanji: 季節は何が好きですか。
+  hiragana: きせつはなにがすきですか。
+  english: What season do you like?
+  romaji: kisetsu ha nani ga suki desuka.
+- kanji: 冬はとても寒いです。
+  hiragana: ふゆはとてもさむいです。
+  english: Winter is very cold.
+  romaji: fuyu hatotemo samui desu.
+- kanji: 夏が大好きです。
+  hiragana: なつがだいすきです。
+  english: I love summer.
+  romaji: natsu ga daisuki desu.
+activities:
+- id: n5-47-spring-choice
+  type: multiple_choice
+  prompt: Choose the word for "spring".
+  options:
+  - id: opt-spring-correct
+    choice:
+      kanji: 春
+      hiragana: はる
+      english: spring
+      romaji: haru
+    isCorrect: true
+    feedback: Correct! 春 (haru) is spring.
+  - id: opt-spring-distractor-1
+    choice:
+      kanji: 夏
+      hiragana: なつ
+      english: summer
+      romaji: natsu
+    isCorrect: false
+    feedback: Incorrect. 夏 (natsu) is summer.
+  - id: opt-spring-distractor-2
+    choice:
+      kanji: 秋
+      hiragana: あき
+      english: autumn
+      romaji: aki
+    isCorrect: false
+    feedback: Incorrect. 秋 (aki) is autumn.
+- id: n5-47-summer-hot-builder
+  type: sentence_builder
+  prompt: Build_  Summer is hot.
+  target:
+    kanji: 夏は暑いです。
     hiragana: なつはあついです。
     english: Summer is hot.
-    romaji: tbd
-  - kanji: 秋が好きです。
+    romaji: natsu ha atsui desu.
+  tokens:
+  - id: t1
+    line:
+      kanji: 夏は
+      hiragana: なつは
+      english: summer is
+      romaji: natsu ha
+  - id: t2
+    line:
+      kanji: 暑いです。
+      hiragana: あついです。
+      english: hot.
+      romaji: atsui desu.
+  solutionTokenIds:
+  - t1
+  - t2
+  feedback: Good!
+- id: n5-47-winter-cold-choice
+  type: multiple_choice
+  prompt: Which one means "Winter is cold"?
+  options:
+  - id: n5-47-winter-cold-correct
+    choice:
+      kanji: 冬は寒いです。
+      hiragana: ふゆはさむいです。
+      english: Winter is cold.
+      romaji: fuyu ha samui desu.
+    isCorrect: true
+    feedback: Correct!
+  - id: n5-47-winter-cold-distractor-1
+    choice:
+      kanji: 冬は暑いです。
+      hiragana: ふゆはあついです。
+      english: Winter is hot.
+      romaji: fuyu ha atsui desu.
+    isCorrect: false
+    feedback: Winter is not hot!
+  - id: n5-47-winter-cold-distractor-2
+    choice:
+      kanji: 夏は寒いです。
+      hiragana: なつはさむいです。
+      english: Summer is cold.
+      romaji: natsu ha samui desu.
+    isCorrect: false
+    feedback: Summer is not cold.
+- id: n5-47-like-autumn-builder
+  type: sentence_builder
+  prompt: Build_  I like autumn.
+  target:
+    kanji: 秋が好きです。
     hiragana: あきがすきです。
     english: I like autumn.
-    romaji: tbd
-  - kanji: 冬は寒いです。
-    hiragana: ふゆはさむいです。
-    english: Winter is cold.
-    romaji: tbd
-  - kanji: 夏は楽しいです。
-    hiragana: なつはたのしいです。
-    english: Summer is fun.
-    romaji: tbd
-  - kanji: 春は暖かいです。
-    hiragana: はるはあたたかいです。
-    english: Spring is warm.
-    romaji: tbd
-  - kanji: 私は秋が好きです。
-    hiragana: わたしはあきがすきです。
-    english: I like autumn.
-    romaji: tbd
-  - kanji: 季節は何が好きですか。
-    hiragana: きせつはなにがすきですか。
-    english: What season do you like?
-    romaji: tbd
-  - kanji: 冬はとても寒いです。
-    hiragana: ふゆはとてもさむいです。
-    english: Winter is very cold.
-    romaji: tbd
-  - kanji: 夏が大好きです。
-    hiragana: なつがだいすきです。
-    english: I love summer.
-    romaji: tbd
-activities:
-  - id: n5-47-spring-choice
-    type: multiple_choice
-    prompt: Choose the word for "spring".
-    options:
-      - id: opt-spring-correct
-        choice:
-          kanji: 春
-          hiragana: はる
-          english: spring
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct! 春 (haru) is spring.
-      - id: opt-spring-distractor-1
-        choice:
-          kanji: 夏
-          hiragana: なつ
-          english: summer
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect. 夏 (natsu) is summer.
-      - id: opt-spring-distractor-2
-        choice:
-          kanji: 秋
-          hiragana: あき
-          english: autumn
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect. 秋 (aki) is autumn.
-  - id: n5-47-summer-hot-builder
-    type: sentence_builder
-    prompt: Build_  Summer is hot.
-    target:
-      kanji: 夏は暑いです。
-      hiragana: なつはあついです。
-      english: Summer is hot.
-      romaji: tbd
-    tokens:
-      - id: t1
-        line:
-          kanji: 夏は
-          hiragana: なつは
-          english: summer is
-          romaji: tbd
-      - id: t2
-        line:
-          kanji: 暑いです。
-          hiragana: あついです。
-          english: hot.
-          romaji: tbd
-    solutionTokenIds:
-      - t1
-      - t2
-    feedback: Good!
-  - id: n5-47-winter-cold-choice
-    type: multiple_choice
-    prompt: Which one means "Winter is cold"?
-    options:
-      - id: n5-47-winter-cold-correct
-        choice:
-          kanji: 冬は寒いです。
-          hiragana: ふゆはさむいです。
-          english: Winter is cold.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: n5-47-winter-cold-distractor-1
-        choice:
-          kanji: 冬は暑いです。
-          hiragana: ふゆはあついです。
-          english: Winter is hot.
-          romaji: tbd
-        isCorrect: false
-        feedback: Winter is not hot!
-      - id: n5-47-winter-cold-distractor-2
-        choice:
-          kanji: 夏は寒いです。
-          hiragana: なつはさむいです。
-          english: Summer is cold.
-          romaji: tbd
-        isCorrect: false
-        feedback: Summer is not cold.
-  - id: n5-47-like-autumn-builder
-    type: sentence_builder
-    prompt: Build_  I like autumn.
-    target:
-      kanji: 秋が好きです。
-      hiragana: あきがすきです。
-      english: I like autumn.
-      romaji: tbd
-    tokens:
-      - id: t1
-        line:
-          kanji: 秋が
-          hiragana: あきが
-          english: autumn
-          romaji: tbd
-      - id: t2
-        line:
-          kanji: 好きです。
-          hiragana: すきです。
-          english: like.
-          romaji: tbd
-    solutionTokenIds:
-      - t1
-      - t2
+    romaji: aki ga suki desu.
+  tokens:
+  - id: t1
+    line:
+      kanji: 秋が
+      hiragana: あきが
+      english: autumn
+      romaji: aki ga
+  - id: t2
+    line:
+      kanji: 好きです。
+      hiragana: すきです。
+      english: like.
+      romaji: suki desu.
+  solutionTokenIds:
+  - t1
+  - t2
+  feedback: Correct!
+- id: n5-47-spring-warm-choice
+  type: multiple_choice
+  prompt: Choose "Spring is warm."
+  options:
+  - id: n5-47-spring-warm-correct
+    choice:
+      kanji: 春は暖かいです。
+      hiragana: はるはあたたかいです。
+      english: Spring is warm.
+      romaji: haru ha atatakai desu.
+    isCorrect: true
     feedback: Correct!
-  - id: n5-47-spring-warm-choice
-    type: multiple_choice
-    prompt: Choose "Spring is warm."
-    options:
-      - id: n5-47-spring-warm-correct
-        choice:
-          kanji: 春は暖かいです。
-          hiragana: はるはあたたかいです。
-          english: Spring is warm.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: n5-47-spring-warm-distractor-1
-        choice:
-          kanji: 春は暑いです。
-          hiragana: はるはあついです。
-          english: Spring is hot.
-          romaji: tbd
-        isCorrect: false
-        feedback: Spring is usually warm, not hot.
-      - id: n5-47-spring-warm-distractor-2
-        choice:
-          kanji: 春は寒いです。
-          hiragana: はるはさむいです。
-          english: Spring is cold.
-          romaji: tbd
-        isCorrect: false
-        feedback: Spring is warmer than winter.
-  - id: n5-47-autumn-choice
-    type: multiple_choice
-    prompt: How do you say "autumn"?
-    options:
-      - id: n5-47-autumn-correct
-        choice:
-          kanji: 秋
-          hiragana: あき
-          english: autumn
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: n5-47-autumn-distractor-1
-        choice:
-          kanji: 春
-          hiragana: はる
-          english: spring
-          romaji: tbd
-        isCorrect: false
-        feedback: That is spring.
-      - id: n5-47-autumn-distractor-2
-        choice:
-          kanji: 冬
-          hiragana: ふゆ
-          english: winter
-          romaji: tbd
-        isCorrect: false
-        feedback: That is winter.
-  - id: n5-47-like-summer-builder
-    type: sentence_builder
-    prompt: Build_  I like summer.
-    target:
-      kanji: 夏が好きです。
-      hiragana: なつがすきです。
-      english: I like summer.
-      romaji: tbd
-    tokens:
-      - id: t1
-        line:
-          kanji: 夏が
-          hiragana: なつが
-          english: summer
-          romaji: tbd
-      - id: t2
-        line:
-          kanji: 好きです。
-          hiragana: すきです。
-          english: like.
-          romaji: tbd
-    solutionTokenIds:
-      - t1
-      - t2
-    feedback: Nice!
-  - id: n5-47-weather-choice
-    type: multiple_choice
-    prompt: Choose "weather".
-    options:
-      - id: n5-47-weather-correct
-        choice:
-          kanji: 天気
-          hiragana: てんき
-          english: weather
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: n5-47-weather-distractor-1
-        choice:
-          kanji: 季節
-          hiragana: きせつ
-          english: season
-          romaji: tbd
-        isCorrect: false
-        feedback: That is season.
-      - id: n5-47-weather-distractor-2
-        choice:
-          kanji: 春
-          hiragana: はる
-          english: spring
-          romaji: tbd
-        isCorrect: false
-        feedback: That is spring.
-  - id: n5-47-cold-choice
-    type: multiple_choice
-    prompt: How do you say "cold"?
-    options:
-      - id: n5-47-cold-correct
-        choice:
-          kanji: 寒い
-          hiragana: さむい
-          english: cold
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: n5-47-cold-distractor-1
-        choice:
-          kanji: 暑い
-          hiragana: あつい
-          english: hot
-          romaji: tbd
-        isCorrect: false
-        feedback: That is hot.
-      - id: n5-47-cold-distractor-2
-        choice:
-          kanji: 暖かい
-          hiragana: あたたかい
-          english: warm
-          romaji: tbd
-        isCorrect: false
-        feedback: That is warm.
-  - id: n5-47-winter-choice
-    type: multiple_choice
-    prompt: Choose "winter".
-    options:
-      - id: n5-47-winter-correct
-        choice:
-          kanji: 冬
-          hiragana: ふゆ
-          english: winter
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: n5-47-winter-distractor-1
-        choice:
-          kanji: 春
-          hiragana: はる
-          english: spring
-          romaji: tbd
-        isCorrect: false
-        feedback: That is spring.
-      - id: n5-47-winter-distractor-2
-        choice:
-          kanji: 夏
-          hiragana: なつ
-          english: summer
-          romaji: tbd
-        isCorrect: false
-        feedback: That is summer.
+  - id: n5-47-spring-warm-distractor-1
+    choice:
+      kanji: 春は暑いです。
+      hiragana: はるはあついです。
+      english: Spring is hot.
+      romaji: haru ha atsui desu.
+    isCorrect: false
+    feedback: Spring is usually warm, not hot.
+  - id: n5-47-spring-warm-distractor-2
+    choice:
+      kanji: 春は寒いです。
+      hiragana: はるはさむいです。
+      english: Spring is cold.
+      romaji: haru ha samui desu.
+    isCorrect: false
+    feedback: Spring is warmer than winter.
+- id: n5-47-autumn-choice
+  type: multiple_choice
+  prompt: How do you say "autumn"?
+  options:
+  - id: n5-47-autumn-correct
+    choice:
+      kanji: 秋
+      hiragana: あき
+      english: autumn
+      romaji: aki
+    isCorrect: true
+    feedback: Correct!
+  - id: n5-47-autumn-distractor-1
+    choice:
+      kanji: 春
+      hiragana: はる
+      english: spring
+      romaji: haru
+    isCorrect: false
+    feedback: That is spring.
+  - id: n5-47-autumn-distractor-2
+    choice:
+      kanji: 冬
+      hiragana: ふゆ
+      english: winter
+      romaji: fuyu
+    isCorrect: false
+    feedback: That is winter.
+- id: n5-47-like-summer-builder
+  type: sentence_builder
+  prompt: Build_  I like summer.
+  target:
+    kanji: 夏が好きです。
+    hiragana: なつがすきです。
+    english: I like summer.
+    romaji: natsu ga suki desu.
+  tokens:
+  - id: t1
+    line:
+      kanji: 夏が
+      hiragana: なつが
+      english: summer
+      romaji: natsu ga
+  - id: t2
+    line:
+      kanji: 好きです。
+      hiragana: すきです。
+      english: like.
+      romaji: suki desu.
+  solutionTokenIds:
+  - t1
+  - t2
+  feedback: Nice!
+- id: n5-47-weather-choice
+  type: multiple_choice
+  prompt: Choose "weather".
+  options:
+  - id: n5-47-weather-correct
+    choice:
+      kanji: 天気
+      hiragana: てんき
+      english: weather
+      romaji: tenki
+    isCorrect: true
+    feedback: Correct!
+  - id: n5-47-weather-distractor-1
+    choice:
+      kanji: 季節
+      hiragana: きせつ
+      english: season
+      romaji: kisetsu
+    isCorrect: false
+    feedback: That is season.
+  - id: n5-47-weather-distractor-2
+    choice:
+      kanji: 春
+      hiragana: はる
+      english: spring
+      romaji: haru
+    isCorrect: false
+    feedback: That is spring.
+- id: n5-47-cold-choice
+  type: multiple_choice
+  prompt: How do you say "cold"?
+  options:
+  - id: n5-47-cold-correct
+    choice:
+      kanji: 寒い
+      hiragana: さむい
+      english: cold
+      romaji: samui
+    isCorrect: true
+    feedback: Correct!
+  - id: n5-47-cold-distractor-1
+    choice:
+      kanji: 暑い
+      hiragana: あつい
+      english: hot
+      romaji: atsui
+    isCorrect: false
+    feedback: That is hot.
+  - id: n5-47-cold-distractor-2
+    choice:
+      kanji: 暖かい
+      hiragana: あたたかい
+      english: warm
+      romaji: atatakai
+    isCorrect: false
+    feedback: That is warm.
+- id: n5-47-winter-choice
+  type: multiple_choice
+  prompt: Choose "winter".
+  options:
+  - id: n5-47-winter-correct
+    choice:
+      kanji: 冬
+      hiragana: ふゆ
+      english: winter
+      romaji: fuyu
+    isCorrect: true
+    feedback: Correct!
+  - id: n5-47-winter-distractor-1
+    choice:
+      kanji: 春
+      hiragana: はる
+      english: spring
+      romaji: haru
+    isCorrect: false
+    feedback: That is spring.
+  - id: n5-47-winter-distractor-2
+    choice:
+      kanji: 夏
+      hiragana: なつ
+      english: summer
+      romaji: natsu
+    isCorrect: false
+    feedback: That is summer.

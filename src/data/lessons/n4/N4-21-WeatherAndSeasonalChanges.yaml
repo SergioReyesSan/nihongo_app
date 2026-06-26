@@ -3,427 +3,426 @@ level: N4
 title: Weather & Seasonal Changes (天気と季節の変化)
 scenario: Talking about the weather and the different seasons in Japan.
 canDoStatements:
-  - Describe the current weather.
-  - Mention the four seasons.
-  - Talk about seasonal activities.
+- Describe the current weather.
+- Mention the four seasons.
+- Talk about seasonal activities.
 culturalNotes:
-  - Japan has four distinct seasons, and each has its own unique food and
-    festivals.
+- Japan has four distinct seasons, and each has its own unique food and festivals.
 grammarDetails:
-  - pattern: (Weather Noun) です
-    meaning: It is [weather].
-    example:
-      kanji: 今日は晴れです。
-      hiragana: きょうははれです。
-      english: It is sunny today.
-      romaji: tbd
-  - pattern: (Season) です
-    meaning: It is [season].
-    example:
-      kanji: 春です。
-      hiragana: はるです。
-      english: It is spring.
-      romaji: tbd
-grammarPoints:
-  - Weather descriptions
-  - The four seasons
-vocabulary:
-  - kanji: 春
-    hiragana: はる
-    english: spring
-    romaji: tbd
-  - kanji: 夏
-    hiragana: なつ
-    english: summer
-    romaji: tbd
-  - kanji: 秋
-    hiragana: あき
-    english: autumn
-    romaji: tbd
-  - kanji: 冬
-    hiragana: ふゆ
-    english: winter
-    romaji: tbd
-  - kanji: 晴れ
-    hiragana: はれ
-    english: sunny weather
-    romaji: tbd
-  - kanji: 雨
-    hiragana: あめ
-    english: rain
-    romaji: tbd
-  - kanji: 曇り
-    hiragana: くもり
-    english: cloudy weather
-    romaji: tbd
-  - kanji: 雪
-    hiragana: ゆき
-    english: snow
-    romaji: tbd
-  - kanji: 天気
-    hiragana: てんき
-    english: weather
-    romaji: tbd
-  - kanji: 季節
-    hiragana: きせつ
-    english: season
-    romaji: tbd
-practiceLines:
-  - kanji: 今日は晴れです。
+- pattern: (Weather Noun) です
+  meaning: It is [weather].
+  example:
+    kanji: 今日は晴れです。
     hiragana: きょうははれです。
     english: It is sunny today.
-    romaji: tbd
-  - kanji: 明日は雨です。
+    romaji: konnichiha hare desu.
+- pattern: (Season) です
+  meaning: It is [season].
+  example:
+    kanji: 春です。
+    hiragana: はるです。
+    english: It is spring.
+    romaji: haru desu.
+grammarPoints:
+- Weather descriptions
+- The four seasons
+vocabulary:
+- kanji: 春
+  hiragana: はる
+  english: spring
+  romaji: haru
+- kanji: 夏
+  hiragana: なつ
+  english: summer
+  romaji: natsu
+- kanji: 秋
+  hiragana: あき
+  english: autumn
+  romaji: aki
+- kanji: 冬
+  hiragana: ふゆ
+  english: winter
+  romaji: fuyu
+- kanji: 晴れ
+  hiragana: はれ
+  english: sunny weather
+  romaji: hare
+- kanji: 雨
+  hiragana: あめ
+  english: rain
+  romaji: ame
+- kanji: 曇り
+  hiragana: くもり
+  english: cloudy weather
+  romaji: kumori
+- kanji: 雪
+  hiragana: ゆき
+  english: snow
+  romaji: yuki
+- kanji: 天気
+  hiragana: てんき
+  english: weather
+  romaji: tenki
+- kanji: 季節
+  hiragana: きせつ
+  english: season
+  romaji: kisetsu
+practiceLines:
+- kanji: 今日は晴れです。
+  hiragana: きょうははれです。
+  english: It is sunny today.
+  romaji: konnichiha hare desu.
+- kanji: 明日は雨です。
+  hiragana: あしたはあめです。
+  english: It will be rainy tomorrow.
+  romaji: ashita ha ame desu.
+- kanji: 今は冬です。
+  hiragana: いまはふゆです。
+  english: It is winter now.
+  romaji: ima ha fuyu desu.
+- kanji: 季節が好きです。
+  hiragana: きせつがすきです。
+  english: I like the seasons.
+  romaji: kisetsu ga suki desu.
+- kanji: 秋は涼しいです。
+  hiragana: あきはすずしいです。
+  english: Autumn is cool.
+  romaji: aki ha suzushii desu.
+- kanji: 夏は暑いです。
+  hiragana: なつはあついです。
+  english: Summer is hot.
+  romaji: natsu ha atsui desu.
+- kanji: 春は暖かいです。
+  hiragana: はるはあたたかいです。
+  english: Spring is warm.
+  romaji: haru ha atatakai desu.
+- kanji: 冬は寒いです。
+  hiragana: ふゆはさむいです。
+  english: Winter is cold.
+  romaji: fuyu ha samui desu.
+- kanji: 雪が降ります。
+  hiragana: ゆきがふります。
+  english: It snows.
+  romaji: yuki ga ori masu.
+- kanji: 雨が降っています。
+  hiragana: あめがふっています。
+  english: It is raining.
+  romaji: ame ga futsu teimasu.
+activities:
+- id: n4-21-weather-builder
+  type: sentence_builder
+  prompt: Build_ It is sunny today.
+  target:
+    kanji: 今日は晴れです。
+    hiragana: きょうははれです。
+    english: It is sunny today.
+    romaji: konnichiha hare desu.
+  tokens:
+  - id: n4-21-we-1
+    line:
+      kanji: 今日は
+      hiragana: きょうは
+      english: today (topic)
+      romaji: konnichiha
+  - id: n4-21-we-2
+    line:
+      kanji: 晴れです。
+      hiragana: はれです。
+      english: is sunny.
+      romaji: hare desu.
+  - id: n4-21-we-x
+    line:
+      kanji: 雨です。
+      hiragana: あめです。
+      english: is rainy.
+      romaji: ame desu.
+  solutionTokenIds:
+  - n4-21-we-1
+  - n4-21-we-2
+  feedback: Correct!
+- id: n4-21-rain-builder
+  type: sentence_builder
+  prompt: Build_ It will be rainy tomorrow.
+  target:
+    kanji: 明日は雨です。
     hiragana: あしたはあめです。
     english: It will be rainy tomorrow.
-    romaji: tbd
-  - kanji: 今は冬です。
-    hiragana: いまはふゆです。
-    english: It is winter now.
-    romaji: tbd
-  - kanji: 季節が好きです。
-    hiragana: きせつがすきです。
-    english: I like the seasons.
-    romaji: tbd
-  - kanji: 秋は涼しいです。
-    hiragana: あきはすずしいです。
-    english: Autumn is cool.
-    romaji: tbd
-  - kanji: 夏は暑いです。
-    hiragana: なつはあついです。
-    english: Summer is hot.
-    romaji: tbd
-  - kanji: 春は暖かいです。
-    hiragana: はるはあたたかいです。
-    english: Spring is warm.
-    romaji: tbd
-  - kanji: 冬は寒いです。
-    hiragana: ふゆはさむいです。
-    english: Winter is cold.
-    romaji: tbd
-  - kanji: 雪が降ります。
+    romaji: ashita ha ame desu.
+  tokens:
+  - id: n4-21-ra-1
+    line:
+      kanji: 明日は
+      hiragana: あしたは
+      english: tomorrow (topic)
+      romaji: ashita ha
+  - id: n4-21-ra-2
+    line:
+      kanji: 雨です。
+      hiragana: あめです。
+      english: is rain.
+      romaji: ame desu.
+  - id: n4-21-ra-x
+    line:
+      kanji: 晴れです。
+      hiragana: はれです。
+      english: is sunny.
+      romaji: hare desu.
+  solutionTokenIds:
+  - n4-21-ra-1
+  - n4-21-ra-2
+  feedback: Well done!
+- id: n4-21-season-choice
+  type: multiple_choice
+  prompt: Which season comes after Spring?
+  listeningCue:
+    kanji: 春の次は夏です。
+    hiragana: はるのつぎはなつです。
+    english: After spring is summer.
+    romaji: haru no tsugi ha natsu desu.
+  options:
+  - id: n4-21-se-c-0
+    choice:
+      kanji: 夏
+      hiragana: なつ
+      english: summer
+      romaji: natsu
+    isCorrect: true
+    feedback: Correct!
+  - id: n4-21-se-c-1
+    choice:
+      kanji: 秋
+      hiragana: あき
+      english: autumn
+      romaji: aki
+    isCorrect: false
+    feedback: Autumn comes after summer.
+  - id: n4-21-se-c-2
+    choice:
+      kanji: 冬
+      hiragana: ふゆ
+      english: winter
+      romaji: fuyu
+    isCorrect: false
+    feedback: Winter comes after autumn.
+- id: n4-21-snow-particle
+  type: particle_sniper
+  prompt: 'Choose the particle: Snow [ ] falls.'
+  target:
+    kanji: 雪が降ります。
     hiragana: ゆきがふります。
     english: It snows.
+    romaji: yuki ga ori masu.
+  beforeGap:
+    kanji: 雪
+    hiragana: ゆき
+    english: snow
+    romaji: yuki
+  afterGap:
+    kanji: 降ります。
+    hiragana: ふります。
+    english: falls.
+    romaji: ori masu.
+  choices:
+  - particle: が
     romaji: tbd
-  - kanji: 雨が降っています。
-    hiragana: あめがふっています。
-    english: It is raining.
+    isCorrect: true
+    explanation: が marks the subject (the thing that is doing the action).
+    id: n4-21-sn-p-0
+    feedback: N/A
+  - particle: を
     romaji: tbd
-activities:
-  - id: n4-21-weather-builder
-    type: sentence_builder
-    prompt: Build_ It is sunny today.
-    target:
-      kanji: 今日は晴れです。
-      hiragana: きょうははれです。
-      english: It is sunny today.
-      romaji: tbd
-    tokens:
-      - id: n4-21-we-1
-        line:
-          kanji: 今日は
-          hiragana: きょうは
-          english: today (topic)
-          romaji: tbd
-      - id: n4-21-we-2
-        line:
-          kanji: 晴れです。
-          hiragana: はれです。
-          english: is sunny.
-          romaji: tbd
-      - id: n4-21-we-x
-        line:
-          kanji: 雨です。
-          hiragana: あめです。
-          english: is rainy.
-          romaji: tbd
-    solutionTokenIds:
-      - n4-21-we-1
-      - n4-21-we-2
-    feedback: Correct!
-  - id: n4-21-rain-builder
-    type: sentence_builder
-    prompt: Build_ It will be rainy tomorrow.
-    target:
-      kanji: 明日は雨です。
-      hiragana: あしたはあめです。
-      english: It will be rainy tomorrow.
-      romaji: tbd
-    tokens:
-      - id: n4-21-ra-1
-        line:
-          kanji: 明日は
-          hiragana: あしたは
-          english: tomorrow (topic)
-          romaji: tbd
-      - id: n4-21-ra-2
-        line:
-          kanji: 雨です。
-          hiragana: あめです。
-          english: is rain.
-          romaji: tbd
-      - id: n4-21-ra-x
-        line:
-          kanji: 晴れです。
-          hiragana: はれです。
-          english: is sunny.
-          romaji: tbd
-    solutionTokenIds:
-      - n4-21-ra-1
-      - n4-21-ra-2
-    feedback: Well done!
-  - id: n4-21-season-choice
-    type: multiple_choice
-    prompt: Which season comes after Spring?
-    listeningCue:
-      kanji: 春の次は夏です。
-      hiragana: はるのつぎはなつです。
-      english: After spring is summer.
-      romaji: tbd
-    options:
-      - id: n4-21-se-c-0
-        choice:
-          kanji: 夏
-          hiragana: なつ
-          english: summer
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: n4-21-se-c-1
-        choice:
-          kanji: 秋
-          hiragana: あき
-          english: autumn
-          romaji: tbd
-        isCorrect: false
-        feedback: Autumn comes after summer.
-      - id: n4-21-se-c-2
-        choice:
-          kanji: 冬
-          hiragana: ふゆ
-          english: winter
-          romaji: tbd
-        isCorrect: false
-        feedback: Winter comes after autumn.
-  - id: n4-21-snow-particle
-    type: particle_sniper
-    prompt: "Choose the particle: Snow [ ] falls."
-    target:
-      kanji: 雪が降ります。
-      hiragana: ゆきがふります。
-      english: It snows.
-      romaji: tbd
-    beforeGap:
-      kanji: 雪
-      hiragana: ゆき
-      english: snow
-      romaji: tbd
-    afterGap:
-      kanji: 降ります。
-      hiragana: ふります。
-      english: falls.
-      romaji: tbd
-    choices:
-      - particle: が
-        romaji: ga
-        isCorrect: true
-        explanation: が marks the subject (the thing that is doing the action).
-        id: n4-21-sn-p-0
-        feedback: N/A
-      - particle: を
-        romaji: o
-        isCorrect: false
-        explanation: を marks the object.
-        id: n4-21-sn-p-1
-        feedback: N/A
-      - particle: は
-        romaji: wa
-        isCorrect: false
-        explanation: は is a topic marker.
-        id: n4-21-sn-p-2
-        feedback: N/A
-  - id: n4-21-spring-builder
-    type: sentence_builder
-    prompt: Build_ It is spring now.
-    target:
-      kanji: 今は春です。
-      hiragana: いまははるです。
-      english: It is spring now.
-      romaji: tbd
-    tokens:
-      - id: n4-21-sp-1
-        line:
-          kanji: 今は
-          hiragana: いまは
-          english: now (topic)
-          romaji: tbd
-      - id: n4-21-sp-2
-        line:
-          kanji: 春です。
-          hiragana: はるです。
-          english: is spring.
-          romaji: tbd
-      - id: n4-21-sp-x
-        line:
-          kanji: 夏です。
-          hiragana: なつです。
-          english: is summer.
-          romaji: tbd
-    solutionTokenIds:
-      - n4-21-sp-1
-      - n4-21-sp-2
-    feedback: Correct!
-  - id: n4-21-summer-choice
-    type: multiple_choice
-    prompt: Which sentence means 'Summer is hot'?
-    listeningCue:
+    isCorrect: false
+    explanation: を marks the object.
+    id: n4-21-sn-p-1
+    feedback: N/A
+  - particle: は
+    romaji: tbd
+    isCorrect: false
+    explanation: は is a topic marker.
+    id: n4-21-sn-p-2
+    feedback: N/A
+- id: n4-21-spring-builder
+  type: sentence_builder
+  prompt: Build_ It is spring now.
+  target:
+    kanji: 今は春です。
+    hiragana: いまははるです。
+    english: It is spring now.
+    romaji: ima ha haru desu.
+  tokens:
+  - id: n4-21-sp-1
+    line:
+      kanji: 今は
+      hiragana: いまは
+      english: now (topic)
+      romaji: ima ha
+  - id: n4-21-sp-2
+    line:
+      kanji: 春です。
+      hiragana: はるです。
+      english: is spring.
+      romaji: haru desu.
+  - id: n4-21-sp-x
+    line:
+      kanji: 夏です。
+      hiragana: なつです。
+      english: is summer.
+      romaji: natsu desu.
+  solutionTokenIds:
+  - n4-21-sp-1
+  - n4-21-sp-2
+  feedback: Correct!
+- id: n4-21-summer-choice
+  type: multiple_choice
+  prompt: Which sentence means 'Summer is hot'?
+  listeningCue:
+    kanji: 夏は暑いです。
+    hiragana: なつはあついです。
+    english: Summer is hot.
+    romaji: natsu ha atsui desu.
+  options:
+  - id: n4-21-su-c-0
+    choice:
       kanji: 夏は暑いです。
       hiragana: なつはあついです。
       english: Summer is hot.
-      romaji: tbd
-    options:
-      - id: n4-21-su-c-0
-        choice:
-          kanji: 夏は暑いです。
-          hiragana: なつはあついです。
-          english: Summer is hot.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: n4-21-su-c-1
-        choice:
-          kanji: 夏は寒いです。
-          hiragana: なつはさむいです。
-          english: Summer is cold.
-          romaji: tbd
-        isCorrect: false
-        feedback: Summer is usually hot.
-      - id: n4-21-su-c-2
-        choice:
-          kanji: 夏は涼しいです。
-          hiragana: なつはすずしいです。
-          english: Summer is cool.
-          romaji: tbd
-        isCorrect: false
-        feedback: This is the opposite.
-  - id: n4-21-autumn-builder
-    type: sentence_builder
-    prompt: Build_ Autumn is cool.
-    target:
-      kanji: 秋は涼しいです。
-      hiragana: あきはすずしいです。
-      english: Autumn is cool.
-      romaji: tbd
-    tokens:
-      - id: n4-21-au-1
-        line:
-          kanji: 秋は
-          hiragana: あきは
-          english: autumn (topic)
-          romaji: tbd
-      - id: n4-21-au-2
-        line:
-          kanji: 涼しいです。
-          hiragana: すずしいです。
-          english: is cool.
-          romaji: tbd
-      - id: n4-21-au-x
-        line:
-          kanji: 暑いです。
-          hiragana: あついです。
-          english: is hot.
-          romaji: tbd
-    solutionTokenIds:
-      - n4-21-au-1
-      - n4-21-au-2
+      romaji: natsu ha atsui desu.
+    isCorrect: true
     feedback: Correct!
-  - id: n4-21-winter-choice
-    type: multiple_choice
-    prompt: Which word means 'Winter'?
-    listeningCue:
-      kanji: 冬が好きです。
-      hiragana: ふゆがすきです。
-      english: I like winter.
-      romaji: tbd
-    options:
-      - id: n4-21-wi-c-0
-        choice:
-          kanji: 冬
-          hiragana: ふゆ
-          english: winter
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: n4-21-wi-c-1
-        choice:
-          kanji: 春
-          hiragana: はる
-          english: spring
-          romaji: tbd
-        isCorrect: false
-        feedback: This is spring.
-      - id: n4-21-wi-c-2
-        choice:
-          kanji: 夏
-          hiragana: なつ
-          english: summer
-          romaji: tbd
-        isCorrect: false
-        feedback: This is summer.
-  - id: n4-21-cloudy-builder
-    type: sentence_builder
-    prompt: Build_ It is cloudy.
-    target:
+  - id: n4-21-su-c-1
+    choice:
+      kanji: 夏は寒いです。
+      hiragana: なつはさむいです。
+      english: Summer is cold.
+      romaji: natsu ha samui desu.
+    isCorrect: false
+    feedback: Summer is usually hot.
+  - id: n4-21-su-c-2
+    choice:
+      kanji: 夏は涼しいです。
+      hiragana: なつはすずしいです。
+      english: Summer is cool.
+      romaji: natsu ha suzushii desu.
+    isCorrect: false
+    feedback: This is the opposite.
+- id: n4-21-autumn-builder
+  type: sentence_builder
+  prompt: Build_ Autumn is cool.
+  target:
+    kanji: 秋は涼しいです。
+    hiragana: あきはすずしいです。
+    english: Autumn is cool.
+    romaji: aki ha suzushii desu.
+  tokens:
+  - id: n4-21-au-1
+    line:
+      kanji: 秋は
+      hiragana: あきは
+      english: autumn (topic)
+      romaji: aki ha
+  - id: n4-21-au-2
+    line:
+      kanji: 涼しいです。
+      hiragana: すずしいです。
+      english: is cool.
+      romaji: suzushii desu.
+  - id: n4-21-au-x
+    line:
+      kanji: 暑いです。
+      hiragana: あついです。
+      english: is hot.
+      romaji: atsui desu.
+  solutionTokenIds:
+  - n4-21-au-1
+  - n4-21-au-2
+  feedback: Correct!
+- id: n4-21-winter-choice
+  type: multiple_choice
+  prompt: Which word means 'Winter'?
+  listeningCue:
+    kanji: 冬が好きです。
+    hiragana: ふゆがすきです。
+    english: I like winter.
+    romaji: fuyu ga suki desu.
+  options:
+  - id: n4-21-wi-c-0
+    choice:
+      kanji: 冬
+      hiragana: ふゆ
+      english: winter
+      romaji: fuyu
+    isCorrect: true
+    feedback: Correct!
+  - id: n4-21-wi-c-1
+    choice:
+      kanji: 春
+      hiragana: はる
+      english: spring
+      romaji: haru
+    isCorrect: false
+    feedback: This is spring.
+  - id: n4-21-wi-c-2
+    choice:
+      kanji: 夏
+      hiragana: なつ
+      english: summer
+      romaji: natsu
+    isCorrect: false
+    feedback: This is summer.
+- id: n4-21-cloudy-builder
+  type: sentence_builder
+  prompt: Build_ It is cloudy.
+  target:
+    kanji: 曇りです。
+    hiragana: くもりです。
+    english: It is cloudy.
+    romaji: kumori desu.
+  tokens:
+  - id: n4-21-cl-1
+    line:
       kanji: 曇りです。
       hiragana: くもりです。
-      english: It is cloudy.
-      romaji: tbd
-    tokens:
-      - id: n4-21-cl-1
-        line:
-          kanji: 曇りです。
-          hiragana: くもりです。
-          english: is cloudy.
-          romaji: tbd
-      - id: n4-21-cl-x
-        line:
-          kanji: 晴れです。
-          hiragana: はれです。
-          english: is sunny.
-          romaji: tbd
-    solutionTokenIds:
-      - n4-21-cl-1
+      english: is cloudy.
+      romaji: kumori desu.
+  - id: n4-21-cl-x
+    line:
+      kanji: 晴れです。
+      hiragana: はれです。
+      english: is sunny.
+      romaji: hare desu.
+  solutionTokenIds:
+  - n4-21-cl-1
+  feedback: Correct!
+- id: n4-21-season-choice-2
+  type: multiple_choice
+  prompt: Which season is usually the coldest?
+  listeningCue:
+    kanji: 冬は一番寒いです。
+    hiragana: ふゆはいちばんさむいです。
+    english: Winter is the coldest.
+    romaji: fuyu ha ichiban samui desu.
+  options:
+  - id: n4-21-co-c-0
+    choice:
+      kanji: 冬
+      hiragana: ふゆ
+      english: winter
+      romaji: fuyu
+    isCorrect: true
     feedback: Correct!
-  - id: n4-21-season-choice-2
-    type: multiple_choice
-    prompt: Which season is usually the coldest?
-    listeningCue:
-      kanji: 冬は一番寒いです。
-      hiragana: ふゆはいちばんさむいです。
-      english: Winter is the coldest.
-      romaji: tbd
-    options:
-      - id: n4-21-co-c-0
-        choice:
-          kanji: 冬
-          hiragana: ふゆ
-          english: winter
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: n4-21-co-c-1
-        choice:
-          kanji: 夏
-          hiragana: なつ
-          english: summer
-          romaji: tbd
-        isCorrect: false
-        feedback: Summer is the hottest.
-      - id: n4-21-co-c-2
-        choice:
-          kanji: 春
-          hiragana: はる
-          english: spring
-          romaji: tbd
-        isCorrect: false
-        feedback: Spring is warm.
+  - id: n4-21-co-c-1
+    choice:
+      kanji: 夏
+      hiragana: なつ
+      english: summer
+      romaji: natsu
+    isCorrect: false
+    feedback: Summer is the hottest.
+  - id: n4-21-co-c-2
+    choice:
+      kanji: 春
+      hiragana: はる
+      english: spring
+      romaji: haru
+    isCorrect: false
+    feedback: Spring is warm.

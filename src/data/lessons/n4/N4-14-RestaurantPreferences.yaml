@@ -1,449 +1,449 @@
 id: N4-14
 level: N4
 title: Restaurant Preferences (飲食店での好み)
-scenario: Customizing food orders by requesting specific amounts of ingredients
-  or levels of spice/sweetness.
+scenario: Customizing food orders by requesting specific amounts of ingredients or
+  levels of spice/sweetness.
 canDoStatements:
-  - Request a specific amount/style using ～にしてください.
-  - Express preferences like "less of" or "more of".
+- Request a specific amount/style using ～にしてください.
+- Express preferences like "less of" or "more of".
 culturalNotes:
-  - In Japanese restaurants, it is very common to customize dishes (e.g., "less
-    spice" or "more vegetables") using polite requests.
+- In Japanese restaurants, it is very common to customize dishes (e.g., "less spice"
+  or "more vegetables") using polite requests.
 grammarDetails:
-  - pattern: ～にしてください
-    meaning: Please make it [something] / Please go with [something].
-    example:
-      kanji: 辛さを少なめにしてください。
-      hiragana: からさをすくなめにしてください。
-      english: Please make the spiciness less.
-      romaji: tbd
-grammarPoints:
-  - ～にしてください
-vocabulary:
-  - kanji: 辛さ
-    hiragana: からさ
-    english: spiciness
-    romaji: tbd
-  - kanji: 甘さ
-    hiragana: あまさ
-    english: sweetness
-    romaji: tbd
-  - kanji: 少なめ
-    hiragana: すくなめ
-    english: a little / less
-    romaji: tbd
-  - kanji: 多め
-    hiragana: おおめ
-    english: a lot / more
-    romaji: tbd
-  - kanji: 苦手
-    hiragana: にがて
-    english: not good with / dislike
-    romaji: tbd
-  - kanji: おすすめ
-    hiragana: おすすめ
-    english: recommendation
-    romaji: tbd
-  - kanji: 辛い
-    hiragana: からい
-    english: spicy
-    romaji: tbd
-  - kanji: 甘い
-    hiragana: あまい
-    english: sweet
-    romaji: tbd
-  - kanji: 野菜
-    hiragana: やさい
-    english: vegetables
-    romaji: tbd
-  - kanji: 注文
-    hiragana: ちゅうもん
-    english: order
-    romaji: tbd
-practiceLines:
-  - kanji: 辛さを少なめにしてください。
+- pattern: ～にしてください
+  meaning: Please make it [something] / Please go with [something].
+  example:
+    kanji: 辛さを少なめにしてください。
     hiragana: からさをすくなめにしてください。
     english: Please make the spiciness less.
-    romaji: tbd
-  - kanji: 甘さを多めにしてください。
-    hiragana: あまさをおおめにしてください。
-    english: Please make it sweeter.
-    romaji: tbd
-  - kanji: 野菜を多めにしてください。
+    romaji: tsurasa wo sukuna menishitekudasai.
+grammarPoints:
+- ～にしてください
+vocabulary:
+- kanji: 辛さ
+  hiragana: からさ
+  english: spiciness
+  romaji: tsurasa
+- kanji: 甘さ
+  hiragana: あまさ
+  english: sweetness
+  romaji: amasa
+- kanji: 少なめ
+  hiragana: すくなめ
+  english: a little / less
+  romaji: sukuna me
+- kanji: 多め
+  hiragana: おおめ
+  english: a lot / more
+  romaji: oome
+- kanji: 苦手
+  hiragana: にがて
+  english: not good with / dislike
+  romaji: nigate
+- kanji: おすすめ
+  hiragana: おすすめ
+  english: recommendation
+  romaji: osusume
+- kanji: 辛い
+  hiragana: からい
+  english: spicy
+  romaji: tsurai
+- kanji: 甘い
+  hiragana: あまい
+  english: sweet
+  romaji: amai
+- kanji: 野菜
+  hiragana: やさい
+  english: vegetables
+  romaji: yasai
+- kanji: 注文
+  hiragana: ちゅうもん
+  english: order
+  romaji: chuumon
+practiceLines:
+- kanji: 辛さを少なめにしてください。
+  hiragana: からさをすくなめにしてください。
+  english: Please make the spiciness less.
+  romaji: tsurasa wo sukuna menishitekudasai.
+- kanji: 甘さを多めにしてください。
+  hiragana: あまさをおおめにしてください。
+  english: Please make it sweeter.
+  romaji: amasa wo oome nishitekudasai.
+- kanji: 野菜を多めにしてください。
+  hiragana: やさいをおおめにしてください。
+  english: Please give me more vegetables.
+  romaji: yasai wo oome nishitekudasai.
+- kanji: おすすめは何ですか。
+  hiragana: おすすめはなんですか。
+  english: What is your recommendation?
+  romaji: osusumeha nande suka.
+- kanji: 辛いのは苦手です。
+  hiragana: からいのはにがてです。
+  english: I am not good with spicy things.
+  romaji: tsurai noha nigate desu.
+- kanji: 甘いものが好きです。
+  hiragana: あまいものがすきです。
+  english: I like sweet things.
+  romaji: amai monoga suki desu.
+- kanji: 注文をお願いします。
+  hiragana: ちゅうもんをおねがいします。
+  english: I'd like to order, please.
+  romaji: chuumon woo negai shimasu.
+- kanji: 辛さを控えめにしてください。
+  hiragana: からさをひかえめにしてください。
+  english: Please keep the spiciness low.
+  romaji: tsurasa wo hikae menishitekudasai.
+- kanji: ご飯を多めにしてください。
+  hiragana: ごはんをおおめにしてください。
+  english: Please give me more rice.
+  romaji: go meshi wo oome nishitekudasai.
+- kanji: この料理は甘いです。
+  hiragana: このりょうりはあまいです。
+  english: This dish is sweet.
+  romaji: kono ryouri ha amai desu.
+activities:
+- id: n4-14-spicy-builder
+  type: sentence_builder
+  prompt: Build_ Please make the spiciness less.
+  target:
+    kanji: 辛さを少なめにしてください。
+    hiragana: からさをすくなめにしてください。
+    english: Please make the spiciness less.
+    romaji: tsurasa wo sukuna menishitekudasai.
+  tokens:
+  - id: n4-14-sp-1
+    line:
+      kanji: 辛さを
+      hiragana: からさを
+      english: spiciness (object)
+      romaji: tsurasa wo
+  - id: n4-14-sp-2
+    line:
+      kanji: 少なめに
+      hiragana: すくなめに
+      english: a little / less
+      romaji: sukuna meni
+  - id: n4-14-sp-3
+    line:
+      kanji: してください。
+      hiragana: してください。
+      english: please do.
+      romaji: shitekudasai.
+  - id: n4-14-sp-x
+    line:
+      kanji: してください。
+      hiragana: してください。
+      english: please do.
+      romaji: shitekudasai.
+  solutionTokenIds:
+  - n4-14-sp-1
+  - n4-14-sp-2
+  - n4-14-sp-3
+  feedback: Correct!
+- id: n4-14-veg-builder
+  type: sentence_builder
+  prompt: Build_ Please give me more vegetables.
+  target:
+    kanji: 野菜を多めにしてください。
     hiragana: やさいをおおめにしてください。
     english: Please give me more vegetables.
-    romaji: tbd
-  - kanji: おすすめは何ですか。
+    romaji: yasai wo oome nishitekudasai.
+  tokens:
+  - id: n4-14-vg-1
+    line:
+      kanji: 野菜を
+      hiragana: やさいを
+      english: vegetables (object)
+      romaji: yasai wo
+  - id: n4-14-vg-2
+    line:
+      kanji: 多めに
+      hiragana: おおめに
+      english: a lot / more
+      romaji: oome ni
+  - id: n4-14-vg-3
+    line:
+      kanji: してください。
+      hiragana: してください。
+      english: please do.
+      romaji: shitekudasai.
+  - id: n4-14-vg-x
+    line:
+      kanji: ください。
+      hiragana: ください。
+      english: please.
+      romaji: kudasai.
+  solutionTokenIds:
+  - n4-14-vg-1
+  - n4-14-vg-2
+  - n4-14-vg-3
+  feedback: Nice work!
+- id: n4-14-recommend-choice
+  type: multiple_choice
+  prompt: How do you ask for a recommendation in a restaurant?
+  listeningCue:
+    kanji: おすすめは何ですか。
     hiragana: おすすめはなんですか。
     english: What is your recommendation?
-    romaji: tbd
-  - kanji: 辛いのは苦手です。
-    hiragana: からいのはにがてです。
-    english: I am not good with spicy things.
-    romaji: tbd
-  - kanji: 甘いものが好きです。
-    hiragana: あまいものがすきです。
-    english: I like sweet things.
-    romaji: tbd
-  - kanji: 注文をお願いします。
-    hiragana: ちゅうもんをおねがいします。
-    english: I'd like to order, please.
-    romaji: tbd
-  - kanji: 辛さを控えめにしてください。
-    hiragana: からさをひかえめにしてください。
-    english: Please keep the spiciness low.
-    romaji: tbd
-  - kanji: ご飯を多めにしてください。
-    hiragana: ごはんをおおめにしてください。
-    english: Please give me more rice.
-    romaji: tbd
-  - kanji: この料理は甘いです。
-    hiragana: このりょうりはあまいです。
-    english: This dish is sweet.
-    romaji: tbd
-activities:
-  - id: n4-14-spicy-builder
-    type: sentence_builder
-    prompt: Build_ Please make the spiciness less.
-    target:
-      kanji: 辛さを少なめにしてください。
-      hiragana: からさをすくなめにしてください。
-      english: Please make the spiciness less.
-      romaji: tbd
-    tokens:
-      - id: n4-14-sp-1
-        line:
-          kanji: 辛さを
-          hiragana: からさを
-          english: spiciness (object)
-          romaji: tbd
-      - id: n4-14-sp-2
-        line:
-          kanji: 少なめに
-          hiragana: すくなめに
-          english: a little / less
-          romaji: tbd
-      - id: n4-14-sp-3
-        line:
-          kanji: してください。
-          hiragana: してください。
-          english: please do.
-          romaji: tbd
-      - id: n4-14-sp-x
-        line:
-          kanji: してください。
-          hiragana: してください。
-          english: please do.
-          romaji: tbd
-    solutionTokenIds:
-      - n4-14-sp-1
-      - n4-14-sp-2
-      - n4-14-sp-3
-    feedback: Correct!
-  - id: n4-14-veg-builder
-    type: sentence_builder
-    prompt: Build_ Please give me more vegetables.
-    target:
-      kanji: 野菜を多めにしてください。
-      hiragana: やさいをおおめにしてください。
-      english: Please give me more vegetables.
-      romaji: tbd
-    tokens:
-      - id: n4-14-vg-1
-        line:
-          kanji: 野菜を
-          hiragana: やさいを
-          english: vegetables (object)
-          romaji: tbd
-      - id: n4-14-vg-2
-        line:
-          kanji: 多めに
-          hiragana: おおめに
-          english: a lot / more
-          romaji: tbd
-      - id: n4-14-vg-3
-        line:
-          kanji: してください。
-          hiragana: してください。
-          english: please do.
-          romaji: tbd
-      - id: n4-14-vg-x
-        line:
-          kanji: ください。
-          hiragana: ください。
-          english: please.
-          romaji: tbd
-    solutionTokenIds:
-      - n4-14-vg-1
-      - n4-14-vg-2
-      - n4-14-vg-3
-    feedback: Nice work!
-  - id: n4-14-recommend-choice
-    type: multiple_choice
-    prompt: How do you ask for a recommendation in a restaurant?
-    listeningCue:
+    romaji: osusumeha nande suka.
+  options:
+  - id: n4-14-rc-c-0
+    choice:
       kanji: おすすめは何ですか。
       hiragana: おすすめはなんですか。
       english: What is your recommendation?
-      romaji: tbd
-    options:
-      - id: n4-14-rc-c-0
-        choice:
-          kanji: おすすめは何ですか。
-          hiragana: おすすめはなんですか。
-          english: What is your recommendation?
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: n4-14-rc-c-1
-        choice:
-          kanji: 何がおすすめですか。
-          hiragana: なにがおすすめですか。
-          english: What is recommended?
-          romaji: tbd
-        isCorrect: false
-        feedback: While correct, it's not the exact phrase.
-  - id: n4-14-spicy-choice
-    type: multiple_choice
-    prompt: If someone asks you 'Do you like spicy food?' and you want to say you
-      are not good with it, which is most polite?
-    listeningCue:
+      romaji: osusumeha nande suka.
+    isCorrect: true
+    feedback: Correct!
+  - id: n4-14-rc-c-1
+    choice:
+      kanji: 何がおすすめですか。
+      hiragana: なにがおすすめですか。
+      english: What is recommended?
+      romaji: nani gaosusumedesuka.
+    isCorrect: false
+    feedback: While correct, it's not the exact phrase.
+- id: n4-14-spicy-choice
+  type: multiple_choice
+  prompt: If someone asks you 'Do you like spicy food?' and you want to say you are
+    not good with it, which is most polite?
+  listeningCue:
+    kanji: 辛いのは苦手です。
+    hiragana: からいのはにがてです。
+    english: I am not good with spicy things.
+    romaji: tsurai noha nigate desu.
+  options:
+  - id: n4-14-sp-c-0
+    choice:
       kanji: 辛いのは苦手です。
       hiragana: からいのはにがてです。
       english: I am not good with spicy things.
-      romaji: tbd
-    options:
-      - id: n4-14-sp-c-0
-        choice:
-          kanji: 辛いのは苦手です。
-          hiragana: からいのはにがてです。
-          english: I am not good with spicy things.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: n4-14-sp-c-1
-        choice:
-          kanji: 辛いのは嫌いです。
-          hiragana: からいのはきらいです。
-          english: I hate spicy things.
-          romaji: tbd
-        isCorrect: false
-        feedback: This is a bit too blunt.
-      - id: n4-14-sp-c-2
-        choice:
-          kanji: 辛いのは好きです。
-          hiragana: からいのはすきです。
-          english: I like spicy things.
-          romaji: tbd
-        isCorrect: false
-        feedback: This is the opposite meaning.
-  - id: n4-14-sweet-builder
-    type: sentence_builder
-    prompt: Build_ Please make it sweeter.
-    target:
-      kanji: 甘さを多めにしてください。
-      hiragana: あまさをおおめにしてください。
-      english: Please make it sweeter.
-      romaji: tbd
-    tokens:
-      - id: n4-14-sw-1
-        line:
-          kanji: 甘さを
-          hiragana: あまさを
-          english: sweetness (object)
-          romaji: tbd
-      - id: n4-14-sw-2
-        line:
-          kanji: 多めに
-          hiragana: おおめに
-          english: a lot / more
-          romaji: tbd
-      - id: n4-14-sw-3
-        line:
-          kanji: してください。
-          hiragana: してください。
-          english: please do.
-          romaji: tbd
-      - id: n4-14-sw-x
-        line:
-          kanji: してください。
-          hiragana: してください。
-          english: please do.
-          romaji: tbd
-    solutionTokenIds:
-      - n4-14-sw-1
-      - n4-14-sw-2
-      - n4-14-sw-3
+      romaji: tsurai noha nigate desu.
+    isCorrect: true
     feedback: Correct!
-  - id: n4-14-order-particle
-    type: particle_sniper
-    prompt: "Choose the particle: I'd like to order [ ] food."
-    target:
-      kanji: 注文をお願いします。
-      hiragana: ちゅうもんをおねがいします。
-      english: I'd like to order, please.
-      romaji: tbd
-    beforeGap:
-      kanji: 注文
-      hiragana: ちゅうもん
-      english: order
-      romaji: tbd
-    afterGap:
-      kanji: をお願いします。
-      hiragana: をおねがいします。
-      english: please (request).
-      romaji: tbd
-    choices:
-      - particle: を
-        romaji: o
-        isCorrect: true
-        explanation: を marks the object.
-        id: n4-14-or-p-0
-        feedback: N/A
-      - particle: が
-        romaji: ga
-        isCorrect: false
-        explanation: が marks the subject.
-        id: n4-14-or-p-1
-        feedback: N/A
-      - particle: に
-        romaji: ni
-        isCorrect: false
-        explanation: に marks destination/time.
-        id: n4-14-or-p-2
-        feedback: N/A
-  - id: n4-14-rice-builder
-    type: sentence_builder
-    prompt: Build_ Please give me more rice.
-    target:
-      kanji: ご飯を多めにしてください。
-      hiragana: ごはんをおおめにしてください。
-      english: Please give me more rice.
-      romaji: tbd
-    tokens:
-      - id: n4-14-rc-1
-        line:
-          kanji: ご飯を
-          hiragana: ごはんを
-          english: rice (object)
-          romaji: tbd
-      - id: n4-14-rc-2
-        line:
-          kanji: 多めに
-          hiragana: おおめに
-          english: a lot / more
-          romaji: tbd
-      - id: n4-14-rc-3
-        line:
-          kanji: してください。
-          hiragana: してください。
-          english: please do.
-          romaji: tbd
-      - id: n4-14-rc-x
-        line:
-          kanji: ください。
-          hiragana: ください。
-          english: please.
-          romaji: tbd
-    solutionTokenIds:
-      - n4-14-rc-1
-      - n4-14-rc-2
-      - n4-14-rc-3
-    feedback: Good job!
-  - id: n4-14-spicy-low-choice
-    type: multiple_choice
-    prompt: Which sentence means 'Please keep the spiciness low'?
-    listeningCue:
+  - id: n4-14-sp-c-1
+    choice:
+      kanji: 辛いのは嫌いです。
+      hiragana: からいのはきらいです。
+      english: I hate spicy things.
+      romaji: tsurai noha kirai desu.
+    isCorrect: false
+    feedback: This is a bit too blunt.
+  - id: n4-14-sp-c-2
+    choice:
+      kanji: 辛いのは好きです。
+      hiragana: からいのはすきです。
+      english: I like spicy things.
+      romaji: tsurai noha suki desu.
+    isCorrect: false
+    feedback: This is the opposite meaning.
+- id: n4-14-sweet-builder
+  type: sentence_builder
+  prompt: Build_ Please make it sweeter.
+  target:
+    kanji: 甘さを多めにしてください。
+    hiragana: あまさをおおめにしてください。
+    english: Please make it sweeter.
+    romaji: amasa wo oome nishitekudasai.
+  tokens:
+  - id: n4-14-sw-1
+    line:
+      kanji: 甘さを
+      hiragana: あまさを
+      english: sweetness (object)
+      romaji: amasa wo
+  - id: n4-14-sw-2
+    line:
+      kanji: 多めに
+      hiragana: おおめに
+      english: a lot / more
+      romaji: oome ni
+  - id: n4-14-sw-3
+    line:
+      kanji: してください。
+      hiragana: してください。
+      english: please do.
+      romaji: shitekudasai.
+  - id: n4-14-sw-x
+    line:
+      kanji: してください。
+      hiragana: してください。
+      english: please do.
+      romaji: shitekudasai.
+  solutionTokenIds:
+  - n4-14-sw-1
+  - n4-14-sw-2
+  - n4-14-sw-3
+  feedback: Correct!
+- id: n4-14-order-particle
+  type: particle_sniper
+  prompt: 'Choose the particle: I''d like to order [ ] food.'
+  target:
+    kanji: 注文をお願いします。
+    hiragana: ちゅうもんをおねがいします。
+    english: I'd like to order, please.
+    romaji: chuumon woo negai shimasu.
+  beforeGap:
+    kanji: 注文
+    hiragana: ちゅうもん
+    english: order
+    romaji: chuumon
+  afterGap:
+    kanji: をお願いします。
+    hiragana: をおねがいします。
+    english: please (request).
+    romaji: woo negai shimasu.
+  choices:
+  - particle: を
+    romaji: tbd
+    isCorrect: true
+    explanation: を marks the object.
+    id: n4-14-or-p-0
+    feedback: N/A
+  - particle: が
+    romaji: tbd
+    isCorrect: false
+    explanation: が marks the subject.
+    id: n4-14-or-p-1
+    feedback: N/A
+  - particle: に
+    romaji: tbd
+    isCorrect: false
+    explanation: に marks destination/time.
+    id: n4-14-or-p-2
+    feedback: N/A
+- id: n4-14-rice-builder
+  type: sentence_builder
+  prompt: Build_ Please give me more rice.
+  target:
+    kanji: ご飯を多めにしてください。
+    hiragana: ごはんをおおめにしてください。
+    english: Please give me more rice.
+    romaji: go meshi wo oome nishitekudasai.
+  tokens:
+  - id: n4-14-rc-1
+    line:
+      kanji: ご飯を
+      hiragana: ごはんを
+      english: rice (object)
+      romaji: go meshi wo
+  - id: n4-14-rc-2
+    line:
+      kanji: 多めに
+      hiragana: おおめに
+      english: a lot / more
+      romaji: oome ni
+  - id: n4-14-rc-3
+    line:
+      kanji: してください。
+      hiragana: してください。
+      english: please do.
+      romaji: shitekudasai.
+  - id: n4-14-rc-x
+    line:
+      kanji: ください。
+      hiragana: ください。
+      english: please.
+      romaji: kudasai.
+  solutionTokenIds:
+  - n4-14-rc-1
+  - n4-14-rc-2
+  - n4-14-rc-3
+  feedback: Good job!
+- id: n4-14-spicy-low-choice
+  type: multiple_choice
+  prompt: Which sentence means 'Please keep the spiciness low'?
+  listeningCue:
+    kanji: 辛さを控えめにしてください。
+    hiragana: からさをひかえめにしてください。
+    english: Please keep the spiciness low.
+    romaji: tsurasa wo hikae menishitekudasai.
+  options:
+  - id: n4-14-sl-c-0
+    choice:
       kanji: 辛さを控えめにしてください。
       hiragana: からさをひかえめにしてください。
       english: Please keep the spiciness low.
-      romaji: tbd
-    options:
-      - id: n4-14-sl-c-0
-        choice:
-          kanji: 辛さを控えめにしてください。
-          hiragana: からさをひかえめにしてください。
-          english: Please keep the spiciness low.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: n4-14-sl-c-1
-        choice:
-          kanji: 辛さを多めにしてください。
-          hiragana: からさをおおめにしてください。
-          english: Please make it spicier.
-          romaji: tbd
-        isCorrect: false
-        feedback: This is the opposite meaning.
-      - id: n4-14-sl-c-2
-        choice:
-          kanji: 辛いのが好きです。
-          hiragana: からいのがすきです。
-          english: I like spicy food.
-          romaji: tbd
-        isCorrect: false
-        feedback: This is a statement of preference, not a request.
-  - id: n4-14-sweet-choice
-    type: multiple_choice
-    prompt: Which is the correct way to say 'This dish is sweet'?
-    listeningCue:
+      romaji: tsurasa wo hikae menishitekudasai.
+    isCorrect: true
+    feedback: Correct!
+  - id: n4-14-sl-c-1
+    choice:
+      kanji: 辛さを多めにしてください。
+      hiragana: からさをおおめにしてください。
+      english: Please make it spicier.
+      romaji: tsurasa wo oome nishitekudasai.
+    isCorrect: false
+    feedback: This is the opposite meaning.
+  - id: n4-14-sl-c-2
+    choice:
+      kanji: 辛いのが好きです。
+      hiragana: からいのがすきです。
+      english: I like spicy food.
+      romaji: tsurai noga suki desu.
+    isCorrect: false
+    feedback: This is a statement of preference, not a request.
+- id: n4-14-sweet-choice
+  type: multiple_choice
+  prompt: Which is the correct way to say 'This dish is sweet'?
+  listeningCue:
+    kanji: この料理は甘いです。
+    hiragana: このりょうりはあまいです。
+    english: This dish is sweet.
+    romaji: kono ryouri ha amai desu.
+  options:
+  - id: n4-14-sw-c-0
+    choice:
       kanji: この料理は甘いです。
       hiragana: このりょうりはあまいです。
       english: This dish is sweet.
-      romaji: tbd
-    options:
-      - id: n4-14-sw-c-0
-        choice:
-          kanji: この料理は甘いです。
-          hiragana: このりょうりはあまいです。
-          english: This dish is sweet.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: n4-14-sw-c-1
-        choice:
-          kanji: この料理は辛いです。
-          hiragana: このりょうりはからいです。
-          english: This dish is spicy.
-          romaji: tbd
-        isCorrect: false
-        feedback: This is the opposite meaning.
-      - id: n4-14-sw-c-2
-        choice:
-          kanji: この料理は甘いですか。
-          hiragana: このりょうりはあまいですか。
-          english: Is this dish sweet?
-          romaji: tbd
-        isCorrect: false
-        feedback: This is a question.
-  - id: n4-14-order-builder
-    type: sentence_builder
-    prompt: Build_ I'd like to order, please.
-    target:
-      kanji: 注文をお願いします。
-      hiragana: ちゅうもんをおねがいします。
-      english: I'd like to order, please.
-      romaji: tbd
-    tokens:
-      - id: n4-14-or-1
-        line:
-          kanji: 注文を
-          hiragana: ちゅうもんを
-          english: order (object)
-          romaji: tbd
-      - id: n4-14-or-2
-        line:
-          kanji: お願いします。
-          hiragana: おねがいします。
-          english: please.
-          romaji: tbd
-      - id: n4-14-or-x
-        line:
-          kanji: します。
-          hiragana: します。
-          english: do.
-          romaji: tbd
-    solutionTokenIds:
-      - n4-14-or-1
-      - n4-14-or-2
+      romaji: kono ryouri ha amai desu.
+    isCorrect: true
     feedback: Correct!
+  - id: n4-14-sw-c-1
+    choice:
+      kanji: この料理は辛いです。
+      hiragana: このりょうりはからいです。
+      english: This dish is spicy.
+      romaji: kono ryouri ha tsurai desu.
+    isCorrect: false
+    feedback: This is the opposite meaning.
+  - id: n4-14-sw-c-2
+    choice:
+      kanji: この料理は甘いですか。
+      hiragana: このりょうりはあまいですか。
+      english: Is this dish sweet?
+      romaji: kono ryouri ha amai desuka.
+    isCorrect: false
+    feedback: This is a question.
+- id: n4-14-order-builder
+  type: sentence_builder
+  prompt: Build_ I'd like to order, please.
+  target:
+    kanji: 注文をお願いします。
+    hiragana: ちゅうもんをおねがいします。
+    english: I'd like to order, please.
+    romaji: chuumon woo negai shimasu.
+  tokens:
+  - id: n4-14-or-1
+    line:
+      kanji: 注文を
+      hiragana: ちゅうもんを
+      english: order (object)
+      romaji: chuumon wo
+  - id: n4-14-or-2
+    line:
+      kanji: お願いします。
+      hiragana: おねがいします。
+      english: please.
+      romaji: o negai shimasu.
+  - id: n4-14-or-x
+    line:
+      kanji: します。
+      hiragana: します。
+      english: do.
+      romaji: shimasu.
+  solutionTokenIds:
+  - n4-14-or-1
+  - n4-14-or-2
+  feedback: Correct!

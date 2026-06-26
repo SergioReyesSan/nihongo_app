@@ -1,306 +1,304 @@
 id: N2-01
 level: N2
 title: Corporate Introductions & Exchanging Business Cards (名刺交換)
-scenario: Business-card exchange and first client greeting with honorific and
-  humble transitions.
+scenario: Business-card exchange and first client greeting with honorific and humble
+  transitions.
 canDoStatements:
-  - Use humble forms for your own receiving and guiding.
-  - Detect incorrect humble-honorific combinations.
+- Use humble forms for your own receiving and guiding.
+- Detect incorrect humble-honorific combinations.
 culturalNotes:
-  - Business cards are treated as a representation of the person and company.
+- Business cards are treated as a representation of the person and company.
 grammarDetails:
-  - pattern: Keigo Core
-    meaning: Switches between humble self-actions and honorific client actions.
-    example:
-      kanji: 名刺を頂戴いたします。
-      hiragana: めいしをちょうだいいたします。
-      english: I humbly receive your business card.
-      romaji: tbd
-  - pattern: ～ております
-    meaning: Humble ongoing state or action.
-    example:
-      kanji: 営業を担当しております。
-      hiragana: えいぎょうをたんとうしております。
-      english: I am in charge of sales.
-      romaji: tbd
+- pattern: Keigo Core
+  meaning: Switches between humble self-actions and honorific client actions.
+  example:
+    kanji: 名刺を頂戴いたします。
+    hiragana: めいしをちょうだいいたします。
+    english: I humbly receive your business card.
+    romaji: meishi wo choudai itashimasu.
+- pattern: ～ております
+  meaning: Humble ongoing state or action.
+  example:
+    kanji: 営業を担当しております。
+    hiragana: えいぎょうをたんとうしております。
+    english: I am in charge of sales.
+    romaji: eigyou wo tantou shiteorimasu.
 grammarPoints:
-  - Keigo Core
-  - ～ております
-  - ～ていらっしゃる
+- Keigo Core
+- ～ております
+- ～ていらっしゃる
 vocabulary:
-  - kanji: 頂戴いたします
-    hiragana: ちょうだいいたします
+- kanji: 頂戴いたします
+  hiragana: ちょうだいいたします
+  english: humbly receive
+  romaji: choudai itashimasu
+- kanji: 弊社
+  hiragana: へいしゃ
+  english: our company
+  romaji: heisha
+- kanji: 貴社
+  hiragana: きしゃ
+  english: your company
+  romaji: kisha
+- kanji: 担当
+  hiragana: たんとう
+  english: person in charge
+  romaji: tantou
+- kanji: 拝見する
+  hiragana: はいけんする
+  english: humbly look
+  romaji: haiken suru
+- kanji: お世話
+  hiragana: おせわ
+  english: support; care
+  romaji: o sewa
+practiceLines:
+- kanji: 田中様がいらっしゃいました。
+  hiragana: たなかさまがいらっしゃいました。
+  english: Mr. Tanaka has arrived.
+  romaji: tanaka sama gairasshaimashita.
+activities:
+- id: n2-card-exchange-dialogue
+  type: dialogue_branch
+  prompt: Choose a humble phrase during business-card exchange.
+  openingNodeId: n2-card-exchange-dialogue-opening
+  nodes:
+  - id: n2-card-exchange-dialogue-opening
+    speaker: Client
+    line:
+      kanji: こちらが私の名刺です。
+      hiragana: こちらがわたしのめいしです。
+      romaji: kochiraga watashi no meishi desu.
+      english: Here is my business card.
+    choices:
+    - id: n2-card-exchange-dialogue-response-1
+      response:
+        kanji: 頂戴いたします。
+        hiragana: ちょうだいいたします。
+        romaji: choudai itashimasu.
+        english: I humbly receive it.
+      feedback: Correct humble phrasing for receiving a card.
+      nextNodeId: n2-card-exchange-dialogue-closing
+      scoreModifier:
+        hearts: 0
+        xp: 15
+    - id: n2-card-exchange-dialogue-response-2
+      response:
+        kanji: 拝見されます。
+        hiragana: はいけんされます。
+        romaji: haiken saremasu.
+        english: It is humbly looked by honorific passive.
+      feedback: This improperly combines humble 拝見 with honorific/passive されます.
+      nextNodeId: n2-card-exchange-dialogue-closing
+      scoreModifier:
+        hearts: -1
+        xp: 0
+  - id: n2-card-exchange-dialogue-closing
+    speaker: Client
+    line:
+      kanji: 確認しました。ありがとうございます。
+      hiragana: かくにんしました。ありがとうございます。
+      romaji: kakuninshi mashita. arigatougozaimasu.
+      english: I confirmed it. Thank you very much.
+    choices: []
+- id: n2-client-arrival-dialogue
+  type: dialogue_branch
+  prompt: Respond to a client arrival with honorific language.
+  openingNodeId: n2-client-arrival-dialogue-opening
+  nodes:
+  - id: n2-client-arrival-dialogue-opening
+    speaker: Receptionist
+    line:
+      kanji: 田中様がいらっしゃいました。
+      hiragana: たなかさまがいらっしゃいました。
+      romaji: tanaka sama gairasshaimashita.
+      english: Mr. Tanaka has arrived.
+    choices:
+    - id: n2-client-arrival-dialogue-response-1
+      response:
+        kanji: 会議室へご案内いたします。
+        hiragana: かいぎしつへごあんないいたします。
+        romaji: kaigishitsu hego annai itashimasu.
+        english: I will humbly guide him to the meeting room.
+      feedback: Good humble service phrasing.
+      nextNodeId: n2-client-arrival-dialogue-closing
+      scoreModifier:
+        hearts: 0
+        xp: 15
+    - id: n2-client-arrival-dialogue-response-2
+      response:
+        kanji: 会議室へ参られます。
+        hiragana: かいぎしつへまいられます。
+        romaji: kaigishitsu he maira remasu.
+        english: He humbly-honorifically goes to the meeting room.
+      feedback: 参る is humble and should not be attached to honorific れます for the client.
+      nextNodeId: n2-client-arrival-dialogue-closing
+      scoreModifier:
+        hearts: -1
+        xp: 0
+  - id: n2-client-arrival-dialogue-closing
+    speaker: Receptionist
+    line:
+      kanji: 確認しました。ありがとうございます。
+      hiragana: かくにんしました。ありがとうございます。
+      romaji: kakuninshi mashita. arigatougozaimasu.
+      english: I confirmed it. Thank you very much.
+    choices: []
+- id: n2-business-role-dialogue
+  type: dialogue_branch
+  prompt: Introduce your company role.
+  openingNodeId: n2-business-role-dialogue-opening
+  nodes:
+  - id: n2-business-role-dialogue-opening
+    speaker: Client
+    line:
+      kanji: ご担当はどなたですか。
+      hiragana: ごたんとうはどなたですか。
+      romaji: go tantou hadonatadesuka.
+      english: Who is the person in charge?
+    choices:
+    - id: n2-business-role-dialogue-response-1
+      response:
+        kanji: 弊社の営業を担当しております。
+        hiragana: へいしゃのえいぎょうをたんとうしております。
+        romaji: heisha no eigyou wo tantou shiteorimasu.
+        english: I am in charge of sales at our company.
+      feedback: Appropriate humble ongoing form.
+      nextNodeId: n2-business-role-dialogue-closing
+      scoreModifier:
+        hearts: 0
+        xp: 15
+    - id: n2-business-role-dialogue-response-2
+      response:
+        kanji: 弊社の営業を担当していらっしゃいます。
+        hiragana: へいしゃのえいぎょうをたんとうしていらっしゃいます。
+        romaji: heisha no eigyou wo tantou shiteirasshaimasu.
+        english: I honorifically am in charge of sales at our company.
+      feedback: Do not use honorific いらっしゃいます for your own action.
+      nextNodeId: n2-business-role-dialogue-closing
+      scoreModifier:
+        hearts: -1
+        xp: 0
+  - id: n2-business-role-dialogue-closing
+    speaker: Client
+    line:
+      kanji: 確認しました。ありがとうございます。
+      hiragana: かくにんしました。ありがとうございます。
+      romaji: kakuninshi mashita. arigatougozaimasu.
+      english: I confirmed it. Thank you very much.
+    choices: []
+- id: n2-card-o-particle
+  type: particle_sniper
+  prompt: Choose the particle for receiving a business card.
+  target:
+    kanji: 名刺を頂戴いたします。
+    hiragana: めいしをちょうだいいたします。
+    english: I humbly receive your business card.
+    romaji: meishi wo choudai itashimasu.
+  beforeGap:
+    kanji: 名刺
+    hiragana: めいし
+    english: business card
+    romaji: meishi
+  afterGap:
+    kanji: 頂戴いたします。
+    hiragana: ちょうだいいたします。
     english: humbly receive
+    romaji: choudai itashimasu.
+  choices:
+  - particle: を
     romaji: tbd
-  - kanji: 弊社
+    isCorrect: true
+    explanation: を marks the card being received.
+    id: n2-card-o-particle-choice-0
+    feedback: N/A
+  - particle: に
+    romaji: tbd
+    isCorrect: false
+    explanation: に would not mark the item received.
+    id: n2-card-o-particle-choice-1
+    feedback: N/A
+  - particle: で
+    romaji: tbd
+    isCorrect: false
+    explanation: で marks a means or place.
+    id: n2-card-o-particle-choice-2
+    feedback: N/A
+- id: n2-company-no-particle
+  type: particle_sniper
+  prompt: Choose the particle connecting company and representative.
+  target:
+    kanji: 弊社の担当です。
+    hiragana: へいしゃのたんとうです。
+    english: I am the person in charge from our company.
+    romaji: heisha no tantou desu.
+  beforeGap:
+    kanji: 弊社
     hiragana: へいしゃ
     english: our company
-    romaji: tbd
-  - kanji: 貴社
-    hiragana: きしゃ
-    english: your company
-    romaji: tbd
-  - kanji: 担当
-    hiragana: たんとう
+    romaji: heisha
+  afterGap:
+    kanji: 担当です。
+    hiragana: たんとうです。
     english: person in charge
+    romaji: tantou desu.
+  choices:
+  - particle: の
     romaji: tbd
-  - kanji: 拝見する
-    hiragana: はいけんする
-    english: humbly look
+    isCorrect: true
+    explanation: の links the company to the role.
+    id: n2-company-no-particle-choice-0
+    feedback: N/A
+  - particle: を
     romaji: tbd
-  - kanji: お世話
-    hiragana: おせわ
-    english: support; care
+    isCorrect: false
+    explanation: を would incorrectly mark 弊社 as an object.
+    id: n2-company-no-particle-choice-1
+    feedback: N/A
+  - particle: へ
     romaji: tbd
-practiceLines:
-  - kanji: 田中様がいらっしゃいました。
-    hiragana: たなかさまがいらっしゃいました。
-    english: Mr. Tanaka has arrived.
-    romaji: tbd
-activities:
-  - id: n2-card-exchange-dialogue
-    type: dialogue_branch
-    prompt: Choose a humble phrase during business-card exchange.
-    openingNodeId: n2-card-exchange-dialogue-opening
-    nodes:
-      - id: n2-card-exchange-dialogue-opening
-        speaker: Client
-        line:
-          kanji: こちらが私の名刺です。
-          hiragana: こちらがわたしのめいしです。
-          romaji: kochira ga watashi no meishi desu.
-          english: Here is my business card.
-        choices:
-          - id: n2-card-exchange-dialogue-response-1
-            response:
-              kanji: 頂戴いたします。
-              hiragana: ちょうだいいたします。
-              romaji: chodai itashimasu.
-              english: I humbly receive it.
-            feedback: Correct humble phrasing for receiving a card.
-            nextNodeId: n2-card-exchange-dialogue-closing
-            scoreModifier:
-              hearts: 0
-              xp: 15
-          - id: n2-card-exchange-dialogue-response-2
-            response:
-              kanji: 拝見されます。
-              hiragana: はいけんされます。
-              romaji: haiken saremasu.
-              english: It is humbly looked by honorific passive.
-            feedback: This improperly combines humble 拝見 with honorific/passive されます.
-            nextNodeId: n2-card-exchange-dialogue-closing
-            scoreModifier:
-              hearts: -1
-              xp: 0
-      - id: n2-card-exchange-dialogue-closing
-        speaker: Client
-        line:
-          kanji: 確認しました。ありがとうございます。
-          hiragana: かくにんしました。ありがとうございます。
-          romaji: kakunin shimashita. arigato gozaimasu.
-          english: I confirmed it. Thank you very much.
-        choices: []
-  - id: n2-client-arrival-dialogue
-    type: dialogue_branch
-    prompt: Respond to a client arrival with honorific language.
-    openingNodeId: n2-client-arrival-dialogue-opening
-    nodes:
-      - id: n2-client-arrival-dialogue-opening
-        speaker: Receptionist
-        line:
-          kanji: 田中様がいらっしゃいました。
-          hiragana: たなかさまがいらっしゃいました。
-          romaji: Tanaka-sama ga irasshaimashita.
-          english: Mr. Tanaka has arrived.
-        choices:
-          - id: n2-client-arrival-dialogue-response-1
-            response:
-              kanji: 会議室へご案内いたします。
-              hiragana: かいぎしつへごあんないいたします。
-              romaji: kaigishitsu e goannai itashimasu.
-              english: I will humbly guide him to the meeting room.
-            feedback: Good humble service phrasing.
-            nextNodeId: n2-client-arrival-dialogue-closing
-            scoreModifier:
-              hearts: 0
-              xp: 15
-          - id: n2-client-arrival-dialogue-response-2
-            response:
-              kanji: 会議室へ参られます。
-              hiragana: かいぎしつへまいられます。
-              romaji: kaigishitsu e mairaremasu.
-              english: He humbly-honorifically goes to the meeting room.
-            feedback: 参る is humble and should not be attached to honorific れます for the
-              client.
-            nextNodeId: n2-client-arrival-dialogue-closing
-            scoreModifier:
-              hearts: -1
-              xp: 0
-      - id: n2-client-arrival-dialogue-closing
-        speaker: Receptionist
-        line:
-          kanji: 確認しました。ありがとうございます。
-          hiragana: かくにんしました。ありがとうございます。
-          romaji: kakunin shimashita. arigato gozaimasu.
-          english: I confirmed it. Thank you very much.
-        choices: []
-  - id: n2-business-role-dialogue
-    type: dialogue_branch
-    prompt: Introduce your company role.
-    openingNodeId: n2-business-role-dialogue-opening
-    nodes:
-      - id: n2-business-role-dialogue-opening
-        speaker: Client
-        line:
-          kanji: ご担当はどなたですか。
-          hiragana: ごたんとうはどなたですか。
-          romaji: gotanto wa donata desu ka.
-          english: Who is the person in charge?
-        choices:
-          - id: n2-business-role-dialogue-response-1
-            response:
-              kanji: 弊社の営業を担当しております。
-              hiragana: へいしゃのえいぎょうをたんとうしております。
-              romaji: heisha no eigyo o tanto shite orimasu.
-              english: I am in charge of sales at our company.
-            feedback: Appropriate humble ongoing form.
-            nextNodeId: n2-business-role-dialogue-closing
-            scoreModifier:
-              hearts: 0
-              xp: 15
-          - id: n2-business-role-dialogue-response-2
-            response:
-              kanji: 弊社の営業を担当していらっしゃいます。
-              hiragana: へいしゃのえいぎょうをたんとうしていらっしゃいます。
-              romaji: heisha no eigyo o tanto shite irasshaimasu.
-              english: I honorifically am in charge of sales at our company.
-            feedback: Do not use honorific いらっしゃいます for your own action.
-            nextNodeId: n2-business-role-dialogue-closing
-            scoreModifier:
-              hearts: -1
-              xp: 0
-      - id: n2-business-role-dialogue-closing
-        speaker: Client
-        line:
-          kanji: 確認しました。ありがとうございます。
-          hiragana: かくにんしました。ありがとうございます。
-          romaji: kakunin shimashita. arigato gozaimasu.
-          english: I confirmed it. Thank you very much.
-        choices: []
-  - id: n2-card-o-particle
-    type: particle_sniper
-    prompt: Choose the particle for receiving a business card.
-    target:
-      kanji: 名刺を頂戴いたします。
-      hiragana: めいしをちょうだいいたします。
-      english: I humbly receive your business card.
-      romaji: tbd
-    beforeGap:
-      kanji: 名刺
-      hiragana: めいし
-      english: business card
-      romaji: tbd
-    afterGap:
-      kanji: 頂戴いたします。
-      hiragana: ちょうだいいたします。
-      english: humbly receive
-      romaji: tbd
-    choices:
-      - particle: を
-        romaji: o
-        isCorrect: true
-        explanation: を marks the card being received.
-        id: n2-card-o-particle-choice-0
-        feedback: N/A
-      - particle: に
-        romaji: ni
-        isCorrect: false
-        explanation: に would not mark the item received.
-        id: n2-card-o-particle-choice-1
-        feedback: N/A
-      - particle: で
-        romaji: de
-        isCorrect: false
-        explanation: で marks a means or place.
-        id: n2-card-o-particle-choice-2
-        feedback: N/A
-  - id: n2-company-no-particle
-    type: particle_sniper
-    prompt: Choose the particle connecting company and representative.
-    target:
-      kanji: 弊社の担当です。
-      hiragana: へいしゃのたんとうです。
-      english: I am the person in charge from our company.
-      romaji: tbd
-    beforeGap:
-      kanji: 弊社
-      hiragana: へいしゃ
-      english: our company
-      romaji: tbd
-    afterGap:
-      kanji: 担当です。
-      hiragana: たんとうです。
-      english: person in charge
-      romaji: tbd
-    choices:
-      - particle: の
-        romaji: no
-        isCorrect: true
-        explanation: の links the company to the role.
-        id: n2-company-no-particle-choice-0
-        feedback: N/A
-      - particle: を
-        romaji: o
-        isCorrect: false
-        explanation: を would incorrectly mark 弊社 as an object.
-        id: n2-company-no-particle-choice-1
-        feedback: N/A
-      - particle: へ
-        romaji: e
-        isCorrect: false
-        explanation: へ marks direction, not possession or affiliation.
-        id: n2-company-no-particle-choice-2
-        feedback: N/A
-  - id: n2-card-position-reading
-    type: reading_matrix
+    isCorrect: false
+    explanation: へ marks direction, not possession or affiliation.
+    id: n2-company-no-particle-choice-2
+    feedback: N/A
+- id: n2-card-position-reading
+  type: reading_matrix
+  prompt: Identify the correct business-card action.
+  passage:
+  - kanji: 名刺は両手で受け取り、すぐにしまわないでください。
+    hiragana: めいしはりょうてでうけとり、すぐにしまわないでください。
+    english: Receive the business card with both hands and do not put it away immediately.
+    romaji: meishi ha ryoute de uketori , sugunishimawanaidekudasai.
+  questions:
+  - id: n2-card-position-reading-question
+    line:
+      kanji: 名刺をどう扱いますか。
+      hiragana: めいしをどうあつかいますか。
+      english: How should you handle the business card?
+      romaji: meishi wodou atsukai masuka.
     prompt: Identify the correct business-card action.
-    passage:
-      - kanji: 名刺は両手で受け取り、すぐにしまわないでください。
-        hiragana: めいしはりょうてでうけとり、すぐにしまわないでください。
-        english: Receive the business card with both hands and do not put it away
-          immediately.
-        romaji: tbd
-    questions:
-      - id: n2-card-position-reading-question
-        line:
-          kanji: 名刺をどう扱いますか。
-          hiragana: めいしをどうあつかいますか。
-          english: How should you handle the business card?
-          romaji: tbd
-        prompt: Identify the correct business-card action.
-        options:
-          - id: n2-card-position-reading-correct
-            choice:
-              kanji: 両手で受け取ります。
-              hiragana: りょうてでうけとります。
-              english: Receive it with both hands.
-              romaji: tbd
-            isCorrect: true
-            feedback: Correct reading of 両手で.
-          - id: n2-card-position-reading-distractor-1
-            choice:
-              kanji: すぐにしまいます。
-              hiragana: すぐにしまいます。
-              english: Put it away immediately.
-              romaji: tbd
-            isCorrect: false
-            feedback: The passage says not to do this.
-          - id: n2-card-position-reading-distractor-2
-            choice:
-              kanji: 片手で渡します。
-              hiragana: かたてでわたします。
-              english: Hand it with one hand.
-              romaji: tbd
-            isCorrect: false
-            feedback: 片手 is not stated and conflicts with etiquette.
+    options:
+    - id: n2-card-position-reading-correct
+      choice:
+        kanji: 両手で受け取ります。
+        hiragana: りょうてでうけとります。
+        english: Receive it with both hands.
+        romaji: ryoute de uketori masu.
+      isCorrect: true
+      feedback: Correct reading of 両手で.
+    - id: n2-card-position-reading-distractor-1
+      choice:
+        kanji: すぐにしまいます。
+        hiragana: すぐにしまいます。
+        english: Put it away immediately.
+        romaji: sugunishimaimasu.
+      isCorrect: false
+      feedback: The passage says not to do this.
+    - id: n2-card-position-reading-distractor-2
+      choice:
+        kanji: 片手で渡します。
+        hiragana: かたてでわたします。
+        english: Hand it with one hand.
+        romaji: katate de watashi masu.
+      isCorrect: false
+      feedback: 片手 is not stated and conflicts with etiquette.

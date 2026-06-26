@@ -3,403 +3,403 @@ level: N5
 title: WiFi Requests (Wi-Fiの確認)
 scenario: You are at a cafe or hotel and need to ask about the Wi-Fi and password.
 canDoStatements:
-  - Ask if there is Wi-Fi.
-  - Ask if there is a password.
+- Ask if there is Wi-Fi.
+- Ask if there is a password.
 culturalNotes:
-  - In Japan, many cafes and public places offer free Wi-Fi, but it is common to
-    ask for the password.
+- In Japan, many cafes and public places offer free Wi-Fi, but it is common to ask
+  for the password.
 grammarDetails:
-  - pattern: ～はありますか
-    meaning: Is there ~? / Do you have ~?
-    example:
+- pattern: ～はありますか
+  meaning: Is there ~? / Do you have ~?
+  example:
+    kanji: Wi-Fiはありますか。
+    hiragana: わいふぁいはありますか。
+    english: Is there Wi-Fi?
+    romaji: Wi-Fi haarimasuka.
+grammarPoints:
+- ～はありますか
+vocabulary:
+- kanji: Wi-Fi
+  hiragana: わいふぁい
+  english: Wi-Fi
+  romaji: Wi-Fi
+- kanji: パスワード
+  hiragana: ぱすわーど
+  english: password
+  romaji: pasuwaado
+- kanji: あります
+  hiragana: あります
+  english: to be / to have
+  romaji: arimasu
+- kanji: 水
+  hiragana: みず
+  english: water
+  romaji: mizu
+- kanji: メニュー
+  hiragana: めにゅー
+  english: menu
+  romaji: menyuu
+- kanji: お金
+  hiragana: おかね
+  english: money
+  romaji: o kin
+- kanji: 時間
+  hiragana: じかん
+  english: time
+  romaji: jikan
+- kanji: 鍵
+  hiragana: かぎ
+  english: key
+  romaji: kagi
+- kanji: 本
+  hiragana: ほん
+  english: book
+  romaji: hon
+- kanji: ペン
+  hiragana: ぺん
+  english: pen
+  romaji: pen
+- kanji: 休み
+  hiragana: やすみ
+  english: holiday / break
+  romaji: yasumi
+practiceLines:
+- kanji: Wi-Fiはありますか。
+  hiragana: わいふぁいはありますか。
+  english: Is there Wi-Fi?
+  romaji: Wi-Fi haarimasuka.
+- kanji: パスワードはありますか。
+  hiragana: ぱすわーどはありますか。
+  english: Is there a password?
+  romaji: pasuwaado haarimasuka.
+- kanji: 水はありますか。
+  hiragana: みずはありますか。
+  english: Is there water?
+  romaji: mizu haarimasuka.
+- kanji: メニューはありますか。
+  hiragana: めにゅーはありますか。
+  english: Is there a menu?
+  romaji: menyuu haarimasuka.
+- kanji: お金はありますか。
+  hiragana: おかねはありますか。
+  english: Is there money?
+  romaji: o kin haarimasuka.
+- kanji: 時間はありますか。
+  hiragana: じかんはありますか。
+  english: Is there time?
+  romaji: jikan haarimasuka.
+- kanji: 鍵はありますか。
+  hiragana: かぎはありますか。
+  english: Is there a key?
+  romaji: kagi haarimasuka.
+- kanji: 本はありますか。
+  hiragana: ほんはありますか。
+  english: Is there a book?
+  romaji: hon haarimasuka.
+- kanji: ペンはありますか。
+  hiragana: ぺんはありますか。
+  english: Is there a pen?
+  romaji: pen haarimasuka.
+- kanji: 休みはありますか。
+  hiragana: やすみはありますか。
+  english: Is there a break?
+  romaji: yasumi haarimasuka.
+activities:
+- id: n5-70-wifi-choice
+  type: multiple_choice
+  prompt: Which one means "Is there Wi-Fi?"?
+  options:
+  - id: opt-1
+    choice:
       kanji: Wi-Fiはありますか。
       hiragana: わいふぁいはありますか。
       english: Is there Wi-Fi?
-      romaji: tbd
-grammarPoints:
-  - ～はありますか
-vocabulary:
-  - kanji: Wi-Fi
-    hiragana: わいふぁい
-    english: Wi-Fi
-    romaji: tbd
-  - kanji: パスワード
-    hiragana: ぱすわーど
-    english: password
-    romaji: tbd
-  - kanji: あります
-    hiragana: あります
-    english: to be / to have
-    romaji: tbd
-  - kanji: 水
-    hiragana: みず
-    english: water
-    romaji: tbd
-  - kanji: メニュー
-    hiragana: めにゅー
-    english: menu
-    romaji: tbd
-  - kanji: お金
-    hiragana: おかね
-    english: money
-    romaji: tbd
-  - kanji: 時間
-    hiragana: じかん
-    english: time
-    romaji: tbd
-  - kanji: 鍵
-    hiragana: かぎ
-    english: key
-    romaji: tbd
-  - kanji: 本
-    hiragana: ほん
-    english: book
-    romaji: tbd
-  - kanji: ペン
-    hiragana: ぺん
-    english: pen
-    romaji: tbd
-  - kanji: 休み
-    hiragana: やすみ
-    english: holiday / break
-    romaji: tbd
-practiceLines:
-  - kanji: Wi-Fiはありますか。
-    hiragana: わいふぁいはありますか。
-    english: Is there Wi-Fi?
-    romaji: tbd
-  - kanji: パスワードはありますか。
+      romaji: Wi-Fi haarimasuka.
+    isCorrect: true
+    feedback: Correct!
+  - id: opt-2
+    choice:
+      kanji: Wi-Fiがいますか。
+      hiragana: わいふぁいがいますか。
+      english: Is there Wi-Fi? (incorrect verb)
+      romaji: Wi-Fi gaimasuka.
+    isCorrect: false
+    feedback: Incorrect. Use (arimasu) for inanimate objects.
+  - id: opt-3
+    choice:
+      kanji: Wi-Fiはあります。
+      hiragana: わいふぁいはあります。
+      english: There is Wi-Fi.
+      romaji: Wi-Fi haarimasu.
+    isCorrect: false
+    feedback: This is a statement, not a question.
+- id: n5-70-password-builder
+  type: sentence_builder
+  prompt: Build "Is there a password?"
+  target:
+    kanji: パスワードはありますか。
     hiragana: ぱすわーどはありますか。
     english: Is there a password?
-    romaji: tbd
-  - kanji: 水はありますか。
+    romaji: pasuwaado haarimasuka.
+  tokens:
+  - id: t1
+    line:
+      kanji: パスワードは
+      hiragana: ぱすわーどは
+      english: password (topic)
+      romaji: pasuwaado ha
+  - id: t2
+    line:
+      kanji: ありますか。
+      hiragana: ありますか。
+      english: is there?
+      romaji: arimasuka.
+  solutionTokenIds:
+  - t1
+  - t2
+  feedback: Great job!
+- id: n5-70-water-particle
+  type: particle_sniper
+  prompt: Choose the correct particle for "Is there water?"
+  target:
+    kanji: 水はありますか。
     hiragana: みずはありますか。
     english: Is there water?
+    romaji: mizu haarimasuka.
+  beforeGap:
+    kanji: 水
+    hiragana: みず
+    english: water
+    romaji: mizu
+  afterGap:
+    kanji: ありますか。
+    hiragana: ありますか。
+    english: is there?
+    romaji: arimasuka.
+  choices:
+  - particle: は
     romaji: tbd
-  - kanji: メニューはありますか。
-    hiragana: めにゅーはありますか。
-    english: Is there a menu?
+    isCorrect: true
+    explanation: は (wa) marks the topic.
+    id: n5-70-p1-0
+    feedback: N/A
+  - particle: が
     romaji: tbd
-  - kanji: お金はありますか。
+    isCorrect: false
+    explanation: が (ga) can also be used, but は (wa) is common for topics.
+    id: n5-70-p1-1
+    feedback: N/A
+  - particle: を
+    romaji: tbd
+    isCorrect: false
+    explanation: を (o) marks the object.
+    id: n5-70-p1-2
+    feedback: N/A
+- id: n5-70-menu-choice
+  type: multiple_choice
+  prompt: Which one means "Is there a menu?"?
+  options:
+  - id: opt-1
+    choice:
+      kanji: メニューはありますか。
+      hiragana: めにゅーはありますか。
+      english: Is there a menu?
+      romaji: menyuu haarimasuka.
+    isCorrect: true
+    feedback: Correct!
+  - id: opt-2
+    choice:
+      kanji: メニューがあります。
+      hiragana: めにゅーがあります。
+      english: There is a menu.
+      romaji: menyuu gaarimasu.
+    isCorrect: false
+    feedback: This is a statement, not a question.
+  - id: opt-3
+    choice:
+      kanji: メニューはあります。
+      hiragana: めにゅーはあります。
+      english: There is a menu.
+      romaji: menyuu haarimasu.
+    isCorrect: false
+    feedback: Incorrect.
+- id: n5-70-money-builder
+  type: sentence_builder
+  prompt: Build "Is there money?"
+  target:
+    kanji: お金はありますか。
     hiragana: おかねはありますか。
     english: Is there money?
-    romaji: tbd
-  - kanji: 時間はありますか。
+    romaji: o kin haarimasuka.
+  tokens:
+  - id: t1
+    line:
+      kanji: お金は
+      hiragana: おかねは
+      english: money (topic)
+      romaji: o kin ha
+  - id: t2
+    line:
+      kanji: ありますか。
+      hiragana: ありますか。
+      english: is there?
+      romaji: arimasuka.
+  solutionTokenIds:
+  - t1
+  - t2
+  feedback: Well done!
+- id: n5-70-time-particle
+  type: particle_sniper
+  prompt: Choose the correct particle for "Is there time?"
+  target:
+    kanji: 時間はありますか。
     hiragana: じかんはありますか。
     english: Is there time?
+    romaji: jikan haarimasuka.
+  beforeGap:
+    kanji: 時間
+    hiragana: じかん
+    english: time
+    romaji: jikan
+  afterGap:
+    kanji: ありますか。
+    hiragana: ありますか。
+    english: is there?
+    romaji: arimasuka.
+  choices:
+  - particle: は
     romaji: tbd
-  - kanji: 鍵はありますか。
-    hiragana: かぎはありますか。
-    english: Is there a key?
+    isCorrect: true
+    explanation: は (wa) marks the topic.
+    id: n5-70-p2-0
+    feedback: N/A
+  - particle: を
     romaji: tbd
-  - kanji: 本はありますか。
+    isCorrect: false
+    explanation: を (o) marks the object.
+    id: n5-70-p2-1
+    feedback: N/A
+  - particle: に
+    romaji: tbd
+    isCorrect: false
+    explanation: に (ni) marks time or direction.
+    id: n5-70-p2-2
+    feedback: N/A
+- id: n5-70-key-choice
+  type: multiple_choice
+  prompt: Which one means "Is there a key?"?
+  options:
+  - id: opt-1
+    choice:
+      kanji: 鍵はありますか。
+      hiragana: かぎはありますか。
+      english: Is there a key?
+      romaji: kagi haarimasuka.
+    isCorrect: true
+    feedback: Correct!
+  - id: opt-2
+    choice:
+      kanji: 鍵はあります。
+      hiragana: かぎはあります。
+      english: There is a key.
+      romaji: kagi haarimasu.
+    isCorrect: false
+    feedback: This is a statement.
+  - id: opt-3
+    choice:
+      kanji: 鍵があります。
+      hiragana: かぎがあります。
+      english: There is a key.
+      romaji: kagi gaarimasu.
+    isCorrect: false
+    feedback: This is a statement.
+- id: n5-70-book-builder
+  type: sentence_builder
+  prompt: Build "Is there a book?"
+  target:
+    kanji: 本はありますか。
     hiragana: ほんはありますか。
     english: Is there a book?
-    romaji: tbd
-  - kanji: ペンはありますか。
+    romaji: hon haarimasuka.
+  tokens:
+  - id: t1
+    line:
+      kanji: 本は
+      hiragana: ほんは
+      english: book (topic)
+      romaji: hon ha
+  - id: t2
+    line:
+      kanji: ありますか。
+      hiragana: ありますか。
+      english: is there?
+      romaji: arimasuka.
+  solutionTokenIds:
+  - t1
+  - t2
+  feedback: Good!
+- id: n5-70-pen-particle
+  type: particle_sniper
+  prompt: Choose the correct particle for "Is there a pen?"
+  target:
+    kanji: ペンはありますか。
     hiragana: ぺんはありますか。
     english: Is there a pen?
+    romaji: pen haarimasuka.
+  beforeGap:
+    kanji: ペン
+    hiragana: ぺん
+    english: pen
+    romaji: pen
+  afterGap:
+    kanji: ありますか。
+    hiragana: ありますか。
+    english: is there?
+    romaji: arimasuka.
+  choices:
+  - particle: は
     romaji: tbd
-  - kanji: 休みはありますか。
-    hiragana: やすみはありますか。
-    english: Is there a break?
+    isCorrect: true
+    explanation: は (wa) marks the topic.
+    id: n5-70-p3-0
+    feedback: N/A
+  - particle: が
     romaji: tbd
-activities:
-  - id: n5-70-wifi-choice
-    type: multiple_choice
-    prompt: Which one means "Is there Wi-Fi?"?
-    options:
-      - id: opt-1
-        choice:
-          kanji: Wi-Fiはありますか。
-          hiragana: わいふぁいはありますか。
-          english: Is there Wi-Fi?
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: opt-2
-        choice:
-          kanji: Wi-Fiがいますか。
-          hiragana: わいふぁいがいますか。
-          english: Is there Wi-Fi? (incorrect verb)
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect. Use (arimasu) for inanimate objects.
-      - id: opt-3
-        choice:
-          kanji: Wi-Fiはあります。
-          hiragana: わいふぁいはあります。
-          english: There is Wi-Fi.
-          romaji: tbd
-        isCorrect: false
-        feedback: This is a statement, not a question.
-  - id: n5-70-password-builder
-    type: sentence_builder
-    prompt: Build "Is there a password?"
-    target:
-      kanji: パスワードはありますか。
-      hiragana: ぱすわーどはありますか。
-      english: Is there a password?
-      romaji: tbd
-    tokens:
-      - id: t1
-        line:
-          kanji: パスワードは
-          hiragana: ぱすわーどは
-          english: password (topic)
-          romaji: tbd
-      - id: t2
-        line:
-          kanji: ありますか。
-          hiragana: ありますか。
-          english: is there?
-          romaji: tbd
-    solutionTokenIds:
-      - t1
-      - t2
-    feedback: Great job!
-  - id: n5-70-water-particle
-    type: particle_sniper
-    prompt: Choose the correct particle for "Is there water?"
-    target:
-      kanji: 水はありますか。
-      hiragana: みずはありますか。
-      english: Is there water?
-      romaji: tbd
-    beforeGap:
-      kanji: 水
-      hiragana: みず
-      english: water
-      romaji: tbd
-    afterGap:
-      kanji: ありますか。
-      hiragana: ありますか。
-      english: is there?
-      romaji: tbd
-    choices:
-      - particle: は
-        romaji: wa
-        isCorrect: true
-        explanation: は (wa) marks the topic.
-        id: n5-70-p1-0
-        feedback: N/A
-      - particle: が
-        romaji: ga
-        isCorrect: false
-        explanation: が (ga) can also be used, but は (wa) is common for topics.
-        id: n5-70-p1-1
-        feedback: N/A
-      - particle: を
-        romaji: o
-        isCorrect: false
-        explanation: を (o) marks the object.
-        id: n5-70-p1-2
-        feedback: N/A
-  - id: n5-70-menu-choice
-    type: multiple_choice
-    prompt: Which one means "Is there a menu?"?
-    options:
-      - id: opt-1
-        choice:
-          kanji: メニューはありますか。
-          hiragana: めにゅーはありますか。
-          english: Is there a menu?
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: opt-2
-        choice:
-          kanji: メニューがあります。
-          hiragana: めにゅーがあります。
-          english: There is a menu.
-          romaji: tbd
-        isCorrect: false
-        feedback: This is a statement, not a question.
-      - id: opt-3
-        choice:
-          kanji: メニューはあります。
-          hiragana: めにゅーはあります。
-          english: There is a menu.
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-  - id: n5-70-money-builder
-    type: sentence_builder
-    prompt: Build "Is there money?"
-    target:
-      kanji: お金はありますか。
-      hiragana: おかねはありますか。
-      english: Is there money?
-      romaji: tbd
-    tokens:
-      - id: t1
-        line:
-          kanji: お金は
-          hiragana: おかねは
-          english: money (topic)
-          romaji: tbd
-      - id: t2
-        line:
-          kanji: ありますか。
-          hiragana: ありますか。
-          english: is there?
-          romaji: tbd
-    solutionTokenIds:
-      - t1
-      - t2
-    feedback: Well done!
-  - id: n5-70-time-particle
-    type: particle_sniper
-    prompt: Choose the correct particle for "Is there time?"
-    target:
-      kanji: 時間はありますか。
-      hiragana: じかんはありますか。
-      english: Is there time?
-      romaji: tbd
-    beforeGap:
-      kanji: 時間
-      hiragana: じかん
-      english: time
-      romaji: tbd
-    afterGap:
-      kanji: ありますか。
-      hiragana: ありますか。
-      english: is there?
-      romaji: tbd
-    choices:
-      - particle: は
-        romaji: wa
-        isCorrect: true
-        explanation: は (wa) marks the topic.
-        id: n5-70-p2-0
-        feedback: N/A
-      - particle: を
-        romaji: o
-        isCorrect: false
-        explanation: を (o) marks the object.
-        id: n5-70-p2-1
-        feedback: N/A
-      - particle: に
-        romaji: ni
-        isCorrect: false
-        explanation: に (ni) marks time or direction.
-        id: n5-70-p2-2
-        feedback: N/A
-  - id: n5-70-key-choice
-    type: multiple_choice
-    prompt: Which one means "Is there a key?"?
-    options:
-      - id: opt-1
-        choice:
-          kanji: 鍵はありますか。
-          hiragana: かぎはありますか。
-          english: Is there a key?
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: opt-2
-        choice:
-          kanji: 鍵はあります。
-          hiragana: かぎはあります。
-          english: There is a key.
-          romaji: tbd
-        isCorrect: false
-        feedback: This is a statement.
-      - id: opt-3
-        choice:
-          kanji: 鍵があります。
-          hiragana: かぎがあります。
-          english: There is a key.
-          romaji: tbd
-        isCorrect: false
-        feedback: This is a statement.
-  - id: n5-70-book-builder
-    type: sentence_builder
-    prompt: Build "Is there a book?"
-    target:
-      kanji: 本はありますか。
-      hiragana: ほんはありますか。
-      english: Is there a book?
-      romaji: tbd
-    tokens:
-      - id: t1
-        line:
-          kanji: 本は
-          hiragana: ほんは
-          english: book (topic)
-          romaji: tbd
-      - id: t2
-        line:
-          kanji: ありますか。
-          hiragana: ありますか。
-          english: is there?
-          romaji: tbd
-    solutionTokenIds:
-      - t1
-      - t2
-    feedback: Good!
-  - id: n5-70-pen-particle
-    type: particle_sniper
-    prompt: Choose the correct particle for "Is there a pen?"
-    target:
-      kanji: ペンはありますか。
-      hiragana: ぺんはありますか。
-      english: Is there a pen?
-      romaji: tbd
-    beforeGap:
-      kanji: ペン
-      hiragana: ぺん
-      english: pen
-      romaji: tbd
-    afterGap:
-      kanji: ありますか。
-      hiragana: ありますか。
-      english: is there?
-      romaji: tbd
-    choices:
-      - particle: は
-        romaji: wa
-        isCorrect: true
-        explanation: は (wa) marks the topic.
-        id: n5-70-p3-0
-        feedback: N/A
-      - particle: が
-        romaji: ga
-        isCorrect: false
-        explanation: が (ga) can be used, but は (wa) is the standard for this question.
-        id: n5-70-p3-1
-        feedback: N/A
-      - particle: を
-        romaji: o
-        isCorrect: false
-        explanation: を (o) marks the object.
-        id: n5-70-p3-2
-        feedback: N/A
-  - id: n5-70-break-choice
-    type: multiple_choice
-    prompt: Which one means "Is there a break?"?
-    options:
-      - id: opt-1
-        choice:
-          kanji: 休みはありますか。
-          hiragana: やすみはありますか。
-          english: Is there a break?
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: opt-2
-        choice:
-          kanji: 休みがあります。
-          hiragana: やすみがあります。
-          english: There is a break.
-          romaji: tbd
-        isCorrect: false
-        feedback: This is a statement.
-      - id: opt-3
-        choice:
-          kanji: 休みはあります。
-          hiragana: やすみはあります。
-          english: There is a break.
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
+    isCorrect: false
+    explanation: が (ga) can be used, but は (wa) is the standard for this question.
+    id: n5-70-p3-1
+    feedback: N/A
+  - particle: を
+    romaji: tbd
+    isCorrect: false
+    explanation: を (o) marks the object.
+    id: n5-70-p3-2
+    feedback: N/A
+- id: n5-70-break-choice
+  type: multiple_choice
+  prompt: Which one means "Is there a break?"?
+  options:
+  - id: opt-1
+    choice:
+      kanji: 休みはありますか。
+      hiragana: やすみはありますか。
+      english: Is there a break?
+      romaji: yasumi haarimasuka.
+    isCorrect: true
+    feedback: Correct!
+  - id: opt-2
+    choice:
+      kanji: 休みがあります。
+      hiragana: やすみがあります。
+      english: There is a break.
+      romaji: yasumi gaarimasu.
+    isCorrect: false
+    feedback: This is a statement.
+  - id: opt-3
+    choice:
+      kanji: 休みはあります。
+      hiragana: やすみはあります。
+      english: There is a break.
+      romaji: yasumi haarimasu.
+    isCorrect: false
+    feedback: Incorrect.

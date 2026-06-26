@@ -1,20 +1,22 @@
 id: N4-79
 level: N4
 title: Delivery Tracking (配送状況)
-scenario: Checking the status of a package, inquiring about delivery times, and expressing conjecture about delivery situations using the '～ようです' pattern.
+scenario: Checking the status of a package, inquiring about delivery times, and expressing
+  conjecture about delivery situations using the '～ようです' pattern.
 canDoStatements:
 - Use '～ようです' to express conjecture based on observed information or status.
 - Inquire about delivery tracking and arrival times.
 - Understand common terms related to package delivery and status.
 culturalNotes:
-- In Japan, many delivery services provide real-time tracking and precise arrival windows, which is highly appreciated for convenience.
+- In Japan, many delivery services provide real-time tracking and precise arrival
+  windows, which is highly appreciated for convenience.
 grammarDetails:
 - pattern: ～ようです
   meaning: It seems that... / It appears that...
   example:
     kanji: 荷物はもう届いたようです。
     hiragana: にもつはもうとどいたようです。
-    romaji: Nimotsu wa mou todoita you desu.
+    romaji: nimotsu hamou todoi tayoudesu.
     english: It seems the package has already arrived.
 grammarPoints:
 - ～ようです
@@ -33,7 +35,7 @@ vocabulary:
   english: arrival
 - kanji: 遅れる
   hiragana: おくれる
-  romaji: okureru
+  romaji: okure ru
   english: to be late
 - kanji: 受け取り
   hiragana: うけとり
@@ -61,7 +63,7 @@ vocabulary:
   english: confirmation
 - kanji: 配達員
   hiragana: はいたついん
-  romaji: haitatuin
+  romaji: haitatsuin
   english: delivery person
 - kanji: すぐ
   hiragana: すぐ
@@ -70,43 +72,43 @@ vocabulary:
 practiceLines:
 - kanji: 荷物はもう届いたようです。
   hiragana: にもつはもうとどいたようです。
-  romaji: Nimotsu wa mou todoita you desu.
+  romaji: nimotsu hamou todoi tayoudesu.
   english: It seems the package has already arrived.
 - kanji: 配達員はもう来たようです。
   hiragana: はいたついんはもうきたようです。
-  romaji: Haitatuin wa mou kita you desu.
+  romaji: haitatsuin hamou kita youdesu.
   english: It seems the delivery person has already come.
 - kanji: 荷物は明日届くようです。
   hiragana: にもつはあしたとどくようです。
-  romaji: Nimotsu wa ashita todoku you desu.
+  romaji: nimotsu ha ashita todoku youdesu.
   english: It seems the package will arrive tomorrow.
 - kanji: 配送が遅れているようです。
   hiragana: はいそうがおくれているようです。
-  romaji: Haisou ga okurete iru you desu.
+  romaji: haisou ga okure teiruyoudesu.
   english: It seems the delivery is late.
 - kanji: 彼は不在のようです。
   hiragana: かれはふざいのようです。
-  romaji: Kare wa fuzai no you desu.
+  romaji: kareha fuzai noyoudesu.
   english: It seems he is absent.
 - kanji: 状況は良さそうです。
   hiragana: じょうきょうはよさそうです。
-  romaji: Joukyou wa yosasou desu.
+  romaji: joukyou ha yosaso udesu.
   english: The situation seems good.
 - kanji: 追跡ができます。
   hiragana: ついせきができます。
-  romaji: Tsuiseki ga dekimasu.
+  romaji: tsuiseki gadekimasu.
   english: Tracking is possible.
 - kanji: 荷物は今、配送中です。
   hiragana: にもつはいま、はいそうちゅうです。
-  romaji: Nimotsu wa ima, haisouchuu desu.
+  romaji: nimotsu ha ima , haisou naka desu.
   english: The package is currently in transit.
 - kanji: 到着予定は午後です。
   hiragana: とうちゃくよていはごごです。
-  romaji: Touchaku yotei wa gogo desu.
+  romaji: touchaku yotei ha gogo desu.
   english: The scheduled arrival is in the afternoon.
 - kanji: 受取人が不在のようです。
   hiragana: うけとりにんがふざいのようです。
-  romaji: Uketorinin ga fuzai no you desu.
+  romaji: uketorinin ga fuzai noyoudesu.
   english: It seems the recipient is absent.
 activities:
 - id: n4-79-arrival-builder
@@ -115,20 +117,20 @@ activities:
   target:
     kanji: 荷物は届いたようです。
     hiragana: にもつはとどいたようです。
-    romaji: Nimotsu wa todoita you desu.
+    romaji: nimotsu ha todoi tayoudesu.
     english: It seems the package has arrived.
   tokens:
   - id: nimotsu-wa
     line:
       kanji: 荷物は
       hiragana: にもつは
-      romaji: Nimotsu wa
+      romaji: nimotsu ha
       english: the package (topic)
   - id: todoita-you
     line:
       kanji: 届いたよう
       hiragana: とどいたよう
-      romaji: todoita you
+      romaji: todoi tayou
       english: seems to have arrived
   - id: desu
     line:
@@ -149,7 +151,7 @@ activities:
     choice:
       kanji: 配送が遅れるようです。
       hiragana: はいそうがおくれるようです。
-      romaji: Haisou ga okureru you desu.
+      romaji: haisou ga okure ruyoudesu.
       english: It looks like the delivery will be late.
     isCorrect: true
     feedback: Correct!
@@ -157,7 +159,7 @@ activities:
     choice:
       kanji: 配送が遅れました。
       hiragana: はいそうがおれました。
-      romaji: Haisou ga okuremashita.
+      romaji: haisou ga okure mashita.
       english: The delivery was late.
     isCorrect: false
     feedback: This is a statement of fact, not a conjecture.
@@ -165,37 +167,37 @@ activities:
     choice:
       kanji: 配送が遅れるつもりです。
       hiragana: はいそうがおくれるつもりです。
-      romaji: Haisou ga okureru tsumori desu.
+      romaji: haisou ga okure rutsumoridesu.
       english: I intend to delay the delivery.
     isCorrect: false
     feedback: This expresses intention, not appearance.
 - id: n4-79-absence-sniper
   type: particle_sniper
-  prompt: "Select the correct particle: 'The person [is] absent.'"
+  prompt: 'Select the correct particle: ''The person [is] absent.'''
   target:
     kanji: 彼は不在のようです。
     hiragana: かれはふざいのようです。
-    romaji: Kare wa fuzai no you desu.
+    romaji: kareha fuzai noyoudesu.
     english: It seems he is absent.
   beforeGap:
     kanji: 彼は不在
     hiragana: かれはふざい
-    romaji: Kare wa fuzai
+    romaji: kareha fuzai
     english: He is absent
   afterGap:
     kanji: ようです。
     hiragana: ようです。
-    romaji: you desu.
+    romaji: youdesu.
     english: seems like.
   choices:
   - particle: の
-    romaji: no
+    romaji: tbd
     isCorrect: true
     explanation: Correct! 'の' connects the noun '不在' to 'ようです'.
     id: n4-79-sniper-0
     feedback: Correct!
   - particle: を
-    romaji: o
+    romaji: tbd
     isCorrect: false
     explanation: を is an object marker.
     id: n4-79-sniper-1
@@ -210,14 +212,14 @@ activities:
     line:
       kanji: 荷物の追跡ができますか。
       hiragana: にもつのついせきができますか。
-      romaji: Nimotsu no tsuiseki ga dekimasu ka.
+      romaji: nimotsu no tsuiseki gadekimasuka.
       english: Can I track the package?
     choices:
     - id: choice-yes
       response:
         kanji: はい、できますよ。
         hiragana: はい、できますよ。
-        romaji: Hai, dekimasu yo.
+        romaji: hai , dekimasuyo.
         english: Yes, you can.
       feedback: Great!
       nextNodeId: node-end
@@ -228,7 +230,7 @@ activities:
       response:
         kanji: いいえ、できません。
         hiragana: いいえ、できません。
-        romaji: Iie, dekimasen.
+        romaji: iie , dekimasen.
         english: No, you can't.
       feedback: Good.
       nextNodeId: node-end
@@ -240,7 +242,7 @@ activities:
     line:
       kanji: こちらの番号で確認してください。
       hiragana: こちらのばんごうでかくにんしてください。
-      romaji: Kochira no bangou de kakunin shite kudasai.
+      romaji: kochirano bangou de kakuninshi tekudasai.
       english: Please check with this number.
     choices: []
 - id: n4-79-arrival-reading
@@ -249,11 +251,11 @@ activities:
   passage:
   - kanji: 荷物は午後二時に到着する予定です。
     hiragana: にもつはごごにじにとうちゃくするよていです。
-    romaji: Nimotsu wa gogo ni-ji ni touchaku suru yotei desu.
+    romaji: nimotsu ha gogo niji ni touchaku suru yotei desu.
     english: The package is scheduled to arrive at 2 PM.
   - kanji: 配達員はもうすぐ来るようです。
     hiragana: はいたついんはもうすぐくるようです。
-    romaji: Haitatuin wa mousugu kuru you desu.
+    romaji: haitatsuin hamousugu kuru youdesu.
     english: It seems the delivery person will arrive soon.
   questions:
   - id: read-q1
@@ -261,14 +263,14 @@ activities:
     line:
       kanji: 到着予定は何時ですか。
       hiragana: とうちゃくよていはなんじですか。
-      romaji: Touchaku yotei wa nan-ji desu ka.
+      romaji: touchaku yotei ha nanji desuka.
       english: What time is the scheduled arrival?
     options:
     - id: opt-2pm
       choice:
         kanji: 午後二時
         hiragana: ごごにじ
-        romaji: Gogo ni-ji
+        romaji: gogo niji
         english: 2 PM
       isCorrect: true
       feedback: Correct!
@@ -276,7 +278,7 @@ activities:
       choice:
         kanji: 午前十時
         hiragana: ごぜんじゅうじ
-        romaji: Gozen juu-ji
+        romaji: gozen totoki
         english: 10 AM
       isCorrect: false
       feedback: Incorrect.
@@ -286,26 +288,26 @@ activities:
   target:
     kanji: 状況は配送中のようです。
     hiragana: じょうきょうははいそうちゅうのようです。
-    romaji: Joukyou wa haisouchuu no you desu.
+    romaji: joukyou ha haisou nakano youdesu.
     english: The status seems to be 'in transit'.
   tokens:
   - id: joukyou-wa
     line:
       kanji: 状況は
       hiragana: じょうきょうは
-      romaji: Joukyou wa
+      romaji: joukyou ha
       english: the status (topic)
   - id: haisouchuu-no
     line:
       kanji: 配送中の
       hiragana: はいそうちゅうの
-      romaji: haisouchuu no
+      romaji: haisou nakano
       english: in transit (noun + particle)
   - id: you-desu
     line:
       kanji: ようです。
       hiragana: ようです。
-      romaji: you desu.
+      romaji: youdesu.
       english: seems like.
   solutionTokenIds:
   - joukyou-wa
@@ -320,7 +322,7 @@ activities:
     choice:
       kanji: 配達員はもうすぐ来るようです。
       hiragana: はいたついんはもうすぐくるようです。
-      romaji: Haitatuin wa mousugu kuru you desu.
+      romaji: haitatsuin hamousugu kuru youdesu.
       english: It seems the delivery person will arrive soon.
     isCorrect: true
     feedback: Correct!
@@ -328,7 +330,7 @@ activities:
     choice:
       kanji: 配達員はもうすぐ来ます。
       hiragana: はいたついんはもうすぐきます。
-      romaji: Haitatuin wa mousugu kimasu.
+      romaji: haitatsuin hamousugu kima su.
       english: The delivery person will come soon.
     isCorrect: false
     feedback: This is a statement, not a conjecture.
@@ -336,7 +338,7 @@ activities:
     choice:
       kanji: 配達員はもうすぐ来ました。
       hiragana: はいたついんはもうすぐきました。
-      romaji: Haitatuin wa mousugu kimashita.
+      romaji: haitatsuin hamousugu kima shita.
       english: The delivery person came soon.
     isCorrect: false
     feedback: This is past tense.
@@ -346,20 +348,20 @@ activities:
   target:
     kanji: 追跡ができるようです。
     hiragana: ついせきができるようです。
-    romaji: Tsuiseki ga dekiru you desu.
+    romaji: tsuiseki gadekiruyoudesu.
     english: It seems it is possible to track it.
   tokens:
   - id: tsuiseki-ga
     line:
       kanji: 追跡が
       hiragana: ついせきが
-      romaji: Tsuiseki ga
+      romaji: tsuiseki ga
       english: tracking (subject)
   - id: dekiru-you
     line:
       kanji: できるよう
       hiragana: できるよう
-      romaji: dekiru you
+      romaji: dekiruyou
       english: seems possible
   - id: desu
     line:
@@ -374,44 +376,44 @@ activities:
   feedback: Correct!
 - id: n4-79-late-sniper
   type: particle_sniper
-  prompt: "Select the correct particle: 'It seems the package [is] late.'"
+  prompt: 'Select the correct particle: ''It seems the package [is] late.'''
   target:
     kanji: 荷物が遅れているようです。
     hiragana: にもつがおくれているようです。
-    romaji: Nimotsu ga okurete iru you desu.
+    romaji: nimotsu ga okure teiruyoudesu.
     english: It seems the package is late.
   beforeGap:
     kanji: 荷物が
     hiragana: にもつが
-    romaji: Nimotsu ga
+    romaji: nimotsu ga
     english: The package
   afterGap:
     kanji: 遅れているようです。
     hiragana: おくれているようです。
-    romaji: okurete iru you desu.
+    romaji: okure teiruyoudesu.
     english: seems to be late.
   choices:
   - particle: が
-    romaji: ga
+    romaji: tbd
     isCorrect: true
     explanation: Correct! が marks the subject of the state.
     id: n4-79-sniper-0
     feedback: Correct!
   - particle: を
-    romaji: o
+    romaji: tbd
     isCorrect: false
     explanation: を is an object marker.
     id: n4-79-sniper-1
     feedback: Try again.
 - id: n4-79-status-choice
   type: multiple_choice
-  prompt: "Which sentence means 'The status looks like delivered'?"
+  prompt: Which sentence means 'The status looks like delivered'?
   options:
   - id: status-correct
     choice:
       kanji: 配達済みようです。
       hiragana: はいたつずみようです。
-      romaji: Haitatsu zumi you desu.
+      romaji: haitatsu sumi youdesu.
       english: It looks like it has been delivered.
     isCorrect: true
     feedback: Correct!
@@ -419,7 +421,7 @@ activities:
     choice:
       kanji: 配達しました。
       hiragana: はいたつしました。
-      romaji: Haitatsu shimashita.
+      romaji: haitatsu shimashita.
       english: Delivered.
     isCorrect: false
     feedback: This is a statement of fact.
@@ -427,7 +429,7 @@ activities:
     choice:
       kanji: 配達するようです。
       hiragana: はいたつするようです。
-      romaji: Haitatsu suru you desu.
+      romaji: haitatsu suruyoudesu.
       english: It seems it will deliver.
     isCorrect: false
     feedback: This refers to a future action, not a current state.

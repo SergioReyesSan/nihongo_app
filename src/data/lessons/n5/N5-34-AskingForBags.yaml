@@ -3,380 +3,380 @@ level: N5
 title: Asking for Bags (袋の確認)
 scenario: The shop assistant asks if you need a bag for your purchase.
 canDoStatements:
-  - Request a shopping bag.
-  - Politely decline a bag.
+- Request a shopping bag.
+- Politely decline a bag.
 culturalNotes:
-  - Most convenience stores and supermarkets in Japan charge a small fee for
-    plastic or paper bags, so they will often ask if you need one.
+- Most convenience stores and supermarkets in Japan charge a small fee for plastic
+  or paper bags, so they will often ask if you need one.
 grammarDetails:
-  - pattern: ～をください
-    meaning: Used to request an object politely.
-    example:
-      kanji: 袋をください。
-      hiragana: ふくろをください。
-      english: Please give me a bag.
-      romaji: tbd
-  - pattern: ～は大丈夫です
-    meaning: Used to politely say "I am fine" or "No thank you".
-    example:
-      kanji: 大丈夫です。
-      hiragana: だいじょうぶです。
-      english: I am fine / It is okay.
-      romaji: tbd
-grammarPoints:
-  - ～をください
-  - ～は大丈夫です
-vocabulary:
-  - kanji: 袋
-    hiragana: ふくろ
-    english: bag
-    romaji: tbd
-  - kanji: 必要
-    hiragana: ひつよう
-    english: necessary
-    romaji: tbd
-  - kanji: 大丈夫
-    hiragana: だいじょうぶ
-    english: okay / fine
-    romaji: tbd
-  - kanji: 小さい
-    hiragana: ちいさい
-    english: small
-    romaji: tbd
-  - kanji: 大きい
-    hiragana: おおきい
-    english: big
-    romaji: tbd
-  - kanji: 一枚
-    hiragana: いちまい
-    english: one (flat object)
-    romaji: tbd
-practiceLines:
-  - kanji: 袋をください。
+- pattern: ～をください
+  meaning: Used to request an object politely.
+  example:
+    kanji: 袋をください。
     hiragana: ふくろをください。
     english: Please give me a bag.
-    romaji: tbd
-  - kanji: 袋を一枚ください。
-    hiragana: ふくろをいちまいください。
-    english: Please give me one bag.
-    romaji: tbd
-  - kanji: 大丈夫です。
+    romaji: fukuro wokudasai.
+- pattern: ～は大丈夫です
+  meaning: Used to politely say "I am fine" or "No thank you".
+  example:
+    kanji: 大丈夫です。
     hiragana: だいじょうぶです。
-    english: I am okay / No thank you.
-    romaji: tbd
-  - kanji: はい、お願いします。
-    hiragana: はい、おねがいします。
-    english: Yes, please.
-    romaji: tbd
-  - kanji: いいえ、大丈夫です。
-    hiragana: いいえ、だいじょうぶです。
-    english: No, I am fine.
-    romaji: tbd
-  - kanji: 大きい袋をください。
+    english: I am fine / It is okay.
+    romaji: daijoubu desu.
+grammarPoints:
+- ～をください
+- ～は大丈夫です
+vocabulary:
+- kanji: 袋
+  hiragana: ふくろ
+  english: bag
+  romaji: fukuro
+- kanji: 必要
+  hiragana: ひつよう
+  english: necessary
+  romaji: hitsuyou
+- kanji: 大丈夫
+  hiragana: だいじょうぶ
+  english: okay / fine
+  romaji: daijoubu
+- kanji: 小さい
+  hiragana: ちいさい
+  english: small
+  romaji: chiisai
+- kanji: 大きい
+  hiragana: おおきい
+  english: big
+  romaji: ookii
+- kanji: 一枚
+  hiragana: いちまい
+  english: one (flat object)
+  romaji: ichimai
+practiceLines:
+- kanji: 袋をください。
+  hiragana: ふくろをください。
+  english: Please give me a bag.
+  romaji: fukuro wokudasai.
+- kanji: 袋を一枚ください。
+  hiragana: ふくろをいちまいください。
+  english: Please give me one bag.
+  romaji: fukuro wo ichimai kudasai.
+- kanji: 大丈夫です。
+  hiragana: だいじょうぶです。
+  english: I am okay / No thank you.
+  romaji: daijoubu desu.
+- kanji: はい、お願いします。
+  hiragana: はい、おねがいします。
+  english: Yes, please.
+  romaji: hai , o negai shimasu.
+- kanji: いいえ、大丈夫です。
+  hiragana: いいえ、だいじょうぶです。
+  english: No, I am fine.
+  romaji: iie , daijoubu desu.
+- kanji: 大きい袋をください。
+  hiragana: おおきいふくろをください。
+  english: Please give me a big bag.
+  romaji: ookii fukuro wokudasai.
+- kanji: 小さい袋をください。
+  hiragana: ちいさいふくろをください。
+  english: Please give me a small bag.
+  romaji: chiisai fukuro wokudasai.
+- kanji: 一枚ください。
+  hiragana: いちまいください。
+  english: One, please.
+  romaji: ichimai kudasai.
+- kanji: 袋は必要ですか？
+  hiragana: ふくろはひつようですか？
+  english: Do you need a bag?
+  romaji: fukuro ha hitsuyou desuka ？
+- kanji: はい、必要です。
+  hiragana: はい、ひつようです。
+  english: Yes, it is necessary.
+  romaji: hai , hitsuyou desu.
+activities:
+- id: n5-34-bag-request-dialogue
+  type: multiple_choice
+  prompt: 'The clerk asks: "Fukuro wa hitsuyou desu ka?" (Do you need a bag?). How
+    do you respond if you want one?'
+  options:
+  - id: request-bag
+    choice:
+      kanji: はい、袋をください。
+      hiragana: はい、ふくろをください。
+      english: Yes, please give me a bag.
+      romaji: hai , fukuro wokudasai.
+    isCorrect: true
+    feedback: Correct! You used "hai" to agree and "kudasai" to request the bag.
+  - id: decline-bag
+    choice:
+      kanji: いいえ、大丈夫です。
+      hiragana: いいえ、だいじょうぶです。
+      english: No, I am fine.
+      romaji: iie , daijoubu desu.
+    isCorrect: false
+    feedback: While polite, this answer declines the bag rather than requesting it.
+- id: n5-34-request-bag-builder
+  type: sentence_builder
+  prompt: Build the sentence "Please give me a bag."
+  target:
+    kanji: 袋をください。
+    hiragana: ふくろをください。
+    english: Please give me a bag.
+    romaji: fukuro wokudasai.
+  tokens:
+  - id: t1
+    line:
+      kanji: 袋を
+      hiragana: ふくろを
+      english: bag
+      romaji: fukuro wo
+  - id: t2
+    line:
+      kanji: ください
+      hiragana: ください
+      english: please
+      romaji: kudasai
+  solutionTokenIds:
+  - t1
+  - t2
+  feedback: Correct!
+- id: n5-34-decline-bag-choice
+  type: multiple_choice
+  prompt: Choose the response that means "No, I am fine."
+  options:
+  - id: correct
+    choice:
+      kanji: いいえ、大丈夫です。
+      hiragana: いいえ、だいじょうぶです。
+      english: No, I am fine.
+      romaji: iie , daijoubu desu.
+    isCorrect: true
+    feedback: Correct!
+  - id: distractor1
+    choice:
+      kanji: はい、大丈夫です。
+      hiragana: はい、だいじょうぶです。
+      english: Yes, I am fine. (A bit weird in context)
+      romaji: hai , daijoubu desu.
+    isCorrect: false
+    feedback: Incorrect. Use "iie" for "no".
+  - id: distractor2
+    choice:
+      kanji: 袋をください。
+      hiragana: ふくろをください。
+      english: Please give me a bag.
+      romaji: fukuro wokudasai.
+    isCorrect: false
+    feedback: Incorrect. This is a request.
+- id: n5-34-big-bag-builder
+  type: sentence_builder
+  prompt: Build the sentence "Please give me a big bag."
+  target:
+    kanji: 大きい袋をください。
     hiragana: おおきいふくろをください。
     english: Please give me a big bag.
-    romaji: tbd
-  - kanji: 小さい袋をください。
+    romaji: ookii fukuro wokudasai.
+  tokens:
+  - id: t1
+    line:
+      kanji: 大きい
+      hiragana: おおきい
+      english: big
+      romaji: ookii
+  - id: t2
+    line:
+      kanji: 袋を
+      hiragana: ふくろを
+      english: bag
+      romaji: fukuro wo
+  - id: t3
+    line:
+      kanji: ください
+      hiragana: ください
+      english: please
+      romaji: kudasai
+  solutionTokenIds:
+  - t1
+  - t2
+  - t3
+  feedback: Correct!
+- id: n5-34-small-bag-builder
+  type: sentence_builder
+  prompt: Build the sentence "Please give me a small bag."
+  target:
+    kanji: 小さい袋をください。
     hiragana: ちいさいふくろをください。
     english: Please give me a small bag.
-    romaji: tbd
-  - kanji: 一枚ください。
-    hiragana: いちまいください。
-    english: One, please.
-    romaji: tbd
-  - kanji: 袋は必要ですか？
-    hiragana: ふくろはひつようですか？
-    english: Do you need a bag?
-    romaji: tbd
-  - kanji: はい、必要です。
-    hiragana: はい、ひつようです。
-    english: Yes, it is necessary.
-    romaji: tbd
-activities:
-  - id: n5-34-bag-request-dialogue
-    type: multiple_choice
-    prompt: 'The clerk asks: "Fukuro wa hitsuyou desu ka?" (Do you need a bag?). How
-      do you respond if you want one?'
-    options:
-      - id: request-bag
-        choice:
-          kanji: はい、袋をください。
-          hiragana: はい、ふくろをください。
-          english: Yes, please give me a bag.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct! You used "hai" to agree and "kudasai" to request the bag.
-      - id: decline-bag
-        choice:
-          kanji: いいえ、大丈夫です。
-          hiragana: いいえ、だいじょうぶです。
-          english: No, I am fine.
-          romaji: tbd
-        isCorrect: false
-        feedback: While polite, this answer declines the bag rather than requesting it.
-  - id: n5-34-request-bag-builder
-    type: sentence_builder
-    prompt: Build the sentence "Please give me a bag."
-    target:
-      kanji: 袋をください。
-      hiragana: ふくろをください。
-      english: Please give me a bag.
-      romaji: tbd
-    tokens:
-      - id: t1
-        line:
-          kanji: 袋を
-          hiragana: ふくろを
-          english: bag
-          romaji: tbd
-      - id: t2
-        line:
-          kanji: ください
-          hiragana: ください
-          english: please
-          romaji: tbd
-    solutionTokenIds:
-      - t1
-      - t2
-    feedback: Correct!
-  - id: n5-34-decline-bag-choice
-    type: multiple_choice
-    prompt: Choose the response that means "No, I am fine."
-    options:
-      - id: correct
-        choice:
-          kanji: いいえ、大丈夫です。
-          hiragana: いいえ、だいじょうぶです。
-          english: No, I am fine.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: distractor1
-        choice:
-          kanji: はい、大丈夫です。
-          hiragana: はい、だいじょうぶです。
-          english: Yes, I am fine. (A bit weird in context)
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect. Use "iie" for "no".
-      - id: distractor2
-        choice:
-          kanji: 袋をください。
-          hiragana: ふくろをください。
-          english: Please give me a bag.
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect. This is a request.
-  - id: n5-34-big-bag-builder
-    type: sentence_builder
-    prompt: Build the sentence "Please give me a big bag."
-    target:
-      kanji: 大きい袋をください。
-      hiragana: おおきいふくろをください。
-      english: Please give me a big bag.
-      romaji: tbd
-    tokens:
-      - id: t1
-        line:
-          kanji: 大きい
-          hiragana: おおきい
-          english: big
-          romaji: tbd
-      - id: t2
-        line:
-          kanji: 袋を
-          hiragana: ふくろを
-          english: bag
-          romaji: tbd
-      - id: t3
-        line:
-          kanji: ください
-          hiragana: ください
-          english: please
-          romaji: tbd
-    solutionTokenIds:
-      - t1
-      - t2
-      - t3
-    feedback: Correct!
-  - id: n5-34-small-bag-builder
-    type: sentence_builder
-    prompt: Build the sentence "Please give me a small bag."
-    target:
-      kanji: 小さい袋をください。
-      hiragana: ちいさいふくろをください。
-      english: Please give me a small bag.
-      romaji: tbd
-    tokens:
-      - id: t1
-        line:
-          kanji: 小さい
-          hiragana: ちいさい
-          english: small
-          romaji: tbd
-      - id: t2
-        line:
-          kanji: 袋を
-          hiragana: ふくろを
-          english: bag
-          romaji: tbd
-      - id: t3
-        line:
-          kanji: ください
-          hiragana: ください
-          english: please
-          romaji: tbd
-    solutionTokenIds:
-      - t1
-      - t2
-      - t3
-    feedback: Correct!
-  - id: n5-34-one-bag-choice
-    type: multiple_choice
-    prompt: Choose the sentence that means "Please give me one bag."
-    options:
-      - id: correct
-        choice:
-          kanji: 袋を一枚ください。
-          hiragana: ふくろをいちまいください。
-          english: Please give me one bag.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: distractor1
-        choice:
-          kanji: 袋を一枚です。
-          hiragana: ふくろをいちまいです。
-          english: One bag. (Not a request)
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect. Use "kudasai" to request.
-      - id: distractor2
-        choice:
-          kanji: 袋を一枚あります。
-          hiragana: ふくろをいちまいあります。
-          english: There is one bag. (Not a request)
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-  - id: n5-34-necessity-choice
-    type: multiple_choice
-    prompt: Choose the sentence that means "Do you need a bag?"
-    options:
-      - id: correct
-        choice:
-          kanji: 袋は必要ですか？
-          hiragana: ふくろはひつようですか？
-          english: Do you need a bag?
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: distractor1
-        choice:
-          kanji: 袋を必要です。
-          hiragana: ふくろをひつようです。
-          english: A bag is necessary. (Not a question)
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect. Use "wa" for the subject and "ka" for the question.
-      - id: distractor2
-        choice:
-          kanji: 袋は必要。
-          hiragana: ふくろはひつよう。
-          english: A bag is necessary. (Not a question)
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-  - id: n5-34-necessity-response-choice
-    type: multiple_choice
-    prompt: Choose the response that means "Yes, it is necessary."
-    options:
-      - id: correct
-        choice:
-          kanji: はい、必要です。
-          hiragana: はい、ひつようです。
-          english: Yes, it is necessary.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: distractor1
-        choice:
-          kanji: いいえ、必要です。
-          hiragana: いいえ、ひつようです。
-          english: No, it is necessary. (Contradictory)
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-      - id: distractor2
-        choice:
-          kanji: はい、大丈夫です。
-          hiragana: はい、だいじょうぶです。
-          english: Yes, I am fine. (Contradictory)
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-  - id: n5-34-bag-sniper
-    type: particle_sniper
-    prompt: Choose the correct particle for the object being requested.
-    target:
-      kanji: 袋をください。
-      hiragana: ふくろをください。
-      english: Please give me a bag.
-      romaji: tbd
-    beforeGap:
-      kanji: 袋
-      hiragana: ふくろ
+    romaji: chiisai fukuro wokudasai.
+  tokens:
+  - id: t1
+    line:
+      kanji: 小さい
+      hiragana: ちいさい
+      english: small
+      romaji: chiisai
+  - id: t2
+    line:
+      kanji: 袋を
+      hiragana: ふくろを
       english: bag
-      romaji: tbd
-    afterGap:
+      romaji: fukuro wo
+  - id: t3
+    line:
+      kanji: ください
+      hiragana: ください
+      english: please
+      romaji: kudasai
+  solutionTokenIds:
+  - t1
+  - t2
+  - t3
+  feedback: Correct!
+- id: n5-34-one-bag-choice
+  type: multiple_choice
+  prompt: Choose the sentence that means "Please give me one bag."
+  options:
+  - id: correct
+    choice:
+      kanji: 袋を一枚ください。
+      hiragana: ふくろをいちまいください。
+      english: Please give me one bag.
+      romaji: fukuro wo ichimai kudasai.
+    isCorrect: true
+    feedback: Correct!
+  - id: distractor1
+    choice:
+      kanji: 袋を一枚です。
+      hiragana: ふくろをいちまいです。
+      english: One bag. (Not a request)
+      romaji: fukuro wo ichimai desu.
+    isCorrect: false
+    feedback: Incorrect. Use "kudasai" to request.
+  - id: distractor2
+    choice:
+      kanji: 袋を一枚あります。
+      hiragana: ふくろをいちまいあります。
+      english: There is one bag. (Not a request)
+      romaji: fukuro wo ichimai arimasu.
+    isCorrect: false
+    feedback: Incorrect.
+- id: n5-34-necessity-choice
+  type: multiple_choice
+  prompt: Choose the sentence that means "Do you need a bag?"
+  options:
+  - id: correct
+    choice:
+      kanji: 袋は必要ですか？
+      hiragana: ふくろはひつようですか？
+      english: Do you need a bag?
+      romaji: fukuro ha hitsuyou desuka ？
+    isCorrect: true
+    feedback: Correct!
+  - id: distractor1
+    choice:
+      kanji: 袋を必要です。
+      hiragana: ふくろをひつようです。
+      english: A bag is necessary. (Not a question)
+      romaji: fukuro wo hitsuyou desu.
+    isCorrect: false
+    feedback: Incorrect. Use "wa" for the subject and "ka" for the question.
+  - id: distractor2
+    choice:
+      kanji: 袋は必要。
+      hiragana: ふくろはひつよう。
+      english: A bag is necessary. (Not a question)
+      romaji: fukuro ha hitsuyou.
+    isCorrect: false
+    feedback: Incorrect.
+- id: n5-34-necessity-response-choice
+  type: multiple_choice
+  prompt: Choose the response that means "Yes, it is necessary."
+  options:
+  - id: correct
+    choice:
+      kanji: はい、必要です。
+      hiragana: はい、ひつようです。
+      english: Yes, it is necessary.
+      romaji: hai , hitsuyou desu.
+    isCorrect: true
+    feedback: Correct!
+  - id: distractor1
+    choice:
+      kanji: いいえ、必要です。
+      hiragana: いいえ、ひつようです。
+      english: No, it is necessary. (Contradictory)
+      romaji: iie , hitsuyou desu.
+    isCorrect: false
+    feedback: Incorrect.
+  - id: distractor2
+    choice:
+      kanji: はい、大丈夫です。
+      hiragana: はい、だいじょうぶです。
+      english: Yes, I am fine. (Contradictory)
+      romaji: hai , daijoubu desu.
+    isCorrect: false
+    feedback: Incorrect.
+- id: n5-34-bag-sniper
+  type: particle_sniper
+  prompt: Choose the correct particle for the object being requested.
+  target:
+    kanji: 袋をください。
+    hiragana: ふくろをください。
+    english: Please give me a bag.
+    romaji: fukuro wokudasai.
+  beforeGap:
+    kanji: 袋
+    hiragana: ふくろ
+    english: bag
+    romaji: fukuro
+  afterGap:
+    kanji: ください。
+    hiragana: ください。
+    english: please.
+    romaji: kudasai.
+  choices:
+  - particle: を
+    romaji: tbd
+    isCorrect: true
+    explanation: Correct! を is the direct object marker.
+    id: n5-34-bag-sniper-choice-0
+    feedback: N/A
+  - particle: が
+    romaji: tbd
+    isCorrect: false
+    explanation: Incorrect.
+    id: n5-34-bag-sniper-choice-1
+    feedback: N/A
+  - particle: に
+    romaji: tbd
+    isCorrect: false
+    explanation: Incorrect.
+    id: n5-34-bag-sniper-choice-2
+    feedback: N/A
+- id: n5-34-decline-choice
+  type: multiple_choice
+  prompt: Choose the response that means "I am fine."
+  options:
+  - id: correct
+    choice:
+      kanji: 大丈夫です。
+      hiragana: だいじょうぶです。
+      english: I am fine.
+      romaji: daijoubu desu.
+    isCorrect: true
+    feedback: Correct!
+  - id: distractor1
+    choice:
+      kanji: 必要です。
+      hiragana: ひつようです。
+      english: It is necessary.
+      romaji: hitsuyou desu.
+    isCorrect: false
+    feedback: Incorrect.
+  - id: distractor2
+    choice:
       kanji: ください。
       hiragana: ください。
-      english: please.
-      romaji: tbd
-    choices:
-      - particle: を
-        romaji: wo
-        isCorrect: true
-        explanation: Correct! を is the direct object marker.
-        id: n5-34-bag-sniper-choice-0
-        feedback: N/A
-      - particle: が
-        romaji: ga
-        isCorrect: false
-        explanation: Incorrect.
-        id: n5-34-bag-sniper-choice-1
-        feedback: N/A
-      - particle: に
-        romaji: ni
-        isCorrect: false
-        explanation: Incorrect.
-        id: n5-34-bag-sniper-choice-2
-        feedback: N/A
-  - id: n5-34-decline-choice
-    type: multiple_choice
-    prompt: Choose the response that means "I am fine."
-    options:
-      - id: correct
-        choice:
-          kanji: 大丈夫です。
-          hiragana: だいじょうぶです。
-          english: I am fine.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: distractor1
-        choice:
-          kanji: 必要です。
-          hiragana: ひつようです。
-          english: It is necessary.
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-      - id: distractor2
-        choice:
-          kanji: ください。
-          hiragana: ください。
-          english: Please.
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
+      english: Please.
+      romaji: kudasai.
+    isCorrect: false
+    feedback: Incorrect.

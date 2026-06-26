@@ -1,20 +1,22 @@
 id: N4-99
 level: N4
-title: "N4 Capstone: Conversational Independence (N4総合：会話の自立)"
-scenario: A comprehensive review of N4 grammar and vocabulary through various conversational scenarios, testing your ability to navigate real-world situations.
+title: 'N4 Capstone: Conversational Independence (N4総合：会話の自立)'
+scenario: A comprehensive review of N4 grammar and vocabulary through various conversational
+  scenarios, testing your ability to navigate real-world situations.
 canDoStatements:
 - Successfully use various N4 grammar patterns in context.
 - Communicate effectively in travel, service, and social scenarios.
 - Demonstrate understanding of politeness and formal/informal nuances.
 culturalNotes:
-- This capstone lesson simulates real-world interactions where switching between different levels of politeness and grammar is required.
+- This capstone lesson simulates real-world interactions where switching between different
+  levels of politeness and grammar is required.
 grammarDetails:
 - pattern: Review of key N4 patterns (requests, obligations, intentions, etc.)
   meaning: Mixed review
   example:
     kanji: 予約を変更したいんですが。
     hiragana: よやくをへんこうしたいんですが。
-    romaji: Yoyaku o henkou shitai n desu ga.
+    romaji: yoyaku wo henkou shitaindesuga.
     english: I'd like to change my reservation...
 grammarPoints:
 - mixed N4 review
@@ -62,43 +64,43 @@ vocabulary:
 practiceLines:
 - kanji: 予約を変更したいんですが。
   hiragana: よやくをへんこうしたいんですが。
-  romaji: Yoyaku o henkou shitai n desu ga.
+  romaji: yoyaku wo henkou shitaindesuga.
   english: I'd like to change my reservation...
 - kanji: 相談に乗ってもらえますか。
   hiragana: そうだんにのってもらえますか。
-  romaji: Soudan ni notte moraemasu ka.
+  romaji: soudan ni notte moraemasuka.
   english: Could you listen to my consultation/problem?
 - kanji: 説明をしてください。
   hiragana: せつめいをしてください。
-  romaji: Setsumei o shite kudasai.
+  romaji: setsumei woshitekudasai.
   english: Please explain.
 - kanji: 変更することになりました。
   hiragana: へんこうすることになりました。
-  romaji: Henkou suru koto ni narimashita.
+  romaji: henkou surukotoninarimashita.
   english: It has been decided to change.
 - kanji: 確認をお願いします。
   hiragana: かくにんをおねがいします。
-  romaji: Kakunin o onegai shimasu.
+  romaji: kakunin woo negai shimasu.
   english: Confirmation, please.
 - kanji: 返事が遅れてすみません。
   hiragana: へんじがおくれてすみません。
-  romaji: Henji ga okurete sumimasen.
+  romaji: henji ga okure tesumimasen.
   english: Sorry for the late reply.
 - kanji: 困ったときは相談してください。
   hiragana: こまったときはそうだんしてください。
-  romaji: Komatta toki wa soudan shite kudasai.
+  romaji: komatsu tatokiha soudan shitekudasai.
   english: Please consult me when you are in trouble.
 - kanji: 予定を確認します。
   hiragana: よていをかくにんします。
-  romaji: Yotei o kakunin shimasu.
+  romaji: yotei wo kakuninshi masu.
   english: I will confirm the schedule.
 - kanji: 理由を教えてください。
   hiragana: りゆうをおしえてください。
-  romaji: Riyuu o oshiete kudasai.
+  romaji: riyuu wo oshie tekudasai.
   english: Please tell me the reason.
 - kanji: 連絡を待っています。
   hiragana: れんらくをまっています。
-  romaji: Renraku o matte imasu.
+  romaji: renraku wo matsu teimasu.
   english: I am waiting for contact.
 activities:
 - id: n4-99-mixed-choice
@@ -109,7 +111,7 @@ activities:
     choice:
       kanji: 説明をしていただけませんか。
       hiragana: せつめいをしていただけませんか。
-      romaji: Setsumei o shite itadakemasen ka.
+      romaji: setsumei woshiteitadakemasenka.
       english: Could you please explain?
     isCorrect: true
     feedback: Correct!
@@ -117,7 +119,7 @@ activities:
     choice:
       kanji: 説明してください。
       hiragana: せつめいしてください。
-      romaji: Setsumei shite kudasai.
+      romaji: setsumeishi tekudasai.
       english: Please explain.
     isCorrect: false
     feedback: This is a direct request, not the very polite 'itadakemasen ka'.
@@ -125,7 +127,7 @@ activities:
     choice:
       kanji: 説明をします。
       hiragana: せつめいをします。
-      romaji: Setsumei o shimasu.
+      romaji: setsumei woshimasu.
       english: I will explain.
     isCorrect: false
     feedback: This is a statement of intent.
@@ -135,20 +137,20 @@ activities:
   target:
     kanji: 返事が遅れてすみません。
     hiragana: へんじがおくれてすみません。
-    romaji: Henji ga okurete sumimasen.
+    romaji: henji ga okure tesumimasen.
     english: Sorry for the late reply.
   tokens:
   - id: henji-ga
     line:
       kanji: 返事が
       hiragana: へんじが
-      romaji: Henji ga
+      romaji: henji ga
       english: the reply (subject)
   - id: okurete-sumimasen
     line:
       kanji: 遅れてすみません。
       hiragana: おくれてすみません。
-      romaji: okurete sumimasen.
+      romaji: okure tesumimasen.
       english: sorry for being late.
   solutionTokenIds:
   - henji-ga
@@ -156,31 +158,31 @@ activities:
   feedback: Correct!
 - id: n4-99-reason-sniper
   type: particle_sniper
-  prompt: "Select the correct particle: 'I am in trouble [because of] the change.'"
+  prompt: 'Select the correct particle: ''I am in trouble [because of] the change.'''
   target:
     kanji: 変更で困っています。
     hiragana: へんこうでこまっています。
-    romaji: Henkou de komatte imasu.
+    romaji: henkou de komatsu teimasu.
     english: I am troubled by the change.
   beforeGap:
     kanji: 変更
     hiragana: へんこう
-    romaji: Henkou
+    romaji: henkou
     english: change
   afterGap:
     kanji: で困っています。
     hiragana: でこまっています。
-    romaji: de komatte imasu.
+    romaji: de komatsu teimasu.
     english: am troubled by.
   choices:
   - particle: で
-    romaji: de
+    romaji: tbd
     isCorrect: true
     explanation: Correct! で can indicate a cause or reason for a problem.
     id: n4-99-sniper-0
     feedback: Correct!
   - particle: を
-    romaji: o
+    romaji: tbd
     isCorrect: false
     explanation: を marks an object.
     id: n4-99-sniper-1
@@ -195,14 +197,14 @@ activities:
     line:
       kanji: ちょっと相談したいんですが。
       hiragana: ちょっとそうだんしたいんですが。
-      romaji: Chotto soudan shitai n desu ga.
+      romaji: chotto soudan shitaindesuga.
       english: I'd like to consult you for a moment...
     choices:
     - id: choice-ok
       response:
         kanji: はい、何ですか。
         hiragana: はい、なんですか。
-        romaji: Hai, nan desu ka.
+        romaji: hai , nande suka.
         english: Yes, what is it?
       feedback: Great!
       nextNodeId: node-end
@@ -213,7 +215,7 @@ activities:
       response:
         kanji: すみません、今忙しいです。
         hiragana: すみません、いまいそがしいです。
-        romaji: Sumimasen, ima isogashii desu.
+        romaji: sumimasen , ima isogashii desu.
         english: Sorry, I am busy right now.
       feedback: A bit direct, but okay.
       nextNodeId: node-end
@@ -225,7 +227,7 @@ activities:
     line:
       kanji: どうしましたか。
       hiragana: どうしましたか。
-      romaji: Dou shimashita ka.
+      romaji: doushimashitaka.
       english: What happened?
     choices: []
 - id: n4-99-schedule-reading
@@ -234,11 +236,11 @@ activities:
   passage:
   - kanji: 明日は予定がありません。
     hiragana: あしたはよていがありません。
-    romaji: Ashita wa yotei ga arimasen.
+    romaji: ashita ha yotei gaarimasen.
     english: I have no plans tomorrow.
   - kanji: 来週は忙しい予定です。
     hiragana: らいしゅうはいそがしいよていです。
-    romaji: Raishuu wa isogashii yotei desu.
+    romaji: raishuu ha isogashii yotei desu.
     english: Next week I have a busy schedule.
   questions:
   - id: read-q1
@@ -246,14 +248,14 @@ activities:
     line:
       kanji: 明日はどうですか。
       hiragana: あしたはどうですか。
-      romaji: Ashita wa dou desu ka.
+      romaji: ashita hadoudesuka.
       english: How is tomorrow?
     options:
     - id: opt-no-plans
       choice:
         kanji: 予定がない
         hiragana: よていがない
-        romaji: Yotei ga nai
+        romaji: yotei ganai
         english: No plans
       isCorrect: true
       feedback: Correct!
@@ -271,26 +273,26 @@ activities:
   target:
     kanji: 予約を変更することにしました。
     hiragana: よやくをへんこうすることにしました。
-    romaji: Yoyaku o henkou suru koto ni shimashita.
+    romaji: yoyaku wo henkou surukotonishimashita.
     english: I decided to change the reservation.
   tokens:
   - id: yoyaku-o
     line:
       kanji: 予約を
       hiragana: よやくを
-      romaji: Yoyaku o
+      romaji: yoyaku wo
       english: the reservation (object)
   - id: henkou-suru-koto
     line:
       kanji: 変更すること
       hiragana: へんこうすること
-      romaji: henkou suru koto
+      romaji: henkou surukoto
       english: changing (the thing that)
   - id: ni-shimashita
     line:
       kanji: にしました。
       hiragana: にしました。
-      romaji: ni shimashita.
+      romaji: nishimashita.
       english: decided to.
   solutionTokenIds:
   - yoyaku-o
@@ -305,7 +307,7 @@ activities:
     choice:
       kanji: 忙しいので、連絡ができませんでした。
       hiragana: いそがしいので、れんらくができませんでした。
-      romaji: Isogashii node, renraku ga dekimasen deshita.
+      romaji: isogashii node , renraku gadekimasendeshita.
       english: Because I was busy, I couldn't contact [you].
     isCorrect: true
     feedback: Correct!
@@ -313,7 +315,7 @@ activities:
     choice:
       kanji: 忙しいです。
       hiragana: いそがしいです。
-      romaji: Isogashii desu.
+      romaji: isogashii desu.
       english: I am busy.
     isCorrect: false
     feedback: This is just a statement.
@@ -321,37 +323,37 @@ activities:
     choice:
       kanji: 忙しいので、連絡してください。
       hiragana: いそがしいので、れんらくしてください。
-      romaji: Isogashii node, renraku shite kudasai.
+      romaji: isogashii node , renraku shitekudasai.
       english: Because I am busy, please contact me.
     isCorrect: false
     feedback: This is a request.
 - id: n4-99-contact-sniper
   type: particle_sniper
-  prompt: "Select the correct particle: 'I am waiting [for] contact.'"
+  prompt: 'Select the correct particle: ''I am waiting [for] contact.'''
   target:
     kanji: 連絡を待っています。
     hiragana: れんらくをまっています。
-    romaji: Renraku o matte imasu.
+    romaji: renraku wo matsu teimasu.
     english: I am waiting for contact.
   beforeGap:
     kanji: 連絡
     hiragana: れんらく
-    romaji: Renraku
+    romaji: renraku
     english: contact
   afterGap:
     kanji: を待っています。
     hiragana: をまっています。
-    romaji: o matte imasu.
+    romaji: wo matsu teimasu.
     english: am waiting for.
   choices:
   - particle: を
-    romaji: o
+    romaji: tbd
     isCorrect: true
     explanation: Correct! を marks the contact as the object.
     id: n4-99-sniper-0
     feedback: Correct!
   - particle: が
-    romaji: ga
+    romaji: tbd
     isCorrect: false
     explanation: が marks the subject.
     id: n4-99-sniper-1
@@ -362,20 +364,20 @@ activities:
   target:
     kanji: 理由を説明してください。
     hiragana: りゆうをせつめいしてください。
-    romaji: Riyuu o setsumei shite kudasai.
+    romaji: riyuu wo setsumeishi tekudasai.
     english: Please explain the reason.
   tokens:
   - id: riyuu-o
     line:
       kanji: 理由を
       hiragana: りゆうを
-      romaji: Riyuu o
+      romaji: riyuu wo
       english: the reason (object)
   - id: setsumei-shite-kudasai
     line:
       kanji: 説明してください。
       hiragana: せつめいしてください。
-      romaji: setsumei shite kudasai.
+      romaji: setsumeishi tekudasai.
       english: please explain.
   solutionTokenIds:
   - riyuu-o
@@ -389,7 +391,7 @@ activities:
     choice:
       kanji: 予定を確認します。
       hiragana: よていをかくにんします。
-      romaji: Yotei o kakunin shimasu.
+      romaji: yotei wo kakuninshi masu.
       english: I will confirm the schedule.
     isCorrect: true
     feedback: Correct!
@@ -397,7 +399,7 @@ activities:
     choice:
       kanji: 予定を確認してください。
       hiragana: よていをかくにんしてください。
-      romaji: Yotei o kakunin shite kudasai.
+      romaji: yotei wo kakuninshi tekudasai.
       english: Please confirm the schedule.
     isCorrect: false
     feedback: This is a request.
@@ -405,7 +407,7 @@ activities:
     choice:
       kanji: 予定は確認です。
       hiragana: よていはかくにんです。
-      romaji: Yotei wa kakunin desu.
+      romaji: yotei ha kakunin desu.
       english: The schedule is confirmation.
     isCorrect: false
     feedback: This is grammatically odd.

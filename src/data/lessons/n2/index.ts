@@ -21,7 +21,7 @@ export const N2_01_Lesson: Lesson = {
         "kanji": "名刺を頂戴いたします。",
         "hiragana": "めいしをちょうだいいたします。",
         "english": "I humbly receive your business card.",
-        "romaji": "tbd"
+        "romaji": "meishi wo choudai itashimasu."
       }
     },
     {
@@ -31,7 +31,7 @@ export const N2_01_Lesson: Lesson = {
         "kanji": "営業を担当しております。",
         "hiragana": "えいぎょうをたんとうしております。",
         "english": "I am in charge of sales.",
-        "romaji": "tbd"
+        "romaji": "eigyou wo tantou shiteorimasu."
       }
     }
   ],
@@ -45,37 +45,37 @@ export const N2_01_Lesson: Lesson = {
       "kanji": "頂戴いたします",
       "hiragana": "ちょうだいいたします",
       "english": "humbly receive",
-      "romaji": "tbd"
+      "romaji": "choudai itashimasu"
     },
     {
       "kanji": "弊社",
       "hiragana": "へいしゃ",
       "english": "our company",
-      "romaji": "tbd"
+      "romaji": "heisha"
     },
     {
       "kanji": "貴社",
       "hiragana": "きしゃ",
       "english": "your company",
-      "romaji": "tbd"
+      "romaji": "kisha"
     },
     {
       "kanji": "担当",
       "hiragana": "たんとう",
       "english": "person in charge",
-      "romaji": "tbd"
+      "romaji": "tantou"
     },
     {
       "kanji": "拝見する",
       "hiragana": "はいけんする",
       "english": "humbly look",
-      "romaji": "tbd"
+      "romaji": "haiken suru"
     },
     {
       "kanji": "お世話",
       "hiragana": "おせわ",
       "english": "support; care",
-      "romaji": "tbd"
+      "romaji": "o sewa"
     }
   ],
   "practiceLines": [
@@ -83,7 +83,7 @@ export const N2_01_Lesson: Lesson = {
       "kanji": "田中様がいらっしゃいました。",
       "hiragana": "たなかさまがいらっしゃいました。",
       "english": "Mr. Tanaka has arrived.",
-      "romaji": "tbd"
+      "romaji": "tanaka sama gairasshaimashita."
     }
   ],
   "activities": [
@@ -99,7 +99,7 @@ export const N2_01_Lesson: Lesson = {
           "line": {
             "kanji": "こちらが私の名刺です。",
             "hiragana": "こちらがわたしのめいしです。",
-            "romaji": "kochira ga watashi no meishi desu.",
+            "romaji": "kochiraga watashi no meishi desu.",
             "english": "Here is my business card."
           },
           "choices": [
@@ -108,7 +108,7 @@ export const N2_01_Lesson: Lesson = {
               "response": {
                 "kanji": "頂戴いたします。",
                 "hiragana": "ちょうだいいたします。",
-                "romaji": "chodai itashimasu.",
+                "romaji": "choudai itashimasu.",
                 "english": "I humbly receive it."
               },
               "feedback": "Correct humble phrasing for receiving a card.",
@@ -141,7 +141,7 @@ export const N2_01_Lesson: Lesson = {
           "line": {
             "kanji": "確認しました。ありがとうございます。",
             "hiragana": "かくにんしました。ありがとうございます。",
-            "romaji": "kakunin shimashita. arigato gozaimasu.",
+            "romaji": "kakuninshi mashita. arigatougozaimasu.",
             "english": "I confirmed it. Thank you very much."
           },
           "choices": []
@@ -160,7 +160,7 @@ export const N2_01_Lesson: Lesson = {
           "line": {
             "kanji": "田中様がいらっしゃいました。",
             "hiragana": "たなかさまがいらっしゃいました。",
-            "romaji": "Tanaka-sama ga irasshaimashita.",
+            "romaji": "tanaka sama gairasshaimashita.",
             "english": "Mr. Tanaka has arrived."
           },
           "choices": [
@@ -169,7 +169,7 @@ export const N2_01_Lesson: Lesson = {
               "response": {
                 "kanji": "会議室へご案内いたします。",
                 "hiragana": "かいぎしつへごあんないいたします。",
-                "romaji": "kaigishitsu e goannai itashimasu.",
+                "romaji": "kaigishitsu hego annai itashimasu.",
                 "english": "I will humbly guide him to the meeting room."
               },
               "feedback": "Good humble service phrasing.",
@@ -184,7 +184,7 @@ export const N2_01_Lesson: Lesson = {
               "response": {
                 "kanji": "会議室へ参られます。",
                 "hiragana": "かいぎしつへまいられます。",
-                "romaji": "kaigishitsu e mairaremasu.",
+                "romaji": "kaigishitsu he maira remasu.",
                 "english": "He humbly-honorifically goes to the meeting room."
               },
               "feedback": "参る is humble and should not be attached to honorific れます for the client.",
@@ -202,7 +202,7 @@ export const N2_01_Lesson: Lesson = {
           "line": {
             "kanji": "確認しました。ありがとうございます。",
             "hiragana": "かくにんしました。ありがとうございます。",
-            "romaji": "kakunin shimashita. arigato gozaimasu.",
+            "romaji": "kakuninshi mashita. arigatougozaimasu.",
             "english": "I confirmed it. Thank you very much."
           },
           "choices": []
@@ -221,7 +221,7 @@ export const N2_01_Lesson: Lesson = {
           "line": {
             "kanji": "ご担当はどなたですか。",
             "hiragana": "ごたんとうはどなたですか。",
-            "romaji": "gotanto wa donata desu ka.",
+            "romaji": "go tantou hadonatadesuka.",
             "english": "Who is the person in charge?"
           },
           "choices": [
@@ -230,7 +230,7 @@ export const N2_01_Lesson: Lesson = {
               "response": {
                 "kanji": "弊社の営業を担当しております。",
                 "hiragana": "へいしゃのえいぎょうをたんとうしております。",
-                "romaji": "heisha no eigyo o tanto shite orimasu.",
+                "romaji": "heisha no eigyou wo tantou shiteorimasu.",
                 "english": "I am in charge of sales at our company."
               },
               "feedback": "Appropriate humble ongoing form.",
@@ -245,7 +245,7 @@ export const N2_01_Lesson: Lesson = {
               "response": {
                 "kanji": "弊社の営業を担当していらっしゃいます。",
                 "hiragana": "へいしゃのえいぎょうをたんとうしていらっしゃいます。",
-                "romaji": "heisha no eigyo o tanto shite irasshaimasu.",
+                "romaji": "heisha no eigyou wo tantou shiteirasshaimasu.",
                 "english": "I honorifically am in charge of sales at our company."
               },
               "feedback": "Do not use honorific いらっしゃいます for your own action.",
@@ -263,7 +263,7 @@ export const N2_01_Lesson: Lesson = {
           "line": {
             "kanji": "確認しました。ありがとうございます。",
             "hiragana": "かくにんしました。ありがとうございます。",
-            "romaji": "kakunin shimashita. arigato gozaimasu.",
+            "romaji": "kakuninshi mashita. arigatougozaimasu.",
             "english": "I confirmed it. Thank you very much."
           },
           "choices": []
@@ -278,24 +278,24 @@ export const N2_01_Lesson: Lesson = {
         "kanji": "名刺を頂戴いたします。",
         "hiragana": "めいしをちょうだいいたします。",
         "english": "I humbly receive your business card.",
-        "romaji": "tbd"
+        "romaji": "meishi wo choudai itashimasu."
       },
       "beforeGap": {
         "kanji": "名刺",
         "hiragana": "めいし",
         "english": "business card",
-        "romaji": "tbd"
+        "romaji": "meishi"
       },
       "afterGap": {
         "kanji": "頂戴いたします。",
         "hiragana": "ちょうだいいたします。",
         "english": "humbly receive",
-        "romaji": "tbd"
+        "romaji": "choudai itashimasu."
       },
       "choices": [
         {
           "particle": "を",
-          "romaji": "o",
+          "romaji": "tbd",
           "isCorrect": true,
           "explanation": "を marks the card being received.",
           "id": "n2-card-o-particle-choice-0",
@@ -303,7 +303,7 @@ export const N2_01_Lesson: Lesson = {
         },
         {
           "particle": "に",
-          "romaji": "ni",
+          "romaji": "tbd",
           "isCorrect": false,
           "explanation": "に would not mark the item received.",
           "id": "n2-card-o-particle-choice-1",
@@ -311,7 +311,7 @@ export const N2_01_Lesson: Lesson = {
         },
         {
           "particle": "で",
-          "romaji": "de",
+          "romaji": "tbd",
           "isCorrect": false,
           "explanation": "で marks a means or place.",
           "id": "n2-card-o-particle-choice-2",
@@ -327,24 +327,24 @@ export const N2_01_Lesson: Lesson = {
         "kanji": "弊社の担当です。",
         "hiragana": "へいしゃのたんとうです。",
         "english": "I am the person in charge from our company.",
-        "romaji": "tbd"
+        "romaji": "heisha no tantou desu."
       },
       "beforeGap": {
         "kanji": "弊社",
         "hiragana": "へいしゃ",
         "english": "our company",
-        "romaji": "tbd"
+        "romaji": "heisha"
       },
       "afterGap": {
         "kanji": "担当です。",
         "hiragana": "たんとうです。",
         "english": "person in charge",
-        "romaji": "tbd"
+        "romaji": "tantou desu."
       },
       "choices": [
         {
           "particle": "の",
-          "romaji": "no",
+          "romaji": "tbd",
           "isCorrect": true,
           "explanation": "の links the company to the role.",
           "id": "n2-company-no-particle-choice-0",
@@ -352,7 +352,7 @@ export const N2_01_Lesson: Lesson = {
         },
         {
           "particle": "を",
-          "romaji": "o",
+          "romaji": "tbd",
           "isCorrect": false,
           "explanation": "を would incorrectly mark 弊社 as an object.",
           "id": "n2-company-no-particle-choice-1",
@@ -360,7 +360,7 @@ export const N2_01_Lesson: Lesson = {
         },
         {
           "particle": "へ",
-          "romaji": "e",
+          "romaji": "tbd",
           "isCorrect": false,
           "explanation": "へ marks direction, not possession or affiliation.",
           "id": "n2-company-no-particle-choice-2",
@@ -377,7 +377,7 @@ export const N2_01_Lesson: Lesson = {
           "kanji": "名刺は両手で受け取り、すぐにしまわないでください。",
           "hiragana": "めいしはりょうてでうけとり、すぐにしまわないでください。",
           "english": "Receive the business card with both hands and do not put it away immediately.",
-          "romaji": "tbd"
+          "romaji": "meishi ha ryoute de uketori , sugunishimawanaidekudasai."
         }
       ],
       "questions": [
@@ -387,7 +387,7 @@ export const N2_01_Lesson: Lesson = {
             "kanji": "名刺をどう扱いますか。",
             "hiragana": "めいしをどうあつかいますか。",
             "english": "How should you handle the business card?",
-            "romaji": "tbd"
+            "romaji": "meishi wodou atsukai masuka."
           },
           "prompt": "Identify the correct business-card action.",
           "options": [
@@ -397,7 +397,7 @@ export const N2_01_Lesson: Lesson = {
                 "kanji": "両手で受け取ります。",
                 "hiragana": "りょうてでうけとります。",
                 "english": "Receive it with both hands.",
-                "romaji": "tbd"
+                "romaji": "ryoute de uketori masu."
               },
               "isCorrect": true,
               "feedback": "Correct reading of 両手で."
@@ -408,7 +408,7 @@ export const N2_01_Lesson: Lesson = {
                 "kanji": "すぐにしまいます。",
                 "hiragana": "すぐにしまいます。",
                 "english": "Put it away immediately.",
-                "romaji": "tbd"
+                "romaji": "sugunishimaimasu."
               },
               "isCorrect": false,
               "feedback": "The passage says not to do this."
@@ -419,7 +419,7 @@ export const N2_01_Lesson: Lesson = {
                 "kanji": "片手で渡します。",
                 "hiragana": "かたてでわたします。",
                 "english": "Hand it with one hand.",
-                "romaji": "tbd"
+                "romaji": "katate de watashi masu."
               },
               "isCorrect": false,
               "feedback": "片手 is not stated and conflicts with etiquette."
@@ -451,7 +451,7 @@ export const N2_02_Lesson: Lesson = {
         "kanji": "面接に際して資料を準備しました。",
         "hiragana": "めんせつにさいしてしりょうをじゅんびしました。",
         "english": "I prepared materials for the occasion of the interview.",
-        "romaji": "tbd"
+        "romaji": "mensetsu ni saishi te shiryou wo junbi shimashita."
       }
     },
     {
@@ -461,7 +461,7 @@ export const N2_02_Lesson: Lesson = {
         "kanji": "緊張しつつも、丁寧に答えました。",
         "hiragana": "きんちょうしつつも、ていねいにこたえました。",
         "english": "Although nervous, I answered politely.",
-        "romaji": "tbd"
+        "romaji": "kinchoushi tsutsumo , teinei ni kotae mashita."
       }
     }
   ],
@@ -474,37 +474,37 @@ export const N2_02_Lesson: Lesson = {
       "kanji": "志望動機",
       "hiragana": "しぼうどうき",
       "english": "motivation for applying",
-      "romaji": "tbd"
+      "romaji": "shiboudouki"
     },
     {
       "kanji": "自己PR",
       "hiragana": "じこぴーあーる",
       "english": "self-promotion",
-      "romaji": "tbd"
+      "romaji": "jiko PR"
     },
     {
       "kanji": "強み",
       "hiragana": "つよみ",
       "english": "strength",
-      "romaji": "tbd"
+      "romaji": "tsuyomi"
     },
     {
       "kanji": "弱み",
       "hiragana": "よわみ",
       "english": "weakness",
-      "romaji": "tbd"
+      "romaji": "yowami"
     },
     {
       "kanji": "貢献する",
       "hiragana": "こうけんする",
       "english": "contribute",
-      "romaji": "tbd"
+      "romaji": "kouken suru"
     },
     {
       "kanji": "経歴",
       "hiragana": "けいれき",
       "english": "career history",
-      "romaji": "tbd"
+      "romaji": "keireki"
     }
   ],
   "practiceLines": [
@@ -512,7 +512,7 @@ export const N2_02_Lesson: Lesson = {
       "kanji": "御社の海外事業に貢献したいと考えております。",
       "hiragana": "おんしゃのかいがいじぎょうにこうけんしたいとかんがえております。",
       "english": "I hope to contribute to your overseas business.",
-      "romaji": "tbd"
+      "romaji": "onsha no kaigai jigyou ni kouken shitaito kangae teorimasu."
     }
   ],
   "activities": [
@@ -528,7 +528,7 @@ export const N2_02_Lesson: Lesson = {
           "line": {
             "kanji": "志望動機をお聞かせください。",
             "hiragana": "しぼうどうきをおきかせください。",
-            "romaji": "shibo doki o okikase kudasai.",
+            "romaji": "shiboudouki woo kika sekudasai.",
             "english": "Please tell me your motivation for applying."
           },
           "choices": [
@@ -537,7 +537,7 @@ export const N2_02_Lesson: Lesson = {
               "response": {
                 "kanji": "御社の海外事業に貢献したいと考えております。",
                 "hiragana": "おんしゃのかいがいじぎょうにこうけんしたいとかんがえております。",
-                "romaji": "onsha no kaigai jigyo ni koken shitai to kangaete orimasu.",
+                "romaji": "onsha no kaigai jigyou ni kouken shitaito kangae teorimasu.",
                 "english": "I hope to contribute to your overseas business."
               },
               "feedback": "Strong interview formality with 御社 and おります.",
@@ -552,7 +552,7 @@ export const N2_02_Lesson: Lesson = {
               "response": {
                 "kanji": "貴社に参られたいです。",
                 "hiragana": "きしゃにまいられたいです。",
-                "romaji": "kisha ni mairaretai desu.",
+                "romaji": "kisha ni maira retaidesu.",
                 "english": "I want to humbly-honorifically go to your company."
               },
               "feedback": "参る is humble and should not become honorific with れたい.",
@@ -570,7 +570,7 @@ export const N2_02_Lesson: Lesson = {
           "line": {
             "kanji": "確認しました。ありがとうございます。",
             "hiragana": "かくにんしました。ありがとうございます。",
-            "romaji": "kakunin shimashita. arigato gozaimasu.",
+            "romaji": "kakuninshi mashita. arigatougozaimasu.",
             "english": "I confirmed it. Thank you very much."
           },
           "choices": []
@@ -589,7 +589,7 @@ export const N2_02_Lesson: Lesson = {
           "line": {
             "kanji": "弱みについて教えてください。",
             "hiragana": "よわみについておしえてください。",
-            "romaji": "yowami ni tsuite oshiete kudasai.",
+            "romaji": "yowami nitsuite oshie tekudasai.",
             "english": "Please tell me about a weakness."
           },
           "choices": [
@@ -598,7 +598,7 @@ export const N2_02_Lesson: Lesson = {
               "response": {
                 "kanji": "慎重すぎる点を改善しております。",
                 "hiragana": "しんちょうすぎるてんをかいぜんしております。",
-                "romaji": "shincho sugiru ten o kaizen shite orimasu.",
+                "romaji": "shinchou sugiru ten wo kaizen shiteorimasu.",
                 "english": "I am improving the point that I can be too cautious."
               },
               "feedback": "Polite, concrete, and professionally framed.",
@@ -613,7 +613,7 @@ export const N2_02_Lesson: Lesson = {
               "response": {
                 "kanji": "弱みはございませんでした。",
                 "hiragana": "よわみはございませんでした。",
-                "romaji": "yowami wa gozaimasen deshita.",
+                "romaji": "yowami hagozaimasendeshita.",
                 "english": "I did not have weaknesses."
               },
               "feedback": "This avoids the question and sounds unrealistic.",
@@ -631,7 +631,7 @@ export const N2_02_Lesson: Lesson = {
           "line": {
             "kanji": "確認しました。ありがとうございます。",
             "hiragana": "かくにんしました。ありがとうございます。",
-            "romaji": "kakunin shimashita. arigato gozaimasu.",
+            "romaji": "kakuninshi mashita. arigatougozaimasu.",
             "english": "I confirmed it. Thank you very much."
           },
           "choices": []
@@ -646,24 +646,24 @@ export const N2_02_Lesson: Lesson = {
         "kanji": "面接に際して資料を準備しました。",
         "hiragana": "めんせつにさいしてしりょうをじゅんびしました。",
         "english": "I prepared materials for the occasion of the interview.",
-        "romaji": "tbd"
+        "romaji": "mensetsu ni saishi te shiryou wo junbi shimashita."
       },
       "beforeGap": {
         "kanji": "面接",
         "hiragana": "めんせつ",
         "english": "interview",
-        "romaji": "tbd"
+        "romaji": "mensetsu"
       },
       "afterGap": {
         "kanji": "際して資料を準備しました。",
         "hiragana": "さいしてしりょうをじゅんびしました。",
         "english": "on the occasion, prepared materials",
-        "romaji": "tbd"
+        "romaji": "saishi te shiryou wo junbi shimashita."
       },
       "choices": [
         {
           "particle": "に",
-          "romaji": "ni",
+          "romaji": "tbd",
           "isCorrect": true,
           "explanation": "に際して is the set phrase for “on the occasion of.”",
           "id": "n2-interview-ni-saishite-particle-choice-0",
@@ -671,7 +671,7 @@ export const N2_02_Lesson: Lesson = {
         },
         {
           "particle": "を",
-          "romaji": "o",
+          "romaji": "tbd",
           "isCorrect": false,
           "explanation": "を際して is not the pattern.",
           "id": "n2-interview-ni-saishite-particle-choice-1",
@@ -679,7 +679,7 @@ export const N2_02_Lesson: Lesson = {
         },
         {
           "particle": "で",
-          "romaji": "de",
+          "romaji": "tbd",
           "isCorrect": false,
           "explanation": "で does not form this expression.",
           "id": "n2-interview-ni-saishite-particle-choice-2",
@@ -695,24 +695,24 @@ export const N2_02_Lesson: Lesson = {
         "kanji": "強みで貢献します。",
         "hiragana": "つよみでこうけんします。",
         "english": "I will contribute with my strength.",
-        "romaji": "tbd"
+        "romaji": "tsuyomi de kouken shimasu."
       },
       "beforeGap": {
         "kanji": "強み",
         "hiragana": "つよみ",
         "english": "strength",
-        "romaji": "tbd"
+        "romaji": "tsuyomi"
       },
       "afterGap": {
         "kanji": "貢献します。",
         "hiragana": "こうけんします。",
         "english": "contribute",
-        "romaji": "tbd"
+        "romaji": "kouken shimasu."
       },
       "choices": [
         {
           "particle": "で",
-          "romaji": "de",
+          "romaji": "tbd",
           "isCorrect": true,
           "explanation": "で can mark the means used to contribute.",
           "id": "n2-strength-de-particle-choice-0",
@@ -720,7 +720,7 @@ export const N2_02_Lesson: Lesson = {
         },
         {
           "particle": "を",
-          "romaji": "o",
+          "romaji": "tbd",
           "isCorrect": false,
           "explanation": "貢献する does not take 強み as a direct object here.",
           "id": "n2-strength-de-particle-choice-1",
@@ -728,7 +728,7 @@ export const N2_02_Lesson: Lesson = {
         },
         {
           "particle": "へ",
-          "romaji": "e",
+          "romaji": "tbd",
           "isCorrect": false,
           "explanation": "へ marks direction, not the means.",
           "id": "n2-strength-de-particle-choice-2",
@@ -745,7 +745,7 @@ export const N2_02_Lesson: Lesson = {
           "kanji": "面接に際して、自己PRと志望動機を整理しておきましょう。",
           "hiragana": "めんせつにさいして、じこぴーあーるとしぼうどうきをせいりしておきましょう。",
           "english": "For the interview, organize your self-promotion and motivation in advance.",
-          "romaji": "tbd"
+          "romaji": "mensetsu ni saishi te , jiko PR to shiboudouki wo seiri shiteokimashou."
         }
       ],
       "questions": [
@@ -755,7 +755,7 @@ export const N2_02_Lesson: Lesson = {
             "kanji": "何を整理しますか。",
             "hiragana": "なにをせいりしますか。",
             "english": "What should be organized?",
-            "romaji": "tbd"
+            "romaji": "naniwo seiri shimasuka."
           },
           "prompt": "Identify the interview preparation action.",
           "options": [
@@ -765,7 +765,7 @@ export const N2_02_Lesson: Lesson = {
                 "kanji": "自己PRと志望動機です。",
                 "hiragana": "じこぴーあーるとしぼうどうきです。",
                 "english": "Self-promotion and motivation.",
-                "romaji": "tbd"
+                "romaji": "jiko PR to shiboudouki desu."
               },
               "isCorrect": true,
               "feedback": "Correct; both are named in the passage."
@@ -776,7 +776,7 @@ export const N2_02_Lesson: Lesson = {
                 "kanji": "印鑑と住民票です。",
                 "hiragana": "いんかんとじゅうみんひょうです。",
                 "english": "A seal and residence certificate.",
-                "romaji": "tbd"
+                "romaji": "inkan to juuminhyou desu."
               },
               "isCorrect": false,
               "feedback": "These belong to city hall, not interview preparation."
@@ -787,7 +787,7 @@ export const N2_02_Lesson: Lesson = {
                 "kanji": "名刺と契約書です。",
                 "hiragana": "めいしとけいやくしょです。",
                 "english": "Business cards and contracts.",
-                "romaji": "tbd"
+                "romaji": "meishi to keiyakusho desu."
               },
               "isCorrect": false,
               "feedback": "These are business words but not the listed preparation."
@@ -819,7 +819,7 @@ export const N2_03_Lesson: Lesson = {
         "kanji": "手続きをめぐって確認が必要です。",
         "hiragana": "てつづきをめぐってかくにんがひつようです。",
         "english": "Confirmation is needed regarding the procedure.",
-        "romaji": "tbd"
+        "romaji": "tetsuzuki womegutte kakunin ga hitsuyou desu."
       }
     },
     {
@@ -829,7 +829,7 @@ export const N2_03_Lesson: Lesson = {
         "kanji": "転入を契機に住所を変更します。",
         "hiragana": "てんにゅうをけいきにじゅうしょをへんこうします。",
         "english": "I will change my address due to moving in.",
-        "romaji": "tbd"
+        "romaji": "tennyuu wo keiki ni juusho wo henkou shimasu."
       }
     }
   ],
@@ -842,37 +842,37 @@ export const N2_03_Lesson: Lesson = {
       "kanji": "住民票",
       "hiragana": "じゅうみんひょう",
       "english": "residence certificate",
-      "romaji": "tbd"
+      "romaji": "juuminhyou"
     },
     {
       "kanji": "転入届",
       "hiragana": "てんにゅうとどけ",
       "english": "moving-in notification",
-      "romaji": "tbd"
+      "romaji": "tennyuutodoke"
     },
     {
       "kanji": "マイナンバー",
       "hiragana": "まいなんばー",
       "english": "My Number",
-      "romaji": "tbd"
+      "romaji": "mainanbaa"
     },
     {
       "kanji": "手続き",
       "hiragana": "てつづき",
       "english": "procedure",
-      "romaji": "tbd"
+      "romaji": "tetsuzuki"
     },
     {
       "kanji": "印鑑",
       "hiragana": "いんかん",
       "english": "personal seal",
-      "romaji": "tbd"
+      "romaji": "inkan"
     },
     {
       "kanji": "発行",
       "hiragana": "はっこう",
       "english": "issuance",
-      "romaji": "tbd"
+      "romaji": "hakkou"
     }
   ],
   "practiceLines": [
@@ -880,7 +880,7 @@ export const N2_03_Lesson: Lesson = {
       "kanji": "必要な書類を確認させていただけますか。",
       "hiragana": "ひつようなしょるいをかくにんさせていただけますか。",
       "english": "May I confirm the required documents?",
-      "romaji": "tbd"
+      "romaji": "hitsuyou na shorui wo kakuninsa seteitadakemasuka."
     }
   ],
   "activities": [
@@ -896,7 +896,7 @@ export const N2_03_Lesson: Lesson = {
           "line": {
             "kanji": "転入届の手続きですね。",
             "hiragana": "てんにゅうとどけのてつづきですね。",
-            "romaji": "tennyu todoke no tetsuzuki desu ne.",
+            "romaji": "tennyuutodoke no tetsuzuki desune.",
             "english": "This is for a moving-in notification procedure, correct?"
           },
           "choices": [
@@ -905,7 +905,7 @@ export const N2_03_Lesson: Lesson = {
               "response": {
                 "kanji": "必要な書類を確認させていただけますか。",
                 "hiragana": "ひつようなしょるいをかくにんさせていただけますか。",
-                "romaji": "hitsuyo na shorui o kakunin sasete itadakemasu ka.",
+                "romaji": "hitsuyou na shorui wo kakuninsa seteitadakemasuka.",
                 "english": "May I confirm the required documents?"
               },
               "feedback": "Appropriate humble request for administrative help.",
@@ -920,7 +920,7 @@ export const N2_03_Lesson: Lesson = {
               "response": {
                 "kanji": "書類をご確認させられますか。",
                 "hiragana": "しょるいをごかくにんさせられますか。",
-                "romaji": "shorui o gokakunin saseraremasu ka.",
+                "romaji": "shorui wogo kakuninsa seraremasuka.",
                 "english": "Can I be made to honorifically confirm the documents?"
               },
               "feedback": "This stacks honorific/humble/causative forms incorrectly.",
@@ -938,7 +938,7 @@ export const N2_03_Lesson: Lesson = {
           "line": {
             "kanji": "確認しました。ありがとうございます。",
             "hiragana": "かくにんしました。ありがとうございます。",
-            "romaji": "kakunin shimashita. arigato gozaimasu.",
+            "romaji": "kakuninshi mashita. arigatougozaimasu.",
             "english": "I confirmed it. Thank you very much."
           },
           "choices": []
@@ -957,7 +957,7 @@ export const N2_03_Lesson: Lesson = {
           "line": {
             "kanji": "マイナンバーカードはお持ちですか。",
             "hiragana": "まいなんばーかーどはおもちですか。",
-            "romaji": "mainanba kado wa omochi desu ka.",
+            "romaji": "mainanbaakaado hao mochi desuka.",
             "english": "Do you have your My Number card?"
           },
           "choices": [
@@ -966,7 +966,7 @@ export const N2_03_Lesson: Lesson = {
               "response": {
                 "kanji": "はい、こちらにございます。",
                 "hiragana": "はい、こちらにございます。",
-                "romaji": "hai, kochira ni gozaimasu.",
+                "romaji": "hai , kochiranigozaimasu.",
                 "english": "Yes, I have it here."
               },
               "feedback": "Polite and appropriate for the counter.",
@@ -981,7 +981,7 @@ export const N2_03_Lesson: Lesson = {
               "response": {
                 "kanji": "はい、お持ちしております。",
                 "hiragana": "はい、おもちしております。",
-                "romaji": "hai, omochi shite orimasu.",
+                "romaji": "hai , o mochi shiteorimasu.",
                 "english": "Yes, I honorifically-humbly have it."
               },
               "feedback": "お持ち is often honorific for others; this self-reference is awkwardly mixed.",
@@ -999,7 +999,7 @@ export const N2_03_Lesson: Lesson = {
           "line": {
             "kanji": "確認しました。ありがとうございます。",
             "hiragana": "かくにんしました。ありがとうございます。",
-            "romaji": "kakunin shimashita. arigato gozaimasu.",
+            "romaji": "kakuninshi mashita. arigatougozaimasu.",
             "english": "I confirmed it. Thank you very much."
           },
           "choices": []
@@ -1018,7 +1018,7 @@ export const N2_03_Lesson: Lesson = {
           "line": {
             "kanji": "どの証明書が必要ですか。",
             "hiragana": "どのしょうめいしょがひつようですか。",
-            "romaji": "dono shomeisho ga hitsuyo desu ka.",
+            "romaji": "dono shoumeisho ga hitsuyou desuka.",
             "english": "Which certificate do you need?"
           },
           "choices": [
@@ -1027,7 +1027,7 @@ export const N2_03_Lesson: Lesson = {
               "response": {
                 "kanji": "住民票を一通お願いいたします。",
                 "hiragana": "じゅうみんひょうをいっつうおねがいいたします。",
-                "romaji": "juminhyo o ittsu onegai itashimasu.",
+                "romaji": "juuminhyou wo ittsuu o negai itashimasu.",
                 "english": "One copy of my residence certificate, please."
               },
               "feedback": "Clear and appropriately formal.",
@@ -1042,7 +1042,7 @@ export const N2_03_Lesson: Lesson = {
               "response": {
                 "kanji": "住民票を拝見してください。",
                 "hiragana": "じゅうみんひょうをはいけんしてください。",
-                "romaji": "juminhyo o haiken shite kudasai.",
+                "romaji": "juuminhyou wo haiken shitekudasai.",
                 "english": "Please humbly look at the residence certificate."
               },
               "feedback": "拝見 is humble for your own looking, not a command to staff.",
@@ -1060,7 +1060,7 @@ export const N2_03_Lesson: Lesson = {
           "line": {
             "kanji": "確認しました。ありがとうございます。",
             "hiragana": "かくにんしました。ありがとうございます。",
-            "romaji": "kakunin shimashita. arigato gozaimasu.",
+            "romaji": "kakuninshi mashita. arigatougozaimasu.",
             "english": "I confirmed it. Thank you very much."
           },
           "choices": []
@@ -1079,7 +1079,7 @@ export const N2_03_Lesson: Lesson = {
           "line": {
             "kanji": "住所変更のきっかけは転入ですか。",
             "hiragana": "じゅうしょへんこうのきっかけはてんにゅうですか。",
-            "romaji": "jusho henko no kikkake wa tennyu desu ka.",
+            "romaji": "juushohenkou nokikkakeha tennyuu desuka.",
             "english": "Is the trigger for the address change a move-in?"
           },
           "choices": [
@@ -1088,7 +1088,7 @@ export const N2_03_Lesson: Lesson = {
               "response": {
                 "kanji": "転入を契機に住所を変更します。",
                 "hiragana": "てんにゅうをけいきにじゅうしょをへんこうします。",
-                "romaji": "tennyu o keiki ni jusho o henko shimasu.",
+                "romaji": "tennyuu wo keiki ni juusho wo henkou shimasu.",
                 "english": "I will change my address due to moving in."
               },
               "feedback": "Good use of を契機に.",
@@ -1103,7 +1103,7 @@ export const N2_03_Lesson: Lesson = {
               "response": {
                 "kanji": "転入にめぐって住所を変更します。",
                 "hiragana": "てんにゅうにめぐってじゅうしょをへんこうします。",
-                "romaji": "tennyu ni megutte jusho o henko shimasu.",
+                "romaji": "tennyuu nimegutte juusho wo henkou shimasu.",
                 "english": "I change my address around moving in."
               },
               "feedback": "をめぐって needs を and is not ideal for this trigger relationship.",
@@ -1121,7 +1121,7 @@ export const N2_03_Lesson: Lesson = {
           "line": {
             "kanji": "確認しました。ありがとうございます。",
             "hiragana": "かくにんしました。ありがとうございます。",
-            "romaji": "kakunin shimashita. arigato gozaimasu.",
+            "romaji": "kakuninshi mashita. arigatougozaimasu.",
             "english": "I confirmed it. Thank you very much."
           },
           "choices": []
@@ -1140,7 +1140,7 @@ export const N2_03_Lesson: Lesson = {
           "line": {
             "kanji": "記入が終わりましたか。",
             "hiragana": "きにゅうがおわりましたか。",
-            "romaji": "kinyu ga owarimashita ka.",
+            "romaji": "kinyuu ga owari mashitaka.",
             "english": "Have you finished filling it in?"
           },
           "choices": [
@@ -1149,7 +1149,7 @@ export const N2_03_Lesson: Lesson = {
               "response": {
                 "kanji": "はい、ご確認いただけますでしょうか。",
                 "hiragana": "はい、ごかくにんいただけますでしょうか。",
-                "romaji": "hai, gokakunin itadakemasu desho ka.",
+                "romaji": "hai , go kakunin itadakemasudeshouka.",
                 "english": "Yes, could you please check it?"
               },
               "feedback": "Formal request to the staff.",
@@ -1164,7 +1164,7 @@ export const N2_03_Lesson: Lesson = {
               "response": {
                 "kanji": "はい、拝見いただけますでしょうか。",
                 "hiragana": "はい、はいけんいただけますでしょうか。",
-                "romaji": "hai, haiken itadakemasu desho ka.",
+                "romaji": "hai , haiken itadakemasudeshouka.",
                 "english": "Yes, could you humbly look at it for me?"
               },
               "feedback": "拝見 is humble for the speaker’s looking, not the staff’s action.",
@@ -1182,7 +1182,7 @@ export const N2_03_Lesson: Lesson = {
           "line": {
             "kanji": "確認しました。ありがとうございます。",
             "hiragana": "かくにんしました。ありがとうございます。",
-            "romaji": "kakunin shimashita. arigato gozaimasu.",
+            "romaji": "kakuninshi mashita. arigatougozaimasu.",
             "english": "I confirmed it. Thank you very much."
           },
           "choices": []
@@ -1197,24 +1197,24 @@ export const N2_03_Lesson: Lesson = {
         "kanji": "住民票を発行します。",
         "hiragana": "じゅうみんひょうをはっこうします。",
         "english": "I issue a residence certificate.",
-        "romaji": "tbd"
+        "romaji": "juuminhyou wo hakkoushi masu."
       },
       "beforeGap": {
         "kanji": "住民票",
         "hiragana": "じゅうみんひょう",
         "english": "residence certificate",
-        "romaji": "tbd"
+        "romaji": "juuminhyou"
       },
       "afterGap": {
         "kanji": "発行します。",
         "hiragana": "はっこうします。",
         "english": "issue",
-        "romaji": "tbd"
+        "romaji": "hakkoushi masu."
       },
       "choices": [
         {
           "particle": "を",
-          "romaji": "o",
+          "romaji": "tbd",
           "isCorrect": true,
           "explanation": "を marks the document being issued.",
           "id": "n2-city-doc-o-particle-choice-0",
@@ -1222,7 +1222,7 @@ export const N2_03_Lesson: Lesson = {
         },
         {
           "particle": "に",
-          "romaji": "ni",
+          "romaji": "tbd",
           "isCorrect": false,
           "explanation": "に would not mark the issued document.",
           "id": "n2-city-doc-o-particle-choice-1",
@@ -1230,7 +1230,7 @@ export const N2_03_Lesson: Lesson = {
         },
         {
           "particle": "から",
-          "romaji": "kara",
+          "romaji": "tbd",
           "isCorrect": false,
           "explanation": "から marks a source.",
           "id": "n2-city-doc-o-particle-choice-2",
@@ -1246,24 +1246,24 @@ export const N2_03_Lesson: Lesson = {
         "kanji": "手続きをめぐって確認が必要です。",
         "hiragana": "てつづきをめぐってかくにんがひつようです。",
         "english": "Confirmation is needed regarding the procedure.",
-        "romaji": "tbd"
+        "romaji": "tetsuzuki womegutte kakunin ga hitsuyou desu."
       },
       "beforeGap": {
         "kanji": "手続き",
         "hiragana": "てつづき",
         "english": "procedure",
-        "romaji": "tbd"
+        "romaji": "tetsuzuki"
       },
       "afterGap": {
         "kanji": "めぐって確認が必要です。",
         "hiragana": "めぐってかくにんがひつようです。",
         "english": "regarding it, confirmation is needed",
-        "romaji": "tbd"
+        "romaji": "megutte kakunin ga hitsuyou desu."
       },
       "choices": [
         {
           "particle": "を",
-          "romaji": "o",
+          "romaji": "tbd",
           "isCorrect": true,
           "explanation": "をめぐって is the pattern for “centering around.”",
           "id": "n2-process-o-megutte-particle-choice-0",
@@ -1271,7 +1271,7 @@ export const N2_03_Lesson: Lesson = {
         },
         {
           "particle": "に",
-          "romaji": "ni",
+          "romaji": "tbd",
           "isCorrect": false,
           "explanation": "にめぐって is not the standard expression.",
           "id": "n2-process-o-megutte-particle-choice-1",
@@ -1279,7 +1279,7 @@ export const N2_03_Lesson: Lesson = {
         },
         {
           "particle": "で",
-          "romaji": "de",
+          "romaji": "tbd",
           "isCorrect": false,
           "explanation": "で does not form をめぐって.",
           "id": "n2-process-o-megutte-particle-choice-2",
@@ -1296,7 +1296,7 @@ export const N2_03_Lesson: Lesson = {
           "kanji": "転入届には、本人確認書類とマイナンバーカードが必要です。",
           "hiragana": "てんにゅうとどけには、ほんにんかくにんしょるいとまいなんばーかーどがひつようです。",
           "english": "For a moving-in notification, identity documents and a My Number card are required.",
-          "romaji": "tbd"
+          "romaji": "tennyuutodoke niha , honnin kakuninsho rui to mainanbaakaado ga hitsuyou desu."
         }
       ],
       "questions": [
@@ -1306,7 +1306,7 @@ export const N2_03_Lesson: Lesson = {
             "kanji": "何が必要ですか。",
             "hiragana": "なにがひつようですか。",
             "english": "What is required?",
-            "romaji": "tbd"
+            "romaji": "nani ga hitsuyou desuka."
           },
           "prompt": "Identify documents needed for city hall.",
           "options": [
@@ -1316,7 +1316,7 @@ export const N2_03_Lesson: Lesson = {
                 "kanji": "本人確認書類とマイナンバーカードです。",
                 "hiragana": "ほんにんかくにんしょるいとまいなんばーかーどです。",
                 "english": "Identity documents and a My Number card.",
-                "romaji": "tbd"
+                "romaji": "honnin kakuninsho rui to mainanbaakaado desu."
               },
               "isCorrect": true,
               "feedback": "Correct; both are required."
@@ -1327,7 +1327,7 @@ export const N2_03_Lesson: Lesson = {
                 "kanji": "名刺と自己PRです。",
                 "hiragana": "めいしとじこぴーあーるです。",
                 "english": "Business cards and self-promotion.",
-                "romaji": "tbd"
+                "romaji": "meishi to jiko PR desu."
               },
               "isCorrect": false,
               "feedback": "These do not match the municipal form."
@@ -1338,7 +1338,7 @@ export const N2_03_Lesson: Lesson = {
                 "kanji": "朝食券と鍵です。",
                 "hiragana": "ちょうしょくけんとかぎです。",
                 "english": "A breakfast ticket and key.",
-                "romaji": "tbd"
+                "romaji": "choushoku ken to kagi desu."
               },
               "isCorrect": false,
               "feedback": "These are hotel items."
@@ -1356,7 +1356,7 @@ export const N2_03_Lesson: Lesson = {
           "kanji": "印鑑が必要な手続きもあるため、窓口で確認してください。",
           "hiragana": "いんかんがひつようなてつづきもあるため、まどぐちでかくにんしてください。",
           "english": "Some procedures require a seal, so please confirm at the counter.",
-          "romaji": "tbd"
+          "romaji": "inkan ga hitsuyou na tetsuzuki moarutame , madoguchi de kakuninshi tekudasai."
         }
       ],
       "questions": [
@@ -1366,7 +1366,7 @@ export const N2_03_Lesson: Lesson = {
             "kanji": "どこで確認しますか。",
             "hiragana": "どこでかくにんしますか。",
             "english": "Where should you confirm?",
-            "romaji": "tbd"
+            "romaji": "dokode kakuninshi masuka."
           },
           "prompt": "Identify when a seal is needed.",
           "options": [
@@ -1376,7 +1376,7 @@ export const N2_03_Lesson: Lesson = {
                 "kanji": "窓口で確認します。",
                 "hiragana": "まどぐちでかくにんします。",
                 "english": "Confirm at the counter.",
-                "romaji": "tbd"
+                "romaji": "madoguchi de kakuninshi masu."
               },
               "isCorrect": true,
               "feedback": "Correct; 窓口で is stated."
@@ -1387,7 +1387,7 @@ export const N2_03_Lesson: Lesson = {
                 "kanji": "面接で確認します。",
                 "hiragana": "めんせつでかくにんします。",
                 "english": "Confirm at the interview.",
-                "romaji": "tbd"
+                "romaji": "mensetsu de kakuninshi masu."
               },
               "isCorrect": false,
               "feedback": "This is a different setting."
@@ -1398,7 +1398,7 @@ export const N2_03_Lesson: Lesson = {
                 "kanji": "会議室で確認します。",
                 "hiragana": "かいぎしつでかくにんします。",
                 "english": "Confirm in the meeting room.",
-                "romaji": "tbd"
+                "romaji": "kaigishitsu de kakuninshi masu."
               },
               "isCorrect": false,
               "feedback": "The passage says counter, not meeting room."

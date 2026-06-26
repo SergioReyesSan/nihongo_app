@@ -1,402 +1,402 @@
 id: N5-92
 level: N5
 title: Reporting Pain (痛みを伝える)
-scenario: You are at a clinic or hospital and need to describe your physical
-  pain to a doctor or nurse.
+scenario: You are at a clinic or hospital and need to describe your physical pain
+  to a doctor or nurse.
 canDoStatements:
-  - State where it hurts using "～が 痛いです".
-  - Report symptoms like having a fever.
-  - Ask "Where does it hurt?" in a medical context.
+- State where it hurts using "～が 痛いです".
+- Report symptoms like having a fever.
+- Ask "Where does it hurt?" in a medical context.
 culturalNotes:
-  - In Japan, when explaining pain, it is common to point to the area and say
-    (Koko ga itai desu) meaning (It hurts here).
+- In Japan, when explaining pain, it is common to point to the area and say (Koko
+  ga itai desu) meaning (It hurts here).
 grammarDetails:
-  - pattern: ～が 痛いです
-    meaning: (Body part) hurts.
-    example:
+- pattern: ～が 痛いです
+  meaning: (Body part) hurts.
+  example:
+    kanji: 頭が痛いです。
+    hiragana: あたまがいたいです。
+    english: My head hurts.
+    romaji: atama ga itai desu.
+- pattern: ～が あります
+  meaning: To have (a symptom/condition).
+  example:
+    kanji: 熱があります。
+    hiragana: ねつがあります。
+    english: I have a fever.
+    romaji: netsu gaarimasu.
+grammarPoints:
+- ～が 痛いです
+- ～が あります
+vocabulary:
+- kanji: 頭
+  hiragana: あたま
+  english: head
+  romaji: atama
+- kanji: お腹
+  hiragana: おなか
+  english: stomach
+  romaji: o hara
+- kanji: 背中
+  hiragana: せなか
+  english: back
+  romaji: senaka
+- kanji: 痛い
+  hiragana: いたい
+  english: painful/hurts
+  romaji: itai
+- kanji: 熱
+  hiragana: ねつ
+  english: fever
+  romaji: netsu
+- kanji: 病院
+  hiragana: びょういん
+  english: hospital
+  romaji: byouin
+- kanji: 薬
+  hiragana: くすり
+  english: medicine
+  romaji: kusuri
+- kanji: 喉
+  hiragana: のど
+  english: throat
+  romaji: nodo
+- kanji: どこ
+  hiragana: どこ
+  english: where
+  romaji: doko
+- kanji: ここ
+  hiragana: ここ
+  english: here
+  romaji: koko
+practiceLines:
+- kanji: 頭が痛いです。
+  hiragana: あたまがいたいです。
+  english: My head hurts.
+  romaji: atama ga itai desu.
+- kanji: お腹が痛いです。
+  hiragana: おなかがいたいです。
+  english: My stomach hurts.
+  romaji: o hara ga itai desu.
+- kanji: 背中が痛いです。
+  hiragana: せなかがいたいです。
+  english: My back hurts.
+  romaji: senaka ga itai desu.
+- kanji: 熱があります。
+  hiragana: ねつがあります。
+  english: I have a fever.
+  romaji: netsu gaarimasu.
+- kanji: 病院はどこですか。
+  hiragana: びょういんはどこですか。
+  english: Where is the hospital?
+  romaji: byouin hadokodesuka.
+- kanji: 薬を飲みます。
+  hiragana: くすりをのみます。
+  english: I will take medicine.
+  romaji: kusuri wo nomi masu.
+- kanji: ここが痛いです。
+  hiragana: ここがいたいです。
+  english: It hurts here.
+  romaji: kokoga itai desu.
+- kanji: どこが痛いですか。
+  hiragana: どこがいたいですか。
+  english: Where does it hurt?
+  romaji: dokoga itai desuka.
+- kanji: 喉が痛いです。
+  hiragana: のどがいたいです。
+  english: My throat hurts.
+  romaji: nodo ga itai desu.
+- kanji: 熱がありますか。
+  hiragana: ねつがありますか。
+  english: Do you have a fever?
+  romaji: netsu gaarimasuka.
+activities:
+- id: n5-92-head-choice
+  type: multiple_choice
+  prompt: Which sentence means (My head hurts)?
+  options:
+  - id: correct
+    choice:
       kanji: 頭が痛いです。
       hiragana: あたまがいたいです。
       english: My head hurts.
-      romaji: tbd
-  - pattern: ～が あります
-    meaning: To have (a symptom/condition).
-    example:
+      romaji: atama ga itai desu.
+    isCorrect: true
+    feedback: Correct! が marks the subject (head) and 痛いです means it hurts.
+  - id: distractor1
+    choice:
+      kanji: 頭があります。
+      hiragana: あたまがあります。
+      english: There is a head.
+      romaji: atama gaarimasu.
+    isCorrect: false
+    feedback: This means a head exists.
+  - id: distractor2
+    choice:
+      kanji: 痛いですか。
+      hiragana: いたいですか。
+      english: Does it hurt?
+      romaji: itai desuka.
+    isCorrect: false
+    feedback: This is a question.
+- id: n5-92-fever-choice
+  type: multiple_choice
+  prompt: Which sentence means (I have a fever)?
+  options:
+  - id: correct
+    choice:
       kanji: 熱があります。
       hiragana: ねつがあります。
       english: I have a fever.
-      romaji: tbd
-grammarPoints:
-  - ～が 痛いです
-  - ～が あります
-vocabulary:
-  - kanji: 頭
-    hiragana: あたま
-    english: head
-    romaji: tbd
-  - kanji: お腹
-    hiragana: おなか
-    english: stomach
-    romaji: tbd
-  - kanji: 背中
-    hiragana: せなか
-    english: back
-    romaji: tbd
-  - kanji: 痛い
-    hiragana: いたい
-    english: painful/hurts
-    romaji: tbd
-  - kanji: 熱
-    hiragana: ねつ
-    english: fever
-    romaji: tbd
-  - kanji: 病院
-    hiragana: びょういん
-    english: hospital
-    romaji: tbd
-  - kanji: 薬
-    hiragana: くすり
-    english: medicine
-    romaji: tbd
-  - kanji: 喉
-    hiragana: のど
-    english: throat
-    romaji: tbd
-  - kanji: どこ
-    hiragana: どこ
-    english: where
-    romaji: tbd
-  - kanji: ここ
-    hiragana: ここ
-    english: here
-    romaji: tbd
-practiceLines:
-  - kanji: 頭が痛いです。
-    hiragana: あたまがいたいです。
-    english: My head hurts.
-    romaji: tbd
-  - kanji: お腹が痛いです。
+      romaji: netsu gaarimasu.
+    isCorrect: true
+    feedback: Correct!
+  - id: distractor1
+    choice:
+      kanji: 熱が痛いです。
+      hiragana: ねつがいたいです。
+      english: The fever is painful.
+      romaji: netsu ga itai desu.
+    isCorrect: false
+    feedback: We use あります for symptoms like fever.
+  - id: distractor2
+    choice:
+      kanji: 熱を飲みます。
+      hiragana: ねつをのみます。
+      english: I will drink fever.
+      romaji: netsu wo nomi masu.
+    isCorrect: false
+    feedback: You drink medicine, not fever.
+- id: n5-92-stomach-builder
+  type: sentence_builder
+  prompt: Build the sentence (My stomach hurts.)
+  target:
+    kanji: お腹が痛いです。
     hiragana: おなかがいたいです。
     english: My stomach hurts.
-    romaji: tbd
-  - kanji: 背中が痛いです。
-    hiragana: せなかがいたいです。
-    english: My back hurts.
-    romaji: tbd
-  - kanji: 熱があります。
-    hiragana: ねつがあります。
-    english: I have a fever.
-    romaji: tbd
-  - kanji: 病院はどこですか。
-    hiragana: びょういんはどこですか。
-    english: Where is the hospital?
-    romaji: tbd
-  - kanji: 薬を飲みます。
-    hiragana: くすりをのみます。
-    english: I will take medicine.
-    romaji: tbd
-  - kanji: ここが痛いです。
-    hiragana: ここがいたいです。
-    english: It hurts here.
-    romaji: tbd
-  - kanji: どこが痛いですか。
-    hiragana: どこがいたいですか。
-    english: Where does it hurt?
-    romaji: tbd
-  - kanji: 喉が痛いです。
-    hiragana: のどがいたいです。
-    english: My throat hurts.
-    romaji: tbd
-  - kanji: 熱がありますか。
-    hiragana: ねつがありますか。
-    english: Do you have a fever?
-    romaji: tbd
-activities:
-  - id: n5-92-head-choice
-    type: multiple_choice
-    prompt: Which sentence means (My head hurts)?
-    options:
-      - id: correct
-        choice:
-          kanji: 頭が痛いです。
-          hiragana: あたまがいたいです。
-          english: My head hurts.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct! が marks the subject (head) and 痛いです means it hurts.
-      - id: distractor1
-        choice:
-          kanji: 頭があります。
-          hiragana: あたまがあります。
-          english: There is a head.
-          romaji: tbd
-        isCorrect: false
-        feedback: This means a head exists.
-      - id: distractor2
-        choice:
-          kanji: 痛いですか。
-          hiragana: いたいですか。
-          english: Does it hurt?
-          romaji: tbd
-        isCorrect: false
-        feedback: This is a question.
-  - id: n5-92-fever-choice
-    type: multiple_choice
-    prompt: Which sentence means (I have a fever)?
-    options:
-      - id: correct
-        choice:
-          kanji: 熱があります。
-          hiragana: ねつがあります。
-          english: I have a fever.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: distractor1
-        choice:
-          kanji: 熱が痛いです。
-          hiragana: ねつがいたいです。
-          english: The fever is painful.
-          romaji: tbd
-        isCorrect: false
-        feedback: We use あります for symptoms like fever.
-      - id: distractor2
-        choice:
-          kanji: 熱を飲みます。
-          hiragana: ねつをのみます。
-          english: I will drink fever.
-          romaji: tbd
-        isCorrect: false
-        feedback: You drink medicine, not fever.
-  - id: n5-92-stomach-builder
-    type: sentence_builder
-    prompt: Build the sentence (My stomach hurts.)
-    target:
-      kanji: お腹が痛いです。
-      hiragana: おなかがいたいです。
-      english: My stomach hurts.
-      romaji: tbd
-    tokens:
-      - id: t1
-        line:
-          kanji: お腹が
-          hiragana: おなかが
-          english: stomach (subject)
-          romaji: tbd
-      - id: t2
-        line:
-          kanji: 痛いです。
-          hiragana: いたいです。
-          english: hurts.
-          romaji: tbd
-    solutionTokenIds:
-      - t1
-      - t2
-    feedback: Correct!
-  - id: n5-92-head-sniper
-    type: particle_sniper
-    prompt: Select the correct particle for (頭 ( ) 痛いです。)
-    target:
-      kanji: 頭が痛いです。
-      hiragana: あたまがいたいです。
-      english: My head hurts.
-      romaji: tbd
-    beforeGap:
-      kanji: 頭
-      hiragana: あたま
-      english: head
-      romaji: tbd
-    afterGap:
+    romaji: o hara ga itai desu.
+  tokens:
+  - id: t1
+    line:
+      kanji: お腹が
+      hiragana: おなかが
+      english: stomach (subject)
+      romaji: o hara ga
+  - id: t2
+    line:
       kanji: 痛いです。
       hiragana: いたいです。
       english: hurts.
-      romaji: tbd
-    choices:
-      - particle: が
-        romaji: ga
-        isCorrect: true
-        explanation: が marks the subject of the adjective.
-        id: n5-92-head-sniper-choice-0
-        feedback: N/A
-      - particle: を
-        romaji: o
-        isCorrect: false
-        explanation: を marks the object.
-        id: n5-92-head-sniper-choice-1
-        feedback: N/A
-      - particle: は
-        romaji: wa
-        isCorrect: false
-        explanation: は marks the topic.
-        id: n5-92-head-sniper-choice-2
-        feedback: N/A
-  - id: n5-92-fever-sniper
-    type: particle_sniper
-    prompt: Select the correct particle for (熱 ( ) あります。)
-    target:
-      kanji: 熱があります。
-      hiragana: ねつがあります。
-      english: I have a fever.
-      romaji: tbd
-    beforeGap:
-      kanji: 熱
-      hiragana: ねつ
-      english: fever
-      romaji: tbd
-    afterGap:
-      kanji: あります。
-      hiragana: あります。
-      english: exists.
-      romaji: tbd
-    choices:
-      - particle: が
-        romaji: ga
-        isCorrect: true
-        explanation: が marks the subject of existence.
-        id: n5-92-fever-sniper-choice-0
-        feedback: N/A
-      - particle: を
-        romaji: o
-        isCorrect: false
-        explanation: を marks the object.
-        id: n5-92-fever-sniper-choice-1
-        feedback: N/A
-      - particle: は
-        romaji: wa
-        isCorrect: false
-        explanation: は marks the topic.
-        id: n5-92-fever-sniper-choice-2
-        feedback: N/A
-  - id: n5-92-medicine-builder
-    type: sentence_builder
-    prompt: Build the sentence (I will take medicine.)
-    target:
-      kanji: 薬を飲みます。
-      hiragana: くすりをのみます。
-      english: I will take medicine.
-      romaji: tbd
-    tokens:
-      - id: t1
-        line:
-          kanji: 薬を
-          hiragana: くすりを
-          english: medicine (object)
-          romaji: tbd
-      - id: t2
-        line:
-          kanji: 飲みます。
-          hiragana: のみます。
-          english: drink/take.
-          romaji: tbd
-    solutionTokenIds:
-      - t1
-      - t2
+      romaji: itai desu.
+  solutionTokenIds:
+  - t1
+  - t2
+  feedback: Correct!
+- id: n5-92-head-sniper
+  type: particle_sniper
+  prompt: Select the correct particle for (頭 ( ) 痛いです。)
+  target:
+    kanji: 頭が痛いです。
+    hiragana: あたまがいたいです。
+    english: My head hurts.
+    romaji: atama ga itai desu.
+  beforeGap:
+    kanji: 頭
+    hiragana: あたま
+    english: head
+    romaji: atama
+  afterGap:
+    kanji: 痛いです。
+    hiragana: いたいです。
+    english: hurts.
+    romaji: itai desu.
+  choices:
+  - particle: が
+    romaji: tbd
+    isCorrect: true
+    explanation: が marks the subject of the adjective.
+    id: n5-92-head-sniper-choice-0
+    feedback: N/A
+  - particle: を
+    romaji: tbd
+    isCorrect: false
+    explanation: を marks the object.
+    id: n5-92-head-sniper-choice-1
+    feedback: N/A
+  - particle: は
+    romaji: tbd
+    isCorrect: false
+    explanation: は marks the topic.
+    id: n5-92-head-sniper-choice-2
+    feedback: N/A
+- id: n5-92-fever-sniper
+  type: particle_sniper
+  prompt: Select the correct particle for (熱 ( ) あります。)
+  target:
+    kanji: 熱があります。
+    hiragana: ねつがあります。
+    english: I have a fever.
+    romaji: netsu gaarimasu.
+  beforeGap:
+    kanji: 熱
+    hiragana: ねつ
+    english: fever
+    romaji: netsu
+  afterGap:
+    kanji: あります。
+    hiragana: あります。
+    english: exists.
+    romaji: arimasu.
+  choices:
+  - particle: が
+    romaji: tbd
+    isCorrect: true
+    explanation: が marks the subject of existence.
+    id: n5-92-fever-sniper-choice-0
+    feedback: N/A
+  - particle: を
+    romaji: tbd
+    isCorrect: false
+    explanation: を marks the object.
+    id: n5-92-fever-sniper-choice-1
+    feedback: N/A
+  - particle: は
+    romaji: tbd
+    isCorrect: false
+    explanation: は marks the topic.
+    id: n5-92-fever-sniper-choice-2
+    feedback: N/A
+- id: n5-92-medicine-builder
+  type: sentence_builder
+  prompt: Build the sentence (I will take medicine.)
+  target:
+    kanji: 薬を飲みます。
+    hiragana: くすりをのみます。
+    english: I will take medicine.
+    romaji: kusuri wo nomi masu.
+  tokens:
+  - id: t1
+    line:
+      kanji: 薬を
+      hiragana: くすりを
+      english: medicine (object)
+      romaji: kusuri wo
+  - id: t2
+    line:
+      kanji: 飲みます。
+      hiragana: のみます。
+      english: drink/take.
+      romaji: nomi masu.
+  solutionTokenIds:
+  - t1
+  - t2
+  feedback: Correct!
+- id: n5-92-hospital-choice
+  type: multiple_choice
+  prompt: Which sentence means (Where is the hospital)?
+  options:
+  - id: correct
+    choice:
+      kanji: 病院はどこですか。
+      hiragana: びょういんはどこですか。
+      english: Where is the hospital?
+      romaji: byouin hadokodesuka.
+    isCorrect: true
     feedback: Correct!
-  - id: n5-92-hospital-choice
-    type: multiple_choice
-    prompt: Which sentence means (Where is the hospital)?
-    options:
-      - id: correct
-        choice:
-          kanji: 病院はどこですか。
-          hiragana: びょういんはどこですか。
-          english: Where is the hospital?
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: distractor1
-        choice:
-          kanji: 病院がいます。
-          hiragana: びょういんがいます。
-          english: There is a hospital (living).
-          romaji: tbd
-        isCorrect: false
-        feedback: います is for living things.
-      - id: distractor2
-        choice:
-          kanji: 病院をどこですか。
-          hiragana: びょういんをどこですか。
-          english: Hospital (object) where is it?
-          romaji: tbd
-        isCorrect: false
-        feedback: は is used for the topic.
-  - id: n5-92-here-builder
-    type: sentence_builder
-    prompt: Build the sentence (It hurts here.)
-    target:
-      kanji: ここが痛いです。
-      hiragana: ここがいたいです。
-      english: It hurts here.
-      romaji: tbd
-    tokens:
-      - id: t1
-        line:
-          kanji: ここが
-          hiragana: ここが
-          english: here (subject)
-          romaji: tbd
-      - id: t2
-        line:
-          kanji: 痛いです。
-          hiragana: いたいです。
-          english: hurts.
-          romaji: tbd
-    solutionTokenIds:
-      - t1
-      - t2
+  - id: distractor1
+    choice:
+      kanji: 病院がいます。
+      hiragana: びょういんがいます。
+      english: There is a hospital (living).
+      romaji: byouin gaimasu.
+    isCorrect: false
+    feedback: います is for living things.
+  - id: distractor2
+    choice:
+      kanji: 病院をどこですか。
+      hiragana: びょういんをどこですか。
+      english: Hospital (object) where is it?
+      romaji: byouin wodokodesuka.
+    isCorrect: false
+    feedback: は is used for the topic.
+- id: n5-92-here-builder
+  type: sentence_builder
+  prompt: Build the sentence (It hurts here.)
+  target:
+    kanji: ここが痛いです。
+    hiragana: ここがいたいです。
+    english: It hurts here.
+    romaji: kokoga itai desu.
+  tokens:
+  - id: t1
+    line:
+      kanji: ここが
+      hiragana: ここが
+      english: here (subject)
+      romaji: kokoga
+  - id: t2
+    line:
+      kanji: 痛いです。
+      hiragana: いたいです。
+      english: hurts.
+      romaji: itai desu.
+  solutionTokenIds:
+  - t1
+  - t2
+  feedback: Correct!
+- id: n5-92-doctor-choice
+  type: multiple_choice
+  prompt: Which sentence is a question asking (Where does it hurt)?
+  options:
+  - id: correct
+    choice:
+      kanji: どこが痛いですか。
+      hiragana: どこがいたいですか。
+      english: Where does it hurt?
+      romaji: dokoga itai desuka.
+    isCorrect: true
     feedback: Correct!
-  - id: n5-92-doctor-choice
-    type: multiple_choice
-    prompt: Which sentence is a question asking (Where does it hurt)?
-    options:
-      - id: correct
-        choice:
-          kanji: どこが痛いですか。
-          hiragana: どこがいたいですか。
-          english: Where does it hurt?
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: distractor1
-        choice:
-          kanji: どこが痛いです。
-          hiragana: どこがいたいです。
-          english: It hurts somewhere.
-          romaji: tbd
-        isCorrect: false
-        feedback: This is a statement, not a question.
-      - id: distractor2
-        choice:
-          kanji: どこに痛いですか。
-          hiragana: どこにいたいですか。
-          english: Where to is it painful?
-          romaji: tbd
-        isCorrect: false
-        feedback: に is not used here.
-  - id: n5-92-throat-choice
-    type: multiple_choice
-    prompt: Which sentence means (My throat hurts)?
-    options:
-      - id: correct
-        choice:
-          kanji: 喉が痛いです。
-          hiragana: のどがいたいです。
-          english: My throat hurts.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: distractor1
-        choice:
-          kanji: 喉があります。
-          hiragana: のどがあります。
-          english: There is a throat.
-          romaji: tbd
-        isCorrect: false
-        feedback: This means a throat exists.
-      - id: distractor2
-        choice:
-          kanji: 喉を痛いです。
-          hiragana: のどをいたいです。
-          english: Throat (object) is painful.
-          romaji: tbd
-        isCorrect: false
-        feedback: が is used for the subject of the adjective.
+  - id: distractor1
+    choice:
+      kanji: どこが痛いです。
+      hiragana: どこがいたいです。
+      english: It hurts somewhere.
+      romaji: dokoga itai desu.
+    isCorrect: false
+    feedback: This is a statement, not a question.
+  - id: distractor2
+    choice:
+      kanji: どこに痛いですか。
+      hiragana: どこにいたいですか。
+      english: Where to is it painful?
+      romaji: dokoni itai desuka.
+    isCorrect: false
+    feedback: に is not used here.
+- id: n5-92-throat-choice
+  type: multiple_choice
+  prompt: Which sentence means (My throat hurts)?
+  options:
+  - id: correct
+    choice:
+      kanji: 喉が痛いです。
+      hiragana: のどがいたいです。
+      english: My throat hurts.
+      romaji: nodo ga itai desu.
+    isCorrect: true
+    feedback: Correct!
+  - id: distractor1
+    choice:
+      kanji: 喉があります。
+      hiragana: のどがあります。
+      english: There is a throat.
+      romaji: nodo gaarimasu.
+    isCorrect: false
+    feedback: This means a throat exists.
+  - id: distractor2
+    choice:
+      kanji: 喉を痛いです。
+      hiragana: のどをいたいです。
+      english: Throat (object) is painful.
+      romaji: nodo wo itai desu.
+    isCorrect: false
+    feedback: が is used for the subject of the adjective.

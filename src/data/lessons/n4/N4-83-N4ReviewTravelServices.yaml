@@ -1,19 +1,21 @@
 id: N4-83
 level: N4
-title: "N4 Review: Travel & Services (N4総復習：旅行とサービス)"
-scenario: A review of key N4 grammar and vocabulary used in travel and service contexts (requests, obligations, and reported information).
+title: 'N4 Review: Travel & Services (N4総復習：旅行とサービス)'
+scenario: A review of key N4 grammar and vocabulary used in travel and service contexts
+  (requests, obligations, and reported information).
 canDoStatements:
 - Use requests (～てください), obligations (～なければなりません), and reported information (～そうです).
 - Navigate service scenarios like airports and hotels.
 culturalNotes:
-- Following official instructions and using polite requests is essential in Japanese service environments.
+- Following official instructions and using polite requests is essential in Japanese
+  service environments.
 grammarDetails:
 - pattern: ～てください, ～なければなりません, ～そうです
   meaning: Please do..., Must do..., It is said that...
   example:
     kanji: 予約を確認してください。
     hiragana: よやくをかくにんしてください。
-    romaji: Yoyaku o kakunin shite kudasai.
+    romaji: yoyaku wo kakuninshi tekudasai.
     english: Please confirm the reservation.
 grammarPoints:
 - requests, obligations, reported info
@@ -61,43 +63,43 @@ vocabulary:
 practiceLines:
 - kanji: 予約を確認してください。
   hiragana: よやくをかくにんしてください。
-  romaji: Yoyaku o kakunin shite kudasai.
+  romaji: yoyaku wo kakuninshi tekudasai.
   english: Please confirm the reservation.
 - kanji: 荷物を運ばなければなりません。
   hiragana: にもつをはこばなければなりません。
-  romaji: Nimotsu o hakobanakereba narimasen.
+  romaji: nimotsu wo hakoba nakerebanarimasen.
   english: I must carry the luggage.
 - kanji: 雨が降るそうです。
   hiragana: あめがふるそうです。
-  romaji: Ame ga furu sou desu.
+  romaji: ame ga furu soudesu.
   english: It is said that it will rain.
 - kanji: 切符を買わなければなりません。
   hiragana: きっぷをかわなければなりません。
-  romaji: Kippu o kawanakereba narimasen.
+  romaji: kippu wo kawa nakerebanarimasen.
   english: I must buy a ticket.
 - kanji: 受付で聞いてください。
   hiragana: うけつけできいてください。
-  romaji: Uketsuke de kiite kudasai.
+  romaji: uketsuke de kii tekudasai.
   english: Please ask at the reception.
 - kanji: 飛行機は遅れるそうです。
   hiragana: ひこうきはおくれるそうです。
-  romaji: Hikouki wa okureru sou desu.
+  romaji: hikouki ha okure rusoudesu.
   english: It is said that the plane will be late.
 - kanji: 変更が必要です。
   hiragana: へんこうがひつようです。
-  romaji: Henkou ga hitsuyou desu.
+  romaji: henkou ga hitsuyou desu.
   english: A change is necessary.
 - kanji: 荷物を持ってください。
   hiragana: にもつをもってください。
-  romaji: Nimotsu o motte kudasai.
+  romaji: nimotsu wo motsu tekudasai.
   english: Please hold the luggage.
 - kanji: 予定は決まっています。
   hiragana: よていはきまっています。
-  romaji: Yotei wa kimatte imasu.
+  romaji: yotei ha kima tteimasu.
   english: The schedule is decided.
 - kanji: 案内をお願いします。
   hiragana: あんないをおねがいします。
-  romaji: Annai o onegai shimasu.
+  romaji: annai woo negai shimasu.
   english: Guidance, please.
 activities:
 - id: n4-83-review-choice
@@ -108,7 +110,7 @@ activities:
     choice:
       kanji: 切符を買わなければなりません。
       hiragana: きっぷをかわなければなりません。
-      romaji: Kippu o kawanakereba narimasen.
+      romaji: kippu wo kawa nakerebanarimasen.
       english: I must buy a ticket.
     isCorrect: true
     feedback: Correct!
@@ -116,7 +118,7 @@ activities:
     choice:
       kanji: 切符を買ってください。
       hiragana: きっぷをかってください。
-      romaji: Kippu o katte kudasai.
+      romaji: kippu wo katsu tekudasai.
       english: Please buy a ticket.
     isCorrect: false
     feedback: This is a request, not an obligation.
@@ -124,30 +126,30 @@ activities:
     choice:
       kanji: 切符を買うそうです。
       hiragana: きっぷをかうそうです。
-      romaji: Kippu o kau sou desu.
+      romaji: kippu wo kau soudesu.
       english: It is said that I will buy a ticket.
     isCorrect: false
     feedback: This is reported information.
 - id: n4-83-request-builder
   type: sentence_builder
-  prompt: 'Build_ "Please check the reservation."'
+  prompt: Build_ "Please check the reservation."
   target:
     kanji: 予約を確認してください。
     hiragana: よやくをかくにんしてください。
-    romaji: Yoyaku o kakunin shite kudasai.
+    romaji: yoyaku wo kakuninshi tekudasai.
     english: Please confirm the reservation.
   tokens:
   - id: yoyaku-o
     line:
       kanji: 予約を
       hiragana: よやくを
-      romaji: Yoyaku o
+      romaji: yoyaku wo
       english: the reservation (object)
   - id: kakunin-shite
     line:
       kanji: 確認して
       hiragana: かくにんして
-      romaji: kakunin shite
+      romaji: kakuninshi te
       english: checking (request)
   - id: kudasai
     line:
@@ -162,31 +164,31 @@ activities:
   feedback: Correct!
 - id: n4-83-reported-sniper
   type: particle_sniper
-  prompt: "Select the correct particle: 'It is said [that] the plane will be late.'"
+  prompt: 'Select the correct particle: ''It is said [that] the plane will be late.'''
   target:
     kanji: 飛行機は遅れるそうです。
     hiragana: ひこうきはおくれるそうです。
-    romaji: Hikouki wa okureru sou desu.
+    romaji: hikouki ha okure rusoudesu.
     english: It is said that the plane will be late.
   beforeGap:
     kanji: 飛行機
     hiragana: ひこうき
-    romaji: Hikouki
+    romaji: hikouki
     english: plane
   afterGap:
     kanji: 遅れるそうです。
     hiragana: おくれるそうです。
-    romaji: okureru sou desu.
+    romaji: okure rusoudesu.
     english: it is said to be late.
   choices:
   - particle: は
-    romaji: wa
+    romaji: tbd
     isCorrect: true
     explanation: Correct! は marks the topic.
     id: n4-83-sniper-0
     feedback: Correct!
   - particle: が
-    romaji: ga
+    romaji: tbd
     isCorrect: false
     explanation: While 'ga' can work, 'wa' is more natural here.
     id: n4-83-sniper-1
@@ -201,14 +203,14 @@ activities:
     line:
       kanji: 予約をお願いしたいんですが。
       hiragana: よやくをおねがいしたいんですが。
-      romaji: Yoyaku o onegai shitai n desu ga.
+      romaji: yoyaku woo negai shitaindesuga.
       english: I'd like to make a reservation...
     choices:
     - id: choice-ok
       response:
         kanji: はい、確認します。
         hiragana: はい、かくにんします。
-        romaji: Hai, kakunin shimasu.
+        romaji: hai , kakuninshi masu.
         english: Yes, I will check.
       feedback: Great!
       nextNodeId: node-end
@@ -219,7 +221,7 @@ activities:
       response:
         kanji: 少々お待ちください。
         hiragana: しょうしょうおまちください。
-        romaji: Shoushou omachi kudasai.
+        romaji: shoushou o machi kudasai.
         english: Please wait a moment.
       feedback: Standard service phrase.
       nextNodeId: node-end
@@ -231,7 +233,7 @@ activities:
     line:
       kanji: 予約はありますか。
       hiragana: よやくはありますか。
-      romaji: Yoyaku wa arimasu ka.
+      romaji: yoyaku haarimasuka.
       english: Do you have a reservation?
     choices: []
 - id: n4-83-reading-matrix
@@ -240,11 +242,11 @@ activities:
   passage:
   - kanji: 飛行機が遅れるそうです。
     hiragana: ひこうきがおれるそうです。
-    romaji: Hikouki ga okureru sou desu.
+    romaji: hikouki ga okure rusoudesu.
     english: It is said the plane will be late.
   - kanji: 切符を準備しなければなりません。
     hiragana: きっぷをじゅんびしなければなりません。
-    romaji: Kippu o junbi shinakereba narimasen.
+    romaji: kippu wo junbi shinakerebanarimasen.
     english: You must prepare a ticket.
   questions:
   - id: read-q1
@@ -252,14 +254,14 @@ activities:
     line:
       kanji: 何をしなければなりませんか。
       hiragana: なにをしなければなりませんか。
-      romaji: Nani o shinakereba narimasen ka.
+      romaji: naniwo shinakerebanarimasenka.
       english: What must you do?
     options:
     - id: opt-ticket
       choice:
         kanji: 切符を準備する
         hiragana: きっぷをじゅんびする
-        romaji: Kippu o junbi suru
+        romaji: kippu wo junbi suru
         english: Prepare a ticket
       isCorrect: true
       feedback: Correct!
@@ -267,24 +269,24 @@ activities:
       choice:
         kanji: 飛行機を待つ
         hiragana: ひこうきをまつ
-        romaji: Hikouki o matsu
+        romaji: hikouki wo matsu
         english: Wait for the plane
       isCorrect: false
       feedback: Incorrect.
 - id: n4-83-obligation-builder
   type: sentence_builder
-  prompt: 'Build_ "I must carry the luggage."'
+  prompt: Build_ "I must carry the luggage."
   target:
     kanji: 荷物を運ばなければなりません。
     hiragana: にもつをはこばなければなりません。
-    romaji: Nimotsu o hakobanakereba narimasen.
+    romaji: nimotsu wo hakoba nakerebanarimasen.
     english: I must carry the luggage.
   tokens:
   - id: nimotsu-o
     line:
       kanji: 荷物を
       hiragana: にもつを
-      romaji: Nimotsu o
+      romaji: nimotsu wo
       english: the luggage (object)
   - id: hakoba-nakereba
     line:
@@ -311,7 +313,7 @@ activities:
     choice:
       kanji: 雨が降るそうです。
       hiragana: あめがふるそうです。
-      romaji: Ame ga furu sou desu.
+      romaji: ame ga furu soudesu.
       english: It is said that it will rain.
     isCorrect: true
     feedback: Correct!
@@ -319,7 +321,7 @@ activities:
     choice:
       kanji: 雨が降ります。
       hiragana: あめがふります。
-      romaji: Ame ga furimasu.
+      romaji: ame ga ori masu.
       english: It will rain.
     isCorrect: false
     feedback: This is a statement, not reported info.
@@ -327,61 +329,61 @@ activities:
     choice:
       kanji: 雨が降ってください。
       hiragana: あめがふってください。
-      romaji: Ame ga futte kudasai.
+      romaji: ame ga futsu tekudasai.
       english: Please let it rain.
     isCorrect: false
     feedback: This is a request.
 - id: n4-83-reception-sniper
   type: particle_sniper
-  prompt: "Select the correct particle: 'Ask [at] the reception.'"
+  prompt: 'Select the correct particle: ''Ask [at] the reception.'''
   target:
     kanji: 受付で聞いてください。
     hiragana: うけつけできいてください。
-    romaji: Uketsuke de kiite kudasai.
+    romaji: uketsuke de kii tekudasai.
     english: Please ask at the reception.
   beforeGap:
     kanji: 受付
     hiragana: うけつけ
-    romaji: Uketsuke
+    romaji: uketsuke
     english: reception
   afterGap:
     kanji: 聞いてください。
     hiragana: きいてください。
-    romaji: kiite kudasai.
+    romaji: kii tekudasai.
     english: please ask.
   choices:
   - particle: で
-    romaji: de
+    romaji: tbd
     isCorrect: true
     explanation: Correct! で indicates the location of an action.
     id: n4-83-sniper-0
     feedback: Correct!
   - particle: に
-    romaji: ni
+    romaji: tbd
     isCorrect: false
     explanation: に is usually for destination or existence.
     id: n4-83-sniper-1
     feedback: Try again.
 - id: n4-83-luggage-builder
   type: sentence_builder
-  prompt: 'Build_ "Please hold the luggage."'
+  prompt: Build_ "Please hold the luggage."
   target:
     kanji: 荷物を持ってください。
     hiragana: にもつをもってください。
-    romaji: Nimotsu o motte kudasai.
+    romaji: nimotsu wo motsu tekudasai.
     english: Please hold the luggage.
   tokens:
   - id: nimotsu-o
     line:
       kanji: 荷物を
       hiragana: にもつを
-      romaji: Nimotsu o
+      romaji: nimotsu wo
       english: the luggage (object)
   - id: motte-kudasai
     line:
       kanji: 持ってください。
       hiragana: もってください。
-      romaji: motte kudasai.
+      romaji: motsu tekudasai.
       english: please hold.
   solutionTokenIds:
   - nimotsu-o
@@ -395,7 +397,7 @@ activities:
     choice:
       kanji: 予定は決まっています。
       hiragana: よていはきまっています。
-      romaji: Yotei wa kimatte imasu.
+      romaji: yotei ha kima tteimasu.
       english: The schedule is decided.
     isCorrect: true
     feedback: Correct!
@@ -403,7 +405,7 @@ activities:
     choice:
       kanji: 予定を決めてください。
       hiragana: よていをきめてください。
-      romaji: Yotei o kimete kudasai.
+      romaji: yotei wo kime tekudasai.
       english: Please decide the schedule.
     isCorrect: false
     feedback: This is a request.
@@ -411,7 +413,7 @@ activities:
     choice:
       kanji: 予定が決まるそうです。
       hiragana: よていがきまるそうです。
-      romaji: Yotei ga kimaru sou desu.
+      romaji: yotei ga kima rusoudesu.
       english: It is said that the schedule will be decided.
     isCorrect: false
     feedback: This is reported information.

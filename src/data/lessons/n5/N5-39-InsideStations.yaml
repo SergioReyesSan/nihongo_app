@@ -3,393 +3,393 @@ level: N5
 title: Inside Stations (駅の中)
 scenario: You are navigating through a train station and looking for facilities.
 canDoStatements:
-  - Identify common station facilities.
-  - Understand location descriptions within a station.
+- Identify common station facilities.
+- Understand location descriptions within a station.
 culturalNotes:
-  - Train stations in Japan are often very large and can contain shops,
-    restaurants, and many different exits. Following signs is essential.
+- Train stations in Japan are often very large and can contain shops, restaurants,
+  and many different exits. Following signs is essential.
 grammarDetails:
-  - pattern: ～にあります
-    meaning: Indicates the existence of an inanimate object at a location.
-    example:
-      kanji: 階段はあそこにあります。
-      hiragana: かいだんはあそこにあります。
-      english: The stairs are over there.
-      romaji: tbd
-grammarPoints:
-  - ～にあります
-vocabulary:
-  - kanji: 改札
-    hiragana: かいさつ
-    english: ticket gate
-    romaji: tbd
-  - kanji: ホーム
-    hiragana: ほーむ
-    english: platform
-    romaji: tbd
-  - kanji: 階段
-    hiragana: かいだん
-    english: stairs
-    romaji: tbd
-  - kanji: エレベーター
-    hiragana: えれべーたー
-    english: elevator
-    romaji: tbd
-  - kanji: トイレ
-    hiragana: といれ
-    english: toilet
-    romaji: tbd
-  - kanji: 出口
-    hiragana: でぐち
-    english: exit
-    romaji: tbd
-practiceLines:
-  - kanji: ホームにエレベーターがあります。
-    hiragana: ほーむにえれべーたーがあります。
-    english: There is an elevator on the platform.
-    romaji: tbd
-  - kanji: 改札の近くにトイレがあります。
-    hiragana: かいさつのちかくにといれがあります。
-    english: There is a toilet near the ticket gate.
-    romaji: tbd
-  - kanji: 階段はあそこにあります。
+- pattern: ～にあります
+  meaning: Indicates the existence of an inanimate object at a location.
+  example:
+    kanji: 階段はあそこにあります。
     hiragana: かいだんはあそこにあります。
     english: The stairs are over there.
-    romaji: tbd
-  - kanji: トイレはどこですか。
-    hiragana: といれはどこですか。
-    english: Where is the toilet?
-    romaji: tbd
-  - kanji: 改札はどこですか。
-    hiragana: かいさつはどこですか。
-    english: Where is the ticket gate?
-    romaji: tbd
-  - kanji: 出口はあそこにあります。
-    hiragana: でぐちはあそこにあります。
-    english: The exit is over there.
-    romaji: tbd
-  - kanji: ホームに階段があります。
-    hiragana: ほーむにかいだんがあります。
-    english: There are stairs on the platform.
-    romaji: tbd
-  - kanji: エレベーターはどこですか。
-    hiragana: えれべーたーはどこですか。
-    english: Where is the elevator?
-    romaji: tbd
-  - kanji: トイレは改札の隣にあります。
+    romaji: kaidan haasokoniarimasu.
+grammarPoints:
+- ～にあります
+vocabulary:
+- kanji: 改札
+  hiragana: かいさつ
+  english: ticket gate
+  romaji: kaisatsu
+- kanji: ホーム
+  hiragana: ほーむ
+  english: platform
+  romaji: hoomu
+- kanji: 階段
+  hiragana: かいだん
+  english: stairs
+  romaji: kaidan
+- kanji: エレベーター
+  hiragana: えれべーたー
+  english: elevator
+  romaji: erebeetaa
+- kanji: トイレ
+  hiragana: といれ
+  english: toilet
+  romaji: toire
+- kanji: 出口
+  hiragana: でぐち
+  english: exit
+  romaji: deguchi
+practiceLines:
+- kanji: ホームにエレベーターがあります。
+  hiragana: ほーむにえれべーたーがあります。
+  english: There is an elevator on the platform.
+  romaji: hoomu ni erebeetaa gaarimasu.
+- kanji: 改札の近くにトイレがあります。
+  hiragana: かいさつのちかくにといれがあります。
+  english: There is a toilet near the ticket gate.
+  romaji: kaisatsu no chikaku ni toire gaarimasu.
+- kanji: 階段はあそこにあります。
+  hiragana: かいだんはあそこにあります。
+  english: The stairs are over there.
+  romaji: kaidan haasokoniarimasu.
+- kanji: トイレはどこですか。
+  hiragana: といれはどこですか。
+  english: Where is the toilet?
+  romaji: toire hadokodesuka.
+- kanji: 改札はどこですか。
+  hiragana: かいさつはどこですか。
+  english: Where is the ticket gate?
+  romaji: kaisatsu hadokodesuka.
+- kanji: 出口はあそこにあります。
+  hiragana: でぐちはあそこにあります。
+  english: The exit is over there.
+  romaji: deguchi haasokoniarimasu.
+- kanji: ホームに階段があります。
+  hiragana: ほーむにかいだんがあります。
+  english: There are stairs on the platform.
+  romaji: hoomu ni kaidan gaarimasu.
+- kanji: エレベーターはどこですか。
+  hiragana: えれべーたーはどこですか。
+  english: Where is the elevator?
+  romaji: erebeetaa hadokodesuka.
+- kanji: トイレは改札の隣にあります。
+  hiragana: といれはかいさつのとなりにあります。
+  english: The toilet is next to the ticket gate.
+  romaji: toire ha kaisatsu no tonari niarimasu.
+- kanji: ホームはあそこにあります。
+  hiragana: ほーむはあそこにあります。
+  english: The platform is over there.
+  romaji: hoomu haasokoniarimasu.
+activities:
+- id: n5-39-station-facility-matrix
+  type: reading_matrix
+  prompt: Match the location description to the correct facility.
+  passage:
+  - kanji: 階段は改札の隣にあります。
+    hiragana: かいだんはかいさつのとなりにあります。
+    english: The stairs are next to the ticket gate.
+    romaji: kaidan ha kaisatsu no tonari niarimasu.
+  questions:
+  - id: n5-39-q1
+    prompt: Where are the stairs?
+    line:
+      kanji: 階段はどこにありますか？
+      hiragana: かいだんはどこにありますか？
+      english: Where are the stairs?
+      romaji: kaidan hadokoniarimasuka ？
+    options:
+    - id: correct-next-to-gate
+      choice:
+        kanji: 改札の隣
+        hiragana: かいさつのとなり
+        english: Next to the ticket gate
+        romaji: kaisatsu no tonari
+      isCorrect: true
+      feedback: Correct! The passage says 'kaisatsu no tonari'.
+    - id: wrong-on-platform
+      choice:
+        kanji: ホームの上
+        hiragana: ほーむのうえ
+        english: On the platform
+        romaji: hoomu no ue
+      isCorrect: false
+      feedback: Incorrect. The passage says they are next to the gate.
+- id: n5-39-elevator-location-choice
+  type: multiple_choice
+  prompt: Choose the sentence that means "The elevator is on the platform."
+  options:
+  - id: correct
+    choice:
+      kanji: ホームにエレベーターがあります。
+      hiragana: ほーむにえれべーたーがあります。
+      english: There is an elevator on the platform.
+      romaji: hoomu ni erebeetaa gaarimasu.
+    isCorrect: true
+    feedback: Correct!
+  - id: distractor1
+    choice:
+      kanji: ホームにエレベーターはどこですか。
+      hiragana: ほーむにえれべーたーはどこですか。
+      english: Where is the elevator on the platform? (Not a statement)
+      romaji: hoomu ni erebeetaa hadokodesuka.
+    isCorrect: false
+    feedback: Incorrect.
+  - id: distractor2
+    choice:
+      kanji: エレベーターがホームにあります。
+      hiragana: えれべーたーがほーむにあります。
+      english: The elevator is on the platform. (Grammatically okay, but not the target
+        sentence)
+      romaji: erebeetaa ga hoomu niarimasu.
+    isCorrect: false
+    feedback: Incorrect.
+- id: n5-39-toilet-location-builder
+  type: sentence_builder
+  prompt: Build the sentence "The toilet is next to the ticket gate."
+  target:
+    kanji: トイレは改札の隣にあります。
     hiragana: といれはかいさつのとなりにあります。
     english: The toilet is next to the ticket gate.
-    romaji: tbd
-  - kanji: ホームはあそこにあります。
-    hiragana: ほーむはあそこにあります。
-    english: The platform is over there.
-    romaji: tbd
-activities:
-  - id: n5-39-station-facility-matrix
-    type: reading_matrix
-    prompt: Match the location description to the correct facility.
-    passage:
-      - kanji: 階段は改札の隣にあります。
-        hiragana: かいだんはかいさつのとなりにあります。
-        english: The stairs are next to the ticket gate.
-        romaji: tbd
-    questions:
-      - id: n5-39-q1
-        prompt: Where are the stairs?
-        line:
-          kanji: 階段はどこにありますか？
-          hiragana: かいだんはどこにありますか？
-          english: Where are the stairs?
-          romaji: tbd
-        options:
-          - id: correct-next-to-gate
-            choice:
-              kanji: 改札の隣
-              hiragana: かいさつのとなり
-              english: Next to the ticket gate
-              romaji: tbd
-            isCorrect: true
-            feedback: Correct! The passage says 'kaisatsu no tonari'.
-          - id: wrong-on-platform
-            choice:
-              kanji: ホームの上
-              hiragana: ほーむのうえ
-              english: On the platform
-              romaji: tbd
-            isCorrect: false
-            feedback: Incorrect. The passage says they are next to the gate.
-  - id: n5-39-elevator-location-choice
-    type: multiple_choice
-    prompt: Choose the sentence that means "The elevator is on the platform."
-    options:
-      - id: correct
-        choice:
-          kanji: ホームにエレベーターがあります。
-          hiragana: ほーむにえれべーたーがあります。
-          english: There is an elevator on the platform.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: distractor1
-        choice:
-          kanji: ホームにエレベーターはどこですか。
-          hiragana: ほーむにえれべーたーはどこですか。
-          english: Where is the elevator on the platform? (Not a statement)
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-      - id: distractor2
-        choice:
-          kanji: エレベーターがホームにあります。
-          hiragana: えれべーたーがほーむにあります。
-          english: The elevator is on the platform. (Grammatically okay, but not the
-            target sentence)
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-  - id: n5-39-toilet-location-builder
-    type: sentence_builder
-    prompt: Build the sentence "The toilet is next to the ticket gate."
-    target:
-      kanji: トイレは改札の隣にあります。
-      hiragana: といれはかいさつのとなりにあります。
-      english: The toilet is next to the ticket gate.
-      romaji: tbd
-    tokens:
-      - id: t1
-        line:
-          kanji: トイレは
-          hiragana: といれは
-          english: the toilet is
-          romaji: tbd
-      - id: t2
-        line:
-          kanji: 改札の
-          hiragana: かいさつの
-          english: the ticket gate's
-          romaji: tbd
-      - id: t3
-        line:
-          kanji: 隣に
-          hiragana: となりに
-          english: next to
-          romaji: tbd
-      - id: t4
-        line:
-          kanji: あります
-          hiragana: あります
-          english: exists.
-          romaji: tbd
-    solutionTokenIds:
-      - t1
-      - t2
-      - t3
-      - t4
-    feedback: Correct!
-  - id: n5-39-stairs-location-choice
-    type: multiple_choice
-    prompt: Choose the sentence that means "The stairs are over there."
-    options:
-      - id: correct
-        choice:
-          kanji: 階段はあそこにあります。
-          hiragana: かいだんはあそこにあります。
-          english: The stairs are over there.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: distractor1
-        choice:
-          kanji: 階段はここにあります。
-          hiragana: かいだんはここにあります。
-          english: The stairs are here.
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-      - id: distractor2
-        choice:
-          kanji: 階段はそこにあります。
-          hiragana: かいだんはそこにあります。
-          english: The stairs are there.
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-  - id: n5-39-exit-location-builder
-    type: sentence_builder
-    prompt: Build the sentence "The exit is over there."
-    target:
-      kanji: 出口はあそこにあります。
-      hiragana: でぐちはあそこにあります。
-      english: The exit is over there.
-      romaji: tbd
-    tokens:
-      - id: t1
-        line:
-          kanji: 出口は
-          hiragana: でぐちは
-          english: the exit is
-          romaji: tbd
-      - id: t2
-        line:
-          kanji: あそこに
-          hiragana: あそこに
-          english: over there
-          romaji: tbd
-      - id: t3
-        line:
-          kanji: あります
-          hiragana: あります
-          english: exists.
-          romaji: tbd
-    solutionTokenIds:
-      - t1
-      - t2
-      - t3
-    feedback: Correct!
-  - id: n5-39-ticket-gate-location-choice
-    type: multiple_choice
-    prompt: Choose the sentence that means "Where is the ticket gate?"
-    options:
-      - id: correct
-        choice:
-          kanji: 改札はどこですか。
-          hiragana: かいさつはどこですか。
-          english: Where is the ticket gate?
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: distractor1
-        choice:
-          kanji: 改札にあります。
-          hiragana: かいさつにあります。
-          english: It is at the ticket gate.
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-      - id: distractor2
-        choice:
-          kanji: 改札はどこにありますか。
-          hiragana: かいさつはどこにありますか。
-          english: Where is the ticket gate located? (Technically correct, but less common
-            than 'doko desu ka' for simple questions)
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-  - id: n5-39-platform-location-choice
-    type: multiple_choice
-    prompt: Choose the sentence that means "The platform is over there."
-    options:
-      - id: correct
-        choice:
-          kanji: ホームはあそこにあります。
-          hiragana: ほーむはあそこにあります。
-          english: The platform is over there.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: distractor1
-        choice:
-          kanji: ホームはここにあります。
-          hiragana: ほーむはここにあります。
-          english: The platform is here.
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-      - id: distractor2
-        choice:
-          kanji: ホームにあります。
-          hiragana: ほーむにあります。
-          english: It is on the platform.
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-  - id: n5-39-where-is-stairs-builder
-    type: sentence_builder
-    prompt: Build the sentence "Where are the stairs?"
-    target:
-      kanji: 階段はどこですか。
-      hiragana: かいだんはどこですか。
-      english: Where are the stairs?
-      romaji: tbd
-    tokens:
-      - id: t1
-        line:
-          kanji: 階段は
-          hiragana: かいだんは
-          english: the stairs are
-          romaji: tbd
-      - id: t2
-        line:
-          kanji: どこですか
-          hiragana: どこですか
-          english: where?
-          romaji: tbd
-    solutionTokenIds:
-      - t1
-      - t2
-    feedback: Correct!
-  - id: n5-39-where-is-toilet-choice
-    type: multiple_choice
-    prompt: Choose the sentence that means "Where is the toilet?"
-    options:
-      - id: correct
-        choice:
-          kanji: トイレはどこですか。
-          hiragana: といれはどこですか。
-          english: Where is the toilet?
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: distractor1
-        choice:
-          kanji: トイレにあります。
-          hiragana: といれにあります。
-          english: It is in the toilet.
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-      - id: distractor2
-        choice:
-          kanji: トイレはどこにありますか。
-          hiragana: といれはどこにありますか。
-          english: Where is the toilet located? (Technically correct, but less common)
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-  - id: n5-39-station-facility-sniper
-    type: particle_sniper
-    prompt: Choose the correct particle to indicate the location of existence.
-    target:
+    romaji: toire ha kaisatsu no tonari niarimasu.
+  tokens:
+  - id: t1
+    line:
+      kanji: トイレは
+      hiragana: といれは
+      english: the toilet is
+      romaji: toire ha
+  - id: t2
+    line:
+      kanji: 改札の
+      hiragana: かいさつの
+      english: the ticket gate's
+      romaji: kaisatsu no
+  - id: t3
+    line:
+      kanji: 隣に
+      hiragana: となりに
+      english: next to
+      romaji: tonari ni
+  - id: t4
+    line:
+      kanji: あります
+      hiragana: あります
+      english: exists.
+      romaji: arimasu
+  solutionTokenIds:
+  - t1
+  - t2
+  - t3
+  - t4
+  feedback: Correct!
+- id: n5-39-stairs-location-choice
+  type: multiple_choice
+  prompt: Choose the sentence that means "The stairs are over there."
+  options:
+  - id: correct
+    choice:
       kanji: 階段はあそこにあります。
       hiragana: かいだんはあそこにあります。
       english: The stairs are over there.
-      romaji: tbd
-    beforeGap:
+      romaji: kaidan haasokoniarimasu.
+    isCorrect: true
+    feedback: Correct!
+  - id: distractor1
+    choice:
+      kanji: 階段はここにあります。
+      hiragana: かいだんはここにあります。
+      english: The stairs are here.
+      romaji: kaidan hakokoniarimasu.
+    isCorrect: false
+    feedback: Incorrect.
+  - id: distractor2
+    choice:
+      kanji: 階段はそこにあります。
+      hiragana: かいだんはそこにあります。
+      english: The stairs are there.
+      romaji: kaidan hasokoniarimasu.
+    isCorrect: false
+    feedback: Incorrect.
+- id: n5-39-exit-location-builder
+  type: sentence_builder
+  prompt: Build the sentence "The exit is over there."
+  target:
+    kanji: 出口はあそこにあります。
+    hiragana: でぐちはあそこにあります。
+    english: The exit is over there.
+    romaji: deguchi haasokoniarimasu.
+  tokens:
+  - id: t1
+    line:
+      kanji: 出口は
+      hiragana: でぐちは
+      english: the exit is
+      romaji: deguchi ha
+  - id: t2
+    line:
       kanji: あそこに
       hiragana: あそこに
       english: over there
-      romaji: tbd
-    afterGap:
-      kanji: あります。
-      hiragana: あります。
+      romaji: asokoni
+  - id: t3
+    line:
+      kanji: あります
+      hiragana: あります
       english: exists.
-      romaji: tbd
-    choices:
-      - particle: に
-        romaji: ni
-        isCorrect: true
-        explanation: に is used to indicate the location where something exists.
-        id: n5-39-station-facility-sniper-choice-0
-        feedback: N/A
-      - particle: を
-        romaji: o
-        isCorrect: false
-        explanation: を is the object marker.
-        id: n5-39-station-facility-sniper-choice-1
-        feedback: N/A
-      - particle: が
-        romaji: ga
-        isCorrect: false
-        explanation: が marks a subject.
-        id: n5-39-station-facility-sniper-choice-2
-        feedback: N/A
+      romaji: arimasu
+  solutionTokenIds:
+  - t1
+  - t2
+  - t3
+  feedback: Correct!
+- id: n5-39-ticket-gate-location-choice
+  type: multiple_choice
+  prompt: Choose the sentence that means "Where is the ticket gate?"
+  options:
+  - id: correct
+    choice:
+      kanji: 改札はどこですか。
+      hiragana: かいさつはどこですか。
+      english: Where is the ticket gate?
+      romaji: kaisatsu hadokodesuka.
+    isCorrect: true
+    feedback: Correct!
+  - id: distractor1
+    choice:
+      kanji: 改札にあります。
+      hiragana: かいさつにあります。
+      english: It is at the ticket gate.
+      romaji: kaisatsu niarimasu.
+    isCorrect: false
+    feedback: Incorrect.
+  - id: distractor2
+    choice:
+      kanji: 改札はどこにありますか。
+      hiragana: かいさつはどこにありますか。
+      english: Where is the ticket gate located? (Technically correct, but less common
+        than 'doko desu ka' for simple questions)
+      romaji: kaisatsu hadokoniarimasuka.
+    isCorrect: false
+    feedback: Incorrect.
+- id: n5-39-platform-location-choice
+  type: multiple_choice
+  prompt: Choose the sentence that means "The platform is over there."
+  options:
+  - id: correct
+    choice:
+      kanji: ホームはあそこにあります。
+      hiragana: ほーむはあそこにあります。
+      english: The platform is over there.
+      romaji: hoomu haasokoniarimasu.
+    isCorrect: true
+    feedback: Correct!
+  - id: distractor1
+    choice:
+      kanji: ホームはここにあります。
+      hiragana: ほーむはここにあります。
+      english: The platform is here.
+      romaji: hoomu hakokoniarimasu.
+    isCorrect: false
+    feedback: Incorrect.
+  - id: distractor2
+    choice:
+      kanji: ホームにあります。
+      hiragana: ほーむにあります。
+      english: It is on the platform.
+      romaji: hoomu niarimasu.
+    isCorrect: false
+    feedback: Incorrect.
+- id: n5-39-where-is-stairs-builder
+  type: sentence_builder
+  prompt: Build the sentence "Where are the stairs?"
+  target:
+    kanji: 階段はどこですか。
+    hiragana: かいだんはどこですか。
+    english: Where are the stairs?
+    romaji: kaidan hadokodesuka.
+  tokens:
+  - id: t1
+    line:
+      kanji: 階段は
+      hiragana: かいだんは
+      english: the stairs are
+      romaji: kaidan ha
+  - id: t2
+    line:
+      kanji: どこですか
+      hiragana: どこですか
+      english: where?
+      romaji: dokodesuka
+  solutionTokenIds:
+  - t1
+  - t2
+  feedback: Correct!
+- id: n5-39-where-is-toilet-choice
+  type: multiple_choice
+  prompt: Choose the sentence that means "Where is the toilet?"
+  options:
+  - id: correct
+    choice:
+      kanji: トイレはどこですか。
+      hiragana: といれはどこですか。
+      english: Where is the toilet?
+      romaji: toire hadokodesuka.
+    isCorrect: true
+    feedback: Correct!
+  - id: distractor1
+    choice:
+      kanji: トイレにあります。
+      hiragana: といれにあります。
+      english: It is in the toilet.
+      romaji: toire niarimasu.
+    isCorrect: false
+    feedback: Incorrect.
+  - id: distractor2
+    choice:
+      kanji: トイレはどこにありますか。
+      hiragana: といれはどこにありますか。
+      english: Where is the toilet located? (Technically correct, but less common)
+      romaji: toire hadokoniarimasuka.
+    isCorrect: false
+    feedback: Incorrect.
+- id: n5-39-station-facility-sniper
+  type: particle_sniper
+  prompt: Choose the correct particle to indicate the location of existence.
+  target:
+    kanji: 階段はあそこにあります。
+    hiragana: かいだんはあそこにあります。
+    english: The stairs are over there.
+    romaji: kaidan haasokoniarimasu.
+  beforeGap:
+    kanji: あそこに
+    hiragana: あそこに
+    english: over there
+    romaji: asokoni
+  afterGap:
+    kanji: あります。
+    hiragana: あります。
+    english: exists.
+    romaji: arimasu.
+  choices:
+  - particle: に
+    romaji: tbd
+    isCorrect: true
+    explanation: に is used to indicate the location where something exists.
+    id: n5-39-station-facility-sniper-choice-0
+    feedback: N/A
+  - particle: を
+    romaji: tbd
+    isCorrect: false
+    explanation: を is the object marker.
+    id: n5-39-station-facility-sniper-choice-1
+    feedback: N/A
+  - particle: が
+    romaji: tbd
+    isCorrect: false
+    explanation: が marks a subject.
+    id: n5-39-station-facility-sniper-choice-2
+    feedback: N/A

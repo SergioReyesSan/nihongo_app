@@ -3,439 +3,439 @@ level: N5
 title: Workday Basics (仕事の一日)
 scenario: Talking about your working hours.
 canDoStatements:
-  - Use "～から～まで" to express a time range.
-  - Talk about starting and ending work.
+- Use "～から～まで" to express a time range.
+- Talk about starting and ending work.
 culturalNotes:
-  - In Japan, working hours are often clearly defined, and many companies have a
-    specific lunch break time.
+- In Japan, working hours are often clearly defined, and many companies have a specific
+  lunch break time.
 grammarDetails:
-  - pattern: ～から～まで
-    meaning: From ... to ...
-    example:
-      kanji: 九時から五時までです。
-      hiragana: くじからごじまでです。
-      english: It is from 9:00 to 5:00.
-      romaji: tbd
+- pattern: ～から～まで
+  meaning: From ... to ...
+  example:
+    kanji: 九時から五時までです。
+    hiragana: くじからごじまでです。
+    english: It is from 9:00 to 5:00.
+    romaji: kuji kara goji madedesu.
 grammarPoints:
-  - ～から～まで
+- ～から～まで
 vocabulary:
-  - kanji: 仕事
-    hiragana: しごと
-    english: work
-    romaji: tbd
-  - kanji: 会議
-    hiragana: かいぎ
-    english: meeting
-    romaji: tbd
-  - kanji: 休憩
-    hiragana: きゅうけい
-    english: break
-    romaji: tbd
-  - kanji: 昼休み
-    hiragana: ひるやすみ
-    english: lunch break
-    romaji: tbd
-  - kanji: 終わる
-    hiragana: おわる
-    english: to end
-    romaji: tbd
-  - kanji: 始まる
-    hiragana: はじまる
-    english: to begin
-    romaji: tbd
+- kanji: 仕事
+  hiragana: しごと
+  english: work
+  romaji: shigoto
+- kanji: 会議
+  hiragana: かいぎ
+  english: meeting
+  romaji: kaigi
+- kanji: 休憩
+  hiragana: きゅうけい
+  english: break
+  romaji: kyuukei
+- kanji: 昼休み
+  hiragana: ひるやすみ
+  english: lunch break
+  romaji: hiruyasumi
+- kanji: 終わる
+  hiragana: おわる
+  english: to end
+  romaji: owa ru
+- kanji: 始まる
+  hiragana: はじまる
+  english: to begin
+  romaji: hajima ru
 practiceLines:
-  - kanji: 仕事は九時から五時までです。
+- kanji: 仕事は九時から五時までです。
+  hiragana: しごとはくじからごじまでです。
+  english: Work is from 9:00 to 5:00.
+  romaji: shigoto ha kuji kara goji madedesu.
+- kanji: 会議が始まります。
+  hiragana: かいぎがはじまります。
+  english: The meeting begins.
+  romaji: kaigi ga hajimari masu.
+- kanji: 休憩は十二時から一時までです。
+  hiragana: きゅうけいはじゅうにじからいちじまでです。
+  english: The break is from 12:00 to 1:00.
+  romaji: kyuukei ha juuni toki kara ichiji madedesu.
+- kanji: 会議は十時からです。
+  hiragana: かいぎはじゅうじからです。
+  english: The meeting is from 10:00.
+  romaji: kaigi ha totoki karadesu.
+- kanji: 仕事はいつからですか。
+  hiragana: しごとはいつからですか。
+  english: From when is work?
+  romaji: shigoto haitsukaradesuka.
+- kanji: 九時から六時まで働きます。
+  hiragana: くじからろくじまではたらきます。
+  english: I work from 9:00 to 6:00.
+  romaji: kuji kara roku toki made hataraki masu.
+- kanji: 昼休みは一時までです。
+  hiragana: ひるやすみはいちじまでです。
+  english: Lunch break is until 1:00.
+  romaji: hiruyasumi ha ichiji madedesu.
+- kanji: 仕事は何時までですか。
+  hiragana: しごとはなんじまでですか。
+  english: Until what time is work?
+  romaji: shigoto ha nanji madedesuka.
+- kanji: 休みは十時からです。
+  hiragana: やすみはじゅうじからです。
+  english: The break is from 10:00.
+  romaji: yasumi ha totoki karadesu.
+- kanji: 五時まで働きます。
+  hiragana: ごじまではたらきます。
+  english: I work until 5:00.
+  romaji: goji made hataraki masu.
+activities:
+- id: n5-20-work-time-builder
+  type: sentence_builder
+  prompt: Build the sentence "Work is from 9:00 to 5:00."
+  target:
+    kanji: 仕事は九時から五時までです。
     hiragana: しごとはくじからごじまでです。
     english: Work is from 9:00 to 5:00.
-    romaji: tbd
-  - kanji: 会議が始まります。
-    hiragana: かいぎがはじまります。
-    english: The meeting begins.
-    romaji: tbd
-  - kanji: 休憩は十二時から一時までです。
+    romaji: shigoto ha kuji kara goji madedesu.
+  tokens:
+  - id: t1
+    line:
+      kanji: 仕事は
+      hiragana: しごとは
+      english: work (topic)
+      romaji: shigoto ha
+  - id: t2
+    line:
+      kanji: 九時から
+      hiragana: くじから
+      english: from 9:00
+      romaji: kuji kara
+  - id: t3
+    line:
+      kanji: 五時まで
+      hiragana: ごじまで
+      english: until 5:00
+      romaji: goji made
+  - id: t4
+    line:
+      kanji: です
+      hiragana: です
+      english: is
+      romaji: desu
+  solutionTokenIds:
+  - t1
+  - t2
+  - t3
+  - t4
+  feedback: Correct! "から" means "from" and "まで" means "until".
+- id: n5-20-work-start-choice
+  type: multiple_choice
+  prompt: Which verb means "to begin"?
+  options:
+  - id: correct
+    choice:
+      kanji: 始まる
+      hiragana: はじまる
+      english: to begin
+      romaji: hajima ru
+    isCorrect: true
+    feedback: Correct! 始まる means to begin.
+  - id: distractor1
+    choice:
+      kanji: 終わる
+      hiragana: おわる
+      english: to end
+      romaji: owa ru
+    isCorrect: false
+    feedback: Incorrect. 終わる means to end.
+  - id: distractor2
+    choice:
+      kanji: 働く
+      hiragana: はたらく
+      english: to work
+      romaji: hataraku
+    isCorrect: false
+    feedback: Incorrect. 働く means to work (as an action).
+  - id: distractor3
+    choice:
+      kanji: 休む
+      hiragana: やすむ
+      english: to rest
+      romaji: yasumu
+    isCorrect: false
+    feedback: Incorrect. 休む means to rest.
+- id: n5-20-break-time-builder
+  type: sentence_builder
+  prompt: Build the sentence "The break is from 12:00 to 1:00."
+  target:
+    kanji: 休憩は十二時から一時までです。
     hiragana: きゅうけいはじゅうにじからいちじまでです。
     english: The break is from 12:00 to 1:00.
-    romaji: tbd
-  - kanji: 会議は十時からです。
-    hiragana: かいぎはじゅうじからです。
-    english: The meeting is from 10:00.
-    romaji: tbd
-  - kanji: 仕事はいつからですか。
-    hiragana: しごとはいつからですか。
-    english: From when is work?
-    romaji: tbd
-  - kanji: 九時から六時まで働きます。
+    romaji: kyuukei ha juuni toki kara ichiji madedesu.
+  tokens:
+  - id: t1
+    line:
+      kanji: 休憩は
+      hiragana: きゅうけいは
+      english: break (topic)
+      romaji: kyuukei ha
+  - id: t2
+    line:
+      kanji: 十二時から
+      hiragana: じゅうにじから
+      english: from 12:00
+      romaji: juuni toki kara
+  - id: t3
+    line:
+      kanji: 一時まで
+      hiragana: いちじまで
+      english: until 1:00
+      romaji: ichiji made
+  - id: t4
+    line:
+      kanji: です
+      hiragana: です
+      english: is
+      romaji: desu
+  solutionTokenIds:
+  - t1
+  - t2
+  - t3
+  - t4
+  feedback: Correct!
+- id: n5-20-break-when-choice
+  type: multiple_choice
+  prompt: When is the break?
+  options:
+  - id: correct
+    choice:
+      kanji: 休憩はいつですか。
+      hiragana: きゅうけいはいつですか。
+      english: When is the break?
+      romaji: kyuukei haitsudesuka.
+    isCorrect: true
+    feedback: Correct!
+  - id: distractor1
+    choice:
+      kanji: 仕事はいつですか。
+      hiragana: しごとはいつですか。
+      english: When is work?
+      romaji: shigoto haitsudesuka.
+    isCorrect: false
+    feedback: Incorrect.
+  - id: distractor2
+    choice:
+      kanji: 会議はいつですか。
+      hiragana: かいぎはいつですか。
+      english: When is the meeting?
+      romaji: kaigi haitsudesuka.
+    isCorrect: false
+    feedback: Incorrect.
+  - id: distractor3
+    choice:
+      kanji: 休みはいつですか。
+      hiragana: やすみはいつですか。
+      english: When is the holiday/break?
+      romaji: yasumi haitsudesuka.
+    isCorrect: false
+    feedback: Incorrect.
+- id: n5-20-work-hours-builder
+  type: sentence_builder
+  prompt: Build the sentence "I work from 9:00 to 6:00."
+  target:
+    kanji: 九時から六時まで働きます。
     hiragana: くじからろくじまではたらきます。
     english: I work from 9:00 to 6:00.
-    romaji: tbd
-  - kanji: 昼休みは一時までです。
-    hiragana: ひるやすみはいちじまでです。
-    english: Lunch break is until 1:00.
-    romaji: tbd
-  - kanji: 仕事は何時までですか。
+    romaji: kuji kara roku toki made hataraki masu.
+  tokens:
+  - id: t1
+    line:
+      kanji: 九時から
+      hiragana: くじから
+      english: from 9:00
+      romaji: kuji kara
+  - id: t2
+    line:
+      kanji: 六時まで
+      hiragana: ろくじまで
+      english: until 6:00
+      romaji: roku toki made
+  - id: t3
+    line:
+      kanji: 働きます
+      hiragana: はたらきます
+      english: to work
+      romaji: hataraki masu
+  solutionTokenIds:
+  - t1
+  - t2
+  - t3
+  feedback: Correct!
+- id: n5-20-work-verb-choice
+  type: multiple_choice
+  prompt: Which verb means "to work"?
+  options:
+  - id: correct
+    choice:
+      kanji: 働く
+      hiragana: はたらく
+      english: to work
+      romaji: hataraku
+    isCorrect: true
+    feedback: Correct!
+  - id: distractor1
+    choice:
+      kanji: 始まる
+      hiragana: はじまる
+      english: to begin
+      romaji: hajima ru
+    isCorrect: false
+    feedback: Incorrect.
+  - id: distractor2
+    choice:
+      kanji: 終わる
+      hiragana: おわる
+      english: to end
+      romaji: owa ru
+    isCorrect: false
+    feedback: Incorrect.
+  - id: distractor3
+    choice:
+      kanji: 休む
+      hiragana: やすむ
+      english: to rest
+      romaji: yasumu
+    isCorrect: false
+    feedback: Incorrect.
+- id: n5-20-meeting-time-builder
+  type: sentence_builder
+  prompt: Build the sentence "The meeting is from 10:00."
+  target:
+    kanji: 会議は十時からです。
+    hiragana: かいぎはじゅうじからです。
+    english: The meeting is from 10:00.
+    romaji: kaigi ha totoki karadesu.
+  tokens:
+  - id: t1
+    line:
+      kanji: 会議は
+      hiragana: かいぎは
+      english: meeting (topic)
+      romaji: kaigi ha
+  - id: t2
+    line:
+      kanji: 十時から
+      hiragana: じゅうじから
+      english: from 10:00
+      romaji: totoki kara
+  - id: t3
+    line:
+      kanji: です
+      hiragana: です
+      english: is
+      romaji: desu
+  solutionTokenIds:
+  - t1
+  - t2
+  - t3
+  feedback: Correct!
+- id: n5-20-lunch-vocab-choice
+  type: multiple_choice
+  prompt: How do you say "lunch break"?
+  options:
+  - id: correct
+    choice:
+      kanji: 昼休み
+      hiragana: ひるやすみ
+      english: lunch break
+      romaji: hiruyasumi
+    isCorrect: true
+    feedback: Correct!
+  - id: distractor1
+    choice:
+      kanji: 休憩
+      hiragana: きゅうけい
+      english: break
+      romaji: kyuukei
+    isCorrect: false
+    feedback: Incorrect.
+  - id: distractor2
+    choice:
+      kanji: 仕事
+      hiragana: しごと
+      english: work
+      romaji: shigoto
+    isCorrect: false
+    feedback: Incorrect.
+  - id: distractor3
+    choice:
+      kanji: 会議
+      hiragana: かいぎ
+      english: meeting
+      romaji: kaigi
+    isCorrect: false
+    feedback: Incorrect.
+- id: n5-20-work-end-time-builder
+  type: sentence_builder
+  prompt: Build the sentence "Until what time is work?"
+  target:
+    kanji: 仕事は何時までですか。
     hiragana: しごとはなんじまでですか。
     english: Until what time is work?
-    romaji: tbd
-  - kanji: 休みは十時からです。
-    hiragana: やすみはじゅうじからです。
-    english: The break is from 10:00.
-    romaji: tbd
-  - kanji: 五時まで働きます。
-    hiragana: ごじまではたらきます。
-    english: I work until 5:00.
-    romaji: tbd
-activities:
-  - id: n5-20-work-time-builder
-    type: sentence_builder
-    prompt: Build the sentence "Work is from 9:00 to 5:00."
-    target:
-      kanji: 仕事は九時から五時までです。
-      hiragana: しごとはくじからごじまでです。
-      english: Work is from 9:00 to 5:00.
-      romaji: tbd
-    tokens:
-      - id: t1
-        line:
-          kanji: 仕事は
-          hiragana: しごとは
-          english: work (topic)
-          romaji: tbd
-      - id: t2
-        line:
-          kanji: 九時から
-          hiragana: くじから
-          english: from 9:00
-          romaji: tbd
-      - id: t3
-        line:
-          kanji: 五時まで
-          hiragana: ごじまで
-          english: until 5:00
-          romaji: tbd
-      - id: t4
-        line:
-          kanji: です
-          hiragana: です
-          english: is
-          romaji: tbd
-    solutionTokenIds:
-      - t1
-      - t2
-      - t3
-      - t4
-    feedback: Correct! "から" means "from" and "まで" means "until".
-  - id: n5-20-work-start-choice
-    type: multiple_choice
-    prompt: Which verb means "to begin"?
-    options:
-      - id: correct
-        choice:
-          kanji: 始まる
-          hiragana: はじまる
-          english: to begin
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct! 始まる means to begin.
-      - id: distractor1
-        choice:
-          kanji: 終わる
-          hiragana: おわる
-          english: to end
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect. 終わる means to end.
-      - id: distractor2
-        choice:
-          kanji: 働く
-          hiragana: はたらく
-          english: to work
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect. 働く means to work (as an action).
-      - id: distractor3
-        choice:
-          kanji: 休む
-          hiragana: やすむ
-          english: to rest
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect. 休む means to rest.
-  - id: n5-20-break-time-builder
-    type: sentence_builder
-    prompt: Build the sentence "The break is from 12:00 to 1:00."
-    target:
-      kanji: 休憩は十二時から一時までです。
-      hiragana: きゅうけいはじゅうにじからいちじまでです。
-      english: The break is from 12:00 to 1:00.
-      romaji: tbd
-    tokens:
-      - id: t1
-        line:
-          kanji: 休憩は
-          hiragana: きゅうけいは
-          english: break (topic)
-          romaji: tbd
-      - id: t2
-        line:
-          kanji: 十二時から
-          hiragana: じゅうにじから
-          english: from 12:00
-          romaji: tbd
-      - id: t3
-        line:
-          kanji: 一時まで
-          hiragana: いちじまで
-          english: until 1:00
-          romaji: tbd
-      - id: t4
-        line:
-          kanji: です
-          hiragana: です
-          english: is
-          romaji: tbd
-    solutionTokenIds:
-      - t1
-      - t2
-      - t3
-      - t4
+    romaji: shigoto ha nanji madedesuka.
+  tokens:
+  - id: t1
+    line:
+      kanji: 仕事は
+      hiragana: しごとは
+      english: work (topic)
+      romaji: shigoto ha
+  - id: t2
+    line:
+      kanji: 何時まで
+      hiragana: なんじまで
+      english: until what time
+      romaji: nanji made
+  - id: t3
+    line:
+      kanji: ですか
+      hiragana: ですか
+      english: is it?
+      romaji: desuka
+  solutionTokenIds:
+  - t1
+  - t2
+  - t3
+  feedback: Correct!
+- id: n5-20-particle-from-choice
+  type: multiple_choice
+  prompt: Which particle means "from"?
+  options:
+  - id: correct
+    choice:
+      kanji: から
+      hiragana: から
+      english: from
+      romaji: kara
+    isCorrect: true
     feedback: Correct!
-  - id: n5-20-break-when-choice
-    type: multiple_choice
-    prompt: When is the break?
-    options:
-      - id: correct
-        choice:
-          kanji: 休憩はいつですか。
-          hiragana: きゅうけいはいつですか。
-          english: When is the break?
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: distractor1
-        choice:
-          kanji: 仕事はいつですか。
-          hiragana: しごとはいつですか。
-          english: When is work?
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-      - id: distractor2
-        choice:
-          kanji: 会議はいつですか。
-          hiragana: かいぎはいつですか。
-          english: When is the meeting?
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-      - id: distractor3
-        choice:
-          kanji: 休みはいつですか。
-          hiragana: やすみはいつですか。
-          english: When is the holiday/break?
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-  - id: n5-20-work-hours-builder
-    type: sentence_builder
-    prompt: Build the sentence "I work from 9:00 to 6:00."
-    target:
-      kanji: 九時から六時まで働きます。
-      hiragana: くじからろくじまではたらきます。
-      english: I work from 9:00 to 6:00.
-      romaji: tbd
-    tokens:
-      - id: t1
-        line:
-          kanji: 九時から
-          hiragana: くじから
-          english: from 9:00
-          romaji: tbd
-      - id: t2
-        line:
-          kanji: 六時まで
-          hiragana: ろくじまで
-          english: until 6:00
-          romaji: tbd
-      - id: t3
-        line:
-          kanji: 働きます
-          hiragana: はたらきます
-          english: to work
-          romaji: tbd
-    solutionTokenIds:
-      - t1
-      - t2
-      - t3
-    feedback: Correct!
-  - id: n5-20-work-verb-choice
-    type: multiple_choice
-    prompt: Which verb means "to work"?
-    options:
-      - id: correct
-        choice:
-          kanji: 働く
-          hiragana: はたらく
-          english: to work
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: distractor1
-        choice:
-          kanji: 始まる
-          hiragana: はじまる
-          english: to begin
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-      - id: distractor2
-        choice:
-          kanji: 終わる
-          hiragana: おわる
-          english: to end
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-      - id: distractor3
-        choice:
-          kanji: 休む
-          hiragana: やすむ
-          english: to rest
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-  - id: n5-20-meeting-time-builder
-    type: sentence_builder
-    prompt: Build the sentence "The meeting is from 10:00."
-    target:
-      kanji: 会議は十時からです。
-      hiragana: かいぎはじゅうじからです。
-      english: The meeting is from 10:00.
-      romaji: tbd
-    tokens:
-      - id: t1
-        line:
-          kanji: 会議は
-          hiragana: かいぎは
-          english: meeting (topic)
-          romaji: tbd
-      - id: t2
-        line:
-          kanji: 十時から
-          hiragana: じゅうじから
-          english: from 10:00
-          romaji: tbd
-      - id: t3
-        line:
-          kanji: です
-          hiragana: です
-          english: is
-          romaji: tbd
-    solutionTokenIds:
-      - t1
-      - t2
-      - t3
-    feedback: Correct!
-  - id: n5-20-lunch-vocab-choice
-    type: multiple_choice
-    prompt: How do you say "lunch break"?
-    options:
-      - id: correct
-        choice:
-          kanji: 昼休み
-          hiragana: ひるやすみ
-          english: lunch break
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: distractor1
-        choice:
-          kanji: 休憩
-          hiragana: きゅうけい
-          english: break
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-      - id: distractor2
-        choice:
-          kanji: 仕事
-          hiragana: しごと
-          english: work
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-      - id: distractor3
-        choice:
-          kanji: 会議
-          hiragana: かいぎ
-          english: meeting
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-  - id: n5-20-work-end-time-builder
-    type: sentence_builder
-    prompt: Build the sentence "Until what time is work?"
-    target:
-      kanji: 仕事は何時までですか。
-      hiragana: しごとはなんじまでですか。
-      english: Until what time is work?
-      romaji: tbd
-    tokens:
-      - id: t1
-        line:
-          kanji: 仕事は
-          hiragana: しごとは
-          english: work (topic)
-          romaji: tbd
-      - id: t2
-        line:
-          kanji: 何時まで
-          hiragana: なんじまで
-          english: until what time
-          romaji: tbd
-      - id: t3
-        line:
-          kanji: ですか
-          hiragana: ですか
-          english: is it?
-          romaji: tbd
-    solutionTokenIds:
-      - t1
-      - t2
-      - t3
-    feedback: Correct!
-  - id: n5-20-particle-from-choice
-    type: multiple_choice
-    prompt: Which particle means "from"?
-    options:
-      - id: correct
-        choice:
-          kanji: から
-          hiragana: から
-          english: from
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: distractor1
-        choice:
-          kanji: まで
-          hiragana: まで
-          english: until
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-      - id: distractor2
-        choice:
-          kanji: は
-          hiragana: は
-          english: (topic marker)
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-      - id: distractor3
-        choice:
-          kanji: が
-          hiragana: が
-          english: (subject marker)
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
+  - id: distractor1
+    choice:
+      kanji: まで
+      hiragana: まで
+      english: until
+      romaji: made
+    isCorrect: false
+    feedback: Incorrect.
+  - id: distractor2
+    choice:
+      kanji: は
+      hiragana: は
+      english: (topic marker)
+      romaji: ha
+    isCorrect: false
+    feedback: Incorrect.
+  - id: distractor3
+    choice:
+      kanji: が
+      hiragana: が
+      english: (subject marker)
+      romaji: ga
+    isCorrect: false
+    feedback: Incorrect.

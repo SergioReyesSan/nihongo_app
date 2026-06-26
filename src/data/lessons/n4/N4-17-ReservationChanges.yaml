@@ -1,460 +1,460 @@
 id: N4-17
 level: N4
 title: Reservation Changes (予約変更)
-scenario: Requesting to change or cancel a reservation, such as the time, number
-  of people, or name.
+scenario: Requesting to change or cancel a reservation, such as the time, number of
+  people, or name.
 canDoStatements:
-  - Ask to change a reservation using ～に変更できますか.
-  - Request a cancellation.
+- Ask to change a reservation using ～に変更できますか.
+- Request a cancellation.
 culturalNotes:
-  - In Japan, if you need to change or cancel a reservation, it is polite to
-    notify the establishment as early as possible.
+- In Japan, if you need to change or cancel a reservation, it is polite to notify
+  the establishment as early as possible.
 grammarDetails:
-  - pattern: ～に変更できますか
-    meaning: Can I change to [something]?
-    example:
-      kanji: 予約を七時に変更できますか。
-      hiragana: よやくをしちじにへんこうできますか。
-      english: Can I change the reservation to 7:00?
-      romaji: tbd
+- pattern: ～に変更できますか
+  meaning: Can I change to [something]?
+  example:
+    kanji: 予約を七時に変更できますか。
+    hiragana: よやくをしちじにへんこうできますか。
+    english: Can I change the reservation to 7:00?
+    romaji: yoyaku wo shichiji ni henkou dekimasuka.
 grammarPoints:
-  - ～に変更できますか
+- ～に変更できますか
 vocabulary:
-  - kanji: 予約
-    hiragana: よやく
-    english: reservation
-    romaji: tbd
-  - kanji: 変更
-    hiragana: へんこう
-    english: change
-    romaji: tbd
-  - kanji: キャンセル
-    hiragana: きゃんせる
-    english: cancellation
-    romaji: tbd
-  - kanji: 人数
-    hiragana: にんずう
-    english: number of people
-    romaji: tbd
-  - kanji: 時間
-    hiragana: じかん
-    english: time
-    romaji: tbd
-  - kanji: 名前
-    hiragana: なまえ
-    english: name
-    romaji: tbd
-  - kanji: 七時
-    hiragana: しちじ
-    english: "420"
-    romaji: tbd
-  - kanji: 明日
-    hiragana: あした
-    english: tomorrow
-    romaji: tbd
-  - kanji: 変更する
-    hiragana: へんこうする
-    english: to change
-    romaji: tbd
-  - kanji: キャンセルする
-    hiragana: きゃんせるする
-    english: to cancel
-    romaji: tbd
+- kanji: 予約
+  hiragana: よやく
+  english: reservation
+  romaji: yoyaku
+- kanji: 変更
+  hiragana: へんこう
+  english: change
+  romaji: henkou
+- kanji: キャンセル
+  hiragana: きゃんせる
+  english: cancellation
+  romaji: kyanseru
+- kanji: 人数
+  hiragana: にんずう
+  english: number of people
+  romaji: ninzuu
+- kanji: 時間
+  hiragana: じかん
+  english: time
+  romaji: jikan
+- kanji: 名前
+  hiragana: なまえ
+  english: name
+  romaji: namae
+- kanji: 七時
+  hiragana: しちじ
+  english: '420'
+  romaji: shichiji
+- kanji: 明日
+  hiragana: あした
+  english: tomorrow
+  romaji: ashita
+- kanji: 変更する
+  hiragana: へんこうする
+  english: to change
+  romaji: henkou suru
+- kanji: キャンセルする
+  hiragana: きゃんせるする
+  english: to cancel
+  romaji: kyanseru suru
 practiceLines:
-  - kanji: 予約を変更したいです。
+- kanji: 予約を変更したいです。
+  hiragana: よやくをへんこうしたいです。
+  english: I want to change my reservation.
+  romaji: yoyaku wo henkou shitaidesu.
+- kanji: 予約をキャンセルできますか。
+  hiragana: よやくをきゃんせるできますか。
+  english: Can I cancel my reservation?
+  romaji: yoyaku wo kyanseru dekimasuka.
+- kanji: 時間を変更できますか。
+  hiragana: じかんをへんこうできますか。
+  english: Can I change the time?
+  romaji: jikan wo henkou dekimasuka.
+- kanji: 人数を変更したいです。
+  hiragana: にんずうをへんこうしたいです。
+  english: I want to change the number of people.
+  romaji: ninzuu wo henkou shitaidesu.
+- kanji: 名前を教えてください。
+  hiragana: なまえをおしえてください。
+  english: Please tell me your name.
+  romaji: namae wo oshie tekudasai.
+- kanji: 明日の予約を変更します。
+  hiragana: あしたのよやくをへんこうします。
+  english: I will change tomorrow's reservation.
+  romaji: ashita no yoyaku wo henkou shimasu.
+- kanji: キャンセルをお願いします。
+  hiragana: きゃんせるをおねがいします。
+  english: Cancellation, please.
+  romaji: kyanseru woo negai shimasu.
+- kanji: 七時に変更できますか。
+  hiragana: しちじにへんこうできますか。
+  english: Can I change it to 7:00?
+  romaji: shichiji ni henkou dekimasuka.
+- kanji: 予約の変更をお願いします。
+  hiragana: よやくのへんこうをおねがいします。
+  english: Reservation change, please.
+  romaji: yoyaku no henkou woo negai shimasu.
+- kanji: 人数を変更したいです。
+  hiragana: にんずうをへんこうしたいです。
+  english: I want to change the number of people.
+  romaji: ninzuu wo henkou shitaidesu.
+activities:
+- id: n4-17-change-builder
+  type: sentence_builder
+  prompt: Build_ I want to change my reservation.
+  target:
+    kanji: 予約を変更したいです。
     hiragana: よやくをへんこうしたいです。
     english: I want to change my reservation.
-    romaji: tbd
-  - kanji: 予約をキャンセルできますか。
+    romaji: yoyaku wo henkou shitaidesu.
+  tokens:
+  - id: n4-17-ch-1
+    line:
+      kanji: 予約を
+      hiragana: よやくを
+      english: reservation (object)
+      romaji: yoyaku wo
+  - id: n4-17-ch-2
+    line:
+      kanji: 変更
+      hiragana: へんこう
+      english: change
+      romaji: henkou
+  - id: n4-17-ch-3
+    line:
+      kanji: したいです。
+      hiragana: したいです。
+      english: want to do.
+      romaji: shitaidesu.
+  - id: n4-17-ch-x
+    line:
+      kanji: します。
+      hiragana: します。
+      english: do.
+      romaji: shimasu.
+  solutionTokenIds:
+  - n4-17-ch-1
+  - n4-17-ch-2
+  - n4-17-ch-3
+  feedback: Correct!
+- id: n4-17-cancel-builder
+  type: sentence_builder
+  prompt: Build_ Can I cancel my reservation?
+  target:
+    kanji: 予約をキャンセルできますか。
     hiragana: よやくをきゃんせるできますか。
     english: Can I cancel my reservation?
-    romaji: tbd
-  - kanji: 時間を変更できますか。
-    hiragana: じかんをへんこうできますか。
-    english: Can I change the time?
-    romaji: tbd
-  - kanji: 人数を変更したいです。
-    hiragana: にんずうをへんこうしたいです。
-    english: I want to change the number of people.
-    romaji: tbd
-  - kanji: 名前を教えてください。
-    hiragana: なまえをおしえてください。
-    english: Please tell me your name.
-    romaji: tbd
-  - kanji: 明日の予約を変更します。
-    hiragana: あしたのよやくをへんこうします。
-    english: I will change tomorrow's reservation.
-    romaji: tbd
-  - kanji: キャンセルをお願いします。
-    hiragana: きゃんせるをおねがいします。
-    english: Cancellation, please.
-    romaji: tbd
-  - kanji: 七時に変更できますか。
+    romaji: yoyaku wo kyanseru dekimasuka.
+  tokens:
+  - id: n4-17-ca-1
+    line:
+      kanji: 予約を
+      hiragana: よやくを
+      english: reservation (object)
+      romaji: yoyaku wo
+  - id: n4-17-ca-2
+    line:
+      kanji: キャンセル
+      hiragana: きゃんせる
+      english: cancel
+      romaji: kyanseru
+  - id: n4-17-ca-3
+    line:
+      kanji: できますか。
+      hiragana: できますか。
+      english: can I?
+      romaji: dekimasuka.
+  - id: n4-17-ca-x
+    line:
+      kanji: します。
+      hiragana: します。
+      english: do.
+      romaji: shimasu.
+  solutionTokenIds:
+  - n4-17-ca-1
+  - n4-17-ca-2
+  - n4-17-ca-3
+  feedback: Good!
+- id: n4-17-time-particle
+  type: particle_sniper
+  prompt: 'Choose the particle: Can I change [ ] 7:00?'
+  target:
+    kanji: 七時に変更できますか。
     hiragana: しちじにへんこうできますか。
     english: Can I change it to 7:00?
+    romaji: shichiji ni henkou dekimasuka.
+  beforeGap:
+    kanji: 七時
+    hiragana: しちじ
+    english: '420'
+    romaji: shichiji
+  afterGap:
+    kanji: に変更できますか。
+    hiragana: にへんこうできますか。
+    english: can I change to?
+    romaji: ni henkou dekimasuka.
+  choices:
+  - particle: に
     romaji: tbd
-  - kanji: 予約の変更をお願いします。
+    isCorrect: true
+    explanation: に marks the time/point of change.
+    id: n4-17-ti-p-0
+    feedback: N/A
+  - particle: を
+    romaji: tbd
+    isCorrect: false
+    explanation: を marks the object.
+    id: n4-17-ti-p-1
+    feedback: N/A
+  - particle: が
+    romaji: tbd
+    isCorrect: false
+    explanation: が marks the subject.
+    id: n4-17-ti-p-2
+    feedback: N/A
+- id: n4-17-name-builder
+  type: sentence_builder
+  prompt: Build_ Please tell me your name.
+  target:
+    kanji: 名前を教えてください。
+    hiragana: なまえをおしえてください。
+    english: Please tell me your name.
+    romaji: namae wo oshie tekudasai.
+  tokens:
+  - id: n4-17-na-1
+    line:
+      kanji: 名前を
+      hiragana: なまえを
+      english: name (object)
+      romaji: namae wo
+  - id: n4-17-na-2
+    line:
+      kanji: 教えて
+      hiragana: おしえて
+      english: tell
+      romaji: oshie te
+  - id: n4-17-na-3
+    line:
+      kanji: ください。
+      hiragana: ください。
+      english: please.
+      romaji: kudasai.
+  - id: n4-17-na-x
+    line:
+      kanji: きます。
+      hiragana: きます。
+      english: come.
+      romaji: kimasu.
+  solutionTokenIds:
+  - n4-17-na-1
+  - n4-17-na-2
+  - n4-17-na-3
+  feedback: Correct!
+- id: n4-17-change-choice
+  type: multiple_choice
+  prompt: Which phrase is most natural to request a reservation change?
+  listeningCue:
+    kanji: 予約の変更をお願いします。
     hiragana: よやくのへんこうをおねがいします。
     english: Reservation change, please.
-    romaji: tbd
-  - kanji: 人数を変更したいです。
-    hiragana: にんずうをへんこうしたいです。
-    english: I want to change the number of people.
-    romaji: tbd
-activities:
-  - id: n4-17-change-builder
-    type: sentence_builder
-    prompt: Build_ I want to change my reservation.
-    target:
-      kanji: 予約を変更したいです。
-      hiragana: よやくをへんこうしたいです。
-      english: I want to change my reservation.
-      romaji: tbd
-    tokens:
-      - id: n4-17-ch-1
-        line:
-          kanji: 予約を
-          hiragana: よやくを
-          english: reservation (object)
-          romaji: tbd
-      - id: n4-17-ch-2
-        line:
-          kanji: 変更
-          hiragana: へんこう
-          english: change
-          romaji: tbd
-      - id: n4-17-ch-3
-        line:
-          kanji: したいです。
-          hiragana: したいです。
-          english: want to do.
-          romaji: tbd
-      - id: n4-17-ch-x
-        line:
-          kanji: します。
-          hiragana: します。
-          english: do.
-          romaji: tbd
-    solutionTokenIds:
-      - n4-17-ch-1
-      - n4-17-ch-2
-      - n4-17-ch-3
-    feedback: Correct!
-  - id: n4-17-cancel-builder
-    type: sentence_builder
-    prompt: Build_ Can I cancel my reservation?
-    target:
-      kanji: 予約をキャンセルできますか。
-      hiragana: よやくをきゃんせるできますか。
-      english: Can I cancel my reservation?
-      romaji: tbd
-    tokens:
-      - id: n4-17-ca-1
-        line:
-          kanji: 予約を
-          hiragana: よやくを
-          english: reservation (object)
-          romaji: tbd
-      - id: n4-17-ca-2
-        line:
-          kanji: キャンセル
-          hiragana: きゃんせる
-          english: cancel
-          romaji: tbd
-      - id: n4-17-ca-3
-        line:
-          kanji: できますか。
-          hiragana: できますか。
-          english: can I?
-          romaji: tbd
-      - id: n4-17-ca-x
-        line:
-          kanji: します。
-          hiragana: します。
-          english: do.
-          romaji: tbd
-    solutionTokenIds:
-      - n4-17-ca-1
-      - n4-17-ca-2
-      - n4-17-ca-3
-    feedback: Good!
-  - id: n4-17-time-particle
-    type: particle_sniper
-    prompt: "Choose the particle: Can I change [ ] 7:00?"
-    target:
-      kanji: 七時に変更できますか。
-      hiragana: しちじにへんこうできますか。
-      english: Can I change it to 7:00?
-      romaji: tbd
-    beforeGap:
-      kanji: 七時
-      hiragana: しちじ
-      english: "420"
-      romaji: tbd
-    afterGap:
-      kanji: に変更できますか。
-      hiragana: にへんこうできますか。
-      english: can I change to?
-      romaji: tbd
-    choices:
-      - particle: に
-        romaji: ni
-        isCorrect: true
-        explanation: に marks the time/point of change.
-        id: n4-17-ti-p-0
-        feedback: N/A
-      - particle: を
-        romaji: o
-        isCorrect: false
-        explanation: を marks the object.
-        id: n4-17-ti-p-1
-        feedback: N/A
-      - particle: が
-        romaji: ga
-        isCorrect: false
-        explanation: が marks the subject.
-        id: n4-17-ti-p-2
-        feedback: N/A
-  - id: n4-17-name-builder
-    type: sentence_builder
-    prompt: Build_ Please tell me your name.
-    target:
-      kanji: 名前を教えてください。
-      hiragana: なまえをおしえてください。
-      english: Please tell me your name.
-      romaji: tbd
-    tokens:
-      - id: n4-17-na-1
-        line:
-          kanji: 名前を
-          hiragana: なまえを
-          english: name (object)
-          romaji: tbd
-      - id: n4-17-na-2
-        line:
-          kanji: 教えて
-          hiragana: おしえて
-          english: tell
-          romaji: tbd
-      - id: n4-17-na-3
-        line:
-          kanji: ください。
-          hiragana: ください。
-          english: please.
-          romaji: tbd
-      - id: n4-17-na-x
-        line:
-          kanji: きます。
-          hiragana: きます。
-          english: come.
-          romaji: tbd
-    solutionTokenIds:
-      - n4-17-na-1
-      - n4-17-na-2
-      - n4-17-na-3
-    feedback: Correct!
-  - id: n4-17-change-choice
-    type: multiple_choice
-    prompt: Which phrase is most natural to request a reservation change?
-    listeningCue:
+    romaji: yoyaku no henkou woo negai shimasu.
+  options:
+  - id: n4-17-ch-c-0
+    choice:
       kanji: 予約の変更をお願いします。
       hiragana: よやくのへんこうをおねがいします。
       english: Reservation change, please.
-      romaji: tbd
-    options:
-      - id: n4-17-ch-c-0
-        choice:
-          kanji: 予約の変更をお願いします。
-          hiragana: よやくのへんこうをおねがいします。
-          english: Reservation change, please.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: n4-17-ch-c-1
-        choice:
-          kanji: 予約をします。
-          hiragana: よやくをします。
-          english: I will make a reservation.
-          romaji: tbd
-        isCorrect: false
-        feedback: This is making a reservation, not changing one.
-      - id: n4-17-ch-c-2
-        choice:
-          kanji: 予約を変更します。
-          hiragana: よやくをへんこうします。
-          english: I will change the reservation.
-          romaji: tbd
-        isCorrect: false
-        feedback: This is a statement of intent, not a request.
-  - id: n4-17-people-choice
-    type: multiple_choice
-    prompt: Which sentence means 'I want to change the number of people'?
-    listeningCue:
+      romaji: yoyaku no henkou woo negai shimasu.
+    isCorrect: true
+    feedback: Correct!
+  - id: n4-17-ch-c-1
+    choice:
+      kanji: 予約をします。
+      hiragana: よやくをします。
+      english: I will make a reservation.
+      romaji: yoyaku woshimasu.
+    isCorrect: false
+    feedback: This is making a reservation, not changing one.
+  - id: n4-17-ch-c-2
+    choice:
+      kanji: 予約を変更します。
+      hiragana: よやくをへんこうします。
+      english: I will change the reservation.
+      romaji: yoyaku wo henkou shimasu.
+    isCorrect: false
+    feedback: This is a statement of intent, not a request.
+- id: n4-17-people-choice
+  type: multiple_choice
+  prompt: Which sentence means 'I want to change the number of people'?
+  listeningCue:
+    kanji: 人数を変更したいです。
+    hiragana: にんずうをへんこうしたいです。
+    english: I want to change the number of people.
+    romaji: ninzuu wo henkou shitaidesu.
+  options:
+  - id: n4-17-pp-c-0
+    choice:
       kanji: 人数を変更したいです。
       hiragana: にんずうをへんこうしたいです。
       english: I want to change the number of people.
-      romaji: tbd
-    options:
-      - id: n4-17-pp-c-0
-        choice:
-          kanji: 人数を変更したいです。
-          hiragana: にんずうをへんこうしたいです。
-          english: I want to change the number of people.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: n4-17-pp-c-1
-        choice:
-          kanji: 人数が変更です。
-          hiragana: にんずうがへんこうです。
-          english: The number of people is a change.
-          romaji: tbd
-        isCorrect: false
-        feedback: This is awkward grammar.
-      - id: n4-17-pp-c-2
-        choice:
-          kanji: 人数をお願いします。
-          hiragana: にんずうをおねがいします。
-          english: Number of people, please.
-          romaji: tbd
-        isCorrect: false
-        feedback: This doesn't express wanting to change it.
-  - id: n4-17-cancel-request-builder
-    type: sentence_builder
-    prompt: Build_ Cancellation, please.
-    target:
-      kanji: キャンセルをお願いします。
-      hiragana: きゃんせるをおねがいします。
-      english: Cancellation, please.
-      romaji: tbd
-    tokens:
-      - id: n4-17-ca-b-1
-        line:
-          kanji: キャンセルを
-          hiragana: きゃんせるを
-          english: cancellation (object)
-          romaji: tbd
-      - id: n4-17-ca-b-2
-        line:
-          kanji: お願いします。
-          hiragana: おねがいします。
-          english: please.
-          romaji: tbd
-      - id: n4-17-ca-b-x
-        line:
-          kanji: します。
-          hiragana: します。
-          english: do.
-          romaji: tbd
-    solutionTokenIds:
-      - n4-17-ca-b-1
-      - n4-17-ca-b-2
+      romaji: ninzuu wo henkou shitaidesu.
+    isCorrect: true
     feedback: Correct!
-  - id: n4-17-tomorrow-builder
-    type: sentence_builder
-    prompt: Build_ I will change tomorrow's reservation.
-    target:
-      kanji: 明日の予約を変更します。
-      hiragana: あしたのよやくをへんこうします。
-      english: I will change tomorrow's reservation.
-      romaji: tbd
-    tokens:
-      - id: n4-17-tm-1
-        line:
-          kanji: 明日の
-          hiragana: あしたの
-          english: tomorrow's
-          romaji: tbd
-      - id: n4-17-tm-2
-        line:
-          kanji: 予約を
-          hiragana: よやくを
-          english: reservation (object)
-          romaji: tbd
-      - id: n4-17-tm-3
-        line:
-          kanji: 変更します。
-          hiragana: へんこうします。
-          english: will change.
-          romaji: tbd
-      - id: n4-17-tm-x
-        line:
-          kanji: します。
-          hiragana: します。
-          english: do.
-          romaji: tbd
-    solutionTokenIds:
-      - n4-17-tm-1
-      - n4-17-tm-2
-      - n4-17-tm-3
-    feedback: Nice!
-  - id: n4-17-change-particle
-    type: particle_sniper
-    prompt: "Choose the particle: I want to change [ ] the reservation."
-    target:
-      kanji: 予約を変更したいです。
-      hiragana: よやくをへんこうしたいです。
-      english: I want to change my reservation.
-      romaji: tbd
-    beforeGap:
-      kanji: 予約
-      hiragana: よやく
-      english: reservation
-      romaji: tbd
-    afterGap:
-      kanji: を変更したいです。
-      hiragana: をへんこうしたいです。
-      english: want to change.
-      romaji: tbd
-    choices:
-      - particle: を
-        romaji: o
-        isCorrect: true
-        explanation: を marks the object.
-        id: n4-17-ch-p-0
-        feedback: N/A
-      - particle: が
-        romaji: ga
-        isCorrect: false
-        explanation: が marks the subject.
-        id: n4-17-ch-p-1
-        feedback: N/A
-      - particle: に
-        romaji: ni
-        isCorrect: false
-        explanation: に marks destination/time.
-        id: n4-17-ch-p-2
-        feedback: N/A
-  - id: n4-17-can-change-choice
-    type: multiple_choice
-    prompt: Which sentence means 'Can I change the time?'
-    listeningCue:
+  - id: n4-17-pp-c-1
+    choice:
+      kanji: 人数が変更です。
+      hiragana: にんずうがへんこうです。
+      english: The number of people is a change.
+      romaji: ninzuu ga henkou desu.
+    isCorrect: false
+    feedback: This is awkward grammar.
+  - id: n4-17-pp-c-2
+    choice:
+      kanji: 人数をお願いします。
+      hiragana: にんずうをおねがいします。
+      english: Number of people, please.
+      romaji: ninzuu woo negai shimasu.
+    isCorrect: false
+    feedback: This doesn't express wanting to change it.
+- id: n4-17-cancel-request-builder
+  type: sentence_builder
+  prompt: Build_ Cancellation, please.
+  target:
+    kanji: キャンセルをお願いします。
+    hiragana: きゃんせるをおねがいします。
+    english: Cancellation, please.
+    romaji: kyanseru woo negai shimasu.
+  tokens:
+  - id: n4-17-ca-b-1
+    line:
+      kanji: キャンセルを
+      hiragana: きゃんせるを
+      english: cancellation (object)
+      romaji: kyanseru wo
+  - id: n4-17-ca-b-2
+    line:
+      kanji: お願いします。
+      hiragana: おねがいします。
+      english: please.
+      romaji: o negai shimasu.
+  - id: n4-17-ca-b-x
+    line:
+      kanji: します。
+      hiragana: します。
+      english: do.
+      romaji: shimasu.
+  solutionTokenIds:
+  - n4-17-ca-b-1
+  - n4-17-ca-b-2
+  feedback: Correct!
+- id: n4-17-tomorrow-builder
+  type: sentence_builder
+  prompt: Build_ I will change tomorrow's reservation.
+  target:
+    kanji: 明日の予約を変更します。
+    hiragana: あしたのよやくをへんこうします。
+    english: I will change tomorrow's reservation.
+    romaji: ashita no yoyaku wo henkou shimasu.
+  tokens:
+  - id: n4-17-tm-1
+    line:
+      kanji: 明日の
+      hiragana: あしたの
+      english: tomorrow's
+      romaji: ashita no
+  - id: n4-17-tm-2
+    line:
+      kanji: 予約を
+      hiragana: よやくを
+      english: reservation (object)
+      romaji: yoyaku wo
+  - id: n4-17-tm-3
+    line:
+      kanji: 変更します。
+      hiragana: へんこうします。
+      english: will change.
+      romaji: henkou shimasu.
+  - id: n4-17-tm-x
+    line:
+      kanji: します。
+      hiragana: します。
+      english: do.
+      romaji: shimasu.
+  solutionTokenIds:
+  - n4-17-tm-1
+  - n4-17-tm-2
+  - n4-17-tm-3
+  feedback: Nice!
+- id: n4-17-change-particle
+  type: particle_sniper
+  prompt: 'Choose the particle: I want to change [ ] the reservation.'
+  target:
+    kanji: 予約を変更したいです。
+    hiragana: よやくをへんこうしたいです。
+    english: I want to change my reservation.
+    romaji: yoyaku wo henkou shitaidesu.
+  beforeGap:
+    kanji: 予約
+    hiragana: よやく
+    english: reservation
+    romaji: yoyaku
+  afterGap:
+    kanji: を変更したいです。
+    hiragana: をへんこうしたいです。
+    english: want to change.
+    romaji: wo henkou shitaidesu.
+  choices:
+  - particle: を
+    romaji: tbd
+    isCorrect: true
+    explanation: を marks the object.
+    id: n4-17-ch-p-0
+    feedback: N/A
+  - particle: が
+    romaji: tbd
+    isCorrect: false
+    explanation: が marks the subject.
+    id: n4-17-ch-p-1
+    feedback: N/A
+  - particle: に
+    romaji: tbd
+    isCorrect: false
+    explanation: に marks destination/time.
+    id: n4-17-ch-p-2
+    feedback: N/A
+- id: n4-17-can-change-choice
+  type: multiple_choice
+  prompt: Which sentence means 'Can I change the time?'
+  listeningCue:
+    kanji: 時間を変更できますか。
+    hiragana: じかんをへんこうできますか。
+    english: Can I change the time?
+    romaji: jikan wo henkou dekimasuka.
+  options:
+  - id: n4-17-ct-c-0
+    choice:
       kanji: 時間を変更できますか。
       hiragana: じかんをへんこうできますか。
       english: Can I change the time?
-      romaji: tbd
-    options:
-      - id: n4-17-ct-c-0
-        choice:
-          kanji: 時間を変更できますか。
-          hiragana: じかんをへんこうできますか。
-          english: Can I change the time?
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: n4-17-ct-c-1
-        choice:
-          kanji: 時間を変更します。
-          hiragana: じかんをへんこうします。
-          english: I will change the time.
-          romaji: tbd
-        isCorrect: false
-        feedback: This is a statement of intent, not a question.
-      - id: n4-17-ct-c-2
-        choice:
-          kanji: 時間を変更しました。
-          hiragana: じかんをへんこうしました。
-          english: I changed the time.
-          romaji: tbd
-        isCorrect: false
-        feedback: This is past tense.
+      romaji: jikan wo henkou dekimasuka.
+    isCorrect: true
+    feedback: Correct!
+  - id: n4-17-ct-c-1
+    choice:
+      kanji: 時間を変更します。
+      hiragana: じかんをへんこうします。
+      english: I will change the time.
+      romaji: jikan wo henkou shimasu.
+    isCorrect: false
+    feedback: This is a statement of intent, not a question.
+  - id: n4-17-ct-c-2
+    choice:
+      kanji: 時間を変更しました。
+      hiragana: じかんをへんこうしました。
+      english: I changed the time.
+      romaji: jikan wo henkou shimashita.
+    isCorrect: false
+    feedback: This is past tense.

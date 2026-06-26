@@ -1,637 +1,637 @@
 id: N5-02
 level: N5
 title: Checkout at the Convenience Store (コンビニのレジ)
-scenario: A busy convenience store checkout with predictable service questions
-  about bags, warming food, point cards, and payment.
+scenario: A busy convenience store checkout with predictable service questions about
+  bags, warming food, point cards, and payment.
 canDoStatements:
-  - Accept or decline checkout services.
-  - Recognize common register prompts.
+- Accept or decline checkout services.
+- Recognize common register prompts.
 culturalNotes:
-  - 大丈夫です often means “No, thank you” when declining a service.
+- 大丈夫です often means “No, thank you” when declining a service.
 grammarDetails:
-  - pattern: ～をお願いします
-    meaning: Politely asks for a specific item or service.
-    example:
+- pattern: ～をお願いします
+  meaning: Politely asks for a specific item or service.
+  example:
+    kanji: 袋をお願いします。
+    hiragana: ふくろをおねがいします。
+    english: A bag, please.
+    romaji: fukuro woo negai shimasu.
+- pattern: ～は大丈夫です
+  meaning: Politely declines an offered item or service.
+  example:
+    kanji: 袋は大丈夫です。
+    hiragana: ふくろはだいじょうぶです。
+    english: No bag is fine.
+    romaji: fukuro ha daijoubu desu.
+grammarPoints:
+- ～をお願いします
+- ～は大丈夫です
+vocabulary:
+- kanji: 袋
+  hiragana: ふくろ
+  english: bag
+  romaji: fukuro
+- kanji: 温め
+  hiragana: あたため
+  english: warming up
+  romaji: atatame
+- kanji: ポイントカード
+  hiragana: ぽいんとかーど
+  english: point card
+  romaji: pointokaado
+- kanji: お会計
+  hiragana: おかいけい
+  english: checkout; bill
+  romaji: o kaikei
+- kanji: 電子マネー
+  hiragana: でんしまねー
+  english: electronic money
+  romaji: denshi manee
+- kanji: お弁当
+  hiragana: おべんとう
+  english: boxed lunch
+  romaji: o bentou
+- kanji: 現金
+  hiragana: げんきん
+  english: cash
+  romaji: genkin
+- kanji: 大丈夫
+  hiragana: だいじょうぶ
+  english: okay; fine
+  romaji: daijoubu
+- kanji: はい
+  hiragana: はい
+  english: true
+  romaji: hai
+- kanji: いいえ
+  hiragana: いいえ
+  english: false
+  romaji: iie
+- kanji: いくら
+  hiragana: いくら
+  english: how much
+  romaji: ikura
+- kanji: 円
+  hiragana: えん
+  english: yen
+  romaji: en
+- kanji: ください
+  hiragana: ください
+  english: please
+  romaji: kudasai
+- kanji: これ
+  hiragana: これ
+  english: this
+  romaji: kore
+practiceLines:
+- kanji: 袋をお願いします。
+  hiragana: ふくろをおねがいします。
+  english: A bag, please.
+  romaji: fukuro woo negai shimasu.
+- kanji: 電子マネーでお願いします。
+  hiragana: でんしまねーでおねがいします。
+  english: Electronic money, please.
+  romaji: denshi manee deo negai shimasu.
+- kanji: 現金でお願いします。
+  hiragana: げんきんでおねがいします。
+  english: Cash, please.
+  romaji: genkin deo negai shimasu.
+- kanji: 袋はいりません。
+  hiragana: ふくろはいりません。
+  english: I don't need a bag.
+  romaji: fukuro hairimasen.
+- kanji: 温めてください。
+  hiragana: あたためてください。
+  english: Please warm it up.
+  romaji: atatame tekudasai.
+- kanji: ポイントカードはありますか。
+  hiragana: ぽいんとかーどはありますか。
+  english: Do you have a point card?
+  romaji: pointokaado haarimasuka.
+- kanji: はい、あります。
+  hiragana: はい、あります。
+  english: Yes, I have one.
+  romaji: hai , arimasu.
+- kanji: いいえ、ありません。
+  hiragana: いいえ、ありません。
+  english: No, I don't.
+  romaji: iie , arimasen.
+- kanji: これをお願いします。
+  hiragana: これをおねがいします。
+  english: This one, please.
+  romaji: korewoo negai shimasu.
+- kanji: お会計はいくらですか。
+  hiragana: おかいけいはいくらですか。
+  english: How much is the bill?
+  romaji: o kaikei haikuradesuka.
+- kanji: 1000円です。
+  hiragana: せんえんです。
+  english: It's 1000 yen.
+  romaji: 1000 en desu.
+- kanji: 大丈夫です。
+  hiragana: だいじょうぶです。
+  english: It's fine / No thank you.
+  romaji: daijoubu desu.
+activities:
+- id: n5-02-bento-warming-response
+  type: multiple_choice
+  prompt: Choose the natural response when the clerk asks whether to heat your bento.
+  listeningCue:
+    kanji: お弁当を温めますか。
+    hiragana: おべんとうをあたためますか。
+    english: Would you like me to heat the bento?
+    romaji: o bentou wo atatame masuka.
+  options:
+  - id: please-warm
+    choice:
+      kanji: はい、お願いします。
+      hiragana: はい、おねがいします。
+      english: Yes, please.
+      romaji: hai , o negai shimasu.
+    isCorrect: true
+    feedback: Natural and polite. お願いします confirms the offered service clearly.
+  - id: bag-please-wrong-context
+    choice:
       kanji: 袋をお願いします。
       hiragana: ふくろをおねがいします。
       english: A bag, please.
-      romaji: tbd
-  - pattern: ～は大丈夫です
-    meaning: Politely declines an offered item or service.
-    example:
+      romaji: fukuro woo negai shimasu.
+    isCorrect: false
+    feedback: This is useful at checkout, but it answers a bag question, not a warming
+      question.
+  - id: points-card-wrong-context
+    choice:
+      kanji: ポイントカードはありません。
+      hiragana: ぽいんとかーどはありません。
+      english: I do not have a point card.
+      romaji: pointokaado haarimasen.
+    isCorrect: false
+    feedback: This answers a different common register question. Listen for 温めますか
+      before choosing.
+- id: n5-02-bag-decline-choice
+  type: multiple_choice
+  prompt: Choose the natural way to decline a bag at checkout.
+  listeningCue:
+    kanji: 袋は大丈夫です。
+    hiragana: ふくろはだいじょうぶです。
+    english: No bag is fine.
+    romaji: fukuro ha daijoubu desu.
+  options:
+  - id: n5-02-bag-decline-choice-correct
+    choice:
       kanji: 袋は大丈夫です。
       hiragana: ふくろはだいじょうぶです。
       english: No bag is fine.
-      romaji: tbd
-grammarPoints:
-  - ～をお願いします
-  - ～は大丈夫です
-vocabulary:
-  - kanji: 袋
-    hiragana: ふくろ
-    english: bag
-    romaji: tbd
-  - kanji: 温め
-    hiragana: あたため
-    english: warming up
-    romaji: tbd
-  - kanji: ポイントカード
-    hiragana: ぽいんとかーど
-    english: point card
-    romaji: tbd
-  - kanji: お会計
-    hiragana: おかいけい
-    english: checkout; bill
-    romaji: tbd
-  - kanji: 電子マネー
-    hiragana: でんしまねー
-    english: electronic money
-    romaji: tbd
-  - kanji: お弁当
-    hiragana: おべんとう
-    english: boxed lunch
-    romaji: tbd
-  - kanji: 現金
-    hiragana: げんきん
-    english: cash
-    romaji: tbd
-  - kanji: 大丈夫
-    hiragana: だいじょうぶ
-    english: okay; fine
-    romaji: tbd
-  - kanji: はい
-    hiragana: はい
-    english: yes
-    romaji: tbd
-  - kanji: いいえ
-    hiragana: いいえ
-    english: no
-    romaji: tbd
-  - kanji: いくら
-    hiragana: いくら
-    english: how much
-    romaji: tbd
-  - kanji: 円
-    hiragana: えん
-    english: yen
-    romaji: tbd
-  - kanji: ください
-    hiragana: ください
-    english: please
-    romaji: tbd
-  - kanji: これ
-    hiragana: これ
-    english: this
-    romaji: tbd
-practiceLines:
-  - kanji: 袋をお願いします。
-    hiragana: ふくろをおねがいします。
-    english: A bag, please.
-    romaji: tbd
-  - kanji: 電子マネーでお願いします。
+      romaji: fukuro ha daijoubu desu.
+    isCorrect: true
+    feedback: Correct. は大丈夫です softly declines an offered item.
+  - id: n5-02-bag-decline-choice-distractor-1
+    choice:
+      kanji: 袋をお願いします。
+      hiragana: ふくろをおねがいします。
+      english: A bag, please.
+      romaji: fukuro woo negai shimasu.
+    isCorrect: false
+    feedback: This accepts the bag, so it is the opposite response.
+  - id: n5-02-bag-decline-choice-distractor-2
+    choice:
+      kanji: お会計をお願いします。
+      hiragana: おかいけいをおねがいします。
+      english: Checkout, please.
+      romaji: o kaikei woo negai shimasu.
+    isCorrect: false
+    feedback: This asks to pay but does not answer the bag question.
+- id: n5-02-electronic-money-choice
+  type: multiple_choice
+  prompt: Choose the phrase for paying with electronic money.
+  listeningCue:
+    kanji: 電子マネーでお願いします。
     hiragana: でんしまねーでおねがいします。
     english: Electronic money, please.
-    romaji: tbd
-  - kanji: 現金でお願いします。
-    hiragana: げんきんでおねがいします。
-    english: Cash, please.
-    romaji: tbd
-  - kanji: 袋はいりません。
-    hiragana: ふくろはいりません。
-    english: I don't need a bag.
-    romaji: tbd
-  - kanji: 温めてください。
-    hiragana: あたためてください。
-    english: Please warm it up.
-    romaji: tbd
-  - kanji: ポイントカードはありますか。
-    hiragana: ぽいんとかーどはありますか。
-    english: Do you have a point card?
-    romaji: tbd
-  - kanji: はい、あります。
-    hiragana: はい、あります。
-    english: Yes, I have one.
-    romaji: tbd
-  - kanji: いいえ、ありません。
-    hiragana: いいえ、ありません。
-    english: No, I don't.
-    romaji: tbd
-  - kanji: これをお願いします。
-    hiragana: これをおねがいします。
-    english: This one, please.
-    romaji: tbd
-  - kanji: お会計はいくらですか。
-    hiragana: おかいけいはいくらですか。
-    english: How much is the bill?
-    romaji: tbd
-  - kanji: 1000円です。
-    hiragana: せんえんです。
-    english: It's 1000 yen.
-    romaji: tbd
-  - kanji: 大丈夫です。
-    hiragana: だいじょうぶです。
-    english: It's fine / No thank you.
-    romaji: tbd
-activities:
-  - id: n5-02-bento-warming-response
-    type: multiple_choice
-    prompt: Choose the natural response when the clerk asks whether to heat your bento.
-    listeningCue:
-      kanji: お弁当を温めますか。
-      hiragana: おべんとうをあたためますか。
-      english: Would you like me to heat the bento?
-      romaji: tbd
-    options:
-      - id: please-warm
-        choice:
-          kanji: はい、お願いします。
-          hiragana: はい、おねがいします。
-          english: Yes, please.
-          romaji: tbd
-        isCorrect: true
-        feedback: Natural and polite. お願いします confirms the offered service clearly.
-      - id: bag-please-wrong-context
-        choice:
-          kanji: 袋をお願いします。
-          hiragana: ふくろをおねがいします。
-          english: A bag, please.
-          romaji: tbd
-        isCorrect: false
-        feedback: This is useful at checkout, but it answers a bag question, not a
-          warming question.
-      - id: points-card-wrong-context
-        choice:
-          kanji: ポイントカードはありません。
-          hiragana: ぽいんとかーどはありません。
-          english: I do not have a point card.
-          romaji: tbd
-        isCorrect: false
-        feedback: This answers a different common register question. Listen for 温めますか
-          before choosing.
-  - id: n5-02-bag-decline-choice
-    type: multiple_choice
-    prompt: Choose the natural way to decline a bag at checkout.
-    listeningCue:
-      kanji: 袋は大丈夫です。
-      hiragana: ふくろはだいじょうぶです。
-      english: No bag is fine.
-      romaji: tbd
-    options:
-      - id: n5-02-bag-decline-choice-correct
-        choice:
-          kanji: 袋は大丈夫です。
-          hiragana: ふくろはだいじょうぶです。
-          english: No bag is fine.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct. は大丈夫です softly declines an offered item.
-      - id: n5-02-bag-decline-choice-distractor-1
-        choice:
-          kanji: 袋をお願いします。
-          hiragana: ふくろをおねがいします。
-          english: A bag, please.
-          romaji: tbd
-        isCorrect: false
-        feedback: This accepts the bag, so it is the opposite response.
-      - id: n5-02-bag-decline-choice-distractor-2
-        choice:
-          kanji: お会計をお願いします。
-          hiragana: おかいけいをおねがいします。
-          english: Checkout, please.
-          romaji: tbd
-        isCorrect: false
-        feedback: This asks to pay but does not answer the bag question.
-  - id: n5-02-electronic-money-choice
-    type: multiple_choice
-    prompt: Choose the phrase for paying with electronic money.
-    listeningCue:
+    romaji: denshi manee deo negai shimasu.
+  options:
+  - id: n5-02-electronic-money-choice-correct
+    choice:
       kanji: 電子マネーでお願いします。
       hiragana: でんしまねーでおねがいします。
       english: Electronic money, please.
-      romaji: tbd
-    options:
-      - id: n5-02-electronic-money-choice-correct
-        choice:
-          kanji: 電子マネーでお願いします。
-          hiragana: でんしまねーでおねがいします。
-          english: Electronic money, please.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct. で marks the payment method here.
-      - id: n5-02-electronic-money-choice-distractor-1
-        choice:
-          kanji: 電子マネーを温めます。
-          hiragana: でんしまねーをあたためます。
-          english: I heat electronic money.
-          romaji: tbd
-        isCorrect: false
-        feedback: This borrows the warming verb from bento service and creates the wrong
-          meaning.
-      - id: n5-02-electronic-money-choice-distractor-2
-        choice:
-          kanji: ポイントカードはありません。
-          hiragana: ぽいんとかーどはありません。
-          english: I do not have a point card.
-          romaji: tbd
-        isCorrect: false
-        feedback: This answers the point-card question, not the payment method.
-  - id: n5-02-payment-method-particle
-    type: particle_sniper
-    prompt: Choose the particle for the payment method.
-    target:
-      kanji: 電子マネーでお願いします。
-      hiragana: でんしまねーでおねがいします。
-      english: Electronic money, please.
-      romaji: tbd
-    beforeGap:
-      kanji: 電子マネー
-      hiragana: でんしまねー
-      english: electronic money
-      romaji: tbd
-    afterGap:
+      romaji: denshi manee deo negai shimasu.
+    isCorrect: true
+    feedback: Correct. で marks the payment method here.
+  - id: n5-02-electronic-money-choice-distractor-1
+    choice:
+      kanji: 電子マネーを温めます。
+      hiragana: でんしまねーをあたためます。
+      english: I heat electronic money.
+      romaji: denshi manee wo atatame masu.
+    isCorrect: false
+    feedback: This borrows the warming verb from bento service and creates the wrong
+      meaning.
+  - id: n5-02-electronic-money-choice-distractor-2
+    choice:
+      kanji: ポイントカードはありません。
+      hiragana: ぽいんとかーどはありません。
+      english: I do not have a point card.
+      romaji: pointokaado haarimasen.
+    isCorrect: false
+    feedback: This answers the point-card question, not the payment method.
+- id: n5-02-payment-method-particle
+  type: particle_sniper
+  prompt: Choose the particle for the payment method.
+  target:
+    kanji: 電子マネーでお願いします。
+    hiragana: でんしまねーでおねがいします。
+    english: Electronic money, please.
+    romaji: denshi manee deo negai shimasu.
+  beforeGap:
+    kanji: 電子マネー
+    hiragana: でんしまねー
+    english: electronic money
+    romaji: denshi manee
+  afterGap:
+    kanji: お願いします。
+    hiragana: おねがいします。
+    english: please
+    romaji: o negai shimasu.
+  choices:
+  - particle: で
+    romaji: tbd
+    isCorrect: true
+    explanation: で marks a method, including how you pay.
+    id: n5-02-payment-method-particle-choice-0
+    feedback: N/A
+  - particle: を
+    romaji: tbd
+    isCorrect: false
+    explanation: を marks a direct object, but the payment method needs で.
+    id: n5-02-payment-method-particle-choice-1
+    feedback: N/A
+  - particle: に
+    romaji: tbd
+    isCorrect: false
+    explanation: に often marks a destination or time, not the payment method in this
+      phrase.
+    id: n5-02-payment-method-particle-choice-2
+    feedback: N/A
+- id: n5-02-bag-please-builder
+  type: sentence_builder
+  prompt: Build_  "A bag, please."
+  target:
+    kanji: 袋をお願いします。
+    hiragana: ふくろをおねがいします。
+    english: A bag, please.
+    romaji: fukuro woo negai shimasu.
+  tokens:
+  - id: fukuro-o
+    line:
+      kanji: 袋を
+      hiragana: ふくろを
+      english: a bag
+      romaji: fukuro wo
+  - id: onegai-shimasu
+    line:
       kanji: お願いします。
       hiragana: おねがいします。
       english: please
-      romaji: tbd
-    choices:
-      - particle: で
-        romaji: de
-        isCorrect: true
-        explanation: で marks a method, including how you pay.
-        id: n5-02-payment-method-particle-choice-0
-        feedback: N/A
-      - particle: を
-        romaji: o
-        isCorrect: false
-        explanation: を marks a direct object, but the payment method needs で.
-        id: n5-02-payment-method-particle-choice-1
-        feedback: N/A
-      - particle: に
-        romaji: ni
-        isCorrect: false
-        explanation: に often marks a destination or time, not the payment method in this
-          phrase.
-        id: n5-02-payment-method-particle-choice-2
-        feedback: N/A
-  - id: n5-02-bag-please-builder
-    type: sentence_builder
-    prompt: Build_  "A bag, please."
-    target:
+      romaji: o negai shimasu.
+  solutionTokenIds:
+  - fukuro-o
+  - onegai-shimasu
+  feedback: Good job!
+- id: n5-02-warming-decline-choice
+  type: multiple_choice
+  prompt: Choose the natural response when the clerk asks to heat your food.
+  options:
+  - id: n5-02-warming-decline-correct
+    choice:
+      kanji: 大丈夫です。
+      hiragana: だいじょうぶです。
+      english: I'm fine (no thanks).
+      romaji: daijoubu desu.
+    isCorrect: true
+    feedback: Correct! 大丈夫です is a polite way to decline.
+  - id: n5-02-warming-decline-distractor-1
+    choice:
       kanji: 袋をお願いします。
       hiragana: ふくろをおねがいします。
       english: A bag, please.
-      romaji: tbd
-    tokens:
-      - id: fukuro-o
-        line:
-          kanji: 袋を
-          hiragana: ふくろを
-          english: a bag
-          romaji: tbd
-      - id: onegai-shimasu
-        line:
-          kanji: お願いします。
-          hiragana: おねがいします。
-          english: please
-          romaji: tbd
-    solutionTokenIds:
-      - fukuro-o
-      - onegai-shimasu
-    feedback: Good job!
-  - id: n5-02-warming-decline-choice
-    type: multiple_choice
-    prompt: Choose the natural response when the clerk asks to heat your food.
+      romaji: fukuro woo negai shimasu.
+    isCorrect: false
+    feedback: This is for a bag, not for warming food.
+  - id: n5-02-warming-decline-distractor-2
+    choice:
+      kanji: お会計をお願いします。
+      hiragana: おかいけいをおねがいします。
+      english: Checkout, please.
+      romaji: o kaikei woo negai shimasu.
+    isCorrect: false
+    feedback: This is for paying, not for the warming offer.
+- id: n5-02-point-card-builder
+  type: sentence_builder
+  prompt: Build_  "Point card, please."
+  target:
+    kanji: ポイントカードをお願いします。
+    hiragana: ぽいんとかーどをおねがいします。
+    english: Point card, please.
+    romaji: pointokaado woo negai shimasu.
+  tokens:
+  - id: pointo-kado-o
+    line:
+      kanji: ポイントカードを
+      hiragana: ぽいんとかーどを
+      english: point card
+      romaji: pointokaado wo
+  - id: onegai-shimasu
+    line:
+      kanji: お願いします。
+      hiragana: おねがいします。
+      english: please
+      romaji: o negai shimasu.
+  solutionTokenIds:
+  - pointo-kado-o
+  - onegai-shimasu
+  feedback: Great!
+- id: n5-02-payment-method-sniper
+  type: particle_sniper
+  prompt: Select the correct particle for the payment method.
+  target:
+    kanji: 現金でお願いします。
+    hiragana: げんきんでおねがいします。
+    english: Cash, please.
+    romaji: genkin deo negai shimasu.
+  beforeGap:
+    kanji: 現金
+    hiragana: げんきん
+    english: cash
+    romaji: genkin
+  afterGap:
+    kanji: お願いします。
+    hiragana: おねがいします。
+    english: please
+    romaji: o negai shimasu.
+  choices:
+  - particle: で
+    romaji: tbd
+    isCorrect: true
+    explanation: で marks the method of payment.
+    id: n5-02-payment-method-sniper-0
+    feedback: Correct!
+  - particle: を
+    romaji: tbd
+    isCorrect: false
+    explanation: を marks the direct object.
+    id: n5-02-payment-method-sniper-1
+    feedback: Try again.
+  - particle: に
+    romaji: tbd
+    isCorrect: false
+    explanation: に is for destination/time.
+    id: n5-02-payment-method-sniper-2
+    feedback: Try again.
+- id: n5-02-decline-service-choice
+  type: multiple_choice
+  prompt: Choose the correct way to say "No, thank you" to an offer.
+  options:
+  - id: n5-02-decline-service-correct
+    choice:
+      kanji: 大丈夫です。
+      hiragana: だいじょうぶです。
+      english: I'm fine.
+      romaji: daijoubu desu.
+    isCorrect: true
+    feedback: Correct!
+  - id: n5-02-decline-service-distractor-1
+    choice:
+      kanji: はい、お願いします。
+      hiragana: はい、おねがいします。
+      english: Yes, please.
+      romaji: hai , o negai shimasu.
+    isCorrect: false
+    feedback: This accepts the offer.
+  - id: n5-02-decline-service-distractor-2
+    choice:
+      kanji: お会計をお願いします。
+      hiragana: おかいけいをおねがいします。
+      english: Checkout, please.
+      romaji: o kaikei woo negai shimasu.
+    isCorrect: false
+    feedback: This is for paying.
+- id: n5-02-bento-request-builder
+  type: sentence_builder
+  prompt: Build_  "Please warm the bento."
+  target:
+    kanji: お弁当を温めてください。
+    hiragana: おべんとうをあたためてください。
+    english: Please warm the bento.
+    romaji: o bentou wo atatame tekudasai.
+  tokens:
+  - id: obento-o
+    line:
+      kanji: お弁当を
+      hiragana: おべんとうを
+      english: the bento
+      romaji: o bentou wo
+  - id: atatamete
+    line:
+      kanji: 温めて
+      hiragana: あたためて
+      english: warm
+      romaji: atatame te
+  - id: kudasai
+    line:
+      kanji: ください。
+      hiragana: ください。
+      english: please
+      romaji: kudasai.
+  solutionTokenIds:
+  - obento-o
+  - atatamete
+  - kudasai
+  feedback: Great!
+- id: n5-02-bag-particle-sniper
+  type: particle_sniper
+  prompt: Select the correct particle.
+  target:
+    kanji: 袋をお願いします。
+    hiragana: ふくろをおねがいします。
+    english: A bag, please.
+    romaji: fukuro woo negai shimasu.
+  beforeGap:
+    kanji: 袋
+    hiragana: ふくろ
+    english: bag
+    romaji: fukuro
+  afterGap:
+    kanji: お願いします。
+    hiragana: おねがいします。
+    english: please
+    romaji: o negai shimasu.
+  choices:
+  - particle: を
+    romaji: tbd
+    isCorrect: true
+    explanation: を marks the object being requested.
+    id: n5-02-bag-particle-sniper-0
+    feedback: Correct!
+  - particle: は
+    romaji: tbd
+    isCorrect: false
+    explanation: は marks the topic.
+    id: n5-02-bag-particle-sniper-1
+    feedback: Try again.
+  - particle: に
+    romaji: tbd
+    isCorrect: false
+    explanation: に marks destination/time.
+    id: n5-02-bag-particle-sniper-2
+    feedback: Try again.
+- id: n5-02-checkout-dialogue
+  type: dialogue_branch
+  prompt: Complete the checkout transaction.
+  openingNodeId: node-start
+  nodes:
+  - id: node-start
+    speaker: Clerk
+    line:
+      kanji: 袋はご利用ですか。
+      hiragana: ふくろはごりようですか。
+      romaji: fukuro hago riyou desuka.
+      english: Do you need a bag?
+    choices:
+    - id: choice-bag-yes
+      response:
+        kanji: はい、お願いします。
+        hiragana: はい、おねがいします。
+        romaji: hai , o negai shimasu.
+        english: Yes, please.
+      feedback: Natural.
+      nextNodeId: node-payment
+      scoreModifier:
+        hearts: 0
+        xp: 10
+    - id: choice-bag-no
+      response:
+        kanji: いいえ、大丈夫です。
+        hiragana: いいえ、だいじょうぶです。
+        romaji: iie , daijoubu desu.
+        english: No, I'm fine.
+      feedback: Natural.
+      nextNodeId: node-payment
+      scoreModifier:
+        hearts: 0
+        xp: 10
+  - id: node-payment
+    speaker: Clerk
+    line:
+      kanji: お会計は現金ですか。
+      hiragana: おかいけいはげんきんですか。
+      romaji: o kaikei ha genkin desuka.
+      english: Is the payment in cash?
+    choices:
+    - id: choice-payment-cash
+      response:
+        kanji: はい、現金でお願いします。
+        hiragana: はい、げんきんでおねがいします。
+        romaji: hai , genkin deo negai shimasu.
+        english: Yes, cash please.
+      feedback: Correct.
+      nextNodeId: node-end
+      scoreModifier:
+        hearts: 0
+        xp: 10
+    - id: choice-payment-elec
+      response:
+        kanji: いいえ、電子マネーで。
+        hiragana: いいえ、でんしまねーで。
+        romaji: iie , denshi manee de.
+        english: No, with electronic money.
+      feedback: Correct.
+      nextNodeId: node-end
+      scoreModifier:
+        hearts: 0
+        xp: 10
+  - id: node-end
+    speaker: Clerk
+    line:
+      kanji: ありがとうございました。
+      hiragana: ありがとうございました。
+      romaji: arigatougozaimashita.
+      english: Thank you very much.
+    choices: []
+- id: n5-02-reading-receipt
+  type: reading_matrix
+  prompt: Read the receipt and answer the question.
+  passage:
+  - kanji: お弁当 500円
+    hiragana: おべんとう 500えん
+    english: Bento 500 yen
+    romaji: o bentou  500 en
+  - kanji: お茶 100円
+    hiragana: おちゃ 100えん
+    english: Tea 100 yen
+    romaji: o cha  100 en
+  - kanji: 合計 600円
+    hiragana: ごうけい 600えん
+    english: Total 600 yen
+    romaji: goukei  600 en
+  questions:
+  - id: read-q1
+    prompt: How much is the total?
+    line:
+      kanji: 合計はいくらですか。
+      hiragana: ごうけいはいくらですか。
+      english: How much is the total?
+      romaji: goukei haikuradesuka.
     options:
-      - id: n5-02-warming-decline-correct
-        choice:
-          kanji: 大丈夫です。
-          hiragana: だいじょうぶです。
-          english: I'm fine (no thanks).
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct! 大丈夫です is a polite way to decline.
-      - id: n5-02-warming-decline-distractor-1
-        choice:
-          kanji: 袋をお願いします。
-          hiragana: ふくろをおねがいします。
-          english: A bag, please.
-          romaji: tbd
-        isCorrect: false
-        feedback: This is for a bag, not for warming food.
-      - id: n5-02-warming-decline-distractor-2
-        choice:
-          kanji: お会計をお願いします。
-          hiragana: おかいけいをおねがいします。
-          english: Checkout, please.
-          romaji: tbd
-        isCorrect: false
-        feedback: This is for paying, not for the warming offer.
-  - id: n5-02-point-card-builder
-    type: sentence_builder
-    prompt: Build_  "Point card, please."
-    target:
-      kanji: ポイントカードをお願いします。
-      hiragana: ぽいんとかーどをおねがいします。
-      english: Point card, please.
-      romaji: tbd
-    tokens:
-      - id: pointo-kado-o
-        line:
-          kanji: ポイントカードを
-          hiragana: ぽいんとかーどを
-          english: point card
-          romaji: tbd
-      - id: onegai-shimasu
-        line:
-          kanji: お願いします。
-          hiragana: おねがいします。
-          english: please
-          romaji: tbd
-    solutionTokenIds:
-      - pointo-kado-o
-      - onegai-shimasu
-    feedback: Great!
-  - id: n5-02-payment-method-sniper
-    type: particle_sniper
-    prompt: Select the correct particle for the payment method.
-    target:
+    - id: opt-600
+      choice:
+        kanji: 600円
+        hiragana: 600えん
+        english: 600 yen
+        romaji: 600 en
+      isCorrect: true
+      feedback: Correct!
+    - id: opt-500
+      choice:
+        kanji: 500円
+        hiragana: 500えん
+        english: 500 yen
+        romaji: 500 en
+      isCorrect: false
+      feedback: Incorrect.
+    - id: opt-100
+      choice:
+        kanji: 100円
+        hiragana: 100えん
+        english: 100 yen
+        romaji: 100 en
+      isCorrect: false
+      feedback: Incorrect.
+- id: n5-02-cash-choice
+  type: multiple_choice
+  prompt: Choose the sentence that says "Cash, please."
+  options:
+  - id: n5-02-cash-correct
+    choice:
       kanji: 現金でお願いします。
       hiragana: げんきんでおねがいします。
       english: Cash, please.
-      romaji: tbd
-    beforeGap:
-      kanji: 現金
-      hiragana: げんきん
-      english: cash
-      romaji: tbd
-    afterGap:
-      kanji: お願いします。
-      hiragana: おねがいします。
-      english: please
-      romaji: tbd
-    choices:
-      - particle: で
-        romaji: de
-        isCorrect: true
-        explanation: で marks the method of payment.
-        id: n5-02-payment-method-sniper-0
-        feedback: Correct!
-      - particle: を
-        romaji: o
-        isCorrect: false
-        explanation: を marks the direct object.
-        id: n5-02-payment-method-sniper-1
-        feedback: Try again.
-      - particle: に
-        romaji: ni
-        isCorrect: false
-        explanation: に is for destination/time.
-        id: n5-02-payment-method-sniper-2
-        feedback: Try again.
-  - id: n5-02-decline-service-choice
-    type: multiple_choice
-    prompt: Choose the correct way to say "No, thank you" to an offer.
-    options:
-      - id: n5-02-decline-service-correct
-        choice:
-          kanji: 大丈夫です。
-          hiragana: だいじょうぶです。
-          english: I'm fine.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: n5-02-decline-service-distractor-1
-        choice:
-          kanji: はい、お願いします。
-          hiragana: はい、おねがいします。
-          english: Yes, please.
-          romaji: tbd
-        isCorrect: false
-        feedback: This accepts the offer.
-      - id: n5-02-decline-service-distractor-2
-        choice:
-          kanji: お会計をお願いします。
-          hiragana: おかいけいをおねがいします。
-          english: Checkout, please.
-          romaji: tbd
-        isCorrect: false
-        feedback: This is for paying.
-  - id: n5-02-bento-request-builder
-    type: sentence_builder
-    prompt: Build_  "Please warm the bento."
-    target:
-      kanji: お弁当を温めてください。
-      hiragana: おべんとうをあたためてください。
-      english: Please warm the bento.
-      romaji: tbd
-    tokens:
-      - id: obento-o
-        line:
-          kanji: お弁当を
-          hiragana: おべんとうを
-          english: the bento
-          romaji: tbd
-      - id: atatamete
-        line:
-          kanji: 温めて
-          hiragana: あたためて
-          english: warm
-          romaji: tbd
-      - id: kudasai
-        line:
-          kanji: ください。
-          hiragana: ください。
-          english: please
-          romaji: tbd
-    solutionTokenIds:
-      - obento-o
-      - atatamete
-      - kudasai
-    feedback: Great!
-  - id: n5-02-bag-particle-sniper
-    type: particle_sniper
-    prompt: Select the correct particle.
-    target:
-      kanji: 袋をお願いします。
-      hiragana: ふくろをおねがいします。
-      english: A bag, please.
-      romaji: tbd
-    beforeGap:
-      kanji: 袋
-      hiragana: ふくろ
-      english: bag
-      romaji: tbd
-    afterGap:
-      kanji: お願いします。
-      hiragana: おねがいします。
-      english: please
-      romaji: tbd
-    choices:
-      - particle: を
-        romaji: o
-        isCorrect: true
-        explanation: を marks the object being requested.
-        id: n5-02-bag-particle-sniper-0
-        feedback: Correct!
-      - particle: は
-        romaji: wa
-        isCorrect: false
-        explanation: は marks the topic.
-        id: n5-02-bag-particle-sniper-1
-        feedback: Try again.
-      - particle: に
-        romaji: ni
-        isCorrect: false
-        explanation: に marks destination/time.
-        id: n5-02-bag-particle-sniper-2
-        feedback: Try again.
-  - id: n5-02-checkout-dialogue
-    type: dialogue_branch
-    prompt: Complete the checkout transaction.
-    openingNodeId: node-start
-    nodes:
-      - id: node-start
-        speaker: Clerk
-        line:
-          kanji: 袋はご利用ですか。
-          hiragana: ふくろはごりようですか。
-          romaji: Fukuro wa go-riyou desu ka.
-          english: Do you need a bag?
-        choices:
-          - id: choice-bag-yes
-            response:
-              kanji: はい、お願いします。
-              hiragana: はい、おねがいします。
-              romaji: Hai, onegai shimasu.
-              english: Yes, please.
-            feedback: Natural.
-            nextNodeId: node-payment
-            scoreModifier:
-              hearts: 0
-              xp: 10
-          - id: choice-bag-no
-            response:
-              kanji: いいえ、大丈夫です。
-              hiragana: いいえ、だいじょうぶです。
-              romaji: Iie, daijoubu desu.
-              english: No, I'm fine.
-            feedback: Natural.
-            nextNodeId: node-payment
-            scoreModifier:
-              hearts: 0
-              xp: 10
-      - id: node-payment
-        speaker: Clerk
-        line:
-          kanji: お会計は現金ですか。
-          hiragana: おかいけいはげんきんですか。
-          romaji: Okaikei wa genkin desu ka.
-          english: Is the payment in cash?
-        choices:
-          - id: choice-payment-cash
-            response:
-              kanji: はい、現金でお願いします。
-              hiragana: はい、げんきんでおねがいします。
-              romaji: Hai, genkin de onegai shimasu.
-              english: Yes, cash please.
-            feedback: Correct.
-            nextNodeId: node-end
-            scoreModifier:
-              hearts: 0
-              xp: 10
-          - id: choice-payment-elec
-            response:
-              kanji: いいえ、電子マネーで。
-              hiragana: いいえ、でんしまねーで。
-              romaji: Iie, denshi mane de.
-              english: No, with electronic money.
-            feedback: Correct.
-            nextNodeId: node-end
-            scoreModifier:
-              hearts: 0
-              xp: 10
-      - id: node-end
-        speaker: Clerk
-        line:
-          kanji: ありがとうございました。
-          hiragana: ありがとうございました。
-          romaji: Arigatou gozaimashita.
-          english: Thank you very much.
-        choices: []
-  - id: n5-02-reading-receipt
-    type: reading_matrix
-    prompt: Read the receipt and answer the question.
-    passage:
-      - kanji: お弁当 500円
-        hiragana: おべんとう 500えん
-        english: Bento 500 yen
-        romaji: tbd
-      - kanji: お茶 100円
-        hiragana: おちゃ 100えん
-        english: Tea 100 yen
-        romaji: tbd
-      - kanji: 合計 600円
-        hiragana: ごうけい 600えん
-        english: Total 600 yen
-        romaji: tbd
-    questions:
-      - id: read-q1
-        prompt: How much is the total?
-        line:
-          kanji: 合計はいくらですか。
-          hiragana: ごうけいはいくらですか。
-          english: How much is the total?
-          romaji: tbd
-        options:
-          - id: opt-600
-            choice:
-              kanji: 600円
-              hiragana: 600えん
-              english: 600 yen
-              romaji: tbd
-            isCorrect: true
-            feedback: Correct!
-          - id: opt-500
-            choice:
-              kanji: 500円
-              hiragana: 500えん
-              english: 500 yen
-              romaji: tbd
-            isCorrect: false
-            feedback: Incorrect.
-          - id: opt-100
-            choice:
-              kanji: 100円
-              hiragana: 100えん
-              english: 100 yen
-              romaji: tbd
-            isCorrect: false
-            feedback: Incorrect.
-  - id: n5-02-cash-choice
-    type: multiple_choice
-    prompt: Choose the sentence that says "Cash, please."
-    options:
-      - id: n5-02-cash-correct
-        choice:
-          kanji: 現金でお願いします。
-          hiragana: げんきんでおねがいします。
-          english: Cash, please.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: n5-02-cash-distractor-1
-        choice:
-          kanji: 現金は学生です。
-          hiragana: げんきはがくせいです。
-          english: Cash is a student.
-          romaji: tbd
-        isCorrect: false
-        feedback: This is nonsensical!
-      - id: n5-02-cash-distractor-2
-        choice:
-          kanji: 現金はあります。
-          hiragana: げんきんはあります。
-          english: I have cash.
-          romaji: tbd
-        isCorrect: false
-        feedback: This is a statement, not a request.
+      romaji: genkin deo negai shimasu.
+    isCorrect: true
+    feedback: Correct!
+  - id: n5-02-cash-distractor-1
+    choice:
+      kanji: 現金は学生です。
+      hiragana: げんきはがくせいです。
+      english: Cash is a student.
+      romaji: genkin ha gakusei desu.
+    isCorrect: false
+    feedback: This is nonsensical!
+  - id: n5-02-cash-distractor-2
+    choice:
+      kanji: 現金はあります。
+      hiragana: げんきんはあります。
+      english: I have cash.
+      romaji: genkin haarimasu.
+    isCorrect: false
+    feedback: This is a statement, not a request.

@@ -3,402 +3,402 @@ level: N5
 title: Street Directions (道案内の基本)
 scenario: You are asking for or giving simple directions on the street.
 canDoStatements:
-  - Understand basic direction words.
-  - Give simple directional instructions.
+- Understand basic direction words.
+- Give simple directional instructions.
 culturalNotes:
-  - When giving directions, it is polite to use "～てください" (please do...) to make
-    the instruction sound like a helpful suggestion rather than a command.
+- When giving directions, it is polite to use "～てください" (please do...) to make the
+  instruction sound like a helpful suggestion rather than a command.
 grammarDetails:
-  - pattern: ～に曲がります
-    meaning: Indicates the direction of a turn using the particle "ni".
-    example:
+- pattern: ～に曲がります
+  meaning: Indicates the direction of a turn using the particle "ni".
+  example:
+    kanji: 右に曲がります。
+    hiragana: みぎにまがります。
+    english: Turn right.
+    romaji: migi ni magari masu.
+grammarPoints:
+- ～に曲がります
+vocabulary:
+- kanji: 右
+  hiragana: みぎ
+  english: right
+  romaji: migi
+- kanji: 左
+  hiragana: ひだり
+  english: left
+  romaji: hidari
+- kanji: まっすぐ
+  hiragana: まっすぐ
+  english: straight
+  romaji: massugu
+- kanji: 角
+  hiragana: かど
+  english: corner
+  romaji: kaku
+- kanji: 信号
+  hiragana: しんごう
+  english: traffic light
+  romaji: shingou
+- kanji: 道
+  hiragana: みち
+  english: road/way
+  romaji: michi
+practiceLines:
+- kanji: 信号の角を左に曲がります。
+  hiragana: しんごうのかどをひだりにまがります。
+  english: Turn left at the traffic light corner.
+  romaji: shingou no kaku wo hidari ni magari masu.
+- kanji: まっすぐ行きます。
+  hiragana: まっすぐいきます。
+  english: Go straight.
+  romaji: massugu iki masu.
+- kanji: 右に曲がってください。
+  hiragana: みぎにまがってください。
+  english: Please turn right.
+  romaji: migi ni magatsu tekudasai.
+- kanji: 左に曲がってください。
+  hiragana: ひだりにまがってください。
+  english: Please turn left.
+  romaji: hidari ni magatsu tekudasai.
+- kanji: 角を右に曲がります。
+  hiragana: かどをみぎにまがります。
+  english: Turn right at the corner.
+  romaji: kaku wo migi ni magari masu.
+- kanji: 角を左に曲がります。
+  hiragana: かどをひだりにまがります。
+  english: Turn left at the corner.
+  romaji: kaku wo hidari ni magari masu.
+- kanji: 道をまっすぐ行きます。
+  hiragana: みちをまっすぐいきます。
+  english: Go straight on the road.
+  romaji: michi womassugu iki masu.
+- kanji: 右に曲がります。
+  hiragana: みぎにまがります。
+  english: Turn right.
+  romaji: migi ni magari masu.
+- kanji: 左に曲がります。
+  hiragana: ひだりにまがります。
+  english: Turn left.
+  romaji: hidari ni magari masu.
+- kanji: まっすぐ行きます。
+  hiragana: まっすぐいきます。
+  english: Go straight.
+  romaji: massugu iki masu.
+activities:
+- id: n5-36-direction-sentence-builder
+  type: sentence_builder
+  prompt: Build the sentence "Turn right at the corner of the signal."
+  target:
+    kanji: 信号の角を右に曲がります。
+    hiragana: しんごうのかどをみぎにまがります。
+    english: Turn right at the corner of the signal.
+    romaji: shingou no kaku wo migi ni magari masu.
+  tokens:
+  - id: n5-36-tok-shingou
+    line:
+      kanji: 信号
+      hiragana: しんごう
+      english: signal
+      romaji: shingou
+  - id: n5-36-tok-no
+    line:
+      kanji: の
+      hiragana: の
+      english: possessive particle
+      romaji: 'no'
+  - id: n5-36-tok-kado
+    line:
+      kanji: 角
+      hiragana: かど
+      english: corner
+      romaji: kaku
+  - id: n5-36-tok-wo
+    line:
+      kanji: を
+      hiragana: を
+      english: object particle
+      romaji: wo
+  - id: n5-36-tok-migi
+    line:
+      kanji: 右
+      hiragana: みぎ
+      english: right
+      romaji: migi
+  - id: n5-36-tok-ni
+    line:
+      kanji: に
+      hiragana: に
+      english: direction particle
+      romaji: ni
+  - id: n5-36-tok-magarimasu
+    line:
+      kanji: 曲がります
+      hiragana: まがります
+      english: turn
+      romaji: magari masu
+  solutionTokenIds:
+  - n5-36-tok-shingou
+  - n5-36-tok-no
+  - n5-36-tok-kado
+  - n5-36-tok-wo
+  - n5-36-tok-migi
+  - n5-36-tok-ni
+  - n5-36-tok-magarimasu
+  feedback: Great job!
+- id: n5-36-right-turn-builder
+  type: sentence_builder
+  prompt: Build the sentence "Please turn right."
+  target:
+    kanji: 右に曲がってください。
+    hiragana: みぎにまがってください。
+    english: Please turn right.
+    romaji: migi ni magatsu tekudasai.
+  tokens:
+  - id: t1
+    line:
+      kanji: 右に
+      hiragana: みぎに
+      english: to the right
+      romaji: migi ni
+  - id: t2
+    line:
+      kanji: 曲がって
+      hiragana: まがって
+      english: turn (te-form)
+      romaji: magatsu te
+  - id: t3
+    line:
+      kanji: ください
+      hiragana: ください
+      english: please
+      romaji: kudasai
+  solutionTokenIds:
+  - t1
+  - t2
+  - t3
+  feedback: Correct!
+- id: n5-36-left-turn-builder
+  type: sentence_builder
+  prompt: Build the sentence "Please turn left."
+  target:
+    kanji: 左に曲がってください。
+    hiragana: ひだりにまがってください。
+    english: Please turn left.
+    romaji: hidari ni magatsu tekudasai.
+  tokens:
+  - id: t1
+    line:
+      kanji: 左に
+      hiragana: ひだりに
+      english: to the left
+      romaji: hidari ni
+  - id: t2
+    line:
+      kanji: 曲がって
+      hiragana: まがって
+      english: turn (te-form)
+      romaji: magatsu te
+  - id: t3
+    line:
+      kanji: ください
+      hiragana: ください
+      english: please
+      romaji: kudasai
+  solutionTokenIds:
+  - t1
+  - t2
+  - t3
+  feedback: Correct!
+- id: n5-36-corner-right-choice
+  type: multiple_choice
+  prompt: Choose the sentence that means "Turn right at the corner."
+  options:
+  - id: correct
+    choice:
+      kanji: 角を右に曲がります。
+      hiragana: かどをみぎにまがります。
+      english: Turn right at the corner.
+      romaji: kaku wo migi ni magari masu.
+    isCorrect: true
+    feedback: Correct!
+  - id: distractor1
+    choice:
+      kanji: 角に右を曲がります。
+      hiragana: かどにみぎをまがります。
+      english: Turn right to the corner.
+      romaji: kaku ni migi wo magari masu.
+    isCorrect: false
+    feedback: Incorrect.
+  - id: distractor2
+    choice:
+      kanji: 右に曲がる角。
+      hiragana: みぎにまがるかど。
+      english: A corner where you turn right.
+      romaji: migi ni magaru kaku.
+    isCorrect: false
+    feedback: Incorrect.
+- id: n5-36-corner-left-choice
+  type: multiple_choice
+  prompt: Choose the sentence that means "Turn left at the corner."
+  options:
+  - id: correct
+    choice:
+      kanji: 角を左に曲がります。
+      hiragana: かどをひだりにまがります。
+      english: Turn left at the corner.
+      romaji: kaku wo hidari ni magari masu.
+    isCorrect: true
+    feedback: Correct!
+  - id: distractor1
+    choice:
+      kanji: 角に左を曲がります。
+      hiragana: かどにひだりをまがります。
+      english: Turn left to the corner.
+      romaji: kaku ni hidari wo magari masu.
+    isCorrect: false
+    feedback: Incorrect.
+  - id: distractor2
+    choice:
+      kanji: 左に曲がる角。
+      hiragana: ひだりにまがるかど。
+      english: A corner where you turn left.
+      romaji: hidari ni magaru kaku.
+    isCorrect: false
+    feedback: Incorrect.
+- id: n5-36-straight-choice
+  type: multiple_choice
+  prompt: Choose the sentence that means "Go straight."
+  options:
+  - id: correct
+    choice:
+      kanji: まっすぐ行きます。
+      hiragana: まっすぐいきます。
+      english: Go straight.
+      romaji: massugu iki masu.
+    isCorrect: true
+    feedback: Correct!
+  - id: distractor1
+    choice:
       kanji: 右に曲がります。
       hiragana: みぎにまがります。
       english: Turn right.
-      romaji: tbd
-grammarPoints:
-  - ～に曲がります
-vocabulary:
-  - kanji: 右
-    hiragana: みぎ
-    english: right
-    romaji: tbd
-  - kanji: 左
-    hiragana: ひだり
-    english: left
-    romaji: tbd
-  - kanji: まっすぐ
-    hiragana: まっすぐ
-    english: straight
-    romaji: tbd
-  - kanji: 角
-    hiragana: かど
-    english: corner
-    romaji: tbd
-  - kanji: 信号
-    hiragana: しんごう
-    english: traffic light
-    romaji: tbd
-  - kanji: 道
-    hiragana: みち
-    english: road/way
-    romaji: tbd
-practiceLines:
-  - kanji: 信号の角を左に曲がります。
-    hiragana: しんごうのかどをひだりにまがります。
-    english: Turn left at the traffic light corner.
-    romaji: tbd
-  - kanji: まっすぐ行きます。
-    hiragana: まっすぐいきます。
-    english: Go straight.
-    romaji: tbd
-  - kanji: 右に曲がってください。
-    hiragana: みぎにまがってください。
-    english: Please turn right.
-    romaji: tbd
-  - kanji: 左に曲がってください。
-    hiragana: ひだりにまがってください。
-    english: Please turn left.
-    romaji: tbd
-  - kanji: 角を右に曲がります。
-    hiragana: かどをみぎにまがります。
-    english: Turn right at the corner.
-    romaji: tbd
-  - kanji: 角を左に曲がります。
-    hiragana: かどをひだりにまがります。
-    english: Turn left at the corner.
-    romaji: tbd
-  - kanji: 道をまっすぐ行きます。
-    hiragana: みちをまっすぐいきます。
-    english: Go straight on the road.
-    romaji: tbd
-  - kanji: 右に曲がります。
-    hiragana: みぎにまがります。
-    english: Turn right.
-    romaji: tbd
-  - kanji: 左に曲がります。
-    hiragana: ひだりにまがります。
-    english: Turn left.
-    romaji: tbd
-  - kanji: まっすぐ行きます。
-    hiragana: まっすぐいきます。
-    english: Go straight.
-    romaji: tbd
-activities:
-  - id: n5-36-direction-sentence-builder
-    type: sentence_builder
-    prompt: Build the sentence "Turn right at the corner of the signal."
-    target:
-      kanji: 信号の角を右に曲がります。
-      hiragana: しんごうのかどをみぎにまがります。
-      english: Turn right at the corner of the signal.
-      romaji: tbd
-    tokens:
-      - id: n5-36-tok-shingou
-        line:
-          kanji: 信号
-          hiragana: しんごう
-          english: signal
-          romaji: tbd
-      - id: n5-36-tok-no
-        line:
-          kanji: の
-          hiragana: の
-          english: possessive particle
-          romaji: tbd
-      - id: n5-36-tok-kado
-        line:
-          kanji: 角
-          hiragana: かど
-          english: corner
-          romaji: tbd
-      - id: n5-36-tok-wo
-        line:
-          kanji: を
-          hiragana: を
-          english: object particle
-          romaji: tbd
-      - id: n5-36-tok-migi
-        line:
-          kanji: 右
-          hiragana: みぎ
-          english: right
-          romaji: tbd
-      - id: n5-36-tok-ni
-        line:
-          kanji: に
-          hiragana: に
-          english: direction particle
-          romaji: tbd
-      - id: n5-36-tok-magarimasu
-        line:
-          kanji: 曲がります
-          hiragana: まがります
-          english: turn
-          romaji: tbd
-    solutionTokenIds:
-      - n5-36-tok-shingou
-      - n5-36-tok-no
-      - n5-36-tok-kado
-      - n5-36-tok-wo
-      - n5-36-tok-migi
-      - n5-36-tok-ni
-      - n5-36-tok-magarimasu
-    feedback: Great job!
-  - id: n5-36-right-turn-builder
-    type: sentence_builder
-    prompt: Build the sentence "Please turn right."
-    target:
-      kanji: 右に曲がってください。
-      hiragana: みぎにまがってください。
-      english: Please turn right.
-      romaji: tbd
-    tokens:
-      - id: t1
-        line:
-          kanji: 右に
-          hiragana: みぎに
-          english: to the right
-          romaji: tbd
-      - id: t2
-        line:
-          kanji: 曲がって
-          hiragana: まがって
-          english: turn (te-form)
-          romaji: tbd
-      - id: t3
-        line:
-          kanji: ください
-          hiragana: ください
-          english: please
-          romaji: tbd
-    solutionTokenIds:
-      - t1
-      - t2
-      - t3
+      romaji: migi ni magari masu.
+    isCorrect: false
+    feedback: Incorrect.
+  - id: distractor2
+    choice:
+      kanji: 左に曲がります。
+      hiragana: ひだりにまがります。
+      english: Turn left.
+      romaji: hidari ni magari masu.
+    isCorrect: false
+    feedback: Incorrect.
+- id: n5-36-right-choice
+  type: multiple_choice
+  prompt: Choose the sentence that means "Turn right."
+  options:
+  - id: correct
+    choice:
+      kanji: 右に曲がります。
+      hiragana: みぎにまがります。
+      english: Turn right.
+      romaji: migi ni magari masu.
+    isCorrect: true
     feedback: Correct!
-  - id: n5-36-left-turn-builder
-    type: sentence_builder
-    prompt: Build the sentence "Please turn left."
-    target:
-      kanji: 左に曲がってください。
-      hiragana: ひだりにまがってください。
-      english: Please turn left.
-      romaji: tbd
-    tokens:
-      - id: t1
-        line:
-          kanji: 左に
-          hiragana: ひだりに
-          english: to the left
-          romaji: tbd
-      - id: t2
-        line:
-          kanji: 曲がって
-          hiragana: まがって
-          english: turn (te-form)
-          romaji: tbd
-      - id: t3
-        line:
-          kanji: ください
-          hiragana: ください
-          english: please
-          romaji: tbd
-    solutionTokenIds:
-      - t1
-      - t2
-      - t3
+  - id: distractor1
+    choice:
+      kanji: 左に曲がります。
+      hiragana: ひだりにまがります。
+      english: Turn left.
+      romaji: hidari ni magari masu.
+    isCorrect: false
+    feedback: Incorrect.
+  - id: distractor2
+    choice:
+      kanji: まっすぐ行きます。
+      hiragana: まっすぐいきます。
+      english: Go straight.
+      romaji: massugu iki masu.
+    isCorrect: false
+    feedback: Incorrect.
+- id: n5-36-left-choice
+  type: multiple_choice
+  prompt: Choose the sentence that means "Turn left."
+  options:
+  - id: correct
+    choice:
+      kanji: 左に曲がります。
+      hiragana: ひだりにまがります。
+      english: Turn left.
+      romaji: hidari ni magari masu.
+    isCorrect: true
     feedback: Correct!
-  - id: n5-36-corner-right-choice
-    type: multiple_choice
-    prompt: Choose the sentence that means "Turn right at the corner."
-    options:
-      - id: correct
-        choice:
-          kanji: 角を右に曲がります。
-          hiragana: かどをみぎにまがります。
-          english: Turn right at the corner.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: distractor1
-        choice:
-          kanji: 角に右を曲がります。
-          hiragana: かどにみぎをまがります。
-          english: Turn right to the corner.
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-      - id: distractor2
-        choice:
-          kanji: 右に曲がる角。
-          hiragana: みぎにまがるかど。
-          english: A corner where you turn right.
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-  - id: n5-36-corner-left-choice
-    type: multiple_choice
-    prompt: Choose the sentence that means "Turn left at the corner."
-    options:
-      - id: correct
-        choice:
-          kanji: 角を左に曲がります。
-          hiragana: かどをひだりにまがります。
-          english: Turn left at the corner.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: distractor1
-        choice:
-          kanji: 角に左を曲がります。
-          hiragana: かどにひだりをまがります。
-          english: Turn left to the corner.
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-      - id: distractor2
-        choice:
-          kanji: 左に曲がる角。
-          hiragana: ひだりにまがるかど。
-          english: A corner where you turn left.
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-  - id: n5-36-straight-choice
-    type: multiple_choice
-    prompt: Choose the sentence that means "Go straight."
-    options:
-      - id: correct
-        choice:
-          kanji: まっすぐ行きます。
-          hiragana: まっすぐいきます。
-          english: Go straight.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: distractor1
-        choice:
-          kanji: 右に曲がります。
-          hiragana: みぎにまがります。
-          english: Turn right.
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-      - id: distractor2
-        choice:
-          kanji: 左に曲がります。
-          hiragana: ひだりにまがります。
-          english: Turn left.
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-  - id: n5-36-right-choice
-    type: multiple_choice
-    prompt: Choose the sentence that means "Turn right."
-    options:
-      - id: correct
-        choice:
-          kanji: 右に曲がります。
-          hiragana: みぎにまがります。
-          english: Turn right.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: distractor1
-        choice:
-          kanji: 左に曲がります。
-          hiragana: ひだりにまがります。
-          english: Turn left.
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-      - id: distractor2
-        choice:
-          kanji: まっすぐ行きます。
-          hiragana: まっすぐいきます。
-          english: Go straight.
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-  - id: n5-36-left-choice
-    type: multiple_choice
-    prompt: Choose the sentence that means "Turn left."
-    options:
-      - id: correct
-        choice:
-          kanji: 左に曲がります。
-          hiragana: ひだりにまがります。
-          english: Turn left.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: distractor1
-        choice:
-          kanji: 右に曲がります。
-          hiragana: みぎにまがります。
-          english: Turn right.
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-      - id: distractor2
-        choice:
-          kanji: まっすぐ行きます。
-          hiragana: まっすぐいきます。
-          english: Go straight.
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
-  - id: n5-36-signal-builder
-    type: sentence_builder
-    prompt: Build the sentence "Turn at the signal."
-    target:
-      kanji: 信号で曲がります。
-      hiragana: しんごうでまがります。
-      english: Turn at the signal.
-      romaji: tbd
-    tokens:
-      - id: t1
-        line:
-          kanji: 信号で
-          hiragana: しんごうで
-          english: at the signal
-          romaji: tbd
-      - id: t2
-        line:
-          kanji: 曲がります
-          hiragana: まがります
-          english: turn.
-          romaji: tbd
-    solutionTokenIds:
-      - t1
-      - t2
+  - id: distractor1
+    choice:
+      kanji: 右に曲がります。
+      hiragana: みぎにまがります。
+      english: Turn right.
+      romaji: migi ni magari masu.
+    isCorrect: false
+    feedback: Incorrect.
+  - id: distractor2
+    choice:
+      kanji: まっすぐ行きます。
+      hiragana: まっすぐいきます。
+      english: Go straight.
+      romaji: massugu iki masu.
+    isCorrect: false
+    feedback: Incorrect.
+- id: n5-36-signal-builder
+  type: sentence_builder
+  prompt: Build the sentence "Turn at the signal."
+  target:
+    kanji: 信号で曲がります。
+    hiragana: しんごうでまがります。
+    english: Turn at the signal.
+    romaji: shingou de magari masu.
+  tokens:
+  - id: t1
+    line:
+      kanji: 信号で
+      hiragana: しんごうで
+      english: at the signal
+      romaji: shingou de
+  - id: t2
+    line:
+      kanji: 曲がります
+      hiragana: まがります
+      english: turn.
+      romaji: magari masu
+  solutionTokenIds:
+  - t1
+  - t2
+  feedback: Correct!
+- id: n5-36-road-choice
+  type: multiple_choice
+  prompt: Choose the sentence that means "Go straight on the road."
+  options:
+  - id: correct
+    choice:
+      kanji: 道をまっすぐ行きます。
+      hiragana: みちをまっすぐいきます。
+      english: Go straight on the road.
+      romaji: michi womassugu iki masu.
+    isCorrect: true
     feedback: Correct!
-  - id: n5-36-road-choice
-    type: multiple_choice
-    prompt: Choose the sentence that means "Go straight on the road."
-    options:
-      - id: correct
-        choice:
-          kanji: 道をまっすぐ行きます。
-          hiragana: みちをまっすぐいきます。
-          english: Go straight on the road.
-          romaji: tbd
-        isCorrect: true
-        feedback: Correct!
-      - id: distractor1
-        choice:
-          kanji: 道にまっすぐ行きます。
-          hiragana: みちにまっすぐいきます。
-          english: Go straight to the road. (Incorrect particle)
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect. Use "を" for the path/way.
-      - id: distractor2
-        choice:
-          kanji: 道がまっすぐ行きます。
-          hiragana: みちがまっすぐいきます。
-          english: The road goes straight. (Not a command/instruction)
-          romaji: tbd
-        isCorrect: false
-        feedback: Incorrect.
+  - id: distractor1
+    choice:
+      kanji: 道にまっすぐ行きます。
+      hiragana: みちにまっすぐいきます。
+      english: Go straight to the road. (Incorrect particle)
+      romaji: michi nimassugu iki masu.
+    isCorrect: false
+    feedback: Incorrect. Use "を" for the path/way.
+  - id: distractor2
+    choice:
+      kanji: 道がまっすぐ行きます。
+      hiragana: みちがまっすぐいきます。
+      english: The road goes straight. (Not a command/instruction)
+      romaji: michi gamassugu iki masu.
+    isCorrect: false
+    feedback: Incorrect.
