@@ -1,0 +1,516 @@
+id: N3-02
+level: N3
+title: Filing Maintenance Complaints to Landlords (管理会社への連絡)
+scenario: You need to contact your property management company to report a problem,
+  such as a leaking faucet or a broken air conditioner.
+canDoStatements:
+- Report a household problem clearly (e.g., something is broken).
+- Describe the timing and nature of the issue.
+- Ask about the repair schedule or process.
+culturalNotes: When reporting problems in Japan, it's important to be polite but clear
+  about the urgency to ensure a quick response.
+grammarDetails:
+- pattern: ～によると
+  meaning: Indicates the source of information.
+  example:
+    kanji: 管理会社によると、修理は明日だそうです。
+    hiragana: かんりがいしゃによると、しゅうりはあしただそうです。
+    romaji: kanri kaisha niyoruto , shuuri ha ashita dasoudesu.
+    english: According to the management company, the repair is tomorrow.
+- pattern: ～たところ
+  meaning: Indicates that after doing something, a certain result was found.
+  example:
+    kanji: エアコンをチェックしたところ、故障していました。
+    hiragana: えあこんをちぇっくしたところ、こしょうしていました。
+    romaji: eakon wo chekku shitatokoro , koshou shiteimashita.
+    english: When I checked the air conditioner, it was broken.
+- pattern: ～はずです
+  meaning: Indicates a strong expectation or logical conclusion.
+  example:
+    kanji: 担当者は今日来るはずです。
+    hiragana: たんとうしゃはきょうくるはずです。
+    romaji: tantousha ha kyou kuru hazudesu.
+    english: The person in charge should be coming today.
+grammarPoints:
+- ～によると
+- ～たところ
+- ～はずです
+vocabulary:
+- kanji: 水漏れ
+  hiragana: みずもれ
+  romaji: mizu more
+  english: water leak
+- kanji: 修理
+  hiragana: しゅうり
+  romaji: shuuri
+  english: repair
+- kanji: 故障
+  hiragana: こしょう
+  romaji: koshou
+  english: breakdown
+- kanji: 管理会社
+  hiragana: かんりがいしゃ
+  romaji: kanri kaisha
+  english: management company
+- kanji: 連絡
+  hiragana: れんらく
+  romaji: renraku
+  english: contact
+- kanji: 症状
+  hiragana: しょうじょう
+  romaji: shoujou
+  english: symptoms/condition
+- kanji: 早急に
+  hiragana: さっきゅうに
+  romaji: sakkyuu ni
+  english: urgently
+- kanji: 担当者
+  hiragana: たんとうしゃ
+  romaji: tantousha
+  english: person in charge
+- kanji: 見積もり
+  hiragana: みつもり
+  romaji: mitsumori
+  english: estimate
+- kanji: 予約
+  hiragana: よやく
+  romaji: yoyaku
+  english: appointment
+practiceLines:
+- kanji: 水漏れがしています。
+  hiragana: みずもれがしています。
+  romaji: mizu more gashiteimasu.
+  english: There is a water leak.
+- kanji: エアコンが故障しました。
+  hiragana: えあこんがこしょうしました。
+  romaji: eakon ga koshou shimashita.
+  english: The air conditioner has broken down.
+- kanji: 管理会社に連絡してください。
+  hiragana: かんりがいしゃにれんらくしてください。
+  romaji: kanri kaisha ni renraku shitekudasai.
+  english: Please contact the management company.
+- kanji: 修理をお願いできますか。
+  hiragana: しゅうりをおねがいできますか。
+  romaji: shuuri woo negai dekimasuka.
+  english: Can I ask for a repair?
+- kanji: 担当の方をお願いします。
+  hiragana: たんとうのかたをおねがいします。
+  romaji: tantou no houwo o negai shimasu.
+  english: Please connect me with the person in charge.
+- kanji: 明日の午前中に来られますか。
+  hiragana: あしたのごぜんちゅうにこられますか。
+  romaji: ashita no gozenchuu ni kora remasuka.
+  english: Can you come tomorrow morning?
+- kanji: 見積もりを確認したいです。
+  hiragana: みつもりをかくにんしたいです。
+  romaji: mitsumori wo kakuninshi taidesu.
+  english: I want to confirm the estimate.
+- kanji: 症状を詳しく説明します。
+  hiragana: しょうじょうをくわしくせつめいします。
+  romaji: shoujou wo kuwashiku setsumeishi masu.
+  english: I will explain the symptoms in detail.
+- kanji: 以前から困っていました。
+  hiragana: いぜんからこまっていました。
+  romaji: izen kara komatsu teimashita.
+  english: I have been having trouble with it for a while.
+- kanji: 早急に対応をお願いします。
+  hiragana: さっきゅうにたいおうをおねがいします。
+  romaji: sakkyuu ni taiou woo negai shimasu.
+  english: Please respond urgently.
+activities:
+- id: n3-02-repair-cost-mc
+  type: multiple_choice
+  prompt: Choose the correct way to ask about the repair cost.
+  options:
+  - id: opt-1
+    choice:
+      kanji: 修理はいくらかかりますか。
+      hiragana: しゅうりはいくらかかりますか。
+      romaji: shuuri haikurakakarimasuka.
+      english: How much will the repair cost?
+    isCorrect: true
+    feedback: Correct. かかります is used for costs/time.
+  - id: opt-2
+    choice:
+      kanji: 修理はいくらですか。
+      hiragana: しゅうりはいくらですか。
+      romaji: shuuri haikuradesuka.
+      english: How much is the repair?
+    isCorrect: false
+    feedback: While understandable, かかります is more natural for costs.
+  - id: opt-3
+    choice:
+      kanji: 修理はいくらありますか。
+      hiragana: しゅうりはいくらありますか。
+      romaji: shuuri haikuraarimasuka.
+      english: How much repair is there?
+    isCorrect: false
+    feedback: Incorrect usage of arimasu.
+  choices:
+  - opt-1
+  - opt-2
+  - opt-3
+- id: n3-02-management-source-sb
+  type: sentence_builder
+  prompt: Build a sentence meaning (According to the management company, the repair
+    is tomorrow).
+  target:
+    kanji: 管理会社によると、修理は明日だそうです。
+    hiragana: かんりがいしゃによると、しゅうりはあしただそうです。
+    romaji: kanri kaisha niyoruto , shuuri ha ashita dasoudesu.
+    english: According to the management company, the repair is tomorrow.
+  tokens:
+  - kanji: 管理会社
+    hiragana: かんりがいしゃ
+    romaji: kanri kaisha
+    english: management company
+  - kanji: によると
+    hiragana: によると
+    romaji: niyoruto
+    english: according to
+  - kanji: 修理は
+    hiragana: しゅうりは
+    romaji: shuuri ha
+    english: the repair
+  - kanji: 明日
+    hiragana: あした
+    romaji: ashita
+    english: tomorrow
+  - kanji: だそうです。
+    hiragana: だそうです。
+    romaji: dasoudesu.
+    english: it is said to be.
+  correctOrder:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  solutionTokenIds:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  feedback: Correct. (A によると B だそうです) means "According to A, B is said to be true."
+- id: n3-02-repair-particle-ps
+  type: particle_sniper
+  prompt: Choose the correct particle for (Repair [gap] takes time).
+  target:
+    kanji: 修理に時間がかかります。
+    hiragana: しゅうりにじかんがかかります。
+    romaji: shuuri ni jikan ga kakarimasu.
+    english: Repair takes time.
+  beforeGap:
+    kanji: 修理
+    hiragana: しゅうり
+    romaji: shuuri
+    english: repair
+  afterGap:
+    kanji: 時間がかかります。
+    hiragana: じかんがかかります。
+    romaji: jikan ga kakarimasu.
+    english: time takes
+  choices:
+  - id: opt-ni
+    particle: に
+    romaji: ni
+    isCorrect: true
+    explanation: に marks the object/purpose in this context.
+    feedback: Correct. 修理に時間がかかる.
+  - id: opt-wo
+    particle: を
+    romaji: wo
+    isCorrect: false
+    explanation: を is for direct objects.
+    feedback: Incorrect.
+  - id: opt-ga
+    particle: が
+    romaji: ga
+    isCorrect: false
+    explanation: が marks the subject.
+    feedback: Incorrect.
+- id: n3-02-leak-report-dialogue
+  type: dialogue_branch
+  prompt: Report a water leak to the manager.
+  openingNodeId: node-start
+  nodes:
+  - id: node-start
+    speaker: You
+    line:
+      kanji: すみません、部屋の水道が水漏れしています。
+      hiragana: すみません、へやのすいどうがみずもれしています。
+      romaji: sumimasen , heya no suidou ga mizu more shiteimasu.
+      english: Excuse me, the plumbing in the room is leaking.
+    choices:
+    - id: choice-correct
+      response:
+        kanji: 今朝からずっと水漏れしています。
+        hiragana: けさからずっとみずもれしています。
+        romaji: kesa karazutto mizu more shiteimasu.
+        english: It has been leaking since this morning.
+      feedback: Clear and direct.
+      nextNodeId: node-end
+      scoreModifier:
+        hearts: 1
+        xp: 15
+    - id: choice-wrong
+      response:
+        kanji: 水漏れをです。
+        hiragana: みずもれをです。
+        romaji: mizu more wodesu.
+        english: Water leak [object particle].
+      feedback: Unnatural.
+      nextNodeId: node-end
+      scoreModifier:
+        hearts: 1
+        xp: 5
+  - id: node-end
+    speaker: Manager
+    line:
+      kanji: それは大変ですね。いつからですか。
+      hiragana: それはたいへんですね。いつからですか。
+      romaji: soreha taihen desune. itsukaradesuka.
+      english: That is terrible. Since when?
+    choices: []
+- id: n3-02-technician-matrix
+  type: reading_matrix
+  prompt: Match the term to its definition.
+  passage:
+  - kanji: 故障したエアコンを修理するために、業者が来ます。
+    hiragana: こしょうしたえあこんをしゅうりするために、ぎょうしゃがきます。
+    romaji: koshou shita eakon wo shuuri surutameni , gyousha ga kima su.
+    english: A technician will come to repair the broken air conditioner.
+  - kanji: 修理にかかる費用を事前に確認してください。
+    hiragana: しゅうりにかかるひようをじぜにかくにんしてください。
+    romaji: shuuri nikakaru hiyou wo jizen ni kakuninshi tekudasai.
+    english: Please check the repair costs in advance.
+  questions:
+  - id: q-technician
+    line:
+      kanji: 業者
+      hiragana: ぎょうしゃ
+      romaji: gyousha
+      english: technician/contractor
+    prompt: Which definition matches this term?
+    options:
+    - id: opt1
+      choice:
+        kanji: 故障したエアコンを修理するために、業者が来ます。
+        hiragana: こしょうしたえあこんをしゅうりするために、ぎょうしゃがきます。
+        romaji: koshou shita eakon wo shuuri surutameni , gyousha ga kima su.
+        english: A technician will come to repair the broken air conditioner.
+      isCorrect: true
+      feedback: Correct.
+    - id: opt2
+      choice:
+        kanji: 修理にかかる費用を事前に確認してください。
+        hiragana: しゅうりにかかるひようをじぜにかくにんしてください。
+        romaji: shuuri nikakaru hiyou wo jizen ni kakuninshi tekudasai.
+        english: Please check the repair costs in advance.
+      isCorrect: false
+      feedback: Incorrect.
+  - id: q-cost
+    line:
+      kanji: 費用
+      hiragana: ひよう
+      romaji: hiyou
+      english: cost/expense
+    prompt: Which definition matches this term?
+    options:
+    - id: opt1
+      choice:
+        kanji: 故障したエアコンを修理するために、業者が来ます。
+        hiragana: こしょうしたえあこんをしゅうりするために、ぎょうしゃがきます。
+        romaji: koshou shita eakon wo shuuri surutameni , gyousha ga kima su.
+        english: A technician will come to repair the broken air conditioner.
+      isCorrect: false
+      feedback: Incorrect.
+    - id: opt2
+      choice:
+        kanji: 修理にかかる費用を事前に確認してください。
+        hiragana: しゅうりにかかるひようをじぜにかくにんしてください。
+        romaji: shuuri nikakaru hiyou wo jizen ni kakuninshi tekudasai.
+        english: Please check the repair costs in advance.
+      isCorrect: true
+      feedback: Correct.
+- id: n3-02-check-result-mc
+  type: multiple_choice
+  prompt: Choose the correct sentence for (When I checked, it was broken).
+  options:
+  - id: opt-1
+    choice:
+      kanji: チェックしたところ、故障していました。
+      hiragana: ちぇっくしたところ、こしょうしていました。
+      romaji: chekku shitatokoro , koshou shiteimashita.
+      english: When I checked, it was broken.
+    isCorrect: true
+    feedback: Correct. ～たところ expresses finding out something after an action.
+  - id: opt-2
+    choice:
+      kanji: チェックしたから、故障していました。
+      hiragana: ちぇっくしたから、こしょうしていました。
+      romaji: chekku shitakara , koshou shiteimashita.
+      english: Because I checked, it was broken.
+    isCorrect: false
+    feedback: Incorrect causality.
+  - id: opt-3
+    choice:
+      kanji: チェックしたのに、故障していました。
+      hiragana: ちぇっくしたのに、こしょうしていました。
+      romaji: chekku shitanoni , koshou shiteimashita.
+      english: Even though I checked, it was broken.
+    isCorrect: false
+    feedback: This implies expectation of it NOT being broken.
+  choices:
+  - opt-1
+  - opt-2
+  - opt-3
+- id: n3-02-repair-appointment-sb
+  type: sentence_builder
+  prompt: Build a sentence meaning (I want to make an appointment for repair).
+  target:
+    kanji: 修理の予約をお願いしたいです。
+    hiragana: しゅうりのよやくをおねがいしたいです。
+    romaji: shuuri no yoyaku woo negai shitai desu.
+    english: I want to make an appointment for repair.
+  tokens:
+  - kanji: 修理の
+    hiragana: しゅうりの
+    romaji: shuuri no
+    english: repair's
+  - kanji: 予約を
+    hiragana: よやくを
+    romaji: yoyaku wo
+    english: appointment (object)
+  - kanji: お願いしたい
+    hiragana: おねがいしたい
+    romaji: o negai shitai
+    english: want to request
+  - kanji: です。
+    hiragana: です。
+    romaji: desu.
+    english: is.
+  correctOrder:
+  - 0
+  - 1
+  - 2
+  - 3
+  solutionTokenIds:
+  - 0
+  - 1
+  - 2
+  - 3
+  feedback: Correct.
+- id: n3-02-person-in-charge-ps
+  type: particle_sniper
+  prompt: Choose the particle for (The person in charge [gap] is Tanaka).
+  target:
+    kanji: 担当者は田中さんです。
+    hiragana: たんとうしゃはたなかさんです。
+    romaji: tantousha ha tanaka san desu.
+    english: The person in charge is Tanaka.
+  beforeGap:
+    kanji: 担当者
+    hiragana: たんとうしゃ
+    romaji: tantousha
+    english: person in charge
+  afterGap:
+    kanji: 田中さんです。
+    hiragana: たなかさんです。
+    romaji: tanaka san desu.
+    english: Tanaka-san is.
+  choices:
+  - id: opt-wa
+    particle: は
+    romaji: ha
+    isCorrect: true
+    explanation: は marks the topic.
+    feedback: Correct.
+  - id: opt-ga
+    particle: が
+    romaji: ga
+    isCorrect: false
+    explanation: が marks the subject.
+    feedback: Also grammatically possible, but は is more common for identifying.
+  - id: opt-wo
+    particle: を
+    romaji: wo
+    isCorrect: false
+    explanation: を marks the object.
+    feedback: Incorrect.
+- id: n3-02-urgent-mc
+  type: multiple_choice
+  prompt: How do you express "Please respond urgently"?
+  options:
+  - id: opt-1
+    choice:
+      kanji: 早急に対応をお願いします。
+      hiragana: さっきゅうにたいおうをおねがいします。
+      romaji: sakkyuu ni taiou woo negai shimasu.
+      english: Please respond urgently.
+    isCorrect: true
+    feedback: Correct.
+  - id: opt-2
+    choice:
+      kanji: ゆっくりに対応してください。
+      hiragana: ゆっくりにたいおうしてください。
+      romaji: yukkurini taiou shitekudasai.
+      english: Please respond slowly.
+    isCorrect: false
+    feedback: Opposite meaning.
+  - id: opt-3
+    choice:
+      kanji: 後で対応してください。
+      hiragana: あとでたいおうしてください。
+      romaji: atode taiou shitekudasai.
+      english: Please respond later.
+    isCorrect: false
+    feedback: Not urgent.
+  choices:
+  - opt-1
+  - opt-2
+  - opt-3
+- id: n3-02-expectation-dialogue
+  type: dialogue_branch
+  prompt: Confirm the expectation of a technician's arrival.
+  openingNodeId: node-start
+  nodes:
+  - id: node-start
+    speaker: You
+    line:
+      kanji: 業者はいつ来ますか。
+      hiragana: ぎょうしゃはいつきますか。
+      romaji: gyousha haitsu kima suka.
+      english: When will the technician come?
+    choices:
+    - id: choice-correct
+      response:
+        kanji: よかったです。待っています。
+        hiragana: よかったです。まってます。
+        romaji: yokattadesu. matsu teimasu.
+        english: That's good. I'll be waiting.
+      feedback: Natural response.
+      nextNodeId: node-end
+      scoreModifier:
+        hearts: 1
+        xp: 15
+    - id: choice-wrong
+      response:
+        kanji: 業者は来ません。
+        hiragana: ぎょうしゃはきません。
+        romaji: gyousha ha kima sen.
+        english: The technician won't come.
+      feedback: Contradicts the previous statement.
+      nextNodeId: node-end
+      scoreModifier:
+        hearts: 1
+        xp: 5
+  - id: node-end
+    speaker: Manager
+    line:
+      kanji: 担当者によると、今日は来るはずです。
+      hiragana: たんとうしゃによると、きょうはくるはずです。
+      romaji: tantousha niyoruto , konnichiha kuru hazudesu.
+      english: According to the person in charge, they should come today.
+    choices: []

@@ -1,0 +1,533 @@
+id: N3-01
+level: N3
+title: Real Estate Selection & Renting (不動産屋での部屋探し)
+scenario: You are visiting a real estate agency to search for a new apartment that
+  meets your specific needs and budget.
+canDoStatements:
+- Ask about the total monthly cost including rent and management fees.
+- Specify requirements for an apartment such as floor level or proximity to a station.
+- Discuss initial costs like deposit and key money.
+culturalNotes: In Japan, you often pay both Shikikin (a refundable deposit) and Reikin
+  (non-refundable key money) when moving into a new place.
+grammarDetails:
+- pattern: ～といった
+  meaning: Used to list examples that represent a category.
+  example:
+    kanji: 駅に近い物件といった条件を探しています。
+    hiragana: えきちかいぶっけんといったじょうけんをさがしています。
+    romaji: eki ni chikai bukken toitta jouken wo sagashi teimasu.
+    english: I am looking for conditions such as properties close to the station.
+  grammarPoints:
+  - ～といった
+- pattern: ～に対して
+  meaning: Used to express contrast or to indicate a target of an action.
+  example:
+    kanji: 前の部屋に対して、ここはとても広いです。
+    hiragana: まえのへやにたいして、ここはとてもひろいです。
+    romaji: mae no heya ni taishi te , kokohatotemo hiroi desu.
+    english: In contrast to my previous room, this one is very spacious.
+  grammarPoints:
+  - ～に対して
+- pattern: ～うちに
+  meaning: Indicates doing something while a certain state exists.
+  example:
+    kanji: 内見をするうちに、この部屋が好きになりました。
+    hiragana: ないけんをするうちに、このへやがすきになりました。
+    romaji: naiken wosuruuchini , kono heya ga suki ninarimashita.
+    english: While I was viewing the room, I grew to like it.
+  grammarPoints:
+  - ～うちに
+vocabulary:
+- kanji: 不動産屋
+  hiragana: ふどうさんや
+  romaji: fudousanya
+  english: real estate agency
+- kanji: 家賃
+  hiragana: やちん
+  romaji: yachin
+  english: rent
+- kanji: 管理費
+  hiragana: かんりひ
+  romaji: kanrihi
+  english: management fee
+- kanji: 敷金
+  hiragana: しききん
+  romaji: shikikin
+  english: deposit
+- kanji: 礼金
+  hiragana: れいきん
+  romaji: reikin
+  english: key money
+- kanji: 物件
+  hiragana: ぶっけん
+  romaji: bukken
+  english: property
+- kanji: 内見
+  hiragana: ないけん
+  romaji: naiken
+  english: viewing a property
+- kanji: 仲介手数料
+  hiragana: ちゅうかいてすうりょう
+  romaji: chuukaitesuuryou
+  english: brokerage fee
+- kanji: 更新料
+  hiragana: こうしんりょう
+  romaji: koushinryou
+  english: renewal fee
+- kanji: 周辺環境
+  hiragana: しゅうへんかんきょう
+  romaji: shuuhenkankyou
+  english: surrounding environment
+practiceLines:
+- kanji: 駅に近い物件を探しています。
+  hiragana: えきちかいぶっけんをさがしています。
+  romaji: eki ni chikai bukken wo sagashi teimasu.
+  english: I am looking for properties close to the station.
+- kanji: 家賃と管理費はいくらですか。
+  hiragana: やちんとかんりひはいくらですか。
+  romaji: yachin to kanrihi haikuradesuka.
+  english: How much is the rent and the management fee?
+- kanji: 敷金と礼金は必要ですか。
+  hiragana: しききんとりいきんはひつようですか。
+  romaji: shikikin to reikin ha hitsuyou desuka.
+  english: Are the deposit and key money required?
+- kanji: 駅から徒歩で五分くらいの物件がいいです。
+  hiragana: えきからとほでごふんくらいのぶっけんがいいです。
+  romaji: eki kara toho de gobu kuraino bukken gaiidesu.
+  english: I would like a property that is about a five-minute walk from the station.
+- kanji: 部屋の周辺環境はどうですか。
+  hiragana: へやのしゅうへんかんきょうはどうですか。
+  romaji: heya no shuuhenkankyou hadoudesuka.
+  english: How is the surrounding environment of the room?
+- kanji: 内見の予約をお願いします。
+  hiragana: ないけんのよやくをおねがいします。
+  romaji: naiken no yoyaku woo negai shimasu.
+  english: Please make an appointment for a viewing.
+- kanji: 更新料がいくらか知りたいです。
+  hiragana: こうしんりょうがいくらかしりたいです。
+  romaji: koushinryou gaikuraka shiri taidesu.
+  english: I want to know how much the renewal fee is.
+- kanji: 仲介手数料はかかりますか。
+  hiragana: ちゅうかいてすうりょうはかかりますか。
+  romaji: chuukaitesuuryou hakakarimasuka.
+  english: Will there be a brokerage fee?
+- kanji: 日当たりがいい部屋を希望します。
+  hiragana: ひあたりがいいへやをきぼうします。
+  romaji: hiatari gaii heya wo kibou shimasu.
+  english: I hope for a room with good sunlight.
+- kanji: 騒音がない静かな場所がいいです。
+  hiragana: そうおんがないしずかなばしょがいいです。
+  romaji: souon ganai shizuka na basho gaiidesu.
+  english: I would like a quiet place without noise.
+activities:
+- id: n3-01-rent-cost-mc
+  type: multiple_choice
+  prompt: Choose the correct question to ask about the total monthly cost.
+  options:
+  - id: option-1
+    choice:
+      kanji: 家賃はいくらですか。
+      hiragana: やちんはいくらですか。
+      romaji: yachin haikuradesuka.
+      english: How much is the rent?
+    isCorrect: false
+    feedback: This only asks about rent, not the total cost including management fees.
+  - id: option-2
+    choice:
+      kanji: 家賃と管理費は合計でいくらですか。
+      hiragana: やちんとかんりひはごうけいでいくらですか。
+      romaji: yachin to kanrihi ha goukei deikuradesuka.
+      english: How much is the total for rent and management fees?
+    isCorrect: true
+    feedback: Correct. This asks for the total (goukei) of both.
+  - id: option-3
+    choice:
+      kanji: 管理費はいくらですか。
+      hiragana: かんりひはいくらですか。
+      romaji: kanrihi haikuradesuka.
+      english: How much is the management fee?
+    isCorrect: false
+    feedback: This only asks about the management fee.
+  choices:
+  - option-1
+  - option-2
+  - option-3
+- id: n3-01-property-condition-sb
+  type: sentence_builder
+  prompt: Build a sentence meaning (I am looking for conditions such as properties near the station).
+  target:
+    kanji: 私は駅に近い物件といった条件を探しています。
+    hiragana: わたしはえきちかいぶっけんといったじょうけんをさがしています。
+    romaji: watashi ha eki ni chikai bukken toitta jouken wo sagashi teimasu.
+    english: I am looking for conditions such as properties close to the station.
+  tokens:
+  - id: watashi-ha
+    line:
+      kanji: 私は
+      hiragana: わたしは
+      romaji: watashi ha
+      english: I
+  - id: eki-ni-chikai
+    line:
+      kanji: 駅に近い
+      hiragana: えきちかい
+      romaji: eki ni chikai
+      english: near the station
+  - id: bukken
+    line:
+      kanji: 物件
+      hiragana: ぶっけん
+      romaji: bukken
+      english: property
+  - id: toitta
+    line:
+      kanji: といった
+      hiragana: といった
+      romaji: toitta
+      english: such as
+  - id: jouken-wo
+    line:
+      kanji: 条件を
+      hiragana: じょうけんを
+      romaji: jouken wo
+      english: conditions
+  - id: sagashiteimasu
+    line:
+      kanji: 探しています
+      hiragana: さがしています
+      romaji: sagashi teimasu
+      english: am looking for
+  correctOrder:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  solutionTokenIds:
+  - watashi-ha
+  - eki-ni-chikai
+  - bukken
+  - toitta
+  - jouken-wo
+  - sagashiteimasu
+  feedback: Correct. The pattern (A to itta B) means (B such as A).
+- id: n3-01-deposit-reikin-ps
+  type: particle_sniper
+  prompt: Choose the correct particle for the sentence (The deposit [gap] key money is required).
+  target:
+    kanji: 敷金と礼金は必要です。
+    hiragana: しききんとれいきんはひつようです。
+    romaji: shikikin to reikin ha hitsuyou desu.
+    english: The deposit and key money are required.
+  beforeGap:
+    kanji: 敷金
+    hiragana: しききん
+    romaji: shikikin
+    english: deposit
+  afterGap:
+    kanji: 礼金
+    hiragana: れいきん
+    romaji: reikin
+    english: key money
+  choices:
+  - id: opt-wa
+    particle: は
+    romaji: ha
+    isCorrect: false
+    explanation: は marks the topic.
+    feedback: Incorrect.
+  - id: opt-to
+    particle: と
+    romaji: to
+    isCorrect: true
+    explanation: と is used to list items.
+    feedback: Correct. (A to B) means (A and B).
+  - id: opt-ga
+    particle: が
+    romaji: ga
+    isCorrect: false
+    explanation: が marks the subject.
+    feedback: Incorrect.
+- id: n3-01-viewing-dialogue
+  type: dialogue_branch
+  prompt: You want to schedule a viewing. What should you say?
+  openingNodeId: node-start
+  nodes:
+  - id: node-start
+    speaker: You
+    line:
+      kanji: すみません、新しい部屋を探しているのですが。
+      hiragana: すみません、あたらしいへやをさがしているのですが。
+      romaji: sumimasen , atarashii heya wo sagashi teirunodesuga.
+      english: Excuse me, I am looking for a new room.
+    choices:
+    - id: choice-correct
+      response:
+        kanji: 駅に近い物件といった条件でお願いします。
+        hiragana: えきちかいぶっけんといったじょうけんでおねがいします。
+        romaji: eki ni chikai bukken toitta jouken deo negai shimasu.
+        english: I'd like conditions such as properties near the station.
+      feedback: Correct. This uses the grammar point (といった) effectively.
+      nextNodeId: node-end
+      scoreModifier:
+        hearts: 1
+        xp: 15
+    - id: choice-wrong
+      response:
+        kanji: 駅に近い物件はありますか。
+        hiragana: えきちかいぶっけんはありますか。
+        romaji: eki ni chikai bukken haarimasuka.
+        english: Is there a property near the station?
+      feedback: While grammatically correct, it's less descriptive than using (といった).
+      nextNodeId: node-end
+      scoreModifier:
+        hearts: 1
+        xp: 5
+  - id: node-end
+    speaker: Staff
+    line:
+      kanji: はい、少々お待ちください。
+      hiragana: はい、しょうしょうおまちください。
+      romaji: hai , shoushou o machi kudasai.
+      english: Yes, please wait a moment.
+    choices: []
+- id: n3-01-surroundings-matrix
+  type: reading_matrix
+  prompt: Match the term to its definition.
+  passage:
+    - kanji: 部屋の周りに公園やスーパーがあるかどうかを確認します。
+      hiragana: へやのまわりにこうえんやスーパーがあるかどうかをかくにんします。
+      romaji: heya no mawari ni kouen ya suupaa ga aru ka douka wo kakunin shimasu.
+      english: Check whether there are parks or supermarkets around the room.
+    - kanji: 毎月払う家賃とは別に、管理会社に払うお金です。
+      hiragana: まいつきはらうやちんとはべつに、かんりがいしゃにはらうおかねです。
+      romaji: maitsuki harau yachin to wa betsuni, kanri kaisha ni harau okane desu.
+      english: Money paid to the management company separately from the monthly rent.
+  questions:
+    - id: q-surroundings
+      line:
+        kanji: 周辺環境
+        hiragana: しゅうへんかんきょう
+        romaji: shuuhenkankyou
+        english: Surrounding environment
+      prompt: Which definition matches this term?
+      options:
+        - id: opt1
+          choice:
+            kanji: 部屋の周りに公園やスーパーがあるかどうかを確認します。
+            hiragana: へやのまわりにこうえんやスーパーがあるかどうかをかくにんします。
+            romaji: heya no mawari ni kouen ya suupaa ga aru ka douka wo kakunin shimasu.
+            english: Check whether there are parks or supermarkets around the room.
+          isCorrect: true
+          feedback: Correct.
+        - id: opt2
+          choice:
+            kanji: 毎月払う家賃とは別に、管理会社に払うお金です。
+            hiragana: まいつきはらうやちんとはべつに、かんりがいしゃにはらうおかねです。
+            romaji: maitsuki harau yachin to wa betsuni, kanri kaisha ni harau okane desu.
+            english: Money paid to the management company separately from the monthly rent.
+          isCorrect: false
+          feedback: Incorrect.
+    - id: q-management-fee
+      line:
+        kanji: 管理費
+        hiragana: かんりひ
+        romaji: kanrihi
+        english: Management fee
+      prompt: Which definition matches this term?
+      options:
+        - id: opt1
+          choice:
+            kanji: 部屋の周りに公園やスーパーがあるかどうかを確認します。
+            hiragana: へやのまわりにこうえんやスーパーがあるかどうかをかくにんします。
+            romaji: heya no mawari ni kouen ya suupaa ga aru ka douka wo kakunin shimasu.
+            english: Check whether there are parks or supermarkets around the room.
+          isCorrect: false
+          feedback: Incorrect.
+        - id: opt2
+          choice:
+            kanji: 毎月払う家賃とは別に、管理会社に払うお金です。
+            hiragana: まいつきはらうやちんとはべつに、かんりがいしゃにはらうおかねです。
+            romaji: maitsuki harau yachin to wa betsuni, kanri kaisha ni harau okane desu.
+            english: Money paid to the management company separately from the monthly rent.
+          isCorrect: true
+          feedback: Correct.
+- id: n3-01-contrast-mc
+  type: multiple_choice
+  prompt: Choose the best way to say (In contrast to my previous room, this one is
+    big).
+  options:
+  - id: opt-1
+    choice:
+      kanji: 前の部屋は、ここは大きいです。
+      hiragana: まえのへやは、ここはおおきいです。
+      romaji: mae no heya ha , kokoha ookii desu.
+      english: My previous room is, this one is big.
+    isCorrect: false
+    feedback: This is a run-on sentence and not natural.
+  - id: opt-2
+    choice:
+      kanji: 前の部屋に対して、ここは大きいです。
+      hiragana: まえのへやにたいして、ここは大きいです。
+      romaji: mae no heya ni taishi te , kokoha ookii desu.
+      english: In contrast to my previous room, this one is big.
+    isCorrect: true
+    feedback: Correct. (に対して) is used for comparison/contrast.
+  - id: opt-3
+    choice:
+      kanji: 前の部屋で、ここは大きいです。
+      hiragana: まえのへやで、ここはおおきいです。
+      romaji: mae no heya de , kokoha ookii desu.
+      english: In my previous room, this one is big.
+    isCorrect: false
+    feedback: This doesn't express contrast.
+  choices:
+  - opt-1
+  - opt-2
+  - opt-3
+- id: n3-01-property-type-sb
+  type: sentence_builder
+  prompt: Build a sentence meaning (I want a property like a condo or an apartment).
+  target:
+    kanji: マンションやアパートといった物件を希望しています。
+    hiragana: まんしょんやあぱーとといったぶっけんをきぼうしています。
+    romaji: manshon ya apaato toitta bukken wo kibou shiteimasu.
+    english: I want a property like a condo or an apartment.
+  tokens:
+  - id: manshon-ya-apaato
+    line:
+      kanji: マンションやアパート
+      hiragana: まんしょんやあぱーと
+      romaji: manshon ya apaato
+      english: condo or apartment
+  - id: toitta
+    line:
+      kanji: といった
+      hiragana: といった
+      romaji: toitta
+      english: such as
+  - id: bukken-wo
+    line:
+      kanji: 物件を
+      hiragana: ぶっけんを
+      romaji: bukken wo
+      english: property (object)
+  - id: kibou-shiteimasu
+    line:
+      kanji: 希望しています
+      hiragana: きぼうしています
+      romaji: kibou shiteimasu
+      english: am hoping for
+  correctOrder:
+  - 0
+  - 1
+  - 2
+  - 3
+  solutionTokenIds:
+  - manshon-ya-apaato
+  - toitta
+  - bukken-wo
+  - kibou-shiteimasu
+  feedback: Correct. (A to itta B) means (B such as A).
+- id: n3-01-agent-fee-ps
+  type: particle_sniper
+  prompt: Choose the correct particle (Brokerage fee [gap] かかります).
+  target:
+    kanji: 仲介手数料はかかります。
+    hiragana: ちゅうかいてすうりょうはかかります。
+    romaji: chuukaitesuuryou ha kakarimasu.
+    english: Brokerage fee incurs a cost.
+  beforeGap:
+    kanji: 仲介手数料
+    hiragana: ちゅうかいてすうりょう
+    romaji: chuukaitesuuryou
+    english: brokerage fee
+  afterGap:
+    kanji: かかります
+    hiragana: かかります
+    romaji: kakarimasu
+    english: incurs a cost
+  choices:
+  - id: opt-wa
+    particle: は
+    romaji: ha
+    isCorrect: true
+    explanation: は marks the topic.
+    feedback: Correct.
+  - id: opt-ni
+    particle: に
+    romaji: ni
+    isCorrect: false
+    explanation: に is a direction/target.
+    feedback: Incorrect.
+  - id: opt-wo
+    particle: を
+    romaji: wo
+    isCorrect: false
+    explanation: を marks the object.
+    feedback: Incorrect.
+- id: n3-01-rent-comparison-mc
+  type: multiple_choice
+  prompt: Which sentence uses (に対して) correctly?
+  options:
+  - id: opt-1
+    choice:
+      kanji: 先生に対して、敬語を使います。
+      hiragana: せんせいにたいして、けいごをつかいます。
+      romaji: sensei ni taishi te , keigo wo tsukai masu.
+      english: Use honorifics towards the teacher.
+    isCorrect: true
+    feedback: Correct. Here it indicates the target of an action.
+  - id: opt-2
+    choice:
+      kanji: 先生は、敬語を使います。
+      hiragana: せんせいは、けいごをつかいます。
+      romaji: sensei ha , keigo wo tsukai masu.
+      english: The teacher uses honorifics.
+    isCorrect: false
+    feedback: This is a simple statement, not expressing "towards".
+  - id: opt-3
+    choice:
+      kanji: 先生に、敬語を使います。
+      hiragana: せんせいに、けいごをつかいます。
+      romaji: sensei ni , keigo wo tsukai masu.
+      english: I use honorifics to the teacher.
+    isCorrect: false
+    feedback: While not wrong, (に対して) is more formal and emphasizes the target.
+- id: n3-01-viewing-time-sb
+  type: sentence_builder
+  prompt: Build a sentence meaning (I'll decide while I'm viewing the room).
+  target:
+    kanji: 内見をするうちに、決めます。
+    hiragana: ないけんをするうちに、きめます。
+    romaji: naiken wo suru uchini, kime masu.
+    english: I'll decide while I'm viewing the room.
+  tokens:
+  - id: naiken-wo-suru
+    line:
+      kanji: 内見をする
+      hiragana: ないけんをする
+      romaji: naiken wo suru
+      english: while viewing
+  - id: uchini
+    line:
+      kanji: うちに
+      hiragana: うちに
+      romaji: uchini
+      english: while
+  - id: kime-masu
+    line:
+      kanji: 決めます。
+      hiragana: きめます。
+      romaji: kime masu.
+      english: will decide
+  correctOrder:
+  - 0
+  - 1
+  - 2
+  solutionTokenIds:
+  - naiken-wo-suru
+  - uchini
+  - kime-masu
+  feedback: Correct. (Verb dictionary form + うちに) means "while doing [verb]".

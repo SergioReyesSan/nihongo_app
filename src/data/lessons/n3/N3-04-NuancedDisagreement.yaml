@@ -1,0 +1,374 @@
+id: N3-04
+level: N3
+title: Nuanced Disagreement (慎重な異議)
+scenario: You are in a meeting or a social discussion and need to express a different
+  opinion or disagree politely without being rude.
+canDoStatements:
+- Express disagreement using polite, indirect language.
+- Offer an alternative perspective or suggestion.
+- Soften a refusal or a contradictory statement.
+culturalNotes: Direct disagreement can be seen as confrontational in Japanese culture.
+  Using phrases that acknowledge the other person's view before stating yours is crucial.
+grammarDetails:
+- pattern: ～かもしれない
+  meaning: Indicates a possibility.
+  example:
+    kanji: それは難しいかもしれません。
+    hiragana: それはむずかしいかもしれません。
+    romaji: soreha muzukashii kamoshiremasen.
+    english: That might be difficult.
+- pattern: ～とは限らない
+  meaning: Indicates that something is not necessarily the case.
+  example:
+    kanji: 高いものが良いとは限りません。
+    hiragana: たかいものがよいとはかぎりません。
+    romaji: takai monoga yoi toha kagiri masen.
+    english: Expensive things are not necessarily good.
+- pattern: ～のではないか
+  meaning: A polite way to express an opinion or a doubt (Is it not the case that...?).
+  example:
+    kanji: 間違っているのではないですか。
+    hiragana: まちがっているのではないですか。
+    romaji: machigatsu teirunodehanaidesuka.
+    english: Is it not the case that it is wrong?
+grammarPoints:
+- ～かもしれない
+- ～とは限らない
+- ～のではないか
+vocabulary:
+- kanji: 意見
+  hiragana: いけん
+  romaji: iken
+  english: opinion
+- kanji: 反対
+  hiragana: はんたい
+  romaji: hantai
+  english: opposition
+- kanji: 提案
+  hiragana: ていあん
+  romaji: teian
+  english: proposal
+- kanji: 同意
+  hiragana: どうい
+  romaji: doui
+  english: agreement
+- kanji: 慎重に
+  hiragana: しんちょうに
+  romaji: shinchou ni
+  english: carefully/cautiously
+- kanji: 検討する
+  hiragana: けんとうする
+  romaji: kentousu ru
+  english: to consider/examine
+- kanji: 難しい
+  hiragana: むずかしい
+  romaji: muzukashii
+  english: difficult
+- kanji: 別の
+  hiragana: べつの
+  romaji: betsuno
+  english: another/different
+- kanji: 可能性
+  hiragana: かのうせい
+  romaji: kanousei
+  english: possibility
+- kanji: 納得
+  hiragana: なっとく
+  romaji: nattoku
+  english: understanding/agreement
+practiceLines:
+- kanji: それは難しいかもしれません。
+  hiragana: それはむずかしいかもしれません。
+  romaji: soreha muzukashii kamoshiremasen.
+  english: That might be difficult.
+- kanji: 別の方法もあります。
+  hiragana: べつのほうほうもあります。
+  romaji: betsuno houhou moarimasu.
+  english: There are also other ways.
+- kanji: 意見が違います。
+  hiragana: いけんがちがいます。
+  romaji: iken ga chigai masu.
+  english: The opinions are different.
+- kanji: そうとは限りません。
+  hiragana: そうとはかぎりません。
+  romaji: soutoha kagiri masen.
+  english: That is not necessarily so.
+- kanji: 検討させてください。
+  hiragana: けんとうさせてください。
+  romaji: kentousa setekudasai.
+  english: Please let me consider it.
+- kanji: 少し慎重に考えるべきです。
+  hiragana: すこししんちょうにかんがえるべきです。
+  romaji: sukoshi shinchou ni kangae rubekidesu.
+  english: We should think about it a bit more carefully.
+- kanji: 別の可能性も考えましょう。
+  hiragana: べつのかのうせいもかんがえましょう。
+  romaji: betsuno kanousei mo kangae mashou.
+  english: Let's also consider other possibilities.
+- kanji: 確かにそうですが、しかし...
+  hiragana: たしかにそうですが、しかし...
+  romaji: tashikani soudesuga , shikashi...
+  english: Certainly that is true, but...
+- kanji: もしかしたら、間違っているのではないですか。
+  hiragana: もしかしたら、まちがっているのではないですか。
+  romaji: moshikashitara , machigatsu teirunodehanaidesuka.
+  english: Perhaps, is it not the case that it is wrong?
+- kanji: 提案に同意できません。
+  hiragana: ていあんにどういできません。
+  romaji: teian ni doui dekimasen.
+  english: I cannot agree to the proposal.
+activities:
+- id: n3-04-polite-disagreement-mc
+  type: multiple_choice
+  prompt: Choose the most polite way to disagree.
+  options:
+  - id: opt-1
+    choice:
+      kanji: いいえ、違います。
+      hiragana: いいえ、ちがいます。
+      romaji: iie , chigai masu.
+      english: No, you are wrong.
+    isCorrect: false
+    feedback: This is too direct and can be seen as rude.
+  - id: opt-2
+    choice:
+      kanji: 確かにそうですが、少し難しいかもしれません。
+      hiragana: たしかにそうですが、すこしむずかしいかもしれません。
+      romaji: tashikani soudesuga , sukoshi muzukashii kamoshiremasen.
+      english: Certainly that is true, but it might be a little difficult.
+    isCorrect: true
+    feedback: Correct. This acknowledges the other person's view before expressing
+      doubt.
+  - id: opt-3
+    choice:
+      kanji: それは間違いです。
+      hiragana: それはまちがいです。
+      romaji: soreha machigai desu.
+      english: That is a mistake.
+    isCorrect: false
+    feedback: Very blunt and confrontational.
+- id: n3-04-might-sb
+  type: sentence_builder
+  prompt: Build a sentence meaning (That might be difficult).
+  tokens:
+  - kanji: それは
+    hiragana: それは
+    romaji: soreha
+    english: That
+  - kanji: 難しい
+    hiragana: むずかしい
+    romaji: muzukashii
+    english: difficult
+  - kanji: かもしれません。
+    hiragana: かもしれません。
+    romaji: kamoshiremasen.
+    english: might be.
+  correctOrder:
+  - 0
+  - 1
+  - 2
+  feedback: Correct.
+- id: n3-04-agreement-ps
+  type: particle_sniper
+  prompt: Choose the correct particle (Agree [gap] a proposal).
+  gap:
+    beforeGap: 提案
+    afterGap: に同意します。
+  options:
+  - id: opt-ni
+    particle: に
+    romaji: ni
+    explanation: に marks the object of agreement.
+    feedback: Correct.
+  - id: opt-wo
+    particle: を
+    romaji: wo
+    explanation: を is for direct objects.
+    feedback: Incorrect.
+  - id: opt-ga
+    particle: が
+    romaji: ga
+    explanation: が marks the subject.
+    feedback: Incorrect.
+- id: n3-04-meeting-dialogue
+  type: dialogue_branch
+  prompt: Disagree with a proposal in a meeting.
+  dialogue:
+  - kanji: この計画で進めましょう。
+    hiragana: このけいかくですすめましょう。
+    romaji: kono keikaku de susume mashou.
+    english: Let's proceed with this plan.
+  - kanji: 提案ありがとうございます。しかし、少しリスクがあるのではないですか。
+    hiragana: ていあんありがとうございます。しかし、すこしりすくがあるのではないですか。
+    romaji: teian arigatougozaimasu. shikashi , sukoshi risuku gaarunodehanaidesuka.
+    english: Thank you for the proposal. However, is it not the case that there is
+      some risk?
+  branches:
+  - id: branch-correct
+    choice:
+      kanji: 確かに、その点については検討が必要です。
+      hiragana: たしかに、そのてんについてはけんとうがひつようです。
+      romaji: tashikani , sono ten nitsuiteha kentou ga hitsuyou desu.
+      english: Certainly, regarding that point, consideration is necessary.
+    isCorrect: true
+    feedback: Very professional and polite.
+  - id: branch-wrong
+    choice:
+      kanji: いいえ、それは間違いです。
+      hiragana: いいえ、それはまちがいです。
+      romaji: iie , soreha machigai desu.
+      english: No, that is a mistake.
+    isCorrect: false
+    feedback: Too blunt for a professional setting.
+- id: n3-04-terms-matrix
+  type: reading_matrix
+  prompt: Match the term to its definition.
+  passages:
+  - kanji: 別の方法を提案します。
+    hiragana: べつのほうほうをていあんします。
+    romaji: betsuno houhou wo teian shimasu.
+    english: I will propose another method.
+  - kanji: その意見に同意します。
+    hiragana: そのいけんにどういします。
+    romaji: sono iken ni doui shimasu.
+    english: I agree with that opinion.
+  lines:
+  - kanji: 提案
+    hiragana: ていあん
+    romaji: teian
+    english: proposal
+  - kanji: 同意
+    hiragana: どうい
+    romaji: doui
+    english: agreement
+  correctMapping:
+    0: 0
+    1: 1
+- id: n3-04-not-necessarily-mc
+  type: multiple_choice
+  prompt: Which sentence means (That is not necessarily true)?
+  options:
+  - id: opt-1
+    choice:
+      kanji: そうとは限りません。
+      hiragana: そうとはかぎりません。
+      romaji: soutoha kagiri masen.
+      english: That is not necessarily so.
+    isCorrect: true
+    feedback: Correct.
+  - id: opt-2
+    choice:
+      kanji: そうではありません。
+      hiragana: そうではありません。
+      romaji: soudehaarimasen.
+      english: That is not so.
+    isCorrect: false
+    feedback: This is a direct denial, not "not necessarily".
+  - id: opt-3
+    choice:
+      kanji: そうなはずです。
+      hiragana: そうなはずです。
+      romaji: sounahazudesu.
+      english: It should be so.
+    isCorrect: false
+    feedback: This means the opposite.
+- id: n3-04-consider-sb
+  type: sentence_builder
+  prompt: Build a sentence meaning (Please let me consider it).
+  tokens:
+  - kanji: 検討
+    hiragana: けんとう
+    romaji: kentou
+    english: consideration
+  - kanji: させて
+    hiragana: させて
+    romaji: sasete
+    english: let me do
+  - kanji: ください。
+    hiragana: ください。
+    romaji: kudasai.
+    english: please.
+  correctOrder:
+  - 0
+  - 1
+  - 2
+  feedback: Correct. (Verb causative form + kudasai) means "please let me do [verb]".
+- id: n3-04-possibility-ps
+  type: particle_sniper
+  prompt: Choose the correct particle (Different [gap] possibility).
+  gap:
+    beforeGap: 別の
+    afterGap: 可能性があります。
+  options:
+  - id: opt-no
+    particle: の
+    romaji: 'no'
+    explanation: の connects nouns.
+    feedback: Incorrect.
+  - id: opt-ni
+    particle: に
+    romaji: ni
+    explanation: に is a target/time.
+    feedback: Incorrect.
+  - id: opt-ga
+    particle: が
+    romaji: ga
+    explanation: が marks the subject/existence.
+    feedback: Correct. (Possibility exists).
+- id: n3-04-alternative-dialogue
+  type: dialogue_branch
+  prompt: Suggest an alternative.
+  dialogue:
+  - kanji: この方法はどうですか。
+    hiragana: このほうほうはどうですか。
+    romaji: kono houhou hadoudesuka.
+    english: How about this method?
+  - kanji: そうですね。でも、別の方法もあります。
+    hiragana: そうですね。でも、べつのほうほうもあります。
+    romaji: soudesune. demo , betsuno houhou moarimasu.
+    english: I see. But there are also other ways.
+  branches:
+  - id: branch-correct
+    choice:
+      kanji: では、その方法を検討しましょう。
+      hiragana: では、そのほうほうをけんとうしましょう。
+      romaji: deha , sono houhou wo kentoushi mashou.
+      english: Then, let's consider that method.
+    isCorrect: true
+    feedback: Natural follow-up.
+  - id: branch-wrong
+    choice:
+      kanji: いいえ、やりません。
+      hiragana: いいえ、やりません。
+      romaji: iie , yarimasen.
+      english: No, I won't do it.
+    isCorrect: false
+    feedback: Too blunt.
+- id: n3-04-is-it-not-mc
+  type: multiple_choice
+  prompt: Which sentence expresses (Is it not the case that...?) politely?
+  options:
+  - id: opt-1
+    choice:
+      kanji: 違うのではないですか。
+      hiragana: ちがうのではないですか。
+      romaji: chigau nodehanaidesuka.
+      english: Is it not the case that it's wrong?
+    isCorrect: true
+    feedback: Correct.
+  - id: opt-2
+    choice:
+      kanji: 違いますか。
+      hiragana: ちがいますか。
+      romaji: chigai masuka.
+      english: Are you wrong?
+    isCorrect: false
+    feedback: Too direct.
+  - id: opt-3
+    choice:
+      kanji: 違わないですか。
+      hiragana: ちがわないですか。
+      romaji: chigawa naidesuka.
+      english: Is it not wrong? (awkward)
+    isCorrect: false
+    feedback: Not idiomatic for this nuance.
