@@ -84,23 +84,50 @@ practiceLines:
   romaji: osusumewo tameshi temitekudasai.
 activities:
 - type: dialogue_branch
-  question:
-    kanji: レストランをおすすめしてください。
-    hiragana: レストランをおすすめしてください。
-    romaji: resutoran woosusumeshitekudasai.
-    english: Please recommend a restaurant.
-  choices:
-  - kanji: この店は人気があるので、行ってみてください。
-    hiragana: このみせはにんきがあるので、いってみてください。
-    romaji: kono mise ha ninki gaarunode , itte mitekudasai.
-    english: This shop is popular, so please try going.
-  - kanji: 混むので、予約をしてみてください。
-    hiragana: こむので、よやくをしてみてください。
-    romaji: komu node , yoyaku woshitemitekudasai.
-    english: It gets crowded, so please try making a reservation.
   id: n4-62-making-recommendations-act-0
-  prompt: Please complete the activity.
-  nodes: []
+  prompt: Please recommend a restaurant.
+  openingNodeId: n4-62-act-0-node-1
+  nodes:
+    - id: n4-62-act-0-node-1
+      speaker: User
+      line:
+        kanji: レストランをおすすめしてください。
+        hiragana: レストランをおすすめしてください。
+        romaji: resutoran woosusumeshitekudasai.
+        english: Please recommend a restaurant.
+      choices:
+        - id: n4-62-act-0-choice-1
+          response:
+            kanji: この店は人気があるので、行ってみてください。
+            hiragana: このみせはにんきがあるので、いってみてください。
+            romaji: kono mise ha ninki gaarunode , itte mitekudasai.
+            english: This shop is popular, so please try going.
+          nextNodeId: n4-62-act-0-node-2
+          feedback: Good recommendation!
+        - id: n4-62-act-0-choice-2
+          response:
+            kanji: 混むので、予約をしてみてください。
+            hiragana: こむので、よやくをしてみてください。
+            romaji: komu node , yoyaku woshitemitekudasai.
+            english: It gets crowded, so please try making a reservation.
+          nextNodeId: n4-62-act-0-node-3
+          feedback: That's a good idea too.
+    - id: n4-62-act-0-node-2
+      speaker: User
+      line:
+        kanji: (End of conversation)
+        hiragana: (End of conversation)
+        romaji: (End of conversation)
+        english: (End of conversation)
+      choices: []
+    - id: n4-62-act-0-node-3
+      speaker: User
+      line:
+        kanji: (End of conversation)
+        hiragana: (End of conversation)
+        romaji: (End of conversation)
+        english: (End of conversation)
+      choices: []
 - type: sentence_builder
   target:
     kanji: 公園をおすすめしてください。

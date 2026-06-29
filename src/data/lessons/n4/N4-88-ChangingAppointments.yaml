@@ -1,0 +1,418 @@
+id: N4-88
+level: N4
+title: Changing Appointments (予約日時の変更)
+scenario: Managing and changing appointments, such as rescheduling a booking for a
+  different time or date, using the '～にしてもいいですか' pattern.
+canDoStatements:
+- Use '～にしてもいいですか' to ask if a change to a specific time/date is acceptable.
+- Inquire about availability for different dates/times.
+- Communicate appointment changes politely in a service context.
+culturalNotes:
+- When rescheduling in Japan, it's important to state your reason (using '～ので') and
+  ask for the change politely to maintain good relations with the service provider.
+grammarDetails:
+- pattern: '[Noun/Time] + にしてもいいですか'
+  meaning: Is it okay to change to [something]? / Would [something] be okay?
+  example:
+    kanji: 金曜日の午後にしてもいいですか。
+    hiragana: きんようびのごごにしてもいいですか。
+    romaji: kinyoubi no gogo nishitemoiidesuka.
+    english: Is it okay to change it to Friday afternoon?
+  grammarPoints:
+  - appointment change
+vocabulary:
+- kanji: 予約
+  hiragana: よやく
+  romaji: yoyaku
+  english: reservation/appointment
+- kanji: 日時
+  hiragana: にちじ
+  romaji: nichiji
+  english: date and time
+- kanji: 変更
+  hiragana: へんこう
+  romaji: henkou
+  english: change
+- kanji: 都合
+  hiragana: つごう
+  romaji: tsugou
+  english: convenience/circumstances
+- kanji: 空いている
+  hiragana: あいている
+  romaji: ai teiru
+  english: is available/open
+- kanji: 確認
+  hiragana: かくにん
+  romaji: kakunin
+  english: confirmation
+- kanji: 金曜日
+  hiragana: きんようび
+  romaji: kinyoubi
+  english: Friday
+- kanji: 午後
+  hiragana: ごご
+  romaji: gogo
+  english: afternoon
+- kanji: 明日
+  hiragana: あした
+  romaji: ashita
+  english: tomorrow
+- kanji: 変更する
+  hiragana: へんこうする
+  romaji: henkou suru
+  english: to change
+practiceLines:
+- kanji: 金曜日の午後にしてもいいですか。
+  hiragana: きんようびのごごにしてもいいですか。
+  romaji: kinyoubi no gogo nishitemoiidesuka.
+  english: Is it okay to change it to Friday afternoon?
+- kanji: 明日に変更してもいいですか。
+  hiragana: あしたにへんこうしてもいいですか。
+  romaji: ashita ni henkou shitemoiidesuka.
+  english: Is it okay to change it to tomorrow?
+- kanji: 日時を変更したいんですが。
+  hiragana: にちじをへんこうしたいんですが。
+  romaji: nichiji wo henkou shitaindesuga.
+  english: I'd like to change the date and time...
+- kanji: 土曜日の午前中はどうですか。
+  hiragana: どようびのごぜんちゅうはどうですか。
+  romaji: doyoubi no gozenchuu hadoudesuka.
+  english: How about Saturday morning?
+- kanji: 予約が空いていますか。
+  hiragana: よやくがあいていますか。
+  romaji: yoyaku ga ai teimasuka.
+  english: Is the reservation available?
+- kanji: 都合が悪くなってしまいました。
+  hiragana: つごうがわるくなってしまいました。
+  romaji: tsugou ga waruku natteshimaimashita.
+  english: My circumstances have (unfortunately) become inconvenient.
+- kanji: 確認をお願いします。
+  hiragana: かくにんをおねがいします。
+  romaji: kakunin woo negai shimasu.
+  english: Please confirm.
+- kanji: 他の日時に変更できますか。
+  hiragana: ほかにちじにへんこうできますか。
+  romaji: hokano nichiji ni henkou dekimasuka.
+  english: Can I change it to another date and time?
+- kanji: 午後二時にしてもいいですか。
+  hiragana: ごごにじにしてもいいですか。
+  romaji: gogo niji nishitemoiidesuka.
+  english: Is it okay to change it to 2 PM?
+- kanji: 予約を確認してください。
+  hiragana: よやくをかくにんしてください。
+  romaji: yoyaku wo kakuninshi tekudasai.
+  english: Please confirm the reservation.
+activities:
+- id: n4-88-change-builder-1
+  type: sentence_builder
+  prompt: Build_ "Is it okay to change it to Friday afternoon?"
+  target:
+    kanji: 金曜日の午後にしてもいいですか。
+    hiragana: きんようびのごごにしてもいいですか。
+    romaji: kinyoubi no gogo nishitemoiidesuka.
+    english: Is it okay to change it to Friday afternoon?
+  tokens:
+  - id: kinyoubi-no-gogo
+    line:
+      kanji: 金曜日の午後に
+      hiragana: きんようびのごごに
+      romaji: kinyoubi no gogo ni
+      english: to Friday afternoon
+  - id: desu-ka
+    line:
+      kanji: ですか。
+      hiragana: ですか。
+      romaji: desuka.
+      english: '?'
+  solutionTokenIds:
+  - kinyoubi-no-gogo
+  - desu-ka
+- id: n4-88-availability-choice-1
+  type: multiple_choice
+  prompt: Which sentence asks if a time is available?
+  options:
+  - id: avail-correct
+    choice:
+      kanji: 明日の午後は空いていますか。
+      hiragana: あしたのごごはあいていますか。
+      romaji: ashita no gogo ha ai teimasuka.
+      english: Is tomorrow afternoon available?
+    isCorrect: true
+    feedback: Correct!
+  - id: avail-distractor-1
+    choice:
+      kanji: 明日の午後は空きます。
+      hiragana: あしたのごごはあきます。
+      romaji: ashita no gogo ha aki masu.
+      english: Tomorrow afternoon will open.
+    isCorrect: false
+    feedback: This is a statement, not a question.
+  - id: avail-distractor-2
+    choice:
+      kanji: 明日の午後は空いてください。
+      hiragana: あしたのごごはあいてください。
+      romaji: ashita no gogo ha ai tekudasai.
+      english: Please be available tomorrow afternoon.
+    isCorrect: false
+    feedback: This is a request.
+- id: n4-88-reason-sniper
+  type: particle_sniper
+  prompt: 'Select the correct particle: ''I''d like to change [the] date and time...'''
+  target:
+    kanji: 日時を変更したいんですが。
+    hiragana: にちじをへんこうしたいんですが。
+    romaji: nichiji wo henkou shitaindesuga.
+    english: I'd like to change the date and time...
+  beforeGap:
+    kanji: 日時
+    hiragana: にちじ
+    romaji: nichiji
+    english: date and time
+  afterGap:
+    kanji: を変更したいんですが。
+    hiragana: をへんこうしたいんですが。
+    romaji: wo henkou shitaindesuga.
+    english: want to change...
+  choices:
+  - particle: を
+    romaji: wo
+    isCorrect: true
+    explanation: Correct! を marks the date and time as the object of the change.
+    id: n4-88-sniper-0
+    feedback: Correct!
+  - particle: が
+    romaji: ga
+    isCorrect: false
+    explanation: が marks the subject.
+    id: n4-88-sniper-1
+    feedback: Try again.
+- id: n4-88-reschedule-dialogue
+  type: dialogue_branch
+  prompt: Rescheduling an appointment.
+  openingNodeId: node-start
+  nodes:
+  - id: node-start
+    speaker: You
+    line:
+      kanji: 予約の日時を変更したいんですが。
+      hiragana: よやくのにちじをへんこうしたいんですが。
+      romaji: yoyaku no nichiji wo henkou shitaindesuga.
+      english: I'd like to change the appointment date and time...
+    choices:
+    - id: choice-ask-when
+      response:
+        kanji: いつが空いていますか。
+        hiragana: いつがあいていますか。
+        romaji: itsuga ai teimasuka.
+        english: When is available?
+      feedback: Good.
+      nextNodeId: node-end
+      scoreModifier:
+        hearts: 1
+        xp: 10
+    - id: choice-suggest
+      response:
+        kanji: 明日の午後にしてもいいですか。
+        hiragana: あしたのごごにしてもいいですか。
+        romaji: ashita no gogo nishitemoiidesuka.
+        english: Is it okay to change it to tomorrow afternoon?
+      feedback: Proactive!
+      nextNodeId: node-end
+      scoreModifier:
+        hearts: 1
+        xp: 15
+  - id: node-end
+    speaker: Staff
+    line:
+      kanji: 確認して、また連絡します。
+      hiragana: かくにんして、またれんらくします。
+      romaji: kakuninshi te , mata renraku shimasu.
+      english: I will check and contact you again.
+    choices: []
+- id: n4-88-availability-reading
+  type: reading_matrix
+  prompt: Read the availability info and answer.
+  passage:
+  - kanji: 土曜日の午後は予約がいっぱいです。
+    hiragana: どようびのごごはよやくがいっぱいです。
+    romaji: doyoubi no gogo ha yoyaku gaippaidesu.
+    english: Saturday afternoon is fully booked.
+  - kanji: 日曜日は空いています。
+    hiragana: にちようびはあいています。
+    romaji: nichiyoubi ha ai teimasu.
+    english: Sunday is available.
+  questions:
+  - id: read-q1
+    prompt: When is it fully booked?
+    line:
+      kanji: いつ予約がいっぱいですか。
+      hiragana: いつよやくがいっぱいですか。
+      romaji: itsu yoyaku gaippaidesuka.
+      english: When is it fully booked?
+    options:
+    - id: opt-sat
+      choice:
+        kanji: 土曜日
+        hiragana: どようび
+        romaji: doyoubi
+        english: Saturday
+      isCorrect: true
+      feedback: Correct!
+    - id: opt-sun
+      choice:
+        kanji: 日曜日
+        hiragana: にちようび
+        romaji: nichiyoubi
+        english: Sunday
+      isCorrect: false
+      feedback: Incorrect.
+- id: n4-88-change-to-2pm-builder
+  type: sentence_builder
+  prompt: Build_ "Is it okay to change it to 2 PM?"
+  target:
+    kanji: 午後二時にしてもいいですか。
+    hiragana: ごごにじにしてもいいですか。
+    romaji: gogo niji nishitemoiidesuka.
+    english: Is it okay to change it to 2 PM?
+  tokens:
+  - id: gogo-ni-ji
+    line:
+      kanji: 午後二時に
+      hiragana: ごごにじに
+      romaji: gogo niji ni
+      english: to 2 PM
+  - id: shite-mo-ii
+    line:
+      kanji: してもいい
+      hiragana: してもいい
+      romaji: shitemo ii
+      english: is it okay to
+  - id: desu-ka
+    line:
+      kanji: ですか。
+      hiragana: ですか。
+      romaji: desuka.
+      english: '?'
+  solutionTokenIds:
+  - gogo-ni-ji
+  - shite-mo-ii
+  - desu-ka
+- id: n4-88-reason-choice
+  type: multiple_choice
+  prompt: Why do you want to change the appointment?
+  options:
+  - id: reason-correct
+    choice:
+      kanji: 都合が悪くなったので、変更したいです。
+      hiragana: つごうがわるくなったので、へんこうしたいです。
+      romaji: tsugou ga waruku nattanode , henkou shitaidesu.
+      english: Because my circumstances have become inconvenient, I want to change
+        it.
+    isCorrect: true
+    feedback: Correct!
+  - id: reason-distractor-1
+    choice:
+      kanji: 都合が悪いです。
+      hiragana: つごうがわるいです。
+      romaji: tsugou ga warui desu.
+      english: It is inconvenient.
+    isCorrect: false
+    feedback: This is a statement, not an explanation with 'node'.
+  - id: reason-distractor-2
+    choice:
+      kanji: 都合が悪くなりました。
+      hiragana: つごうがわるくなりました。
+      romaji: tsugou ga waruku narimashita.
+      english: It became inconvenient.
+    isCorrect: false
+    feedback: This is just a past tense statement.
+- id: n4-88-confirmation-sniper
+  type: particle_sniper
+  prompt: 'Select the correct particle: ''Confirm [the] reservation.'''
+  target:
+    kanji: 予約を確認してください。
+    hiragana: よやくをかくにんしてください。
+    romaji: yoyaku wo kakuninshi tekudasai.
+    english: Please confirm the reservation.
+  beforeGap:
+    kanji: 予約
+    hiragana: よやく
+    romaji: yoyaku
+    english: reservation
+  afterGap:
+    kanji: を確認してください。
+    hiragana: をかくにんしてください。
+    romaji: wo kakuninshi tekudasai.
+    english: please confirm.
+  choices:
+  - particle: を
+    romaji: wo
+    isCorrect: true
+    explanation: Correct! を marks the reservation as the object.
+    id: n4-88-sniper-0
+    feedback: Correct!
+  - particle: が
+    romaji: ga
+    isCorrect: false
+    explanation: が marks the subject.
+    id: n4-88-sniper-1
+    feedback: Try again.
+- id: n4-88-change-date-time-builder
+  type: sentence_builder
+  prompt: Build_ "I want to change the date and time."
+  target:
+    kanji: 日時を変更したいです。
+    hiragana: にちじをへんこうしたいです。
+    romaji: nichiji wo henkou shitaidesu.
+    english: I want to change the date and time.
+  tokens:
+  - id: nichiji-o
+    line:
+      kanji: 日時を
+      hiragana: にちじを
+      romaji: nichiji wo
+      english: the date and time (object)
+  - id: henkou-shitai
+    line:
+      kanji: 変更したい
+      hiragana: へんこうしたい
+      romaji: henkou shitai
+      english: want to change
+  - id: desu
+    line:
+      kanji: です。
+      hiragana: です。
+      romaji: desu.
+      english: it is.
+  solutionTokenIds:
+  - nichiji-o
+  - henkou-shitai
+  - desu
+- id: n4-88-free-choice
+  type: multiple_choice
+  prompt: Which sentence asks if someone is free?
+  options:
+  - id: avail-correct-2
+    choice:
+      kanji: 明日の午後は空いていますか。
+      hiragana: あしたのごごはあいていますか。
+      romaji: ashita no gogo ha ai teimasuka.
+      english: Is tomorrow afternoon available?
+    isCorrect: true
+    feedback: Correct!
+  - id: avail-distractor-1-2
+    choice:
+      kanji: 明日の午後は空きます。
+      hiragana: あしたのごごはあきます。
+      romaji: ashita no gogo ha aki masu.
+      english: Tomorrow afternoon will open.
+    isCorrect: false
+    feedback: This is a statement, not a question.
+  - id: avail-distractor-2-2
+    choice:
+      kanji: 明日の午後は空いてください。
+      hiragana: あしたのごごはあいてください。
+      romaji: ashita no gogo ha ai tekudasai.
+      english: Please be available tomorrow afternoon.
+    isCorrect: false
+    feedback: This is a request.

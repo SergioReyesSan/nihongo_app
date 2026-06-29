@@ -1,0 +1,421 @@
+id: N4-86
+level: N4
+title: 'N4 Review: Problems & Explanations (N4総復習：問題説明)'
+scenario: A review of N4 grammar used to explain problems, accidents, and reasons,
+  such as expressing regret or explaining why something happened.
+canDoStatements:
+- Use '～てしまいました' to express accidental or regrettable actions.
+- Use '～ので' to explain the reason behind a problem.
+- Use '～そうです' to describe how something looks or to report information.
+- Explain errors or mistakes clearly in social or professional settings.
+culturalNotes:
+- In Japan, when explaining a mistake or an accident, it's common to use '～てしまいました'
+  to show that the action was unintentional and that you feel regret.
+grammarDetails:
+- pattern: ～てしまいました (regret), ～ので (reason), ～そうです (appearance/report)
+  meaning: did unintentionally/regrettably, because..., looks like...
+  example:
+    kanji: 財布を忘れてしまいました。
+    hiragana: さいふをわすれてしまいました。
+    romaji: saifu wo wasure teshimaimashita.
+    english: I accidentally forgot my wallet.
+grammarPoints:
+- regret, reason, appearance/report
+vocabulary:
+- kanji: 壊れる
+  hiragana: こわれる
+  romaji: koware ru
+  english: to break
+- kanji: 遅れる
+  hiragana: おくれる
+  romaji: okure ru
+  english: to be late
+- kanji: 間違える
+  hiragana: まちがえる
+  romaji: machigae ru
+  english: to make a mistake
+- kanji: 困る
+  hiragana: こまる
+  romaji: komaru
+  english: to be troubled/in trouble
+- kanji: 連絡
+  hiragana: れんらく
+  romaji: renraku
+  english: contact/notice
+- kanji: 確認
+  hiragana: かくにん
+  romaji: kakunin
+  english: confirmation
+- kanji: 間違い
+  hiragana: まちがい
+  romaji: machigai
+  english: mistake
+- kanji: 財布
+  hiragana: さいふ
+  romaji: saifu
+  english: wallet
+- kanji: 故障
+  hiragana: こしょう
+  romaji: koshou
+  english: breakdown/failure
+- kanji: 返す
+  hiragana: かえす
+  romaji: kaesu
+  english: to return
+practiceLines:
+- kanji: 財布を忘れてしまいました。
+  hiragana: さいふをわすれてしまいました。
+  romaji: saifu wo wasure teshimaimashita.
+  english: I accidentally forgot my wallet.
+- kanji: パソコンが壊れてしまいました。
+  hiragana: ぱそこんがこわれてしまいました。
+  romaji: pasokon ga koware teshimaimashita.
+  english: The computer broke (accidentally).
+- kanji: 電車が遅れるので、遅刻しました。
+  hiragana: でんしゃがおくれるので、ちこくしました。
+  romaji: densha ga okure runode , chikoku shimashita.
+  english: Because the train was late, I was late.
+- kanji: 間違いがありました。
+  hiragana: まちがいがありました。
+  romaji: machigai gaarimashita.
+  english: There was a mistake.
+- kanji: 困っています。
+  hiragana: こまっています。
+  romaji: komatsu teimasu.
+  english: I am in trouble.
+- kanji: 連絡してください。
+  hiragana: れんらくしてください。
+  romaji: renraku shitekudasai.
+  english: Please contact [me].
+- kanji: 確認が必要です。
+  hiragana: かくにんがひつようです。
+  romaji: kakunin ga hitsuyou desu.
+  english: Confirmation is necessary.
+- kanji: 故障しているようです。
+  hiragana: こしょうしているようです。
+  romaji: koshou shiteiruyoudesu.
+  english: It seems to be broken.
+- kanji: 鍵をなくしてしまいました。
+  hiragana: かぎをなくしてしまいました。
+  romaji: kagi wonakushiteshimaimashita.
+  english: I accidentally lost my keys.
+- kanji: 理由を説明します。
+  hiragana: りゆうをせつめいします。
+  romaji: riyuu wo setsumeishi masu.
+  english: I will explain the reason.
+activities:
+- id: n4-86-regret-choice
+  type: multiple_choice
+  prompt: Which sentence expresses a regrettable/accidental action?
+  options:
+  - id: regret-correct
+    choice:
+      kanji: 財布を忘れてしまいました。
+      hiragana: さいふをわすれてしまいました。
+      romaji: saifu wo wasure teshimaimashita.
+      english: I accidentally forgot my wallet.
+    isCorrect: true
+    feedback: Correct!
+  - id: regret-distractor-1
+    choice:
+      kanji: 財布を忘れます。
+      hiragana: さいふをわすれます。
+      romaji: saifu wo wasure masu.
+      english: I will forget my wallet.
+    isCorrect: false
+    feedback: This is a simple future/habitual statement.
+  - id: regret-distractor-2
+    choice:
+      kanji: 財布を忘れました。
+      hiragana: さいふをわすれました。
+      romaji: saifu wo wasure mashita.
+      english: I forgot my wallet.
+    isCorrect: false
+    feedback: This is a factual past action, but lacks the nuance of regret/accident.
+- id: n4-86-reason-builder
+  type: sentence_builder
+  prompt: Build_ "I was late because the train was late."
+  target:
+    kanji: 電車が遅れたので、遅刻しました。
+    hiragana: でんしゃがおくれたので、ちこくしました。
+    romaji: densha ga okure tanode , chikoku shimashita.
+    english: Because the train was late, I was late.
+  tokens:
+  - id: densha-ga-okureta
+    line:
+      kanji: 電車が遅れた
+      hiragana: でんしゃがおくれた
+      romaji: densha ga okure ta
+      english: the train was late
+  - id: node-chikoku
+    line:
+      kanji: ので、遅刻
+      hiragana: ので、ちこく
+      romaji: node , chikoku
+      english: because, lateness
+  - id: shimashita
+    line:
+      kanji: しました。
+      hiragana: しました。
+      romaji: shimashita.
+      english: did.
+  solutionTokenIds:
+  - densha-ga-okureta
+  - node-chikoku
+  - shimashita
+  feedback: Correct!
+- id: n4-86-mistake-sniper
+  type: particle_sniper
+  prompt: 'Select the correct particle: ''There was [a] mistake.'''
+  target:
+    kanji: 間違いがありました。
+    hiragana: まちがいがありました。
+    romaji: machigai gaarimashita.
+    english: There was a mistake.
+  beforeGap:
+    kanji: 間違い
+    hiragana: まちがい
+    romaji: machigai
+    english: mistake
+  afterGap:
+    kanji: がありました。
+    hiragana: がありました。
+    romaji: gaarimashita.
+    english: there was.
+  choices:
+  - particle: が
+    romaji: ga
+    isCorrect: true
+    explanation: Correct! が marks the subject (the mistake) that existed.
+    id: n4-86-sniper-0
+    feedback: Correct!
+  - particle: を
+    romaji: wo
+    isCorrect: false
+    explanation: を marks an object of an action.
+    id: n4-86-sniper-1
+    feedback: Try again.
+- id: n4-86-broken-dialogue
+  type: dialogue_branch
+  prompt: Reporting a broken item.
+  openingNodeId: node-start
+  nodes:
+  - id: node-start
+    speaker: You
+    line:
+      kanji: すみません、パソコンが壊れてしまいました。
+      hiragana: すみません、ぱそこんがこわれてしまいました。
+      romaji: sumimasen , pasokon ga koware teshimaimashita.
+      english: Excuse me, my computer broke (accidentally).
+    choices:
+    - id: choice-ask-help
+      response:
+        kanji: どうすればいいですか。
+        hiragana: どうすればいいですか。
+        romaji: dousurebaiidesuka.
+        english: What should I do?
+      feedback: Good.
+      nextNodeId: node-end
+      scoreModifier:
+        hearts: 1
+        xp: 10
+    - id: choice-apology
+      response:
+        kanji: 申し訳ありません。
+        hiragana: もうしわけありません。
+        romaji: moushiwake arimasen.
+        english: I am very sorry.
+      feedback: Very polite.
+      nextNodeId: node-end
+      scoreModifier:
+        hearts: 1
+        xp: 5
+  - id: node-end
+    speaker: Clerk
+    line:
+      kanji: 確認しますので、待ってください。
+      hiragana: かくにんしますので、まってください。
+      romaji: kakuninshi masunode , matsu tekudasai.
+      english: I will check, so please wait.
+    choices: []
+- id: n4-86-appearance-reading
+  type: reading_matrix
+  prompt: Read the description and answer.
+  passage:
+  - kanji: この機械は故障しているようです。
+    hiragana: このきかいはこしょうしているようです。
+    romaji: kono kikai ha koshou shiteiruyoudesu.
+    english: It seems this machine is broken.
+  - kanji: 故障しているので、使えません。
+    hiragana: こしょうしているので、つかえません。
+    romaji: koshou shiteirunode , tsukae masen.
+    english: Because it is broken, it cannot be used.
+  questions:
+  - id: read-q1
+    prompt: Why can't the machine be used?
+    line:
+      kanji: どうして使えませんか。
+      hiragana: どうしてつかえませんか。
+      romaji: doushite tsukae masenka.
+      english: Why can't it be used?
+    options:
+    - id: opt-broken
+      choice:
+        kanji: 故障している
+        hiragana: こしょうしている
+        romaji: koshou shiteiru
+        english: Because it is broken
+      isCorrect: true
+      feedback: Correct!
+    - id: opt-other
+      choice:
+        kanji: 使いたくない
+        hiragana: つかいたくない
+        romaji: tsukai takunai
+        english: Because they don't want to use it
+      isCorrect: false
+      feedback: Incorrect.
+- id: n4-86-lost-builder
+  type: sentence_builder
+  prompt: Build_ "I accidentally lost my keys."
+  target:
+    kanji: 鍵をなくしてしまいました。
+    hiragana: かぎをなくしてしまいました。
+    romaji: kagi wonakushiteshimaimashita.
+    english: I accidentally lost my keys.
+  tokens:
+  - id: kagi-o
+    line:
+      kanji: 鍵を
+      hiragana: かぎを
+      romaji: kagi wo
+      english: the keys (object)
+  - id: nakushite-shimatta
+    line:
+      kanji: なくしてしま
+      hiragana: なくしてしま
+      romaji: nakushiteshima
+      english: lost (accidentally)
+  - id: shimashita
+    line:
+      kanji: いました。
+      hiragana: いました。
+      romaji: imashita.
+      english: (past tense)
+  solutionTokenIds:
+  - kagi-o
+  - nakushite-shimatta
+  - shimashita
+  feedback: Correct!
+- id: n4-86-reason-choice
+  type: multiple_choice
+  prompt: Which sentence explains a reason using '～ので'?
+  options:
+  - id: reason-correct
+    choice:
+      kanji: 忙しいので、連絡できません。
+      hiragana: いそがしいので、れんらくできません。
+      romaji: isogashii node , renraku dekimasen.
+      english: Because I am busy, I cannot contact [you].
+    isCorrect: true
+    feedback: Correct!
+  - id: reason-distractor-1
+    choice:
+      kanji: 忙しいです。
+      hiragana: いそがしいです。
+      romaji: isogashii desu.
+      english: I am busy.
+    isCorrect: false
+    feedback: This is just a statement.
+  - id: reason-distractor-2
+    choice:
+      kanji: 忙しいので、連絡してください。
+      hiragana: いそがしいので、れんらくしてください。
+      romaji: isogashii node , renraku shitekudasai.
+      english: Because I am busy, please contact me.
+    isCorrect: false
+    feedback: This is a request based on a reason, not just an explanation.
+- id: n4-86-trouble-sniper
+  type: particle_sniper
+  prompt: 'Select the correct particle: ''I am troubled [by] the mistake.'''
+  target:
+    kanji: 間違いで困っています。
+    hiragana: まちがいでこまっています。
+    romaji: machigai de komatsu teimasu.
+    english: I am troubled by the mistake.
+  beforeGap:
+    kanji: 間違い
+    hiragana: まちがい
+    romaji: machigai
+    english: mistake
+  afterGap:
+    kanji: で困っています。
+    hiragana: でこまっています。
+    romaji: de komatsu teimasu.
+    english: am troubled by.
+  choices:
+  - particle: で
+    romaji: de
+    isCorrect: true
+    explanation: Correct! で can indicate a cause or reason for a state/problem.
+    id: n4-86-sniper-0
+    feedback: Correct!
+  - particle: を
+    romaji: wo
+    isCorrect: false
+    explanation: を marks an object.
+    id: n4-86-sniper-1
+    feedback: Try again.
+- id: n4-86-explanation-builder
+  type: sentence_builder
+  prompt: Build_ "I will explain the reason."
+  target:
+    kanji: 理由を説明します。
+    hiragana: りゆうをせつめいします。
+    romaji: riyuu wo setsumeishi masu.
+    english: I will explain the reason.
+  tokens:
+  - id: riyuu-o
+    line:
+      kanji: 理由を
+      hiragana: りゆうを
+      romaji: riyuu wo
+      english: the reason (object)
+  - id: setsumei-shimasu
+    line:
+      kanji: 説明します。
+      hiragana: せつめいします。
+      romaji: setsumeishi masu.
+      english: will explain.
+  solutionTokenIds:
+  - riyuu-o
+  - setsumei-shimasu
+  feedback: Correct!
+- id: n4-86-broken-choice
+  type: multiple_choice
+  prompt: Which sentence means 'The machine is broken'?
+  options:
+  - id: broken-correct
+    choice:
+      kanji: 機械が壊れています。
+      hiragana: きかいがこわれています。
+      romaji: kikai ga koware teimasu.
+      english: The machine is broken.
+    isCorrect: true
+    feedback: Correct!
+  - id: broken-distractor-1
+    choice:
+      kanji: 機械を壊します。
+      hiragana: きかいをこわします。
+      romaji: kikai wo kowashi masu.
+      english: I will break the machine.
+    isCorrect: false
+    feedback: This is an active action.
+  - id: broken-distractor-2
+    choice:
+      kanji: 機械が壊れます。
+      hiragana: きかいがこわれます。
+      romaji: kikai ga koware masu.
+      english: The machine will break.
+    isCorrect: false
+    feedback: This is future tense.

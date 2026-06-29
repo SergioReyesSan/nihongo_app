@@ -85,23 +85,50 @@ practiceLines:
   romaji: shorui wonakushiteshimaimashita.
 activities:
 - type: dialogue_branch
-  question:
-    kanji: 交番で落とし物を報告してください。
-    hiragana: こうばんでおとしものをほうこくしてください。
-    romaji: kouban de otoshimono wo houkoku shitekudasai.
-    english: Report a lost item at the police box.
-  choices:
-  - kanji: 財布をなくしてしまいました。
-    hiragana: さいふをなくしてしまいました。
-    romaji: saifu wonakushiteshimaimashita.
-    english: I lost my wallet.
-  - kanji: 携帯を紛失してしまいました。
-    hiragana: けいたいをふんしつしてしまいました。
-    romaji: keitai wo funshitsu shiteshimaimashita.
-    english: I lost my mobile phone.
   id: n4-64-police-report-basics-act-0
-  prompt: Please complete the activity.
-  nodes: []
+  prompt: Report a lost item at the police box.
+  openingNodeId: n4-64-act-0-node-1
+  nodes:
+    - id: n4-64-act-0-node-1
+      speaker: User
+      line:
+        kanji: 交番で落とし物を報告してください。
+        hiragana: こうばんでおとしものをほうこくしてください。
+        romaji: kouban de otoshimono wo houkoku shitekudasai.
+        english: Report a lost item at the police box.
+      choices:
+        - id: n4-64-act-0-choice-1
+          response:
+            kanji: 財布をなくしてしまいました。
+            hiragana: さいふをなくしてしまいました。
+            romaji: saifu wonakushiteshimaimashita.
+            english: I lost my wallet.
+          nextNodeId: n4-64-act-0-node-2
+          feedback: Good report.
+        - id: n4-64-act-0-choice-2
+          response:
+            kanji: 携帯を紛失してしまいました。
+            hiragana: けいたいをふんしつしてしまいました。
+            romaji: keitai wo funshitsu shiteshimaimashita.
+            english: I lost my mobile phone.
+          nextNodeId: n4-64-act-0-node-3
+          feedback: Good report.
+    - id: n4-64-act-0-node-2
+      speaker: User
+      line:
+        kanji: (End of conversation)
+        hiragana: (End of conversation)
+        romaji: (End of conversation)
+        english: (End of conversation)
+      choices: []
+    - id: n4-64-act-0-node-3
+      speaker: User
+      line:
+        kanji: (End of conversation)
+        hiragana: (End of conversation)
+        romaji: (End of conversation)
+        english: (End of conversation)
+      choices: []
 - type: sentence_builder
   target:
     kanji: 財布をなくしてしまいました。

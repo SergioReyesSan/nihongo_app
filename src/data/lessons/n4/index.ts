@@ -31788,7 +31788,7 @@ export const N4_52_Lesson: Lesson = {
               "choice": {
                 "kanji": "十時",
                 "hiragana": "じゅうじ",
-                "english": 600,
+                "english": "600",
                 "romaji": "totoki"
               },
               "isCorrect": true,
@@ -31799,7 +31799,7 @@ export const N4_52_Lesson: Lesson = {
               "choice": {
                 "kanji": "三時",
                 "hiragana": "さんじ",
-                "english": 180,
+                "english": "180",
                 "romaji": "sanji"
               },
               "isCorrect": false,
@@ -37538,29 +37538,67 @@ export const n4_62_making_recommendations_Lesson: Lesson = {
   "activities": [
     {
       "type": "dialogue_branch",
-      "question": {
-        "kanji": "レストランをおすすめしてください。",
-        "hiragana": "レストランをおすすめしてください。",
-        "romaji": "resutoran woosusumeshitekudasai.",
-        "english": "Please recommend a restaurant."
-      },
-      "choices": [
+      "id": "n4-62-making-recommendations-act-0",
+      "prompt": "Please recommend a restaurant.",
+      "openingNodeId": "n4-62-act-0-node-1",
+      "nodes": [
         {
-          "kanji": "この店は人気があるので、行ってみてください。",
-          "hiragana": "このみせはにんきがあるので、いってみてください。",
-          "romaji": "kono mise ha ninki gaarunode , itte mitekudasai.",
-          "english": "This shop is popular, so please try going."
+          "id": "n4-62-act-0-node-1",
+          "speaker": "User",
+          "line": {
+            "kanji": "レストランをおすすめしてください。",
+            "hiragana": "レストランをおすすめしてください。",
+            "romaji": "resutoran woosusumeshitekudasai.",
+            "english": "Please recommend a restaurant."
+          },
+          "choices": [
+            {
+              "id": "n4-62-act-0-choice-1",
+              "response": {
+                "kanji": "この店は人気があるので、行ってみてください。",
+                "hiragana": "このみせはにんきがあるので、いってみてください。",
+                "romaji": "kono mise ha ninki gaarunode , itte mitekudasai.",
+                "english": "This shop is popular, so please try going."
+              },
+              "nextNodeId": "n4-62-act-0-node-2",
+              "feedback": "Good recommendation!"
+            },
+            {
+              "id": "n4-62-act-0-choice-2",
+              "response": {
+                "kanji": "混むので、予約をしてみてください。",
+                "hiragana": "こむので、よやくをしてみてください。",
+                "romaji": "komu node , yoyaku woshitemitekudasai.",
+                "english": "It gets crowded, so please try making a reservation."
+              },
+              "nextNodeId": "n4-62-act-0-node-3",
+              "feedback": "That's a good idea too."
+            }
+          ]
         },
         {
-          "kanji": "混むので、予約をしてみてください。",
-          "hiragana": "こむので、よやくをしてみてください。",
-          "romaji": "komu node , yoyaku woshitemitekudasai.",
-          "english": "It gets crowded, so please try making a reservation."
+          "id": "n4-62-act-0-node-2",
+          "speaker": "User",
+          "line": {
+            "kanji": "(End of conversation)",
+            "hiragana": "(End of conversation)",
+            "romaji": "(End of conversation)",
+            "english": "(End of conversation)"
+          },
+          "choices": []
+        },
+        {
+          "id": "n4-62-act-0-node-3",
+          "speaker": "User",
+          "line": {
+            "kanji": "(End of conversation)",
+            "hiragana": "(End of conversation)",
+            "romaji": "(End of conversation)",
+            "english": "(End of conversation)"
+          },
+          "choices": []
         }
-      ],
-      "id": "n4-62-making-recommendations-act-0",
-      "prompt": "Please complete the activity.",
-      "nodes": []
+      ]
     },
     {
       "type": "sentence_builder",
@@ -38222,13 +38260,13 @@ export const n4_63_lost_wallet_follow_up_Lesson: Lesson = {
               "kanji": "はい",
               "hiragana": "はい",
               "romaji": "hai",
-              "english": true
+              "english": "true"
             },
             {
               "kanji": "いいえ",
               "hiragana": "いいえ",
               "romaji": "iie",
-              "english": false
+              "english": "false"
             }
           ]
         }
@@ -38935,29 +38973,67 @@ export const n4_64_police_report_basics_Lesson: Lesson = {
   "activities": [
     {
       "type": "dialogue_branch",
-      "question": {
-        "kanji": "交番で落とし物を報告してください。",
-        "hiragana": "こうばんでおとしものをほうこくしてください。",
-        "romaji": "kouban de otoshimono wo houkoku shitekudasai.",
-        "english": "Report a lost item at the police box."
-      },
-      "choices": [
+      "id": "n4-64-police-report-basics-act-0",
+      "prompt": "Report a lost item at the police box.",
+      "openingNodeId": "n4-64-act-0-node-1",
+      "nodes": [
         {
-          "kanji": "財布をなくしてしまいました。",
-          "hiragana": "さいふをなくしてしまいました。",
-          "romaji": "saifu wonakushiteshimaimashita.",
-          "english": "I lost my wallet."
+          "id": "n4-64-act-0-node-1",
+          "speaker": "User",
+          "line": {
+            "kanji": "交番で落とし物を報告してください。",
+            "hiragana": "こうばんでおとしものをほうこくしてください。",
+            "romaji": "kouban de otoshimono wo houkoku shitekudasai.",
+            "english": "Report a lost item at the police box."
+          },
+          "choices": [
+            {
+              "id": "n4-64-act-0-choice-1",
+              "response": {
+                "kanji": "財布をなくしてしまいました。",
+                "hiragana": "さいふをなくしてしまいました。",
+                "romaji": "saifu wonakushiteshimaimashita.",
+                "english": "I lost my wallet."
+              },
+              "nextNodeId": "n4-64-act-0-node-2",
+              "feedback": "Good report."
+            },
+            {
+              "id": "n4-64-act-0-choice-2",
+              "response": {
+                "kanji": "携帯を紛失してしまいました。",
+                "hiragana": "けいたいをふんしつしてしまいました。",
+                "romaji": "keitai wo funshitsu shiteshimaimashita.",
+                "english": "I lost my mobile phone."
+              },
+              "nextNodeId": "n4-64-act-0-node-3",
+              "feedback": "Good report."
+            }
+          ]
         },
         {
-          "kanji": "携帯を紛失してしまいました。",
-          "hiragana": "けいたいをふんしつしてしまいました。",
-          "romaji": "keitai wo funshitsu shiteshimaimashita.",
-          "english": "I lost my mobile phone."
+          "id": "n4-64-act-0-node-2",
+          "speaker": "User",
+          "line": {
+            "kanji": "(End of conversation)",
+            "hiragana": "(End of conversation)",
+            "romaji": "(End of conversation)",
+            "english": "(End of conversation)"
+          },
+          "choices": []
+        },
+        {
+          "id": "n4-64-act-0-node-3",
+          "speaker": "User",
+          "line": {
+            "kanji": "(End of conversation)",
+            "hiragana": "(End of conversation)",
+            "romaji": "(End of conversation)",
+            "english": "(End of conversation)"
+          },
+          "choices": []
         }
-      ],
-      "id": "n4-64-police-report-basics-act-0",
-      "prompt": "Please complete the activity.",
-      "nodes": []
+      ]
     },
     {
       "type": "sentence_builder",
@@ -39599,7 +39675,9 @@ export const n4_65_insurance_questions_Lesson: Lesson = {
   ],
   "activities": [
     {
+      "id": "n4-65-insurance-questions-act-0",
       "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
       "question": {
         "kanji": "「事故があった場合」の意味は何ですか？",
         "hiragana": "「じこがあったばあい」のいみはなんですか？",
@@ -39608,56 +39686,44 @@ export const n4_65_insurance_questions_Lesson: Lesson = {
       },
       "options": [
         {
-          "kanji": "事故が起きた時",
-          "hiragana": "じこがおきたとき",
-          "romaji": "jiko ga oki ta toki",
-          "english": "When an accident occurs",
+          "id": "undefined-opt-0",
+          "isCorrect": true,
+          "feedback": "Correct!",
           "choice": {
             "kanji": "事故が起きた時",
             "hiragana": "じこがおきたとき",
-            "english": "When an accident occurs",
-            "romaji": "jiko ga oki ta toki"
-          },
-          "id": "undefined-opt-0",
-          "isCorrect": false,
-          "feedback": "N/A"
+            "romaji": "jiko ga oki ta toki",
+            "english": "When an accident occurs"
+          }
         },
         {
-          "kanji": "事故がなかった時",
-          "hiragana": "じこがなかったとき",
-          "romaji": "jiko ganakatta toki",
-          "english": "When there was no accident",
+          "id": "undefined-opt-1",
+          "isCorrect": false,
+          "feedback": "N/A",
           "choice": {
             "kanji": "事故がなかった時",
             "hiragana": "じこがなかったとき",
-            "english": "When there was no accident",
-            "romaji": "jiko ganakatta toki"
-          },
-          "id": "undefined-opt-1",
-          "isCorrect": false,
-          "feedback": "N/A"
+            "romaji": "jiko ganakatta toki",
+            "english": "When there was no accident"
+          }
         },
         {
-          "kanji": "事故を待っている時",
-          "hiragana": "じこをまっているとき",
-          "romaji": "jiko wo matsu teiru toki",
-          "english": "When waiting for an accident",
+          "id": "undefined-opt-2",
+          "isCorrect": false,
+          "feedback": "N/A",
           "choice": {
             "kanji": "事故を待っている時",
             "hiragana": "じこをまっているとき",
-            "english": "When waiting for an accident",
-            "romaji": "jiko wo matsu teiru toki"
-          },
-          "id": "undefined-opt-2",
-          "isCorrect": false,
-          "feedback": "N/A"
+            "romaji": "jiko wo matsu teiru toki",
+            "english": "When waiting for an accident"
+          }
         }
-      ],
-      "id": "n4-65-insurance-questions-act-0",
-      "prompt": "Please complete the activity."
+      ]
     },
     {
+      "id": "n4-65-insurance-questions-act-1",
       "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
       "question": {
         "kanji": "「書類が必要な場合」の意味は何ですか？",
         "hiragana": "「しょるいがひつようなばあい」のいみはなんですか？",
@@ -39666,56 +39732,44 @@ export const n4_65_insurance_questions_Lesson: Lesson = {
       },
       "options": [
         {
-          "kanji": "書類が不要な時",
-          "hiragana": "しょるいがふようなとき",
-          "romaji": "shorui ga fuyou na toki",
-          "english": "When documents are unnecessary",
+          "id": "undefined-opt-0",
+          "isCorrect": false,
+          "feedback": "N/A",
           "choice": {
             "kanji": "書類が不要な時",
             "hiragana": "しょるいがふようなとき",
-            "english": "When documents are unnecessary",
-            "romaji": "shorui ga fuyou na toki"
-          },
-          "id": "undefined-opt-0",
-          "isCorrect": false,
-          "feedback": "N/A"
+            "romaji": "shorui ga fuyou na toki",
+            "english": "When documents are unnecessary"
+          }
         },
         {
-          "kanji": "書類が必要な時",
-          "hiragana": "しょるいがひつようなとき",
-          "romaji": "shorui ga hitsuyou na toki",
-          "english": "When documents are required",
+          "id": "undefined-opt-1",
+          "isCorrect": true,
+          "feedback": "Correct!",
           "choice": {
             "kanji": "書類が必要な時",
             "hiragana": "しょるいがひつようなとき",
-            "english": "When documents are required",
-            "romaji": "shorui ga hitsuyou na toki"
-          },
-          "id": "undefined-opt-1",
-          "isCorrect": false,
-          "feedback": "N/A"
+            "romaji": "shorui ga hitsuyou na toki",
+            "english": "When documents are required"
+          }
         },
         {
-          "kanji": "書類を探している時",
-          "hiragana": "しょるいをさがしているとき",
-          "romaji": "shorui wo sagashi teiru toki",
-          "english": "When looking for documents",
+          "id": "undefined-opt-2",
+          "isCorrect": false,
+          "feedback": "N/A",
           "choice": {
             "kanji": "書類を探している時",
             "hiragana": "しょるいをさがしているとき",
-            "english": "When looking for documents",
-            "romaji": "shorui wo sagashi teiru toki"
-          },
-          "id": "undefined-opt-2",
-          "isCorrect": false,
-          "feedback": "N/A"
+            "romaji": "shorui wo sagashi teiru toki",
+            "english": "When looking for documents"
+          }
         }
-      ],
-      "id": "n4-65-insurance-questions-act-1",
-      "prompt": "Please complete the activity."
+      ]
     },
     {
+      "id": "n4-65-insurance-questions-act-2",
       "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
       "question": {
         "kanji": "「料金が違う場合」の意味は何ですか？",
         "hiragana": "「りょうきんがちがうばあい」のいみはなんですか？",
@@ -39724,56 +39778,44 @@ export const n4_65_insurance_questions_Lesson: Lesson = {
       },
       "options": [
         {
-          "kanji": "料金が同じな時",
-          "hiragana": "りょうきんがおなじとき",
-          "romaji": "ryoukin ga onaji na toki",
-          "english": "When the fee is the same",
+          "id": "undefined-opt-0",
+          "isCorrect": false,
+          "feedback": "N/A",
           "choice": {
             "kanji": "料金が同じな時",
             "hiragana": "りょうきんがおなじとき",
-            "english": "When the fee is the same",
-            "romaji": "ryoukin ga onaji na toki"
-          },
-          "id": "undefined-opt-0",
-          "isCorrect": false,
-          "feedback": "N/A"
+            "romaji": "ryoukin ga onaji na toki",
+            "english": "When the fee is the same"
+          }
         },
         {
-          "kanji": "料金が違う時",
-          "hiragana": "りょうきんがちがうとき",
-          "romaji": "ryoukin ga chigau toki",
-          "english": "When the fee is different",
+          "id": "undefined-opt-1",
+          "isCorrect": true,
+          "feedback": "Correct!",
           "choice": {
             "kanji": "料金が違う時",
             "hiragana": "りょうきんがちがうとき",
-            "english": "When the fee is different",
-            "romaji": "ryoukin ga chigau toki"
-          },
-          "id": "undefined-opt-1",
-          "isCorrect": false,
-          "feedback": "N/A"
+            "romaji": "ryoukin ga chigau toki",
+            "english": "When the fee is different"
+          }
         },
         {
-          "kanji": "料金を払う時",
-          "hiragana": "りょうきんをはらうとき",
-          "romaji": "ryoukin wo harau toki",
-          "english": "When paying the fee",
+          "id": "undefined-opt-2",
+          "isCorrect": false,
+          "feedback": "N/A",
           "choice": {
             "kanji": "料金を払う時",
             "hiragana": "りょうきんをはらうとき",
-            "english": "When paying the fee",
-            "romaji": "ryoukin wo harau toki"
-          },
-          "id": "undefined-opt-2",
-          "isCorrect": false,
-          "feedback": "N/A"
+            "romaji": "ryoukin wo harau toki",
+            "english": "When paying the fee"
+          }
         }
-      ],
-      "id": "n4-65-insurance-questions-act-2",
-      "prompt": "Please complete the activity."
+      ]
     },
     {
+      "id": "n4-65-insurance-questions-act-3",
       "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
       "question": {
         "kanji": "「申請が必要な場合」の意味は何ですか？",
         "hiragana": "「しんせいがひつようなばあい」のいみはなんですか？",
@@ -39782,56 +39824,44 @@ export const n4_65_insurance_questions_Lesson: Lesson = {
       },
       "options": [
         {
-          "kanji": "申請しなくていい時",
-          "hiragana": "しんせいしなくていいとき",
-          "romaji": "shinsei shinakuteii toki",
-          "english": "When you don't need to apply",
+          "id": "undefined-opt-0",
+          "isCorrect": false,
+          "feedback": "N/A",
           "choice": {
             "kanji": "申請しなくていい時",
             "hiragana": "しんせいしなくていいとき",
-            "english": "When you don't need to apply",
-            "romaji": "shinsei shinakuteii toki"
-          },
-          "id": "undefined-opt-0",
-          "isCorrect": false,
-          "feedback": "N/A"
+            "romaji": "shinsei shinakuteii toki",
+            "english": "When you don't need to apply"
+          }
         },
         {
-          "kanji": "申請が必要な時",
-          "hiragana": "しんせいがひつようなとき",
-          "romaji": "shinsei ga hitsuyou na toki",
-          "english": "When an application is necessary",
+          "id": "undefined-opt-1",
+          "isCorrect": true,
+          "feedback": "Correct!",
           "choice": {
             "kanji": "申請が必要な時",
             "hiragana": "しんせいがひつようなとき",
-            "english": "When an application is necessary",
-            "romaji": "shinsei ga hitsuyou na toki"
-          },
-          "id": "undefined-opt-1",
-          "isCorrect": false,
-          "feedback": "N/A"
+            "romaji": "shinsei ga hitsuyou na toki",
+            "english": "When an application is necessary"
+          }
         },
         {
-          "kanji": "申請を忘れた時",
-          "hiragana": "しんせいをわすれたとき",
-          "romaji": "shinsei wo wasure ta toki",
-          "english": "When you forgot to apply",
+          "id": "undefined-opt-2",
+          "isCorrect": false,
+          "feedback": "N/A",
           "choice": {
             "kanji": "申請を忘れた時",
             "hiragana": "しんせいをわすれたとき",
-            "english": "When you forgot to apply",
-            "romaji": "shinsei wo wasure ta toki"
-          },
-          "id": "undefined-opt-2",
-          "isCorrect": false,
-          "feedback": "N/A"
+            "romaji": "shinsei wo wasure ta toki",
+            "english": "When you forgot to apply"
+          }
         }
-      ],
-      "id": "n4-65-insurance-questions-act-3",
-      "prompt": "Please complete the activity."
+      ]
     },
     {
+      "id": "n4-65-insurance-questions-act-4",
       "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
       "question": {
         "kanji": "「対象外の場合」の意味は何ですか？",
         "hiragana": "「たいしょうがいのばあい」のいみはなんですか？",
@@ -39840,56 +39870,44 @@ export const n4_65_insurance_questions_Lesson: Lesson = {
       },
       "options": [
         {
-          "kanji": "対象に含まれる時",
-          "hiragana": "たいしょうにふくまれるとき",
-          "romaji": "taishou ni fukuma reru toki",
-          "english": "When it is included in the coverage",
+          "id": "undefined-opt-0",
+          "isCorrect": false,
+          "feedback": "N/A",
           "choice": {
             "kanji": "対象に含まれる時",
             "hiragana": "たいしょうにふくまれるとき",
-            "english": "When it is included in the coverage",
-            "romaji": "taishou ni fukuma reru toki"
-          },
-          "id": "undefined-opt-0",
-          "isCorrect": false,
-          "feedback": "N/A"
+            "romaji": "taishou ni fukuma reru toki",
+            "english": "When it is included in the coverage"
+          }
         },
         {
-          "kanji": "対象に含まれない時",
-          "hiragana": "たいしょうにふくまれないとき",
-          "romaji": "taishou ni fukuma renai toki",
-          "english": "When it is not included in the coverage",
+          "id": "undefined-opt-1",
+          "isCorrect": true,
+          "feedback": "Correct!",
           "choice": {
             "kanji": "対象に含まれない時",
             "hiragana": "たいしょうにふくまれないとき",
-            "english": "When it is not included in the coverage",
-            "romaji": "taishou ni fukuma renai toki"
-          },
-          "id": "undefined-opt-1",
-          "isCorrect": false,
-          "feedback": "N/A"
+            "romaji": "taishou ni fukuma renai toki",
+            "english": "When it is not included in the coverage"
+          }
         },
         {
-          "kanji": "対象を調べる時",
-          "hiragana": "たいしょうをしらべるとき",
-          "romaji": "taishou wo shirabe ru toki",
-          "english": "When checking the coverage",
+          "id": "undefined-opt-2",
+          "isCorrect": false,
+          "feedback": "N/A",
           "choice": {
             "kanji": "対象を調べる時",
             "hiragana": "たいしょうをしらべるとき",
-            "english": "When checking the coverage",
-            "romaji": "taishou wo shirabe ru toki"
-          },
-          "id": "undefined-opt-2",
-          "isCorrect": false,
-          "feedback": "N/A"
+            "romaji": "taishou wo shirabe ru toki",
+            "english": "When checking the coverage"
+          }
         }
-      ],
-      "id": "n4-65-insurance-questions-act-4",
-      "prompt": "Please complete the activity."
+      ]
     },
     {
+      "id": "n4-65-insurance-questions-act-5",
       "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
       "question": {
         "kanji": "「保険が必要な場合」の意味は何ですか？",
         "hiragana": "「ほけんがひつようなばあい」のいみはなんですか？",
@@ -39898,56 +39916,44 @@ export const n4_65_insurance_questions_Lesson: Lesson = {
       },
       "options": [
         {
-          "kanji": "保険が不要な時",
-          "hiragana": "ほけんがふようなとき",
-          "romaji": "hoken ga fuyou na toki",
-          "english": "When insurance is unnecessary",
+          "id": "undefined-opt-0",
+          "isCorrect": false,
+          "feedback": "N/A",
           "choice": {
             "kanji": "保険が不要な時",
             "hiragana": "ほけんがふようなとき",
-            "english": "When insurance is unnecessary",
-            "romaji": "hoken ga fuyou na toki"
-          },
-          "id": "undefined-opt-0",
-          "isCorrect": false,
-          "feedback": "N/A"
+            "romaji": "hoken ga fuyou na toki",
+            "english": "When insurance is unnecessary"
+          }
         },
         {
-          "kanji": "保険が必要な時",
-          "hiragana": "ほけんがひつようなとき",
-          "romaji": "hoken ga hitsuyou na toki",
-          "english": "When insurance is required",
+          "id": "undefined-opt-1",
+          "isCorrect": true,
+          "feedback": "Correct!",
           "choice": {
             "kanji": "保険が必要な時",
             "hiragana": "ほけんがひつようなとき",
-            "english": "When insurance is required",
-            "romaji": "hoken ga hitsuyou na toki"
-          },
-          "id": "undefined-opt-1",
-          "isCorrect": false,
-          "feedback": "N/A"
+            "romaji": "hoken ga hitsuyou na toki",
+            "english": "When insurance is required"
+          }
         },
         {
-          "kanji": "保険を解約する時",
-          "hiragana": "ほけんをかいやくするとき",
-          "romaji": "hoken wo kaiyaku suru toki",
-          "english": "When canceling insurance",
+          "id": "undefined-opt-2",
+          "isCorrect": false,
+          "feedback": "N/A",
           "choice": {
             "kanji": "保険を解約する時",
             "hiragana": "ほけんをかいやくするとき",
-            "english": "When canceling insurance",
-            "romaji": "hoken wo kaiyaku suru toki"
-          },
-          "id": "undefined-opt-2",
-          "isCorrect": false,
-          "feedback": "N/A"
+            "romaji": "hoken wo kaiyaku suru toki",
+            "english": "When canceling insurance"
+          }
         }
-      ],
-      "id": "n4-65-insurance-questions-act-5",
-      "prompt": "Please complete the activity."
+      ]
     },
     {
+      "id": "n4-65-insurance-questions-act-6",
       "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
       "question": {
         "kanji": "「書類をなくした場合」の意味は何ですか？",
         "hiragana": "「しょるいをなくしたばあい」のいみはなんですか？",
@@ -39956,56 +39962,44 @@ export const n4_65_insurance_questions_Lesson: Lesson = {
       },
       "options": [
         {
-          "kanji": "書類を見つけた時",
-          "hiragana": "しょるいをみつけたとき",
-          "romaji": "shorui wo mitsu keta toki",
-          "english": "When you found the documents",
+          "id": "undefined-opt-0",
+          "isCorrect": false,
+          "feedback": "N/A",
           "choice": {
             "kanji": "書類を見つけた時",
             "hiragana": "しょるいをみつけたとき",
-            "english": "When you found the documents",
-            "romaji": "shorui wo mitsu keta toki"
-          },
-          "id": "undefined-opt-0",
-          "isCorrect": false,
-          "feedback": "N/A"
+            "romaji": "shorui wo mitsu keta toki",
+            "english": "When you found the documents"
+          }
         },
         {
-          "kanji": "書類をなくした時",
-          "hiragana": "しょるいをなくしたとき",
-          "romaji": "shorui wonakushita toki",
-          "english": "When you lost the documents",
+          "id": "undefined-opt-1",
+          "isCorrect": true,
+          "feedback": "Correct!",
           "choice": {
             "kanji": "書類をなくした時",
             "hiragana": "しょるいをなくしたとき",
-            "english": "When you lost the documents",
-            "romaji": "shorui wonakushita toki"
-          },
-          "id": "undefined-opt-1",
-          "isCorrect": false,
-          "feedback": "N/A"
+            "romaji": "shorui wonakushita toki",
+            "english": "When you lost the documents"
+          }
         },
         {
-          "kanji": "書類を読んでいる時",
-          "hiragana": "しょるいをよんでいるとき",
-          "romaji": "shorui wo yonde iru toki",
-          "english": "When reading the documents",
+          "id": "undefined-opt-2",
+          "isCorrect": false,
+          "feedback": "N/A",
           "choice": {
             "kanji": "書類を読んでいる時",
             "hiragana": "しょるいをよんでいるとき",
-            "english": "When reading the documents",
-            "romaji": "shorui wo yonde iru toki"
-          },
-          "id": "undefined-opt-2",
-          "isCorrect": false,
-          "feedback": "N/A"
+            "romaji": "shorui wo yonde iru toki",
+            "english": "When reading the documents"
+          }
         }
-      ],
-      "id": "n4-65-insurance-questions-act-6",
-      "prompt": "Please complete the activity."
+      ]
     },
     {
+      "id": "n4-65-insurance-questions-act-7",
       "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
       "question": {
         "kanji": "「料金が払えない場合」の意味は何ですか？",
         "hiragana": "「りょうきんがはらえないばあい」のいみはなんですか？",
@@ -40014,114 +40008,90 @@ export const n4_65_insurance_questions_Lesson: Lesson = {
       },
       "options": [
         {
-          "kanji": "料金を払える時",
-          "hiragana": "りょうきんをはらえるとき",
-          "romaji": "ryoukin wo harae ru toki",
-          "english": "When you can pay the fee",
+          "id": "undefined-opt-0",
+          "isCorrect": false,
+          "feedback": "N/A",
           "choice": {
             "kanji": "料金を払える時",
             "hiragana": "りょうきんをはらえるとき",
-            "english": "When you can pay the fee",
-            "romaji": "ryoukin wo harae ru toki"
-          },
-          "id": "undefined-opt-0",
-          "isCorrect": false,
-          "feedback": "N/A"
+            "romaji": "ryoukin wo harae ru toki",
+            "english": "When you can pay the fee"
+          }
         },
         {
-          "kanji": "料金を払えない時",
-          "hiragana": "りょうきんをはらえないとき",
-          "romaji": "ryoukin wo harae nai toki",
-          "english": "When you cannot pay the fee",
+          "id": "undefined-opt-1",
+          "isCorrect": true,
+          "feedback": "Correct!",
           "choice": {
             "kanji": "料金を払えない時",
             "hiragana": "りょうきんをはらえないとき",
-            "english": "When you cannot pay the fee",
-            "romaji": "ryoukin wo harae nai toki"
-          },
-          "id": "undefined-opt-1",
-          "isCorrect": false,
-          "feedback": "N/A"
+            "romaji": "ryoukin wo harae nai toki",
+            "english": "When you cannot pay the fee"
+          }
         },
         {
-          "kanji": "料金が安い時",
-          "hiragana": "りょうきんがやすいとき",
-          "romaji": "ryoukin ga yasui toki",
-          "english": "When the fee is cheap",
+          "id": "undefined-opt-2",
+          "isCorrect": false,
+          "feedback": "N/A",
           "choice": {
             "kanji": "料金が安い時",
             "hiragana": "りょうきんがやすいとき",
-            "english": "When the fee is cheap",
-            "romaji": "ryoukin ga yasui toki"
-          },
-          "id": "undefined-opt-2",
-          "isCorrect": false,
-          "feedback": "N/A"
+            "romaji": "ryoukin ga yasui toki",
+            "english": "When the fee is cheap"
+          }
         }
-      ],
-      "id": "n4-65-insurance-questions-act-7",
-      "prompt": "Please complete the activity."
+      ]
     },
     {
+      "id": "n4-65-insurance-questions-act-8",
       "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
       "question": {
-        "kanji": "「事故があった場合」の意味は何ですか？",
-        "hiragana": "「じこがあったばあい」のいみはなんですか？",
-        "romaji": "( jiko gaatta baai ) no imi ha nande suka ？",
-        "english": "What does 'jiko ga atta baai' mean?"
+        "kanji": "事故が起きた場合、どうすればいいですか？",
+        "hiragana": "じこがおきたばあい、どうすればいいですか？",
+        "romaji": "jiko ga okita baai, dou sureba ii desu ka?",
+        "english": "What should I do in case of an accident?"
       },
       "options": [
         {
-          "kanji": "事故が起きた時",
-          "hiragana": "じこがおきたとき",
-          "romaji": "jiko ga oki ta toki",
-          "english": "When an accident occurs",
-          "choice": {
-            "kanji": "事故が起きた時",
-            "hiragana": "じこがおきたとき",
-            "english": "When an accident occurs",
-            "romaji": "jiko ga oki ta toki"
-          },
           "id": "undefined-opt-0",
-          "isCorrect": false,
-          "feedback": "N/A"
+          "isCorrect": true,
+          "feedback": "Correct!",
+          "choice": {
+            "kanji": "警察に連絡します。",
+            "hiragana": "けいさつにれんらくします。",
+            "romaji": "keisatsu ni renraku shimasu.",
+            "english": "I will contact the police."
+          }
         },
         {
-          "kanji": "事故がなかった時",
-          "hiragana": "じこがなかったとき",
-          "romaji": "jiko ganakatta toki",
-          "english": "When there was no accident",
-          "choice": {
-            "kanji": "事故がなかった時",
-            "hiragana": "じこがなかったとき",
-            "english": "When there was no accident",
-            "romaji": "jiko ganakatta toki"
-          },
           "id": "undefined-opt-1",
           "isCorrect": false,
-          "feedback": "N/A"
+          "feedback": "N/A",
+          "choice": {
+            "kanji": "事故を無視します。",
+            "hiragana": "じこをむしします。",
+            "romaji": "jiko wo mushi shimasu.",
+            "english": "I will ignore the accident."
+          }
         },
         {
-          "kanji": "事故を避けた時",
-          "hiragana": "じこをよけたとき",
-          "romaji": "jiko wo sake ta toki",
-          "english": "When you avoided an accident",
-          "choice": {
-            "kanji": "事故を避けた時",
-            "hiragana": "じこをよけたとき",
-            "english": "When you avoided an accident",
-            "romaji": "jiko wo sake ta toki"
-          },
           "id": "undefined-opt-2",
           "isCorrect": false,
-          "feedback": "N/A"
+          "feedback": "N/A",
+          "choice": {
+            "kanji": "警察を待ちます。",
+            "hiragana": "けいさつをまちます。",
+            "romaji": "keisatsu wo machimasu.",
+            "english": "I will wait for the police."
+          }
         }
-      ],
-      "id": "n4-65-insurance-questions-act-8",
-      "prompt": "Please complete the activity."
+      ]
     },
     {
+      "id": "n4-65-insurance-questions-act-9",
       "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
       "question": {
         "kanji": "「申請を忘れた場合」の意味は何ですか？",
         "hiragana": "「しんせいをわすれたばあい」のいみはなんですか？",
@@ -40130,53 +40100,39 @@ export const n4_65_insurance_questions_Lesson: Lesson = {
       },
       "options": [
         {
-          "kanji": "申請をした時",
-          "hiragana": "しんせいをしたとき",
-          "romaji": "shinsei woshita toki",
-          "english": "When you applied",
+          "id": "undefined-opt-0",
+          "isCorrect": false,
+          "feedback": "N/A",
           "choice": {
             "kanji": "申請をした時",
             "hiragana": "しんせいをしたとき",
-            "english": "When you applied",
-            "romaji": "shinsei woshita toki"
-          },
-          "id": "undefined-opt-0",
-          "isCorrect": false,
-          "feedback": "N/A"
+            "romaji": "shinsei wo shita toki",
+            "english": "When you applied"
+          }
         },
         {
-          "kanji": "申請を忘れた時",
-          "hiragana": "しんせいをわすれたとき",
-          "romaji": "shinsei wo wasure ta toki",
-          "english": "When you forgot to apply",
+          "id": "undefined-opt-1",
+          "isCorrect": true,
+          "feedback": "Correct!",
           "choice": {
             "kanji": "申請を忘れた時",
             "hiragana": "しんせいをわすれたとき",
-            "english": "When you forgot to apply",
-            "romaji": "shinsei wo wasure ta toki"
-          },
-          "id": "undefined-opt-1",
-          "isCorrect": false,
-          "feedback": "N/A"
+            "romaji": "shinsei wo wasure ta toki",
+            "english": "When you forgot to apply"
+          }
         },
         {
-          "kanji": "申請ができる時",
-          "hiragana": "しんせいができるとき",
-          "romaji": "shinsei gadekiru toki",
-          "english": "When you can apply",
+          "id": "undefined-opt-2",
+          "isCorrect": false,
+          "feedback": "N/A",
           "choice": {
             "kanji": "申請ができる時",
             "hiragana": "しんせいができるとき",
-            "english": "When you can apply",
-            "romaji": "shinsei gadekiru toki"
-          },
-          "id": "undefined-opt-2",
-          "isCorrect": false,
-          "feedback": "N/A"
+            "romaji": "shinsei gadekiru toki",
+            "english": "When you can apply"
+          }
         }
-      ],
-      "id": "n4-65-insurance-questions-act-9",
-      "prompt": "Please complete the activity."
+      ]
     }
   ],
   "scenario": {
@@ -40879,6 +40835,5901 @@ export const n4_66_canceling_services_Lesson: Lesson = {
     "hiragana": "けいやくをかいやくするためのてつづきをしましょう。",
     "romaji": "keiyaku wo kaiyaku surutameno tetsuzuki woshimashou.",
     "english": "Let's go through the procedure to cancel a contract."
+  }
+}
+
+export const n4_67_membership_changes_Lesson: Lesson = {
+  "id": "n4-67-membership-changes",
+  "title": {
+    "kanji": "会員情報の変更",
+    "hiragana": "かいいんじょうほうのへんこう",
+    "romaji": "kaiin jouhou no henkou",
+    "english": "Membership Changes"
+  },
+  "vocabulary": [
+    {
+      "kanji": "会員",
+      "hiragana": "かいいん",
+      "english": "member",
+      "romaji": "kaiin"
+    },
+    {
+      "kanji": "住所",
+      "hiragana": "じゅうしょ",
+      "english": "address",
+      "romaji": "juusho"
+    },
+    {
+      "kanji": "電話番号",
+      "hiragana": "でんわばんごう",
+      "english": "phone number",
+      "romaji": "denwabangou"
+    },
+    {
+      "kanji": "変更",
+      "hiragana": "へんこう",
+      "english": "change",
+      "romaji": "henkou"
+    },
+    {
+      "kanji": "登録",
+      "hiragana": "とうろく",
+      "english": "registration",
+      "romaji": "touroku"
+    },
+    {
+      "kanji": "確認",
+      "hiragana": "かくにん",
+      "english": "confirmation",
+      "romaji": "kakunin"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "～てください",
+      "explanation": {
+        "kanji": "相手に何かを依頼したり、指示したりする時に使います。",
+        "hiragana": "あいてになにかをいらいしたり、しじしたりするときにつかいます。",
+        "romaji": "aite ni nanika wo irai shitari , shiji shitarisuru tokini tsukai masu.",
+        "english": "Used when making a request or giving an instruction to someone."
+      },
+      "example": {
+        "kanji": "住所を書いてください。",
+        "hiragana": "じゅうしょをかいてください。",
+        "romaji": "juusho wo kai tekudasai.",
+        "english": "Please write your address."
+      }
+    }
+  ],
+  "practiceLines": [
+    {
+      "kanji": "住所を変更してください。",
+      "hiragana": "じゅうしょをへんこうしてください。",
+      "english": "Please change your address.",
+      "romaji": "juusho wo henkou shitekudasai."
+    },
+    {
+      "kanji": "電話番号を登録してください。",
+      "hiragana": "でんわばんごうをとうろくしてください。",
+      "english": "Please register your phone number.",
+      "romaji": "denwabangou wo touroku shitekudasai."
+    },
+    {
+      "kanji": "会員情報を確認してください。",
+      "hiragana": "かいいんじょうほうをかくにんしてください。",
+      "english": "Please confirm your membership information.",
+      "romaji": "kaiin jouhou wo kakuninshi tekudasai."
+    },
+    {
+      "kanji": "新しい住所を書いてください。",
+      "hiragana": "あたらしいじゅうしょをかいてください。",
+      "english": "Please write your new address.",
+      "romaji": "atarashii juusho wo kai tekudasai."
+    },
+    {
+      "kanji": "変更手続きをしてください。",
+      "hiragana": "へんこうてつづきをしてください。",
+      "english": "Please complete the change procedure.",
+      "romaji": "henkou tetsuzuki woshitekudasai."
+    },
+    {
+      "kanji": "名前を登録してください。",
+      "hiragana": "なまえをとうろくしてください。",
+      "english": "Please register your name.",
+      "romaji": "namae wo touroku shitekudasai."
+    },
+    {
+      "kanji": "番号を教えてください。",
+      "hiragana": "ばんごうをおしえてください。",
+      "english": "Please tell me the number.",
+      "romaji": "bangou wo oshie tekudasai."
+    },
+    {
+      "kanji": "登録内容を確認してください。",
+      "hiragana": "とうろくないようをかくにんしてください。",
+      "english": "Please confirm the registration details.",
+      "romaji": "tourokunaiyou wo kakuninshi tekudasai."
+    },
+    {
+      "kanji": "住所を変更してください。",
+      "hiragana": "じゅうしょをへんこうしてください。",
+      "english": "Please change your address.",
+      "romaji": "juusho wo henkou shitekudasai."
+    },
+    {
+      "kanji": "情報を入力してください。",
+      "hiragana": "じょうほうをにゅうりょくしてください。",
+      "english": "Please enter the information.",
+      "romaji": "jouhou wo nyuuryoku shitekudasai."
+    }
+  ],
+  "activities": [
+    {
+      "id": "n4-67-membership-changes-act-0",
+      "type": "particle_sniper",
+      "prompt": "Please complete the activity.",
+      "target": {
+        "kanji": "新しい住所を書いてください。",
+        "hiragana": "あたらしいじゅうしょをかいてください。",
+        "romaji": "atarashii juusho wo kaite kudasai.",
+        "english": "Please write your new address."
+      },
+      "beforeGap": {
+        "kanji": "新しい住所",
+        "hiragana": "あたらしいじゅうしょ",
+        "romaji": "atarashii juusho",
+        "english": "new address"
+      },
+      "afterGap": {
+        "kanji": "書いてください。",
+        "hiragana": "かいてください。",
+        "romaji": "kaite kudasai.",
+        "english": "please write."
+      },
+      "choices": [
+        {
+          "particle": "を",
+          "romaji": "wo",
+          "isCorrect": true,
+          "explanation": "を is the object particle.",
+          "id": "n4-67-membership-changes-act-0-choice-0",
+          "feedback": "N/A"
+        },
+        {
+          "particle": "に",
+          "romaji": "ni",
+          "isCorrect": false,
+          "explanation": "に is for direction or time.",
+          "id": "n4-67-membership-changes-act-0-choice-1",
+          "feedback": "N/A"
+        },
+        {
+          "particle": "が",
+          "romaji": "ga",
+          "isCorrect": false,
+          "explanation": "が is the subject particle.",
+          "id": "n4-67-membership-changes-act-0-choice-2",
+          "feedback": "N/A"
+        }
+      ]
+    },
+    {
+      "id": "n4-67-membership-changes-act-1",
+      "type": "particle_sniper",
+      "prompt": "Please complete the activity.",
+      "target": {
+        "kanji": "電話番号を登録してください。",
+        "hiragana": "でんわばんごうをとうろくしてください。",
+        "romaji": "denwabangou wo touroku shitekudasai.",
+        "english": "Please register your phone number."
+      },
+      "beforeGap": {
+        "kanji": "電話番号",
+        "hiragana": "でんわばんごう",
+        "romaji": "denwabangou",
+        "english": "phone number"
+      },
+      "afterGap": {
+        "kanji": "登録してください。",
+        "hiragana": "とうろくしてください。",
+        "romaji": "touroku shitekudasai.",
+        "english": "please register."
+      },
+      "choices": [
+        {
+          "particle": "を",
+          "romaji": "wo",
+          "isCorrect": true,
+          "explanation": "を is the object particle.",
+          "id": "n4-67-membership-changes-act-1-choice-0",
+          "feedback": "N/A"
+        },
+        {
+          "particle": "へ",
+          "romaji": "he",
+          "isCorrect": false,
+          "explanation": "へ is a direction particle.",
+          "id": "n4-67-membership-changes-act-1-choice-1",
+          "feedback": "N/A"
+        },
+        {
+          "particle": "は",
+          "romaji": "ha",
+          "isCorrect": false,
+          "explanation": "は is a topic particle.",
+          "id": "n4-67-membership-changes-act-1-choice-2",
+          "feedback": "N/A"
+        }
+      ]
+    },
+    {
+      "id": "n4-67-membership-changes-act-2",
+      "type": "particle_sniper",
+      "prompt": "Please complete the activity.",
+      "target": {
+        "kanji": "会員情報を確認してください。",
+        "hiragana": "かいいんじょうほうをかくにんしてください。",
+        "romaji": "kaiin jouhou wo kakuninshi tekudasai.",
+        "english": "Please confirm your membership information."
+      },
+      "beforeGap": {
+        "kanji": "会員情報",
+        "hiragana": "かいいんじょうほう",
+        "romaji": "kaiin jouhou",
+        "english": "membership information"
+      },
+      "afterGap": {
+        "kanji": "確認してください。",
+        "hiragana": "かくにんしてください。",
+        "romaji": "kakuninshi tekudasai.",
+        "english": "please confirm."
+      },
+      "choices": [
+        {
+          "particle": "を",
+          "romaji": "wo",
+          "isCorrect": true,
+          "explanation": "を is the object particle.",
+          "id": "n4-67-membership-changes-act-2-choice-0",
+          "feedback": "N/A"
+        },
+        {
+          "particle": "に",
+          "romaji": "ni",
+          "isCorrect": false,
+          "explanation": "に is a location particle.",
+          "id": "n4-67-membership-changes-act-2-choice-1",
+          "feedback": "N/A"
+        },
+        {
+          "particle": "で",
+          "romaji": "de",
+          "isCorrect": false,
+          "explanation": "で is an at/by particle.",
+          "id": "n4-67-membership-changes-act-2-choice-2",
+          "feedback": "N/A"
+        }
+      ]
+    },
+    {
+      "id": "n4-67-membership-changes-act-3",
+      "type": "particle_sniper",
+      "prompt": "Please complete the activity.",
+      "target": {
+        "kanji": "変更手続きをしてください。",
+        "hiragana": "へんこうてつづきをしてください。",
+        "romaji": "henkou tetsuzuki wo shitekudasai.",
+        "english": "Please do the change procedure."
+      },
+      "beforeGap": {
+        "kanji": "変更手続き",
+        "hiragana": "へんこうてつづき",
+        "romaji": "henkou tetsuzuki",
+        "english": "change procedure"
+      },
+      "afterGap": {
+        "kanji": "してください。",
+        "hiragana": "してください。",
+        "romaji": "shitekudasai.",
+        "english": "please do."
+      },
+      "choices": [
+        {
+          "particle": "を",
+          "romaji": "wo",
+          "isCorrect": true,
+          "explanation": "を is the object particle.",
+          "id": "n4-67-membership-changes-act-3-choice-0",
+          "feedback": "N/A"
+        },
+        {
+          "particle": "が",
+          "romaji": "ga",
+          "isCorrect": false,
+          "explanation": "が is the subject particle.",
+          "id": "n4-67-membership-changes-act-3-choice-1",
+          "feedback": "N/A"
+        },
+        {
+          "particle": "に",
+          "romaji": "ni",
+          "isCorrect": false,
+          "explanation": "に is a direction particle.",
+          "id": "n4-67-membership-changes-act-3-choice-2",
+          "feedback": "N/A"
+        }
+      ]
+    },
+    {
+      "id": "n4-67-membership-changes-act-4",
+      "type": "particle_sniper",
+      "prompt": "Please complete the activity.",
+      "target": {
+        "kanji": "名前を教えてください。",
+        "hiragana": "なまえをおしえてください。",
+        "romaji": "namae wo oshie tekudasai.",
+        "english": "Please tell me your name."
+      },
+      "beforeGap": {
+        "kanji": "名前",
+        "hiragana": "なまえ",
+        "romaji": "namae",
+        "english": "name"
+      },
+      "afterGap": {
+        "kanji": "教えてください。",
+        "hiragana": "おしえてください。",
+        "romaji": "oshie tekudasai.",
+        "english": "please tell me."
+      },
+      "choices": [
+        {
+          "particle": "を",
+          "romaji": "wo",
+          "isCorrect": true,
+          "explanation": "を is the object particle.",
+          "id": "n4-67-membership-changes-act-4-choice-0",
+          "feedback": "N/A"
+        },
+        {
+          "particle": "は",
+          "romaji": "ha",
+          "isCorrect": false,
+          "explanation": "は is a topic particle.",
+          "id": "n4-67-membership-changes-act-4-choice-1",
+          "feedback": "N/A"
+        },
+        {
+          "particle": "に",
+          "romaji": "ni",
+          "isCorrect": false,
+          "explanation": "に is a target particle.",
+          "id": "n4-67-membership-changes-act-4-choice-2",
+          "feedback": "N/A"
+        }
+      ]
+    },
+    {
+      "id": "n4-67-membership-changes-act-5",
+      "type": "particle_sniper",
+      "prompt": "Please complete the activity.",
+      "target": {
+        "kanji": "新しい住所を教えてください。",
+        "hiragana": "あたらしいじゅうしょをおしえてください。",
+        "romaji": "atarashii juusho wo oshie tekudasai.",
+        "english": "Please tell me your new address."
+      },
+      "beforeGap": {
+        "kanji": "新しい住所",
+        "hiragana": "あたらしいじゅうしょ",
+        "romaji": "atarashii juusho",
+        "english": "new address"
+      },
+      "afterGap": {
+        "kanji": "教えてください。",
+        "hiragana": "おしえてください。",
+        "romaji": "oshie tekudasai.",
+        "english": "please tell me."
+      },
+      "choices": [
+        {
+          "particle": "を",
+          "romaji": "wo",
+          "isCorrect": true,
+          "explanation": "を is the object particle.",
+          "id": "n4-67-membership-changes-act-5-choice-0",
+          "feedback": "N/A"
+        },
+        {
+          "particle": "へ",
+          "romaji": "he",
+          "isCorrect": false,
+          "explanation": "へ is a direction particle.",
+          "id": "n4-67-membership-changes-act-5-choice-1",
+          "feedback": "N/A"
+        },
+        {
+          "particle": "が",
+          "romaji": "ga",
+          "isCorrect": false,
+          "explanation": "が is the subject particle.",
+          "id": "n4-67-membership-changes-act-5-choice-2",
+          "feedback": "N/A"
+        }
+      ]
+    },
+    {
+      "id": "n4-67-membership-changes-act-6",
+      "type": "particle_sniper",
+      "prompt": "Please complete the activity.",
+      "target": {
+        "kanji": "番号を確認してください。",
+        "hiragana": "ばんごうをかくにんしてください。",
+        "romaji": "bangou wo kakuninshi tekudasai.",
+        "english": "Please confirm the number."
+      },
+      "beforeGap": {
+        "kanji": "番号",
+        "hiragana": "ばんごう",
+        "romaji": "bangou",
+        "english": "number"
+      },
+      "afterGap": {
+        "kanji": "確認してください。",
+        "hiragana": "かくにんしてください。",
+        "romaji": "kakuninshi tekudasai.",
+        "english": "please confirm."
+      },
+      "choices": [
+        {
+          "particle": "を",
+          "romaji": "wo",
+          "isCorrect": true,
+          "explanation": "を is the object particle.",
+          "id": "n4-67-membership-changes-act-6-choice-0",
+          "feedback": "N/A"
+        },
+        {
+          "particle": "に",
+          "romaji": "ni",
+          "isCorrect": false,
+          "explanation": "に is a location particle.",
+          "id": "n4-67-membership-changes-act-6-choice-1",
+          "feedback": "N/A"
+        },
+        {
+          "particle": "で",
+          "romaji": "de",
+          "isCorrect": false,
+          "explanation": "で is an at particle.",
+          "id": "n4-67-membership-changes-act-6-choice-2",
+          "feedback": "N/A"
+        }
+      ]
+    },
+    {
+      "id": "n4-67-membership-changes-act-7",
+      "type": "particle_sniper",
+      "prompt": "Please complete the activity.",
+      "target": {
+        "kanji": "登録内容を見てください。",
+        "hiragana": "とうろくないようをみてください。",
+        "romaji": "tourokunaiyou wo mite kudasai.",
+        "english": "Please look at the registration details."
+      },
+      "beforeGap": {
+        "kanji": "登録内容",
+        "hiragana": "とうろくないよう",
+        "romaji": "tourokunaiyou",
+        "english": "registration details"
+      },
+      "afterGap": {
+        "kanji": "見てください。",
+        "hiragana": "みてください。",
+        "romaji": "mite kudasai.",
+        "english": "please look at."
+      },
+      "choices": [
+        {
+          "particle": "を",
+          "romaji": "wo",
+          "isCorrect": true,
+          "explanation": "を is the object particle.",
+          "id": "n4-67-membership-changes-act-7-choice-0",
+          "feedback": "N/A"
+        },
+        {
+          "particle": "に",
+          "romaji": "ni",
+          "isCorrect": false,
+          "explanation": "に is a target particle.",
+          "id": "n4-67-membership-changes-act-7-choice-1",
+          "feedback": "N/A"
+        },
+        {
+          "particle": "は",
+          "romaji": "ha",
+          "isCorrect": false,
+          "explanation": "は is a topic particle.",
+          "id": "n4-67-membership-changes-act-7-choice-2",
+          "feedback": "N/A"
+        }
+      ]
+    },
+    {
+      "id": "n4-67-membership-changes-act-8",
+      "type": "particle_sniper",
+      "prompt": "Please complete the activity.",
+      "target": {
+        "kanji": "情報を正しく入力してください。",
+        "hiragana": "じょうほうをただしくにゅうりょくしてください。",
+        "romaji": "jouhou wo tadashiku nyuuryoku shitekudasai.",
+        "english": "Please enter the information correctly."
+      },
+      "beforeGap": {
+        "kanji": "情報を",
+        "hiragana": "じょうほうを",
+        "romaji": "jouhou wo",
+        "english": "the information (object)"
+      },
+      "afterGap": {
+        "kanji": "入力してください。",
+        "hiragana": "にゅうりょくしてください。",
+        "romaji": "nyuuryoku shitekudasai.",
+        "english": "please enter."
+      },
+      "choices": [
+        {
+          "particle": "正しく",
+          "romaji": "tadashiku",
+          "isCorrect": true,
+          "explanation": "正しく means correctly.",
+          "id": "n4-67-membership-changes-act-8-choice-0",
+          "feedback": "N/A"
+        },
+        {
+          "particle": "速く",
+          "romaji": "hayaku",
+          "isCorrect": false,
+          "explanation": "速く means quickly.",
+          "id": "n4-67-membership-changes-act-8-choice-1",
+          "feedback": "N/A"
+        },
+        {
+          "particle": "ゆっくり",
+          "romaji": "yukkuri",
+          "isCorrect": false,
+          "explanation": "ゆっくり means slowly.",
+          "id": "n4-67-membership-changes-act-8-choice-2",
+          "feedback": "N/A"
+        }
+      ]
+    },
+    {
+      "id": "n4-67-membership-changes-act-9",
+      "type": "particle_sniper",
+      "prompt": "Please complete the activity.",
+      "target": {
+        "kanji": "変更手続きを行なってください。",
+        "hiragana": "へんこうてつづきをおこなってください。",
+        "romaji": "henkou tetsuzuki wo okonatte kudasai.",
+        "english": "Please perform the change procedure."
+      },
+      "beforeGap": {
+        "kanji": "変更手続き",
+        "hiragana": "へんこうてつづき",
+        "romaji": "henkou tetsuzuki",
+        "english": "change procedure"
+      },
+      "afterGap": {
+        "kanji": "行なってください。",
+        "hiragana": "おこなってください。",
+        "romaji": "okonatte kudasai.",
+        "english": "please perform."
+      },
+      "choices": [
+        {
+          "particle": "を",
+          "romaji": "wo",
+          "isCorrect": true,
+          "explanation": "を is the object particle.",
+          "id": "n4-67-membership-changes-act-9-choice-0",
+          "feedback": "N/A"
+        },
+        {
+          "particle": "に",
+          "romaji": "ni",
+          "isCorrect": false,
+          "explanation": "に is a target particle.",
+          "id": "n4-67-membership-changes-act-9-choice-1",
+          "feedback": "N/A"
+        },
+        {
+          "particle": "で",
+          "romaji": "de",
+          "isCorrect": false,
+          "explanation": "で is an at particle.",
+          "id": "n4-67-membership-changes-act-9-choice-2",
+          "feedback": "N/A"
+        }
+      ]
+    }
+  ],
+  "scenario": {
+    "kanji": "会員情報を変更しましょう。",
+    "hiragana": "かいいんじょうほうをへんこうしましょう。",
+    "romaji": "kaiin jouhou wo henkou shimashou.",
+    "english": "Let's change your membership information."
+  }
+}
+
+export const n4_68_cooking_instructions_Lesson: Lesson = {
+  "id": "n4-68-cooking-instructions",
+  "title": {
+    "kanji": "料理の手順",
+    "hiragana": "りょうりのてじゅん",
+    "romaji": "ryouri no tejun",
+    "english": "Cooking Instructions"
+  },
+  "vocabulary": [
+    {
+      "kanji": "切る",
+      "hiragana": "きる",
+      "romaji": "kiru",
+      "english": "to cut"
+    },
+    {
+      "kanji": "焼く",
+      "hiragana": "やく",
+      "romaji": "yaku",
+      "english": "to grill/bake"
+    },
+    {
+      "kanji": "煮る",
+      "hiragana": "にる",
+      "romaji": "niru",
+      "english": "to boil/simmer"
+    },
+    {
+      "kanji": "混ぜる",
+      "hiragana": "まぜる",
+      "romaji": "maze ru",
+      "english": "to mix"
+    },
+    {
+      "kanji": "入れる",
+      "hiragana": "いれる",
+      "romaji": "ire ru",
+      "english": "to put in"
+    },
+    {
+      "kanji": "味",
+      "hiragana": "あじ",
+      "romaji": "aji",
+      "english": "taste"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "～てから",
+      "explanation": {
+        "kanji": "ある動作が終わった後に、別の動作をする時に使います。",
+        "hiragana": "あるどうさがおわったあとに、べつのどうさをする時につかいます。",
+        "romaji": "aru dousa ga owa tta nochini , betsuno dousa wosuru tokini tsukai masu.",
+        "english": "Used when one action is completed before another one starts (after doing...)."
+      },
+      "example": {
+        "kanji": "野菜を切ってから、混ぜてください。",
+        "hiragana": "やさいをきってから、まぜてください。",
+        "romaji": "yasai wo kitsu tekara , maze tekudasai.",
+        "english": "After cutting the vegetables, please mix them."
+      }
+    }
+  ],
+  "practiceLines": [
+    {
+      "kanji": "野菜を切ってから、鍋に入れます。",
+      "hiragana": "やさいをきってから、なべにいれます。",
+      "english": "After cutting the vegetables, I put them in the pot.",
+      "romaji": "yasai wo kitsu tekara , nabe ni ire masu."
+    },
+    {
+      "kanji": "肉を焼いてから、味をつけます。",
+      "hiragana": "にくをやいてから、あじをつけます。",
+      "english": "After grilling the meat, I add seasoning.",
+      "romaji": "niku wo yai tekara , ajiwo tsukemasu."
+    },
+    {
+      "kanji": "砂糖を入れてから、混ぜてください。",
+      "hiragana": "さとうをいれてから、まぜてください。",
+      "english": "After putting in sugar, please mix it.",
+      "romaji": "satou wo ire tekara , maze tekudasai."
+    },
+    {
+      "kanji": "煮てから、食べます。",
+      "hiragana": "にてから、たべます。",
+      "english": "After simmering, I eat it.",
+      "romaji": "nite kara , tabe masu."
+    },
+    {
+      "kanji": "切ってから、焼いてください。",
+      "hiragana": "きってから、やいてください。",
+      "english": "After cutting, please grill it.",
+      "romaji": "kitsu tekara , yai tekudasai."
+    },
+    {
+      "kanji": "混ぜてから、入れます。",
+      "hiragana": "まぜてから、いれます。",
+      "english": "After mixing, I put it in.",
+      "romaji": "maze tekara , ire masu."
+    },
+    {
+      "kanji": "味を見てから、入れます。",
+      "hiragana": "あじをみてから、いれます。",
+      "english": "After tasting it, I put it in.",
+      "romaji": "ajiwo mite kara , ire masu."
+    },
+    {
+      "kanji": "切ってから、混ぜてください。",
+      "hiragana": "きってから、まぜてください。",
+      "english": "After cutting, please mix it.",
+      "romaji": "kitsu tekara , maze tekudasai."
+    },
+    {
+      "kanji": "焼いてから、切ります。",
+      "hiragana": "やいてから、きります。",
+      "english": "After grilling, I cut it.",
+      "romaji": "yai tekara , kiri masu."
+    },
+    {
+      "kanji": "混ぜてから、焼いてください。",
+      "hiragana": "まぜてから、やいてください。",
+      "english": "After mixing, please grill it.",
+      "romaji": "maze tekara , yai tekudasai."
+    }
+  ],
+  "activities": [
+    {
+      "type": "reading_matrix",
+      "question": {
+        "kanji": "料理の手順を順番に並べましょう。",
+        "hiragana": "りょうりのてじゅんをじゅんばんにならべましょう。",
+        "romaji": "ryouri no tejun wo junban ni narabe mashou.",
+        "english": "Let's order the cooking steps."
+      },
+      "matrix": [
+        {
+          "row": {
+            "kanji": "ステップ 1",
+            "hiragana": "すてっぷ 1",
+            "romaji": "suteppu  1",
+            "english": "Step 1"
+          },
+          "columns": [
+            {
+              "kanji": "野菜を切る",
+              "hiragana": "やさいをきる",
+              "romaji": "yasai wo kiru",
+              "english": "Cut vegetables"
+            },
+            {
+              "kanji": "混ぜる",
+              "hiragana": "まぜる",
+              "romaji": "maze ru",
+              "english": "Mix"
+            },
+            {
+              "kanji": "焼く",
+              "hiragana": "やく",
+              "romaji": "yaku",
+              "english": "Grill"
+            }
+          ]
+        }
+      ],
+      "id": "n4-68-cooking-instructions-act-0",
+      "prompt": "Please complete the activity.",
+      "passage": [],
+      "questions": []
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "野菜を切ってから、混ぜてください。",
+        "hiragana": "やさいをきってから、まぜてください。",
+        "english": "After cutting the vegetables, please mix them.",
+        "romaji": "yasai wo kitsu tekara , maze tekudasai."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "野菜を",
+            "hiragana": "やさいを",
+            "english": "vegetables (object)",
+            "romaji": "yasai wo"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "切って",
+            "hiragana": "きって",
+            "english": "cut",
+            "romaji": "kitsu te"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "から",
+            "hiragana": "から",
+            "english": "after",
+            "romaji": "kara"
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "混ぜてください。",
+            "hiragana": "まぜてください。",
+            "english": "please mix.",
+            "romaji": "maze tekudasai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-68-cooking-instructions-act-1",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "砂糖を入れてから、混ぜてください。",
+        "hiragana": "さとうをいれてから、まぜてください。",
+        "english": "After putting in sugar, please mix it.",
+        "romaji": "satou wo ire tekara , maze tekudasai."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "砂糖を",
+            "hiragana": "さとうを",
+            "english": "sugar (object)",
+            "romaji": "satou wo"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "入れて",
+            "hiragana": "いれて",
+            "english": "put in",
+            "romaji": "ire te"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "から",
+            "hiragana": "から",
+            "english": "after",
+            "romaji": "kara"
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "混ぜてください。",
+            "hiragana": "まぜてください。",
+            "english": "please mix.",
+            "romaji": "maze tekudasai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-68-cooking-instructions-act-2",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "肉を焼いてから、味をつけます。",
+        "hiragana": "にくをやいてから、あじをつけます。",
+        "english": "After grilling the meat, I add seasoning.",
+        "romaji": "niku wo yai tekara , ajiwo tsukemasu."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "肉を",
+            "hiragana": "にくを",
+            "english": "meat (object)",
+            "romaji": "niku wo"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "焼いて",
+            "hiragana": "やいて",
+            "english": "grill",
+            "romaji": "yai te"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "から",
+            "hiragana": "から",
+            "english": "after",
+            "romaji": "kara"
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "味をつけます。",
+            "hiragana": "あじをつけます。",
+            "english": "add seasoning.",
+            "romaji": "ajiwo tsukemasu."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-68-cooking-instructions-act-3",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "切ってから、焼いてください。",
+        "hiragana": "きってから、やいてください。",
+        "english": "After cutting, please grill it.",
+        "romaji": "kitsu tekara , yai tekudasai."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "切って",
+            "hiragana": "きって",
+            "english": "cut",
+            "romaji": "kitsu te"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "から",
+            "hiragana": "から",
+            "english": "after",
+            "romaji": "kara"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "焼いて",
+            "hiragana": "やいて",
+            "english": "grill",
+            "romaji": "yai te"
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "ください。",
+            "hiragana": "ください。",
+            "english": "please.",
+            "romaji": "kudasai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-68-cooking-instructions-act-4",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "混ぜてから、入れます。",
+        "hiragana": "まぜてから、いれます。",
+        "english": "After mixing, I put it in.",
+        "romaji": "maze tekara , ire masu."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "混ぜて",
+            "hiragana": "まぜて",
+            "english": "mix",
+            "romaji": "maze te"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "から",
+            "hiragana": "から",
+            "english": "after",
+            "romaji": "kara"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "入れます。",
+            "hiragana": "いれます。",
+            "english": "put in.",
+            "romaji": "ire masu."
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "はい。",
+            "hiragana": "はい。",
+            "english": "Yes.",
+            "romaji": "hai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-68-cooking-instructions-act-5",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "味を見てから、入れます。",
+        "hiragana": "あじをみてから、いれます。",
+        "english": "After tasting it, I put it in.",
+        "romaji": "ajiwo mite kara , ire masu."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "味を",
+            "hiragana": "あじを",
+            "english": "taste (object)",
+            "romaji": "ajiwo"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "見て",
+            "hiragana": "みて",
+            "english": "see/taste",
+            "romaji": "mite"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "から",
+            "hiragana": "から",
+            "english": "after",
+            "romaji": "kara"
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "入れます。",
+            "hiragana": "いれます。",
+            "english": "put in.",
+            "romaji": "ire masu."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-68-cooking-instructions-act-6",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "切ってから、混ぜてください。",
+        "hiragana": "きってから、まぜてください。",
+        "english": "After cutting, please mix it.",
+        "romaji": "kitsu tekara , maze tekudasai."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "切って",
+            "hiragana": "きって",
+            "english": "cut",
+            "romaji": "kitsu te"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "から",
+            "hiragana": "から",
+            "english": "after",
+            "romaji": "kara"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "混ぜて",
+            "hiragana": "まぜて",
+            "english": "mix",
+            "romaji": "maze te"
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "ください。",
+            "hiragana": "ください。",
+            "english": "please.",
+            "romaji": "kudasai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-68-cooking-instructions-act-7",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "焼いてから、切ります。",
+        "hiragana": "やいてから、きります。",
+        "english": "After grilling, I cut it.",
+        "romaji": "yai tekara , kiri masu."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "焼いて",
+            "hiragana": "やいて",
+            "english": "grill",
+            "romaji": "yai te"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "から",
+            "hiragana": "から",
+            "english": "after",
+            "romaji": "kara"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "切ります。",
+            "hiragana": "きります。",
+            "english": "cut.",
+            "romaji": "kiri masu."
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "はい。",
+            "hiragana": "はい。",
+            "english": "Yes.",
+            "romaji": "hai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-68-cooking-instructions-act-8",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "混ぜてから、焼いてください。",
+        "hiragana": "まぜてから、やいてください。",
+        "english": "After mixing, please grill it.",
+        "romaji": "maze tekara , yai tekudasai."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "混ぜて",
+            "hiragana": "まぜて",
+            "english": "mix",
+            "romaji": "maze te"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "から",
+            "hiragana": "から",
+            "english": "after",
+            "romaji": "kara"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "焼いて",
+            "hiragana": "やいて",
+            "english": "grill",
+            "romaji": "yai te"
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "ください。",
+            "hiragana": "ください。",
+            "english": "please.",
+            "romaji": "kudasai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-68-cooking-instructions-act-9",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    }
+  ],
+  "scenario": {
+    "kanji": "料理の作り方を学びましょう。",
+    "hiragana": "りょうりのつくりかたをまなびましょう。",
+    "romaji": "ryouri no tsukurikata wo manabi mashou.",
+    "english": "Let's learn how to cook."
+  }
+}
+
+export const n4_69_recipe_preferences_Lesson: Lesson = {
+  "id": "n4-69-recipe-preferences",
+  "level": "n4",
+  "title": {
+    "kanji": "レシピの好み",
+    "hiragana": "れしぴのこのみ",
+    "romaji": "reshipi no konomi",
+    "english": "Recipe Preferences"
+  },
+  "vocabulary": [],
+  "grammarDetails": [],
+  "practiceLines": [],
+  "activities": [
+    {
+      "id": "n4-69-recipe-preferences-act-0",
+      "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
+      "question": {
+        "kanji": "「甘すぎます」の意味は何ですか？",
+        "hiragana": "「あますぎます」のいみはなんですか？",
+        "romaji": "( amasu gimasu ) no imi ha nande suka ？",
+        "english": "What does 'amasugimasu' mean?"
+      },
+      "options": [
+        {
+          "id": "undefined-opt-0",
+          "isCorrect": true,
+          "feedback": "Correct!",
+          "choice": {
+            "kanji": "とても甘い",
+            "hiragana": "とてもあまい",
+            "romaji": "totemo amai",
+            "english": "very sweet"
+          }
+        },
+        {
+          "id": "undefined-opt-1",
+          "isCorrect": false,
+          "feedback": "N/A",
+          "choice": {
+            "kanji": "少し甘い",
+            "hiragana": "すこしあまい",
+            "romaji": "sukoshi amai",
+            "english": "a little sweet"
+          }
+        },
+        {
+          "id": "undefined-opt-2",
+          "isCorrect": false,
+          "feedback": "N/A",
+          "choice": {
+            "kanji": "甘くない",
+            "hiragana": "あまくない",
+            "romaji": "amaku nai",
+            "english": "not sweet"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n4-69-recipe-preferences-act-1",
+      "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
+      "question": {
+        "kanji": "「辛すぎます」の意味は何ですか？",
+        "hiragana": "「からすぎます」のいみはなんですか？",
+        "romaji": "( tsurasu gimasu ) no imi ha nande suka ？",
+        "english": "What does 'karasugimasu' mean?"
+      },
+      "options": [
+        {
+          "id": "undefined-opt-0",
+          "isCorrect": true,
+          "feedback": "Correct!",
+          "choice": {
+            "kanji": "とても辛い",
+            "hiragana": "とてもからい",
+            "romaji": "totemo tsurai",
+            "english": "very spicy"
+          }
+        },
+        {
+          "id": "undefined-opt-1",
+          "isCorrect": false,
+          "feedback": "N/A",
+          "choice": {
+            "kanji": "少し辛い",
+            "hiragana": "すこしからい",
+            "romaji": "sukoshi tsurai",
+            "english": "a little spicy"
+          }
+        },
+        {
+          "id": "undefined-opt-2",
+          "isCorrect": false,
+          "feedback": "N/A",
+          "choice": {
+            "kanji": "辛くない",
+            "hiragana": "からくない",
+            "romaji": "tsuraku nai",
+            "english": "not spicy"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n4-69-recipe-preferences-act-2",
+      "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
+      "question": {
+        "kanji": "「味が濃すぎます」の意味は何ですか？",
+        "hiragana": "「あじがこすぎます」のいみはなんですか？",
+        "romaji": "( aji ga kosu gimasu ) no imi ha nande suka ？",
+        "english": "What does 'aji ga kosugimasu' mean?"
+      },
+      "options": [
+        {
+          "id": "undefined-opt-0",
+          "isCorrect": true,
+          "feedback": "Correct!",
+          "choice": {
+            "kanji": "味がとても濃い",
+            "hiragana": "あじがとてもこい",
+            "romaji": "aji ga totemo koi",
+            "english": "the taste is very strong"
+          }
+        },
+        {
+          "id": "undefined-opt-1",
+          "isCorrect": false,
+          "feedback": "N/A",
+          "choice": {
+            "kanji": "味が少し濃い",
+            "hiragana": "あじがすこしこい",
+            "romaji": "aji ga sukoshi koi",
+            "english": "the taste is a little strong"
+          }
+        },
+        {
+          "id": "undefined-opt-2",
+          "isCorrect": false,
+          "feedback": "N/A",
+          "choice": {
+            "kanji": "味が薄い",
+            "hiragana": "あじがうすい",
+            "romaji": "aji ga usui",
+            "english": "the taste is weak"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n4-69-recipe-preferences-act-3",
+      "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
+      "question": {
+        "kanji": "「味が薄すぎます」の意味は何ですか？",
+        "hiragana": "「あじがうすすぎます」のいみはなんですか？",
+        "romaji": "( aji ga haku sugimasu ) no imi ha nande suka ？",
+        "english": "What does 'aji ga ususugimasu' mean?"
+      },
+      "options": [
+        {
+          "id": "undefined-opt-0",
+          "isCorrect": true,
+          "feedback": "Correct!",
+          "choice": {
+            "kanji": "味がとても薄い",
+            "hiragana": "あじがとてもうすい",
+            "romaji": "aji ga totemo usui",
+            "english": "the taste is very weak"
+          }
+        },
+        {
+          "id": "undefined-opt-1",
+          "isCorrect": false,
+          "feedback": "N/A",
+          "choice": {
+            "kanji": "味が少し薄い",
+            "hiragana": "あじがすこしうすい",
+            "romaji": "aji ga sukoshi usui",
+            "english": "the taste is a little weak"
+          }
+        },
+        {
+          "id": "undefined-opt-2",
+          "isCorrect": false,
+          "feedback": "N/A",
+          "choice": {
+            "kanji": "味が濃い",
+            "hiragana": "あじがこい",
+            "romaji": "aji ga koi",
+            "english": "the taste is strong"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n4-69-recipe-preferences-act-4",
+      "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
+      "question": {
+        "kanji": "「砂糖を入れすぎました」の意味は何ですか？",
+        "hiragana": "「さとうをいれすぎました」のいみはなんですか？",
+        "romaji": "( satou wo ire sugimashita ) no imi ha nande suka ？",
+        "english": "What does 'satou wo iresugimashita' mean?"
+      },
+      "options": [
+        {
+          "id": "undefined-opt-0",
+          "isCorrect": true,
+          "feedback": "Correct!",
+          "choice": {
+            "kanji": "砂糖をたくさん入れた",
+            "hiragana": "さとうをたくさんいれた",
+            "romaji": "satou wo takusan ireta",
+            "english": "put in a lot of sugar"
+          }
+        },
+        {
+          "id": "undefined-opt-1",
+          "isCorrect": false,
+          "feedback": "N/A",
+          "choice": {
+            "kanji": "砂糖を少し入れた",
+            "hiragana": "さとうをすこしいれた",
+            "romaji": "satou wo sukoshi ireta",
+            "english": "put in a little sugar"
+          }
+        },
+        {
+          "id": "undefined-opt-2",
+          "isCorrect": false,
+          "feedback": "N/A",
+          "choice": {
+            "kanji": "砂糖を入れなかった",
+            "hiragana": "さとうをいれなかった",
+            "romaji": "satou wo irenakatta",
+            "english": "did not put in sugar"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n4-69-recipe-preferences-act-5",
+      "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
+      "question": {
+        "kanji": "「塩を入れすぎました」の意味は何ですか？",
+        "hiragana": "「しおをいれすぎました」のいみはなんですか？",
+        "romaji": "( shio wo ire sugimashita ) no imi ha nande suka ？",
+        "english": "What does 'shio wo iresugimashita' mean?"
+      },
+      "options": [
+        {
+          "id": "undefined-opt-0",
+          "isCorrect": true,
+          "feedback": "Correct!",
+          "choice": {
+            "kanji": "塩をたくさん入れた",
+            "hiragana": "しおをたくさんいれた",
+            "romaji": "shio wo takusan ireta",
+            "english": "put in a lot of salt"
+          }
+        },
+        {
+          "id": "undefined-opt-1",
+          "isCorrect": false,
+          "feedback": "N/A",
+          "choice": {
+            "kanji": "塩を少し入れた",
+            "hiragana": "しおをすこしいれた",
+            "romaji": "shio wo sukoshi ireta",
+            "english": "put in a little salt"
+          }
+        },
+        {
+          "id": "undefined-opt-2",
+          "isCorrect": false,
+          "feedback": "N/A",
+          "choice": {
+            "kanji": "塩を入れなかった",
+            "hiragana": "しおをいれなかった",
+            "romaji": "shio wo irenakatta",
+            "english": "did not put in salt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n4-69-recipe-preferences-act-6",
+      "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
+      "question": {
+        "kanji": "「味が濃い」の反対は何ですか？",
+        "hiragana": "「あじがこい」のはんたいはなんですか？",
+        "romaji": "( aji ga koi ) no hantai ha nande suka ？",
+        "english": "What is the opposite of 'aji ga koi'?"
+      },
+      "options": [
+        {
+          "id": "undefined-opt-0",
+          "isCorrect": true,
+          "feedback": "Correct!",
+          "choice": {
+            "kanji": "味が薄い",
+            "hiragana": "あじがうすい",
+            "romaji": "aji ga usui",
+            "english": "the taste is weak"
+          }
+        },
+        {
+          "id": "undefined-opt-1",
+          "isCorrect": false,
+          "feedback": "N/A",
+          "choice": {
+            "kanji": "味が辛い",
+            "hiragana": "あじがからい",
+            "romaji": "aji ga tsurai",
+            "english": "the taste is spicy"
+          }
+        },
+        {
+          "id": "undefined-opt-2",
+          "isCorrect": false,
+          "feedback": "N/A",
+          "choice": {
+            "kanji": "味が甘い",
+            "hiragana": "あじがあまい",
+            "romaji": "aji ga amai",
+            "english": "the taste is sweet"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n4-69-recipe-preferences-act-7",
+      "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
+      "question": {
+        "kanji": "「辛い」の反対は何ですか？",
+        "hiragana": "「からい」のはんたいはなんですか？",
+        "romaji": "( tsurai ) no hantai ha nande suka ？",
+        "english": "What is the opposite of 'karai'?"
+      },
+      "options": [
+        {
+          "id": "undefined-opt-0",
+          "isCorrect": true,
+          "feedback": "Correct!",
+          "choice": {
+            "kanji": "甘い",
+            "hiragana": "あまい",
+            "romaji": "amai",
+            "english": "sweet"
+          }
+        },
+        {
+          "id": "undefined-opt-1",
+          "isCorrect": false,
+          "feedback": "N/A",
+          "choice": {
+            "kanji": "塩辛い",
+            "hiragana": "しおからい",
+            "romaji": "shiokarai",
+            "english": "salty"
+          }
+        },
+        {
+          "id": "undefined-opt-2",
+          "isCorrect": false,
+          "feedback": "N/A",
+          "choice": {
+            "kanji": "濃い",
+            "hiragana": "こい",
+            "romaji": "koi",
+            "english": "strong"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n4-69-recipe-preferences-act-8",
+      "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
+      "question": {
+        "kanji": "「甘い」の反対は何ですか？",
+        "hiragana": "「あまい」のはんたいはなんですか？",
+        "romaji": "( amai ) no hantai ha nande suka ？",
+        "english": "What is the opposite of 'amai'?"
+      },
+      "options": [
+        {
+          "id": "undefined-opt-0",
+          "isCorrect": true,
+          "feedback": "Correct!",
+          "choice": {
+            "kanji": "辛い",
+            "hiragana": "からい",
+            "romaji": "tsurai",
+            "english": "spicy"
+          }
+        },
+        {
+          "id": "undefined-opt-1",
+          "isCorrect": false,
+          "feedback": "N/A",
+          "choice": {
+            "kanji": "濃い",
+            "hiragana": "こい",
+            "romaji": "koi",
+            "english": "strong"
+          }
+        },
+        {
+          "id": "undefined-opt-2",
+          "isCorrect": false,
+          "feedback": "N/A",
+          "choice": {
+            "kanji": "薄い",
+            "hiragana": "うすい",
+            "romaji": "usui",
+            "english": "weak"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n4-69-recipe-preferences-act-9",
+      "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
+      "question": {
+        "kanji": "「薄い」の意味は何ですか？",
+        "hiragana": "「うすい」のいみはなんですか？",
+        "romaji": "( usui ) no imi ha nande suka ？",
+        "english": "What does 'usui' mean?"
+      },
+      "options": [
+        {
+          "id": "undefined-opt-0",
+          "isCorrect": true,
+          "feedback": "Correct!",
+          "choice": {
+            "kanji": "味が弱い",
+            "hiragana": "あじがよわい",
+            "romaji": "aji ga yowai",
+            "english": "the taste is weak"
+          }
+        },
+        {
+          "id": "undefined-opt-1",
+          "isCorrect": false,
+          "feedback": "N/A",
+          "choice": {
+            "kanji": "味が強い",
+            "hiragana": "あじがつよい",
+            "romaji": "aji ga tsuyoi",
+            "english": "the taste is strong"
+          }
+        },
+        {
+          "id": "undefined-opt-2",
+          "isCorrect": false,
+          "feedback": "N/A",
+          "choice": {
+            "kanji": "味が甘い",
+            "hiragana": "あじがあまい",
+            "romaji": "aji ga amai",
+            "english": "the taste is sweet"
+          }
+        }
+      ]
+    }
+  ],
+  "scenario": {
+    "kanji": "味の好みについて話しましょう。",
+    "hiragana": "あじのこのみについてはなしましょう。",
+    "romaji": "aji no konomi nitsuite hanashi mashou.",
+    "english": "Let's talk about taste preferences."
+  }
+}
+
+export const n4_70_kitchen_problems_Lesson: Lesson = {
+  "id": "n4-70-kitchen-problems",
+  "title": {
+    "kanji": "台所のトラブル",
+    "hiragana": "だいどころのとらぶる",
+    "romaji": "daidokoro no toraburu",
+    "english": "Kitchen Problems"
+  },
+  "vocabulary": [
+    {
+      "kanji": "水",
+      "hiragana": "みず",
+      "english": "water",
+      "romaji": "mizu"
+    },
+    {
+      "kanji": "火",
+      "hiragana": "ひ",
+      "english": "fire",
+      "romaji": "hi"
+    },
+    {
+      "kanji": "電気",
+      "hiragana": "でんき",
+      "english": "electricity",
+      "romaji": "denki"
+    },
+    {
+      "kanji": "動かない",
+      "hiragana": "うごかない",
+      "english": "not working",
+      "romaji": "ugoka nai"
+    },
+    {
+      "kanji": "危ない",
+      "hiragana": "あぶない",
+      "english": "dangerous",
+      "romaji": "abunai"
+    },
+    {
+      "kanji": "消す",
+      "hiragana": "けす",
+      "english": "to turn off",
+      "romaji": "kesu"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "～なければなりません",
+      "explanation": {
+        "kanji": "何かをする必要がある時に使います。",
+        "hiragana": "なにかをするひつようがあるときにつかいます。",
+        "romaji": "nanika wosuru hitsuyou gaaru tokini tsukai masu.",
+        "english": "Used when something must be done (must/have to)."
+      },
+      "example": {
+        "kanji": "火を消さなければなりません。",
+        "hiragana": "ひをけさなければなりません。",
+        "romaji": "hi wo kesa nakerebanarimasen.",
+        "english": "I must turn off the fire."
+      }
+    }
+  ],
+  "practiceLines": [
+    {
+      "kanji": "火を消さなければなりません。",
+      "hiragana": "ひをけさなければなりません。",
+      "english": "I must turn off the fire.",
+      "romaji": "hi wo kesa nakerebanarimasen."
+    },
+    {
+      "kanji": "水を止めなければなりません。",
+      "hiragana": "みずをとめなければなりません。",
+      "english": "I must stop the water.",
+      "romaji": "mizu wo tome nakerebanarimasen."
+    },
+    {
+      "kanji": "電気を消さなければなりません。",
+      "hiragana": "でんきをけさなければなりません。",
+      "english": "I must turn off the electricity.",
+      "romaji": "denki wo kesa nakerebanarimasen."
+    },
+    {
+      "kanji": "修理しなければなりません。",
+      "hiragana": "しゅうりしなければなりません。",
+      "english": "I must repair it.",
+      "romaji": "shuuri shinakerebanarimasen."
+    },
+    {
+      "kanji": "危ないですから、注意しなければなりません。",
+      "hiragana": "あぶないですから、ちゅういしなければなりません。",
+      "english": "Because it is dangerous, I must be careful.",
+      "romaji": "abunai desukara , chuui shinakerebanarimasen."
+    },
+    {
+      "kanji": "冷蔵庫が動かないので、修理しなければなりません。",
+      "hiragana": "れいぞうこがうごかないので、しゅうりしなければなりません。",
+      "english": "Because the refrigerator is not working, I must repair it.",
+      "romaji": "reizouko ga ugoka nainode , shuuri shinakerebanarimasen."
+    },
+    {
+      "kanji": "水が止まらないので、止めなければなりません。",
+      "hiragana": "みずがとまらないので、とめなければなりません。",
+      "english": "Because the water won't stop, I must stop it.",
+      "romaji": "mizu ga toma ranainode , tome nakerebanarimasen."
+    },
+    {
+      "kanji": "火が消えないので、消さなければなりません。",
+      "hiragana": "ひがきえないので、けさなければなりません。",
+      "english": "Because the fire won't go out, I must extinguish it.",
+      "romaji": "hi ga kie nainode , kesa nakerebanarimasen."
+    },
+    {
+      "kanji": "電気をつけなければなりません。",
+      "hiragana": "でんきをつけなければなりません。",
+      "english": "I must turn on the electricity.",
+      "romaji": "denki wotsukenakerebanarimasen."
+    },
+    {
+      "kanji": "すぐ連絡しなければなりません。",
+      "hiragana": "すぐれんらくしなければなりません。",
+      "english": "I must contact immediately.",
+      "romaji": "sugu renraku shinakerebanarimasen."
+    }
+  ],
+  "activities": [
+    {
+      "id": "n4-70-kitchen-problems-act-0",
+      "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
+      "question": {
+        "kanji": "台所のトラブルを報告してください。",
+        "hiragana": "だいどころのとらぶるをほうこくしてください。",
+        "romaji": "daidokoro no toraburu wo houkoku shitekudasai.",
+        "english": "Report a kitchen problem."
+      },
+      "options": [
+        {
+          "id": "n4-70-kitchen-problems-act-0-opt-0",
+          "isCorrect": true,
+          "feedback": "Correct!",
+          "choice": {
+            "kanji": "冷蔵庫が動かないんです。",
+            "hiragana": "れいぞうこがうごかないんです。",
+            "romaji": "reizouko ga ugoka naindesu.",
+            "english": "The refrigerator is not working."
+          }
+        },
+        {
+          "id": "n4-70-kitchen-problems-act-0-opt-1",
+          "isCorrect": false,
+          "feedback": "Incorrect.",
+          "choice": {
+            "kanji": "水が止まらないんです。",
+            "hiragana": "みずがとまらないんです。",
+            "romaji": "mizu ga toma ranaindesu.",
+            "english": "The water won't stop."
+          }
+        }
+      ]
+    },
+    {
+      "id": "n4-70-kitchen-problems-act-1",
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "火を消さなければなりません。",
+        "hiragana": "ひをけさなければなりません。",
+        "english": "I must turn off the fire.",
+        "romaji": "hi wo kesa nakerebanarimasen."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "火を",
+            "hiragana": "ひを",
+            "english": "fire (object)",
+            "romaji": "hi wo"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "消さ",
+            "hiragana": "けさ",
+            "english": "extinguish",
+            "romaji": "kesa"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "なければなりません。",
+            "hiragana": "なければなりません。",
+            "english": "must.",
+            "romaji": "nakerebanarimasen."
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "はい。",
+            "hiragana": "はい。",
+            "english": "Yes.",
+            "romaji": "hai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "id": "n4-70-kitchen-problems-act-2",
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "水を止めなければなりません。",
+        "hiragana": "みずをとめなければなりません。",
+        "english": "I must stop the water.",
+        "romaji": "mizu wo tome nakerebanarimasen."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "水を",
+            "hiragana": "みずを",
+            "english": "water (object)",
+            "romaji": "mizu wo"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "止め",
+            "hiragana": "とめ",
+            "english": "stop",
+            "romaji": "tome"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "なければなりません。",
+            "hiragana": "なければなりません。",
+            "english": "must.",
+            "romaji": "nakerebanarimasen."
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "はい。",
+            "hiragana": "はい。",
+            "english": "Yes.",
+            "romaji": "hai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "id": "n4-70-kitchen-problems-act-3",
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "電気を消さなければなりません。",
+        "hiragana": "でんきをけさなければなりません。",
+        "english": "I must turn off the electricity.",
+        "romaji": "denki wo kesa nakerebanarimasen."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "電気を",
+            "hiragana": "でんきを",
+            "english": "electricity (object)",
+            "romaji": "denki wo"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "消さ",
+            "hiragana": "けさ",
+            "english": "turn off",
+            "romaji": "kesa"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "なければなりません。",
+            "hiragana": "なければなりません。",
+            "english": "must.",
+            "romaji": "nakerebanarimasen."
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "はい。",
+            "hiragana": "はい。",
+            "english": "Yes.",
+            "romaji": "hai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "id": "n4-70-kitchen-problems-act-4",
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "修理しなければなりません。",
+        "hiragana": "しゅうりしなければなりません。",
+        "english": "I must repair it.",
+        "romaji": "shuuri shinakerebanarimasen."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "修理を",
+            "hiragana": "しゅうりを",
+            "english": "repair (object)",
+            "romaji": "shuuri wo"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "しなければ",
+            "hiragana": "しなければ",
+            "english": "must do",
+            "romaji": "shinakereba"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "なりません。",
+            "hiragana": "なりません。",
+            "english": "not allowed (must).",
+            "romaji": "narimasen."
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "はい。",
+            "hiragana": "はい。",
+            "english": "Yes.",
+            "romaji": "hai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "id": "n4-70-kitchen-problems-act-5",
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "注意しなければなりません。",
+        "hiragana": "ちゅういしなければなりません。",
+        "english": "I must be careful.",
+        "romaji": "chuui shinakerebanarimasen."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "注意を",
+            "hiragana": "ちゅういを",
+            "english": "caution (object)",
+            "romaji": "chuui wo"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "しなければ",
+            "hiragana": "しなければ",
+            "english": "must do",
+            "romaji": "shinakereba"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "なりません。",
+            "hiragana": "なりません。",
+            "english": "not allowed (must).",
+            "romaji": "narimasen."
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "はい。",
+            "hiragana": "はい。",
+            "english": "Yes.",
+            "romaji": "hai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "id": "n4-70-kitchen-problems-act-6",
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "すぐ連絡しなければなりません。",
+        "hiragana": "すぐれんらくしなければなりません。",
+        "english": "I must contact immediately.",
+        "romaji": "sugu renraku shinakerebanarimasen."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "すぐ",
+            "hiragana": "すぐ",
+            "english": "immediately",
+            "romaji": "sugu"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "連絡を",
+            "hiragana": "れんらくを",
+            "english": "contact (object)",
+            "romaji": "renraku wo"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "しなければ",
+            "hiragana": "しなければ",
+            "english": "must do",
+            "romaji": "shinakereba"
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "なりません。",
+            "hiragana": "なりません。",
+            "english": "not allowed (must).",
+            "romaji": "narimasen."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "id": "n4-70-kitchen-problems-act-7",
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "電気をつけなければなりません。",
+        "hiragana": "でんきをつけなければなりません。",
+        "english": "I must turn on the electricity.",
+        "romaji": "denki wotsukenakerebanarimasen."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "電気を",
+            "hiragana": "でんきを",
+            "english": "electricity (object)",
+            "romaji": "denki wo"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "つけ",
+            "hiragana": "つけ",
+            "english": "turn on",
+            "romaji": "tsuke"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "なければなりません。",
+            "hiragana": "なければなりません。",
+            "english": "must.",
+            "romaji": "nakerebanarimasen."
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "はい。",
+            "hiragana": "はい。",
+            "english": "Yes.",
+            "romaji": "hai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "id": "n4-70-kitchen-problems-act-8",
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "修理が必要です。",
+        "hiragana": "しゅうりが必要です。",
+        "english": "Repair is necessary.",
+        "romaji": "shuuri ga hitsuyou desu."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "修理が",
+            "hiragana": "しゅうりが",
+            "english": "repair (subject)",
+            "romaji": "shuuri ga"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "必要",
+            "hiragana": "ひつよう",
+            "english": "necessary",
+            "romaji": "hitsuyou"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "です。",
+            "hiragana": "です。",
+            "english": "is.",
+            "romaji": "desu."
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "はい。",
+            "hiragana": "はい。",
+            "english": "Yes.",
+            "romaji": "hai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "id": "n4-70-kitchen-problems-act-9",
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "すぐに消さなければなりません。",
+        "hiragana": "すぐにけさなければなりません。",
+        "english": "I must turn it off immediately.",
+        "romaji": "suguni kesa nakerebanarimasen."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "すぐに",
+            "hiragana": "すぐに",
+            "english": "immediately",
+            "romaji": "suguni"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "火を",
+            "hiragana": "ひを",
+            "english": "fire (object)",
+            "romaji": "hi wo"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "消さ",
+            "hiragana": "けさ",
+            "english": "extinguish",
+            "romaji": "kesa"
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "なければなりません。",
+            "hiragana": "なければなりません。",
+            "english": "must.",
+            "romaji": "nakerebanarimasen."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    }
+  ],
+  "scenario": {
+    "kanji": "台所での問題を報告しましょう。",
+    "hiragana": "だいどころでのもんだいをほうこくしましょう。",
+    "romaji": "daidokoro deno mondai wo houkoku shimashou.",
+    "english": "Let's report a problem in the kitchen."
+  }
+}
+
+export const n4_71_meal_planning_Lesson: Lesson = {
+  "id": "n4-71-meal-planning",
+  "title": {
+    "kanji": "食事の計画",
+    "hiragana": "しょくじのけいかく",
+    "romaji": "shokuji no keikaku",
+    "english": "Meal Planning"
+  },
+  "vocabulary": [
+    {
+      "kanji": "材料",
+      "hiragana": "ざいりょう",
+      "english": "ingredients",
+      "romaji": "zairyou"
+    },
+    {
+      "kanji": "買い物",
+      "hiragana": "かいもの",
+      "english": "shopping",
+      "romaji": "kaimono"
+    },
+    {
+      "kanji": "準備",
+      "hiragana": "じゅんび",
+      "english": "preparation",
+      "romaji": "junbi"
+    },
+    {
+      "kanji": "作る",
+      "hiragana": "つくる",
+      "english": "to make",
+      "romaji": "tsukuru"
+    },
+    {
+      "kanji": "足りる",
+      "hiragana": "たりる",
+      "english": "to be enough",
+      "romaji": "tari ru"
+    },
+    {
+      "kanji": "余る",
+      "hiragana": "あまる",
+      "english": "to remain/left over",
+      "romaji": "amaru"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "～ておきます",
+      "explanation": {
+        "kanji": "何かをあらかじめしておく時に使います。",
+        "hiragana": "なにかをあらかじめしておくときにつかいます。",
+        "romaji": "nanika woarakajimeshiteoku tokini tsukai masu.",
+        "english": "Used when doing something in advance for a future purpose (to do in advance)."
+      },
+      "example": {
+        "kanji": "材料を買っておきます。",
+        "hiragana": "ざいりょうをかっておきます。",
+        "romaji": "zairyou wo katsu teokimasu.",
+        "english": "I will buy the ingredients in advance."
+      }
+    }
+  ],
+  "practiceLines": [
+    {
+      "kanji": "材料を買っておきます。",
+      "hiragana": "ざいりょうをかっておきます。",
+      "english": "I will buy the ingredients in advance.",
+      "romaji": "zairyou wo katsu teokimasu."
+    },
+    {
+      "kanji": "準備をしておきます。",
+      "hiragana": "じゅんびをしておきます。",
+      "english": "I will prepare in advance.",
+      "romaji": "junbi woshiteokimasu."
+    },
+    {
+      "kanji": "買い物をしておきます。",
+      "hiragana": "かいものをしておきます。",
+      "english": "I will do the shopping in advance.",
+      "romaji": "kaimono woshiteokimasu."
+    },
+    {
+      "kanji": "料理を作っておきます。",
+      "hiragana": "りょうりをつくっておきます。",
+      "english": "I will make the food in advance.",
+      "romaji": "ryouri wo tsukutsu teokimasu."
+    },
+    {
+      "kanji": "材料が足りるように買っておきます。",
+      "hiragana": "ざいりょうがたりるようにかっておきます。",
+      "english": "I will buy enough ingredients in advance.",
+      "romaji": "zairyou ga tari ruyouni katsu teokimasu."
+    },
+    {
+      "kanji": "余らないように準備しておきます。",
+      "hiragana": "あまらないようにじゅんびしておきます。",
+      "english": "I will prepare in advance so that nothing is left over.",
+      "romaji": "amara naiyouni junbi shiteokimasu."
+    },
+    {
+      "kanji": "野菜を切っておきます。",
+      "hiragana": "やさいをきっておきます。",
+      "english": "I will cut the vegetables in advance.",
+      "romaji": "yasai wo kitsu teokimasu."
+    },
+    {
+      "kanji": "お皿を洗っておきます。",
+      "hiragana": "おさらをあらっておきます。",
+      "english": "I will wash the plates in advance.",
+      "romaji": "o sara wo aratsu teokimasu."
+    },
+    {
+      "kanji": "明日、買い物をしておきます。",
+      "hiragana": "あした、かいものをしておきます。",
+      "english": "I will do the shopping tomorrow in advance.",
+      "romaji": "ashita , kaimono woshiteokimasu."
+    },
+    {
+      "kanji": "材料を準備しておきます。",
+      "hiragana": "ざいりょうをじゅんびしておきます。",
+      "english": "I will prepare the ingredients in advance.",
+      "romaji": "zairyou wo junbi shiteokimasu."
+    }
+  ],
+  "activities": [
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "材料を買っておきます。",
+        "hiragana": "ざいりょうをかっておきます。",
+        "english": "I will buy the ingredients in advance.",
+        "romaji": "zairyou wo katsu teokimasu."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "材料を",
+            "hiragana": "ざいりょうを",
+            "english": "ingredients (object)",
+            "romaji": "zairyou wo"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "買って",
+            "hiragana": "かって",
+            "english": "buy",
+            "romaji": "katsu te"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "おきます。",
+            "hiragana": "おきます。",
+            "english": "will do in advance.",
+            "romaji": "okimasu."
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "はい。",
+            "hiragana": "はい。",
+            "english": "Yes.",
+            "romaji": "hai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-71-meal-planning-act-0",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "準備をしておきます。",
+        "hiragana": "じゅんびをしておきます。",
+        "english": "I will prepare in advance.",
+        "romaji": "junbi woshiteokimasu."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "準備を",
+            "hiragana": "じゅんびを",
+            "english": "preparation (object)",
+            "romaji": "junbi wo"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "して",
+            "hiragana": "して",
+            "english": "do",
+            "romaji": "shite"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "おきます。",
+            "hiragana": "おきます。",
+            "english": "will do in advance.",
+            "romaji": "okimasu."
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "はい。",
+            "hiragana": "はい。",
+            "english": "Yes.",
+            "romaji": "hai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-71-meal-planning-act-1",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "買い物をしておきます。",
+        "hiragana": "かいものをしておきます。",
+        "english": "I will do the shopping in advance.",
+        "romaji": "kaimono woshiteokimasu."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "買い物を",
+            "hiragana": "かいものを",
+            "english": "shopping (object)",
+            "romaji": "kaimono wo"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "して",
+            "hiragana": "して",
+            "english": "do",
+            "romaji": "shite"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "おきます。",
+            "hiragana": "おきます。",
+            "english": "will do in advance.",
+            "romaji": "okimasu."
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "はい。",
+            "hiragana": "はい。",
+            "english": "Yes.",
+            "romaji": "hai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-71-meal-planning-act-2",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "料理を作っておきます。",
+        "hiragana": "りょうりをつくっておきます。",
+        "english": "I will make the food in advance.",
+        "romaji": "ryouri wo tsukutsu teokimasu."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "料理を",
+            "hiragana": "りょうりを",
+            "english": "food (object)",
+            "romaji": "ryouri wo"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "作って",
+            "hiragana": "つくって",
+            "english": "make",
+            "romaji": "tsukutsu te"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "おきます。",
+            "hiragana": "おきます。",
+            "english": "will do in advance.",
+            "romaji": "okimasu."
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "はい。",
+            "hiragana": "はい。",
+            "english": "Yes.",
+            "romaji": "hai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-71-meal-planning-act-3",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "野菜を切っておきます。",
+        "hiragana": "やさいをきっておきます。",
+        "english": "I will cut the vegetables in advance.",
+        "romaji": "yasai wo kitsu teokimasu."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "野菜を",
+            "hiragana": "やさいを",
+            "english": "vegetables (object)",
+            "romaji": "yasai wo"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "切って",
+            "hiragana": "きって",
+            "english": "cut",
+            "romaji": "kitsu te"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "おきます。",
+            "hiragana": "おきます。",
+            "english": "will do in advance.",
+            "romaji": "okimasu."
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "はい。",
+            "hiragana": "はい。",
+            "english": "Yes.",
+            "romaji": "hai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-71-meal-planning-act-4",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "お皿を洗っておきます。",
+        "hiragana": "おさらをあらっておきます。",
+        "english": "I will wash the plates in advance.",
+        "romaji": "o sara wo aratsu teokimasu."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "お皿を",
+            "hiragana": "おさらを",
+            "english": "plates (object)",
+            "romaji": "o sara wo"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "洗って",
+            "hiragana": "あらって",
+            "english": "wash",
+            "romaji": "aratsu te"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "おきます。",
+            "hiragana": "おきます。",
+            "english": "will do in advance.",
+            "romaji": "okimasu."
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "はい。",
+            "hiragana": "はい。",
+            "english": "Yes.",
+            "romaji": "hai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-71-meal-planning-act-5",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "材料を準備しておきます。",
+        "hiragana": "ざいりょうをじゅんびしておきます。",
+        "english": "I will prepare the ingredients in advance.",
+        "romaji": "zairyou wo junbi shiteokimasu."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "材料を",
+            "hiragana": "ざいりょうを",
+            "english": "ingredients (object)",
+            "romaji": "zairyou wo"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "準備して",
+            "hiragana": "じゅんびして",
+            "english": "prepare",
+            "romaji": "junbi shite"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "おきます。",
+            "hiragana": "おきます。",
+            "english": "will do in advance.",
+            "romaji": "okimasu."
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "はい。",
+            "hiragana": "はい。",
+            "english": "Yes.",
+            "romaji": "hai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-71-meal-planning-act-6",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "明日、買い物をしておきます。",
+        "hiragana": "あした、かいものをしておきます。",
+        "english": "I will do the shopping tomorrow in advance.",
+        "romaji": "ashita , kaimono woshiteokimasu."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "明日、",
+            "hiragana": "あした、",
+            "english": "tomorrow,",
+            "romaji": "ashita ,"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "買い物を",
+            "hiragana": "かいものを",
+            "english": "shopping (object)",
+            "romaji": "kaimono wo"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "して",
+            "hiragana": "して",
+            "english": "do",
+            "romaji": "shite"
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "おきます。",
+            "hiragana": "おきます。",
+            "english": "will do in advance.",
+            "romaji": "okimasu."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-71-meal-planning-act-7",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "足りるように買っておきます。",
+        "hiragana": "たりるようにかっておきます。",
+        "english": "I will buy enough in advance.",
+        "romaji": "tari ruyouni katsu teokimasu."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "足りるように",
+            "hiragana": "たりるように",
+            "english": "so that it is enough",
+            "romaji": "tari ruyouni"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "買って",
+            "hiragana": "かって",
+            "english": "buy",
+            "romaji": "katsu te"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "おきます。",
+            "hiragana": "おきます。",
+            "english": "will do in advance.",
+            "romaji": "okimasu."
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "はい。",
+            "hiragana": "はい。",
+            "english": "Yes.",
+            "romaji": "hai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-71-meal-planning-act-8",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "余らないように準備しておきます。",
+        "hiragana": "あまらないようにじゅんびしておきます。",
+        "english": "I will prepare in advance so that nothing is left over.",
+        "romaji": "amara naiyouni junbi shiteokimasu."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "余らないように",
+            "hiragana": "あまらないように",
+            "english": "so that it doesn't remain",
+            "romaji": "amara naiyouni"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "準備して",
+            "hiragana": "じゅんびして",
+            "english": "prepare",
+            "romaji": "junbi shite"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "おきます。",
+            "hiragana": "おきます。",
+            "english": "will do in advance.",
+            "romaji": "okimasu."
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "はい。",
+            "hiragana": "はい。",
+            "english": "Yes.",
+            "romaji": "hai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-71-meal-planning-act-9",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    }
+  ],
+  "scenario": {
+    "kanji": "食事の準備について話しましょう。",
+    "hiragana": "しょくじのじゅんびについてはなしましょう。",
+    "romaji": "shokuji no junbi nitsuite hanashi mashou.",
+    "english": "Let's talk about meal preparation."
+  }
+}
+
+export const n4_72_cleaning_instructions_Lesson: Lesson = {
+  "id": "n4-72-cleaning-instructions",
+  "title": {
+    "kanji": "掃除の手順",
+    "hiragana": "そうじのてじゅん",
+    "romaji": "souji no tejun",
+    "english": "Cleaning Instructions"
+  },
+  "vocabulary": [
+    {
+      "kanji": "掃除機",
+      "hiragana": "そうじき",
+      "english": "vacuum cleaner",
+      "romaji": "soujiki"
+    },
+    {
+      "kanji": "拭く",
+      "hiragana": "ふく",
+      "english": "to wipe",
+      "romaji": "fuku"
+    },
+    {
+      "kanji": "片付ける",
+      "hiragana": "かたづける",
+      "english": "to tidy up",
+      "romaji": "katazuke ru"
+    },
+    {
+      "kanji": "洗剤",
+      "hiragana": "せんざい",
+      "english": "detergent",
+      "romaji": "senzai"
+    },
+    {
+      "kanji": "床",
+      "hiragana": "ゆか",
+      "english": "floor",
+      "romaji": "toko"
+    },
+    {
+      "kanji": "窓",
+      "hiragana": "まど",
+      "english": "window",
+      "romaji": "mado"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "～ながら",
+      "explanation": {
+        "kanji": "二つの動作を同時に行う時に使います。",
+        "hiragana": "ふたつのどうさをどうじにおこなうときにつかいます。",
+        "romaji": "futatsu no dousa wo doujini okonau tokini tsukai masu.",
+        "english": "Used when performing two actions at the same time (while doing...)."
+      },
+      "example": {
+        "kanji": "音楽を聞きながら掃除します。",
+        "hiragana": "おんがくをききながらそうじします。",
+        "romaji": "ongaku wo kiki nagara souji shimasu.",
+        "english": "I clean while listening to music."
+      }
+    }
+  ],
+  "practiceLines": [
+    {
+      "kanji": "音楽を聞きながら掃除します。",
+      "hiragana": "おんがくをききながらそうじします。",
+      "english": "I clean while listening to music.",
+      "romaji": "ongaku wo kiki nagara souji shimasu."
+    },
+    {
+      "kanji": "テレビを見ながら拭きます。",
+      "hiragana": "てれびをみながらふきます。",
+      "english": "I wipe while watching TV.",
+      "romaji": "terebi wo mina gara fuki masu."
+    },
+    {
+      "kanji": "ラジオを聞きながら片付けます。",
+      "hiragana": "らじおをききながらかたづけます。",
+      "english": "I tidy up while listening to the radio.",
+      "romaji": "rajio wo kiki nagara katazuke masu."
+    },
+    {
+      "kanji": "窓を拭きながら掃除機をかけます。",
+      "hiragana": "まどをふきながらそうじきをかけます。",
+      "english": "I vacuum while wiping the windows.",
+      "romaji": "mado wo fuki nagara soujiki wokakemasu."
+    },
+    {
+      "kanji": "床を拭きながら片付けます。",
+      "hiragana": "ゆかをふきながらかたづけます。",
+      "english": "I tidy up while wiping the floor.",
+      "romaji": "toko wo fuki nagara katazuke masu."
+    },
+    {
+      "kanji": "洗剤を使いながら拭きます。",
+      "hiragana": "せんざいをつかいながらふきます。",
+      "english": "I wipe while using detergent.",
+      "romaji": "senzai wo tsukai nagara fuki masu."
+    },
+    {
+      "kanji": "掃除機をかけながら片付けます。",
+      "hiragana": "そうじきをかけながらかたづけます。",
+      "english": "I tidy up while vacuuming.",
+      "romaji": "soujiki wokakenagara katazuke masu."
+    },
+    {
+      "kanji": "窓を拭きながら音楽を聞きます。",
+      "hiragana": "まどをふきながらおんがくをききます。",
+      "english": "I listen to music while wiping the windows.",
+      "romaji": "mado wo fuki nagara ongaku wo kiki masu."
+    },
+    {
+      "kanji": "片付けながら掃除機をかけます。",
+      "hiragana": "かたづけながらそうじきをかけます。",
+      "english": "I vacuum while tidying up.",
+      "romaji": "katazuke nagara soujiki wokakemasu."
+    },
+    {
+      "kanji": "音楽を聴きながら窓を拭きます。",
+      "hiragana": "おんがくをききながらまどをふきます。",
+      "english": "I wipe the windows while listening to music.",
+      "romaji": "ongaku wo kiki nagara mado wo fuki masu."
+    }
+  ],
+  "activities": [
+    {
+      "id": "n4-72-cleaning-instructions-act-0",
+      "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
+      "question": {
+        "kanji": "音楽を聞き（）掃除します。",
+        "hiragana": "おんがくをきき（）そうじします。",
+        "romaji": "ongaku wo kiki ( ) souji shimasu.",
+        "english": "I clean while listening to music."
+      },
+      "options": [
+        {
+          "id": "n4-72-cleaning-instructions-act-0-opt-0",
+          "isCorrect": true,
+          "feedback": "Correct!",
+          "choice": {
+            "kanji": "ながら",
+            "hiragana": "ながら",
+            "romaji": "nagara",
+            "english": "while"
+          }
+        },
+        {
+          "id": "n4-72-cleaning-instructions-act-0-opt-1",
+          "isCorrect": false,
+          "feedback": "Incorrect.",
+          "choice": {
+            "kanji": "に",
+            "hiragana": "に",
+            "romaji": "ni",
+            "english": "at"
+          }
+        },
+        {
+          "id": "n4-72-cleaning-instructions-act-0-opt-2",
+          "isCorrect": false,
+          "feedback": "Incorrect.",
+          "choice": {
+            "kanji": "を",
+            "hiragana": "を",
+            "romaji": "wo",
+            "english": "object particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n4-72-cleaning-instructions-act-1",
+      "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
+      "question": {
+        "kanji": "テレビを見（）拭きます。",
+        "hiragana": "てれびをみ（）ふきます。",
+        "romaji": "terebi wo ken ( ) fuki masu.",
+        "english": "I wipe while watching TV."
+      },
+      "options": [
+        {
+          "id": "n4-72-cleaning-instructions-act-1-opt-0",
+          "isCorrect": true,
+          "feedback": "Correct!",
+          "choice": {
+            "kanji": "ながら",
+            "hiragana": "ながら",
+            "romaji": "nagara",
+            "english": "while"
+          }
+        },
+        {
+          "id": "n4-72-cleaning-instructions-act-1-opt-1",
+          "isCorrect": false,
+          "feedback": "Incorrect.",
+          "choice": {
+            "kanji": "で",
+            "hiragana": "で",
+            "romaji": "de",
+            "english": "at"
+          }
+        },
+        {
+          "id": "n4-72-cleaning-instructions-act-1-opt-2",
+          "isCorrect": false,
+          "feedback": "Incorrect.",
+          "choice": {
+            "kanji": "に",
+            "hiragana": "に",
+            "romaji": "ni",
+            "english": "to"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n4-72-cleaning-instructions-act-2",
+      "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
+      "question": {
+        "kanji": "ラジオを聞き（）片付けます。",
+        "hiragana": "らじおをきき（）かたづけます。",
+        "romaji": "rajio wo kiki ( ) katazuke masu.",
+        "english": "I tidy up while listening to the radio."
+      },
+      "options": [
+        {
+          "id": "n4-72-cleaning-instructions-act-2-opt-0",
+          "isCorrect": true,
+          "feedback": "Correct!",
+          "choice": {
+            "kanji": "ながら",
+            "hiragana": "ながら",
+            "romaji": "nagara",
+            "english": "while"
+          }
+        },
+        {
+          "id": "n4-72-cleaning-instructions-act-2-opt-1",
+          "isCorrect": false,
+          "feedback": "Incorrect.",
+          "choice": {
+            "kanji": "を",
+            "hiragana": "を",
+            "romaji": "wo",
+            "english": "object particle"
+          }
+        },
+        {
+          "id": "n4-72-cleaning-instructions-act-2-opt-2",
+          "isCorrect": false,
+          "feedback": "Incorrect.",
+          "choice": {
+            "kanji": "が",
+            "hiragana": "が",
+            "romaji": "ga",
+            "english": "subject particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n4-72-cleaning-instructions-act-3",
+      "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
+      "question": {
+        "kanji": "窓（）拭きながら掃除します。",
+        "hiragana": "まど（）ふきながらそうじします。",
+        "romaji": "mado ( ) fuki nagara souji shimasu.",
+        "english": "I clean while wiping the windows."
+      },
+      "options": [
+        {
+          "id": "n4-72-cleaning-instructions-act-3-opt-0",
+          "isCorrect": true,
+          "feedback": "Correct!",
+          "choice": {
+            "kanji": "を",
+            "hiragana": "を",
+            "romaji": "wo",
+            "english": "object particle"
+          }
+        },
+        {
+          "id": "n4-72-cleaning-instructions-act-3-opt-1",
+          "isCorrect": false,
+          "feedback": "Incorrect.",
+          "choice": {
+            "kanji": "に",
+            "hiragana": "に",
+            "romaji": "ni",
+            "english": "to"
+          }
+        },
+        {
+          "id": "n4-72-cleaning-instructions-act-3-opt-2",
+          "isCorrect": false,
+          "feedback": "Incorrect.",
+          "choice": {
+            "kanji": "が",
+            "hiragana": "が",
+            "romaji": "ga",
+            "english": "subject particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n4-72-cleaning-instructions-act-4",
+      "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
+      "question": {
+        "kanji": "床（）拭きながら片付けます。",
+        "hiragana": "ゆか（）ふきながらかたづけます。",
+        "romji": "toko ( ) fuki nagara katazuke masu.",
+        "english": "I tidy up while wiping the floor."
+      },
+      "options": [
+        {
+          "id": "n4-72-cleaning-instructions-act-4-opt-0",
+          "isCorrect": true,
+          "feedback": "Correct!",
+          "choice": {
+            "kanji": "を",
+            "hiragana": "を",
+            "romaji": "wo",
+            "english": "object particle"
+          }
+        },
+        {
+          "id": "n4-72-cleaning-instructions-act-4-opt-1",
+          "isCorrect": false,
+          "feedback": "Incorrect.",
+          "choice": {
+            "kanji": "に",
+            "hiragana": "に",
+            "romaji": "ni",
+            "english": "to"
+          }
+        },
+        {
+          "id": "n4-72-cleaning-instructions-act-4-opt-2",
+          "isCorrect": false,
+          "feedback": "Incorrect.",
+          "choice": {
+            "kanji": "は",
+            "hiragana": "は",
+            "romaji": "ha",
+            "english": "topic particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n4-72-cleaning-instructions-act-5",
+      "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
+      "question": {
+        "kanji": "洗剤（）使いながら拭きます。",
+        "hiragana": "せんざい（）つかいながらふきます。",
+        "romaji": "senzai ( ) tsukai nagara fuki masu.",
+        "english": "I wipe while using detergent."
+      },
+      "options": [
+        {
+          "id": "n4-72-cleaning-instructions-act-5-opt-0",
+          "isCorrect": true,
+          "feedback": "Correct!",
+          "choice": {
+            "kanji": "を",
+            "hiragana": "を",
+            "romaji": "wo",
+            "english": "object particle"
+          }
+        },
+        {
+          "id": "n4-72-cleaning-instructions-act-5-opt-1",
+          "isCorrect": false,
+          "feedback": "Incorrect.",
+          "choice": {
+            "kanji": "に",
+            "hiragana": "に",
+            "romaji": "ni",
+            "english": "to"
+          }
+        },
+        {
+          "id": "n4-72-cleaning-instructions-act-5-opt-2",
+          "isCorrect": false,
+          "feedback": "Incorrect.",
+          "choice": {
+            "kanji": "で",
+            "hiragana": "で",
+            "romaji": "de",
+            "english": "at"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n4-72-cleaning-instructions-act-6",
+      "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
+      "question": {
+        "kanji": "掃除機（）かけながら片付けます。",
+        "hiragana": "そうじき（）かけながらかたづけます。",
+        "romaji": "soujiki ( ) kakenagara katazuke masu.",
+        "english": "I tidy up while vacuuming."
+      },
+      "options": [
+        {
+          "id": "n4-72-cleaning-instructions-act-6-opt-0",
+          "isCorrect": true,
+          "feedback": "Correct!",
+          "choice": {
+            "kanji": "を",
+            "hiragana": "を",
+            "romaji": "wo",
+            "english": "object particle"
+          }
+        },
+        {
+          "id": "n4-72-cleaning-instructions-act-6-opt-1",
+          "isCorrect": false,
+          "feedback": "Incorrect.",
+          "choice": {
+            "kanji": "に",
+            "hiragana": "に",
+            "romaji": "ni",
+            "english": "to"
+          }
+        },
+        {
+          "id": "n4-72-cleaning-instructions-act-6-opt-2",
+          "isCorrect": false,
+          "feedback": "Incorrect.",
+          "choice": {
+            "kanji": "で",
+            "hiragana": "で",
+            "romaji": "de",
+            "english": "at"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n4-72-cleaning-instructions-act-7",
+      "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
+      "question": {
+        "kanji": "窓を拭き（）音楽を聞きます。",
+        "hiragana": "まどをふき（）おんがくをききます。",
+        "romaji": "mado wo fuki ( ) ongaku wo kiki masu.",
+        "english": "I listen to music while wiping the windows."
+      },
+      "options": [
+        {
+          "id": "n4-72-cleaning-instructions-act-7-opt-0",
+          "isCorrect": true,
+          "feedback": "Correct!",
+          "choice": {
+            "kanji": "ながら",
+            "hiragana": "ながら",
+            "romaji": "nagara",
+            "english": "while"
+          }
+        },
+        {
+          "id": "n4-72-cleaning-instructions-act-7-opt-1",
+          "isCorrect": false,
+          "feedback": "Incorrect.",
+          "choice": {
+            "kanji": "に",
+            "hiragana": "に",
+            "romaji": "ni",
+            "english": "to"
+          }
+        },
+        {
+          "id": "n4-72-cleaning-instructions-act-7-opt-2",
+          "isCorrect": false,
+          "feedback": "Incorrect.",
+          "choice": {
+            "kanji": "を",
+            "hiragana": "を",
+            "romaji": "wo",
+            "english": "object particle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n4-72-cleaning-instructions-act-8",
+      "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
+      "question": {
+        "kanji": "片付け（）掃除機をかけます。",
+        "hiragana": "かたづけ（）そうじきをかけます。",
+        "romaji": "katazuke ( ) soujiki wokakemasu.",
+        "english": "I vacuum while tidying up."
+      },
+      "options": [
+        {
+          "id": "n4-72-cleaning-instructions-act-8-opt-0",
+          "isCorrect": true,
+          "feedback": "Correct!",
+          "choice": {
+            "kanji": "ながら",
+            "hiragana": "ながら",
+            "romaji": "nagara",
+            "english": "while"
+          }
+        },
+        {
+          "id": "n4-72-cleaning-instructions-act-8-opt-1",
+          "isCorrect": false,
+          "feedback": "Incorrect.",
+          "choice": {
+            "kanji": "を",
+            "hiragana": "を",
+            "romaji": "wo",
+            "english": "object particle"
+          }
+        },
+        {
+          "id": "n4-72-cleaning-instructions-act-8-opt-2",
+          "isCorrect": false,
+          "feedback": "Incorrect.",
+          "choice": {
+            "kanji": "に",
+            "hiragana": "に",
+            "romaji": "ni",
+            "english": "to"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n4-72-cleaning-instructions-act-9",
+      "type": "multiple_choice",
+      "prompt": "Please complete the activity.",
+      "question": {
+        "kanji": "音楽を聴き（）窓を拭きます。",
+        "hiragana": "おんがくをきき（）まどをふきます。",
+        "romaji": "ongaku wo kiki ( ) mado wo fuki masu.",
+        "english": "I wipe the windows while listening to music."
+      },
+      "options": [
+        {
+          "id": "n4-72-cleaning-instructions-act-9-opt-0",
+          "isCorrect": true,
+          "feedback": "Correct!",
+          "choice": {
+            "kanji": "ながら",
+            "hiragana": "ながら",
+            "romaji": "nagara",
+            "english": "while"
+          }
+        },
+        {
+          "id": "n4-72-cleaning-instructions-act-9-opt-1",
+          "isCorrect": false,
+          "feedback": "Incorrect.",
+          "choice": {
+            "kanji": "を",
+            "hiragana": "を",
+            "romaji": "wo",
+            "english": "object particle"
+          }
+        },
+        {
+          "id": "n4-72-cleaning-instructions-act-9-opt-2",
+          "isCorrect": false,
+          "feedback": "Incorrect.",
+          "choice": {
+            "kanji": "に",
+            "hiragana": "に",
+            "romaji": "ni",
+            "english": "to"
+          }
+        }
+      ]
+    }
+  ],
+  "scenario": {
+    "kanji": "掃除のやり方を学びましょう。",
+    "hiragana": "そうじのやりかたをまなびましょう。",
+    "romaji": "souji noyari houwo manabi mashou.",
+    "english": "Let's learn how to clean."
+  }
+}
+
+export const n4_73_weather_warnings_Lesson: Lesson = {
+  "id": "n4-73-weather-warnings",
+  "title": {
+    "kanji": "天気予報と警報",
+    "hiragana": "てんきよほうとけいほう",
+    "romaji": "tenkiyohou to keihou",
+    "english": "Weather Warnings"
+  },
+  "vocabulary": [
+    {
+      "kanji": "警報",
+      "hiragana": "けいほう",
+      "english": "warning/alert",
+      "romaji": "keihou"
+    },
+    {
+      "kanji": "台風",
+      "hiragana": "たいふう",
+      "english": "typhoon",
+      "romaji": "taifuu"
+    },
+    {
+      "kanji": "大雨",
+      "hiragana": "おおあめ",
+      "english": "heavy rain",
+      "romaji": "ooame"
+    },
+    {
+      "kanji": "強風",
+      "hiragana": "きょうふう",
+      "english": "strong wind",
+      "romaji": "kyoufuu"
+    },
+    {
+      "kanji": "注意",
+      "hiragana": "ちゅうい",
+      "english": "caution/attention",
+      "romaji": "chuui"
+    },
+    {
+      "kanji": "避難",
+      "hiragana": "ひなん",
+      "english": "evacuation",
+      "romaji": "hinan"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "～そうです",
+      "explanation": {
+        "kanji": "人から聞いたことや、予報などを伝える時に使います。",
+        "hiragana": "ひとからきいたことや、よほうなどをつたえるときにつかいます。",
+        "romaji": "nin kara kii takotoya , yohou nadowo tsutae ru tokini tsukai masu.",
+        "english": "Used when conveying information heard from someone or a forecast (it is said that.../it looks like...)."
+      },
+      "example": {
+        "kanji": "明日は雨が降るそうです。",
+        "hiragana": "あしたはあめがふるそうです。",
+        "romaji": "ashita ha ame ga furu soudesu.",
+        "english": "It is said that it will rain tomorrow."
+      }
+    }
+  ],
+  "practiceLines": [
+    {
+      "kanji": "台風が来るそうです。",
+      "hiragana": "たいふうがくるそうです。",
+      "english": "It is said that a typhoon is coming.",
+      "romaji": "taifuu ga kuru soudesu."
+    },
+    {
+      "kanji": "大雨が降るそうです。",
+      "hiragana": "おおあめがふるそうです。",
+      "english": "It is said that there will be heavy rain.",
+      "romaji": "ooame ga furu soudesu."
+    },
+    {
+      "kanji": "強風が吹くそうです。",
+      "hiragana": "きょうふうがふくそうです。",
+      "english": "It is said that there will be strong winds.",
+      "romaji": "kyoufuu ga fuku soudesu."
+    },
+    {
+      "kanji": "避難が必要だそうです。",
+      "hiragana": "ひなんがひつようだそうです。",
+      "english": "It is said that evacuation is necessary.",
+      "romaji": "hinan ga hitsuyou dasoudesu."
+    },
+    {
+      "kanji": "注意してくださいそうです。",
+      "hiragana": "ちゅういしてくださいそうです。",
+      "english": "It is said to please be careful.",
+      "romaji": "chuui shitekudasaisoudesu."
+    },
+    {
+      "kanji": "警報が出ているそうです。",
+      "hiragana": "けいほうがでているそうです。",
+      "english": "It is said that a warning has been issued.",
+      "romaji": "keihou ga dete irusoudesu."
+    },
+    {
+      "kanji": "雨が止むそうです。",
+      "hiragana": "あめがやむそうです。",
+      "english": "It is said that the rain will stop.",
+      "romaji": "ame ga tomu soudesu."
+    },
+    {
+      "kanji": "台風が近づいているそうです。",
+      "hiragana": "たいふうがちかづいているそうです。",
+      "english": "It is said that a typhoon is approaching.",
+      "romaji": "taifuu ga chikazu iteirusoudesu."
+    },
+    {
+      "kanji": "避難所に集まってくださいそうです。",
+      "hiragana": "ひなんじょにあつまってくださいそうです。",
+      "english": "It is said to please gather at the evacuation center.",
+      "romaji": "hinanjo ni atsuma ttekudasaisoudesu."
+    },
+    {
+      "kanji": "強風に注意してくださいそうです。",
+      "hiragana": "きょうふうにちゅういしてくださいそうです。",
+      "english": "It is said to please be careful of strong winds.",
+      "romaji": "kyoufuu ni chuui shitekudasaisoudesu."
+    }
+  ],
+  "activities": [
+    {
+      "type": "reading_matrix",
+      "question": {
+        "kanji": "天気予報を読みましょう。",
+        "hiragana": "てんきよほうをよみましょう。",
+        "romaji": "tenkiyohou wo yomi mashou.",
+        "english": "Let's read the weather forecast."
+      },
+      "matrix": [
+        {
+          "row": {
+            "kanji": "警報の内容は何ですか？",
+            "hiragana": "けいほうのないようはなんですか？",
+            "romaji": "keihou no naiyou ha nande suka ？",
+            "english": "What is the content of the warning?"
+          },
+          "columns": [
+            {
+              "kanji": "大雨",
+              "hiragana": "おおあめ",
+              "romaji": "ooame",
+              "english": "Heavy rain"
+            },
+            {
+              "kanji": "強風",
+              "hiragana": "きょうふう",
+              "romaji": "kyoufuu",
+              "english": "Strong wind"
+            },
+            {
+              "kanji": "台風",
+              "hiragana": "たいふう",
+              "romaji": "taifuu",
+              "english": "Typhoon"
+            }
+          ]
+        }
+      ],
+      "id": "n4-73-weather-warnings-act-0",
+      "prompt": "Please complete the activity.",
+      "passage": [],
+      "questions": []
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "台風が来るそうです。",
+        "hiragana": "たいふうがくるそうです。",
+        "english": "It is said that a typhoon is coming.",
+        "romaji": "taifuu ga kuru soudesu."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "台風が",
+            "hiragana": "たいふうが",
+            "english": "typhoon (subject)",
+            "romaji": "taifuu ga"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "来る",
+            "hiragana": "くる",
+            "english": "to come",
+            "romaji": "kuru"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "そうです。",
+            "hiragana": "そうです。",
+            "english": "it is said.",
+            "romaji": "soudesu."
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "はい。",
+            "hiragana": "はい。",
+            "english": "Yes.",
+            "romaji": "hai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-73-weather-warnings-act-1",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "大雨が降るそうです。",
+        "hiragana": "おおあめがふるそうです。",
+        "english": "It is said that there will be heavy rain.",
+        "romaji": "ooame ga furu soudesu."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "大雨が",
+            "hiragana": "おおあめが",
+            "english": "heavy rain (subject)",
+            "romaji": "ooame ga"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "降る",
+            "hiragana": "ふる",
+            "english": "to fall",
+            "romaji": "furu"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "そうです。",
+            "hiragana": "そうです。",
+            "english": "it is said.",
+            "romaji": "soudesu."
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "はい。",
+            "hiragana": "はい。",
+            "english": "Yes.",
+            "romaji": "hai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-73-weather-warnings-act-2",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "強風が吹くそうです。",
+        "hiragana": "きょうふうがふくそうです。",
+        "english": "It is said that there will be strong winds.",
+        "romaji": "kyoufuu ga fuku soudesu."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "強風が",
+            "hiragana": "きょうふうが",
+            "english": "strong wind (subject)",
+            "romaji": "kyoufuu ga"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "吹く",
+            "hiragana": "ふく",
+            "english": "to blow",
+            "romaji": "fuku"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "そうです。",
+            "hiragana": "そうです。",
+            "english": "it is said.",
+            "romaji": "soudesu."
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "はい。",
+            "hiragana": "はい。",
+            "english": "Yes.",
+            "romaji": "hai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-73-weather-warnings-act-3",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "避難が必要だそうです。",
+        "hiragana": "ひなんがひつようだそうです。",
+        "english": "It is said that evacuation is necessary.",
+        "romaji": "hinan ga hitsuyou dasoudesu."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "避難が",
+            "hiragana": "ひなんが",
+            "english": "evacuation (subject)",
+            "romaji": "hinan ga"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "必要だ",
+            "hiragana": "ひつようだ",
+            "english": "is necessary",
+            "romaji": "hitsuyou da"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "そうです。",
+            "hiragana": "そうです。",
+            "english": "it is said.",
+            "romaji": "soudesu."
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "はい。",
+            "hiragana": "はい。",
+            "english": "Yes.",
+            "romaji": "hai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-73-weather-warnings-act-4",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "警報が出ているそうです。",
+        "hiragana": "けいほうがでているそうです。",
+        "english": "It is said that a warning has been issued.",
+        "romaji": "keihou ga dete irusoudesu."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "警報が",
+            "hiragana": "けいほうが",
+            "english": "warning (subject)",
+            "romaji": "keihou ga"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "出ている",
+            "hiragana": "でている",
+            "english": "is out",
+            "romaji": "dete iru"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "そうです。",
+            "hiragana": "そうです。",
+            "english": "it is said.",
+            "romaji": "soudesu."
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "はい。",
+            "hiragana": "はい。",
+            "english": "Yes.",
+            "romaji": "hai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-73-weather-warnings-act-5",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "雨が止むそうです。",
+        "hiragana": "あめがやむそうです。",
+        "english": "It is said that the rain will stop.",
+        "romaji": "ame ga tomu soudesu."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "雨が",
+            "hiragana": "あめが",
+            "english": "rain (subject)",
+            "romaji": "ame ga"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "止む",
+            "hiragana": "やむ",
+            "english": "to stop",
+            "romaji": "tomu"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "そうです。",
+            "hiragana": "そうです。",
+            "english": "it is said.",
+            "romaji": "soudesu."
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "はい。",
+            "hiragana": "はい。",
+            "english": "Yes.",
+            "romaji": "hai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-73-weather-warnings-act-6",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "台風が近づいているそうです。",
+        "hiragana": "たいふうがちかづいているそうです。",
+        "english": "It is said that a typhoon is approaching.",
+        "romaji": "taifuu ga chikazu iteirusoudesu."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "台風が",
+            "hiragana": "たいふうが",
+            "english": "typhoon (subject)",
+            "romaji": "taifuu ga"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "近づいている",
+            "hiragana": "ちかづいている",
+            "english": "is approaching",
+            "romaji": "chikazu iteiru"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "そうです。",
+            "hiragana": "そうです。",
+            "english": "it is said.",
+            "romaji": "soudesu."
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "はい。",
+            "hiragana": "はい。",
+            "english": "Yes.",
+            "romaji": "hai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-73-weather-warnings-act-7",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "避難所に集まってくださいそうです。",
+        "hiragana": "ひなんじょにあつまってくださいそうです。",
+        "english": "It is said to please gather at the evacuation center.",
+        "romaji": "hinanjo ni atsuma ttekudasaisoudesu."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "避難所に",
+            "hiragana": "ひなんじょに",
+            "english": "at the evacuation center",
+            "romaji": "hinanjo ni"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "集まって",
+            "hiragana": "あつまって",
+            "english": "gather",
+            "romaji": "atsuma tte"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "ください",
+            "hiragana": "ください",
+            "english": "please",
+            "romaji": "kudasai"
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "そうです。",
+            "hiragana": "そうです。",
+            "english": "it is said.",
+            "romaji": "soudesu."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-73-weather-warnings-act-8",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "強風に注意してくださいそうです。",
+        "hiragana": "きょうふうにちゅういしてくださいそうです。",
+        "english": "It is said to please be careful of strong winds.",
+        "romaji": "kyoufuu ni chuui shitekudasaisoudesu."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "強風に",
+            "hiragana": "きょうふうに",
+            "english": "of strong winds",
+            "romaji": "kyoufuu ni"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "注意して",
+            "hiragana": "ちゅういして",
+            "english": "be careful",
+            "romaji": "chuui shite"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "ください",
+            "hiragana": "ください",
+            "english": "please",
+            "romaji": "kudasai"
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "そうです。",
+            "hiragana": "そうです。",
+            "english": "it is said.",
+            "romaji": "soudesu."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-73-weather-warnings-act-9",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    }
+  ],
+  "scenario": {
+    "kanji": "天気予報や警報について理解しましょう。",
+    "hiragana": "てんきよほうやけいほうについてりかいしましょう。",
+    "romaji": "tenkiyohou ya keihou nitsuite rikai shimashou.",
+    "english": "Let's understand weather forecasts and warnings."
+  }
+}
+
+export const n4_74_seasonal_plans_Lesson: Lesson = {
+  "id": "n4-74-seasonal-plans",
+  "title": {
+    "kanji": "季節の予定",
+    "hiragana": "きせつのよてい",
+    "romaji": "kisetsu no yotei",
+    "english": "Seasonal Plans"
+  },
+  "vocabulary": [
+    {
+      "kanji": "花見",
+      "hiragana": "はなみ",
+      "english": "cherry blossom viewing",
+      "romaji": "hanami"
+    },
+    {
+      "kanji": "海",
+      "hiragana": "うみ",
+      "english": "sea/ocean",
+      "romaji": "umi"
+    },
+    {
+      "kanji": "紅葉",
+      "hiragana": "こうよう",
+      "english": "autumn leaves",
+      "romaji": "kouyou"
+    },
+    {
+      "kanji": "雪",
+      "hiragana": "ゆき",
+      "english": "snow",
+      "romaji": "yuki"
+    },
+    {
+      "kanji": "旅行",
+      "hiragana": "りょこう",
+      "english": "travel",
+      "romaji": "ryokou"
+    },
+    {
+      "kanji": "混む",
+      "hiragana": "こむ",
+      "english": "to be crowded",
+      "romaji": "komu"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "～前に",
+      "explanation": {
+        "kanji": "ある動作をする前に、別の動作をすることを表す時に使います。",
+        "hiragana": "あるどうさをするときまえに、べつのどうさをすることをあらわすときにつかいます。",
+        "romaji": "tbd ni tsukaimasu.",
+        "english": "Used to express doing something before another action (before doing...)."
+      },
+      "example": {
+        "kanji": "旅行の前に、準備をします。",
+        "hiragana": "りょこうのまえに、じゅんびをします。",
+        "romaji": "ryokou no mae ni , junbi woshimasu.",
+        "english": "I will prepare before the trip."
+      }
+    }
+  ],
+  "practiceLines": [
+    {
+      "kanji": "旅行の前に、準備をします。",
+      "hiragana": "りょこうのまえに、じゅんびをします。",
+      "english": "I will prepare before the trip.",
+      "romaji": "ryokou no mae ni , junbi woshimasu."
+    },
+    {
+      "kanji": "海に行く前に、水着を買います。",
+      "hiragana": "うみにいくまえに、みずぎをかいます。",
+      "english": "I will buy a swimsuit before going to the sea.",
+      "romaji": "umi ni iku mae ni , mizugi wo kai masu."
+    },
+    {
+      "kanji": "花見の前に、お弁当を作ります。",
+      "hiragana": "はなみのまえに、おべんとうをつくります。",
+      "english": "I will make a lunch box before cherry blossom viewing.",
+      "romaji": "hanami no mae ni , o bentou wo tsukuri masu."
+    },
+    {
+      "kanji": "紅葉を見る前に、予約をします。",
+      "hiragana": "こうようをみるまえに、よやくをします。",
+      "english": "I will make a reservation before seeing the autumn leaves.",
+      "romaji": "kouyou wo miru mae ni , yoyaku woshimasu."
+    },
+    {
+      "kanji": "雪が降る前に、準備をしてください。",
+      "hiragana": "ゆきがふるまえに、じゅんびをしてください。",
+      "english": "Please prepare before it snows.",
+      "romaji": "yuki ga furu mae ni , junbi woshitekudasai."
+    },
+    {
+      "kanji": "混む前に、旅行に行きましょう。",
+      "hiragana": "こむまえに、りょこうにいきましょう。",
+      "english": "Let's go on a trip before it gets crowded.",
+      "romaji": "komu mae ni , ryokou ni iki mashou."
+    },
+    {
+      "kanji": "旅行の前に、チケットを買います。",
+      "hiragana": "りょこうのまえに、ちけっとをかいます。",
+      "english": "I will buy tickets before the trip.",
+      "romaji": "ryokou no mae ni , chiketto wo kai masu."
+    },
+    {
+      "kanji": "海に行く前に、準備をしてください。",
+      "hiragana": "うみにいくまえに、じゅんびをしてください。",
+      "english": "Please prepare before going to the sea.",
+      "romaji": "umi ni iku mae ni , junbi woshitekudasai."
+    },
+    {
+      "kanji": "花見の前に、準備をしましょう。",
+      "hiragana": "はなみのまえに、じゅんびをしましょう。",
+      "english": "Let's prepare before cherry blossom viewing.",
+      "romaji": "hanami no mae ni , junbi woshimashou."
+    },
+    {
+      "kanji": "紅葉を見る前に、カメラを買います。",
+      "hiragana": "こうようをみるまえに、かめらをかいます。",
+      "english": "I will buy a camera before seeing the autumn leaves.",
+      "romaji": "kouyou wo miru mae ni , kamera wo kai masu."
+    }
+  ],
+  "activities": [
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "旅行の前に、準備をします。",
+        "hiragana": "りょこうのまえに、じゅんびをします。",
+        "english": "I will prepare before the trip.",
+        "romaji": "ryokou no mae ni , junbi woshimasu."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "旅行の",
+            "hiragana": "りょこうの",
+            "english": "trip's",
+            "romaji": "ryokou no"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "前に",
+            "hiragana": "まえに",
+            "english": "before",
+            "romaji": "mae ni"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "準備を",
+            "hiragana": "じゅんびを",
+            "english": "preparation (object)",
+            "romaji": "junbi wo"
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "します。",
+            "hiragana": "します。",
+            "english": "do.",
+            "romaji": "shimasu."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-74-seasonal-plans-act-0",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "海に行く前に、水着を買います。",
+        "hiragana": "うみにいくまえに、みずぎをかいます。",
+        "english": "I will buy a swimsuit before going to the sea.",
+        "romaji": "umi ni iku mae ni , mizugi wo kai masu."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "海に",
+            "hiragana": "うみに",
+            "english": "to the sea",
+            "romaji": "umi ni"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "行く",
+            "hiragana": "いく",
+            "english": "go",
+            "romaji": "iku"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "前に",
+            "hiragana": "まえに",
+            "english": "before",
+            "romaji": "mae ni"
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "水着を",
+            "hiragana": "みずぎを",
+            "english": "swimsuit (object)",
+            "romaji": "mizugi wo"
+          }
+        },
+        {
+          "id": "token-4",
+          "line": {
+            "kanji": "買います。",
+            "hiragana": "かいます。",
+            "english": "buy.",
+            "romaji": "kai masu."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-74-seasonal-plans-act-1",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3",
+        "token-4"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "花見の前に、お弁当を作ります。",
+        "hiragana": "はなみのまえに、おべんとうをつくります。",
+        "english": "I will make a lunch box before cherry blossom viewing.",
+        "romaji": "hanami no mae ni , o bentou wo tsukuri masu."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "花見の",
+            "hiragana": "はなみの",
+            "english": "cherry blossom viewing's",
+            "romaji": "hanami no"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "前に",
+            "hiragana": "まえに",
+            "english": "before",
+            "romaji": "mae ni"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "お弁当を",
+            "hiragana": "おべんとうを",
+            "english": "lunch box (object)",
+            "romaji": "o bentou wo"
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "作ります。",
+            "hiragana": "つくります。",
+            "english": "make.",
+            "romaji": "tsukuri masu."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-74-seasonal-plans-act-2",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "紅葉を見る前に、予約をします。",
+        "hiragana": "こうようをみるまえに、よやくをします。",
+        "english": "I will make a reservation before seeing the autumn leaves.",
+        "romaji": "kouyou wo miru mae ni , yoyaku woshimasu."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "紅葉を",
+            "hiragana": "こうようを",
+            "english": "autumn leaves (object)",
+            "romaji": "kouyou wo"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "見る",
+            "hiragana": "みる",
+            "english": "see",
+            "romaji": "miru"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "前に",
+            "hiragana": "まえに",
+            "english": "before",
+            "romaji": "mae ni"
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "予約を",
+            "hiragana": "よやくを",
+            "english": "reservation (object)",
+            "romaji": "yoyaku wo"
+          }
+        },
+        {
+          "id": "token-4",
+          "line": {
+            "kanji": "します。",
+            "hiragana": "します。",
+            "english": "do.",
+            "romaji": "shimasu."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-74-seasonal-plans-act-3",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3",
+        "token-4"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "雪が降る前に、準備をしてください。",
+        "hiragana": "ゆきがふるまえに、じゅんびをしてください。",
+        "english": "Please prepare before it snows.",
+        "romaji": "yuki ga furu mae ni , junbi woshitekudasai."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "雪が",
+            "hiragana": "ゆきが",
+            "english": "snow (subject)",
+            "romaji": "yuki ga"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "降る",
+            "hiragana": "ふる",
+            "english": "to fall",
+            "romaji": "furu"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "前に",
+            "hiragana": "まえに",
+            "english": "before",
+            "romaji": "mae ni"
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "準備を",
+            "hiragana": "じゅんびを",
+            "english": "preparation (object)",
+            "romaji": "junbi wo"
+          }
+        },
+        {
+          "id": "token-4",
+          "line": {
+            "kanji": "してください。",
+            "hiragana": "してください。",
+            "english": "please do.",
+            "romaji": "shitekudasai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-74-seasonal-plans-act-4",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3",
+        "token-4"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "混む前に、旅行に行きましょう。",
+        "hiragana": "こむまえに、りょこうにいきましょう。",
+        "english": "Let's go on a trip before it gets crowded.",
+        "romaji": "komu mae ni , ryokou ni iki mashou."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "混む",
+            "hiragana": "こむ",
+            "english": "to be crowded",
+            "romaji": "komu"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "前に",
+            "hiragana": "まえに",
+            "english": "before",
+            "romaji": "mae ni"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "旅行に",
+            "hiragana": "りょこうに",
+            "english": "to a trip",
+            "romaji": "ryokou ni"
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "行きましょう。",
+            "hiragana": "いきましょう。",
+            "english": "let's go.",
+            "romaji": "iki mashou."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-74-seasonal-plans-act-5",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "旅行の前に、チケットを買います。",
+        "hiragana": "りょこうのまえに、ちけっとをかいます。",
+        "english": "I will buy tickets before the trip.",
+        "romaji": "ryokou no mae ni , chiketto wo kai masu."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "旅行の",
+            "hiragana": "りょこうの",
+            "english": "trip's",
+            "romaji": "ryokou no"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "前に",
+            "hiragana": "まえに",
+            "english": "before",
+            "romaji": "mae ni"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "チケットを",
+            "hiragana": "ちけっとを",
+            "english": "ticket (object)",
+            "romaji": "chiketto wo"
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "買います。",
+            "hiragana": "かいます。",
+            "english": "buy.",
+            "romaji": "kai masu."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-74-seasonal-plans-act-6",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "海に行く前に、準備をしてください。",
+        "hiragana": "うみにいくまえに、じゅんびをしてください。",
+        "english": "Please prepare before going to the sea.",
+        "romaji": "umi ni iku mae ni , junbi woshitekudasai."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "海に",
+            "hiragana": "うみに",
+            "english": "to the sea",
+            "romaji": "umi ni"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "行く",
+            "hiragana": "いく",
+            "english": "go",
+            "romaji": "iku"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "前に",
+            "hiragana": "まえに",
+            "english": "before",
+            "romaji": "mae ni"
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "準備を",
+            "hiragana": "じゅんびを",
+            "english": "preparation (object)",
+            "romaji": "junbi wo"
+          }
+        },
+        {
+          "id": "token-4",
+          "line": {
+            "kanji": "してください。",
+            "hiragana": "してください。",
+            "english": "please do.",
+            "romaji": "shitekudasai."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-74-seasonal-plans-act-7",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3",
+        "token-4"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "花見の前に、準備をしましょう。",
+        "hiragana": "はなみのまえに、じゅんびをしましょう。",
+        "english": "Let's prepare before cherry blossom viewing.",
+        "romaji": "hanami no mae ni , junbi woshimashou."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "花見の",
+            "hiragana": "はなみの",
+            "english": "cherry blossom viewing's",
+            "romaji": "hanami no"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "前に",
+            "hiragana": "まえに",
+            "english": "before",
+            "romaji": "mae ni"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "準備を",
+            "hiragana": "じゅんびを",
+            "english": "preparation (object)",
+            "romaji": "junbi wo"
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "しましょう。",
+            "hiragana": "しましょう。",
+            "english": "let's do.",
+            "romaji": "shimashou."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-74-seasonal-plans-act-8",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3"
+      ]
+    },
+    {
+      "type": "sentence_builder",
+      "target": {
+        "kanji": "紅葉を見る前に、カメラを買います。",
+        "hiragana": "こうようをみるまえに、かめらをかいます。",
+        "english": "I will buy a camera before seeing the autumn leaves.",
+        "romaji": "kouyou wo miru mae ni , kamera wo kai masu."
+      },
+      "tokens": [
+        {
+          "id": "token-0",
+          "line": {
+            "kanji": "紅葉を",
+            "hiragana": "こうようを",
+            "english": "autumn leaves (object)",
+            "romaji": "kouyou wo"
+          }
+        },
+        {
+          "id": "token-1",
+          "line": {
+            "kanji": "見る",
+            "hiragana": "みる",
+            "english": "see",
+            "romaji": "miru"
+          }
+        },
+        {
+          "id": "token-2",
+          "line": {
+            "kanji": "前に",
+            "hiragana": "まえに",
+            "english": "before",
+            "romaji": "mae ni"
+          }
+        },
+        {
+          "id": "token-3",
+          "line": {
+            "kanji": "カメラを",
+            "hiragana": "かめらを",
+            "english": "camera (object)",
+            "romaji": "kamera wo"
+          }
+        },
+        {
+          "id": "token-4",
+          "line": {
+            "kanji": "買います。",
+            "hiragana": "かいます。",
+            "english": "buy.",
+            "romaji": "kai masu."
+          }
+        }
+      ],
+      "feedback": "Great job!",
+      "id": "n4-74-seasonal-plans-act-9",
+      "prompt": "Please complete the activity.",
+      "solutionTokenIds": [
+        "token-0",
+        "token-1",
+        "token-2",
+        "token-3",
+        "token-4"
+      ]
+    }
+  ],
+  "scenario": {
+    "kanji": "季節の予定について話しましょう。",
+    "hiragana": "きせつのよていについてはなしましょう。",
+    "romaji": "kisetsu no yotei nitsuite hanashi mashou.",
+    "english": "Let's talk about seasonal plans."
+  }
+}
+
+export const n4_75_buying_seasonal_goods_Lesson: Lesson = {
+  "id": "n4-75-buying-seasonal-goods",
+  "title": {
+    "kanji": "季節用品の買い物",
+    "hiragana": "きせつようひんのかいもの",
+    "romaji": "kisetsu youhin no kaimono",
+    "english": "Buying Seasonal Goods"
+  },
+  "vocabulary": [
+    {
+      "kanji": "傘",
+      "hiragana": "かさ",
+      "english": "umbrella",
+      "romaji": "kasa"
+    },
+    {
+      "kanji": "コート",
+      "hiragana": "こーと",
+      "english": "coat",
+      "romaji": "kooto"
+    },
+    {
+      "kanji": "手袋",
+      "hiragana": "てぶくろ",
+      "english": "gloves",
+      "romaji": "tebukuro"
+    },
+    {
+      "kanji": "水着",
+      "hiragana": "みずぎ",
+      "english": "swimsuit",
+      "romaji": "mizugi"
+    },
+    {
+      "kanji": "日焼け止め",
+      "hiragana": "ひやけどめ",
+      "english": "sunscreen",
+      "romaji": "hiyake tome"
+    },
+    {
+      "kanji": "暖房",
+      "hiragana": "だんぼう",
+      "english": "heating",
+      "romaji": "danbou"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "～が必要です",
+      "explanation": {
+        "kanji": "何かが必要な時に使います。",
+        "hiragana": "なにかがひつようなときにつかいます。",
+        "romaji": "nanika ga hitsuyou na tokini tsukai masu.",
+        "english": "Used to express that something is necessary (is needed)."
+      },
+      "example": {
+        "kanji": "傘が必要です。",
+        "hiragana": "かさがひつようです。",
+        "romaji": "kasa ga hitsuyou desu.",
+        "english": "An umbrella is necessary."
+      }
+    }
+  ],
+  "practiceLines": [
+    {
+      "kanji": "雨の日は、傘が必要です。",
+      "hiragana": "あめのひは、かさがひつようです。",
+      "english": "On rainy days, an umbrella is necessary.",
+      "romaji": "ame no nichi ha , kasa ga hitsuyou desu."
+    },
+    {
+      "kanji": "冬は、コートが必要です。",
+      "hiragana": "ふゆは、こーとがひつようです。",
+      "english": "In winter, a coat is necessary.",
+      "romaji": "fuyu ha , kooto ga hitsuyou desu."
+    },
+    {
+      "kanji": "寒い日は、手袋が必要です。",
+      "hiragana": "さむいひは、てぶくろがひつようです。",
+      "english": "On cold days, gloves are necessary.",
+      "romaji": "samui nichi ha , tebukuro ga hitsuyou desu."
+    },
+    {
+      "kanji": "海に行く時は、水着が必要です。",
+      "hiragana": "うみにいくときは、みずぎがひつようです。",
+      "english": "When going to the sea, a swimsuit is necessary.",
+      "romaji": "umi ni iku toki ha , mizugi ga hitsuyou desu."
+    },
+    {
+      "kanji": "夏は、日焼け止めが必要です。",
+      "hiragana": "なつは、ひやけどめがひつようです。",
+      "english": "In summer, sunscreen is necessary.",
+      "romaji": "natsu ha , hiyake tome ga hitsuyou desu."
+    },
+    {
+      "kanji": "冬には、暖房が必要です。",
+      "hiragana": "ふゆには、だんぼうがひつようです。",
+      "english": "In winter, heating is necessary.",
+      "romaji": "fuyu niha , danbou ga hitsuyou desu."
+    },
+    {
+      "kanji": "雪の日は、手袋が必要です。",
+      "hiragana": "ゆきのひは、てぶくろがひつようです。",
+      "english": "On snowy days, gloves are necessary.",
+      "romaji": "yuki no nichi ha , tebukuro ga hitsuyou desu."
+    },
+    {
+      "kanji": "暑い日は、日焼け止めが必要です。",
+      "hiragana": "あついひは、ひやけどめがひつようです。",
+      "english": "On hot days, sunscreen is necessary.",
+      "romaji": "atsui nichi ha , hiyake tome ga hitsuyou desu."
+    },
+    {
+      "kanji": "雨の日は、傘が必要です。",
+      "hiragana": "あめのひは、かさがひつようです。",
+      "english": "On rainy days, an umbrella is necessary.",
+      "romaji": "ame no nichi ha , kasa ga hitsuyou desu."
+    },
+    {
+      "kanji": "海には、水着が必要です。",
+      "hiragana": "うみには、みずぎがひつようです。",
+      "english": "For the sea, a swimsuit is necessary.",
+      "romaji": "umi niha , mizugi ga hitsuyou desu."
+    }
+  ],
+  "activities": [
+    {
+      "type": "multiple_choice",
+      "question": {
+        "kanji": "雨の日は、何が必要ですか？",
+        "hiragana": "あめのひは、なにがひつようですか？",
+        "romaji": "ame no nichi ha , nani ga hitsuyou desuka ？",
+        "english": "What is necessary on rainy days?"
+      },
+      "options": [
+        {
+          "kanji": "傘",
+          "hiragana": "かさ",
+          "romaji": "kasa",
+          "english": "umbrella",
+          "choice": {
+            "kanji": "傘",
+            "hiragana": "かさ",
+            "english": "umbrella",
+            "romaji": "kasa"
+          },
+          "id": "undefined-opt-0",
+          "isCorrect": true,
+          "feedback": "N/A"
+        },
+        {
+          "kanji": "水着",
+          "hiragana": "みずぎ",
+          "romaji": "mizugi",
+          "english": "swimsuit",
+          "choice": {
+            "kanji": "水着",
+            "hiragana": "みずぎ",
+            "english": "swimsuit",
+            "romaji": "mizugi"
+          },
+          "id": "undefined-opt-1",
+          "isCorrect": false,
+          "feedback": "N/A"
+        },
+        {
+          "kanji": "手袋",
+          "hiragana": "てぶくろ",
+          "romaji": "tebukuro",
+          "english": "gloves",
+          "choice": {
+            "kanji": "手袋",
+            "hiragana": "てぶくろ",
+            "english": "gloves",
+            "romaji": "tebukuro"
+          },
+          "id": "undefined-opt-2",
+          "isCorrect": false,
+          "feedback": "N/A"
+        }
+      ],
+      "id": "n4-75-buying-seasonal-goods-act-0",
+      "prompt": "Please complete the activity."
+    },
+    {
+      "type": "multiple_choice",
+      "question": {
+        "kanji": "寒い日は、何が必要ですか？",
+        "hiragana": "さむいひは、なにがひつようですか？",
+        "romaji": "samui nichi ha , nani ga hitsuyou desuka ？",
+        "english": "What is necessary on cold days?"
+      },
+      "options": [
+        {
+          "kanji": "コート",
+          "hiragana": "こーと",
+          "romaji": "kooto",
+          "english": "coat",
+          "choice": {
+            "kanji": "コート",
+            "hiragana": "こーと",
+            "english": "coat",
+            "romaji": "kooto"
+          },
+          "id": "undefined-opt-0",
+          "isCorrect": true,
+          "feedback": "N/A"
+        },
+        {
+          "kanji": "水着",
+          "hiragana": "みずぎ",
+          "romaji": "mizugi",
+          "english": "swimsuit",
+          "choice": {
+            "kanji": "水着",
+            "hiragana": "みずぎ",
+            "english": "swimsuit",
+            "romaji": "mizugi"
+          },
+          "id": "undefined-opt-1",
+          "isCorrect": false,
+          "feedback": "N/A"
+        },
+        {
+          "kanji": "日焼け止め",
+          "hiragana": "ひやけどめ",
+          "romaji": "hiyake tome",
+          "english": "sunscreen",
+          "choice": {
+            "kanji": "日焼け止め",
+            "hiragana": "ひやけどめ",
+            "english": "sunscreen",
+            "romaji": "hiyake tome"
+          },
+          "id": "undefined-opt-2",
+          "isCorrect": false,
+          "feedback": "N/A"
+        }
+      ],
+      "id": "n4-75-buying-seasonal-goods-act-1",
+      "prompt": "Please complete the activity."
+    },
+    {
+      "type": "multiple_choice",
+      "question": {
+        "kanji": "海に行く時は、何が必要ですか？",
+        "hiragana": "うみにいくときは、なにがひつようですか？",
+        "romaji": "umi ni iku toki ha , nani ga hitsuyou desuka ？",
+        "english": "What is necessary when going to the sea?"
+      },
+      "options": [
+        {
+          "kanji": "水着",
+          "hiragana": "みずぎ",
+          "romaji": "mizugi",
+          "english": "swimsuit",
+          "choice": {
+            "kanji": "水着",
+            "hiragana": "みずぎ",
+            "english": "swimsuit",
+            "romaji": "mizugi"
+          },
+          "id": "undefined-opt-0",
+          "isCorrect": true,
+          "feedback": "N/A"
+        },
+        {
+          "kanji": "コート",
+          "hiragana": "こーと",
+          "romaji": "kooto",
+          "english": "coat",
+          "choice": {
+            "kanji": "コート",
+            "hiragana": "こーと",
+            "english": "coat",
+            "romaji": "kooto"
+          },
+          "id": "undefined-opt-1",
+          "isCorrect": false,
+          "feedback": "N/A"
+        },
+        {
+          "kanji": "傘",
+          "hiragana": "かさ",
+          "romaji": "kasa",
+          "english": "umbrella",
+          "choice": {
+            "kanji": "傘",
+            "hiragana": "かさ",
+            "english": "umbrella",
+            "romaji": "kasa"
+          },
+          "id": "undefined-opt-2",
+          "isCorrect": false,
+          "feedback": "N/A"
+        }
+      ],
+      "id": "n4-75-buying-seasonal-goods-act-2",
+      "prompt": "Please complete the activity."
+    },
+    {
+      "type": "multiple_choice",
+      "question": {
+        "kanji": "夏は、何が必要ですか？",
+        "hiragana": "なつは、なにがひつようですか？",
+        "romaji": "natsu ha , nani ga hitsuyou desuka ？",
+        "english": "What is necessary in summer?"
+      },
+      "options": [
+        {
+          "kanji": "日焼け止め",
+          "hiragana": "ひやけどめ",
+          "romaji": "hiyake tome",
+          "english": "sunscreen",
+          "choice": {
+            "kanji": "日焼け止め",
+            "hiragana": "ひやけどめ",
+            "english": "sunscreen",
+            "romaji": "hiyake tome"
+          },
+          "id": "undefined-opt-0",
+          "isCorrect": true,
+          "feedback": "N/A"
+        },
+        {
+          "kanji": "手袋",
+          "hiragana": "てぶくろ",
+          "romaji": "tebukuro",
+          "english": "gloves",
+          "choice": {
+            "kanji": "手袋",
+            "hiragana": "てぶくろ",
+            "english": "gloves",
+            "romaji": "tebukuro"
+          },
+          "id": "undefined-opt-1",
+          "isCorrect": false,
+          "feedback": "N/A"
+        },
+        {
+          "kanji": "暖房",
+          "hiragana": "だんぼう",
+          "romaji": "danbou",
+          "english": "heating",
+          "choice": {
+            "kanji": "暖房",
+            "hiragana": "だんぼう",
+            "english": "heating",
+            "romaji": "danbou"
+          },
+          "id": "undefined-opt-2",
+          "isCorrect": false,
+          "feedback": "N/A"
+        }
+      ],
+      "id": "n4-75-buying-seasonal-goods-act-3",
+      "prompt": "Please complete the activity."
+    },
+    {
+      "type": "multiple_choice",
+      "question": {
+        "kanji": "冬には、何が必要ですか？",
+        "hiragana": "ふゆには、なにがひつようですか？",
+        "romaji": "fuyu niha , nani ga hitsuyou desuka ？",
+        "english": "What is necessary in winter?"
+      },
+      "options": [
+        {
+          "kanji": "暖房",
+          "hiragana": "だんぼう",
+          "romaji": "danbou",
+          "english": "heating",
+          "choice": {
+            "kanji": "暖房",
+            "hiragana": "だんぼう",
+            "english": "heating",
+            "romaji": "danbou"
+          },
+          "id": "n4-75-buying-seasonal-goods-act-4-opt-0",
+          "isCorrect": true,
+          "feedback": "N/A"
+        },
+        {
+          "kanji": "水着",
+          "hiragana": "みずぎ",
+          "romaji": "mizugi",
+          "english": "swimsuit",
+          "choice": {
+            "kanji": "水着",
+            "hiragana": "みずぎ",
+            "english": "swimsuit",
+            "romaji": "mizugi"
+          },
+          "id": "n4-75-buying-seasonal-goods-act-4-opt-1",
+          "isCorrect": false,
+          "feedback": "N/A"
+        },
+        {
+          "kanji": "日焼け止め",
+          "hiragana": "ひやけどめ",
+          "romaji": "hiyake tome",
+          "english": "sunscreen",
+          "choice": {
+            "kanji": "日焼け止め",
+            "hiragana": "ひやけどめ",
+            "english": "sunscreen",
+            "romaji": "hiyake tome"
+          },
+          "id": "n4-75-buying-seasonal-goods-act-4-opt-2",
+          "isCorrect": false,
+          "feedback": "N/A"
+        }
+      ],
+      "id": "n4-75-buying-seasonal-goods-act-4",
+      "prompt": "Please complete the activity."
+    },
+    {
+      "type": "multiple_choice",
+      "question": {
+        "kanji": "雪の日は、何が必要ですか？",
+        "hiragana": "ゆきのひは、なにがひつようですか？",
+        "romaji": "yuki no nichi ha , nani ga hitsuyou desuka ？",
+        "english": "What is necessary on snowy days?"
+      },
+      "options": [
+        {
+          "kanji": "手袋",
+          "hiragana": "てぶくろ",
+          "romaji": "tebukuro",
+          "english": "gloves",
+          "choice": {
+            "kanji": "手袋",
+            "hiragana": "てぶくろ",
+            "english": "gloves",
+            "romaji": "tebukuro"
+          },
+          "id": "undefined-opt-0",
+          "isCorrect": true,
+          "feedback": "N/A"
+        },
+        {
+          "kanji": "傘",
+          "hiragana": "かさ",
+          "romaji": "kasa",
+          "english": "umbrella",
+          "choice": {
+            "kanji": "傘",
+            "hiragana": "かさ",
+            "english": "umbrella",
+            "romaji": "kasa"
+          },
+          "id": "undefined-opt-1",
+          "isCorrect": false,
+          "feedback": "N/A"
+        },
+        {
+          "kanji": "水着",
+          "hiragana": "みずぎ",
+          "romaji": "mizugi",
+          "english": "swimsuit",
+          "choice": {
+            "kanji": "水着",
+            "hiragana": "みずぎ",
+            "english": "swimsuit",
+            "romaji": "mizugi"
+          },
+          "id": "undefined-opt-2",
+          "isCorrect": false,
+          "feedback": "N/A"
+        }
+      ],
+      "id": "n4-75-buying-seasonal-goods-act-5",
+      "prompt": "Please complete the activity."
+    },
+    {
+      "type": "multiple_choice",
+      "question": {
+        "kanji": "暑い日は、何が必要ですか？",
+        "hiragana": "あついひは、なにがひつようですか？",
+        "romaji": "atsui nichi ha , nani ga hitsuyou desuka ？",
+        "english": "What is necessary on hot days?"
+      },
+      "options": [
+        {
+          "kanji": "日焼け止め",
+          "hiragana": "ひやけどめ",
+          "romaji": "hiyake tome",
+          "english": "sunscreen",
+          "choice": {
+            "kanji": "日焼け止め",
+            "hiragana": "ひやけどめ",
+            "english": "sunscreen",
+            "romaji": "hiyake tome"
+          },
+          "id": "undefined-opt-0",
+          "isCorrect": true,
+          "feedback": "N/A"
+        },
+        {
+          "kanji": "コート",
+          "hiragana": "こーと",
+          "romaji": "kooto",
+          "english": "coat",
+          "choice": {
+            "kanji": "コート",
+            "hiragana": "こーと",
+            "english": "coat",
+            "romaji": "kooto"
+          },
+          "id": "undefined-opt-1",
+          "isCorrect": false,
+          "feedback": "N/A"
+        },
+        {
+          "kanji": "手袋",
+          "hiragana": "てぶくろ",
+          "romaji": "tebukuro",
+          "english": "gloves",
+          "choice": {
+            "kanji": "手袋",
+            "hiragana": "てぶくろ",
+            "english": "gloves",
+            "romaji": "tebukuro"
+          },
+          "id": "undefined-opt-2",
+          "isCorrect": false,
+          "feedback": "N/A"
+        }
+      ],
+      "id": "n4-75-buying-seasonal-goods-act-6",
+      "prompt": "Please complete the activity."
+    },
+    {
+      "type": "multiple_choice",
+      "question": {
+        "kanji": "海に行く時に、何が必要ですか？",
+        "hiragana": "うみにいくときに、なにがひつようですか？",
+        "romaji": "umi ni iku tokini , nani ga hitsuyou desuka ？",
+        "english": "What is needed when going to the sea?"
+      },
+      "options": [
+        {
+          "kanji": "水着",
+          "hiragana": "みずぎ",
+          "romaji": "mizugi",
+          "english": "swimsuit",
+          "choice": {
+            "kanji": "水着",
+            "hiragana": "みずぎ",
+            "english": "swimsuit",
+            "romaji": "mizugi"
+          },
+          "id": "undefined-opt-0",
+          "isCorrect": true,
+          "feedback": "N/A"
+        },
+        {
+          "kanji": "傘",
+          "hiragana": "かさ",
+          "romaji": "kasa",
+          "english": "umbrella",
+          "choice": {
+            "kanji": "傘",
+            "hiragana": "かさ",
+            "english": "umbrella",
+            "romaji": "kasa"
+          },
+          "id": "undefined-opt-1",
+          "isCorrect": false,
+          "feedback": "N/A"
+        },
+        {
+          "kanji": "暖房",
+          "hiragana": "だんぼう",
+          "romaji": "danbou",
+          "english": "heating",
+          "choice": {
+            "kanji": "暖房",
+            "hiragana": "だんぼう",
+            "english": "heating",
+            "romaji": "danbou"
+          },
+          "id": "undefined-opt-2",
+          "isCorrect": false,
+          "feedback": "N/A"
+        }
+      ],
+      "id": "n4-75-buying-seasonal-goods-act-7",
+      "prompt": "Please complete the activity."
+    },
+    {
+      "type": "multiple_choice",
+      "question": {
+        "kanji": "冬の日は、何が必要ですか？",
+        "hiragana": "ふゆのひは、なにがひつようですか？",
+        "romaji": "fuyu no nichi ha , nani ga hitsuyou desuka ？",
+        "english": "What is necessary on winter days?"
+      },
+      "options": [
+        {
+          "kanji": "コート",
+          "hiragana": "こーと",
+          "romaji": "kooto",
+          "english": "coat",
+          "choice": {
+            "kanji": "コート",
+            "hiragana": "こーと",
+            "english": "coat",
+            "romaji": "kooto"
+          },
+          "id": "undefined-opt-0",
+          "isCorrect": true,
+          "feedback": "N/A"
+        },
+        {
+          "kanji": "水着",
+          "hiragana": "みずぎ",
+          "romaji": "mizugi",
+          "english": "swimsuit",
+          "choice": {
+            "kanji": "水着",
+            "hiragana": "みずぎ",
+            "english": "swimsuit",
+            "romaji": "mizugi"
+          },
+          "id": "undefined-opt-1",
+          "isCorrect": false,
+          "feedback": "N/A"
+        },
+        {
+          "kanji": "日焼け止め",
+          "hiragana": "ひやけどめ",
+          "romaji": "hiyake tome",
+          "english": "sunscreen",
+          "choice": {
+            "kanji": "日焼け止め",
+            "hiragana": "ひやけどめ",
+            "english": "sunscreen",
+            "romaji": "hiyake tome"
+          },
+          "id": "undefined-opt-2",
+          "isCorrect": false,
+          "feedback": "N/A"
+        }
+      ],
+      "id": "n4-75-buying-seasonal-goods-act-8",
+      "prompt": "Please complete the activity."
+    },
+    {
+      "type": "multiple_choice",
+      "question": {
+        "kanji": "雨の日、何を買いますか？",
+        "hiragana": "あめのひ、なにをかいますか？",
+        "romaji": "ame no nichi , naniwo kai masuka ？",
+        "english": "On a rainy day, what do you buy?"
+      },
+      "options": [
+        {
+          "kanji": "傘",
+          "hiragana": "かさ",
+          "romaji": "kasa",
+          "english": "umbrella",
+          "choice": {
+            "kanji": "傘",
+            "hiragana": "かさ",
+            "english": "umbrella",
+            "romaji": "kasa"
+          },
+          "id": "undefined-opt-0",
+          "isCorrect": true,
+          "feedback": "N/A"
+        },
+        {
+          "kanji": "水着",
+          "hiragana": "みずぎ",
+          "romaji": "mizugi",
+          "english": "swimsuit",
+          "choice": {
+            "kanji": "水着",
+            "hiragana": "みずぎ",
+            "english": "swimsuit",
+            "romaji": "mizugi"
+          },
+          "id": "undefined-opt-1",
+          "isCorrect": false,
+          "feedback": "N/A"
+        },
+        {
+          "kanji": "手袋",
+          "hiragana": "てぶくろ",
+          "romaji": "tebukuro",
+          "english": "gloves",
+          "choice": {
+            "kanji": "手袋",
+            "hiragana": "てぶくろ",
+            "english": "gloves",
+            "romaji": "tebukuro"
+          },
+          "id": "undefined-opt-2",
+          "isCorrect": false,
+          "feedback": "N/A"
+        }
+      ],
+      "id": "n4-75-buying-seasonal-goods-act-9",
+      "prompt": "Please complete the activity."
+    }
+  ],
+  "scenario": {
+    "kanji": "季節に合わせたものを買いましょう。",
+    "hiragana": "きせつにあわせたものをかいましょう。",
+    "romaji": "kisetsu ni awa setamonowo kai mashou.",
+    "english": "Let's buy things suitable for the season."
   }
 }
 
@@ -44601,13 +50452,13 @@ export const N4_82_Lesson: Lesson = {
       "kanji": "オン",
       "hiragana": "おん",
       "romaji": "on",
-      "english": true
+      "english": "true"
     },
     {
       "kanji": "オフ",
       "hiragana": "おふ",
       "romaji": "ofu",
-      "english": false
+      "english": "false"
     },
     {
       "kanji": "画面",
@@ -45763,6 +51614,3002 @@ export const N4_83_Lesson: Lesson = {
           },
           "isCorrect": false,
           "feedback": "This is reported information."
+        }
+      ]
+    }
+  ]
+}
+
+export const N4_84_Lesson: Lesson = {
+  "id": "N4-84",
+  "level": "N4",
+  "title": "N4 Review: Social Communication (N4総復習：人間関係)",
+  "scenario": "A comprehensive review of N4 grammar and vocabulary used in social interactions, such as making invitations, declining, apologizing, and giving advice.",
+  "canDoStatements": [
+    "Use '～ので' to explain reasons politely.",
+    "Use '～てもらえますか' to make polite requests for assistance.",
+    "Use '～ほうがいい' to give advice or suggestions.",
+    "Navigate common social interactions (invitations, apologies, etc.)."
+  ],
+  "culturalNotes": [
+    "In Japanese social settings, providing a reason (using '～ので') when declining an invitation is considered polite and helps maintain good relationships."
+  ],
+  "grammarDetails": [
+    {
+      "pattern": "～ので (reason), ～てもらえますか (request), ～ほうがいい (advice)",
+      "meaning": "because..., can you..., you should...",
+      "example": {
+        "kanji": "忙しいので、行けません。",
+        "hiragana": "いそがしいので、いけません。",
+        "romaji": "isogashii node , ike masen.",
+        "english": "Because I am busy, I cannot go."
+      }
+    }
+  ],
+  "grammarPoints": [
+    "reasons, requests, advice"
+  ],
+  "vocabulary": [
+    {
+      "kanji": "誘う",
+      "hiragana": "さそう",
+      "romaji": "sasou",
+      "english": "to invite"
+    },
+    {
+      "kanji": "断る",
+      "hiragana": "ことわる",
+      "romaji": "kotowaru",
+      "english": "to decline/refuse"
+    },
+    {
+      "kanji": "謝る",
+      "hiragana": "あやまる",
+      "romaji": "ayamaru",
+      "english": "to apologize"
+    },
+    {
+      "kanji": "相談",
+      "hiragana": "そうだん",
+      "romaji": "soudan",
+      "english": "consultation/discussion"
+    },
+    {
+      "kanji": "理由",
+      "hiragana": "りゆう",
+      "romaji": "riyuu",
+      "english": "reason"
+    },
+    {
+      "kanji": "都合",
+      "hiragana": "つごう",
+      "romaji": "tsugou",
+      "english": "convenience/circumstances"
+    },
+    {
+      "kanji": "忙しい",
+      "hiragana": "いそがしい",
+      "romaji": "isogashii",
+      "english": "busy"
+    },
+    {
+      "kanji": "助ける",
+      "hiragana": "たすける",
+      "romaji": "tasuke ru",
+      "english": "to help"
+    },
+    {
+      "kanji": "相談する",
+      "hiragana": "そうだんする",
+      "romaji": "soudan suru",
+      "english": "to consult"
+    },
+    {
+      "kanji": "大事",
+      "hiragana": "だいじ",
+      "romaji": "daiji",
+      "english": "important"
+    }
+  ],
+  "practiceLines": [
+    {
+      "kanji": "忙しいので、行けません。",
+      "hiragana": "いそがしいので、いけません。",
+      "romaji": "isogashii node , ike masen.",
+      "english": "Because I am busy, I cannot go."
+    },
+    {
+      "kanji": "手伝ってもらえますか。",
+      "hiragana": "てつだってもらえますか。",
+      "romaji": "tetsudatsu temoraemasuka.",
+      "english": "Can you help me?"
+    },
+    {
+      "kanji": "病院に行ったほうがいいです。",
+      "hiragana": "びょういんにいったほうがいいです。",
+      "romaji": "byouin ni itta hougaiidesu.",
+      "english": "You should go to the hospital."
+    },
+    {
+      "kanji": "用事があるので、断ります。",
+      "hiragana": "ようじがあるので、ことわります。",
+      "romaji": "youji gaarunode , kotowari masu.",
+      "english": "Because I have errands, I will decline."
+    },
+    {
+      "kanji": "相談したいんですが。",
+      "hiragana": "そうだんしたいんですが。",
+      "romaji": "soudan shitaindesuga.",
+      "english": "I'd like to consult you..."
+    },
+    {
+      "kanji": "謝ってください。",
+      "hiragana": "あやまってください。",
+      "romaji": "ayamatsu tekudasai.",
+      "english": "Please apologize."
+    },
+    {
+      "kanji": "都合が悪いです。",
+      "hiragana": "つごうがわるいです。",
+      "romaji": "tsugou ga warui desu.",
+      "english": "It is inconvenient."
+    },
+    {
+      "kanji": "理由を教えてください。",
+      "hiragana": "りゆうをおしえてください。",
+      "romaji": "riyuu wo oshie tekudasai.",
+      "english": "Please tell me the reason."
+    },
+    {
+      "kanji": "誘ってもらいました。",
+      "hiragana": "さそってもらいました。",
+      "romaji": "sasotsu temoraimashita.",
+      "english": "I was invited."
+    },
+    {
+      "kanji": "早めに連絡したほうがいいです。",
+      "hiragana": "はやめにれんらくしたほうがいいです。",
+      "romaji": "hayame ni renraku shitahougaiidesu.",
+      "english": "You should contact [them] early."
+    }
+  ],
+  "activities": [
+    {
+      "id": "n4-84-reason-choice",
+      "type": "multiple_choice",
+      "prompt": "Which sentence uses '～ので' to explain a reason?",
+      "options": [
+        {
+          "id": "reason-correct",
+          "choice": {
+            "kanji": "雨が降るので、行きません。",
+            "hiragana": "あめがふるので、いきません。",
+            "romaji": "ame ga furu node , iki masen.",
+            "english": "Because it is raining, I won't go."
+          },
+          "isCorrect": true,
+          "feedback": "Correct!"
+        },
+        {
+          "id": "reason-distractor-1",
+          "choice": {
+            "kanji": "雨が降ります。",
+            "hiragana": "あめがふります。",
+            "romaji": "ame ga ori masu.",
+            "english": "It will rain."
+          },
+          "isCorrect": false,
+          "feedback": "This is a statement, not a reason."
+        },
+        {
+          "id": "reason-distractor-2",
+          "choice": {
+            "kanji": "雨が降ってください。",
+            "hiragana": "あめがふってください。",
+            "romaji": "ame ga futsu tekudasai.",
+            "english": "Please let it rain."
+          },
+          "isCorrect": false,
+          "feedback": "This is a request."
+        }
+      ]
+    },
+    {
+      "id": "n4-84-request-builder",
+      "type": "sentence_builder",
+      "prompt": "Build_ \"Can you help me?\"",
+      "target": {
+        "kanji": "手伝ってもらえますか。",
+        "hiragana": "てつだってもらえますか。",
+        "romaji": "tetsudatsu temoraemasuka.",
+        "english": "Can you help me?"
+      },
+      "tokens": [
+        {
+          "id": "tetsudatte",
+          "line": {
+            "kanji": "手伝って",
+            "hiragana": "てつだって",
+            "romaji": "tetsudatsu te",
+            "english": "helping (te-form)"
+          }
+        },
+        {
+          "id": "moraemasu-ka",
+          "line": {
+            "kanji": "もらえますか。",
+            "hiragana": "もらえますか。",
+            "romaji": "moraemasuka.",
+            "english": "can I receive?"
+          }
+        }
+      ],
+      "solutionTokenIds": [
+        "tetsudatte",
+        "moraemasu-ka"
+      ],
+      "feedback": "Correct!"
+    },
+    {
+      "id": "n4-84-advice-sniper",
+      "type": "particle_sniper",
+      "prompt": "Select the correct particle: 'You should go [to] the hospital.'",
+      "target": {
+        "kanji": "病院に行ったほうがいいです。",
+        "hiragana": "びょういんにいったほうがいいです。",
+        "romaji": "byouin ni itta hougaiidesu.",
+        "english": "You should go to the hospital."
+      },
+      "beforeGap": {
+        "kanji": "病院",
+        "hiragana": "びょういん",
+        "romaji": "byouin",
+        "english": "hospital"
+      },
+      "afterGap": {
+        "kanji": "に行ったほうがいいです。",
+        "hiragana": "にいったほうがいいです。",
+        "romaji": "ni itta hougaiidesu.",
+        "english": "you should go to."
+      },
+      "choices": [
+        {
+          "particle": "に",
+          "romaji": "ni",
+          "isCorrect": true,
+          "explanation": "Correct! に indicates the destination.",
+          "id": "n4-84-sniper-0",
+          "feedback": "Correct!"
+        },
+        {
+          "particle": "を",
+          "romaji": "wo",
+          "isCorrect": false,
+          "explanation": "を marks an object.",
+          "id": "n4-84-sniper-1",
+          "feedback": "Try again."
+        }
+      ]
+    },
+    {
+      "id": "n4-84-decline-dialogue",
+      "type": "dialogue_branch",
+      "prompt": "Declining an invitation.",
+      "openingNodeId": "node-start",
+      "nodes": [
+        {
+          "id": "node-start",
+          "speaker": "Friend",
+          "line": {
+            "kanji": "明日、パーティーに行きませんか。",
+            "hiragana": "あした、ぱーてぃーにいきませんか。",
+            "romaji": "ashita , paateii ni iki masenka.",
+            "english": "Why don't you come to the party tomorrow?"
+          },
+          "choices": [
+            {
+              "id": "choice-decline",
+              "response": {
+                "kanji": "すみません、用事があるので、行けません。",
+                "hiragana": "すみません、ようじがあるので、いけません。",
+                "romaji": "sumimasen , youji gaarunode , ike masen.",
+                "english": "Sorry, because I have errands, I cannot go."
+              },
+              "feedback": "Very polite!",
+              "nextNodeId": "node-end",
+              "scoreModifier": {
+                "hearts": 1,
+                "xp": 15
+              }
+            },
+            {
+              "id": "choice-accept",
+              "response": {
+                "kanji": "はい、行きましょう！",
+                "hiragana": "はい、いきましょう！",
+                "romaji": "hai , iki mashou!",
+                "english": "Yes, let's go!"
+              },
+              "feedback": "Enthusiastic!",
+              "nextNodeId": "node-end",
+              "scoreModifier": {
+                "hearts": 1,
+                "xp": 5
+              }
+            }
+          ]
+        },
+        {
+          "id": "node-end",
+          "speaker": "Friend",
+          "line": {
+            "kanji": "わかりました。また今度。",
+            "hiragana": "わかりました。またこんど。",
+            "romaji": "wakarimashita. mata kondo.",
+            "english": "Understood. Next time."
+          },
+          "choices": []
+        }
+      ]
+    },
+    {
+      "id": "n4-84-reason-reading",
+      "type": "reading_matrix",
+      "prompt": "Read the reason and answer.",
+      "passage": [
+        {
+          "kanji": "用事があるので、明日は行けません。",
+          "hiragana": "ようじがあるので、あしたはいけません。",
+          "romaji": "youji gaarunode , ashita ha ike masen.",
+          "english": "Because I have errands, I cannot go tomorrow."
+        },
+        {
+          "kanji": "忙しいので、今日は休みます。",
+          "hiragana": "いそがしいので、きょうはやすみます。",
+          "romaji": "isogashii node , konnichiha yasumi masu.",
+          "english": "Because I am busy, I will take today off."
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-q1",
+          "prompt": "Why can't the person go tomorrow?",
+          "line": {
+            "kanji": "どうして明日は行けませんか。",
+            "hiragana": "どうしてあしたはいけませんか。",
+            "romaji": "doushite ashita ha ike masenka.",
+            "english": "Why can't they go tomorrow?"
+          },
+          "options": [
+            {
+              "id": "opt-errands",
+              "choice": {
+                "kanji": "用事がある",
+                "hiragana": "ようじがある",
+                "romaji": "youji gaaru",
+                "english": "They have errands"
+              },
+              "isCorrect": true,
+              "feedback": "Correct!"
+            },
+            {
+              "id": "opt-busy",
+              "choice": {
+                "kanji": "忙しい",
+                "hiragana": "いそがしい",
+                "romaji": "isogashii",
+                "english": "They are busy"
+              },
+              "isCorrect": false,
+              "feedback": "That's the reason for today."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n4-84-advice-builder",
+      "type": "sentence_builder",
+      "prompt": "Build_ \"You should go to the doctor.\"",
+      "target": {
+        "kanji": "医者に行ったほうがいいです。",
+        "hiragana": "いしゃにいったほうがいいです。",
+        "romaji": "isha ni itta hougaiidesu.",
+        "english": "You should go to the doctor."
+      },
+      "tokens": [
+        {
+          "id": "isha-ni",
+          "line": {
+            "kanji": "医者に",
+            "hiragana": "いしゃに",
+            "romaji": "isha ni",
+            "english": "to the doctor"
+          }
+        },
+        {
+          "id": "itta-hou-ga",
+          "line": {
+            "kanji": "行ったほうが",
+            "hiragana": "いったほうが",
+            "romaji": "itta houga",
+            "english": "[if you] went (advice)"
+          }
+        },
+        {
+          "id": "ii-desu",
+          "line": {
+            "kanji": "いいです。",
+            "hiragana": "いいです。",
+            "romaji": "iidesu.",
+            "english": "is good."
+          }
+        }
+      ],
+      "solutionTokenIds": [
+        "isha-ni",
+        "itta-hou-ga",
+        "ii-desu"
+      ],
+      "feedback": "Correct!"
+    },
+    {
+      "id": "n4-84-request-choice",
+      "type": "multiple_choice",
+      "prompt": "Which sentence is a polite request for help?",
+      "options": [
+        {
+          "id": "request-correct",
+          "choice": {
+            "kanji": "教えてもらえますか。",
+            "hiragana": "おしえてもらえますか。",
+            "romaji": "oshie temoraemasuka.",
+            "english": "Can you tell me?"
+          },
+          "isCorrect": true,
+          "feedback": "Correct!"
+        },
+        {
+          "id": "request-distractor-1",
+          "choice": {
+            "kanji": "教えてください。",
+            "hiragana": "おしえてください。",
+            "romaji": "oshie tekudasai.",
+            "english": "Please tell me."
+          },
+          "isCorrect": false,
+          "feedback": "This is a direct request, not as soft as 'moraemasu ka'."
+        },
+        {
+          "id": "request-distractor-2",
+          "choice": {
+            "kanji": "教えることができますか。",
+            "hiragana": "おしえることができますか。",
+            "romaji": "oshie rukotogadekimasuka.",
+            "english": "Are you able to tell me?"
+          },
+          "isCorrect": false,
+          "feedback": "This focuses on ability, not asking for a favor."
+        }
+      ]
+    },
+    {
+      "id": "n4-84-apology-sniper",
+      "type": "particle_sniper",
+      "prompt": "Select the correct particle: 'Please apologize [for] the mistake.'",
+      "target": {
+        "kanji": "間違いを謝ってください。",
+        "hiragana": "まちがいをあやまってください。",
+        "romaji": "machigai wo ayamatsu tekudasai.",
+        "english": "Please apologize for the mistake."
+      },
+      "beforeGap": {
+        "kanji": "間違い",
+        "hiragana": "まちがい",
+        "romaji": "machigai",
+        "english": "mistake"
+      },
+      "afterGap": {
+        "kanji": "を謝ってください。",
+        "hiragana": "をあやまってください。",
+        "romaji": "wo ayamatsu tekudasai.",
+        "english": "please apologize for."
+      },
+      "choices": [
+        {
+          "particle": "を",
+          "romaji": "wo",
+          "isCorrect": true,
+          "explanation": "Correct! を marks the mistake as the object of the apology.",
+          "id": "n4-84-sniper-0",
+          "feedback": "Correct!"
+        },
+        {
+          "particle": "が",
+          "romaji": "ga",
+          "isCorrect": false,
+          "explanation": "が marks the subject.",
+          "id": "n4-84-sniper-1",
+          "feedback": "Try again."
+        }
+      ]
+    },
+    {
+      "id": "n4-84-convenience-builder",
+      "type": "sentence_builder",
+      "prompt": "Build_ \"It is inconvenient.\"",
+      "target": {
+        "kanji": "都合が悪いです。",
+        "hiragana": "つごうがわるいです。",
+        "romaji": "tsugou ga warui desu.",
+        "english": "It is inconvenient."
+      },
+      "tokens": [
+        {
+          "id": "tsugou-ga",
+          "line": {
+            "kanji": "都合が",
+            "hiragana": "つごうが",
+            "romaji": "tsugou ga",
+            "english": "convenience (subject)"
+          }
+        },
+        {
+          "id": "warui-desu",
+          "line": {
+            "kanji": "悪いです。",
+            "hiragana": "わるいです。",
+            "romaji": "warui desu.",
+            "english": "is bad."
+          }
+        }
+      ],
+      "solutionTokenIds": [
+        "tsugou-ga",
+        "warui-desu"
+      ],
+      "feedback": "Correct!"
+    },
+    {
+      "id": "n4-84-invite-choice",
+      "type": "multiple_choice",
+      "prompt": "Which sentence is an invitation?",
+      "options": [
+        {
+          "id": "invite-correct",
+          "choice": {
+            "kanji": "一緒に食べませんか。",
+            "hiragana": "いっしょにたべませんか。",
+            "romaji": "isshoni tabe masenka.",
+            "english": "Why don't we eat together?"
+          },
+          "isCorrect": true,
+          "feedback": "Correct!"
+        },
+        {
+          "id": "invite-distractor-1",
+          "choice": {
+            "kanji": "一緒に食べます。",
+            "hiragana": "いっしょにたべます。",
+            "romaji": "isshoni tabe masu.",
+            "english": "I will eat together."
+          },
+          "isCorrect": false,
+          "feedback": "This is a statement of fact."
+        },
+        {
+          "id": "invite-distractor-2",
+          "choice": {
+            "kanji": "一緒に食べましょう。",
+            "hiragana": "いっしょにたべましょう。",
+            "romaji": "isshoni tabe mashou.",
+            "english": "Let's eat together."
+          },
+          "isCorrect": false,
+          "feedback": "This is a suggestion, but 'masen ka' is a more common invitation form."
+        }
+      ]
+    }
+  ]
+}
+
+export const N4_85_Lesson: Lesson = {
+  "id": "N4-85",
+  "level": "N4",
+  "title": "N4 Review: Daily Administration (N4総復習：生活手続き)",
+  "scenario": "A review of N4 grammar and vocabulary for administrative tasks like applying for things, managing bank accounts, and handling mail/addresses.",
+  "canDoStatements": [
+    "Use '～必要があります' to express necessity.",
+    "Use '～なければなりません' to express obligation.",
+    "Use '～ておきます' to express preparation for future administrative steps.",
+    "Understand vocabulary related to documents, accounts, and submissions."
+  ],
+  "culturalNotes": [
+    "In Japan, many administrative procedures require specific forms (shinseisho) and precise information, often involving physical or digital submissions."
+  ],
+  "grammarDetails": [
+    {
+      "pattern": "～必要があります (necessity), ～なければなりません (obligation), ～ておきます (preparation)",
+      "meaning": "need to..., must..., do in advance",
+      "example": {
+        "kanji": "申請書を出す必要があります。",
+        "hiragana": "しんせいしょをだすひつようがあります。",
+        "romaji": "shinseisho wo dasu hitsuyou gaarimasu.",
+        "english": "It is necessary to submit the application form."
+      }
+    }
+  ],
+  "grammarPoints": [
+    "necessity, obligation, preparation"
+  ],
+  "vocabulary": [
+    {
+      "kanji": "申請書",
+      "hiragana": "しんせいしょ",
+      "romaji": "shinseisho",
+      "english": "application form"
+    },
+    {
+      "kanji": "口座",
+      "hiragana": "こうざ",
+      "romaji": "kouza",
+      "english": "bank account"
+    },
+    {
+      "kanji": "郵便",
+      "hiragana": "ゆうびん",
+      "romaji": "yuubin",
+      "english": "mail/post"
+    },
+    {
+      "kanji": "住所",
+      "hiragana": "じゅうしょ",
+      "romaji": "juusho",
+      "english": "address"
+    },
+    {
+      "kanji": "必要",
+      "hiragana": "ひつよう",
+      "romaji": "hitsuyou",
+      "english": "necessary"
+    },
+    {
+      "kanji": "提出",
+      "hiragana": "ていしゅつ",
+      "romaji": "teishutsu",
+      "english": "submission"
+    },
+    {
+      "kanji": "書類",
+      "hiragana": "しょるい",
+      "romaji": "shorui",
+      "english": "documents"
+    },
+    {
+      "kanji": "作成",
+      "hiragana": "さくせい",
+      "romaji": "sakusei",
+      "english": "creation/preparation"
+    },
+    {
+      "kanji": "変更",
+      "hiragana": "へんこう",
+      "romaji": "henkou",
+      "english": "change"
+    },
+    {
+      "kanji": "確認",
+      "hiragana": "かくにん",
+      "romaji": "kakunin",
+      "english": "confirmation"
+    }
+  ],
+  "practiceLines": [
+    {
+      "kanji": "申請書を出す必要があります。",
+      "hiragana": "しんせいしょをだすひつようがあります。",
+      "romaji": "shinseisho wo dasu hitsuyou gaarimasu.",
+      "english": "It is necessary to submit the application form."
+    },
+    {
+      "kanji": "口座を作らなければなりません。",
+      "hiragana": "こうざをつくらなければなりません。",
+      "romaji": "kouza wo tsukura nakerebanarimasen.",
+      "english": "I must open a bank account."
+    },
+    {
+      "kanji": "書類を準備しておきます。",
+      "hiragana": "しょるいをじゅんびしておきます。",
+      "romaji": "shorui wo junbi shiteokimasu.",
+      "english": "I will prepare the documents in advance."
+    },
+    {
+      "kanji": "住所を変更する必要があります。",
+      "hiragana": "じゅうしょをへんこうするひつようがあります。",
+      "romaji": "juusho wo henkou suru hitsuyou gaarimasu.",
+      "english": "It is necessary to change the address."
+    },
+    {
+      "kanji": "郵便を出す必要があります。",
+      "hiragana": "ゆうびんをだすひつようがあります。",
+      "romaji": "yuubin wo dasu hitsuyou gaarimasu.",
+      "english": "It is necessary to send the mail."
+    },
+    {
+      "kanji": "名前を書かなければなりません。",
+      "hiragana": "なまえをかかなければなりません。",
+      "romaji": "namae wo kaka nakerebanarimasen.",
+      "english": "I must write my name."
+    },
+    {
+      "kanji": "提出してください。",
+      "hiragana": "ていしゅつしてください。",
+      "romaji": "teishutsu shitekudasai.",
+      "english": "Please submit."
+    },
+    {
+      "kanji": "住所を確認しておきます。",
+      "hiragana": "じゅうしょをかくにんしておきます。",
+      "romaji": "juusho wo kakuninshi teokimasu.",
+      "english": "I will check the address in advance."
+    },
+    {
+      "kanji": "申請書を作成する必要があります。",
+      "hiragana": "しんせいしょをさくせいするひつようがあります。",
+      "romaji": "shinseisho wo sakusei suru hitsuyou gaarimasu.",
+      "english": "It is necessary to create the application form."
+    },
+    {
+      "kanji": "書類を提出しなければなりません。",
+      "hiragana": "しょるいをていしゅつしなければなりません。",
+      "romaji": "shorui wo teishutsu shinakerebanarimasen.",
+      "english": "I must submit the documents."
+    }
+  ],
+  "activities": [
+    {
+      "id": "n4-85-necessity-choice",
+      "type": "multiple_choice",
+      "prompt": "Which sentence expresses a necessity?",
+      "options": [
+        {
+          "id": "nec-correct",
+          "choice": {
+            "kanji": "申請書を出す必要があります。",
+            "hiragana": "しんせいしょをだすひつようがあります。",
+            "romaji": "shinseisho wo dasu hitsuyou gaarimasu.",
+            "english": "It is necessary to submit the application form."
+          },
+          "isCorrect": true,
+          "feedback": "Correct!"
+        },
+        {
+          "id": "nec-distractor-1",
+          "choice": {
+            "kanji": "申請書を出してください。",
+            "hiragana": "しんせいしょをだしてください。",
+            "romaji": "shinseisho wo dashi tekudasai.",
+            "english": "Please submit the application form."
+          },
+          "isCorrect": false,
+          "feedback": "This is a request, not a statement of necessity."
+        },
+        {
+          "id": "nec-distractor-2",
+          "choice": {
+            "kanji": "申請書を出しました。",
+            "hiragana": "しんせいしょをだしました。",
+            "romaji": "shinseisho wo dashi mashita.",
+            "english": "I submitted the application form."
+          },
+          "isCorrect": false,
+          "feedback": "This is a past action."
+        }
+      ]
+    },
+    {
+      "id": "n4-85-obligation-builder",
+      "type": "sentence_builder",
+      "prompt": "Build_ \"I must create a bank account.\"",
+      "target": {
+        "kanji": "口座を作成しなければなりません。",
+        "hiragana": "こうざをさくせいしなければなりません。",
+        "romaji": "kouza wo sakusei shinakerebanarimasen.",
+        "english": "I must create a bank account."
+      },
+      "tokens": [
+        {
+          "id": "kouza-o",
+          "line": {
+            "kanji": "口座を",
+            "hiragana": "こうざを",
+            "romaji": "kouza wo",
+            "english": "a bank account (object)"
+          }
+        },
+        {
+          "id": "sakusei-shinakereba",
+          "line": {
+            "kanji": "作成しなければ",
+            "hiragana": "さくせいしなければ",
+            "romaji": "sakusei shinakereba",
+            "english": "if not create"
+          }
+        },
+        {
+          "id": "narimasen",
+          "line": {
+            "kanji": "なりません。",
+            "hiragana": "なりません。",
+            "romaji": "narimasen.",
+            "english": "it won't do."
+          }
+        }
+      ],
+      "solutionTokenIds": [
+        "kouza-o",
+        "sakusei-shinakereba",
+        "narimasen"
+      ],
+      "feedback": "Correct!"
+    },
+    {
+      "id": "n4-85-preparation-sniper",
+      "type": "particle_sniper",
+      "prompt": "Select the correct particle: 'Prepare the documents [in advance].'",
+      "target": {
+        "kanji": "書類を準備しておきます。",
+        "hiragana": "しょるいをじゅんびしておきます。",
+        "romaji": "shorui wo junbi shiteokimasu.",
+        "english": "I will prepare the documents in advance."
+      },
+      "beforeGap": {
+        "kanji": "書類",
+        "hiragana": "しょるい",
+        "romaji": "shorui",
+        "english": "documents"
+      },
+      "afterGap": {
+        "kanji": "を準備しておきます。",
+        "hiragana": "をじゅんびしておきます。",
+        "romaji": "wo junbi shiteokimasu.",
+        "english": "prepare in advance."
+      },
+      "choices": [
+        {
+          "particle": "を",
+          "romaji": "wo",
+          "isCorrect": true,
+          "explanation": "Correct! を marks the documents as the object.",
+          "id": "n4-85-sniper-0",
+          "feedback": "Correct!"
+        },
+        {
+          "particle": "が",
+          "romaji": "ga",
+          "isCorrect": false,
+          "explanation": "が marks the subject.",
+          "id": "n4-85-sniper-1",
+          "feedback": "Try again."
+        }
+      ]
+    },
+    {
+      "id": "n4-85-submission-dialogue",
+      "type": "dialogue_branch",
+      "prompt": "Submitting documents at an office.",
+      "openingNodeId": "node-start",
+      "nodes": [
+        {
+          "id": "node-start",
+          "speaker": "Staff",
+          "line": {
+            "kanji": "こちらに書類を提出してください。",
+            "hiragana": "こちらにしょるいをていしゅつしてください。",
+            "romaji": "kochirani shorui wo teishutsu shitekudasai.",
+            "english": "Please submit the documents here."
+          },
+          "choices": [
+            {
+              "id": "choice-ok",
+              "response": {
+                "kanji": "はい、わかりました。",
+                "hiragana": "はい、わかりました。",
+                "romaji": "hai , wakarimashita.",
+                "english": "Yes, understood."
+              },
+              "feedback": "Good.",
+              "nextNodeId": "node-end",
+              "scoreModifier": {
+                "hearts": 1,
+                "xp": 5
+              }
+            },
+            {
+              "id": "choice-question",
+              "response": {
+                "kanji": "申請書も必要ですか。",
+                "hiragana": "しんせいしょもひつようですか。",
+                "romaji": "shinseisho mo hitsuyou desuka.",
+                "english": "Is an application form also necessary?"
+              },
+              "feedback": "Good question.",
+              "nextNodeId": "node-end",
+              "scoreModifier": {
+                "hearts": 1,
+                "xp": 10
+              }
+            }
+          ]
+        },
+        {
+          "id": "node-end",
+          "speaker": "Staff",
+          "line": {
+            "kanji": "はい、必要です。",
+            "hiragana": "はい、ひつようです。",
+            "romaji": "hai , hitsuyou desu.",
+            "english": "Yes, it is necessary."
+          },
+          "choices": []
+        }
+      ]
+    },
+    {
+      "id": "n4-85-address-reading",
+      "type": "reading_matrix",
+      "prompt": "Read the address instruction and answer.",
+      "passage": [
+        {
+          "kanji": "住所を書いてください。",
+          "hiragana": "じゅうしょをかいてください。",
+          "romaji": "juusho wo kai tekudasai.",
+          "english": "Please write your address."
+        },
+        {
+          "kanji": "郵便番号も必要です。",
+          "hiragana": "ゆうびんばんごうもひつようです。",
+          "romaji": "yuubinbangou mo hitsuyou desu.",
+          "english": "The postal code is also necessary."
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-q1",
+          "prompt": "What needs to be written?",
+          "line": {
+            "kanji": "何を書いてくださいか。",
+            "hiragana": "なにをかいてくださいか。",
+            "romaji": "naniwo kai tekudasaika.",
+            "english": "What should be written?"
+          },
+          "options": [
+            {
+              "id": "opt-address",
+              "choice": {
+                "kanji": "住所",
+                "hiragana": "じゅうしょ",
+                "romaji": "juusho",
+                "english": "The address"
+              },
+              "isCorrect": true,
+              "feedback": "Correct!"
+            },
+            {
+              "id": "opt-postal",
+              "choice": {
+                "kanji": "郵便番号",
+                "hiragana": "ゆうびんばんごう",
+                "romaji": "yuubinbangou",
+                "english": "The postal code"
+              },
+              "isCorrect": false,
+              "feedback": "The postal code is also needed, but the instruction is to write the address."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n4-85-submission-obligation-builder",
+      "type": "sentence_builder",
+      "prompt": "Build_ \"I must submit the application form.\"",
+      "target": {
+        "kanji": "申請書を提出しなければなりません。",
+        "hiragana": "しんせいしょをていしゅつしなければなりません。",
+        "romaji": "shinseisho wo teishutsu shinakerebanarimasen.",
+        "english": "I must submit the application form."
+      },
+      "tokens": [
+        {
+          "id": "shinseisho-o",
+          "line": {
+            "kanji": "申請書を",
+            "hiragana": "しんせいしょを",
+            "romaji": "shinseisho wo",
+            "english": "the application form (object)"
+          }
+        },
+        {
+          "id": "teishutsu-shinakereba",
+          "line": {
+            "kanji": "提出しなければ",
+            "hiragana": "ていしゅつしなければ",
+            "romaji": "teishutsu shinakereba",
+            "english": "if not submit"
+          }
+        },
+        {
+          "id": "narimasen",
+          "line": {
+            "kanji": "なりません。",
+            "hiragana": "なりません。",
+            "romaji": "narimasen.",
+            "english": "it won't do."
+          }
+        }
+      ],
+      "solutionTokenIds": [
+        "shinseisho-o",
+        "teishutsu-shinakereba",
+        "narimasen"
+      ],
+      "feedback": "Correct!"
+    },
+    {
+      "id": "n4-85-preparation-choice",
+      "type": "multiple_choice",
+      "prompt": "Which sentence means 'I will prepare the documents in advance'?",
+      "options": [
+        {
+          "id": "prep-correct",
+          "choice": {
+            "kanji": "書類を準備しておきます。",
+            "hiragana": "しょるいをじゅんびしておきます。",
+            "romaji": "shorui wo junbi shiteokimasu.",
+            "english": "I will prepare the documents in advance."
+          },
+          "isCorrect": true,
+          "feedback": "Correct!"
+        },
+        {
+          "id": "prep-distractor-1",
+          "choice": {
+            "kanji": "書類を準備します。",
+            "hiragana": "しょるいをじゅんびします。",
+            "romaji": "shorui wo junbi shimasu.",
+            "english": "I will prepare the documents."
+          },
+          "isCorrect": false,
+          "feedback": "This lacks the \"in advance\" nuance."
+        },
+        {
+          "id": "prep-distractor-2",
+          "choice": {
+            "kanji": "書類を準備してください。",
+            "hiragana": "しょるいをじゅんびしてください。",
+            "romaji": "shorui wo junbi shitekudasai.",
+            "english": "Please prepare the documents."
+          },
+          "isCorrect": false,
+          "feedback": "This is a request."
+        }
+      ]
+    },
+    {
+      "id": "n4-85-account-sniper",
+      "type": "particle_sniper",
+      "prompt": "Select the correct particle: 'I must open [a] bank account.'",
+      "target": {
+        "kanji": "口座を作らなければなりません。",
+        "hiragana": "こうざをつくらなければなりません。",
+        "romaji": "kouza wo tsukura nakerebanarimasen.",
+        "english": "I must open a bank account."
+      },
+      "beforeGap": {
+        "kanji": "口座",
+        "hiragana": "こうざ",
+        "romaji": "kouza",
+        "english": "bank account"
+      },
+      "afterGap": {
+        "kanji": "を作らなければなりません。",
+        "hiragana": "をつくらなければなりません。",
+        "romaji": "wo tsukura nakerebanarimasen.",
+        "english": "must create."
+      },
+      "choices": [
+        {
+          "particle": "を",
+          "romaji": "wo",
+          "isCorrect": true,
+          "explanation": "Correct! を marks the account as the object.",
+          "id": "n4-85-sniper-0",
+          "feedback": "Correct!"
+        },
+        {
+          "particle": "が",
+          "romaji": "ga",
+          "isCorrect": false,
+          "explanation": "が marks the subject.",
+          "id": "n4-85-sniper-1",
+          "feedback": "Try again."
+        }
+      ]
+    },
+    {
+      "id": "n4-85-submission-builder",
+      "type": "sentence_builder",
+      "prompt": "Build_ \"I need to submit the documents.\"",
+      "target": {
+        "kanji": "書類を提出する必要があります。",
+        "hiragana": "しょるいをていしゅつするひつようがあります。",
+        "romaji": "shorui wo teishutsu suru hitsuyou gaarimasu.",
+        "english": "I need to submit the documents."
+      },
+      "tokens": [
+        {
+          "id": "shorui-o",
+          "line": {
+            "kanji": "書類を",
+            "hiragana": "しょるいを",
+            "romaji": "shorui wo",
+            "english": "the documents (object)"
+          }
+        },
+        {
+          "id": "teishutsu-suru-hitsuyou",
+          "line": {
+            "kanji": "提出するひつよう",
+            "hiragana": "ていしゅつするひつよう",
+            "romaji": "teishutsu suruhitsuyou",
+            "english": "necessity of submitting"
+          }
+        },
+        {
+          "id": "ga-arimasu",
+          "line": {
+            "kanji": "があります。",
+            "hiragana": "があります。",
+            "romaji": "gaarimasu.",
+            "english": "there is."
+          }
+        }
+      ],
+      "solutionTokenIds": [
+        "shorui-o",
+        "teishutsu-suru-hitsuyou",
+        "ga-arimasu"
+      ],
+      "feedback": "Correct!"
+    },
+    {
+      "id": "n4-85-address-choice",
+      "type": "multiple_choice",
+      "prompt": "Which sentence means 'It is necessary to change the address'?",
+      "options": [
+        {
+          "id": "addr-correct",
+          "choice": {
+            "kanji": "住所を変更する必要があります。",
+            "hiragana": "じゅうしょをへんこうするひつようがあります。",
+            "romaji": "juusho wo henkou suru hitsuyou gaarimasu.",
+            "english": "It is necessary to change the address."
+          },
+          "isCorrect": true,
+          "feedback": "Correct!"
+        },
+        {
+          "id": "addr-distractor-1",
+          "choice": {
+            "kanji": "住所を変更してください。",
+            "hiragana": "じゅうしょをへんこうしてください。",
+            "romaji": "juusho wo henkou shitekudasai.",
+            "english": "Please change the address."
+          },
+          "isCorrect": false,
+          "feedback": "This is a request."
+        },
+        {
+          "id": "addr-distractor-2",
+          "choice": {
+            "kanji": "住所を変更しました。",
+            "hiragana": "じゅうしょをへんこうしました。",
+            "romaji": "juusho wo henkou shimashita.",
+            "english": "I changed the address."
+          },
+          "isCorrect": false,
+          "feedback": "This is a past action."
+        }
+      ]
+    }
+  ]
+}
+
+export const N4_86_Lesson: Lesson = {
+  "id": "N4-86",
+  "level": "N4",
+  "title": "N4 Review: Problems & Explanations (N4総復習：問題説明)",
+  "scenario": "A review of N4 grammar used to explain problems, accidents, and reasons, such as expressing regret or explaining why something happened.",
+  "canDoStatements": [
+    "Use '～てしまいました' to express accidental or regrettable actions.",
+    "Use '～ので' to explain the reason behind a problem.",
+    "Use '～そうです' to describe how something looks or to report information.",
+    "Explain errors or mistakes clearly in social or professional settings."
+  ],
+  "culturalNotes": [
+    "In Japan, when explaining a mistake or an accident, it's common to use '～てしまいました' to show that the action was unintentional and that you feel regret."
+  ],
+  "grammarDetails": [
+    {
+      "pattern": "～てしまいました (regret), ～ので (reason), ～そうです (appearance/report)",
+      "meaning": "did unintentionally/regrettably, because..., looks like...",
+      "example": {
+        "kanji": "財布を忘れてしまいました。",
+        "hiragana": "さいふをわすれてしまいました。",
+        "romaji": "saifu wo wasure teshimaimashita.",
+        "english": "I accidentally forgot my wallet."
+      }
+    }
+  ],
+  "grammarPoints": [
+    "regret, reason, appearance/report"
+  ],
+  "vocabulary": [
+    {
+      "kanji": "壊れる",
+      "hiragana": "こわれる",
+      "romaji": "koware ru",
+      "english": "to break"
+    },
+    {
+      "kanji": "遅れる",
+      "hiragana": "おくれる",
+      "romaji": "okure ru",
+      "english": "to be late"
+    },
+    {
+      "kanji": "間違える",
+      "hiragana": "まちがえる",
+      "romaji": "machigae ru",
+      "english": "to make a mistake"
+    },
+    {
+      "kanji": "困る",
+      "hiragana": "こまる",
+      "romaji": "komaru",
+      "english": "to be troubled/in trouble"
+    },
+    {
+      "kanji": "連絡",
+      "hiragana": "れんらく",
+      "romaji": "renraku",
+      "english": "contact/notice"
+    },
+    {
+      "kanji": "確認",
+      "hiragana": "かくにん",
+      "romaji": "kakunin",
+      "english": "confirmation"
+    },
+    {
+      "kanji": "間違い",
+      "hiragana": "まちがい",
+      "romaji": "machigai",
+      "english": "mistake"
+    },
+    {
+      "kanji": "財布",
+      "hiragana": "さいふ",
+      "romaji": "saifu",
+      "english": "wallet"
+    },
+    {
+      "kanji": "故障",
+      "hiragana": "こしょう",
+      "romaji": "koshou",
+      "english": "breakdown/failure"
+    },
+    {
+      "kanji": "返す",
+      "hiragana": "かえす",
+      "romaji": "kaesu",
+      "english": "to return"
+    }
+  ],
+  "practiceLines": [
+    {
+      "kanji": "財布を忘れてしまいました。",
+      "hiragana": "さいふをわすれてしまいました。",
+      "romaji": "saifu wo wasure teshimaimashita.",
+      "english": "I accidentally forgot my wallet."
+    },
+    {
+      "kanji": "パソコンが壊れてしまいました。",
+      "hiragana": "ぱそこんがこわれてしまいました。",
+      "romaji": "pasokon ga koware teshimaimashita.",
+      "english": "The computer broke (accidentally)."
+    },
+    {
+      "kanji": "電車が遅れるので、遅刻しました。",
+      "hiragana": "でんしゃがおくれるので、ちこくしました。",
+      "romaji": "densha ga okure runode , chikoku shimashita.",
+      "english": "Because the train was late, I was late."
+    },
+    {
+      "kanji": "間違いがありました。",
+      "hiragana": "まちがいがありました。",
+      "romaji": "machigai gaarimashita.",
+      "english": "There was a mistake."
+    },
+    {
+      "kanji": "困っています。",
+      "hiragana": "こまっています。",
+      "romaji": "komatsu teimasu.",
+      "english": "I am in trouble."
+    },
+    {
+      "kanji": "連絡してください。",
+      "hiragana": "れんらくしてください。",
+      "romaji": "renraku shitekudasai.",
+      "english": "Please contact [me]."
+    },
+    {
+      "kanji": "確認が必要です。",
+      "hiragana": "かくにんがひつようです。",
+      "romaji": "kakunin ga hitsuyou desu.",
+      "english": "Confirmation is necessary."
+    },
+    {
+      "kanji": "故障しているようです。",
+      "hiragana": "こしょうしているようです。",
+      "romaji": "koshou shiteiruyoudesu.",
+      "english": "It seems to be broken."
+    },
+    {
+      "kanji": "鍵をなくしてしまいました。",
+      "hiragana": "かぎをなくしてしまいました。",
+      "romaji": "kagi wonakushiteshimaimashita.",
+      "english": "I accidentally lost my keys."
+    },
+    {
+      "kanji": "理由を説明します。",
+      "hiragana": "りゆうをせつめいします。",
+      "romaji": "riyuu wo setsumeishi masu.",
+      "english": "I will explain the reason."
+    }
+  ],
+  "activities": [
+    {
+      "id": "n4-86-regret-choice",
+      "type": "multiple_choice",
+      "prompt": "Which sentence expresses a regrettable/accidental action?",
+      "options": [
+        {
+          "id": "regret-correct",
+          "choice": {
+            "kanji": "財布を忘れてしまいました。",
+            "hiragana": "さいふをわすれてしまいました。",
+            "romaji": "saifu wo wasure teshimaimashita.",
+            "english": "I accidentally forgot my wallet."
+          },
+          "isCorrect": true,
+          "feedback": "Correct!"
+        },
+        {
+          "id": "regret-distractor-1",
+          "choice": {
+            "kanji": "財布を忘れます。",
+            "hiragana": "さいふをわすれます。",
+            "romaji": "saifu wo wasure masu.",
+            "english": "I will forget my wallet."
+          },
+          "isCorrect": false,
+          "feedback": "This is a simple future/habitual statement."
+        },
+        {
+          "id": "regret-distractor-2",
+          "choice": {
+            "kanji": "財布を忘れました。",
+            "hiragana": "さいふをわすれました。",
+            "romaji": "saifu wo wasure mashita.",
+            "english": "I forgot my wallet."
+          },
+          "isCorrect": false,
+          "feedback": "This is a factual past action, but lacks the nuance of regret/accident."
+        }
+      ]
+    },
+    {
+      "id": "n4-86-reason-builder",
+      "type": "sentence_builder",
+      "prompt": "Build_ \"I was late because the train was late.\"",
+      "target": {
+        "kanji": "電車が遅れたので、遅刻しました。",
+        "hiragana": "でんしゃがおくれたので、ちこくしました。",
+        "romaji": "densha ga okure tanode , chikoku shimashita.",
+        "english": "Because the train was late, I was late."
+      },
+      "tokens": [
+        {
+          "id": "densha-ga-okureta",
+          "line": {
+            "kanji": "電車が遅れた",
+            "hiragana": "でんしゃがおくれた",
+            "romaji": "densha ga okure ta",
+            "english": "the train was late"
+          }
+        },
+        {
+          "id": "node-chikoku",
+          "line": {
+            "kanji": "ので、遅刻",
+            "hiragana": "ので、ちこく",
+            "romaji": "node , chikoku",
+            "english": "because, lateness"
+          }
+        },
+        {
+          "id": "shimashita",
+          "line": {
+            "kanji": "しました。",
+            "hiragana": "しました。",
+            "romaji": "shimashita.",
+            "english": "did."
+          }
+        }
+      ],
+      "solutionTokenIds": [
+        "densha-ga-okureta",
+        "node-chikoku",
+        "shimashita"
+      ],
+      "feedback": "Correct!"
+    },
+    {
+      "id": "n4-86-mistake-sniper",
+      "type": "particle_sniper",
+      "prompt": "Select the correct particle: 'There was [a] mistake.'",
+      "target": {
+        "kanji": "間違いがありました。",
+        "hiragana": "まちがいがありました。",
+        "romaji": "machigai gaarimashita.",
+        "english": "There was a mistake."
+      },
+      "beforeGap": {
+        "kanji": "間違い",
+        "hiragana": "まちがい",
+        "romaji": "machigai",
+        "english": "mistake"
+      },
+      "afterGap": {
+        "kanji": "がありました。",
+        "hiragana": "がありました。",
+        "romaji": "gaarimashita.",
+        "english": "there was."
+      },
+      "choices": [
+        {
+          "particle": "が",
+          "romaji": "ga",
+          "isCorrect": true,
+          "explanation": "Correct! が marks the subject (the mistake) that existed.",
+          "id": "n4-86-sniper-0",
+          "feedback": "Correct!"
+        },
+        {
+          "particle": "を",
+          "romaji": "wo",
+          "isCorrect": false,
+          "explanation": "を marks an object of an action.",
+          "id": "n4-86-sniper-1",
+          "feedback": "Try again."
+        }
+      ]
+    },
+    {
+      "id": "n4-86-broken-dialogue",
+      "type": "dialogue_branch",
+      "prompt": "Reporting a broken item.",
+      "openingNodeId": "node-start",
+      "nodes": [
+        {
+          "id": "node-start",
+          "speaker": "You",
+          "line": {
+            "kanji": "すみません、パソコンが壊れてしまいました。",
+            "hiragana": "すみません、ぱそこんがこわれてしまいました。",
+            "romaji": "sumimasen , pasokon ga koware teshimaimashita.",
+            "english": "Excuse me, my computer broke (accidentally)."
+          },
+          "choices": [
+            {
+              "id": "choice-ask-help",
+              "response": {
+                "kanji": "どうすればいいですか。",
+                "hiragana": "どうすればいいですか。",
+                "romaji": "dousurebaiidesuka.",
+                "english": "What should I do?"
+              },
+              "feedback": "Good.",
+              "nextNodeId": "node-end",
+              "scoreModifier": {
+                "hearts": 1,
+                "xp": 10
+              }
+            },
+            {
+              "id": "choice-apology",
+              "response": {
+                "kanji": "申し訳ありません。",
+                "hiragana": "もうしわけありません。",
+                "romaji": "moushiwake arimasen.",
+                "english": "I am very sorry."
+              },
+              "feedback": "Very polite.",
+              "nextNodeId": "node-end",
+              "scoreModifier": {
+                "hearts": 1,
+                "xp": 5
+              }
+            }
+          ]
+        },
+        {
+          "id": "node-end",
+          "speaker": "Clerk",
+          "line": {
+            "kanji": "確認しますので、待ってください。",
+            "hiragana": "かくにんしますので、まってください。",
+            "romaji": "kakuninshi masunode , matsu tekudasai.",
+            "english": "I will check, so please wait."
+          },
+          "choices": []
+        }
+      ]
+    },
+    {
+      "id": "n4-86-appearance-reading",
+      "type": "reading_matrix",
+      "prompt": "Read the description and answer.",
+      "passage": [
+        {
+          "kanji": "この機械は故障しているようです。",
+          "hiragana": "このきかいはこしょうしているようです。",
+          "romaji": "kono kikai ha koshou shiteiruyoudesu.",
+          "english": "It seems this machine is broken."
+        },
+        {
+          "kanji": "故障しているので、使えません。",
+          "hiragana": "こしょうしているので、つかえません。",
+          "romaji": "koshou shiteirunode , tsukae masen.",
+          "english": "Because it is broken, it cannot be used."
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-q1",
+          "prompt": "Why can't the machine be used?",
+          "line": {
+            "kanji": "どうして使えませんか。",
+            "hiragana": "どうしてつかえませんか。",
+            "romaji": "doushite tsukae masenka.",
+            "english": "Why can't it be used?"
+          },
+          "options": [
+            {
+              "id": "opt-broken",
+              "choice": {
+                "kanji": "故障している",
+                "hiragana": "こしょうしている",
+                "romaji": "koshou shiteiru",
+                "english": "Because it is broken"
+              },
+              "isCorrect": true,
+              "feedback": "Correct!"
+            },
+            {
+              "id": "opt-other",
+              "choice": {
+                "kanji": "使いたくない",
+                "hiragana": "つかいたくない",
+                "romaji": "tsukai takunai",
+                "english": "Because they don't want to use it"
+              },
+              "isCorrect": false,
+              "feedback": "Incorrect."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n4-86-lost-builder",
+      "type": "sentence_builder",
+      "prompt": "Build_ \"I accidentally lost my keys.\"",
+      "target": {
+        "kanji": "鍵をなくしてしまいました。",
+        "hiragana": "かぎをなくしてしまいました。",
+        "romaji": "kagi wonakushiteshimaimashita.",
+        "english": "I accidentally lost my keys."
+      },
+      "tokens": [
+        {
+          "id": "kagi-o",
+          "line": {
+            "kanji": "鍵を",
+            "hiragana": "かぎを",
+            "romaji": "kagi wo",
+            "english": "the keys (object)"
+          }
+        },
+        {
+          "id": "nakushite-shimatta",
+          "line": {
+            "kanji": "なくしてしま",
+            "hiragana": "なくしてしま",
+            "romaji": "nakushiteshima",
+            "english": "lost (accidentally)"
+          }
+        },
+        {
+          "id": "shimashita",
+          "line": {
+            "kanji": "いました。",
+            "hiragana": "いました。",
+            "romaji": "imashita.",
+            "english": "(past tense)"
+          }
+        }
+      ],
+      "solutionTokenIds": [
+        "kagi-o",
+        "nakushite-shimatta",
+        "shimashita"
+      ],
+      "feedback": "Correct!"
+    },
+    {
+      "id": "n4-86-reason-choice",
+      "type": "multiple_choice",
+      "prompt": "Which sentence explains a reason using '～ので'?",
+      "options": [
+        {
+          "id": "reason-correct",
+          "choice": {
+            "kanji": "忙しいので、連絡できません。",
+            "hiragana": "いそがしいので、れんらくできません。",
+            "romaji": "isogashii node , renraku dekimasen.",
+            "english": "Because I am busy, I cannot contact [you]."
+          },
+          "isCorrect": true,
+          "feedback": "Correct!"
+        },
+        {
+          "id": "reason-distractor-1",
+          "choice": {
+            "kanji": "忙しいです。",
+            "hiragana": "いそがしいです。",
+            "romaji": "isogashii desu.",
+            "english": "I am busy."
+          },
+          "isCorrect": false,
+          "feedback": "This is just a statement."
+        },
+        {
+          "id": "reason-distractor-2",
+          "choice": {
+            "kanji": "忙しいので、連絡してください。",
+            "hiragana": "いそがしいので、れんらくしてください。",
+            "romaji": "isogashii node , renraku shitekudasai.",
+            "english": "Because I am busy, please contact me."
+          },
+          "isCorrect": false,
+          "feedback": "This is a request based on a reason, not just an explanation."
+        }
+      ]
+    },
+    {
+      "id": "n4-86-trouble-sniper",
+      "type": "particle_sniper",
+      "prompt": "Select the correct particle: 'I am troubled [by] the mistake.'",
+      "target": {
+        "kanji": "間違いで困っています。",
+        "hiragana": "まちがいでこまっています。",
+        "romaji": "machigai de komatsu teimasu.",
+        "english": "I am troubled by the mistake."
+      },
+      "beforeGap": {
+        "kanji": "間違い",
+        "hiragana": "まちがい",
+        "romaji": "machigai",
+        "english": "mistake"
+      },
+      "afterGap": {
+        "kanji": "で困っています。",
+        "hiragana": "でこまっています。",
+        "romaji": "de komatsu teimasu.",
+        "english": "am troubled by."
+      },
+      "choices": [
+        {
+          "particle": "で",
+          "romaji": "de",
+          "isCorrect": true,
+          "explanation": "Correct! で can indicate a cause or reason for a state/problem.",
+          "id": "n4-86-sniper-0",
+          "feedback": "Correct!"
+        },
+        {
+          "particle": "を",
+          "romaji": "wo",
+          "isCorrect": false,
+          "explanation": "を marks an object.",
+          "id": "n4-86-sniper-1",
+          "feedback": "Try again."
+        }
+      ]
+    },
+    {
+      "id": "n4-86-explanation-builder",
+      "type": "sentence_builder",
+      "prompt": "Build_ \"I will explain the reason.\"",
+      "target": {
+        "kanji": "理由を説明します。",
+        "hiragana": "りゆうをせつめいします。",
+        "romaji": "riyuu wo setsumeishi masu.",
+        "english": "I will explain the reason."
+      },
+      "tokens": [
+        {
+          "id": "riyuu-o",
+          "line": {
+            "kanji": "理由を",
+            "hiragana": "りゆうを",
+            "romaji": "riyuu wo",
+            "english": "the reason (object)"
+          }
+        },
+        {
+          "id": "setsumei-shimasu",
+          "line": {
+            "kanji": "説明します。",
+            "hiragana": "せつめいします。",
+            "romaji": "setsumeishi masu.",
+            "english": "will explain."
+          }
+        }
+      ],
+      "solutionTokenIds": [
+        "riyuu-o",
+        "setsumei-shimasu"
+      ],
+      "feedback": "Correct!"
+    },
+    {
+      "id": "n4-86-broken-choice",
+      "type": "multiple_choice",
+      "prompt": "Which sentence means 'The machine is broken'?",
+      "options": [
+        {
+          "id": "broken-correct",
+          "choice": {
+            "kanji": "機械が壊れています。",
+            "hiragana": "きかいがこわれています。",
+            "romaji": "kikai ga koware teimasu.",
+            "english": "The machine is broken."
+          },
+          "isCorrect": true,
+          "feedback": "Correct!"
+        },
+        {
+          "id": "broken-distractor-1",
+          "choice": {
+            "kanji": "機械を壊します。",
+            "hiragana": "きかいをこわします。",
+            "romaji": "kikai wo kowashi masu.",
+            "english": "I will break the machine."
+          },
+          "isCorrect": false,
+          "feedback": "This is an active action."
+        },
+        {
+          "id": "broken-distractor-2",
+          "choice": {
+            "kanji": "機械が壊れます。",
+            "hiragana": "きかいがこわれます。",
+            "romaji": "kikai ga koware masu.",
+            "english": "The machine will break."
+          },
+          "isCorrect": false,
+          "feedback": "This is future tense."
+        }
+      ]
+    }
+  ]
+}
+
+export const N4_87_Lesson: Lesson = {
+  "id": "N4-87",
+  "level": "N4",
+  "title": "Making Polite Phone Calls (丁寧な電話)",
+  "scenario": "A review of N4 grammar used in polite phone conversations, such as speaking with a representative, leaving a message, or requesting a callback.",
+  "canDoStatements": [
+    "Use polite/humble forms like '～ております' and '～させていただく'.",
+    "Leave messages and request callbacks.",
+    "Handle common phone etiquette and vocabulary."
+  ],
+  "culturalNotes": [
+    "In Japanese business or formal settings, phone calls follow strict etiquette, including using humble language to show respect to the person on the other end."
+  ],
+  "grammarDetails": [
+    {
+      "pattern": "～ております (humble/polite), ～させていただく (humble/polite), ～ていただけませんか (polite request)",
+      "meaning": "am doing (polite), to be allowed to do, could you please...",
+      "example": {
+        "kanji": "確認しております。",
+        "hiragana": "かくにんしております。",
+        "romaji": "kakuninshi teorimasu.",
+        "english": "I am currently confirming."
+      }
+    }
+  ],
+  "grammarPoints": [
+    "polite/humble forms, requests"
+  ],
+  "vocabulary": [
+    {
+      "kanji": "電話",
+      "hiragana": "でんわ",
+      "romaji": "denwa",
+      "english": "telephone/phone"
+    },
+    {
+      "kanji": "担当者",
+      "hiragana": "たんとうしゃ",
+      "romaji": "tantousha",
+      "english": "person in charge"
+    },
+    {
+      "kanji": "留守",
+      "hiragana": "るす",
+      "romaji": "rusu",
+      "english": "absence (at home/office)"
+    },
+    {
+      "kanji": "折り返す",
+      "hiragana": "おりかえす",
+      "romaji": "orikaesu",
+      "english": "to call back"
+    },
+    {
+      "kanji": "伝言",
+      "hiragana": "でんごん",
+      "romaji": "dengon",
+      "english": "message"
+    },
+    {
+      "kanji": "確認",
+      "hiragana": "かくにん",
+      "romaji": "kakunin",
+      "english": "confirmation"
+    },
+    {
+      "kanji": "申し上げる",
+      "hiragana": "もうしあげる",
+      "romaji": "moushiage ru",
+      "english": "to say (humble)"
+    },
+    {
+      "kanji": "承る",
+      "hiragana": "うけたまわる",
+      "romaji": "uketamawaru",
+      "english": "to accept/hear (humble)"
+    },
+    {
+      "kanji": "お願い",
+      "hiragana": "おねがい",
+      "romaji": "o negai",
+      "english": "request"
+    },
+    {
+      "kanji": "様",
+      "hiragana": "さま",
+      "romaji": "sama",
+      "english": "Mr./Ms. (honorific)"
+    },
+    {
+      "kanji": "連絡",
+      "hiragana": "れんらく",
+      "romaji": "renraku",
+      "english": "contact"
+    }
+  ],
+  "practiceLines": [
+    {
+      "kanji": "確認しております。",
+      "hiragana": "かくにんしております。",
+      "romaji": "kakuninshi teorimasu.",
+      "english": "I am currently confirming."
+    },
+    {
+      "kanji": "折り返しお電話します。",
+      "hiragana": "おりかえしおでんわします。",
+      "romaji": "orikaeshi o denwa shimasu.",
+      "english": "I will call you back."
+    },
+    {
+      "kanji": "伝言をお願いできますか。",
+      "hiragana": "でんごんをおねがいできますか。",
+      "romaji": "dengon woo negai dekimasuka.",
+      "english": "Can I leave a message?"
+    },
+    {
+      "kanji": "担当者は席を外しております。",
+      "hiragana": "たんとうしゃはせきをはずしております。",
+      "romaji": "tantousha ha seki wo hazushi teorimasu.",
+      "english": "The person in charge is away from their desk."
+    },
+    {
+      "kanji": "お名前を伺ってもよろしいですか。",
+      "hiragana": "おなまえをうかがってもよろしいですか。",
+      "romaji": "o namae wo ukagatsu temoyoroshiidesuka.",
+      "english": "May I ask your name?"
+    },
+    {
+      "kanji": "後ほどお電話させていただきます。",
+      "hiragana": "のちほどおでんわさせていただきます。",
+      "romaji": "nochi hodoo denwa saseteitadakimasu.",
+      "english": "I will call you later (humble)."
+    },
+    {
+      "kanji": "伝言をお願いいたします。",
+      "hiragana": "でんごんをおねがいいたします。",
+      "romaji": "dengon woo negai itashimasu.",
+      "english": "I request a message (polite)."
+    },
+    {
+      "kanji": "申し訳ございません。",
+      "hiragana": "もうしわけございません。",
+      "romaji": "moushiwake gozaimasen.",
+      "english": "I am very sorry (formal)."
+    },
+    {
+      "kanji": "担当者に伝えていただけますか。",
+      "hiragana": "たんとうしゃにつたえていただけますか。",
+      "romaji": "tantousha ni tsutae teitadakemasuka.",
+      "english": "Could you tell the person in charge?"
+    },
+    {
+      "kanji": "お電話ありがとうございます。",
+      "hiragana": "おでんわありがとうございます。",
+      "romaji": "o denwa arigatougozaimasu.",
+      "english": "Thank you for your call."
+    }
+  ],
+  "activities": [
+    {
+      "id": "n4-87-polite-choice",
+      "type": "multiple_choice",
+      "prompt": "Which sentence is the most polite way to say \"I am checking\"?",
+      "options": [
+        {
+          "id": "polite-correct",
+          "choice": {
+            "kanji": "確認しております。",
+            "hiragana": "かくにんしております。",
+            "romaji": "kakuninshi teorimasu.",
+            "english": "I am currently confirming."
+          },
+          "isCorrect": true,
+          "feedback": "Correct!"
+        },
+        {
+          "id": "polite-distractor-1",
+          "choice": {
+            "kanji": "確認しています。",
+            "hiragana": "かくにんしています。",
+            "romaji": "kakuninshi teimasu.",
+            "english": "I am checking."
+          },
+          "isCorrect": false,
+          "feedback": "This is polite, but 'orimasu' is more formal/humble."
+        },
+        {
+          "id": "polite-distractor-2",
+          "choice": {
+            "kanji": "確認します。",
+            "hiragana": "かくにんします。",
+            "romaji": "kakuninshi masu.",
+            "english": "I will check."
+          },
+          "isCorrect": false,
+          "feedback": "This is a simple future/present action."
+        }
+      ]
+    },
+    {
+      "id": "n4-87-callback-builder",
+      "type": "sentence_builder",
+      "prompt": "Build_ \"I will call you back.\"",
+      "target": {
+        "kanji": "折り返しお電話します。",
+        "hiragana": "おりかえしおでんわします。",
+        "romaji": "orikaeshi o denwa shimasu.",
+        "english": "I will call you back."
+      },
+      "tokens": [
+        {
+          "id": "orikaeshi-o",
+          "line": {
+            "kanji": "折り返し",
+            "hiragana": "おりかえし",
+            "romaji": "orikaeshi",
+            "english": "callback (object)"
+          }
+        },
+        {
+          "id": "denwa-shimasu",
+          "line": {
+            "kanji": "お電話します。",
+            "hiragana": "おでんわします。",
+            "romaji": "o denwa shimasu.",
+            "english": "will call (polite)."
+          }
+        }
+      ],
+      "solutionTokenIds": [
+        "orikaeshi-o",
+        "denwa-shimasu"
+      ],
+      "feedback": "Correct!"
+    },
+    {
+      "id": "n4-87-message-sniper",
+      "type": "particle_sniper",
+      "prompt": "Select the correct particle: 'Leave [a] message.'",
+      "target": {
+        "kanji": "伝言をお願いします。",
+        "hiragana": "でんごんをおねがいします。",
+        "romaji": "dengon woo negai shimasu.",
+        "english": "Please leave a message."
+      },
+      "beforeGap": {
+        "kanji": "伝言",
+        "hiragana": "でんごん",
+        "romaji": "dengon",
+        "english": "message"
+      },
+      "afterGap": {
+        "kanji": "をお願いします。",
+        "hiragana": "をおねがいします。",
+        "romaji": "woo negai shimasu.",
+        "english": "please request."
+      },
+      "choices": [
+        {
+          "particle": "を",
+          "romaji": "wo",
+          "isCorrect": true,
+          "explanation": "Correct! を marks the message as the object.",
+          "id": "n4-87-sniper-0",
+          "feedback": "Correct!"
+        },
+        {
+          "particle": "が",
+          "romaji": "ga",
+          "isCorrect": false,
+          "explanation": "が marks the subject.",
+          "id": "n4-87-sniper-1",
+          "feedback": "Try again."
+        }
+      ]
+    },
+    {
+      "id": "n4-87-absence-dialogue",
+      "type": "dialogue_branch",
+      "prompt": "Calling someone who is not there.",
+      "openingNodeId": "node-start",
+      "nodes": [
+        {
+          "id": "node-start",
+          "speaker": "You",
+          "line": {
+            "kanji": "田中さんはいますか。",
+            "hiragana": "たなかさんはいますか。",
+            "romaji": "tanaka sanhaimasuka.",
+            "english": "Is Mr. Tanaka there?"
+          },
+          "choices": [
+            {
+              "id": "choice-absent",
+              "response": {
+                "kanji": "田中はただいま留守です。",
+                "hiragana": "たなかはただいまるすです。",
+                "romaji": "tanaka hatadaima rusu desu.",
+                "english": "Mr. Tanaka is away at the moment."
+              },
+              "feedback": "Good.",
+              "nextNodeId": "node-end",
+              "scoreModifier": {
+                "hearts": 1,
+                "xp": 10
+              }
+            },
+            {
+              "id": "choice-ask-message",
+              "response": {
+                "kanji": "伝言をお願いできますか。",
+                "hiragana": "でんごんをおねがいできますか。",
+                "romaji": "dengon woo negai dekimasuka.",
+                "english": "Can I leave a message?"
+              },
+              "feedback": "Very natural.",
+              "nextNodeId": "node-end",
+              "scoreModifier": {
+                "hearts": 1,
+                "xp": 15
+              }
+            }
+          ]
+        },
+        {
+          "id": "node-end",
+          "speaker": "Clerk",
+          "line": {
+            "kanji": "はい、承りました。",
+            "hiragana": "はい、うけたまわりました。",
+            "romaji": "hai , uketamawari mashita.",
+            "english": "Yes, I have taken it (humble)."
+          },
+          "choices": []
+        }
+      ]
+    },
+    {
+      "id": "n4-87-name-reading",
+      "type": "reading_matrix",
+      "prompt": "Read the phone etiquette and answer.",
+      "passage": [
+        {
+          "kanji": "お名前を伺ってもよろしいですか。",
+          "hiragana": "おなまえをうかがってもよろしいですか。",
+          "romaji": "o namae wo ukagatsu temoyoroshiidesuka.",
+          "english": "May I ask your name?"
+        },
+        {
+          "kanji": "担当者に伝えておきます。",
+          "hiragana": "たんとうしゃにつたえておきます。",
+          "romaji": "tantousha ni tsutae teokimasu.",
+          "english": "I will tell the person in charge."
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-q1",
+          "prompt": "What is being asked?",
+          "line": {
+            "kanji": "何を伺いたいですか。",
+            "hiragana": "なにをうかがいたいですか。",
+            "romaji": "naniwo ukagai taidesuka.",
+            "english": "What do they want to ask?"
+          },
+          "options": [
+            {
+              "id": "opt-name",
+              "choice": {
+                "kanji": "名前",
+                "hiragana": "なまえ",
+                "romaji": "namae",
+                "english": "The name"
+              },
+              "isCorrect": true,
+              "feedback": "Correct!"
+            },
+            {
+              "id": "opt-message",
+              "choice": {
+                "kanji": "伝言",
+                "hiragana": "でんごん",
+                "romaji": "dengon",
+                "english": "A message"
+              },
+              "isCorrect": false,
+              "feedback": "Incorrect."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n4-87-callback-later-builder",
+      "type": "sentence_builder",
+      "prompt": "Build_ \"I will call back later.\"",
+      "target": {
+        "kanji": "後ほどお電話します。",
+        "hiragana": "のちほどおでんわします。",
+        "romaji": "nochi hodoo denwa shimasu.",
+        "english": "I will call later."
+      },
+      "tokens": [
+        {
+          "id": "nochihodo",
+          "line": {
+            "kanji": "後ほど",
+            "hiragana": "のちほど",
+            "romaji": "nochi hodo",
+            "english": "later (formal)"
+          }
+        },
+        {
+          "id": "o-denwa-shimasu",
+          "line": {
+            "kanji": "お電話します。",
+            "hiragana": "おでんわします。",
+            "romaji": "o denwa shimasu.",
+            "english": "will call (polite)."
+          }
+        }
+      ],
+      "solutionTokenIds": [
+        "nochihodo",
+        "o-denwa-shimasu"
+      ],
+      "feedback": "Correct!"
+    },
+    {
+      "id": "n4-87-humble-choice",
+      "type": "multiple_choice",
+      "prompt": "Which sentence uses humble language to say \"I will say\"?",
+      "options": [
+        {
+          "id": "humble-correct",
+          "choice": {
+            "kanji": "申し上げます。",
+            "hiragana": "もうしあげます。",
+            "romaji": "moushiage masu.",
+            "english": "I will say (humble)."
+          },
+          "isCorrect": true,
+          "feedback": "Correct!"
+        },
+        {
+          "id": "humble-distractor-1",
+          "choice": {
+            "kanji": "言います。",
+            "hiragana": "いいます。",
+            "romaji": "ii masu.",
+            "english": "I will say."
+          },
+          "isCorrect": false,
+          "feedback": "This is standard polite, not humble."
+        },
+        {
+          "id": "humble-distractor-2",
+          "choice": {
+            "kanji": "言わせてください。",
+            "hiragana": "いわせてください。",
+            "romaji": "iwa setekudasai.",
+            "english": "Please let me say."
+          },
+          "isCorrect": false,
+          "feedback": "This is a request to be allowed to say, not a humble verb."
+        }
+      ]
+    },
+    {
+      "id": "n4-87-recipient-sniper",
+      "type": "particle_sniper",
+      "prompt": "Select the correct particle: 'Please tell [the] person in charge.'",
+      "target": {
+        "kanji": "担当者に伝えてください。",
+        "hiragana": "たんとうしゃにつたえてください。",
+        "romaji": "tantousha ni tsutae tekudasai.",
+        "english": "Please tell the person in charge."
+      },
+      "beforeGap": {
+        "kanji": "担当者",
+        "hiragana": "たんとうしゃ",
+        "romaji": "tantousha",
+        "english": "person in charge"
+      },
+      "afterGap": {
+        "kanji": "に伝えてください。",
+        "hiragana": "につたえてください。",
+        "romaji": "ni tsutae tekudasai.",
+        "english": "please tell."
+      },
+      "choices": [
+        {
+          "particle": "に",
+          "romaji": "ni",
+          "isCorrect": true,
+          "explanation": "Correct! に indicates the recipient of the message.",
+          "id": "n4-87-sniper-0",
+          "feedback": "Correct!"
+        },
+        {
+          "particle": "を",
+          "romaji": "wo",
+          "isCorrect": false,
+          "explanation": "を marks an object.",
+          "id": "n4-87-sniper-1",
+          "feedback": "Try again."
+        }
+      ]
+    },
+    {
+      "id": "n4-87-polite-builder",
+      "type": "sentence_builder",
+      "prompt": "Build_ \"I will call back.\"",
+      "target": {
+        "kanji": "折り返しお電話させていただきます。",
+        "hiragana": "おりかえしおでんわさせていただきます。",
+        "romaji": "orikaeshi o denwa saseteitadakimasu.",
+        "english": "I will call you back (humble/polite)."
+      },
+      "tokens": [
+        {
+          "id": "orikaeshi-o",
+          "line": {
+            "kanji": "折り返し",
+            "hiragana": "おりかえし",
+            "romaji": "orikaeshi",
+            "english": "callback (object)"
+          }
+        },
+        {
+          "id": "denwa-sasete-itadakimasu",
+          "line": {
+            "kanji": "お電話させていただきます。",
+            "hiragana": "おでんわさせていただきます。",
+            "romaji": "o denwa saseteitadakimasu.",
+            "english": "I will call you (humble)."
+          }
+        }
+      ],
+      "solutionTokenIds": [
+        "orikaeshi-o",
+        "denwa-sasete-itadakimasu"
+      ],
+      "feedback": "Correct!"
+    },
+    {
+      "id": "n4-87-call-choice",
+      "type": "multiple_choice",
+      "prompt": "Which sentence is a polite response to \"Thank you for calling\"?",
+      "options": [
+        {
+          "id": "call-correct",
+          "choice": {
+            "kanji": "こちらこそ、ありがとうございます。",
+            "hiragana": "こちらこそ、ありがとうございます。",
+            "romaji": "kochirakoso , arigatougozaimasu.",
+            "english": "Thank you, too."
+          },
+          "isCorrect": true,
+          "feedback": "Correct!"
+        },
+        {
+          "id": "call-distractor-1",
+          "choice": {
+            "kanji": "いいえ。",
+            "hiragana": "いいえ。",
+            "romaji": "iie.",
+            "english": "No."
+          },
+          "isCorrect": false,
+          "feedback": "Too blunt for a formal call."
+        },
+        {
+          "id": "call-distractor-2",
+          "choice": {
+            "kanji": "どういたしまして。",
+            "hiragana": "どういたしまして。",
+            "romaji": "douitashimashite.",
+            "english": "You're welcome."
+          },
+          "isCorrect": false,
+          "feedback": "This is a response to \"Thank you\", but in a business call, \"Kochira koso...\" is more professional."
+        }
+      ]
+    }
+  ]
+}
+
+export const N4_88_Lesson: Lesson = {
+  "id": "N4-88",
+  "level": "N4",
+  "title": "Changing Appointments (予約日時の変更)",
+  "scenario": "Managing and changing appointments, such as rescheduling a booking for a different time or date, using the '～にしてもいいですか' pattern.",
+  "canDoStatements": [
+    "Use '～にしてもいいですか' to ask if a change to a specific time/date is acceptable.",
+    "Inquire about availability for different dates/times.",
+    "Communicate appointment changes politely in a service context."
+  ],
+  "culturalNotes": [
+    "When rescheduling in Japan, it's important to state your reason (using '～ので') and ask for the change politely to maintain good relations with the service provider."
+  ],
+  "grammarDetails": [
+    {
+      "pattern": "[Noun/Time] + にしてもいいですか",
+      "meaning": "Is it okay to change to [something]? / Would [something] be okay?",
+      "example": {
+        "kanji": "金曜日の午後にしてもいいですか。",
+        "hiragana": "きんようびのごごにしてもいいですか。",
+        "romaji": "kinyoubi no gogo nishitemoiidesuka.",
+        "english": "Is it okay to change it to Friday afternoon?"
+      },
+      "grammarPoints": [
+        "appointment change"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "kanji": "予約",
+      "hiragana": "よやく",
+      "romaji": "yoyaku",
+      "english": "reservation/appointment"
+    },
+    {
+      "kanji": "日時",
+      "hiragana": "にちじ",
+      "romaji": "nichiji",
+      "english": "date and time"
+    },
+    {
+      "kanji": "変更",
+      "hiragana": "へんこう",
+      "romaji": "henkou",
+      "english": "change"
+    },
+    {
+      "kanji": "都合",
+      "hiragana": "つごう",
+      "romaji": "tsugou",
+      "english": "convenience/circumstances"
+    },
+    {
+      "kanji": "空いている",
+      "hiragana": "あいている",
+      "romaji": "ai teiru",
+      "english": "is available/open"
+    },
+    {
+      "kanji": "確認",
+      "hiragana": "かくにん",
+      "romaji": "kakunin",
+      "english": "confirmation"
+    },
+    {
+      "kanji": "金曜日",
+      "hiragana": "きんようび",
+      "romaji": "kinyoubi",
+      "english": "Friday"
+    },
+    {
+      "kanji": "午後",
+      "hiragana": "ごご",
+      "romaji": "gogo",
+      "english": "afternoon"
+    },
+    {
+      "kanji": "明日",
+      "hiragana": "あした",
+      "romaji": "ashita",
+      "english": "tomorrow"
+    },
+    {
+      "kanji": "変更する",
+      "hiragana": "へんこうする",
+      "romaji": "henkou suru",
+      "english": "to change"
+    }
+  ],
+  "practiceLines": [
+    {
+      "kanji": "金曜日の午後にしてもいいですか。",
+      "hiragana": "きんようびのごごにしてもいいですか。",
+      "romaji": "kinyoubi no gogo nishitemoiidesuka.",
+      "english": "Is it okay to change it to Friday afternoon?"
+    },
+    {
+      "kanji": "明日に変更してもいいですか。",
+      "hiragana": "あしたにへんこうしてもいいですか。",
+      "romaji": "ashita ni henkou shitemoiidesuka.",
+      "english": "Is it okay to change it to tomorrow?"
+    },
+    {
+      "kanji": "日時を変更したいんですが。",
+      "hiragana": "にちじをへんこうしたいんですが。",
+      "romaji": "nichiji wo henkou shitaindesuga.",
+      "english": "I'd like to change the date and time..."
+    },
+    {
+      "kanji": "土曜日の午前中はどうですか。",
+      "hiragana": "どようびのごぜんちゅうはどうですか。",
+      "romaji": "doyoubi no gozenchuu hadoudesuka.",
+      "english": "How about Saturday morning?"
+    },
+    {
+      "kanji": "予約が空いていますか。",
+      "hiragana": "よやくがあいていますか。",
+      "romaji": "yoyaku ga ai teimasuka.",
+      "english": "Is the reservation available?"
+    },
+    {
+      "kanji": "都合が悪くなってしまいました。",
+      "hiragana": "つごうがわるくなってしまいました。",
+      "romaji": "tsugou ga waruku natteshimaimashita.",
+      "english": "My circumstances have (unfortunately) become inconvenient."
+    },
+    {
+      "kanji": "確認をお願いします。",
+      "hiragana": "かくにんをおねがいします。",
+      "romaji": "kakunin woo negai shimasu.",
+      "english": "Please confirm."
+    },
+    {
+      "kanji": "他の日時に変更できますか。",
+      "hiragana": "ほかにちじにへんこうできますか。",
+      "romaji": "hokano nichiji ni henkou dekimasuka.",
+      "english": "Can I change it to another date and time?"
+    },
+    {
+      "kanji": "午後二時にしてもいいですか。",
+      "hiragana": "ごごにじにしてもいいですか。",
+      "romaji": "gogo niji nishitemoiidesuka.",
+      "english": "Is it okay to change it to 2 PM?"
+    },
+    {
+      "kanji": "予約を確認してください。",
+      "hiragana": "よやくをかくにんしてください。",
+      "romaji": "yoyaku wo kakuninshi tekudasai.",
+      "english": "Please confirm the reservation."
+    }
+  ],
+  "activities": [
+    {
+      "id": "n4-88-change-builder-1",
+      "type": "sentence_builder",
+      "prompt": "Build_ \"Is it okay to change it to Friday afternoon?\"",
+      "target": {
+        "kanji": "金曜日の午後にしてもいいですか。",
+        "hiragana": "きんようびのごごにしてもいいですか。",
+        "romaji": "kinyoubi no gogo nishitemoiidesuka.",
+        "english": "Is it okay to change it to Friday afternoon?"
+      },
+      "tokens": [
+        {
+          "id": "kinyoubi-no-gogo",
+          "line": {
+            "kanji": "金曜日の午後に",
+            "hiragana": "きんようびのごごに",
+            "romaji": "kinyoubi no gogo ni",
+            "english": "to Friday afternoon"
+          }
+        },
+        {
+          "id": "desu-ka",
+          "line": {
+            "kanji": "ですか。",
+            "hiragana": "ですか。",
+            "romaji": "desuka.",
+            "english": "?"
+          }
+        }
+      ],
+      "solutionTokenIds": [
+        "kinyoubi-no-gogo",
+        "desu-ka"
+      ]
+    },
+    {
+      "id": "n4-88-availability-choice-1",
+      "type": "multiple_choice",
+      "prompt": "Which sentence asks if a time is available?",
+      "options": [
+        {
+          "id": "avail-correct",
+          "choice": {
+            "kanji": "明日の午後は空いていますか。",
+            "hiragana": "あしたのごごはあいていますか。",
+            "romaji": "ashita no gogo ha ai teimasuka.",
+            "english": "Is tomorrow afternoon available?"
+          },
+          "isCorrect": true,
+          "feedback": "Correct!"
+        },
+        {
+          "id": "avail-distractor-1",
+          "choice": {
+            "kanji": "明日の午後は空きます。",
+            "hiragana": "あしたのごごはあきます。",
+            "romaji": "ashita no gogo ha aki masu.",
+            "english": "Tomorrow afternoon will open."
+          },
+          "isCorrect": false,
+          "feedback": "This is a statement, not a question."
+        },
+        {
+          "id": "avail-distractor-2",
+          "choice": {
+            "kanji": "明日の午後は空いてください。",
+            "hiragana": "あしたのごごはあいてください。",
+            "romaji": "ashita no gogo ha ai tekudasai.",
+            "english": "Please be available tomorrow afternoon."
+          },
+          "isCorrect": false,
+          "feedback": "This is a request."
+        }
+      ]
+    },
+    {
+      "id": "n4-88-reason-sniper",
+      "type": "particle_sniper",
+      "prompt": "Select the correct particle: 'I'd like to change [the] date and time...'",
+      "target": {
+        "kanji": "日時を変更したいんですが。",
+        "hiragana": "にちじをへんこうしたいんですが。",
+        "romaji": "nichiji wo henkou shitaindesuga.",
+        "english": "I'd like to change the date and time..."
+      },
+      "beforeGap": {
+        "kanji": "日時",
+        "hiragana": "にちじ",
+        "romaji": "nichiji",
+        "english": "date and time"
+      },
+      "afterGap": {
+        "kanji": "を変更したいんですが。",
+        "hiragana": "をへんこうしたいんですが。",
+        "romaji": "wo henkou shitaindesuga.",
+        "english": "want to change..."
+      },
+      "choices": [
+        {
+          "particle": "を",
+          "romaji": "wo",
+          "isCorrect": true,
+          "explanation": "Correct! を marks the date and time as the object of the change.",
+          "id": "n4-88-sniper-0",
+          "feedback": "Correct!"
+        },
+        {
+          "particle": "が",
+          "romaji": "ga",
+          "isCorrect": false,
+          "explanation": "が marks the subject.",
+          "id": "n4-88-sniper-1",
+          "feedback": "Try again."
+        }
+      ]
+    },
+    {
+      "id": "n4-88-reschedule-dialogue",
+      "type": "dialogue_branch",
+      "prompt": "Rescheduling an appointment.",
+      "openingNodeId": "node-start",
+      "nodes": [
+        {
+          "id": "node-start",
+          "speaker": "You",
+          "line": {
+            "kanji": "予約の日時を変更したいんですが。",
+            "hiragana": "よやくのにちじをへんこうしたいんですが。",
+            "romaji": "yoyaku no nichiji wo henkou shitaindesuga.",
+            "english": "I'd like to change the appointment date and time..."
+          },
+          "choices": [
+            {
+              "id": "choice-ask-when",
+              "response": {
+                "kanji": "いつが空いていますか。",
+                "hiragana": "いつがあいていますか。",
+                "romaji": "itsuga ai teimasuka.",
+                "english": "When is available?"
+              },
+              "feedback": "Good.",
+              "nextNodeId": "node-end",
+              "scoreModifier": {
+                "hearts": 1,
+                "xp": 10
+              }
+            },
+            {
+              "id": "choice-suggest",
+              "response": {
+                "kanji": "明日の午後にしてもいいですか。",
+                "hiragana": "あしたのごごにしてもいいですか。",
+                "romaji": "ashita no gogo nishitemoiidesuka.",
+                "english": "Is it okay to change it to tomorrow afternoon?"
+              },
+              "feedback": "Proactive!",
+              "nextNodeId": "node-end",
+              "scoreModifier": {
+                "hearts": 1,
+                "xp": 15
+              }
+            }
+          ]
+        },
+        {
+          "id": "node-end",
+          "speaker": "Staff",
+          "line": {
+            "kanji": "確認して、また連絡します。",
+            "hiragana": "かくにんして、またれんらくします。",
+            "romaji": "kakuninshi te , mata renraku shimasu.",
+            "english": "I will check and contact you again."
+          },
+          "choices": []
+        }
+      ]
+    },
+    {
+      "id": "n4-88-availability-reading",
+      "type": "reading_matrix",
+      "prompt": "Read the availability info and answer.",
+      "passage": [
+        {
+          "kanji": "土曜日の午後は予約がいっぱいです。",
+          "hiragana": "どようびのごごはよやくがいっぱいです。",
+          "romaji": "doyoubi no gogo ha yoyaku gaippaidesu.",
+          "english": "Saturday afternoon is fully booked."
+        },
+        {
+          "kanji": "日曜日は空いています。",
+          "hiragana": "にちようびはあいています。",
+          "romaji": "nichiyoubi ha ai teimasu.",
+          "english": "Sunday is available."
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-q1",
+          "prompt": "When is it fully booked?",
+          "line": {
+            "kanji": "いつ予約がいっぱいですか。",
+            "hiragana": "いつよやくがいっぱいですか。",
+            "romaji": "itsu yoyaku gaippaidesuka.",
+            "english": "When is it fully booked?"
+          },
+          "options": [
+            {
+              "id": "opt-sat",
+              "choice": {
+                "kanji": "土曜日",
+                "hiragana": "どようび",
+                "romaji": "doyoubi",
+                "english": "Saturday"
+              },
+              "isCorrect": true,
+              "feedback": "Correct!"
+            },
+            {
+              "id": "opt-sun",
+              "choice": {
+                "kanji": "日曜日",
+                "hiragana": "にちようび",
+                "romaji": "nichiyoubi",
+                "english": "Sunday"
+              },
+              "isCorrect": false,
+              "feedback": "Incorrect."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n4-88-change-to-2pm-builder",
+      "type": "sentence_builder",
+      "prompt": "Build_ \"Is it okay to change it to 2 PM?\"",
+      "target": {
+        "kanji": "午後二時にしてもいいですか。",
+        "hiragana": "ごごにじにしてもいいですか。",
+        "romaji": "gogo niji nishitemoiidesuka.",
+        "english": "Is it okay to change it to 2 PM?"
+      },
+      "tokens": [
+        {
+          "id": "gogo-ni-ji",
+          "line": {
+            "kanji": "午後二時に",
+            "hiragana": "ごごにじに",
+            "romaji": "gogo niji ni",
+            "english": "to 2 PM"
+          }
+        },
+        {
+          "id": "shite-mo-ii",
+          "line": {
+            "kanji": "してもいい",
+            "hiragana": "してもいい",
+            "romaji": "shitemo ii",
+            "english": "is it okay to"
+          }
+        },
+        {
+          "id": "desu-ka",
+          "line": {
+            "kanji": "ですか。",
+            "hiragana": "ですか。",
+            "romaji": "desuka.",
+            "english": "?"
+          }
+        }
+      ],
+      "solutionTokenIds": [
+        "gogo-ni-ji",
+        "shite-mo-ii",
+        "desu-ka"
+      ]
+    },
+    {
+      "id": "n4-88-reason-choice",
+      "type": "multiple_choice",
+      "prompt": "Why do you want to change the appointment?",
+      "options": [
+        {
+          "id": "reason-correct",
+          "choice": {
+            "kanji": "都合が悪くなったので、変更したいです。",
+            "hiragana": "つごうがわるくなったので、へんこうしたいです。",
+            "romaji": "tsugou ga waruku nattanode , henkou shitaidesu.",
+            "english": "Because my circumstances have become inconvenient, I want to change it."
+          },
+          "isCorrect": true,
+          "feedback": "Correct!"
+        },
+        {
+          "id": "reason-distractor-1",
+          "choice": {
+            "kanji": "都合が悪いです。",
+            "hiragana": "つごうがわるいです。",
+            "romaji": "tsugou ga warui desu.",
+            "english": "It is inconvenient."
+          },
+          "isCorrect": false,
+          "feedback": "This is a statement, not an explanation with 'node'."
+        },
+        {
+          "id": "reason-distractor-2",
+          "choice": {
+            "kanji": "都合が悪くなりました。",
+            "hiragana": "つごうがわるくなりました。",
+            "romaji": "tsugou ga waruku narimashita.",
+            "english": "It became inconvenient."
+          },
+          "isCorrect": false,
+          "feedback": "This is just a past tense statement."
+        }
+      ]
+    },
+    {
+      "id": "n4-88-confirmation-sniper",
+      "type": "particle_sniper",
+      "prompt": "Select the correct particle: 'Confirm [the] reservation.'",
+      "target": {
+        "kanji": "予約を確認してください。",
+        "hiragana": "よやくをかくにんしてください。",
+        "romaji": "yoyaku wo kakuninshi tekudasai.",
+        "english": "Please confirm the reservation."
+      },
+      "beforeGap": {
+        "kanji": "予約",
+        "hiragana": "よやく",
+        "romaji": "yoyaku",
+        "english": "reservation"
+      },
+      "afterGap": {
+        "kanji": "を確認してください。",
+        "hiragana": "をかくにんしてください。",
+        "romaji": "wo kakuninshi tekudasai.",
+        "english": "please confirm."
+      },
+      "choices": [
+        {
+          "particle": "を",
+          "romaji": "wo",
+          "isCorrect": true,
+          "explanation": "Correct! を marks the reservation as the object.",
+          "id": "n4-88-sniper-0",
+          "feedback": "Correct!"
+        },
+        {
+          "particle": "が",
+          "romaji": "ga",
+          "isCorrect": false,
+          "explanation": "が marks the subject.",
+          "id": "n4-88-sniper-1",
+          "feedback": "Try again."
+        }
+      ]
+    },
+    {
+      "id": "n4-88-change-date-time-builder",
+      "type": "sentence_builder",
+      "prompt": "Build_ \"I want to change the date and time.\"",
+      "target": {
+        "kanji": "日時を変更したいです。",
+        "hiragana": "にちじをへんこうしたいです。",
+        "romaji": "nichiji wo henkou shitaidesu.",
+        "english": "I want to change the date and time."
+      },
+      "tokens": [
+        {
+          "id": "nichiji-o",
+          "line": {
+            "kanji": "日時を",
+            "hiragana": "にちじを",
+            "romaji": "nichiji wo",
+            "english": "the date and time (object)"
+          }
+        },
+        {
+          "id": "henkou-shitai",
+          "line": {
+            "kanji": "変更したい",
+            "hiragana": "へんこうしたい",
+            "romaji": "henkou shitai",
+            "english": "want to change"
+          }
+        },
+        {
+          "id": "desu",
+          "line": {
+            "kanji": "です。",
+            "hiragana": "です。",
+            "romaji": "desu.",
+            "english": "it is."
+          }
+        }
+      ],
+      "solutionTokenIds": [
+        "nichiji-o",
+        "henkou-shitai",
+        "desu"
+      ]
+    },
+    {
+      "id": "n4-88-free-choice",
+      "type": "multiple_choice",
+      "prompt": "Which sentence asks if someone is free?",
+      "options": [
+        {
+          "id": "avail-correct-2",
+          "choice": {
+            "kanji": "明日の午後は空いていますか。",
+            "hiragana": "あしたのごごはあいていますか。",
+            "romaji": "ashita no gogo ha ai teimasuka.",
+            "english": "Is tomorrow afternoon available?"
+          },
+          "isCorrect": true,
+          "feedback": "Correct!"
+        },
+        {
+          "id": "avail-distractor-1-2",
+          "choice": {
+            "kanji": "明日の午後は空きます。",
+            "hiragana": "あしたのごごはあきます。",
+            "romaji": "ashita no gogo ha aki masu.",
+            "english": "Tomorrow afternoon will open."
+          },
+          "isCorrect": false,
+          "feedback": "This is a statement, not a question."
+        },
+        {
+          "id": "avail-distractor-2-2",
+          "choice": {
+            "kanji": "明日の午後は空いてください。",
+            "hiragana": "あしたのごごはあいてください。",
+            "romaji": "ashita no gogo ha ai tekudasai.",
+            "english": "Please be available tomorrow afternoon."
+          },
+          "isCorrect": false,
+          "feedback": "This is a request."
         }
       ]
     }
@@ -46935,6 +55782,599 @@ export const N4_90_Lesson: Lesson = {
           },
           "isCorrect": false,
           "feedback": "This asks about the current location."
+        }
+      ]
+    }
+  ]
+}
+
+export const N4_91_Lesson: Lesson = {
+  "id": "N4-91",
+  "level": "N4",
+  "title": "Requesting Written Instructions (書いた説明を頼む)",
+  "scenario": "A review of N4 grammar used when asking someone to write down instructions or notes for clarity, such as asking for a memo or a written explanation.",
+  "canDoStatements": [
+    "Use '～ていただけませんか' to politely request someone to write something down.",
+    "Use '～ておきます' to express preparing notes or written info.",
+    "Use '～てください' for simple requests for written instructions.",
+    "Understand vocabulary related to writing and explaining."
+  ],
+  "culturalNotes": [
+    "In Japan, asking for information to be written down (memo/note) is a common and polite way to ensure accuracy and avoid mistakes in complex instructions."
+  ],
+  "grammarDetails": [
+    {
+      "pattern": "～ていただけませんか (polite request), ～ておきます (preparation), ～てください (request)",
+      "meaning": "could you please..., do in advance, please do...",
+      "example": {
+        "kanji": "メモを書いていただけませんか。",
+        "hiragana": "めもをかいていただけませんか。",
+        "romaji": "memo wo kai teitadakemasenka.",
+        "english": "Could you please write a memo?"
+      },
+      "grammarPoints": [
+        "polite requests, preparation"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "kanji": "書く",
+      "hiragana": "かく",
+      "romaji": "kaku",
+      "english": "to write"
+    },
+    {
+      "kanji": "説明",
+      "hiragana": "せつめい",
+      "romaji": "setsumei",
+      "english": "explanation"
+    },
+    {
+      "kanji": "手順",
+      "hiragana": "てじゅん",
+      "romaji": "tejun",
+      "english": "procedure/steps"
+    },
+    {
+      "kanji": "メモ",
+      "hiragana": "めも",
+      "romaji": "memo",
+      "english": "memo/note"
+    },
+    {
+      "kanji": "わかりやすい",
+      "hiragana": "わかりやすい",
+      "romaji": "wakariyasui",
+      "english": "easy to understand"
+    },
+    {
+      "kanji": "確認",
+      "hiragana": "かくにん",
+      "romaji": "kakunin",
+      "english": "confirmation"
+    },
+    {
+      "kanji": "書類",
+      "hiragana": "しょるい",
+      "romaji": "shorui",
+      "english": "documents"
+    },
+    {
+      "kanji": "書く",
+      "hiragana": "かく",
+      "romaji": "kaku",
+      "english": "to write"
+    },
+    {
+      "kanji": "読む",
+      "hiragana": "よむ",
+      "romaji": "yomu",
+      "english": "to read"
+    },
+    {
+      "kanji": "忘れる",
+      "hiragana": "わすれる",
+      "romaji": "wasure ru",
+      "english": "to forget"
+    }
+  ],
+  "practiceLines": [
+    {
+      "kanji": "メモを書いていただけませんか。",
+      "hiragana": "めもをかいていただけませんか。",
+      "romaji": "memo wo kai teitadakemasenka.",
+      "english": "Could you please write a memo?"
+    },
+    {
+      "kanji": "手順を説明してください。",
+      "hiragana": "てじゅんをせつめいしてください。",
+      "romaji": "tejun wo setsumeishi tekudasai.",
+      "english": "Please explain the procedure."
+    },
+    {
+      "kanji": "メモを書いておきます。",
+      "hiragana": "めもをかいておきます。",
+      "romaji": "memo wo kai teokimasu.",
+      "english": "I will write a memo in advance."
+    },
+    {
+      "kanji": "わかりやすい説明をお願いします。",
+      "hiragana": "わかりやすいせつめいをおねがいします。",
+      "romaji": "wakariyasui setsumei woo negai shimasu.",
+      "english": "An easy-to-understand explanation, please."
+    },
+    {
+      "kanji": "忘れないように、メモを書きます。",
+      "hiragana": "わすれないように、めもをかきます。",
+      "romaji": "wasure naiyouni , memo wo kaki masu.",
+      "english": "I will write a memo so that I don't forget."
+    },
+    {
+      "kanji": "書類を確認してください。",
+      "hiragana": "しょるいをかくにんしてください。",
+      "romaji": "shorui wo kakuninshi tekudasai.",
+      "english": "Please confirm the documents."
+    },
+    {
+      "kanji": "手順を書いていただけませんか。",
+      "hiragana": "てじゅんをかいていただけませんか。",
+      "romaji": "tejun wo kai teitadakemasenka.",
+      "english": "Could you please write the procedure?"
+    },
+    {
+      "kanji": "わかりやすいメモを書いておきます。",
+      "hiragana": "わかりやすいめもをかいておきます。",
+      "romaji": "wakariyasui memo wo kai teokimasu.",
+      "english": "I will write an easy-to-understand memo in advance."
+    },
+    {
+      "kanji": "説明をお願いします。",
+      "hiragana": "せつめいを おねがいします。",
+      "romaji": "setsumei woo negai shimasu.",
+      "english": "An explanation, please."
+    },
+    {
+      "kanji": "メモを読みます。",
+      "hiragana": "めもをよみます。",
+      "romaji": "memo wo yomi masu.",
+      "english": "I will read the memo."
+    }
+  ],
+  "activities": [
+    {
+      "id": "n4-91-request-builder",
+      "type": "sentence_builder",
+      "prompt": "Build_ \"Could you please write a memo?\"",
+      "target": {
+        "kanji": "メモを書いていただけませんか。",
+        "hiragana": "めもをかいていただけませんか。",
+        "romaji": "memo wo kai teitadakemasenka.",
+        "english": "Could you please write a memo?"
+      },
+      "tokens": [
+        {
+          "id": "memo-o",
+          "line": {
+            "kanji": "メモを",
+            "hiragana": "めもを",
+            "romaji": "memo wo",
+            "english": "a memo (object)"
+          }
+        },
+        {
+          "id": "kaite-itadakemasen",
+          "line": {
+            "kanji": "書いていただけませんか。",
+            "hiragana": "かいていただけませんか。",
+            "romaji": "kai teitadakemasenka.",
+            "english": "could you please write"
+          }
+        }
+      ],
+      "solutionTokenIds": [
+        "memo-o",
+        "kaite-itadakemasen"
+      ],
+      "feedback": "Correct!"
+    },
+    {
+      "id": "n4-91-explanation-choice",
+      "type": "multiple_choice",
+      "prompt": "Which sentence means 'Please explain the procedure'?",
+      "options": [
+        {
+          "id": "explain-correct",
+          "choice": {
+            "kanji": "手順を説明してください。",
+            "hiragana": "てじゅんをせつめいしてください。",
+            "romaji": "tejun wo setsumeishi tekudasai.",
+            "english": "Please explain the procedure."
+          },
+          "isCorrect": true,
+          "feedback": "Correct!"
+        },
+        {
+          "id": "explain-distractor-1",
+          "choice": {
+            "kanji": "手順を説明します。",
+            "hiragana": "てじゅんをせつめいします。",
+            "romaji": "tejun wo setsumeishi masu.",
+            "english": "I will explain the procedure."
+          },
+          "isCorrect": false,
+          "feedback": "This is a statement of intent, not a request."
+        },
+        {
+          "id": "explain-distractor-2",
+          "choice": {
+            "kanji": "手順が説明してください。",
+            "hiragana": "てじゅんがせつめいしてください。",
+            "romaji": "tejun ga setsumeishi tekudasai.",
+            "english": "Please explain the procedure (grammatically weird)."
+          },
+          "isCorrect": false,
+          "feedback": "Ga is incorrect here for an object."
+        }
+      ]
+    },
+    {
+      "id": "n4-91-memo-sniper",
+      "type": "particle_sniper",
+      "prompt": "Select the correct particle: 'Write [a] memo.'",
+      "target": {
+        "kanji": "メモを書きます。",
+        "hiragana": "めもをかきます。",
+        "romaji": "memo wo kaki masu.",
+        "english": "I will write a memo."
+      },
+      "beforeGap": {
+        "kanji": "メモ",
+        "hiragana": "めも",
+        "romaji": "memo",
+        "english": "memo"
+      },
+      "afterGap": {
+        "kanji": "を書きます。",
+        "hiragana": "をかきます。",
+        "romaji": "wo kaki masu.",
+        "english": "write."
+      },
+      "choices": [
+        {
+          "particle": "を",
+          "romaji": "wo",
+          "isCorrect": true,
+          "explanation": "Correct! を marks the memo as the object.",
+          "id": "n4-91-sniper-0",
+          "feedback": "Correct!"
+        },
+        {
+          "particle": "が",
+          "romaji": "ga",
+          "isCorrect": false,
+          "explanation": "が marks the subject.",
+          "id": "n4-91-sniper-1",
+          "feedback": "Try again."
+        }
+      ]
+    },
+    {
+      "id": "n4-91-instruction-dialogue",
+      "type": "dialogue_branch",
+      "prompt": "Asking for written instructions.",
+      "openingNodeId": "node-start",
+      "nodes": [
+        {
+          "id": "node-start",
+          "speaker": "You",
+          "line": {
+            "kanji": "わかりにくいので、メモを書いていただけませんか。",
+            "hiragana": "わかりにくいので、めもをかいていただけませんか。",
+            "romaji": "wakarinikuinode , memo wo kai teitadakemasenka.",
+            "english": "It's hard to understand, so could you please write a memo?"
+          },
+          "choices": [
+            {
+              "id": "choice-ok",
+              "response": {
+                "kanji": "はい、わかりました。書きますね。",
+                "hiragana": "はい、わかりました。かきますね。",
+                "romaji": "hai , wakarimashita. kaki masune.",
+                "english": "Yes, understood. I'll write it."
+              },
+              "feedback": "Great!",
+              "nextNodeId": "node-end",
+              "scoreModifier": {
+                "hearts": 1,
+                "xp": 15
+              }
+            },
+            {
+              "id": "choice-no",
+              "response": {
+                "kanji": "すみません、今は無理です。",
+                "hiragana": "すみません、いまはむりです。",
+                "romaji": "sumimasen , ima ha muri desu.",
+                "english": "Sorry, it's impossible right now."
+              },
+              "feedback": "A bit blunt, but okay.",
+              "nextNodeId": "node-end",
+              "scoreModifier": {
+                "hearts": 1,
+                "xp": 5
+              }
+            }
+          ]
+        },
+        {
+          "id": "node-end",
+          "speaker": "Staff",
+          "line": {
+            "kanji": "はい、少々お待ちください。",
+            "hiragana": "はい、しょうしょうおまちください。",
+            "romaji": "hai , shoushou o machi kudasai.",
+            "english": "Yes, please wait a moment."
+          },
+          "choices": []
+        }
+      ]
+    },
+    {
+      "id": "n4-91-clarity-reading",
+      "type": "reading_matrix",
+      "prompt": "Read the explanation and answer.",
+      "passage": [
+        {
+          "kanji": "この手順はわかりやすいです。",
+          "hiragana": "このてじゅんはわかりやすいです。",
+          "romaji": "kono tejun hawakariyasuidesu.",
+          "english": "This procedure is easy to understand."
+        },
+        {
+          "kanji": "メモを書いたので、忘れません。",
+          "hiragana": "めもをかいたので、わすれません。",
+          "romaji": "memo wo kai tanode , wasure masen.",
+          "english": "Because I wrote a memo, I won't forget."
+        }
+      ],
+      "questions": [
+        {
+          "id": "read-q1",
+          "prompt": "Why won't they forget?",
+          "line": {
+            "kanji": "どうして忘れませんか。",
+            "hiragana": "どうしてわすれませんか。",
+            "romaji": "doushite wasure masenka.",
+            "english": "Why won't they forget?"
+          },
+          "options": [
+            {
+              "id": "opt-memo",
+              "choice": {
+                "kanji": "メモを書いた",
+                "hiragana": "めもをかいた",
+                "romaji": "memo wo kai ta",
+                "english": "Because they wrote a memo"
+              },
+              "isCorrect": true,
+              "feedback": "Correct!"
+            },
+            {
+              "id": "opt-easy",
+              "choice": {
+                "kanji": "わかりやすい",
+                "hiragana": "わかりやすい",
+                "romaji": "wakariyasui",
+                "english": "Because it is easy"
+              },
+              "isCorrect": false,
+              "feedback": "Incorrect."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "n4-91-preparation-builder",
+      "type": "sentence_builder",
+      "prompt": "Build_ \"I will write a memo in advance.\"",
+      "target": {
+        "kanji": "メモを書いておきます。",
+        "hiragana": "めもをかいておきます。",
+        "romaji": "memo wo kai teokimasu.",
+        "english": "I will write a memo in advance."
+      },
+      "tokens": [
+        {
+          "id": "memo-o",
+          "line": {
+            "kanji": "メモを",
+            "hiragana": "めもを",
+            "romaji": "memo wo",
+            "english": "a memo (object)"
+          }
+        },
+        {
+          "id": "kaite-oku",
+          "line": {
+            "kanji": "書いてお",
+            "hiragana": "かいてお",
+            "romaji": "kai teo",
+            "english": "writing (preparation)"
+          }
+        },
+        {
+          "id": "masu",
+          "line": {
+            "kanji": "きます。",
+            "hiragana": "きます。",
+            "romaji": "kimasu.",
+            "english": "(polite)"
+          }
+        }
+      ],
+      "solutionTokenIds": [
+        "memo-o",
+        "kaite-oku",
+        "masu"
+      ],
+      "feedback": "Correct!"
+    },
+    {
+      "id": "n4-91-clarity-choice",
+      "type": "multiple_choice",
+      "prompt": "Which sentence means 'The explanation is easy to understand'?",
+      "options": [
+        {
+          "id": "clear-correct",
+          "choice": {
+            "kanji": "説明はわかりやすいです。",
+            "hiragana": "せつめいはわかりやすいです。",
+            "romaji": "setsumei hawakariyasuidesu.",
+            "english": "The explanation is easy to understand."
+          },
+          "isCorrect": true,
+          "feedback": "Correct!"
+        },
+        {
+          "id": "clear-distractor-1",
+          "choice": {
+            "kanji": "説明をわかりやすくします。",
+            "hiragana": "せつめいをわかりやすくします。",
+            "romaji": "setsumei wowakariyasukushimasu.",
+            "english": "I will make the explanation easy to understand."
+          },
+          "isCorrect": false,
+          "feedback": "This is an action, not a description of the explanation."
+        },
+        {
+          "id": "clear-distractor-2",
+          "choice": {
+            "kanji": "説明がわかりやすいです。",
+            "hiragana": "せつめいがわかりやすいです。",
+            "romaji": "setsumei gawakariyasuidesu.",
+            "english": "The explanation is easy to understand (with 'ga')."
+          },
+          "isCorrect": false,
+          "feedback": "While 'ga' is okay, 'wa' is more common for describing a topic."
+        }
+      ]
+    },
+    {
+      "id": "n4-91-request-sniper",
+      "type": "particle_sniper",
+      "prompt": "Select the correct particle: 'Please write [the] steps.'",
+      "target": {
+        "kanji": "手順を書いてください。",
+        "hiragana": "てじゅんをかいてください。",
+        "romaji": "tejun wo kai tekudasai.",
+        "english": "Please write the procedure."
+      },
+      "beforeGap": {
+        "kanji": "手順",
+        "hiragana": "てじゅん",
+        "romaji": "tejun",
+        "english": "procedure"
+      },
+      "afterGap": {
+        "kanji": "を書いてください。",
+        "hiragana": "をかいてください。",
+        "romaji": "wo kai tekudasai.",
+        "english": "please write."
+      },
+      "choices": [
+        {
+          "particle": "を",
+          "romaji": "wo",
+          "isCorrect": true,
+          "explanation": "Correct! を marks the procedure as the object.",
+          "id": "n4-91-sniper-0",
+          "feedback": "Correct!"
+        },
+        {
+          "particle": "が",
+          "romaji": "ga",
+          "isCorrect": false,
+          "explanation": "が marks the subject.",
+          "id": "n4-91-sniper-1",
+          "feedback": "Try again."
+        }
+      ]
+    },
+    {
+      "id": "n4-91-step-builder",
+      "type": "sentence_builder",
+      "prompt": "Build_ \"Could you please write the procedure?\"",
+      "target": {
+        "kanji": "手順を書いていただけませんか。",
+        "hiragana": "てじゅんをかいていただけませんか。",
+        "romaji": "tejun wo kai teitadakemasenka.",
+        "english": "Could you please write the procedure?"
+      },
+      "tokens": [
+        {
+          "id": "tejun-o",
+          "line": {
+            "kanji": "手順を",
+            "hiragana": "てじゅんを",
+            "romaji": "tejun wo",
+            "english": "the procedure (object)"
+          }
+        },
+        {
+          "id": "kaite-itadakemasen",
+          "line": {
+            "kanji": "書いていただけませんか。",
+            "hiragana": "かいていただけませんか。",
+            "romaji": "kai teitadakemasenka.",
+            "english": "could you please write"
+          }
+        }
+      ],
+      "solutionTokenIds": [
+        "tejun-o",
+        "kaite-itadakemasen"
+      ],
+      "feedback": "Correct!"
+    },
+    {
+      "id": "n4-91-note-choice",
+      "type": "multiple_choice",
+      "prompt": "Which sentence means 'Please write a note so you don't forget'?",
+      "options": [
+        {
+          "id": "note-correct",
+          "choice": {
+            "kanji": "忘れないように、メモを書いてください。",
+            "hiragana": "わすれないように、めもをかいてください。",
+            "romaji": "wasure naiyouni , memo wo kai tekudasai.",
+            "english": "Please write a memo so that you don't forget."
+          },
+          "isCorrect": true,
+          "feedback": "Correct!"
+        },
+        {
+          "id": "note-distractor-1",
+          "choice": {
+            "kanji": "忘れないでください。",
+            "hiragana": "わすれないでください。",
+            "romaji": "wasure naidekudasai.",
+            "english": "Please don't forget."
+          },
+          "isCorrect": false,
+          "feedback": "This is just a request not to forget, not to write a memo."
+        },
+        {
+          "id": "note-distractor-2",
+          "choice": {
+            "kanji": "メモを書いてください。",
+            "hiragana": "めもをかいてください。",
+            "romaji": "memo wo kai tekudasai.",
+            "english": "Please write a memo."
+          },
+          "isCorrect": false,
+          "feedback": "This is a simple request, without the 'so that' nuance."
         }
       ]
     }
@@ -48806,6 +58246,15 @@ export const n4Lessons: Lesson[] = [
   n4_64_police_report_basics_Lesson,
   n4_65_insurance_questions_Lesson,
   n4_66_canceling_services_Lesson,
+  n4_67_membership_changes_Lesson,
+  n4_68_cooking_instructions_Lesson,
+  n4_69_recipe_preferences_Lesson,
+  n4_70_kitchen_problems_Lesson,
+  n4_71_meal_planning_Lesson,
+  n4_72_cleaning_instructions_Lesson,
+  n4_73_weather_warnings_Lesson,
+  n4_74_seasonal_plans_Lesson,
+  n4_75_buying_seasonal_goods_Lesson,
   N4_76_Lesson,
   N4_77_Lesson,
   N4_78_Lesson,
@@ -48814,8 +58263,14 @@ export const n4Lessons: Lesson[] = [
   N4_81_Lesson,
   N4_82_Lesson,
   N4_83_Lesson,
+  N4_84_Lesson,
+  N4_85_Lesson,
+  N4_86_Lesson,
+  N4_87_Lesson,
+  N4_88_Lesson,
   N4_89_Lesson,
   N4_90_Lesson,
+  N4_91_Lesson,
   N4_93_Lesson,
   N4_96_Lesson,
   N4_99_Lesson

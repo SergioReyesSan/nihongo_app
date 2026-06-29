@@ -1,0 +1,466 @@
+id: n4-70-kitchen-problems
+title:
+  kanji: 台所のトラブル
+  hiragana: だいどころのとらぶる
+  romaji: daidokoro no toraburu
+  english: Kitchen Problems
+vocabulary:
+- kanji: 水
+  hiragana: みず
+  english: water
+  romaji: mizu
+- kanji: 火
+  hiragana: ひ
+  english: fire
+  romaji: hi
+- kanji: 電気
+  hiragana: でんき
+  english: electricity
+  romaji: denki
+- kanji: 動かない
+  hiragana: うごかない
+  english: not working
+  romaji: ugoka nai
+- kanji: 危ない
+  hiragana: あぶない
+  english: dangerous
+  romaji: abunai
+- kanji: 消す
+  hiragana: けす
+  english: to turn off
+  romaji: kesu
+grammar:
+- pattern: ～なければなりません
+  explanation:
+    kanji: 何かをする必要がある時に使います。
+    hiragana: なにかをするひつようがあるときにつかいます。
+    romaji: nanika wosuru hitsuyou gaaru tokini tsukai masu.
+    english: Used when something must be done (must/have to).
+  example:
+    kanji: 火を消さなければなりません。
+    hiragana: ひをけさなければなりません。
+    romaji: hi wo kesa nakerebanarimasen.
+    english: I must turn off the fire.
+practiceLines:
+- kanji: 火を消さなければなりません。
+  hiragana: ひをけさなければなりません。
+  english: I must turn off the fire.
+  romaji: hi wo kesa nakerebanarimasen.
+- kanji: 水を止めなければなりません。
+  hiragana: みずをとめなければなりません。
+  english: I must stop the water.
+  romaji: mizu wo tome nakerebanarimasen.
+- kanji: 電気を消さなければなりません。
+  hiragana: でんきをけさなければなりません。
+  english: I must turn off the electricity.
+  romaji: denki wo kesa nakerebanarimasen.
+- kanji: 修理しなければなりません。
+  hiragana: しゅうりしなければなりません。
+  english: I must repair it.
+  romaji: shuuri shinakerebanarimasen.
+- kanji: 危ないですから、注意しなければなりません。
+  hiragana: あぶないですから、ちゅういしなければなりません。
+  english: Because it is dangerous, I must be careful.
+  romaji: abunai desukara , chuui shinakerebanarimasen.
+- kanji: 冷蔵庫が動かないので、修理しなければなりません。
+  hiragana: れいぞうこがうごかないので、しゅうりしなければなりません。
+  english: Because the refrigerator is not working, I must repair it.
+  romaji: reizouko ga ugoka nainode , shuuri shinakerebanarimasen.
+- kanji: 水が止まらないので、止めなければなりません。
+  hiragana: みずがとまらないので、とめなければなりません。
+  english: Because the water won't stop, I must stop it.
+  romaji: mizu ga toma ranainode , tome nakerebanarimasen.
+- kanji: 火が消えないので、消さなければなりません。
+  hiragana: ひがきえないので、けさなければなりません。
+  english: Because the fire won't go out, I must extinguish it.
+  romaji: hi ga kie nainode , kesa nakerebanarimasen.
+- kanji: 電気をつけなければなりません。
+  hiragana: でんきをつけなければなりません。
+  english: I must turn on the electricity.
+  romaji: denki wotsukenakerebanarimasen.
+- kanji: すぐ連絡しなければなりません。
+  hiragana: すぐれんらくしなければなりません。
+  english: I must contact immediately.
+  romaji: sugu renraku shinakerebanarimasen.
+activities:
+  - id: n4-70-kitchen-problems-act-0
+    type: multiple_choice
+    prompt: Please complete the activity.
+    question:
+      kanji: 台所のトラブルを報告してください。
+      hiragana: だいどころのとらぶるをほうこくしてください。
+      romaji: daidokoro no toraburu wo houkoku shitekudasai.
+      english: Report a kitchen problem.
+    options:
+      - id: n4-70-kitchen-problems-act-0-opt-0
+        isCorrect: true
+        feedback: Correct!
+        choice:
+          kanji: 冷蔵庫が動かないんです。
+          hiragana: れいぞうこがうごかないんです。
+          romaji: reizouko ga ugoka naindesu.
+          english: The refrigerator is not working.
+      - id: n4-70-kitchen-problems-act-0-opt-1
+        isCorrect: false
+        feedback: Incorrect.
+        choice:
+          kanji: 水が止まらないんです。
+          hiragana: みずがとまらないんです。
+          romaji: mizu ga toma ranaindesu.
+          english: The water won't stop.
+  - id: n4-70-kitchen-problems-act-1
+    type: sentence_builder
+    target:
+      kanji: 火を消さなければなりません。
+      hiragana: ひをけさなければなりません。
+      english: I must turn off the fire.
+      romaji: hi wo kesa nakerebanarimasen.
+    tokens:
+      - id: token-0
+        line:
+          kanji: 火を
+          hiragana: ひを
+          english: fire (object)
+          romaji: hi wo
+      - id: token-1
+        line:
+          kanji: 消さ
+          hiragana: けさ
+          english: extinguish
+          romaji: kesa
+      - id: token-2
+        line:
+          kanji: なければなりません。
+          hiragana: なければなりません。
+          english: must.
+          romaji: nakerebanarimasen.
+      - id: token-3
+        line:
+          kanji: はい。
+          hiragana: はい。
+          english: Yes.
+          romaji: hai.
+    feedback: Great job!
+    prompt: Please complete the activity.
+    solutionTokenIds:
+      - token-0
+      - token-1
+      - token-2
+      - token-3
+  - id: n4-70-kitchen-problems-act-2
+    type: sentence_builder
+    target:
+      kanji: 水を止めなければなりません。
+      hiragana: みずをとめなければなりません。
+      english: I must stop the water.
+      romaji: mizu wo tome nakerebanarimasen.
+    tokens:
+      - id: token-0
+        line:
+          kanji: 水を
+          hiragana: みずを
+          english: water (object)
+          romaji: mizu wo
+      - id: token-1
+        line:
+          kanji: 止め
+          hiragana: とめ
+          english: stop
+          romaji: tome
+      - id: token-2
+        line:
+          kanji: なければなりません。
+          hiragana: なければなりません。
+          english: must.
+          romaji: nakerebanarimasen.
+      - id: token-3
+        line:
+          kanji: はい。
+          hiragana: はい。
+          english: Yes.
+          romaji: hai.
+    feedback: Great job!
+    prompt: Please complete the activity.
+    solutionTokenIds:
+      - token-0
+      - token-1
+      - token-2
+      - token-3
+  - id: n4-70-kitchen-problems-act-3
+    type: sentence_builder
+    target:
+      kanji: 電気を消さなければなりません。
+      hiragana: でんきをけさなければなりません。
+      english: I must turn off the electricity.
+      romaji: denki wo kesa nakerebanarimasen.
+    tokens:
+      - id: token-0
+        line:
+          kanji: 電気を
+          hiragana: でんきを
+          english: electricity (object)
+          romaji: denki wo
+      - id: token-1
+        line:
+          kanji: 消さ
+          hiragana: けさ
+          english: turn off
+          romaji: kesa
+      - id: token-2
+        line:
+          kanji: なければなりません。
+          hiragana: なければなりません。
+          english: must.
+          romaji: nakerebanarimasen.
+      - id: token-3
+        line:
+          kanji: はい。
+          hiragana: はい。
+          english: Yes.
+          romaji: hai.
+    feedback: Great job!
+    prompt: Please complete the activity.
+    solutionTokenIds:
+      - token-0
+      - token-1
+      - token-2
+      - token-3
+  - id: n4-70-kitchen-problems-act-4
+    type: sentence_builder
+    target:
+      kanji: 修理しなければなりません。
+      hiragana: しゅうりしなければなりません。
+      english: I must repair it.
+      romaji: shuuri shinakerebanarimasen.
+    tokens:
+      - id: token-0
+        line:
+          kanji: 修理を
+          hiragana: しゅうりを
+          english: repair (object)
+          romaji: shuuri wo
+      - id: token-1
+        line:
+          kanji: しなければ
+          hiragana: しなければ
+          english: must do
+          romaji: shinakereba
+      - id: token-2
+        line:
+          kanji: なりません。
+          hiragana: なりません。
+          english: not allowed (must).
+          romaji: narimasen.
+      - id: token-3
+        line:
+          kanji: はい。
+          hiragana: はい。
+          english: Yes.
+          romaji: hai.
+    feedback: Great job!
+    prompt: Please complete the activity.
+    solutionTokenIds:
+      - token-0
+      - token-1
+      - token-2
+      - token-3
+  - id: n4-70-kitchen-problems-act-5
+    type: sentence_builder
+    target:
+      kanji: 注意しなければなりません。
+      hiragana: ちゅういしなければなりません。
+      english: I must be careful.
+      romaji: chuui shinakerebanarimasen.
+    tokens:
+      - id: token-0
+        line:
+          kanji: 注意を
+          hiragana: ちゅういを
+          english: caution (object)
+          romaji: chuui wo
+      - id: token-1
+        line:
+          kanji: しなければ
+          hiragana: しなければ
+          english: must do
+          romaji: shinakereba
+      - id: token-2
+        line:
+          kanji: なりません。
+          hiragana: なりません。
+          english: not allowed (must).
+          romaji: narimasen.
+      - id: token-3
+        line:
+          kanji: はい。
+          hiragana: はい。
+          english: Yes.
+          romaji: hai.
+    feedback: Great job!
+    prompt: Please complete the activity.
+    solutionTokenIds:
+      - token-0
+      - token-1
+      - token-2
+      - token-3
+  - id: n4-70-kitchen-problems-act-6
+    type: sentence_builder
+    target:
+      kanji: すぐ連絡しなければなりません。
+      hiragana: すぐれんらくしなければなりません。
+      english: I must contact immediately.
+      romaji: sugu renraku shinakerebanarimasen.
+    tokens:
+      - id: token-0
+        line:
+          kanji: すぐ
+          hiragana: すぐ
+          english: immediately
+          romaji: sugu
+      - id: token-1
+        line:
+          kanji: 連絡を
+          hiragana: れんらくを
+          english: contact (object)
+          romaji: renraku wo
+      - id: token-2
+        line:
+          kanji: しなければ
+          hiragana: しなければ
+          english: must do
+          romaji: shinakereba
+      - id: token-3
+        line:
+          kanji: なりません。
+          hiragana: なりません。
+          english: not allowed (must).
+          romaji: narimasen.
+    feedback: Great job!
+    prompt: Please complete the activity.
+    solutionTokenIds:
+      - token-0
+      - token-1
+      - token-2
+      - token-3
+  - id: n4-70-kitchen-problems-act-7
+    type: sentence_builder
+    target:
+      kanji: 電気をつけなければなりません。
+      hiragana: でんきをつけなければなりません。
+      english: I must turn on the electricity.
+      romaji: denki wotsukenakerebanarimasen.
+    tokens:
+      - id: token-0
+        line:
+          kanji: 電気を
+          hiragana: でんきを
+          english: electricity (object)
+          romaji: denki wo
+      - id: token-1
+        line:
+          kanji: つけ
+          hiragana: つけ
+          english: turn on
+          romaji: tsuke
+      - id: token-2
+        line:
+          kanji: なければなりません。
+          hiragana: なければなりません。
+          english: must.
+          romaji: nakerebanarimasen.
+      - id: token-3
+        line:
+          kanji: はい。
+          hiragana: はい。
+          english: Yes.
+          romaji: hai.
+    feedback: Great job!
+    prompt: Please complete the activity.
+    solutionTokenIds:
+      - token-0
+      - token-1
+      - token-2
+      - token-3
+  - id: n4-70-kitchen-problems-act-8
+    type: sentence_builder
+    target:
+      kanji: 修理が必要です。
+      hiragana: しゅうりが必要です。
+      english: Repair is necessary.
+      romaji: shuuri ga hitsuyou desu.
+    tokens:
+      - id: token-0
+        line:
+          kanji: 修理が
+          hiragana: しゅうりが
+          english: repair (subject)
+          romaji: shuuri ga
+      - id: token-1
+        line:
+          kanji: 必要
+          hiragana: ひつよう
+          english: necessary
+          romaji: hitsuyou
+      - id: token-2
+        line:
+          kanji: です。
+          hiragana: です。
+          english: is.
+          romaji: desu.
+      - id: token-3
+        line:
+          kanji: はい。
+          hiragana: はい。
+          english: Yes.
+          romaji: hai.
+    feedback: Great job!
+    prompt: Please complete the activity.
+    solutionTokenIds:
+      - token-0
+      - token-1
+      - token-2
+      - token-3
+  - id: n4-70-kitchen-problems-act-9
+    type: sentence_builder
+    target:
+      kanji: すぐに消さなければなりません。
+      hiragana: すぐにけさなければなりません。
+      english: I must turn it off immediately.
+      romaji: suguni kesa nakerebanarimasen.
+    tokens:
+      - id: token-0
+        line:
+          kanji: すぐに
+          hiragana: すぐに
+          english: immediately
+          romaji: suguni
+      - id: token-1
+        line:
+          kanji: 火を
+          hiragana: ひを
+          english: fire (object)
+          romaji: hi wo
+      - id: token-2
+        line:
+          kanji: 消さ
+          hiragana: けさ
+          english: extinguish
+          romaji: kesa
+      - id: token-3
+        line:
+          kanji: なければなりません。
+          hiragana: なければなりません。
+          english: must.
+          romaji: nakerebanarimasen.
+    feedback: Great job!
+    prompt: Please complete the activity.
+    solutionTokenIds:
+      - token-0
+      - token-1
+      - token-2
+      - token-3
+scenario:
+  kanji: 台所での問題を報告しましょう。
+  hiragana: だいどころでのもんだいをほうこくしましょう。
+  romaji: daidokoro deno mondai wo houkoku shimashou.
+  english: Let's report a problem in the kitchen.

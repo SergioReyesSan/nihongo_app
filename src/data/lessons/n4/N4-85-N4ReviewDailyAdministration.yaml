@@ -1,0 +1,429 @@
+id: N4-85
+level: N4
+title: 'N4 Review: Daily Administration (N4総復習：生活手続き)'
+scenario: A review of N4 grammar and vocabulary for administrative tasks like applying
+  for things, managing bank accounts, and handling mail/addresses.
+canDoStatements:
+- Use '～必要があります' to express necessity.
+- Use '～なければなりません' to express obligation.
+- Use '～ておきます' to express preparation for future administrative steps.
+- Understand vocabulary related to documents, accounts, and submissions.
+culturalNotes:
+- In Japan, many administrative procedures require specific forms (shinseisho) and
+  precise information, often involving physical or digital submissions.
+grammarDetails:
+- pattern: ～必要があります (necessity), ～なければなりません (obligation), ～ておきます (preparation)
+  meaning: need to..., must..., do in advance
+  example:
+    kanji: 申請書を出す必要があります。
+    hiragana: しんせいしょをだすひつようがあります。
+    romaji: shinseisho wo dasu hitsuyou gaarimasu.
+    english: It is necessary to submit the application form.
+grammarPoints:
+- necessity, obligation, preparation
+vocabulary:
+- kanji: 申請書
+  hiragana: しんせいしょ
+  romaji: shinseisho
+  english: application form
+- kanji: 口座
+  hiragana: こうざ
+  romaji: kouza
+  english: bank account
+- kanji: 郵便
+  hiragana: ゆうびん
+  romaji: yuubin
+  english: mail/post
+- kanji: 住所
+  hiragana: じゅうしょ
+  romaji: juusho
+  english: address
+- kanji: 必要
+  hiragana: ひつよう
+  romaji: hitsuyou
+  english: necessary
+- kanji: 提出
+  hiragana: ていしゅつ
+  romaji: teishutsu
+  english: submission
+- kanji: 書類
+  hiragana: しょるい
+  romaji: shorui
+  english: documents
+- kanji: 作成
+  hiragana: さくせい
+  romaji: sakusei
+  english: creation/preparation
+- kanji: 変更
+  hiragana: へんこう
+  romaji: henkou
+  english: change
+- kanji: 確認
+  hiragana: かくにん
+  romaji: kakunin
+  english: confirmation
+practiceLines:
+- kanji: 申請書を出す必要があります。
+  hiragana: しんせいしょをだすひつようがあります。
+  romaji: shinseisho wo dasu hitsuyou gaarimasu.
+  english: It is necessary to submit the application form.
+- kanji: 口座を作らなければなりません。
+  hiragana: こうざをつくらなければなりません。
+  romaji: kouza wo tsukura nakerebanarimasen.
+  english: I must open a bank account.
+- kanji: 書類を準備しておきます。
+  hiragana: しょるいをじゅんびしておきます。
+  romaji: shorui wo junbi shiteokimasu.
+  english: I will prepare the documents in advance.
+- kanji: 住所を変更する必要があります。
+  hiragana: じゅうしょをへんこうするひつようがあります。
+  romaji: juusho wo henkou suru hitsuyou gaarimasu.
+  english: It is necessary to change the address.
+- kanji: 郵便を出す必要があります。
+  hiragana: ゆうびんをだすひつようがあります。
+  romaji: yuubin wo dasu hitsuyou gaarimasu.
+  english: It is necessary to send the mail.
+- kanji: 名前を書かなければなりません。
+  hiragana: なまえをかかなければなりません。
+  romaji: namae wo kaka nakerebanarimasen.
+  english: I must write my name.
+- kanji: 提出してください。
+  hiragana: ていしゅつしてください。
+  romaji: teishutsu shitekudasai.
+  english: Please submit.
+- kanji: 住所を確認しておきます。
+  hiragana: じゅうしょをかくにんしておきます。
+  romaji: juusho wo kakuninshi teokimasu.
+  english: I will check the address in advance.
+- kanji: 申請書を作成する必要があります。
+  hiragana: しんせいしょをさくせいするひつようがあります。
+  romaji: shinseisho wo sakusei suru hitsuyou gaarimasu.
+  english: It is necessary to create the application form.
+- kanji: 書類を提出しなければなりません。
+  hiragana: しょるいをていしゅつしなければなりません。
+  romaji: shorui wo teishutsu shinakerebanarimasen.
+  english: I must submit the documents.
+activities:
+- id: n4-85-necessity-choice
+  type: multiple_choice
+  prompt: Which sentence expresses a necessity?
+  options:
+  - id: nec-correct
+    choice:
+      kanji: 申請書を出す必要があります。
+      hiragana: しんせいしょをだすひつようがあります。
+      romaji: shinseisho wo dasu hitsuyou gaarimasu.
+      english: It is necessary to submit the application form.
+    isCorrect: true
+    feedback: Correct!
+  - id: nec-distractor-1
+    choice:
+      kanji: 申請書を出してください。
+      hiragana: しんせいしょをだしてください。
+      romaji: shinseisho wo dashi tekudasai.
+      english: Please submit the application form.
+    isCorrect: false
+    feedback: This is a request, not a statement of necessity.
+  - id: nec-distractor-2
+    choice:
+      kanji: 申請書を出しました。
+      hiragana: しんせいしょをだしました。
+      romaji: shinseisho wo dashi mashita.
+      english: I submitted the application form.
+    isCorrect: false
+    feedback: This is a past action.
+- id: n4-85-obligation-builder
+  type: sentence_builder
+  prompt: Build_ "I must create a bank account."
+  target:
+    kanji: 口座を作成しなければなりません。
+    hiragana: こうざをさくせいしなければなりません。
+    romaji: kouza wo sakusei shinakerebanarimasen.
+    english: I must create a bank account.
+  tokens:
+  - id: kouza-o
+    line:
+      kanji: 口座を
+      hiragana: こうざを
+      romaji: kouza wo
+      english: a bank account (object)
+  - id: sakusei-shinakereba
+    line:
+      kanji: 作成しなければ
+      hiragana: さくせいしなければ
+      romaji: sakusei shinakereba
+      english: if not create
+  - id: narimasen
+    line:
+      kanji: なりません。
+      hiragana: なりません。
+      romaji: narimasen.
+      english: it won't do.
+  solutionTokenIds:
+  - kouza-o
+  - sakusei-shinakereba
+  - narimasen
+  feedback: Correct!
+- id: n4-85-preparation-sniper
+  type: particle_sniper
+  prompt: 'Select the correct particle: ''Prepare the documents [in advance].'''
+  target:
+    kanji: 書類を準備しておきます。
+    hiragana: しょるいをじゅんびしておきます。
+    romaji: shorui wo junbi shiteokimasu.
+    english: I will prepare the documents in advance.
+  beforeGap:
+    kanji: 書類
+    hiragana: しょるい
+    romaji: shorui
+    english: documents
+  afterGap:
+    kanji: を準備しておきます。
+    hiragana: をじゅんびしておきます。
+    romaji: wo junbi shiteokimasu.
+    english: prepare in advance.
+  choices:
+  - particle: を
+    romaji: wo
+    isCorrect: true
+    explanation: Correct! を marks the documents as the object.
+    id: n4-85-sniper-0
+    feedback: Correct!
+  - particle: が
+    romaji: ga
+    isCorrect: false
+    explanation: が marks the subject.
+    id: n4-85-sniper-1
+    feedback: Try again.
+- id: n4-85-submission-dialogue
+  type: dialogue_branch
+  prompt: Submitting documents at an office.
+  openingNodeId: node-start
+  nodes:
+  - id: node-start
+    speaker: Staff
+    line:
+      kanji: こちらに書類を提出してください。
+      hiragana: こちらにしょるいをていしゅつしてください。
+      romaji: kochirani shorui wo teishutsu shitekudasai.
+      english: Please submit the documents here.
+    choices:
+    - id: choice-ok
+      response:
+        kanji: はい、わかりました。
+        hiragana: はい、わかりました。
+        romaji: hai , wakarimashita.
+        english: Yes, understood.
+      feedback: Good.
+      nextNodeId: node-end
+      scoreModifier:
+        hearts: 1
+        xp: 5
+    - id: choice-question
+      response:
+        kanji: 申請書も必要ですか。
+        hiragana: しんせいしょもひつようですか。
+        romaji: shinseisho mo hitsuyou desuka.
+        english: Is an application form also necessary?
+      feedback: Good question.
+      nextNodeId: node-end
+      scoreModifier:
+        hearts: 1
+        xp: 10
+  - id: node-end
+    speaker: Staff
+    line:
+      kanji: はい、必要です。
+      hiragana: はい、ひつようです。
+      romaji: hai , hitsuyou desu.
+      english: Yes, it is necessary.
+    choices: []
+- id: n4-85-address-reading
+  type: reading_matrix
+  prompt: Read the address instruction and answer.
+  passage:
+  - kanji: 住所を書いてください。
+    hiragana: じゅうしょをかいてください。
+    romaji: juusho wo kai tekudasai.
+    english: Please write your address.
+  - kanji: 郵便番号も必要です。
+    hiragana: ゆうびんばんごうもひつようです。
+    romaji: yuubinbangou mo hitsuyou desu.
+    english: The postal code is also necessary.
+  questions:
+  - id: read-q1
+    prompt: What needs to be written?
+    line:
+      kanji: 何を書いてくださいか。
+      hiragana: なにをかいてくださいか。
+      romaji: naniwo kai tekudasaika.
+      english: What should be written?
+    options:
+    - id: opt-address
+      choice:
+        kanji: 住所
+        hiragana: じゅうしょ
+        romaji: juusho
+        english: The address
+      isCorrect: true
+      feedback: Correct!
+    - id: opt-postal
+      choice:
+        kanji: 郵便番号
+        hiragana: ゆうびんばんごう
+        romaji: yuubinbangou
+        english: The postal code
+      isCorrect: false
+      feedback: The postal code is also needed, but the instruction is to write the
+        address.
+- id: n4-85-submission-obligation-builder
+  type: sentence_builder
+  prompt: Build_ "I must submit the application form."
+  target:
+    kanji: 申請書を提出しなければなりません。
+    hiragana: しんせいしょをていしゅつしなければなりません。
+    romaji: shinseisho wo teishutsu shinakerebanarimasen.
+    english: I must submit the application form.
+  tokens:
+  - id: shinseisho-o
+    line:
+      kanji: 申請書を
+      hiragana: しんせいしょを
+      romaji: shinseisho wo
+      english: the application form (object)
+  - id: teishutsu-shinakereba
+    line:
+      kanji: 提出しなければ
+      hiragana: ていしゅつしなければ
+      romaji: teishutsu shinakereba
+      english: if not submit
+  - id: narimasen
+    line:
+      kanji: なりません。
+      hiragana: なりません。
+      romaji: narimasen.
+      english: it won't do.
+  solutionTokenIds:
+  - shinseisho-o
+  - teishutsu-shinakereba
+  - narimasen
+  feedback: Correct!
+- id: n4-85-preparation-choice
+  type: multiple_choice
+  prompt: Which sentence means 'I will prepare the documents in advance'?
+  options:
+  - id: prep-correct
+    choice:
+      kanji: 書類を準備しておきます。
+      hiragana: しょるいをじゅんびしておきます。
+      romaji: shorui wo junbi shiteokimasu.
+      english: I will prepare the documents in advance.
+    isCorrect: true
+    feedback: Correct!
+  - id: prep-distractor-1
+    choice:
+      kanji: 書類を準備します。
+      hiragana: しょるいをじゅんびします。
+      romaji: shorui wo junbi shimasu.
+      english: I will prepare the documents.
+    isCorrect: false
+    feedback: This lacks the "in advance" nuance.
+  - id: prep-distractor-2
+    choice:
+      kanji: 書類を準備してください。
+      hiragana: しょるいをじゅんびしてください。
+      romaji: shorui wo junbi shitekudasai.
+      english: Please prepare the documents.
+    isCorrect: false
+    feedback: This is a request.
+- id: n4-85-account-sniper
+  type: particle_sniper
+  prompt: 'Select the correct particle: ''I must open [a] bank account.'''
+  target:
+    kanji: 口座を作らなければなりません。
+    hiragana: こうざをつくらなければなりません。
+    romaji: kouza wo tsukura nakerebanarimasen.
+    english: I must open a bank account.
+  beforeGap:
+    kanji: 口座
+    hiragana: こうざ
+    romaji: kouza
+    english: bank account
+  afterGap:
+    kanji: を作らなければなりません。
+    hiragana: をつくらなければなりません。
+    romaji: wo tsukura nakerebanarimasen.
+    english: must create.
+  choices:
+  - particle: を
+    romaji: wo
+    isCorrect: true
+    explanation: Correct! を marks the account as the object.
+    id: n4-85-sniper-0
+    feedback: Correct!
+  - particle: が
+    romaji: ga
+    isCorrect: false
+    explanation: が marks the subject.
+    id: n4-85-sniper-1
+    feedback: Try again.
+- id: n4-85-submission-builder
+  type: sentence_builder
+  prompt: Build_ "I need to submit the documents."
+  target:
+    kanji: 書類を提出する必要があります。
+    hiragana: しょるいをていしゅつするひつようがあります。
+    romaji: shorui wo teishutsu suru hitsuyou gaarimasu.
+    english: I need to submit the documents.
+  tokens:
+  - id: shorui-o
+    line:
+      kanji: 書類を
+      hiragana: しょるいを
+      romaji: shorui wo
+      english: the documents (object)
+  - id: teishutsu-suru-hitsuyou
+    line:
+      kanji: 提出するひつよう
+      hiragana: ていしゅつするひつよう
+      romaji: teishutsu suruhitsuyou
+      english: necessity of submitting
+  - id: ga-arimasu
+    line:
+      kanji: があります。
+      hiragana: があります。
+      romaji: gaarimasu.
+      english: there is.
+  solutionTokenIds:
+  - shorui-o
+  - teishutsu-suru-hitsuyou
+  - ga-arimasu
+  feedback: Correct!
+- id: n4-85-address-choice
+  type: multiple_choice
+  prompt: Which sentence means 'It is necessary to change the address'?
+  options:
+  - id: addr-correct
+    choice:
+      kanji: 住所を変更する必要があります。
+      hiragana: じゅうしょをへんこうするひつようがあります。
+      romaji: juusho wo henkou suru hitsuyou gaarimasu.
+      english: It is necessary to change the address.
+    isCorrect: true
+    feedback: Correct!
+  - id: addr-distractor-1
+    choice:
+      kanji: 住所を変更してください。
+      hiragana: じゅうしょをへんこうしてください。
+      romaji: juusho wo henkou shitekudasai.
+      english: Please change the address.
+    isCorrect: false
+    feedback: This is a request.
+  - id: addr-distractor-2
+    choice:
+      kanji: 住所を変更しました。
+      hiragana: じゅうしょをへんこうしました。
+      romaji: juusho wo henkou shimashita.
+      english: I changed the address.
+    isCorrect: false
+    feedback: This is a past action.
