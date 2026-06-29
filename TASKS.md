@@ -720,15 +720,15 @@
     - *Vocabulary:* 配送, 追跡, 到着, 遅れる, 受け取り, 不在
     - *Grammar:* `～ようです`, apparent delivery status
     - *Activity:* Reading matrix interpreting delivery tracking messages.
-- [ ] **Lesson N4-80: Customer Support Chat (サポートチャット)**
+- [x] **Lesson N4-80: Customer Support Chat (サポートチャット)**
     - *Vocabulary:* 問い合わせ, 担当, 確認, 返信, 問題, 解決
     - *Grammar:* `～んですが`, soft problem introduction
     - *Activity:* Dialogue branch starting a customer support chat politely.
-- [ ] **Lesson N4-81: Password Problems (パスワードの問題)**
+- [x] **Lesson N4-81: Password Problems (パスワードの問題)**
     - *Vocabulary:* パスワード, 忘れる, 変更, 登録, ログイン, 確認
     - *Grammar:* `～ことができません`, inability statement
     - *Activity:* Sentence builder explaining you cannot log in.
-- [ ] **Lesson N4-82: App Notifications (アプリ通知)**
+- [x] **Lesson N4-82: App Notifications (アプリ通知)**
     - *Vocabulary:* 通知, 設定, オン, オフ, 画面, 確認
     - *Grammar:* `～ようにします`, setting behavior
     - *Activity:* Particle sniper selecting natural particles in app-setting instructions.
@@ -808,27 +808,27 @@
 ### 🟧 LEVEL N3: Daily Independence & Social Friction
 *Activity Profile: 30% Sentence Builder, 30% Particle Sniper, 40% Dialogue Simulator*
 
-- [ ] **Lesson N3-01: Real Estate Selection & Renting (不動産屋での部屋探し)**
+- [x] **Lesson N3-01: Real Estate Selection & Renting (不動産屋での部屋探し)**
     - *Vocabulary:* 家賃, 敷金, 礼金, 間取り, 徒歩, 日当たり
-    - *Grammar:* `～はずです` (Expected to be), `～に関する` (Regarding...)
+    - *Grammar:* `～ながらも` (Even though...), `～てもいいですか` (Is it okay if I...?), `～のほうが～より` (X is more Y than Z)
     - *Activity:* Compare three JSON apartment data sets and identify which matches a specific client budget constraint.
-- [ ] **Lesson N3-02: Filing Maintenance Complaints to Landlords (管理会社への連絡)**
+- [x] **Lesson N3-02: Filing Maintenance Complaints to Landlords (管理会社への連絡)**
     - *Vocabulary:* 水漏れ, エアコン, 故障, 水道修理, 立ち会い, 業者
-    - *Grammar:* `～によって` (Depending on / By means of), `～おきに` (At intervals of...)
+    - *Grammar:* `～たところ` (After doing..., result found), `～はずです` (Strong expectation), `～にあります` (Exists/location)
     - *Activity:* Select appropriate polite expressions to schedule a technician visit without coming across as aggressive.
-- [ ] **Lesson N3-03: Clinical Assessment & Medical Consultations (病院での診察)**
+- [x] **Lesson N3-03: Clinical Assessment & Medical Consultations (病院での診察)**
     - *Vocabulary:* 症状, 熱, 腹痛, 処方箋, 副作用, 保険証
-    - *Grammar:* `～たびにおこる` (Happens every time...), `～おそれがある` (There is a fear that...)
+    - *Grammar:* `～みたいだ` (Looks like), `～すぎる` (Excessive), `～なければならない` (Must), `～たところ` (Found after doing), `～はずです` (Strong expectation)
     - *Activity:* Complete a medical intake questionnaire component with correct diagnostic terminology.
-- [ ] **Lesson N3-04: Nuanced Disagreement (慎重な異議)**
+- [x] **Lesson N3-04: Nuanced Disagreement (慎重な異議)**
     - *Vocabulary:* 意見, 提案, 賛成, 反対, 懸念, 可能性
-    - *Grammar:* `～とは限りません`, `～かもしれません`
+    - *Grammar:* `～かもしれない` (Maybe), `～とは限らない` (Not necessarily), `～のではないか` (Is it not the case that...?), `～てはいけない` (Must not), `～ばいいのに` (Would be better if...)
     - *Activity:* Dialogue simulator for gently disagreeing with a workplace proposal.
 - [ ] **Lesson N3-05: Risk & Possibility (リスクと可能性)**
     - *Vocabulary:* リスク, 可能性, 危険, 備える, 確認, 問題
     - *Grammar:* `～おそれがあります`, `～可能性があります`
     - *Activity:* Sentence builder explaining possible apartment maintenance risks.
-- [ ] **Lesson N3-06: Complex Requests & Offers (複雑な頼み事)**
+- [x] **Lesson N3-06: Complex Requests & Offers (複雑な頼み事)**
     - *Vocabulary:* 依頼, 相談, 都合, 変更, 対応, 確認
     - *Grammar:* `～ていただけますか`, `～させていただきたい`
     - *Activity:* Dialogue simulator asking a manager to adjust a schedule politely.
