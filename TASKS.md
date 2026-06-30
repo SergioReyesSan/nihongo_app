@@ -1521,70 +1521,30 @@
 
 ## N2 Sample Lesson Plans
 
-### Lesson 1: Business Negotiations & Contract Discussions (契約交渉)
-**Topic**: Advanced business negotiation techniques including proposal presentations, counter-offers, and contract terms.
-**Scenario**: A company executive discusses contract terms with a foreign partner, using formal language and advanced keigo.
-**Complexity**: 
-- Advanced keigo patterns (～まして、～まして、～いたします)
-- Business negotiation vocabulary
-- Formal contract terminology
-**Activities**:
-- Dialogue branch: Negotiating contract conditions
-- Sentence builder: Constructing formal business proposals
-- Particle sniper: ～まして particle usage
-- Reading matrix: Contract negotiation passage
+- [ ] **Lesson N2-04: Business Negotiations & Contract Discussions (契約交渉)**
+    - *Vocabulary:* 契約, 提案, 諸条件, 価格, 約束, 議論
+    - *Grammar:* `～まして` (Polite manner), `～いたします` (Humble form)
+    - *Activity:* Dialogue branch: Negotiating contract conditions with foreign partner.
 
-### Lesson 2: Professional Development & Career Advancement (職業発展)
-**Topic**: Career planning, professional growth, and workplace advancement opportunities.
-**Scenario**: An employee discusses promotion prospects and professional development with a supervisor.
-**Complexity**:
-- Advanced ～つつも patterns for contrasting ideas
-- Career vocabulary and advancement terms
-- Formal workplace communication
-**Activities**:
-- Dialogue branch: Career advancement discussion
-- Multiple choice: Professional development terminology
-- Particle sniper: ～に際して particle usage
-- Reading matrix: Career progression passage
+- [ ] **Lesson N2-05: Professional Development & Career Advancement (職業発展)**
+    - *Vocabulary:* 専門性, プロフェッショナル, 進歩, 計画, 達成, 意識
+    - *Grammar:* `～つつも` (While/although), `～において` (In regard to)
+    - *Activity:* Dialogue branch: Career advancement discussion with supervisor.
 
-### Lesson 3: International Business Meetings & Cross-Cultural Communication (国際ビジネス会議)
-**Topic**: Conducting international business meetings, managing cross-cultural communication, and adapting business practices.
-**Scenario**: A Japanese company manager coordinates with international partners for a joint venture.
-**Complexity**:
-- Cross-cultural communication patterns
-- International business terminology
-- Advanced keigo for international contexts
-**Activities**:
-- Dialogue branch: Cross-cultural meeting scenario
-- Sentence builder: International business communication
-- Particle sniper: ～をめぐって particle usage
-- Reading matrix: International business passage
+- [ ] **Lesson N2-06: International Business Meetings & Cross-Cultural Communication (国際ビジネス会議)**
+    - *Vocabulary:* 交流, 異文化, 語彙, 伝達, 誤解, ネットワーク
+    - *Grammar:* `～をめぐって` (Centering around), `～に際して` (On the occasion of)
+    - *Activity:* Dialogue branch: Cross-cultural meeting scenario with international partners.
 
-### Lesson 4: Project Management & Team Leadership (プロジェクト管理)
-**Topic**: Leading teams, project planning, and managing business projects.
-**Scenario**: A project manager presents a project plan to stakeholders and assigns team roles.
-**Complexity**:
-- Project management vocabulary
-- Leadership communication
-- Advanced ～に際して and ～を契機に patterns
-**Activities**:
-- Dialogue branch: Project planning discussion
-- Multiple choice: Project management terminology
-- Particle sniper: ～を契機に particle usage
-- Reading matrix: Project management passage
+- [ ] **Lesson N2-07: Project Management & Team Leadership (プロジェクト管理)**
+    - *Vocabulary:* プロジェクト, 担当, スケジュール, チーム, 経過, 課題
+    - *Grammar:* `～を契機に` (Taking advantage of), `～に際して` (On the occasion of)
+    - *Activity:* Dialogue branch: Project planning discussion with stakeholders.
 
-### Lesson 5: Financial Reporting & Business Analysis (財務報告)
-**Topic**: Preparing financial reports, business analysis, and presenting findings to executives.
-**Scenario**: A finance manager presents quarterly financial analysis to company executives.
-**Complexity**:
-- Financial vocabulary and reporting terms
-- Business analysis communication
-- Formal presentation language
-**Activities**:
-- Dialogue branch: Financial report presentation
-- Sentence builder: Financial analysis expressions
-- Particle sniper: ～について particle usage
-- Reading matrix: Financial analysis passage
+- [ ] **Lesson N2-08: Financial Reporting & Business Analysis (財務報告)**
+    - *Vocabulary:* 報告, 分析, 数字, 予算, 増減, 財務
+    - *Grammar:* `～について` (Regarding), `～に従って` (According to)
+    - *Activity:* Dialogue branch: Financial report presentation to executives.
 
 ### ⬛ LEVEL N1: Absolute Native Fluency & Executive Contexts
 *Activity Profile: 60% Dialogue Simulator, 40% Reading Matrix & Analytical Parsing*
