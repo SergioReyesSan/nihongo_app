@@ -17,11 +17,11 @@ export function LessonTextBlock({
   line,
   display,
   mode = 'sentence',
-  sentenceClassName = 'flex flex-wrap items-end gap-x-1 gap-y-2',
-  kanjiClassName = 'text-2xl sm:text-3xl font-semibold text-paper-light',
-  readingClassName = 'text-[0.65rem] font-medium uppercase tracking-[0.12em] text-jp-red',
-  romajiClassName = 'text-sm text-slate-400',
-  englishClassName = 'text-sm text-slate-300',
+  sentenceClassName = 'flex flex-wrap items-end gap-x-1 gap-y-1',
+  kanjiClassName = 'text-3xl sm:text-4xl font-semibold leading-none text-paper-light',
+  readingClassName = 'text-[0.55rem] font-medium leading-none uppercase tracking-[0.12em] text-jp-red',
+  romajiClassName = 'text-sm leading-6 text-slate-400',
+  englishClassName = 'text-sm leading-6 text-slate-300',
   compact = false,
 }: LessonTextBlockProps) {
   const chunks = alignReadings(line.kanji, line.hiragana)
@@ -33,7 +33,7 @@ export function LessonTextBlock({
         <p className={sentenceClassName}>
           {chunks.map((chunk) => {
             if (chunk.type !== 'kanji') {
-              return <span key={chunk.id}>{chunk.text}</span>
+              return <span className="leading-none" key={chunk.id}>{chunk.text}</span>
             }
 
             return (
@@ -70,8 +70,12 @@ export function LessonTextBlock({
           })}
         </div>
       )}
-      {display.showRomaji ? <p className={romajiClassName}>{line.romaji}</p> : null}
-      {display.showEnglish ? <p className={englishClassName}>{line.english}</p> : null}
+      {display.showRomaji || display.showEnglish ? (
+        <div className="w-full space-y-1 text-center">
+          {display.showRomaji ? <p className={romajiClassName}>{line.romaji}</p> : null}
+          {display.showEnglish ? <p className={englishClassName}>{line.english}</p> : null}
+        </div>
+      ) : null}
     </div>
   )
 }

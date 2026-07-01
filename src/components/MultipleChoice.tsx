@@ -28,7 +28,7 @@ export function MultipleChoice({ activity, display, className = '' }: MultipleCh
               <div className="mt-2">
                 <LessonTextBlock
                   englishClassName="mt-1 text-sm text-slate-300"
-                  kanjiClassName="text-lg font-semibold text-paper-light"
+                  kanjiClassName="text-xl font-semibold leading-none text-paper-light"
                   line={activity.listeningCue}
                   mode="token"
                   compact
@@ -66,7 +66,7 @@ export function MultipleChoice({ activity, display, className = '' }: MultipleCh
             >
               <LessonTextBlock
                 englishClassName="mt-2 block text-sm text-slate-300"
-                kanjiClassName="text-lg font-semibold text-paper-light"
+                kanjiClassName="text-xl font-semibold leading-none text-paper-light"
                 line={option.choice}
                 mode="token"
                 compact

@@ -76,7 +76,7 @@ export function SentenceBuilder({ activity, display, className = '' }: SentenceB
           <div className="mt-2">
             <LessonTextBlock
               englishClassName="mt-1 text-sm text-slate-300"
-              kanjiClassName="text-sm font-semibold text-paper-light"
+              kanjiClassName="text-2xl sm:text-3xl font-semibold leading-none text-paper-light"
               line={activity.target}
               compact
               mode="sentence"
@@ -104,7 +104,7 @@ export function SentenceBuilder({ activity, display, className = '' }: SentenceB
               >
                 <LessonTextBlock
                   englishClassName="block text-xs text-slate-300"
-                  kanjiClassName="text-base font-semibold"
+                  kanjiClassName="text-lg font-semibold leading-none text-paper-light"
                   line={token.line}
                   compact
                   mode="token"
@@ -134,7 +134,7 @@ export function SentenceBuilder({ activity, display, className = '' }: SentenceB
               >
                 <LessonTextBlock
                   englishClassName="block text-xs text-slate-300"
-                  kanjiClassName="text-base font-semibold"
+                  kanjiClassName="text-lg font-semibold leading-none text-paper-light"
                   line={token.line}
                   compact
                   mode="token"
