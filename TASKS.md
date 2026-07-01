@@ -289,179 +289,179 @@
     - *Vocabulary:* 一緒に, 行く, 見る, 食べる, いい, だめ
     - *Grammar:* `～ませんか`, simple invitation
     - *Activity:* Dialogue branch inviting a friend to see a movie.
-- [ ] **Lesson N5-56: Classroom Objects (教室の物)**
+- [x] **Lesson N5-56: Classroom Objects (教室の物)**
     - *Vocabulary:* 鉛筆, ノート, 辞書, 机, 椅子, 黒板
     - *Grammar:* `これは～です`, demonstratives
     - *Activity:* Multiple choice identifying classroom objects.
-- [ ] **Lesson N5-57: Asking Teachers (先生への質問)**
+- [x] **Lesson N5-57: Asking Teachers (先生への質問)**
     - *Vocabulary:* 先生, 質問, 宿題, わかる, もう一度, 説明
     - *Grammar:* `～てもいいですか`, basic permission
     - *Activity:* Dialogue branch asking a teacher to explain again.
-- [ ] **Lesson N5-58: Office Objects (会社の物)**
+- [x] **Lesson N5-58: Office Objects (会社の物)**
     - *Vocabulary:* 電話, パソコン, 書類, 会議室, 机, メール
     - *Grammar:* `～はどこですか`, office object questions
     - *Activity:* Reading matrix locating office items from simple clues.
-- [ ] **Lesson N5-59: Simple Work Tasks (簡単な仕事)**
+- [x] **Lesson N5-59: Simple Work Tasks (簡単な仕事)**
     - *Vocabulary:* コピー, メール, 電話, 書く, 読む, 送る
     - *Grammar:* `～をします`, basic work actions
     - *Activity:* Sentence builder for “I send an email.”
-- [ ] **Lesson N5-60: Break Time (休憩時間)**
+- [x] **Lesson N5-60: Break Time (休憩時間)**
     - *Vocabulary:* 休憩, コーヒー, 水, 少し, 飲む, 話す
     - *Grammar:* `～ましょう`, simple suggestion
     - *Activity:* Multiple choice choosing a polite break-time suggestion.
-- [ ] **Lesson N5-61: Body Parts (体の部分)**
+- [x] **Lesson N5-61: Body Parts (体の部分)**
     - *Vocabulary:* 頭, 手, 足, 目, 耳, お腹
     - *Grammar:* `～が痛いです`, body pain statement
     - *Activity:* Particle sniper choosing `が` in pain sentences.
-- [ ] **Lesson N5-62: Feeling Sick (体調不良)**
+- [x] **Lesson N5-62: Feeling Sick (体調不良)**
     - *Vocabulary:* 熱, 風邪, 痛い, 病院, 薬, 休む
     - *Grammar:* `～があります`, symptoms
     - *Activity:* Dialogue branch telling a clinic receptionist you have a fever.
-- [ ] **Lesson N5-63: Buying Medicine (薬を買う)**
+- [x] **Lesson N5-63: Buying Medicine (薬を買う)**
     - *Vocabulary:* 薬, 薬局, 頭痛, 胃, ください, 飲む
     - *Grammar:* `～の薬をください`, request pattern
     - *Activity:* Sentence builder asking for headache medicine.
-- [ ] **Lesson N5-64: Doctor Appointment Basics (病院の予約)**
+- [x] **Lesson N5-64: Doctor Appointment Basics (病院の予約)**
     - *Vocabulary:* 予約, 今日, 明日, 午前, 午後, 空いている
     - *Grammar:* `～は空いていますか`, availability question
     - *Activity:* Multiple choice selecting a clinic appointment request.
-- [ ] **Lesson N5-65: Rest & Recovery (休むこと)**
+- [x] **Lesson N5-65: Rest & Recovery (休むこと)**
     - *Vocabulary:* 寝る, 休む, 水, 食べる, 元気, 大丈夫
     - *Grammar:* `～たほうがいい` introductory fixed advice
     - *Activity:* Reading matrix choosing simple advice for a sick friend.
-- [ ] **Lesson N5-66: Phone Numbers (電話番号)**
+- [x] **Lesson N5-66: Phone Numbers (電話番号)**
     - *Vocabulary:* 電話, 番号, 何番, かける, 出る, もしもし
     - *Grammar:* `電話番号は～です`, number statements
     - *Activity:* Multiple choice identifying a phone number from a listening cue.
-- [ ] **Lesson N5-67: Text Messages (メッセージ)**
+- [x] **Lesson N5-67: Text Messages (メッセージ)**
     - *Vocabulary:* メッセージ, 送る, 読む, 返事, 今, 後で
     - *Grammar:* `後で～ます`, simple time adverb
     - *Activity:* Sentence builder for “I will reply later.”
-- [ ] **Lesson N5-68: Basic Email (メールの基本)**
+- [x] **Lesson N5-68: Basic Email (メールの基本)**
     - *Vocabulary:* メール, 件名, 名前, 送る, 書く, 読む
     - *Grammar:* `～に送ります`, recipient marker `に`
     - *Activity:* Particle sniper choosing `に` for email recipients.
-- [ ] **Lesson N5-69: Online Forms (オンラインフォーム)**
+- [x] **Lesson N5-69: Online Forms (オンラインフォーム)**
     - *Vocabulary:* 名前, 住所, 電話番号, 入力, 次, 確認
     - *Grammar:* `～を書きます`, form entry basics
     - *Activity:* Reading matrix matching form fields to required information.
-- [ ] **Lesson N5-70: Wi-Fi Requests (Wi-Fiの確認)**
+- [x] **Lesson N5-70: Wi-Fi Requests (Wi-Fiの確認)**
     - *Vocabulary:* Wi-Fi, パスワード, 使う, あります, 教える, 無料
     - *Grammar:* `～はありますか`, availability questions
     - *Activity:* Dialogue branch asking cafe staff for the Wi-Fi password.
-- [ ] **Lesson N5-71: Making Plans (予定を作る)**
+- [x] **Lesson N5-71: Making Plans (予定を作る)**
     - *Vocabulary:* 予定, 今日, 明日, 土曜日, 暇, 忙しい
     - *Grammar:* `～があります`, schedule availability
     - *Activity:* Multiple choice choosing a sentence that says you are busy tomorrow.
-- [ ] **Lesson N5-72: Accepting Invitations (誘いを受ける)**
+- [x] **Lesson N5-72: Accepting Invitations (誘いを受ける)**
     - *Vocabulary:* いいですね, 行きます, 楽しい, 一緒に, ぜひ, はい
     - *Grammar:* `ぜひ～ましょう`, accepting politely
     - *Activity:* Dialogue branch accepting an invitation naturally.
-- [ ] **Lesson N5-73: Declining Simply (簡単に断る)**
+- [x] **Lesson N5-73: Declining Simply (簡単に断る)**
     - *Vocabulary:* すみません, ちょっと, 忙しい, 行けません, また, 今度
     - *Grammar:* `～ません`, polite negative
     - *Activity:* Multiple choice choosing a soft refusal instead of a blunt answer.
-- [ ] **Lesson N5-74: Changing Time (時間を変える)**
+- [x] **Lesson N5-74: Changing Time (時間を変える)**
     - *Vocabulary:* 時間, 変える, 三時, 四時, 大丈夫, どうですか
     - *Grammar:* `～はどうですか`, suggestion question
     - *Activity:* Sentence builder suggesting a new meeting time.
-- [ ] **Lesson N5-75: Meeting Confirmation (予定の確認)**
+- [x] **Lesson N5-75: Meeting Confirmation (予定の確認)**
     - *Vocabulary:* 確認, 場所, 時間, 駅前, カフェ, 会う
     - *Grammar:* `～で会います`, meeting location review
     - *Activity:* Particle sniper selecting `で` for confirmed meeting places.
-- [ ] **Lesson N5-76: Feelings (気持ち)**
+- [x] **Lesson N5-76: Feelings (気持ち)**
     - *Vocabulary:* うれしい, 楽しい, 悲しい, 疲れた, 元気, 眠い
     - *Grammar:* adjective statements with `です`
     - *Activity:* Multiple choice matching feelings to short scenarios.
-- [ ] **Lesson N5-77: Likes & Dislikes (好き嫌い)**
+- [x] **Lesson N5-77: Likes & Dislikes (好き嫌い)**
     - *Vocabulary:* 好き, 嫌い, 苦手, 食べ物, 音楽, スポーツ
     - *Grammar:* `～が好きです`, `～が苦手です`
     - *Activity:* Sentence builder sharing two preferences.
-- [ ] **Lesson N5-78: Simple Opinions (簡単な意見)**
+- [x] **Lesson N5-78: Simple Opinions (簡単な意見)**
     - *Vocabulary:* いい, 悪い, 面白い, 難しい, 簡単, 便利
     - *Grammar:* `～と思います` introductory fixed phrase
     - *Activity:* Multiple choice choosing a simple opinion about an app.
-- [ ] **Lesson N5-79: Wants (欲しい物)**
+- [x] **Lesson N5-79: Wants (欲しい物)**
     - *Vocabulary:* 欲しい, 新しい, 靴, 本, チケット, 時間
     - *Grammar:* `～が欲しいです`, desire for nouns
     - *Activity:* Particle sniper selecting `が` in want statements.
-- [ ] **Lesson N5-80: Wanting to Do (したいこと)**
+- [x] **Lesson N5-80: Wanting to Do (したいこと)**
     - *Vocabulary:* 行きたい, 食べたい, 見たい, 買いたい, 休みたい, 勉強したい
     - *Grammar:* `～たいです`, desire for actions
     - *Activity:* Sentence builder for “I want to buy a new bag.”
-- [ ] **Lesson N5-81: Hotel Room Basics (ホテルの部屋)**
+- [x] **Lesson N5-81: Hotel Room Basics (ホテルの部屋)**
     - *Vocabulary:* 部屋, ベッド, 鍵, 予約, 名前, 一泊
     - *Grammar:* `～を予約しました`, booking statement
     - *Activity:* Dialogue branch checking in with a simple reservation sentence.
-- [ ] **Lesson N5-82: Asking About Breakfast (朝食の確認)**
+- [x] **Lesson N5-82: Asking About Breakfast (朝食の確認)**
     - *Vocabulary:* 朝食, 何時, どこ, 食堂, 無料, あります
     - *Grammar:* `朝食はありますか`, service availability
     - *Activity:* Multiple choice selecting a breakfast question at a hotel.
-- [ ] **Lesson N5-83: Room Problems Basic (部屋の問題)**
+- [x] **Lesson N5-83: Room Problems Basic (部屋の問題)**
     - *Vocabulary:* 暑い, 寒い, 電気, シャワー, 動かない, 困る
     - *Grammar:* `～ません`, negative state/action
     - *Activity:* Sentence builder telling the front desk the shower does not work.
-- [ ] **Lesson N5-84: Checking Out (チェックアウト)**
+- [x] **Lesson N5-84: Checking Out (チェックアウト)**
     - *Vocabulary:* チェックアウト, 荷物, 領収書, 会計, 鍵, 返す
     - *Grammar:* `～をお願いします`, front desk request
     - *Activity:* Reading matrix matching checkout requests to hotel staff replies.
-- [ ] **Lesson N5-85: Tourist Information (観光案内)**
+- [x] **Lesson N5-85: Tourist Information (観光案内)**
     - *Vocabulary:* 地図, 観光, 有名, 写真, 場所, おすすめ
     - *Grammar:* `おすすめは何ですか`, simple recommendation question
     - *Activity:* Dialogue branch asking for a recommended sightseeing place.
-- [ ] **Lesson N5-86: Post Office Basics (郵便局の基本)**
+- [x] **Lesson N5-86: Post Office Basics (郵便局の基本)**
     - *Vocabulary:* 郵便局, 手紙, 切手, はがき, 送る, 住所
     - *Grammar:* `～を送ります`, mailing basics
     - *Activity:* Multiple choice choosing the correct mailing sentence.
-- [ ] **Lesson N5-87: Bank ATM Basics (ATMの基本)**
+- [x] **Lesson N5-87: Bank ATM Basics (ATMの基本)**
     - *Vocabulary:* 銀行, ATM, お金, 引き出す, 入れる, カード
     - *Grammar:* `～でお金を出します`, means/location `で`
     - *Activity:* Reading matrix selecting simple ATM action labels.
-- [ ] **Lesson N5-88: Library Basics (図書館の基本)**
+- [x] **Lesson N5-88: Library Basics (図書館の基本)**
     - *Vocabulary:* 図書館, 本, 借りる, 返す, 静か, カード
     - *Grammar:* `～を借ります`, borrowing verbs
     - *Activity:* Sentence builder for borrowing a book at the library.
-- [ ] **Lesson N5-89: City Office Basics (役所の基本)**
+- [x] **Lesson N5-89: City Office Basics (役所の基本)**
     - *Vocabulary:* 役所, 住所, 名前, 紙, 書く, 番号
     - *Grammar:* `～を書いてください`, form instruction
     - *Activity:* Multiple choice matching simple municipal form instructions.
-- [ ] **Lesson N5-90: Police Box Basics (交番の基本)**
+- [x] **Lesson N5-90: Police Box Basics (交番の基本)**
     - *Vocabulary:* 交番, 道, 財布, なくす, 助ける, 説明
     - *Grammar:* `～をなくしました`, lost item statement
     - *Activity:* Dialogue branch telling a police officer you lost your wallet.
-- [ ] **Lesson N5-91: Emergency Calls (緊急電話)**
+- [x] **Lesson N5-91: Emergency Calls (緊急電話)**
     - *Vocabulary:* 電話, 警察, 救急車, 火事, 助けて, 住所
     - *Grammar:* `助けてください`, emergency request
     - *Activity:* Multiple choice choosing the emergency phrase for a fire.
-- [ ] **Lesson N5-92: Reporting Pain (痛みを伝える)**
+- [x] **Lesson N5-92: Reporting Pain (痛みを伝える)**
     - *Vocabulary:* 痛い, とても, 少し, いつ, どこ, ここ
     - *Grammar:* `ここが痛いです`, symptom location
     - *Activity:* Particle sniper choosing `が` for body-location pain.
-- [ ] **Lesson N5-93: Lost Child Announcement (迷子の説明)**
+- [x] **Lesson N5-93: Lost Child Announcement (迷子の説明)**
     - *Vocabulary:* 子ども, 名前, 年, 服, 赤い, 小さい
     - *Grammar:* `～を着ています`, simple clothing description
     - *Activity:* Reading matrix identifying a lost child from clothing details.
-- [ ] **Lesson N5-94: Asking Strangers Safely (知らない人への質問)**
+- [x] **Lesson N5-94: Asking Strangers Safely (知らない人への質問)**
     - *Vocabulary:* すみません, 道, 駅, わかる, 近い, ありがとう
     - *Grammar:* `～はどこですか`, polite opener
     - *Activity:* Dialogue branch asking a stranger for directions politely.
-- [ ] **Lesson N5-95: Emergency Review (緊急時の復習)**
+- [x] **Lesson N5-95: Emergency Review (緊急時の復習)**
     - *Vocabulary:* 困る, 助ける, 病院, 交番, 電話, 住所
     - *Grammar:* review of requests and place questions
     - *Activity:* Mixed multiple choice selecting the safest phrase for urgent situations.
-- [ ] **Lesson N5-96: N5 Integrated Review: Self & Family (N5総復習：自己と家族)**
+- [x] **Lesson N5-96: N5 Integrated Review: Self & Family (N5総復習：自己と家族)**
     - *Vocabulary:* 私, 家族, 名前, 出身, 歳, 学生
     - *Grammar:* review of `～は～です`, `～がいます`
     - *Activity:* Reading matrix matching profile cards to self-introduction sentences.
-- [ ] **Lesson N5-97: N5 Integrated Review: Shopping & Food (N5総復習：買い物と食事)**
+- [x] **Lesson N5-97: N5 Integrated Review: Shopping & Food (N5総復習：買い物と食事)**
     - *Vocabulary:* 買う, 食べる, 飲む, 円, ください, 好き
     - *Grammar:* review of `～をください`, `～が好きです`
     - *Activity:* Sentence builder combining price, quantity, and request phrases.
-- [ ] **Lesson N5-98: N5 Integrated Review: Town & Transport (N5総復習：町と交通)**
+- [x] **Lesson N5-98: N5 Integrated Review: Town & Transport (N5総復習：町と交通)**
     - *Vocabulary:* 駅, バス, 右, 左, 乗る, 降りる
     - *Grammar:* review of `～に乗ります`, `～で降ります`
     - *Activity:* Particle sniper choosing travel particles across station scenarios.
-- [ ] **Lesson N5-99: N5 Integrated Review: Time & Plans (N5総復習：時間と予定)**
+- [x] **Lesson N5-99: N5 Integrated Review: Time & Plans (N5総復習：時間と予定)**
     - *Vocabulary:* 今日, 明日, 何時, 会う, 行く, 忙しい
     - *Grammar:* review of time marker `に` and invitations
     - *Activity:* Dialogue branch making, accepting, or declining a simple plan.
@@ -1086,15 +1086,15 @@
 ### 🟨 LEVEL N2: Intermediate Communication & Workplace
 *Activity Profile: 50% Dialogue Simulator, 30% Particle Sniper, 20% Sentence Builder*
 
-- [ ] **Lesson N2-01: Corporate Introductions & Exchanging Business Cards (名刺交換)**
+- [x] **Lesson N2-01: Corporate Introductions & Exchanging Business Cards (名刺交換)**
     - *Vocabulary:* 頂戴いたします, 弊社, 貴社, 担当, 拝見する, お世話
     - *Grammar:* Keigo Core, ～ております, ～ていらっしゃる
     - *Activity:* Dialogue simulator for business-card exchange with humble and honorific language.
-- [ ] **Lesson N2-02: Corporate Job Interviews (面接対応)**
+- [x] **Lesson N2-02: Corporate Job Interviews (面接対応)**
     - *Vocabulary:* 志望動機, 自己PR, 強み, 弱み, 貢献する, 経歴
     - *Grammar:* ～に際して, ～つつも
     - *Activity:* Dialogue simulator for interview responses with formal interview self-reference.
-- [ ] **Lesson N2-03: Municipal Registration at the City Hall (区役所の窓口)**
+- [x] **Lesson N2-03: Municipal Registration at the City Hall (区役所の窓口)**
     - *Vocabulary:* 住民票, 転入届, マイナンバー, 手続き, 印鑑, 発行
     - *Grammar:* ～をめぐって, ～を契機に
     - *Activity:* Dialogue simulator for city hall procedures with formal administrative requests.
@@ -1215,291 +1215,291 @@
     - *Vocabulary:* 税金, 源泉徴収票, 控除, 申告, 書類, 提出
     - *Grammar:* `～に基づいて`, basis explanation
     - *Activity:* Multiple choice choosing which document is needed for a tax question.
-- [ ] **Lesson N3-29: Resident Registration (住民登録)**
+- [x] **Lesson N3-29: Resident Registration (住民登録)**
     - *Vocabulary:* 住民票, 転入届, 住所, 窓口, 本人確認, 手続き
     - *Grammar:* `～ことになっています`, procedural rule
     - *Activity:* Reading matrix identifying steps for address registration.
-- [ ] **Lesson N3-30: My Number Procedures (マイナンバー手続き)**
+- [x] **Lesson N3-30: My Number Procedures (マイナンバー手続き)**
     - *Vocabulary:* マイナンバー, 通知, カード, 受け取り, 暗証番号, 申請
     - *Grammar:* `～際に`, when doing procedure
     - *Activity:* Dialogue simulator confirming what to bring when picking up a card.
-- [ ] **Lesson N3-31: Health Insurance Enrollment (健康保険加入)**
+- [x] **Lesson N3-31: Health Insurance Enrollment (健康保険加入)**
     - *Vocabulary:* 加入, 保険料, 扶養, 退職, 変更, 窓口
     - *Grammar:* `～場合は`, administrative condition
     - *Activity:* Multiple choice matching life events to insurance procedures.
-- [ ] **Lesson N3-32: Pension Office Basics (年金窓口)**
+- [x] **Lesson N3-32: Pension Office Basics (年金窓口)**
     - *Vocabulary:* 年金, 免除, 学生, 収入, 申請, 期間
     - *Grammar:* `～に応じて`, according to situation
     - *Activity:* Reading matrix interpreting pension exemption conditions.
-- [ ] **Lesson N3-33: Document Correction (書類の訂正)**
+- [x] **Lesson N3-33: Document Correction (書類の訂正)**
     - *Vocabulary:* 訂正, 印鑑, 記入, 間違い, 再提出, 確認
     - *Grammar:* `～直す`, redo action
     - *Activity:* Sentence builder explaining that a form must be corrected and resubmitted.
-- [ ] **Lesson N3-34: Service Complaint Strategy (サービス苦情の伝え方)**
+- [x] **Lesson N3-34: Service Complaint Strategy (サービス苦情の伝え方)**
     - *Vocabulary:* 苦情, 対応, 説明, 納得, 担当者, 改善
     - *Grammar:* `～わけではありませんが`, softened complaint
     - *Activity:* Dialogue simulator raising a service complaint constructively.
-- [ ] **Lesson N3-35: Refund Negotiation (返金交渉)**
+- [x] **Lesson N3-35: Refund Negotiation (返金交渉)**
     - *Vocabulary:* 返金, 不良品, 領収書, 交換, 条件, 対応
     - *Grammar:* `～に対して`, response target
     - *Activity:* Multiple choice choosing a persuasive but polite refund request.
-- [ ] **Lesson N3-36: Subscription Cancellation (定期契約の解約)**
+- [x] **Lesson N3-36: Subscription Cancellation (定期契約の解約)**
     - *Vocabulary:* 定期契約, 解約, 更新日, 料金, 手続き, 確認
     - *Grammar:* `～ことになっています`, contract rule
     - *Activity:* Reading matrix finding the cancellation deadline in service terms.
-- [ ] **Lesson N3-37: Repair Estimate Review (修理見積もり)**
+- [x] **Lesson N3-37: Repair Estimate Review (修理見積もり)**
     - *Vocabulary:* 見積もり, 部品, 工賃, 保証, 追加料金, 納期
     - *Grammar:* `～によると`, according to source
     - *Activity:* Sentence builder summarizing a repair estimate.
-- [ ] **Lesson N3-38: Escalating Support (サポートの引き継ぎ)**
+- [x] **Lesson N3-38: Escalating Support (サポートの引き継ぎ)**
     - *Vocabulary:* 上司, 担当, 引き継ぎ, 状況, 履歴, 解決
     - *Grammar:* `～てもらえないでしょうか`, careful request
     - *Activity:* Dialogue branch asking for escalation without sounding hostile.
-- [ ] **Lesson N3-39: Indirect Refusal (遠回しな断り方)**
+- [x] **Lesson N3-39: Indirect Refusal (遠回しな断り方)**
     - *Vocabulary:* 難しい, 検討, 都合, 今回, 申し訳ない, また
     - *Grammar:* `～わけにはいきません`, cannot due to circumstances
     - *Activity:* Multiple choice selecting an indirect refusal in a social scene.
-- [ ] **Lesson N3-40: Apology With Explanation (理由を添えた謝罪)**
+- [x] **Lesson N3-40: Apology With Explanation (理由を添えた謝罪)**
     - *Vocabulary:* 謝罪, 理由, 遅れ, 体調, 連絡, 反省
     - *Grammar:* `～ため`, reason in formal-ish explanation
     - *Activity:* Sentence builder apologizing for a delayed reply with a reason.
-- [ ] **Lesson N3-41: Invitation Follow-Up (誘いのフォロー)**
+- [x] **Lesson N3-41: Invitation Follow-Up (誘いのフォロー)**
     - *Vocabulary:* 誘い, 参加, 欠席, 次回, 都合, 残念
     - *Grammar:* `～ことにします`, personal decision
     - *Activity:* Dialogue simulator declining one event while showing interest in the next.
-- [ ] **Lesson N3-42: Neighbor Dispute Mediation (近隣トラブルの仲裁)**
+- [x] **Lesson N3-42: Neighbor Dispute Mediation (近隣トラブルの仲裁)**
     - *Vocabulary:* 近隣, 相談, 管理人, 話し合い, 解決, 迷惑
     - *Grammar:* `～に対して`, toward a person/problem
     - *Activity:* Reading matrix choosing a fair next step in a neighbor dispute.
-- [ ] **Lesson N3-43: Community Volunteer Coordination (地域ボランティア調整)**
+- [x] **Lesson N3-43: Community Volunteer Coordination (地域ボランティア調整)**
     - *Vocabulary:* ボランティア, 役割, 集合, 分担, 連絡, 参加者
     - *Grammar:* `～ことになりました`, assigned outcome
     - *Activity:* Particle sniper completing coordination announcements.
-- [ ] **Lesson N3-44: Reading Notices (お知らせの読解)**
+- [x] **Lesson N3-44: Reading Notices (お知らせの読解)**
     - *Vocabulary:* お知らせ, 変更, 期限, 対象, 注意, 問い合わせ
     - *Grammar:* `～に関する`, notice topic
     - *Activity:* Reading matrix identifying who a building notice applies to.
-- [ ] **Lesson N3-45: Interpreting Warnings (注意書きの理解)**
+- [x] **Lesson N3-45: Interpreting Warnings (注意書きの理解)**
     - *Vocabulary:* 注意, 禁止, 可能, 危険, 破損, 責任
     - *Grammar:* `～おそれがあります`, warning phrase
     - *Activity:* Multiple choice interpreting warning labels at an apartment building.
-- [ ] **Lesson N3-46: Comparing Policies (規則の比較)**
+- [x] **Lesson N3-46: Comparing Policies (規則の比較)**
     - *Vocabulary:* 規則, 条件, 例外, 許可, 申請, 場合
     - *Grammar:* `～とは限りません`, exception nuance
     - *Activity:* Reading matrix comparing two facility rules.
-- [ ] **Lesson N3-47: Understanding Reviews (口コミの読解)**
+- [x] **Lesson N3-47: Understanding Reviews (口コミの読解)**
     - *Vocabulary:* 口コミ, 評価, 対応, 清潔, 便利, 不満
     - *Grammar:* `～一方で`, contrast
     - *Activity:* Sentence builder summarizing pros and cons from a review.
-- [ ] **Lesson N3-48: Reading Event Details (イベント詳細の読解)**
+- [x] **Lesson N3-48: Reading Event Details (イベント詳細の読解)**
     - *Vocabulary:* 開催, 参加費, 申込, 定員, 締切, 会場
     - *Grammar:* `～にあたって`, occasion phrase
     - *Activity:* Multiple choice finding deadline and fee information from an event listing.
-- [ ] **Lesson N3-49: Work Email Requests (仕事メールの依頼)**
+- [x] **Lesson N3-49: Work Email Requests (仕事メールの依頼)**
     - *Vocabulary:* 依頼, 添付, 確認, 期限, 返信, お手数
     - *Grammar:* `～ていただけますでしょうか`, polite request
     - *Activity:* Reading matrix matching email request phrases to intended actions.
-- [ ] **Lesson N3-50: Email Apologies (メールでの謝罪)**
+- [x] **Lesson N3-50: Email Apologies (メールでの謝罪)**
     - *Vocabulary:* 返信, 遅れる, 確認不足, 添付漏れ, 修正, 再送
     - *Grammar:* `～てしまい`, written apology
     - *Activity:* Sentence builder writing a concise apology for a missing attachment.
-- [ ] **Lesson N3-51: Email Clarification (メールでの確認)**
+- [x] **Lesson N3-51: Email Clarification (メールでの確認)**
     - *Vocabulary:* 認識, 相違, 詳細, 目的, 条件, 確認
     - *Grammar:* `～という理解でよろしいでしょうか`, confirmation
     - *Activity:* Multiple choice choosing the best clarification sentence.
-- [ ] **Lesson N3-52: Summarizing Discussions (議論の要約)**
+- [x] **Lesson N3-52: Summarizing Discussions (議論の要約)**
     - *Vocabulary:* 議論, 結論, 課題, 次回, 決定, 保留
     - *Grammar:* `～ことになりました`, meeting outcomes
     - *Activity:* Reading matrix identifying decisions and open items from meeting notes.
-- [ ] **Lesson N3-53: Follow-Up Requests (フォローアップ依頼)**
+- [x] **Lesson N3-53: Follow-Up Requests (フォローアップ依頼)**
     - *Vocabulary:* 対応, 状況, 進捗, 共有, 確認, 期限
     - *Grammar:* `～次第`, as soon as
     - *Activity:* Dialogue simulator asking for a status update politely.
-- [ ] **Lesson N3-54: Problem Cause Analysis (原因分析)**
+- [x] **Lesson N3-54: Problem Cause Analysis (原因分析)**
     - *Vocabulary:* 原因, 影響, 対策, 発生, 確認, 改善
     - *Grammar:* `～によって`, cause/means distinction
     - *Activity:* Particle sniper selecting particles in cause-analysis sentences.
-- [ ] **Lesson N3-55: Explaining Trade-Offs (メリットとデメリット)**
+- [x] **Lesson N3-55: Explaining Trade-Offs (メリットとデメリット)**
     - *Vocabulary:* メリット, デメリット, 費用, 時間, 品質, 効果
     - *Grammar:* `～一方で`, contrast structure
     - *Activity:* Sentence builder explaining the trade-off between price and quality.
-- [ ] **Lesson N3-56: Making Recommendations (提案する)**
+- [x] **Lesson N3-56: Making Recommendations (提案する)**
     - *Vocabulary:* 提案, 改善, 方法, 効率, 必要, 優先
     - *Grammar:* `～べきだと思います`, recommendation
     - *Activity:* Dialogue branch proposing an improvement while inviting feedback.
-- [ ] **Lesson N3-57: Negotiating Deadlines (締切交渉)**
+- [x] **Lesson N3-57: Negotiating Deadlines (締切交渉)**
     - *Vocabulary:* 締切, 延長, 優先, 作業量, 相談, 調整
     - *Grammar:* `～わけにはいきません`, constraint explanation
     - *Activity:* Dialogue simulator negotiating a deadline extension.
-- [ ] **Lesson N3-58: Explaining Constraints (制約の説明)**
+- [x] **Lesson N3-58: Explaining Constraints (制約の説明)**
     - *Vocabulary:* 制約, 条件, 予算, 人手, 時間, 限られる
     - *Grammar:* `～ざるを得ない` introductory recognition
     - *Activity:* Reading matrix choosing why a plan must change.
-- [ ] **Lesson N3-59: Transit Disruptions (交通障害への対応)**
+- [x] **Lesson N3-59: Transit Disruptions (交通障害への対応)**
     - *Vocabulary:* 遅延, 振替, 混雑, 運転見合わせ, 再開, 影響
     - *Grammar:* `～により`, cause in announcements
     - *Activity:* Reading matrix interpreting station disruption announcements.
-- [ ] **Lesson N3-60: Hotel Complaint Follow-Up (宿泊トラブルの続き)**
+- [x] **Lesson N3-60: Hotel Complaint Follow-Up (宿泊トラブルの続き)**
     - *Vocabulary:* 清掃, 騒音, 変更, 返金, 対応, 支配人
     - *Grammar:* `～にもかかわらず`, despite
     - *Activity:* Dialogue branch following up when a hotel problem is unresolved.
-- [ ] **Lesson N3-61: Rental Car Problems (レンタカーの問題)**
+- [x] **Lesson N3-61: Rental Car Problems (レンタカーの問題)**
     - *Vocabulary:* 予約, 免許証, 保険, 傷, 返却, 追加料金
     - *Grammar:* `～に関して`, service topic
     - *Activity:* Multiple choice choosing what to ask about insurance coverage.
-- [ ] **Lesson N3-62: Tour Cancellation (ツアー中止)**
+- [x] **Lesson N3-62: Tour Cancellation (ツアー中止)**
     - *Vocabulary:* 中止, 天候, 返金, 振替, 連絡, 条件
     - *Grammar:* `～場合があります`, possibility in notices
     - *Activity:* Reading matrix matching tour cancellation terms to customer options.
-- [ ] **Lesson N3-63: Travel Emergency Communication (旅行中の緊急連絡)**
+- [x] **Lesson N3-63: Travel Emergency Communication (旅行中の緊急連絡)**
     - *Vocabulary:* 緊急, 盗難, 大使館, 保険, 警察, 証明
     - *Grammar:* `～必要があります`, required action
     - *Activity:* Sentence builder explaining that a police report is required.
-- [ ] **Lesson N3-64: Parent-Teacher Meeting (学校面談)**
+- [x] **Lesson N3-64: Parent-Teacher Meeting (学校面談)**
     - *Vocabulary:* 面談, 成績, 宿題, 生活, 相談, 改善
     - *Grammar:* `～ようにしています`, ongoing effort
     - *Activity:* Dialogue simulator discussing a child’s study habits.
-- [ ] **Lesson N3-65: University Office Questions (大学窓口の相談)**
+- [x] **Lesson N3-65: University Office Questions (大学窓口の相談)**
     - *Vocabulary:* 履修, 単位, 申請, 締切, 証明書, 窓口
     - *Grammar:* `～に関する`, academic topic
     - *Activity:* Reading matrix identifying which office handles each request.
-- [ ] **Lesson N3-66: Training Session Feedback (研修フィードバック)**
+- [x] **Lesson N3-66: Training Session Feedback (研修フィードバック)**
     - *Vocabulary:* 研修, 内容, 実践, 難しい, 役立つ, 改善
     - *Grammar:* `～に比べて`, comparison
     - *Activity:* Multiple choice choosing balanced feedback about training.
-- [ ] **Lesson N3-67: Explaining Learning Goals (学習目標の説明)**
+- [x] **Lesson N3-67: Explaining Learning Goals (学習目標の説明)**
     - *Vocabulary:* 目標, 弱点, 改善, 継続, 復習, 会話力
     - *Grammar:* `～ようになる`, change in ability
     - *Activity:* Sentence builder describing a language-learning goal.
-- [ ] **Lesson N3-68: Study Group Coordination (勉強会の調整)**
+- [x] **Lesson N3-68: Study Group Coordination (勉強会の調整)**
     - *Vocabulary:* 勉強会, 参加者, 資料, 発表, 分担, 連絡
     - *Grammar:* `～ことにしました`, group decision
     - *Activity:* Dialogue branch dividing study-group roles.
-- [ ] **Lesson N3-69: Household Budget Planning (家計の見直し)**
+- [x] **Lesson N3-69: Household Budget Planning (家計の見直し)**
     - *Vocabulary:* 家計, 家賃, 食費, 光熱費, 節約, 貯金
     - *Grammar:* `～に対して`, budget comparison
     - *Activity:* Reading matrix comparing expenses against a budget target.
-- [ ] **Lesson N3-70: Discussing Salary Timing (給料日の確認)**
+- [x] **Lesson N3-70: Discussing Salary Timing (給料日の確認)**
     - *Vocabulary:* 給料, 振込, 明細, 残業, 控除, 確認
     - *Grammar:* `～はずです`, expected payment
     - *Activity:* Dialogue simulator asking payroll about a missing payment.
-- [ ] **Lesson N3-71: Splitting Bills (割り勘の相談)**
+- [x] **Lesson N3-71: Splitting Bills (割り勘の相談)**
     - *Vocabulary:* 割り勘, 合計, 一人当たり, 細かい, 現金, 送金
     - *Grammar:* `～ずつ`, equal distribution
     - *Activity:* Sentence builder explaining each person’s share of the bill.
-- [ ] **Lesson N3-72: Loan Inquiry Basics (ローン相談)**
+- [x] **Lesson N3-72: Loan Inquiry Basics (ローン相談)**
     - *Vocabulary:* ローン, 金利, 返済, 審査, 期間, 条件
     - *Grammar:* `～によって異なります`, condition-dependent explanation
     - *Activity:* Multiple choice interpreting loan condition explanations.
-- [ ] **Lesson N3-73: Refund Policy Reading (返金規定の読解)**
+- [x] **Lesson N3-73: Refund Policy Reading (返金規定の読解)**
     - *Vocabulary:* 返金, 期限, 条件, 手数料, 対象外, 申請
     - *Grammar:* `～に限り`, restriction phrase
     - *Activity:* Reading matrix identifying when refunds are possible.
-- [ ] **Lesson N3-74: Online Account Recovery (アカウント復旧)**
+- [x] **Lesson N3-74: Online Account Recovery (アカウント復旧)**
     - *Vocabulary:* アカウント, 認証, 復旧, 登録情報, 本人確認, 手順
     - *Grammar:* `～必要があります`, procedure requirement
     - *Activity:* Reading matrix ordering account recovery steps.
-- [ ] **Lesson N3-75: Data Privacy Questions (個人情報の確認)**
+- [x] **Lesson N3-75: Data Privacy Questions (個人情報の確認)**
     - *Vocabulary:* 個人情報, 利用目的, 同意, 削除, 変更, 管理
     - *Grammar:* `～に関する`, privacy topic
     - *Activity:* Multiple choice selecting a question about data use.
-- [ ] **Lesson N3-76: Device Repair Support (端末修理サポート)**
+- [x] **Lesson N3-76: Device Repair Support (端末修理サポート)**
     - *Vocabulary:* 端末, 故障, 初期化, 保証, データ, 交換
     - *Grammar:* `～恐れがあります`, risk warning
     - *Activity:* Dialogue branch asking whether data may be lost during repair.
-- [ ] **Lesson N3-77: Software Update Notices (アップデート通知)**
+- [x] **Lesson N3-77: Software Update Notices (アップデート通知)**
     - *Vocabulary:* 更新, 不具合, 機能, 対象, 対応, 予定
     - *Grammar:* `～に伴い`, accompanying change
     - *Activity:* Reading matrix interpreting app update notices.
-- [ ] **Lesson N3-78: Online Meeting Trouble (オンライン会議トラブル)**
+- [x] **Lesson N3-78: Online Meeting Trouble (オンライン会議トラブル)**
     - *Vocabulary:* 接続, 音声, 画面共有, 再起動, 確認, 遅れる
     - *Grammar:* `～ところです`, current action
     - *Activity:* Sentence builder explaining you are reconnecting now.
-- [ ] **Lesson N3-79: Public Manners Debate (公共マナーの議論)**
+- [x] **Lesson N3-79: Public Manners Debate (公共マナーの議論)**
     - *Vocabulary:* マナー, 優先席, 音, 混雑, 注意, 配慮
     - *Grammar:* `～べきではない`, negative recommendation
     - *Activity:* Dialogue simulator discussing public manners with nuance.
-- [ ] **Lesson N3-80: News Headline Reading (ニュース見出し)**
+- [x] **Lesson N3-80: News Headline Reading (ニュース見出し)**
     - *Vocabulary:* 見出し, 発表, 増加, 減少, 影響, 対策
     - *Grammar:* `～によると`, according to news
     - *Activity:* Reading matrix matching headlines to short summaries.
-- [ ] **Lesson N3-81: Community Survey Response (地域アンケート)**
+- [x] **Lesson N3-81: Community Survey Response (地域アンケート)**
     - *Vocabulary:* アンケート, 満足, 不満, 改善, 希望, 回答
     - *Grammar:* `～に対する`, toward/regarding
     - *Activity:* Multiple choice selecting a survey response that fits an opinion.
-- [ ] **Lesson N3-82: Explaining Cultural Habits (生活習慣の説明)**
+- [x] **Lesson N3-82: Explaining Cultural Habits (生活習慣の説明)**
     - *Vocabulary:* 習慣, 地域, 違い, 慣れる, 驚く, 普通
     - *Grammar:* `～とは限らない`, not always
     - *Activity:* Sentence builder explaining that customs differ by region.
-- [ ] **Lesson N3-83: Discussing Future Plans (将来の予定)**
+- [x] **Lesson N3-83: Discussing Future Plans (将来の予定)**
     - *Vocabulary:* 将来, 転職, 引っ越し, 資格, 目標, 準備
     - *Grammar:* `～ようと思っています`, intention
     - *Activity:* Dialogue branch discussing future plans without overcommitting.
-- [ ] **Lesson N3-84: N3 Review: Housing & Admin (N3総復習：住まいと手続き)**
+- [x] **Lesson N3-84: N3 Review: Housing & Admin (N3総復習：住まいと手続き)**
     - *Vocabulary:* 契約, 申請, 更新, 確認, 条件, 費用
     - *Grammar:* review of contract, procedure, and condition grammar
     - *Activity:* Reading matrix linking housing and city-office notices to actions.
-- [ ] **Lesson N3-85: N3 Review: Health & Support (N3総復習：健康と相談)**
+- [x] **Lesson N3-85: N3 Review: Health & Support (N3総復習：健康と相談)**
     - *Vocabulary:* 症状, 保険, 副作用, 相談, 対応, 注意
     - *Grammar:* review of risk, symptoms, and support requests
     - *Activity:* Dialogue simulator moving from clinic reception to pharmacy follow-up.
-- [ ] **Lesson N3-86: N3 Review: Work & Communication (N3総復習：仕事と連絡)**
+- [x] **Lesson N3-86: N3 Review: Work & Communication (N3総復習：仕事と連絡)**
     - *Vocabulary:* 進捗, 締切, 確認, 依頼, 調整, 報告
     - *Grammar:* review of workplace reporting and request forms
     - *Activity:* Sentence builder and dialogue branch for reporting delay and asking for help.
-- [ ] **Lesson N3-87: N3 Review: Problems & Negotiation (N3総復習：問題解決と交渉)**
+- [x] **Lesson N3-87: N3 Review: Problems & Negotiation (N3総復習：問題解決と交渉)**
     - *Vocabulary:* 苦情, 返金, 変更, 交渉, 条件, 解決
     - *Grammar:* review of complaint softening and negotiation grammar
     - *Activity:* Dialogue simulator resolving a service problem through polite escalation.
-- [ ] **Lesson N3-88: Explaining Process Changes (手順変更の説明)**
+- [x] **Lesson N3-88: Explaining Process Changes (手順変更の説明)**
     - *Vocabulary:* 手順, 変更, 理由, 影響, 対応, 共有
     - *Grammar:* `～に伴って`, accompanying process change
     - *Activity:* Reading matrix identifying what changes after a new procedure is announced.
-- [ ] **Lesson N3-89: Requesting Exception Handling (例外対応の依頼)**
+- [x] **Lesson N3-89: Requesting Exception Handling (例外対応の依頼)**
     - *Vocabulary:* 例外, 条件, 通常, 理由, 承認, 対応
     - *Grammar:* `～わけにはいかない`, constraint explanation
     - *Activity:* Dialogue simulator requesting an exception while acknowledging normal rules.
-- [ ] **Lesson N3-90: Coordinating Multiple People (複数人の調整)**
+- [x] **Lesson N3-90: Coordinating Multiple People (複数人の調整)**
     - *Vocabulary:* 参加者, 候補日, 都合, 調整, 確認, 共有
     - *Grammar:* `～次第`, as soon as information arrives
     - *Activity:* Sentence builder coordinating availability after everyone replies.
-- [ ] **Lesson N3-91: Explaining Partial Agreement (部分的な賛成)**
+- [x] **Lesson N3-91: Explaining Partial Agreement (部分的な賛成)**
     - *Vocabulary:* 一部, 賛成, 反対, 条件, 懸念, 提案
     - *Grammar:* `～わけではありません`, partial denial
     - *Activity:* Dialogue branch agreeing with part of an idea while raising a concern.
-- [ ] **Lesson N3-92: Asking for Background Context (背景確認)**
+- [x] **Lesson N3-92: Asking for Background Context (背景確認)**
     - *Vocabulary:* 背景, 経緯, 目的, 詳細, 判断, 確認
     - *Grammar:* `～上で`, after considering
     - *Activity:* Multiple choice choosing a phrase that asks for more context before deciding.
-- [ ] **Lesson N3-93: Handling Repeated Problems (繰り返す問題への対応)**
+- [x] **Lesson N3-93: Handling Repeated Problems (繰り返す問題への対応)**
     - *Vocabulary:* 再発, 原因, 対策, 繰り返す, 記録, 改善
     - *Grammar:* `～たびに`, repeated occurrence
     - *Activity:* Particle sniper completing sentences about problems that recur each time.
-- [ ] **Lesson N3-94: Clarifying Responsibility (責任範囲の確認)**
+- [x] **Lesson N3-94: Clarifying Responsibility (責任範囲の確認)**
     - *Vocabulary:* 責任, 担当, 範囲, 判断, 共有, 引き継ぎ
     - *Grammar:* `～に対して`, responsibility toward a task or person
     - *Activity:* Dialogue simulator clarifying who is responsible for each next step.
-- [ ] **Lesson N3-95: Prioritizing Under Pressure (忙しい時の優先順位)**
+- [x] **Lesson N3-95: Prioritizing Under Pressure (忙しい時の優先順位)**
     - *Vocabulary:* 優先, 緊急, 重要, 後回し, 期限, 判断
     - *Grammar:* `～べきか`, asking what should be done
     - *Activity:* Reading matrix choosing the highest-priority action from competing requests.
-- [ ] **Lesson N3-96: Explaining Unavailable Options (できない選択肢の説明)**
+- [x] **Lesson N3-96: Explaining Unavailable Options (できない選択肢の説明)**
     - *Vocabulary:* 選択肢, 利用不可, 条件, 期間, 代案, 説明
     - *Grammar:* `～とは限りません`, not necessarily available
     - *Activity:* Sentence builder explaining why an option is not available and offering another.
-- [ ] **Lesson N3-97: Summarizing Next Actions (次の行動をまとめる)**
+- [x] **Lesson N3-97: Summarizing Next Actions (次の行動をまとめる)**
     - *Vocabulary:* 次, 対応, 担当, 期限, 確認, 共有
     - *Grammar:* `～ことになりました`, decided next actions
     - *Activity:* Multiple choice selecting the accurate summary of next steps after a discussion.
-- [ ] **Lesson N3-98: N3 Capstone: Multi-Step Problem Solving (N3総合：多段階問題解決)**
+- [x] **Lesson N3-98: N3 Capstone: Multi-Step Problem Solving (N3総合：多段階問題解決)**
     - *Vocabulary:* 問題, 相談, 判断, 連絡, 手続き, 解決
     - *Grammar:* integrated N3 problem-solving grammar review
     - *Activity:* Scenario challenge solving a problem across phone, email, counter, and face-to-face interactions.
-- [ ] **Lesson N3-99: N3 Capstone: Independent Life Scenario (N3総合：自立生活シナリオ)**
+- [x] **Lesson N3-99: N3 Capstone: Independent Life Scenario (N3総合：自立生活シナリオ)**
     - *Vocabulary:* 住まい, 仕事, 病院, 役所, 連絡, 判断
     - *Grammar:* integrated N3 daily-independence grammar review
     - *Activity:* Scenario challenge handling housing, medical, workplace, and administrative friction in sequence.
-- [ ] **Lesson N3-100: N3 Capstone: Social Nuance Scenario (N3総合：社会的ニュアンス)**
+- [x] **Lesson N3-100: N3 Capstone: Social Nuance Scenario (N3総合：社会的ニュアンス)**
     - *Vocabulary:* 意見, 懸念, 相談, 提案, 断る, 調整
     - *Grammar:* integrated N3 nuance and indirect communication review
     - *Activity:* Dialogue simulator balancing disagreement, refusal, apology, and proposal in one social workflow.
@@ -1507,15 +1507,15 @@
 ### 🟦 LEVEL N2: Business Competence & Administrative Bureaucracy
 *Activity Profile: 50% Dialogue Simulator, 30% Particle Sniper, 20% Reading Matrix*
 
-- [ ] **Lesson N2-01: Corporate Introductions & Exchanging Business Cards (名刺交換)**
+- [x] **Lesson N2-01: Corporate Introductions & Exchanging Business Cards (名刺交換)**
     - *Vocabulary:* 頂戴いたします, 弊社, 貴社, 担当, 拝見する, お世話
     - *Grammar:* Keigo Core, `～ておる` (Humble ongoing), `～ていらっしゃる` (Honorific ongoing)
     - *Activity:* Interactive position mapping: Click where to look, how to hold the card, and select the exact Keigo phrases to state.
-- [ ] **Lesson N2-02: Corporate Job Interviews (面接対応)**
+- [x] **Lesson N2-02: Corporate Job Interviews (面接対応)**
     - *Vocabulary:* 志望動機, 自己PR, 強み, 弱み, 貢献する, 経歴
     - *Grammar:* `～に際して` (On the occasion of), `～つつも` (While/Although)
     - *Activity:* High-pressure branching dialogue simulation with an interviewer node where poor honorific modifications lead to failing the interview.
-- [ ] **Lesson N2-03: Municipal Registration at the City Hall (区役所の窓口)**
+- [x] **Lesson N2-03: Municipal Registration at the City Hall (区役所の窓口)**
     - *Vocabulary:* 住民票, 転入届, マイナンバー, 手続き, 印鑑, 発行
     - *Grammar:* `～をめぐって` (Centering around), `～を契機に` (Taking advantage of...)
     - *Activity:* Parse real, complex Japanese official form guidelines to select the documents needed for an address update.
@@ -1550,11 +1550,11 @@
 ### ⬛ LEVEL N1: Absolute Native Fluency & Executive Contexts
 *Activity Profile: 60% Dialogue Simulator, 40% Reading Matrix & Analytical Parsing*
 
-- [ ] **Lesson N1-01: Diplomatic Executive Negotiations (商談・価格交渉)**
+- [x] **Lesson N1-01: Diplomatic Executive Negotiations (商談・価格交渉)**
     - *Vocabulary:* 妥協案, 検討の余地, 譲歩, 契約条項, 懸念, 難航
     - *Grammar:* `～まじき` (Must not/Should not), `～んばかりに` (As if on the verge of...)
     - *Activity:* Soft rejection simulator: Refuse a client's pricing request without using direct negative words (`ダメ`, `できない`) to preserve the contract relationship.
-- [ ] **Lesson N1-02: Reading Technical Updates & Legal Contracts (契約書の解読)**
+- [x] **Lesson N1-02: Reading Technical Updates & Legal Contracts (契約書の解読)**
     - *Vocabulary:* 免責事項, 違約金, 解除権, 甲乙, 損害賠償
     - *Grammar:* `～に堪えない` (Cannot bear...), `～を余儀なくされる` (Forced to do...)
     - *Activity:* Spot the penalty loop clause within a legal terms document view using text highlighting mechanics.
