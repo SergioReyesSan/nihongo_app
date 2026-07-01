@@ -1,0 +1,528 @@
+id = "N5-17"
+level = "N5"
+title = "Evening Routine (夜の生活)"
+scenario = "Describing things you do in the evening."
+canDoStatements = [
+  "Use the object marker \"を\" with verbs.",
+  "Describe common evening activities."
+]
+culturalNotes = [
+  "Taking a bath (お風呂に入る) is a very common part of the evening routine in Japan."
+]
+grammarPoints = [ "～をします" ]
+
+[[vocabulary]]
+kanji = "帰る"
+hiragana = "かえる"
+romaji = "kaeru"
+english = "to return"
+
+[[vocabulary]]
+kanji = "勉強する"
+hiragana = "べんきょうする"
+romaji = "benkyou suru"
+english = "to study"
+
+[[vocabulary]]
+kanji = "見る"
+hiragana = "みる"
+romaji = "miru"
+english = "to see/watch"
+
+[[vocabulary]]
+kanji = "聞く"
+hiragana = "きく"
+romaji = "kiku"
+english = "to listen"
+
+[[vocabulary]]
+kanji = "お風呂"
+hiragana = "おふろ"
+romaji = "o furo"
+english = "bath"
+
+[[vocabulary]]
+kanji = "寝る"
+hiragana = "ねる"
+romaji = "neru"
+english = "to sleep"
+
+[[vocabulary]]
+kanji = "晩ごはん"
+hiragana = "ばんごはん"
+romaji = "ban gohan"
+english = "dinner"
+
+[[vocabulary]]
+kanji = "本"
+hiragana = "ほん"
+romaji = "hon"
+english = "book"
+
+[[vocabulary]]
+kanji = "読む"
+hiragana = "よむ"
+romaji = "yomu"
+english = "to read"
+
+[[vocabulary]]
+kanji = "音楽"
+hiragana = "おんがく"
+romaji = "ongaku"
+english = "music"
+
+[[vocabulary]]
+kanji = "部屋"
+hiragana = "へや"
+romaji = "heya"
+english = "room"
+
+[[vocabulary]]
+kanji = "夜"
+hiragana = "よる"
+romaji = "yoru"
+english = "night"
+
+[[vocabulary]]
+kanji = "早く"
+hiragana = "はやく"
+romaji = "hayaku"
+english = "early"
+
+[[vocabulary]]
+kanji = "遅く"
+hiragana = "おそく"
+romaji = "osoku"
+english = "late"
+
+[[vocabulary]]
+kanji = "毎日"
+hiragana = "まいにち"
+romaji = "mainichi"
+english = "every day"
+
+[[activities]]
+id = "n5-17-evening-verb-choice"
+type = "multiple_choice"
+prompt = 'Which verb means "to study"?'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct! 勉強する means to study."
+
+    [activities.options.choice]
+    kanji = "勉強する"
+    hiragana = "べんきょうする"
+    romaji = "benkyou suru"
+    english = "to study"
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect. 見る means to watch or see."
+
+    [activities.options.choice]
+    kanji = "見る"
+    hiragana = "みる"
+    romaji = "miru"
+    english = "to watch"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect. 帰る means to return or go home."
+
+    [activities.options.choice]
+    kanji = "帰る"
+    hiragana = "かえる"
+    romaji = "kaeru"
+    english = "to return"
+
+  [[activities.options]]
+  id = "distractor3"
+  isCorrect = false
+  feedback = "Incorrect. 寝る means to sleep."
+
+    [activities.options.choice]
+    kanji = "寝る"
+    hiragana = "ねる"
+    romaji = "neru"
+    english = "to sleep"
+
+[[activities]]
+id = "n5-17-evening-sentence-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I watch TV."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = 'Correct! "テレビを" uses the object marker "を".'
+
+  [activities.target]
+  kanji = "テレビを見ます。"
+  hiragana = "てれびをみます。"
+  romaji = "terebi wo mima su."
+  english = "I watch TV."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "テレビを"
+    hiragana = "てれびを"
+    romaji = "terebi wo"
+    english = "TV (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "見ます"
+    hiragana = "みます"
+    romaji = "mima su"
+    english = "watch"
+
+[[activities]]
+id = "n5-17-bath-mc"
+type = "multiple_choice"
+prompt = 'Which word means "bath"?'
+
+  [[activities.options]]
+  id = "ofuro-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "お風呂"
+    hiragana = "おふろ"
+    romaji = "o furo"
+    english = "bath"
+
+  [[activities.options]]
+  id = "heya-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is room."
+
+    [activities.options.choice]
+    kanji = "部屋"
+    hiragana = "へや"
+    romaji = "heya"
+    english = "room"
+
+  [[activities.options]]
+  id = "yoru-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is night."
+
+    [activities.options.choice]
+    kanji = "夜"
+    hiragana = "よる"
+    romaji = "yoru"
+    english = "night"
+
+[[activities]]
+id = "n5-17-read-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I read a book."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "本を読みます。"
+  hiragana = "ほんをよみます。"
+  romaji = "hon wo yomi masu."
+  english = "I read a book."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "本を"
+    hiragana = "ほんを"
+    romaji = "hon wo"
+    english = "book (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "読みます"
+    hiragana = "よみます"
+    romaji = "yomi masu"
+    english = "read."
+
+[[activities]]
+id = "n5-17-music-choice"
+type = "multiple_choice"
+prompt = 'Choose "music".'
+
+  [[activities.options]]
+  id = "ongaku-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "音楽"
+    hiragana = "おんがく"
+    romaji = "ongaku"
+    english = "music"
+
+  [[activities.options]]
+  id = "benkyou-distractor"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "勉強"
+    hiragana = "べんきょう"
+    romaji = "benkyou"
+    english = "study"
+
+  [[activities.options]]
+  id = "mizu-distractor"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "水"
+    hiragana = "みず"
+    romaji = "mizu"
+    english = "water"
+
+[[activities]]
+id = "n5-17-dinner-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I eat dinner."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "晩ごはんを食べます。"
+  hiragana = "ばんごはんをたべます。"
+  romaji = "ban gohanwo tabe masu."
+  english = "I eat dinner."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "晩ごはんを"
+    hiragana = "ばんごはんを"
+    romaji = "ban gohanwo"
+    english = "dinner"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "食べます"
+    hiragana = "たべます"
+    romaji = "tabe masu"
+    english = "eat."
+
+[[activities]]
+id = "n5-17-sleep-mc"
+type = "multiple_choice"
+prompt = 'Which verb means "to sleep"?'
+
+  [[activities.options]]
+  id = "neru-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "寝る"
+    hiragana = "ねる"
+    romaji = "neru"
+    english = "to sleep"
+
+  [[activities.options]]
+  id = "okiru-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is to wake up."
+
+    [activities.options.choice]
+    kanji = "起きる"
+    hiragana = "おきる"
+    romaji = "oki ru"
+    english = "to wake up"
+
+  [[activities.options]]
+  id = "taberu-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is to eat."
+
+    [activities.options.choice]
+    kanji = "食べる"
+    hiragana = "たべる"
+    romaji = "tabe ru"
+    english = "to eat"
+
+[[activities]]
+id = "n5-17-study-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I study every day."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "毎日勉強します。"
+  hiragana = "まいにちべんきょうします。"
+  romaji = "mainichi benkyou shimasu."
+  english = "I study every day."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "毎日"
+    hiragana = "まいにち"
+    romaji = "mainichi"
+    english = "every day"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "勉強します"
+    hiragana = "べんきょうします"
+    romaji = "benkyou shimasu"
+    english = "study."
+
+[[activities]]
+id = "n5-17-early-choice"
+type = "multiple_choice"
+prompt = 'Which word means "early"?'
+
+  [[activities.options]]
+  id = "hayaku-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "早く"
+    hiragana = "はやく"
+    romaji = "hayaku"
+    english = "early"
+
+  [[activities.options]]
+  id = "osoku-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is late."
+
+    [activities.options.choice]
+    kanji = "遅く"
+    hiragana = "おそく"
+    romaji = "osoku"
+    english = "late"
+
+  [[activities.options]]
+  id = "mainichi-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is every day."
+
+    [activities.options.choice]
+    kanji = "毎日"
+    hiragana = "まいにち"
+    romaji = "mainichi"
+    english = "every day"
+
+[[activities]]
+id = "n5-17-night-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I return at night."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "夜に帰ります。"
+  hiragana = "よるにかえります。"
+  romaji = "yoru ni kaeri masu."
+  english = "I return at night."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "夜に"
+    hiragana = "よるに"
+    romaji = "yoru ni"
+    english = "at night"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "帰ります。"
+    hiragana = "かえります。"
+    romaji = "kaeri masu."
+    english = "return."
+
+[[grammarDetails]]
+pattern = "～をします"
+meaning = "To do something."
+
+  [grammarDetails.example]
+  kanji = "勉強をします。"
+  hiragana = "べんきょうをします。"
+  romaji = "benkyou woshimasu."
+  english = "I study."
+
+[[practiceLines]]
+kanji = "家に帰ります。"
+hiragana = "いえにかえります。"
+romaji = "ie ni kaeri masu."
+english = "I return home."
+
+[[practiceLines]]
+kanji = "テレビを見ます。"
+hiragana = "てれびをみます。"
+romaji = "terebi wo mima su."
+english = "I watch TV."
+
+[[practiceLines]]
+kanji = "晩ごはんを食べます。"
+hiragana = "ばんごはんをたべます。"
+romaji = "ban gohanwo tabe masu."
+english = "I eat dinner."
+
+[[practiceLines]]
+kanji = "お風呂に入ります。"
+hiragana = "おふろにはいります。"
+romaji = "o furo ni iri masu."
+english = "I take a bath."
+
+[[practiceLines]]
+kanji = "本を読みます。"
+hiragana = "ほんをよみます。"
+romaji = "hon wo yomi masu."
+english = "I read a book."
+
+[[practiceLines]]
+kanji = "音楽を聞きます。"
+hiragana = "おんがくをききます。"
+romaji = "ongaku wo kiki masu."
+english = "I listen to music."
+
+[[practiceLines]]
+kanji = "早く寝ます。"
+hiragana = "はやくねます。"
+romaji = "hayaku nema su."
+english = "I sleep early."
+
+[[practiceLines]]
+kanji = "毎日勉強します。"
+hiragana = "まいにちべんきょうします。"
+romaji = "mainichi benkyou shimasu."
+english = "I study every day."
+
+[[practiceLines]]
+kanji = "夜に帰ります。"
+hiragana = "よるにかえります。"
+romaji = "yoru ni kaeri masu."
+english = "I return at night."
+
+[[practiceLines]]
+kanji = "部屋にいます。"
+hiragana = "へやにいます。"
+romaji = "heya niimasu."
+english = "I am in the room."

@@ -1,0 +1,512 @@
+id = "N5-84"
+level = "N5"
+title = "Checking Out (チェックアウト)"
+scenario = "You are checking out of a hotel and making requests."
+canDoStatements = [
+  "Request something politely using (～をお願いします).",
+  "Handle the check-out process."
+]
+culturalNotes = [
+  "(お願いします - onegaishimasu) is a very versatile and polite way to make requests in Japan."
+]
+grammarPoints = [ "～をお願いします" ]
+
+[[vocabulary]]
+kanji = "チェックアウト"
+hiragana = "ちぇっくあうと"
+romaji = "chekkuauto"
+english = "check-out"
+
+[[vocabulary]]
+kanji = "お願いします"
+hiragana = "おねがいします。"
+romaji = "o negai shimasu"
+english = "please"
+
+[[vocabulary]]
+kanji = "領収書"
+hiragana = "りょうしゅうしょ"
+romaji = "ryoushuusho"
+english = "receipt"
+
+[[vocabulary]]
+kanji = "伝票"
+hiragana = "でんぴょう"
+romaji = "denpyou"
+english = "bill/slip"
+
+[[vocabulary]]
+kanji = "タクシー"
+hiragana = "たくしー"
+romaji = "takushii"
+english = "taxi"
+
+[[vocabulary]]
+kanji = "袋"
+hiragana = "ふくろ"
+romaji = "fukuro"
+english = "bag"
+
+[[vocabulary]]
+kanji = "水"
+hiragana = "みず"
+romaji = "mizu"
+english = "water"
+
+[[vocabulary]]
+kanji = "手伝い"
+hiragana = "てつだい"
+romaji = "tetsudai"
+english = "help"
+
+[[vocabulary]]
+kanji = "荷物"
+hiragana = "にもつ"
+romaji = "nimotsu"
+english = "luggage"
+
+[[vocabulary]]
+kanji = "カバン"
+hiragana = "かばん"
+romaji = "kaban"
+english = "bag"
+
+[[activities]]
+id = "n5-84-checkout-choice"
+type = "multiple_choice"
+prompt = "Which one means (Check-out, please)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "チェックアウトをお願いします。"
+    hiragana = "ちぇっくあうとおねがいします。"
+    romaji = "chekkuauto woo negai shimasu."
+    english = "Check-out, please."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is a statement of existence."
+
+    [activities.options.choice]
+    kanji = "チェックアウトがあります。"
+    hiragana = "ちぇっくあうとがあります。"
+    romaji = "chekkuauto gaarimasu."
+    english = "There is a check-out."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is (I will check out), not a request."
+
+    [activities.options.choice]
+    kanji = "チェックアウトします。"
+    hiragana = "ちぇっくあうとします。"
+    romaji = "chekkuauto shimasu."
+    english = "I will check out."
+
+[[activities]]
+id = "n5-84-taxi-builder"
+type = "sentence_builder"
+prompt = "Build (A taxi, please)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "タクシーをお願いします。"
+  hiragana = "たくしーをおねがいします。"
+  romaji = "takushii woo negai shimasu."
+  english = "A taxi, please."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "タクシーを"
+    hiragana = "たくしーを"
+    romaji = "takushii wo"
+    english = "taxi (object marker)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "お願いします。"
+    hiragana = "おねがいします。"
+    romaji = "o negai shimasu."
+    english = "please."
+
+[[activities]]
+id = "n5-84-receipt-particle"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Receipt, please)."
+
+  [activities.target]
+  kanji = "領収書をお願いします。"
+  hiragana = "りょうしゅうしょをおねがいします。"
+  romaji = "ryoushuusho woo negai shimasu."
+  english = "Receipt, please."
+
+  [activities.beforeGap]
+  kanji = "領収書"
+  hiragana = "りょうしゅうしょ"
+  romaji = "ryoushuusho"
+  english = "receipt"
+
+  [activities.afterGap]
+  kanji = "お願いします。"
+  hiragana = "おねがいします。"
+  romaji = "o negai shimasu."
+  english = "please."
+
+  [[activities.choices]]
+  id = "n5-84-p1-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を (o) marks the object of your request."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-84-p1-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-84-p1-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に (ni) marks destination."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-84-bag-choice"
+type = "multiple_choice"
+prompt = "Which one means (A bag, please)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "袋をお願いします。"
+    hiragana = "ふくろをおねがいします。"
+    romaji = "fukuro woo negai shimasu."
+    english = "A bag, please."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is (There is a bag)."
+
+    [activities.options.choice]
+    kanji = "袋があります。"
+    hiragana = "ふくろがあります。"
+    romaji = "fukuro gaarimasu."
+    english = "There is a bag."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is incorrect."
+
+    [activities.options.choice]
+    kanji = "袋をしました。"
+    hiragana = "ふくろをしました。"
+    romaji = "fukuro woshimashita."
+    english = "I did a bag."
+
+[[activities]]
+id = "n5-84-water-builder"
+type = "sentence_builder"
+prompt = "Build (Water, please)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "水をお願いします。"
+  hiragana = "みずをおねがいします。"
+  romaji = "mizu woo negai shimasu."
+  english = "Water, please."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "水を"
+    hiragana = "みずを"
+    romaji = "mizu wo"
+    english = "water (object marker)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "お願いします。"
+    hiragana = "おねがいします。"
+    romaji = "o negai shimasu."
+    english = "please."
+
+[[activities]]
+id = "n5-84-luggage-choice"
+type = "multiple_choice"
+prompt = "Which one means (Luggage, please)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "荷物をお願いします。"
+    hiragana = "にもつをおねがいします。"
+    romaji = "nimotsu woo negai shimasu."
+    english = "Luggage, please."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is (There is luggage)."
+
+    [activities.options.choice]
+    kanji = "荷物があります。"
+    hiragana = "にもつがあります。"
+    romaji = "nimotsu gaarimasu."
+    english = "There is luggage."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is incorrect."
+
+    [activities.options.choice]
+    kanji = "荷物をしました。"
+    hiragana = "にもつをしました。"
+    romaji = "nimotsu woshimashita."
+    english = "I did luggage."
+
+[[activities]]
+id = "n5-84-bill-particle"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (The bill, please)."
+
+  [activities.target]
+  kanji = "伝票をお願いします。"
+  hiragana = "でんぴょうをおねがいします。"
+  romaji = "denpyou woo negai shimasu."
+  english = "The bill, please."
+
+  [activities.beforeGap]
+  kanji = "伝票"
+  hiragana = "でんぴょう"
+  romaji = "denpyou"
+  english = "bill"
+
+  [activities.afterGap]
+  kanji = "お願いします。"
+  hiragana = "おねがいします。"
+  romaji = "o negai shimasu."
+  english = "please."
+
+  [[activities.choices]]
+  id = "n5-84-p2-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を (o) marks the object of your request."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-84-p2-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-84-p2-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に (ni) marks destination."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-84-help-builder"
+type = "sentence_builder"
+prompt = "Build (Help, please)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "手伝いをお願いします。"
+  hiragana = "てつだいをおねがいします。"
+  romaji = "tetsudai woo negai shimasu."
+  english = "Help, please."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "手伝いを"
+    hiragana = "てつだいを"
+    romaji = "tetsudai wo"
+    english = "help (object marker)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "お願いします。"
+    hiragana = "おねがいします。"
+    romaji = "o negai shimasu."
+    english = "please."
+
+[[activities]]
+id = "n5-84-receipt-choice"
+type = "multiple_choice"
+prompt = "Which one means (Receipt, please)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "領収書をお願いします。"
+    hiragana = "りょうしゅうしょをおねがいします。"
+    romaji = "ryoushuusho woo negai shimasu."
+    english = "Receipt, please."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is (There is a receipt)."
+
+    [activities.options.choice]
+    kanji = "領収書があります。"
+    hiragana = "りょうしゅうしょがあります。"
+    romaji = "ryoushuusho gaarimasu."
+    english = "There is a receipt."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is incorrect."
+
+    [activities.options.choice]
+    kanji = "領収書をしました。"
+    hiragana = "りょうしゅうしょをしました。"
+    romaji = "ryoushuusho woshimashita."
+    english = "I did a receipt."
+
+[[activities]]
+id = "n5-84-bag-builder"
+type = "sentence_builder"
+prompt = "Build (A bag, please)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "袋をお願いします。"
+  hiragana = "ふくろをおねがいします。"
+  romaji = "fukuro woo negai shimasu."
+  english = "A bag, please."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "袋を"
+    hiragana = "ふくろを"
+    romaji = "fukuro wo"
+    english = "bag (object marker)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "お願いします。"
+    hiragana = "おねがいします。"
+    romaji = "o negai shimasu."
+    english = "please."
+
+[[grammarDetails]]
+pattern = "(Noun) + をお願いします"
+meaning = "(Noun), please."
+
+  [grammarDetails.example]
+  kanji = "チェックアウトをお願いします。"
+  hiragana = "ちぇっくあうとおねがいします。"
+  romaji = "chekkuauto woo negai shimasu."
+  english = "Check-out, please."
+
+[[practiceLines]]
+kanji = "チェックアウトをお願いします。"
+hiragana = "ちぇっくあうとおねがいします。"
+romaji = "chekkuauto woo negai shimasu."
+english = "Check-out, please."
+
+[[practiceLines]]
+kanji = "領収書をお願いします。"
+hiragana = "りょうしゅうしょをおねがいします。"
+romaji = "ryoushuusho woo negai shimasu."
+english = "Receipt, please."
+
+[[practiceLines]]
+kanji = "タクシーをお願いします。"
+hiragana = "たくしーをおねがいします。"
+romaji = "takushii woo negai shimasu."
+english = "A taxi, please."
+
+[[practiceLines]]
+kanji = "荷物をお願いします。"
+hiragana = "にもつをおねがいします。"
+romaji = "nimotsu woo negai shimasu."
+english = "Luggage, please."
+
+[[practiceLines]]
+kanji = "水をお願いします。"
+hiragana = "みずをおねがいします。"
+romaji = "mizu woo negai shimasu."
+english = "Water, please."
+
+[[practiceLines]]
+kanji = "袋をお願いします。"
+hiragana = "ふくろをおねがいします。"
+romaji = "fukuro woo negai shimasu."
+english = "A bag, please."
+
+[[practiceLines]]
+kanji = "伝票をお願いします。"
+hiragana = "でんぴょうをおねがいします。"
+romaji = "denpyou woo negai shimasu."
+english = "The bill, please."
+
+[[practiceLines]]
+kanji = "カバンをお願いします。"
+hiragana = "かばんをおねがいします。"
+romaji = "kaban woo negai shimasu."
+english = "A bag, please."
+
+[[practiceLines]]
+kanji = "手伝いをお願いします。"
+hiragana = "てつだいをおねがいします。"
+romaji = "tetsudai woo negai shimasu."
+english = "Help, please."
+
+[[practiceLines]]
+kanji = "領収書をお願いします。"
+hiragana = "りょうしゅうしょをおねがいします。"
+romaji = "ryoushuusho woo negai shimasu."
+english = "Receipt, please."

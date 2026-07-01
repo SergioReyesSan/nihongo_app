@@ -1,0 +1,520 @@
+id = "N5-94"
+level = "N5"
+title = "Asking Strangers Safely (知らない人への質問)"
+scenario = "You are lost and need to ask a stranger for help or directions safely."
+canDoStatements = [
+  "Use (Sumimasen) to politely get someone's attention.",
+  "Ask for the location of a place like a station or convenience store.",
+  "Ask someone to tell you something."
+]
+culturalNotes = [
+  "When approaching strangers in Japan, it is polite to start with (Sumimasen) meaning (Excuse me)."
+]
+grammarPoints = [ "～は どこですか" ]
+
+[[vocabulary]]
+kanji = "すみません"
+hiragana = "すみません"
+romaji = "sumimasen"
+english = "excuse me"
+
+[[vocabulary]]
+kanji = "駅"
+hiragana = "えき"
+romaji = "eki"
+english = "station"
+
+[[vocabulary]]
+kanji = "コンビニ"
+hiragana = "コンビニ"
+romaji = "konbini"
+english = "convenience store"
+
+[[vocabulary]]
+kanji = "トイレ"
+hiragana = "トイレ"
+romaji = "toire"
+english = "toilet"
+
+[[vocabulary]]
+kanji = "どこ"
+hiragana = "どこ"
+romaji = "doko"
+english = "where"
+
+[[vocabulary]]
+kanji = "あります"
+hiragana = "あります"
+romaji = "arimasu"
+english = "there is"
+
+[[vocabulary]]
+kanji = "います"
+hiragana = "います"
+romaji = "imasu"
+english = "there is (living)"
+
+[[vocabulary]]
+kanji = "ここ"
+hiragana = "ここ"
+romaji = "koko"
+english = "here"
+
+[[vocabulary]]
+kanji = "行きます"
+hiragana = "いきます"
+romaji = "iki masu"
+english = "to go"
+
+[[vocabulary]]
+kanji = "教える"
+hiragana = "おしえる"
+romaji = "oshie ru"
+english = "to tell/teach"
+
+[[activities]]
+id = "n5-94-sumimasen-choice"
+type = "multiple_choice"
+prompt = "Which word is used to politely say (Excuse me)?"
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "すみません"
+    hiragana = "すみません"
+    romaji = "sumimasen"
+    english = "excuse me"
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "This means yes."
+
+    [activities.options.choice]
+    kanji = "はい"
+    hiragana = "はい"
+    romaji = "hai"
+    english = "true"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "This means no."
+
+    [activities.options.choice]
+    kanji = "いいえ"
+    hiragana = "いいえ"
+    romaji = "iie"
+    english = "false"
+
+[[activities]]
+id = "n5-94-station-choice"
+type = "multiple_choice"
+prompt = "Which sentence means (Where is the station)?"
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "駅はどこですか。"
+    hiragana = "えきはどこですか。"
+    romaji = "eki hadokodesuka."
+    english = "Where is the station?"
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "This means there is a station."
+
+    [activities.options.choice]
+    kanji = "駅があります。"
+    hiragana = "えきがあります。"
+    romaji = "eki gaarimasu."
+    english = "There is a station."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "This means you are going there."
+
+    [activities.options.choice]
+    kanji = "駅に行きます。"
+    hiragana = "えきにいきます。"
+    romaji = "eki ni iki masu."
+    english = "I will go to the station."
+
+[[activities]]
+id = "n5-94-sumimasen-builder"
+type = "sentence_builder"
+prompt = "Build the sentence (Excuse me, where is the toilet?)"
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "すみません、トイレはどこですか。"
+  hiragana = "すみません、トイレはどこですか。"
+  romaji = "sumimasen , toire hadokodesuka."
+  english = "Excuse me, where is the toilet?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "すみません、"
+    hiragana = "すみません、"
+    romaji = "sumimasen ,"
+    english = "excuse me,"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "トイレはどこですか。"
+    hiragana = "トイレはどこですか。"
+    romaji = "toire hadokodesuka."
+    english = "where is the toilet?"
+
+[[activities]]
+id = "n5-94-station-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for (駅 ( ) どこですか。)"
+
+  [activities.target]
+  kanji = "駅はどこですか。"
+  hiragana = "えきはどこですか。"
+  romaji = "eki hadokodesuka."
+  english = "Where is the station?"
+
+  [activities.beforeGap]
+  kanji = "駅"
+  hiragana = "えき"
+  romaji = "eki"
+  english = "station"
+
+  [activities.afterGap]
+  kanji = "どこですか。"
+  hiragana = "どこですか。"
+  romaji = "dokodesuka."
+  english = "where is it?"
+
+  [[activities.choices]]
+  id = "n5-94-station-sniper-choice-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-94-station-sniper-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-94-station-sniper-choice-2"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-94-convenience-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for (コンビニ ( ) あります。)"
+
+  [activities.target]
+  kanji = "コンビニがあります。"
+  hiragana = "コンビニがあります。"
+  romaji = "konbini gaarimasu."
+  english = "There is a convenience store."
+
+  [activities.beforeGap]
+  kanji = "コンビニ"
+  hiragana = "コンビニ"
+  romaji = "konbini"
+  english = "convenience store"
+
+  [activities.afterGap]
+  kanji = "あります。"
+  hiragana = "あります。"
+  romaji = "arimasu."
+  english = "there is."
+
+  [[activities.choices]]
+  id = "n5-94-convenience-sniper-choice-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-94-convenience-sniper-choice-1"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-94-convenience-sniper-choice-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-94-tell-me-builder"
+type = "sentence_builder"
+prompt = "Build the sentence (Please tell me.)"
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "教えてください。"
+  hiragana = "おしえてください。"
+  romaji = "oshie tekudasai."
+  english = "Please tell me."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "教えて"
+    hiragana = "おしえて"
+    romaji = "oshie te"
+    english = "tell (request form)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "ください。"
+    hiragana = "ください。"
+    romaji = "kudasai."
+    english = "please."
+
+[[activities]]
+id = "n5-94-convenience-choice"
+type = "multiple_choice"
+prompt = "Which word means (Convenience store)?"
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "コンビニ"
+    hiragana = "コンビニ"
+    romaji = "konbini"
+    english = "convenience store"
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "This means station."
+
+    [activities.options.choice]
+    kanji = "駅"
+    hiragana = "えき"
+    romaji = "eki"
+    english = "station"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "This means toilet."
+
+    [activities.options.choice]
+    kanji = "トイレ"
+    hiragana = "トイレ"
+    romaji = "toire"
+    english = "toilet"
+
+[[activities]]
+id = "n5-94-station-builder"
+type = "sentence_builder"
+prompt = "Build the sentence (Where is the station?)"
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "駅はどこですか。"
+  hiragana = "えきはどこですか。"
+  romaji = "eki hadokodesuka."
+  english = "Where is the station?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "駅は"
+    hiragana = "えきは"
+    romaji = "eki ha"
+    english = "station (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "どこですか。"
+    hiragana = "どこですか。"
+    romaji = "dokodesuka."
+    english = "where is it?"
+
+[[activities]]
+id = "n5-94-go-choice"
+type = "multiple_choice"
+prompt = "Which sentence means (I will go to the station)?"
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "駅に行きます。"
+    hiragana = "えきにいきます。"
+    romaji = "eki ni iki masu."
+    english = "I will go to the station."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "います is for living things."
+
+    [activities.options.choice]
+    kanji = "駅がいます。"
+    hiragana = "えきがいます。"
+    romaji = "eki gaimasu."
+    english = "There is a station (living)."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "This is a statement of existence."
+
+    [activities.options.choice]
+    kanji = "駅にあります。"
+    hiragana = "えきにあります。"
+    romaji = "eki niarimasu."
+    english = "It is at the station."
+
+[[activities]]
+id = "n5-94-toilet-choice"
+type = "multiple_choice"
+prompt = "Which sentence means (Where is the toilet)?"
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "トイレはどこですか。"
+    hiragana = "トイレはどこですか。"
+    romaji = "toire hadokodesuka."
+    english = "Where is the toilet?"
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "います is for living things."
+
+    [activities.options.choice]
+    kanji = "トイレがいます。"
+    hiragana = "トイレがいます。"
+    romaji = "toire gaimasu."
+    english = "There is a toilet (living)."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "This is incomplete."
+
+    [activities.options.choice]
+    kanji = "トイレを。"
+    hiragana = "トイレを。"
+    romaji = "toire wo."
+    english = "Toilet (object)."
+
+[[grammarDetails]]
+pattern = "～は どこですか"
+meaning = "Where is (something)?"
+
+  [grammarDetails.example]
+  kanji = "駅はどこですか。"
+  hiragana = "えきはどこですか。"
+  romaji = "eki hadokodesuka."
+  english = "Where is the station?"
+
+[[practiceLines]]
+kanji = "すみません。"
+hiragana = "すみません。"
+romaji = "sumimasen."
+english = "Excuse me."
+
+[[practiceLines]]
+kanji = "駅はどこですか。"
+hiragana = "えきはどこですか。"
+romaji = "eki hadokodesuka."
+english = "Where is the station?"
+
+[[practiceLines]]
+kanji = "トイレはどこですか。"
+hiragana = "トイレはどこですか。"
+romaji = "toire hadokodesuka."
+english = "Where is the toilet?"
+
+[[practiceLines]]
+kanji = "コンビニはどこですか。"
+hiragana = "コンビニはどこですか。"
+romaji = "konbini hadokodesuka."
+english = "Where is the convenience store?"
+
+[[practiceLines]]
+kanji = "ここはどこですか。"
+hiragana = "ここはどこですか。"
+romaji = "kokohadokodesuka."
+english = "Where is this place?"
+
+[[practiceLines]]
+kanji = "教えてください。"
+hiragana = "おしえてください。"
+romaji = "oshie tekudasai."
+english = "Please tell me."
+
+[[practiceLines]]
+kanji = "駅に行きます。"
+hiragana = "えきにいきます。"
+romaji = "eki ni iki masu."
+english = "I will go to the station."
+
+[[practiceLines]]
+kanji = "コンビニがあります。"
+hiragana = "コンビニがあります。"
+romaji = "konbini gaarimasu."
+english = "There is a convenience store."
+
+[[practiceLines]]
+kanji = "すみません、教えてください。"
+hiragana = "すみません、おしえてください。"
+romaji = "sumimasen , oshie tekudasai."
+english = "Excuse me, please tell me."
+
+[[practiceLines]]
+kanji = "トイレはどこにありますか。"
+hiragana = "トイレはどこにありますか。"
+romaji = "toire hadokoniarimasuka."
+english = "Where is the toilet located?"

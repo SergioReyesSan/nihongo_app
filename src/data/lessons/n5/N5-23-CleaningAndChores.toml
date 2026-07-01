@@ -1,0 +1,609 @@
+id = "N5-23"
+level = "N5"
+title = "Cleaning & Chores (掃除と家事)"
+scenario = "Talking about daily household activities."
+canDoStatements = [
+  "Use \"～をします\" to describe performing actions/tasks.",
+  "Identify common verbs related to chores."
+]
+culturalNotes = [
+  "In Japan, many households perform \"osoji\" (big cleaning) to prepare for the New Year."
+]
+
+[[vocabulary]]
+kanji = "掃除"
+hiragana = "そうじ"
+romaji = "souji"
+english = "cleaning"
+
+[[vocabulary]]
+kanji = "洗濯"
+hiragana = "せんたく"
+romaji = "sentaku"
+english = "laundry"
+
+[[vocabulary]]
+kanji = "料理"
+hiragana = "りょうり"
+romaji = "ryouri"
+english = "cooking"
+
+[[vocabulary]]
+kanji = "ごみ"
+hiragana = "ごみ"
+romaji = "gomi"
+english = "garbage"
+
+[[vocabulary]]
+kanji = "片付ける"
+hiragana = "かたづける"
+romaji = "katazuke ru"
+english = "to tidy up"
+
+[[vocabulary]]
+kanji = "洗う"
+hiragana = "あらう"
+romaji = "arau"
+english = "to wash"
+
+[[vocabulary]]
+kanji = "皿"
+hiragana = "さら"
+romaji = "sara"
+english = "plate"
+
+[[vocabulary]]
+kanji = "窓"
+hiragana = "まど"
+romaji = "mado"
+english = "window"
+
+[[vocabulary]]
+kanji = "掃除機"
+hiragana = "そうじき"
+romaji = "soujiki"
+english = "vacuum cleaner"
+
+[[vocabulary]]
+kanji = "拭く"
+hiragana = "ふく"
+romaji = "fuku"
+english = "to wipe"
+
+[[activities]]
+id = "n5-23-chore-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I do laundry on Sunday."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Correct! You successfully scheduled your laundry."
+
+  [activities.target]
+  kanji = "日曜日に洗濯をします。"
+  hiragana = "にちようびにせんたくをします。"
+  romaji = "nichiyoubi ni sentaku woshimasu."
+  english = "I do laundry on Sunday."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "日曜日に"
+    hiragana = "にちようびに"
+    romaji = "nichiyoubi ni"
+    english = "on Sunday"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "洗濯を"
+    hiragana = "せんたくを"
+    romaji = "sentaku wo"
+    english = "laundry (object)"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "します"
+    hiragana = "します"
+    romaji = "shimasu"
+    english = "do"
+
+[[activities]]
+id = "n5-23-chore-choice"
+type = "multiple_choice"
+prompt = 'Which sentence means "I tidy up the room"?'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = 'Correct! "部屋を" is the object being tidied.'
+
+    [activities.options.choice]
+    kanji = "部屋を片付けます。"
+    hiragana = "へやをかたづけます。"
+    romaji = "heya wo katazuke masu."
+    english = "I tidy up the room."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = 'Incorrect. Use "を" for the object of the action "katazukeru".'
+
+    [activities.options.choice]
+    kanji = "部屋に片付けます。"
+    hiragana = "へやにかたづけます。"
+    romaji = "heya ni katazuke masu."
+    english = "I tidy up in the room. (Incorrect particle)"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect. This implies the room itself is doing the tidying."
+
+    [activities.options.choice]
+    kanji = "部屋が片付けます。"
+    hiragana = "へやがかたづけます。"
+    romaji = "heya ga katazuke masu."
+    english = "The room tidies up. (Incorrect subject)"
+
+[[activities]]
+id = "n5-23-cleaning-particle-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for: "I do cleaning."'
+
+  [activities.target]
+  kanji = "掃除をします。"
+  hiragana = "そうじをします。"
+  romaji = "souji woshimasu."
+  english = "I do cleaning."
+
+  [activities.beforeGap]
+  kanji = "掃除"
+  hiragana = "そうじ"
+  romaji = "souji"
+  english = "cleaning"
+
+  [activities.afterGap]
+  kanji = "します。"
+  hiragana = "します。"
+  romaji = "shimasu."
+  english = "do."
+
+  [[activities.choices]]
+  id = "n5-23-cleaning-particle-sniper-choice-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the object of the verb."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-23-cleaning-particle-sniper-choice-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-23-cleaning-particle-sniper-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = 'While "は" can be used, "を" is used for the object.'
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-23-plate-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I wash the plates."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "皿を洗います。"
+  hiragana = "さらをあらいます。"
+  romaji = "sara wo arai masu."
+  english = "I wash the plates."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "皿を"
+    hiragana = "さらを"
+    romaji = "sara wo"
+    english = "plates (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "洗います"
+    hiragana = "あらいます"
+    romaji = "arai masu"
+    english = "wash"
+
+[[activities]]
+id = "n5-23-garbage-particle-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for: "I throw away the garbage."'
+
+  [activities.target]
+  kanji = "ごみを捨てます。"
+  hiragana = "ごみをすてます。"
+  romaji = "gomiwo sute masu."
+  english = "I throw away the garbage."
+
+  [activities.beforeGap]
+  kanji = "ごみ"
+  hiragana = "ごみ"
+  romaji = "gomi"
+  english = "garbage"
+
+  [activities.afterGap]
+  kanji = "捨てます。"
+  hiragana = "すてます。"
+  romaji = "sute masu."
+  english = "throw away."
+
+  [[activities.choices]]
+  id = "n5-23-garbage-particle-sniper-choice-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-23-garbage-particle-sniper-choice-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-23-garbage-particle-sniper-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = 'While "は" can be used, "を" is used for the object.'
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-23-window-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I wipe the window."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "窓を拭きます。"
+  hiragana = "まどをふきます。"
+  romaji = "mado wo fuki masu."
+  english = "I wipe the window."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "窓を"
+    hiragana = "まどを"
+    romaji = "mado wo"
+    english = "window (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "拭きます"
+    hiragana = "ふきます"
+    romaji = "fuki masu"
+    english = "wipe"
+
+[[activities]]
+id = "n5-23-laundry-particle-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for: "I do laundry."'
+
+  [activities.target]
+  kanji = "洗濯をします。"
+  hiragana = "せんたくをします。"
+  romaji = "sentaku woshimasu."
+  english = "I do laundry."
+
+  [activities.beforeGap]
+  kanji = "洗濯"
+  hiragana = "せんたく"
+  romaji = "sentaku"
+  english = "laundry"
+
+  [activities.afterGap]
+  kanji = "します。"
+  hiragana = "します。"
+  romaji = "shimasu."
+  english = "do."
+
+  [[activities.choices]]
+  id = "n5-23-laundry-particle-sniper-choice-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-23-laundry-particle-sniper-choice-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-23-laundry-particle-sniper-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = 'While "は" can be used, "を" is used for the object.'
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-23-vacuum-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I use a vacuum cleaner."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "掃除機を使います。"
+  hiragana = "そうじきをつかいます。"
+  romaji = "soujiki wo tsukai masu."
+  english = "I use a vacuum cleaner."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "掃除機を"
+    hiragana = "そうじきを"
+    romaji = "soujiki wo"
+    english = "vacuum cleaner (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "使います"
+    hiragana = "つかいます"
+    romaji = "tsukai masu"
+    english = "use"
+
+[[activities]]
+id = "n5-23-cooking-particle-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for: "I cook."'
+
+  [activities.target]
+  kanji = "料理をします。"
+  hiragana = "りょうりをします。"
+  romaji = "ryouri woshimasu."
+  english = "I cook."
+
+  [activities.beforeGap]
+  kanji = "料理"
+  hiragana = "りょうり"
+  romaji = "ryouri"
+  english = "cooking"
+
+  [activities.afterGap]
+  kanji = "します。"
+  hiragana = "します。"
+  romaji = "shimasu."
+  english = "do."
+
+  [[activities.choices]]
+  id = "n5-23-cooking-particle-sniper-choice-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-23-cooking-particle-sniper-choice-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-23-cooking-particle-sniper-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = 'While "は" can be used, "を" is used for the object.'
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-23-room-tidy-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I tidy up the room."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "部屋を片付けます。"
+  hiragana = "へやをかたづけます。"
+  romaji = "heya wo katazuke masu."
+  english = "I tidy up the room."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "部屋を"
+    hiragana = "へやを"
+    romaji = "heya wo"
+    english = "room (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "片付けます"
+    hiragana = "かたづけます"
+    romaji = "katazuke masu"
+    english = "tidy up"
+
+[[activities]]
+id = "n5-23-plate-particle-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for: "I wash the plates."'
+
+  [activities.target]
+  kanji = "皿を洗います。"
+  hiragana = "さらをあらいます。"
+  romaji = "sara wo arai masu."
+  english = "I wash the plates."
+
+  [activities.beforeGap]
+  kanji = "皿"
+  hiragana = "さら"
+  romaji = "sara"
+  english = "plate"
+
+  [activities.afterGap]
+  kanji = "洗います。"
+  hiragana = "あらいます。"
+  romaji = "arai masu."
+  english = "wash."
+
+  [[activities.choices]]
+  id = "n5-23-plate-particle-sniper-choice-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-23-plate-particle-sniper-choice-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-23-plate-particle-sniper-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = 'While "は" can be used, "を" is used for the object.'
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-23-table-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I wipe the table."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "テーブルを拭きます。"
+  hiragana = "てーぶるをふきます。"
+  romaji = "teeburu wo fuki masu."
+  english = "I wipe the table."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "テーブルを"
+    hiragana = "てーぶるを"
+    romaji = "teeburu wo"
+    english = "table (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "拭きます"
+    hiragana = "ふきます"
+    romaji = "fuki masu"
+    english = "wipe"
+
+[[grammarDetails]]
+pattern = "～をします"
+meaning = "To do [something]."
+
+  [grammarDetails.example]
+  kanji = "掃除をします。"
+  hiragana = "そうじをします。"
+  romaji = "souji woshimasu."
+  english = "I do cleaning."
+
+[[practiceLines]]
+kanji = "洗濯をします。"
+hiragana = "せんたくをします。"
+romaji = "sentaku woshimasu."
+english = "I do laundry."
+
+[[practiceLines]]
+kanji = "料理をします。"
+hiragana = "りょうりをします。"
+romaji = "ryouri woshimasu."
+english = "I cook."
+
+[[practiceLines]]
+kanji = "掃除をします。"
+hiragana = "そうじをします。"
+romaji = "souji woshimasu."
+english = "I do cleaning."
+
+[[practiceLines]]
+kanji = "洗濯をします。"
+hiragana = "せんたくをします。"
+romaji = "sentaku woshimasu."
+english = "I do laundry."
+
+[[practiceLines]]
+kanji = "ごみを捨てます。"
+hiragana = "ごみをすてます。"
+romaji = "gomiwo sute masu."
+english = "I throw away the garbage."
+
+[[practiceLines]]
+kanji = "部屋を片付けます。"
+hiragana = "へやをかたづけます。"
+romaji = "heya wo katazuke masu."
+english = "I tidy up the room."
+
+[[practiceLines]]
+kanji = "皿を洗います。"
+hiragana = "さらをあらいます。"
+romaji = "sara wo arai masu."
+english = "I wash the plates."
+
+[[practiceLines]]
+kanji = "窓を拭きます。"
+hiragana = "まどをふきます。"
+romaji = "mado wo fuki masu."
+english = "I wipe the window."
+
+[[practiceLines]]
+kanji = "掃除機を使います。"
+hiragana = "そうじきをつかいます。"
+romaji = "soujiki wo tsukai masu."
+english = "I use a vacuum cleaner."
+
+[[practiceLines]]
+kanji = "テーブルを拭きます。"
+hiragana = "てーぶるをふきます。"
+romaji = "teeburu wo fuki masu."
+english = "I wipe the table."

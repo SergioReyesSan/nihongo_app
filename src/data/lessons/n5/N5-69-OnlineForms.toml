@@ -1,0 +1,511 @@
+id = "N5-69"
+level = "N5"
+title = "Online Forms (オンラインフォーム)"
+scenario = "Filling out online forms and performing basic input actions."
+canDoStatements = [
+  "Use the verb (書きます) to indicate writing information in a form."
+]
+culturalNotes = [
+  "When filling out forms online in Japan, accuracy in your name (often in both Kanji and Katakana) and address is very important."
+]
+grammarPoints = [ "～を書きます" ]
+
+[[vocabulary]]
+kanji = "名前"
+hiragana = "なまえ"
+romaji = "namae"
+english = "name"
+
+[[vocabulary]]
+kanji = "住所"
+hiragana = "じゅうしょ"
+romaji = "juusho"
+english = "address"
+
+[[vocabulary]]
+kanji = "電話番号"
+hiragana = "でんわばんごう"
+romaji = "denwabangou"
+english = "phone number"
+
+[[vocabulary]]
+kanji = "入力"
+hiragana = "にゅうりょく"
+romaji = "nyuuryoku"
+english = "input/entry"
+
+[[vocabulary]]
+kanji = "次"
+hiragana = "つぎ"
+romaji = "tsugi"
+english = "next"
+
+[[vocabulary]]
+kanji = "確認"
+hiragana = "かくにん"
+romaji = "kakunin"
+english = "confirmation"
+
+[[vocabulary]]
+kanji = "書く"
+hiragana = "かく"
+romaji = "kaku"
+english = "to write"
+
+[[vocabulary]]
+kanji = "読む"
+hiragana = "よむ"
+romaji = "yomu"
+english = "to read"
+
+[[vocabulary]]
+kanji = "使う"
+hiragana = "つかう"
+romaji = "tsukau"
+english = "to use"
+
+[[vocabulary]]
+kanji = "フォーム"
+hiragana = "ふぉーむ"
+romaji = "foomu"
+english = "form"
+
+[[activities]]
+id = "n5-69-name-choice"
+type = "multiple_choice"
+prompt = 'Which one means "I will write my name."?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "名前を書きます。"
+    hiragana = "なまえをかきます。"
+    romaji = "namae wo kaki masu."
+    english = "I will write my name."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. Use を (o) for the object."
+
+    [activities.options.choice]
+    kanji = "名前が書きます。"
+    hiragana = "なまえがかきます。"
+    romaji = "namae ga kaki masu."
+    english = "The name writes. (incorrect particle)"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. This is past tense."
+
+    [activities.options.choice]
+    kanji = "名前を書きました。"
+    hiragana = "なまえをかきました。"
+    romaji = "namae wo kaki mashita."
+    english = "I wrote my name."
+
+[[activities]]
+id = "n5-69-address-builder"
+type = "sentence_builder"
+prompt = 'Build "I will write my address."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "住所を書きます。"
+  hiragana = "じゅうしょをかきます。"
+  romaji = "juusho wo kaki masu."
+  english = "I will write my address."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "住所を"
+    hiragana = "じゅうしょを"
+    romaji = "juusho wo"
+    english = "address (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "書きます。"
+    hiragana = "かきます。"
+    romaji = "kaki masu."
+    english = "will write."
+
+[[activities]]
+id = "n5-69-phone-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "I will write my phone number."'
+
+  [activities.target]
+  kanji = "電話番号を書きます。"
+  hiragana = "でんわばんごうをかきます。"
+  romaji = "denwabangou wo kaki masu."
+  english = "I will write my phone number."
+
+  [activities.beforeGap]
+  kanji = "電話番号"
+  hiragana = "でんわばんごう"
+  romaji = "denwabangou"
+  english = "phone number"
+
+  [activities.afterGap]
+  kanji = "書きます。"
+  hiragana = "かきます。"
+  romaji = "kaki masu."
+  english = "will write."
+
+  [[activities.choices]]
+  id = "n5-69-p1-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を (o) marks the object (phone number)."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-69-p1-1"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-69-p1-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に (ni) is a direction or time particle."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-69-input-choice"
+type = "multiple_choice"
+prompt = 'Which one means "I will input my name."?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "名前を入力します。"
+    hiragana = "なまえをにゅうりょくします。"
+    romaji = "namae wo nyuuryoku shimasu."
+    english = "I will input my name."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "名前を入力です。"
+    hiragana = "なまえをにゅうりょくです。"
+    romaji = "namae wo nyuuryoku desu."
+    english = "Input my name is. (incorrect grammar)"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. This is casual past tense."
+
+    [activities.options.choice]
+    kanji = "名前を入力した。"
+    hiragana = "なまえをにゅうりょくした。"
+    romaji = "namae wo nyuuryoku shita."
+    english = "Inputted my name."
+
+[[activities]]
+id = "n5-69-confirm-builder"
+type = "sentence_builder"
+prompt = 'Build "I will confirm."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "確認します。"
+  hiragana = "かくにんします。"
+  romaji = "kakuninshi masu."
+  english = "I will confirm."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "確認"
+    hiragana = "かくにん"
+    romaji = "kakunin"
+    english = "confirmation"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "します。"
+    hiragana = "します。"
+    romaji = "shimasu."
+    english = "will do."
+
+[[activities]]
+id = "n5-69-next-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "I will go to the next."'
+
+  [activities.target]
+  kanji = "次に行きます。"
+  hiragana = "つぎにいきます。"
+  romaji = "tsugini iki masu."
+  english = "I will go to the next."
+
+  [activities.beforeGap]
+  kanji = "次"
+  hiragana = "つぎ"
+  romaji = "tsugi"
+  english = "next"
+
+  [activities.afterGap]
+  kanji = "行きます。"
+  hiragana = "いきます。"
+  romaji = "iki masu."
+  english = "will go."
+
+  [[activities.choices]]
+  id = "n5-69-p2-0"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "に (ni) marks the direction/destination."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-69-p2-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-69-p2-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-69-use-choice"
+type = "multiple_choice"
+prompt = 'Which one means "I will use the form."?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "フォームを使います。"
+    hiragana = "ふぉーむをつかいます。"
+    romaji = "foomu wo tsukai masu."
+    english = "I will use the form."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "フォームが使います。"
+    hiragana = "ふぉーむがつかいます。"
+    romaji = "foomu ga tsukai masu."
+    english = "The form uses. (incorrect particle)"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. This is past tense."
+
+    [activities.options.choice]
+    kanji = "フォームを使いました。"
+    hiragana = "ふぉーむをつかいました。"
+    romaji = "foomu wo tsukai mashita."
+    english = "I used the form."
+
+[[activities]]
+id = "n5-69-read-builder"
+type = "sentence_builder"
+prompt = 'Build "I will read the form."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "フォームを読みます。"
+  hiragana = "ふぉーむをよみます。"
+  romaji = "foomu wo yomi masu."
+  english = "I will read the form."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "フォームを"
+    hiragana = "ふぉーむを"
+    romaji = "foomu wo"
+    english = "form (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "読みます。"
+    hiragana = "よみます。"
+    romaji = "yomi masu."
+    english = "will read."
+
+[[activities]]
+id = "n5-69-address-choice"
+type = "multiple_choice"
+prompt = 'Which one means "I will write my address."?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "住所を書きます。"
+    hiragana = "じゅうしょをかきます。"
+    romaji = "juusho wo kaki masu."
+    english = "I will write my address."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "住所を書きました。"
+    hiragana = "じゅうしょをかきました。"
+    romaji = "juusho wo kaki mashita."
+    english = "I wrote my address."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "住所を書きますか。"
+    hiragana = "じゅうしょをかきますか。"
+    romaji = "juusho wo kaki masuka."
+    english = "Will you write your address?"
+
+[[activities]]
+id = "n5-69-input-builder"
+type = "sentence_builder"
+prompt = 'Build "I will input my address."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "住所を入力します。"
+  hiragana = "じゅうしょをにゅうりょくします。"
+  romaji = "juusho wo nyuuryoku shimasu."
+  english = "I will input my address."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "住所を"
+    hiragana = "じゅうしょを"
+    romaji = "juusho wo"
+    english = "address (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "入力します。"
+    hiragana = "にゅうりょくします。"
+    romaji = "nyuuryoku shimasu."
+    english = "will input."
+
+[[grammarDetails]]
+pattern = "～を書きます"
+meaning = "Write (something)."
+
+  [grammarDetails.example]
+  kanji = "名前を書きます。"
+  hiragana = "なまえをかきます。"
+  romaji = "namae wo kaki masu."
+  english = "I will write my name."
+
+[[practiceLines]]
+kanji = "名前を書きます。"
+hiragana = "なまえをかきます。"
+romaji = "namae wo kaki masu."
+english = "I will write my name."
+
+[[practiceLines]]
+kanji = "住所を書きます。"
+hiragana = "じゅうしょをかきます。"
+romaji = "juusho wo kaki masu."
+english = "I will write my address."
+
+[[practiceLines]]
+kanji = "電話番号を書きます。"
+hiragana = "でんわばんごうをかきます。"
+romaji = "denwabangou wo kaki masu."
+english = "I will write my phone number."
+
+[[practiceLines]]
+kanji = "フォームを使います。"
+hiragana = "ふぉーむをつかいます。"
+romaji = "foomu wo tsukai masu."
+english = "I will use the form."
+
+[[practiceLines]]
+kanji = "次に行きます。"
+hiragana = "つぎにいきます。"
+romaji = "tsugini iki masu."
+english = "I will go to the next (step)."
+
+[[practiceLines]]
+kanji = "確認します。"
+hiragana = "かくにんします。"
+romaji = "kakuninshi masu."
+english = "I will confirm."
+
+[[practiceLines]]
+kanji = "入力をします。"
+hiragana = "にゅうりょくをします。"
+romaji = "nyuuryoku woshimasu."
+english = "I will do the input."
+
+[[practiceLines]]
+kanji = "フォームを読みます。"
+hiragana = "ふぉーむをよみます。"
+romaji = "foomu wo yomi masu."
+english = "I will read the form."
+
+[[practiceLines]]
+kanji = "名前を入力します。"
+hiragana = "なまえをにゅうりょくします。"
+romaji = "namae wo nyuuryoku shimasu."
+english = "I will input my name."
+
+[[practiceLines]]
+kanji = "住所を入力します。"
+hiragana = "じゅうしょをにゅうりょくします。"
+romaji = "juusho wo nyuuryoku shimasu."
+english = "I will input my address."

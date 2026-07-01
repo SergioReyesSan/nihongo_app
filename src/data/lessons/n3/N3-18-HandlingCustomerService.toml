@@ -1,0 +1,654 @@
+id = "N3-18"
+level = "N3"
+title = "Handling Customer Service (顧客サービスの対応)"
+scenario = "A customer service representative helps a client resolve an issue with a product purchase, including returns and exchanges."
+canDoStatements = [
+  "Explain the process of returning or exchanging a product.",
+  "Express concerns or complaints about a product using formal language.",
+  "Negotiate solutions with customer service representatives."
+]
+culturalNotes = [
+  "In Japan, customer service is highly valued and service staff often go to great lengths to resolve customer issues.",
+  "There's a strong emphasis on apologizing sincerely and providing solutions, even when the company is at fault.",
+  "Japanese customer service often involves a multi-step process with several staff members to ensure customer satisfaction."
+]
+grammarPoints = [ "～なくてもかまわない", "～てはいけない", "～たらどうですか" ]
+
+[[vocabulary]]
+kanji = "返品"
+hiragana = "へんぴん"
+romaji = "tbd"
+english = "return"
+
+[[vocabulary]]
+kanji = "交換"
+hiragana = "こうかん"
+romaji = "tbd"
+english = "exchange"
+
+[[vocabulary]]
+kanji = "トラブル"
+hiragana = "とらぶる"
+romaji = "tbd"
+english = "trouble/issue"
+
+[[vocabulary]]
+kanji = "販売"
+hiragana = "はんばい"
+romaji = "tbd"
+english = "sales"
+
+[[vocabulary]]
+kanji = "商品"
+hiragana = "しょうひん"
+romaji = "tbd"
+english = "product/item"
+
+[[vocabulary]]
+kanji = "課金"
+hiragana = "かきん"
+romaji = "tbd"
+english = "billing/charging"
+
+[[vocabulary]]
+kanji = "有料"
+hiragana = "ゆうりょう"
+romaji = "tbd"
+english = "paid/chargeable"
+
+[[vocabulary]]
+kanji = "お得"
+hiragana = "おとく"
+romaji = "tbd"
+english = "good deal/beneficial"
+
+[[vocabulary]]
+kanji = "保証"
+hiragana = "ほしょう"
+romaji = "tbd"
+english = "warranty"
+
+[[vocabulary]]
+kanji = "品質"
+hiragana = "ひんしつ"
+romaji = "tbd"
+english = "quality"
+
+[[vocabulary]]
+kanji = "不具合"
+hiragana = "ふぐあい"
+romaji = "tbd"
+english = "defect/issue"
+
+[[vocabulary]]
+kanji = "修理"
+hiragana = "しゅうり"
+romaji = "tbd"
+english = "repair"
+
+[[vocabulary]]
+kanji = "場合"
+hiragana = "ばあい"
+romaji = "tbd"
+english = "case/situation"
+
+[[vocabulary]]
+kanji = "製品"
+hiragana = "せいひん"
+romaji = "tbd"
+english = "product/manufactured item"
+
+[[vocabulary]]
+kanji = "お問い合わせ"
+hiragana = "おといあわせ"
+romaji = "tbd"
+english = "inquiry/contact"
+
+[[activities]]
+id = "n3-18-warranty-period"
+type = "sentence_builder"
+prompt = "Build_ The warranty for this product is for one year."
+solutionTokenIds = [
+  "n3-18-kono-shouhin-no",
+  "n3-18-hoshou-wa",
+  "n3-18-ichi-nen-kan-desu"
+]
+feedback = "Correct! Using ～の for possession and ～間 for duration."
+
+  [activities.target]
+  kanji = "この商品の保証は、一年間です。"
+  hiragana = "このしょうひんのほしょうは、いちねんかんです。"
+  romaji = "tbd"
+  english = "The warranty for this product is for one year."
+
+  [[activities.tokens]]
+  id = "n3-18-kono-shouhin-no"
+
+    [activities.tokens.line]
+    kanji = "この商品の"
+    hiragana = "このしょうひんの"
+    romaji = "tbd"
+    english = "this product's"
+
+  [[activities.tokens]]
+  id = "n3-18-hoshou-wa"
+
+    [activities.tokens.line]
+    kanji = "保証は"
+    hiragana = "ほしょうは"
+    romaji = "tbd"
+    english = "warranty is"
+
+  [[activities.tokens]]
+  id = "n3-18-ichi-nen-kan-desu"
+
+    [activities.tokens.line]
+    kanji = "一年間です。"
+    hiragana = "いちねんかんです。"
+    romaji = "tbd"
+    english = "for one year."
+
+[[activities]]
+id = "n3-18-trouble-resolve"
+type = "multiple_choice"
+prompt = 'What does "トラブルが起きた場合" mean?'
+
+  [[activities.options]]
+  id = "n3-18-trouble-case-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "トラブルが起きた場合"
+    hiragana = "とらぶるがかきたばいじ"
+    romaji = "tbd"
+    english = "If a problem occurs"
+
+  [[activities.options]]
+  id = "n3-18-trouble-case-distractor-1"
+  isCorrect = false
+  feedback = "That's also correct, but '場合' is more formal."
+
+    [activities.options.choice]
+    kanji = "トラブルが起きたら"
+    hiragana = "とらぶるがかかったら"
+    romaji = "tbd"
+    english = "When a problem occurs"
+
+  [[activities.options]]
+  id = "n3-18-trouble-case-distractor-2"
+  isCorrect = false
+  feedback = "This is a different structure."
+
+    [activities.options.choice]
+    kanji = "トラブルの場合"
+    hiragana = "とらぶるのかい"
+    romaji = "tbd"
+    english = "The case of a problem"
+
+[[activities]]
+id = "n3-18-repair-completion"
+type = "particle_sniper"
+prompt = "Complete the sentence When the repair is finished, we will inform you."
+
+  [activities.target]
+  kanji = "修理が終わったら、お知らせします。"
+  hiragana = "しゅうりがおわったら、おしらせします。"
+  romaji = "tbd"
+  english = "When the repair is finished, we will inform you."
+
+  [activities.beforeGap]
+  kanji = "修理が終わっ"
+  hiragana = "しゅうりがおわっ"
+  romaji = "tbd"
+  english = "The repair has finished"
+
+  [activities.afterGap]
+  kanji = "、お知らせします。"
+  hiragana = "、おしらせします。"
+  romaji = "tbd"
+  english = "we will inform you."
+
+  [[activities.choices]]
+  id = "n3-18-repair-choice-0"
+  particle = "たら"
+  romaji = "tara"
+  isCorrect = true
+  explanation = "Correct! ～たら is used for conditional situations."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n3-18-repair-choice-1"
+  particle = "ば"
+  romaji = "ba"
+  isCorrect = false
+  explanation = "ば is for hypothetical conditions, not specific situations."
+  feedback = "Try again."
+
+[[activities]]
+id = "n3-18-return-process"
+type = "sentence_builder"
+prompt = "Build_ This is sufficient. You don't need to buy it again."
+solutionTokenIds = [
+  "n3-18-kore-de-juubun-desu",
+  "n3-18-mou-ichido-kawanakute-mo-kamai-masen"
+]
+feedback = "Good! Using ～なくてもかまわない to express no need to do something."
+
+  [activities.target]
+  kanji = "これで十分です。もう一度買わなくてもかまいません。"
+  hiragana = "これでじゅうぶんです。もういちどかわなくてもかまいません。"
+  romaji = "tbd"
+  english = "This is sufficient. You don't need to buy it again."
+
+  [[activities.tokens]]
+  id = "n3-18-kore-de-juubun-desu"
+
+    [activities.tokens.line]
+    kanji = "これで十分です。"
+    hiragana = "これでじゅうぶんです。"
+    romaji = "tbd"
+    english = "This is sufficient."
+
+  [[activities.tokens]]
+  id = "n3-18-mou-ichido-kawanakute-mo-kamai-masen"
+
+    [activities.tokens.line]
+    kanji = "もう一度買わなくてもかまいません。"
+    hiragana = "もういちどかわなくてもかまいません。"
+    romaji = "tbd"
+    english = "You don't need to buy it again."
+
+[[activities]]
+id = "n3-18-warranty-exchange"
+type = "sentence_builder"
+prompt = "Build_ Exchange is not possible. Please return it."
+solutionTokenIds = [ "n3-18-koukan-wa-dekimasen", "n3-18-henpin-shite-kudasai" ]
+feedback = "Perfect! Using ～はできません for expressing impossibility."
+
+  [activities.target]
+  kanji = "交換はできません。返品してください。"
+  hiragana = "こうかんはできません。へんぴんしてください。"
+  romaji = "tbd"
+  english = "Exchange is not possible. Please return it."
+
+  [[activities.tokens]]
+  id = "n3-18-koukan-wa-dekimasen"
+
+    [activities.tokens.line]
+    kanji = "交換はできません。"
+    hiragana = "こうかんはできません。"
+    romaji = "tbd"
+    english = "Exchange is not possible."
+
+  [[activities.tokens]]
+  id = "n3-18-henpin-shite-kudasai"
+
+    [activities.tokens.line]
+    kanji = "返品してください。"
+    hiragana = "へんぴんしてください。"
+    romaji = "tbd"
+    english = "Please return it."
+
+[[activities]]
+id = "n3-18-should-not-use"
+type = "reading_matrix"
+prompt = "Read the instructions and answer questions."
+
+  [[activities.passage]]
+  kanji = "この商品は、一度使った後で、返品できません。"
+  hiragana = "このしょうひんは、いちどつかったあとで、へんぴんできません。"
+  romaji = "tbd"
+  english = "This product, after being used once, cannot be returned."
+
+  [[activities.passage]]
+  kanji = "これは使ってはいけません。"
+  hiragana = "これはつかってはいけません。"
+  romaji = "tbd"
+  english = "This must not be used."
+
+  [[activities.passage]]
+  kanji = "製品の品質は、非常に高いです。"
+  hiragana = "せいひんのひんしつは、ひじょうにたかいです。"
+  romaji = "tbd"
+  english = "The quality of the product is very high."
+
+  [[activities.questions]]
+  id = "n3-18-what-cannot-return"
+  prompt = "Which product cannot be returned?"
+
+    [activities.questions.line]
+    kanji = "一度使った後で、返品できない商品はどれですか。"
+    hiragana = "いちどつかったあとで、へんぴんできないしょうひんはどれですか。"
+    romaji = "tbd"
+    english = "Which product cannot be returned after being used?"
+
+    [[activities.questions.options]]
+    id = "n3-18-used-product"
+    isCorrect = true
+    feedback = "Correct! Products that have been used cannot be returned."
+
+      [activities.questions.options.choice]
+      kanji = "一度使った後"
+      hiragana = "いちどつかったあと"
+      romaji = "tbd"
+      english = "After being used once"
+
+    [[activities.questions.options]]
+    id = "n3-18-product-quality"
+    isCorrect = false
+    feedback = "This refers to the quality, not the return policy."
+
+      [activities.questions.options.choice]
+      kanji = "製品の品質"
+      hiragana = "せいひんのひんしつ"
+      romaji = "tbd"
+      english = "Product quality"
+
+    [[activities.questions.options]]
+    id = "n3-18-never-used"
+    isCorrect = false
+    feedback = "This would still be returnable."
+
+      [activities.questions.options.choice]
+      kanji = "一度も使わなかった"
+      hiragana = "いちどもつかわなかった"
+      romaji = "tbd"
+      english = "Never used"
+
+[[activities]]
+id = "n3-18-not-allowed-use"
+type = "dialogue_branch"
+prompt = "A customer is asking about using a product that's not allowed."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "A"
+
+    [activities.nodes.line]
+    kanji = "この製品は、一度使った後で返品できません。"
+    hiragana = "このせいひんは、いちどつかったあとでへんぴんできません。"
+    romaji = "kono seihin ha , ichido tsukatta ato de henpin dekimasen."
+    english = "This product cannot be returned after being used once."
+
+    [[activities.nodes.choices]]
+    id = "choice-allowed-use"
+    feedback = "Not allowed."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "でも、これを使ってはいけませんか？"
+      hiragana = "でも、これをつかってはいけませんか？"
+      romaji = "demo , kore wo tsukatte wa ikemasen ka?"
+      english = "But, can't I use this?"
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+    [[activities.nodes.choices]]
+    id = "choice-understand"
+    feedback = "Correct understanding."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "はい、理解しました。これは使ってはいけません。"
+      hiragana = "はい、りかいしました。これはつかってはいけません。"
+      romaji = "hai , rikai shimashita. kore wa tsukatte wa ikemasen."
+      english = "Yes, I understand. This must not be used."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "B"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "ありがとうございます。了解しました。"
+    hiragana = "ありがとうございます。りょうかいしました。"
+    romaji = "arigatou gozaimasu. ryoukai shimashita."
+    english = "Thank you very much. I understand."
+
+[[activities]]
+id = "n3-18-suggest-exchange"
+type = "multiple_choice"
+prompt = "How do you suggest exchanging a product?"
+
+  [[activities.options]]
+  id = "n3-18-suggest-correct"
+  isCorrect = true
+  feedback = "Correct! Using ～たらどうですか for suggestions."
+
+    [activities.options.choice]
+    kanji = "これを使ってみたらどうですか。"
+    hiragana = "これをつかってみたらどうですか。"
+    romaji = "tbd"
+    english = "What if we try using this?"
+
+  [[activities.options]]
+  id = "n3-18-suggest-distractor-1"
+  isCorrect = false
+  feedback = "This expresses intention rather than suggestion."
+
+    [activities.options.choice]
+    kanji = "これを使ってみます。"
+    hiragana = "これをつかってみます。"
+    romaji = "tbd"
+    english = "I will try using this."
+
+  [[activities.options]]
+  id = "n3-18-suggest-distractor-2"
+  isCorrect = false
+  feedback = "This expresses prohibition, not a suggestion."
+
+    [activities.options.choice]
+    kanji = "これを使ってはいけません。"
+    hiragana = "これをつかってはいけません。"
+    romaji = "tbd"
+    english = "This must not be used."
+
+[[activities]]
+id = "n3-18-what-if-try"
+type = "sentence_builder"
+prompt = "Build_ How about trying a new product?"
+solutionTokenIds = [
+  "n3-18-kore-wa",
+  "n3-18-atarashii-seihin-wo-tameshite-mitara-dou-desu-ka"
+]
+feedback = "Perfect! Using ～たらどうですか for suggestion."
+
+  [activities.target]
+  kanji = "これは、新しい製品を試してみたらどうですか。"
+  hiragana = "これは、あたらしいせいひんをためしてみたらどうですか。"
+  romaji = "tbd"
+  english = "How about trying a new product?"
+
+  [[activities.tokens]]
+  id = "n3-18-kore-wa"
+
+    [activities.tokens.line]
+    kanji = "これは"
+    hiragana = "これは"
+    romaji = "tbd"
+    english = "This is"
+
+  [[activities.tokens]]
+  id = "n3-18-atarashii-seihin-wo-tameshite-mitara-dou-desu-ka"
+
+    [activities.tokens.line]
+    kanji = "新しい製品を試してみたらどうですか。"
+    hiragana = "あたらしいせいひんをためしてみたらどうですか。"
+    romaji = "tbd"
+    english = "trying a new product, what do you think?"
+
+[[activities]]
+id = "n3-18-customer-satisfaction"
+type = "reading_matrix"
+prompt = "Read the customer service policy and answer questions."
+
+  [[activities.passage]]
+  kanji = "顧客の満足を確保するために、サポートいたします。"
+  hiragana = "こけつのまんそくをかくほするためにはんそーといたします。"
+  romaji = "tbd"
+  english = "For the customer's satisfaction, we will provide support."
+
+  [[activities.passage]]
+  kanji = "商品の不具合を解決するために、お手数をおかけします。"
+  hiragana = "しょうひんのふぐあいをかいけつするために、おてすうをおかけします。"
+  romaji = "tbd"
+  english = "To resolve the product issue, we will cause you some trouble."
+
+  [[activities.passage]]
+  kanji = "トラブルが起きた場合、すぐに連絡してください。"
+  hiragana = "とらぶるがかきたばいじ、すぐにれんらくしてください。"
+  romaji = "tbd"
+  english = "If a problem occurs, please contact us immediately."
+
+  [[activities.questions]]
+  id = "n3-18-policy-purpose"
+  prompt = "What is the purpose of the customer service policy?"
+
+    [activities.questions.line]
+    kanji = "顧客の満足を確保するためのサポートです。"
+    hiragana = "こけつのまんそくをかくほするためのサポートです。"
+    romaji = "tbd"
+    english = "Support for ensuring customer satisfaction."
+
+    [[activities.questions.options]]
+    id = "n3-18-satisfaction-support"
+    isCorrect = true
+    feedback = "Correct! The policy aims to ensure customer satisfaction."
+
+      [activities.questions.options.choice]
+      kanji = "顧客の満足を確保するためのサポート"
+      hiragana = "こけつのまんそくをかくほするためのサポート"
+      romaji = "tbd"
+      english = "Support for ensuring customer satisfaction"
+
+    [[activities.questions.options]]
+    id = "n3-18-quick-response"
+    isCorrect = false
+    feedback = "That's a part of the policy but not the main purpose."
+
+      [activities.questions.options.choice]
+      kanji = "すぐに連絡"
+      hiragana = "すぐにれんらく"
+      romaji = "tbd"
+      english = "Immediate contact"
+
+    [[activities.questions.options]]
+    id = "n3-18-product-issues"
+    isCorrect = false
+    feedback = "These are addressed but not the main purpose."
+
+      [activities.questions.options.choice]
+      kanji = "商品の不具合"
+      hiragana = "しょうひんのふぐあい"
+      romaji = "tbd"
+      english = "Product issues"
+
+[[grammarDetails]]
+pattern = "～なくてもかまわない"
+meaning = "It's okay if X doesn't happen (no need to do X)"
+
+  [grammarDetails.example]
+  kanji = "これで十分です。もう一度買わなくてもかまいません。"
+  hiragana = "これでじゅうぶんです。もういちどかわなくてもかまいません。"
+  romaji = "tbd"
+  english = "This is sufficient. You don't need to buy it again."
+
+[[grammarDetails]]
+pattern = "～てはいけない"
+meaning = "It is not allowed to do X (prohibition)"
+
+  [grammarDetails.example]
+  kanji = "これを使ってはいけません。"
+  hiragana = "これをつかってはいけません。"
+  romaji = "tbd"
+  english = "You must not use this."
+
+[[grammarDetails]]
+pattern = "～たらどうですか"
+meaning = "What if we do X? (suggestion)"
+
+  [grammarDetails.example]
+  kanji = "これを使ってみたらどうですか。"
+  hiragana = "これをつかってみたらどうですか。"
+  romaji = "tbd"
+  english = "What if we try using this?"
+
+[[practiceLines]]
+kanji = "この商品の保証は、一年間です。"
+hiragana = "このしょうひんのほしょうは、いちねんかんです。"
+romaji = "tbd"
+english = "The warranty for this product is for one year."
+
+[[practiceLines]]
+kanji = "不具合が起きたら、修理に出してください。"
+hiragana = "ふぐあいかきたら、しゅうりにでしてください。"
+romaji = "tbd"
+english = "If a problem occurs, please have it repaired."
+
+[[practiceLines]]
+kanji = "これで十分です。もう一度買わなくてもかまいません。"
+hiragana = "これでじゅうぶんです。もういちどかわなくてもかまいません。"
+romaji = "tbd"
+english = "This is sufficient. You don't need to buy it again."
+
+[[practiceLines]]
+kanji = "交換はできません。返品してください。"
+hiragana = "こうかんはできません。へんぴんしてください。"
+romaji = "tbd"
+english = "Exchange is not possible. Please return it."
+
+[[practiceLines]]
+kanji = "これは使ってはいけません。"
+hiragana = "これはつかってはいけません。"
+romaji = "tbd"
+english = "This must not be used."
+
+[[practiceLines]]
+kanji = "トラブルが起きた場合、すぐに連絡してください。"
+hiragana = "とらぶるがかきたばいじ、すぐにれんらくしてください。"
+romaji = "tbd"
+english = "If a problem occurs, please contact us immediately."
+
+[[practiceLines]]
+kanji = "修理が終わったら、お知らせします。"
+hiragana = "しゅうりがおわったら、おしらせします。"
+romaji = "tbd"
+english = "When the repair is finished, we will inform you."
+
+[[practiceLines]]
+kanji = "この商品は、おトクな価格で購入できます。"
+hiragana = "このしょうひんは、おとくなかかくでこうにゅうできます。"
+romaji = "tbd"
+english = "This product can be purchased at a good price."
+
+[[practiceLines]]
+kanji = "製品の品質は、非常に高いです。"
+hiragana = "せいひんのひんしつは、ひじょうにたかいです。"
+romaji = "tbd"
+english = "The quality of the product is very high."
+
+[[practiceLines]]
+kanji = "商品の不具合を解決するために、お手数をおかけします。"
+hiragana = "しょうひんのふぐあいをかいけつするために、おてすうをかかります。"
+romaji = "tbd"
+english = "To resolve the product issue, we will cause you some trouble."
+
+[[practiceLines]]
+kanji = "これは、新しい製品を試してみたらどうですか。"
+hiragana = "これは、あたらしいせいひんをためしてみたらどうですか。"
+romaji = "tbd"
+english = "How about trying a new product?"
+
+[[practiceLines]]
+kanji = "顧客の満足を確保するために、サポートいたします。"
+hiragana = "こけつのまんそくをかくほするためにはんそーといたします。"
+romaji = "tbd"
+english = "For the customer's satisfaction, we will provide support."

@@ -1,0 +1,634 @@
+id = "N4-10"
+level = "N4"
+title = "Travel Itinerary Details (旅行日程の詳細)"
+scenario = "Discussing travel plans, schedules, and changes to itineraries."
+canDoStatements = [
+  "Express plans using ～予定です.",
+  "Express intention using ～つもりです."
+]
+culturalNotes = [
+  "In Japan, being punctual is very important, especially when following a travel itinerary."
+]
+grammarPoints = [ "～予定です", "～つもりです" ]
+
+[[vocabulary]]
+kanji = "日程"
+hiragana = "にってい"
+romaji = "tbd"
+english = "itinerary / schedule"
+
+[[vocabulary]]
+kanji = "出発"
+hiragana = "しゅっぱつ"
+romaji = "tbd"
+english = "departure"
+
+[[vocabulary]]
+kanji = "到着"
+hiragana = "とうちゃく"
+romaji = "tbd"
+english = "arrival"
+
+[[vocabulary]]
+kanji = "予定"
+hiragana = "よてい"
+romaji = "tbd"
+english = "plan / schedule"
+
+[[vocabulary]]
+kanji = "変更"
+hiragana = "へんこう"
+romaji = "tbd"
+english = "change"
+
+[[vocabulary]]
+kanji = "確認"
+hiragana = "かくにん"
+romaji = "tbd"
+english = "confirmation"
+
+[[vocabulary]]
+kanji = "来月"
+hiragana = "らいげつ"
+romaji = "tbd"
+english = "next month"
+
+[[vocabulary]]
+kanji = "明日"
+hiragana = "あした"
+romaji = "tbd"
+english = "tomorrow"
+
+[[vocabulary]]
+kanji = "旅行"
+hiragana = "りょこう"
+romaji = "tbd"
+english = "travel / trip"
+
+[[vocabulary]]
+kanji = "行く"
+hiragana = "いく"
+romaji = "tbd"
+english = "to go"
+
+[[activities]]
+id = "n4-10-kyoto-builder"
+type = "sentence_builder"
+prompt = "Build_ I am scheduled to go to Kyoto tomorrow."
+solutionTokenIds = [ "n4-10-kyo-1", "n4-10-kyo-2", "n4-10-kyo-3", "n4-10-kyo-4" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "明日、京都へ行く予定です。"
+  hiragana = "あした、きょうとへいくよていです。"
+  romaji = "tbd"
+  english = "I am scheduled to go to Kyoto tomorrow."
+
+  [[activities.tokens]]
+  id = "n4-10-kyo-1"
+
+    [activities.tokens.line]
+    kanji = "明日、"
+    hiragana = "あした、"
+    romaji = "tbd"
+    english = "tomorrow,"
+
+  [[activities.tokens]]
+  id = "n4-10-kyo-2"
+
+    [activities.tokens.line]
+    kanji = "京都へ"
+    hiragana = "きょうとへ"
+    romaji = "tbd"
+    english = "to Kyoto"
+
+  [[activities.tokens]]
+  id = "n4-10-kyo-3"
+
+    [activities.tokens.line]
+    kanji = "行く"
+    hiragana = "いく"
+    romaji = "tbd"
+    english = "go"
+
+  [[activities.tokens]]
+  id = "n4-10-kyo-4"
+
+    [activities.tokens.line]
+    kanji = "予定です。"
+    hiragana = "よていです。"
+    romaji = "tbd"
+    english = "is scheduled."
+
+  [[activities.tokens]]
+  id = "n4-10-kyo-x"
+
+    [activities.tokens.line]
+    kanji = "つもりです。"
+    hiragana = "つもりです。"
+    romaji = "tbd"
+    english = "intend to."
+
+[[activities]]
+id = "n4-10-japan-builder"
+type = "sentence_builder"
+prompt = "Build_ I intend to go to Japan next month."
+solutionTokenIds = [ "n4-10-jp-1", "n4-10-jp-2", "n4-10-jp-3", "n4-10-jp-4" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "来月、日本へ行くつもりです。"
+  hiragana = "らいげつ、にほんへいくつもりです。"
+  romaji = "tbd"
+  english = "I intend to go to Japan next month."
+
+  [[activities.tokens]]
+  id = "n4-10-jp-1"
+
+    [activities.tokens.line]
+    kanji = "来月、"
+    hiragana = "らいげつ、"
+    romaji = "tbd"
+    english = "next month,"
+
+  [[activities.tokens]]
+  id = "n4-10-jp-2"
+
+    [activities.tokens.line]
+    kanji = "日本へ"
+    hiragana = "にほんへ"
+    romaji = "tbd"
+    english = "to Japan"
+
+  [[activities.tokens]]
+  id = "n4-10-jp-3"
+
+    [activities.tokens.line]
+    kanji = "行く"
+    hiragana = "いく"
+    romaji = "tbd"
+    english = "go"
+
+  [[activities.tokens]]
+  id = "n4-10-jp-4"
+
+    [activities.tokens.line]
+    kanji = "つもりです。"
+    hiragana = "つもりです。"
+    romaji = "tbd"
+    english = "intend to."
+
+  [[activities.tokens]]
+  id = "n4-10-jp-x"
+
+    [activities.tokens.line]
+    kanji = "予定です。"
+    hiragana = "よていです。"
+    romaji = "tbd"
+    english = "scheduled."
+
+[[activities]]
+id = "n4-10-change-particle"
+type = "particle_sniper"
+prompt = "Choose the particle: I changed [ ] the departure time."
+
+  [activities.target]
+  kanji = "出発の時間を変更しました。"
+  hiragana = "しゅっぱつのじかんをへんこうしました。"
+  romaji = "tbd"
+  english = "I changed the departure time."
+
+  [activities.beforeGap]
+  kanji = "出発の時間を"
+  hiragana = "しゅっぱつのじかんを"
+  romaji = "tbd"
+  english = "departure time (object)"
+
+  [activities.afterGap]
+  kanji = "変更しました。"
+  hiragana = "へんこうしました。"
+  romaji = "tbd"
+  english = "changed."
+
+  [[activities.choices]]
+  id = "n4-10-ch-p-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-10-ch-p-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-10-ch-p-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に marks destination/time."
+  feedback = "N/A"
+
+[[activities]]
+id = "n4-10-confirm-choice"
+type = "multiple_choice"
+prompt = "Which is the correct way to ask to confirm the arrival time?"
+
+  [[activities.options]]
+  id = "n4-10-con-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "到着の予定を確認してください。"
+    hiragana = "とうちゃくのよていをかくにんしてください。"
+    romaji = "tbd"
+    english = "Please confirm the arrival schedule."
+
+  [[activities.options]]
+  id = "n4-10-con-c-1"
+  isCorrect = false
+  feedback = "This doesn't make sense."
+
+    [activities.options.choice]
+    kanji = "到着の予定をしてください。"
+    hiragana = "とうちゃくのよていをしてください。"
+    romaji = "tbd"
+    english = "Please do the arrival schedule."
+
+  [[activities.options]]
+  id = "n4-10-con-c-2"
+  isCorrect = false
+  feedback = "This is a statement of intent, not a request."
+
+    [activities.options.choice]
+    kanji = "到着の予定を確認します。"
+    hiragana = "とうちゃくのよていをかくにんします。"
+    romaji = "tbd"
+    english = "I will confirm the arrival schedule."
+
+  [activities.listeningCue]
+  kanji = "到着の予定を確認してください。"
+  hiragana = "とうちゃくのよていをかくにんしてください。"
+  romaji = "tbd"
+  english = "Please confirm the arrival schedule."
+
+[[activities]]
+id = "n4-10-itinerary-builder"
+type = "sentence_builder"
+prompt = "Build_ The itinerary has been decided."
+solutionTokenIds = [ "n4-10-it-1", "n4-10-it-2" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "日程が決まりました。"
+  hiragana = "にっていがきまりました。"
+  romaji = "tbd"
+  english = "The itinerary has been decided."
+
+  [[activities.tokens]]
+  id = "n4-10-it-1"
+
+    [activities.tokens.line]
+    kanji = "日程が"
+    hiragana = "にっていが"
+    romaji = "tbd"
+    english = "itinerary (subject)"
+
+  [[activities.tokens]]
+  id = "n4-10-it-2"
+
+    [activities.tokens.line]
+    kanji = "決まりました。"
+    hiragana = "きまりました。"
+    romaji = "tbd"
+    english = "was decided."
+
+  [[activities.tokens]]
+  id = "n4-10-it-x"
+
+    [activities.tokens.line]
+    kanji = "決まります。"
+    hiragana = "きまります。"
+    romaji = "tbd"
+    english = "will be decided."
+
+[[activities]]
+id = "n4-10-flight-choice"
+type = "multiple_choice"
+prompt = "Choose the correct sentence for 'The flight time has been changed'."
+
+  [[activities.options]]
+  id = "n4-10-fl-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "飛行機の時間が変更になりました。"
+    hiragana = "ひこうきのじかんがへんこうになりました。"
+    romaji = "tbd"
+    english = "The flight time has been changed."
+
+  [[activities.options]]
+  id = "n4-10-fl-c-1"
+  isCorrect = false
+  feedback = "This doesn't use the passive/resultative form correctly for a change that occurred."
+
+    [activities.options.choice]
+    kanji = "飛行機の時間が変更します。"
+    hiragana = "ひこうきのじかんがへんこうします。"
+    romaji = "tbd"
+    english = "The flight time changes."
+
+  [[activities.options]]
+  id = "n4-10-fl-c-2"
+  isCorrect = false
+  feedback = "The airplane itself didn't change, the time did."
+
+    [activities.options.choice]
+    kanji = "飛行機が変更になりました。"
+    hiragana = "ひこうきがへんこうになりました。"
+    romaji = "tbd"
+    english = "The airplane has been changed."
+
+  [activities.listeningCue]
+  kanji = "飛行機の時間が変更になりました。"
+  hiragana = "ひこうきのじかんがへんこうになりました。"
+  romaji = "tbd"
+  english = "The flight time has been changed."
+
+[[activities]]
+id = "n4-10-confirm-builder"
+type = "sentence_builder"
+prompt = "Build_ I will confirm the plan."
+solutionTokenIds = [ "n4-10-cf-1", "n4-10-cf-2", "n4-10-cf-3" ]
+feedback = "Good."
+
+  [activities.target]
+  kanji = "予定を確認します。"
+  hiragana = "よていをかくにんします。"
+  romaji = "tbd"
+  english = "I will confirm the plan."
+
+  [[activities.tokens]]
+  id = "n4-10-cf-1"
+
+    [activities.tokens.line]
+    kanji = "予定を"
+    hiragana = "よていを"
+    romaji = "tbd"
+    english = "plan (object)"
+
+  [[activities.tokens]]
+  id = "n4-10-cf-2"
+
+    [activities.tokens.line]
+    kanji = "確認"
+    hiragana = "かくにん"
+    romaji = "tbd"
+    english = "confirmation"
+
+  [[activities.tokens]]
+  id = "n4-10-cf-3"
+
+    [activities.tokens.line]
+    kanji = "します。"
+    hiragana = "します。"
+    romaji = "tbd"
+    english = "will do."
+
+  [[activities.tokens]]
+  id = "n4-10-cf-x"
+
+    [activities.tokens.line]
+    kanji = "します。"
+    hiragana = "します。"
+    romaji = "tbd"
+    english = "do."
+
+[[activities]]
+id = "n4-10-next-week-builder"
+type = "sentence_builder"
+prompt = "Build_ I intend to go on a trip next week."
+solutionTokenIds = [ "n4-10-nw-1", "n4-10-nw-2", "n4-10-nw-3", "n4-10-nw-4" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "来週、旅行に行くつもりです。"
+  hiragana = "らいしゅう、りょこうにいくつもりです。"
+  romaji = "tbd"
+  english = "I intend to go on a trip next week."
+
+  [[activities.tokens]]
+  id = "n4-10-nw-1"
+
+    [activities.tokens.line]
+    kanji = "来週、"
+    hiragana = "らいしゅう、"
+    romaji = "tbd"
+    english = "next week,"
+
+  [[activities.tokens]]
+  id = "n4-10-nw-2"
+
+    [activities.tokens.line]
+    kanji = "旅行に"
+    hiragana = "りょこうに"
+    romaji = "tbd"
+    english = "on a trip"
+
+  [[activities.tokens]]
+  id = "n4-10-nw-3"
+
+    [activities.tokens.line]
+    kanji = "行く"
+    hiragana = "いく"
+    romaji = "tbd"
+    english = "go"
+
+  [[activities.tokens]]
+  id = "n4-10-nw-4"
+
+    [activities.tokens.line]
+    kanji = "つもりです。"
+    hiragana = "つもりです。"
+    romaji = "tbd"
+    english = "intend to."
+
+  [[activities.tokens]]
+  id = "n4-10-nw-x"
+
+    [activities.tokens.line]
+    kanji = "予定です。"
+    hiragana = "よていです。"
+    romaji = "tbd"
+    english = "scheduled."
+
+[[activities]]
+id = "n4-10-departure-builder"
+type = "sentence_builder"
+prompt = "Build_ Departure is at 10:00."
+solutionTokenIds = [ "n4-10-dp-1", "n4-10-dp-2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "出発は十時です。"
+  hiragana = "しゅっぱつはじゅうじです。"
+  romaji = "tbd"
+  english = "Departure is at 10:00."
+
+  [[activities.tokens]]
+  id = "n4-10-dp-1"
+
+    [activities.tokens.line]
+    kanji = "出発は"
+    hiragana = "しゅっぱつは"
+    romaji = "tbd"
+    english = "departure (topic)"
+
+  [[activities.tokens]]
+  id = "n4-10-dp-2"
+
+    [activities.tokens.line]
+    kanji = "十時です。"
+    hiragana = "じゅうじです。"
+    romaji = "tbd"
+    english = "is 10:00."
+
+  [[activities.tokens]]
+  id = "n4-10-dp-x"
+
+    [activities.tokens.line]
+    kanji = "九時です。"
+    hiragana = "くじです。"
+    romaji = "tbd"
+    english = "is 9:00."
+
+[[activities]]
+id = "n4-10-arrival-choice"
+type = "multiple_choice"
+prompt = "Which sentence says 'Arrival is at 3:00'?"
+
+  [[activities.options]]
+  id = "n4-10-ar-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "到着は三時です。"
+    hiragana = "とうちゃくはさんじです。"
+    romaji = "tbd"
+    english = "Arrival is at 3:00."
+
+  [[activities.options]]
+  id = "n4-10-ar-c-1"
+  isCorrect = false
+  feedback = "This is departure, not arrival."
+
+    [activities.options.choice]
+    kanji = "出発は三時です。"
+    hiragana = "しゅっぱつはさんじです。"
+    romaji = "tbd"
+    english = "Departure is at 3:00."
+
+  [[activities.options]]
+  id = "n4-10-ar-c-2"
+  isCorrect = false
+  feedback = "While correct, it's not the sentence given."
+
+    [activities.options.choice]
+    kanji = "三時に到着します。"
+    hiragana = "さんじにとうちゃくします。"
+    romaji = "tbd"
+    english = "I will arrive at 3:00."
+
+  [activities.listeningCue]
+  kanji = "到着は三時です。"
+  hiragana = "とうちゃくはさんじです。"
+  romaji = "tbd"
+  english = "Arrival is at 3:00."
+
+[[grammarDetails]]
+pattern = "～予定です"
+meaning = "To be scheduled to..."
+
+  [grammarDetails.example]
+  kanji = "明日、京都へ行く予定です。"
+  hiragana = "あした、きょうとへいくよていです。"
+  romaji = "tbd"
+  english = "I am scheduled to go to Kyoto tomorrow."
+
+[[grammarDetails]]
+pattern = "～つもりです"
+meaning = "Intend to..."
+
+  [grammarDetails.example]
+  kanji = "来月、日本へ行くつもりです。"
+  hiragana = "らいげつ、にほんへいくつもりです。"
+  romaji = "tbd"
+  english = "I intend to go to Japan next month."
+
+[[practiceLines]]
+kanji = "明日、京都へ行く予定です。"
+hiragana = "あした、きょうとへいくよていです。"
+romaji = "tbd"
+english = "I am scheduled to go to Kyoto tomorrow."
+
+[[practiceLines]]
+kanji = "来月、日本へ行くつもりです。"
+hiragana = "らいげつ、にほんへいくつもりです。"
+romaji = "tbd"
+english = "I intend to go to Japan next month."
+
+[[practiceLines]]
+kanji = "出発の時間を変更しました。"
+hiragana = "しゅっぱつのじかんをへんこうしました。"
+romaji = "tbd"
+english = "I changed the departure time."
+
+[[practiceLines]]
+kanji = "到着の予定を確認してください。"
+hiragana = "とうちゃくのよていをかくにんしてください。"
+romaji = "tbd"
+english = "Please confirm the arrival schedule."
+
+[[practiceLines]]
+kanji = "日程が決まりました。"
+hiragana = "にっていがきまりました。"
+romaji = "tbd"
+english = "The itinerary has been decided."
+
+[[practiceLines]]
+kanji = "飛行機の時間が変更になりました。"
+hiragana = "ひこうきのじかんがへんこうになりました。"
+romaji = "tbd"
+english = "The flight time has been changed."
+
+[[practiceLines]]
+kanji = "予定を確認します。"
+hiragana = "よていをかくにんします。"
+romaji = "tbd"
+english = "I will confirm the plan."
+
+[[practiceLines]]
+kanji = "来週、旅行に行くつもりです。"
+hiragana = "らいしゅう、りょこうにいくつもりです。"
+romaji = "tbd"
+english = "I intend to go on a trip next week."
+
+[[practiceLines]]
+kanji = "出発は十時です。"
+hiragana = "しゅっぱつはじゅうじです。"
+romaji = "tbd"
+english = "Departure is at 10:00."
+
+[[practiceLines]]
+kanji = "到着は三時です。"
+hiragana = "とうちゃくはさんじです。"
+romaji = "tbd"
+english = "Arrival is at 3:00."

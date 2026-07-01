@@ -1,0 +1,652 @@
+id = "N5-42"
+level = "N5"
+title = "Taxi Basics (タクシーの基本)"
+scenario = "You are taking a taxi and need to tell the driver where you want to go."
+canDoStatements = [
+  "Request to go to a certain destination.",
+  "Use basic spatial terms to guide a driver."
+]
+culturalNotes = [
+  "In Japan, taxi doors are operated by the driver. You do not need to open or close them yourself."
+]
+grammarPoints = [ "～までお願いします" ]
+
+[[vocabulary]]
+kanji = "タクシー"
+hiragana = "たくしー"
+romaji = "takushii"
+english = "taxi"
+
+[[vocabulary]]
+kanji = "住所"
+hiragana = "じゅうしょ"
+romaji = "juusho"
+english = "address"
+
+[[vocabulary]]
+kanji = "ここ"
+hiragana = "ここ"
+romaji = "koko"
+english = "here"
+
+[[vocabulary]]
+kanji = "そこ"
+hiragana = "そこ"
+romaji = "soko"
+english = "there"
+
+[[vocabulary]]
+kanji = "まで"
+hiragana = "まで"
+romaji = "made"
+english = "until / to"
+
+[[vocabulary]]
+kanji = "お願いします"
+hiragana = "おねがいします"
+romaji = "o negai shimasu"
+english = "please"
+
+[[vocabulary]]
+kanji = "駅"
+hiragana = "えき"
+romaji = "eki"
+english = "station"
+
+[[vocabulary]]
+kanji = "ホテル"
+hiragana = "ほてる"
+romaji = "hoteru"
+english = "hotel"
+
+[[vocabulary]]
+kanji = "コンビニ"
+hiragana = "こんびに"
+romaji = "konbini"
+english = "convenience store"
+
+[[vocabulary]]
+kanji = "デパート"
+hiragana = "でぱーと"
+romaji = "depaato"
+english = "department store"
+
+[[vocabulary]]
+kanji = "公園"
+hiragana = "こうえん"
+romaji = "kouen"
+english = "park"
+
+[[vocabulary]]
+kanji = "レストラン"
+hiragana = "れすとらん"
+romaji = "resutoran"
+english = "restaurant"
+
+[[vocabulary]]
+kanji = "図書館"
+hiragana = "としょかん"
+romaji = "toshokan"
+english = "library"
+
+[[vocabulary]]
+kanji = "学校"
+hiragana = "がっこう"
+romaji = "gakkou"
+english = "school"
+
+[[vocabulary]]
+kanji = "病院"
+hiragana = "びょういん"
+romaji = "byouin"
+english = "hospital"
+
+[[vocabulary]]
+kanji = "スーパー"
+hiragana = "すーぱー"
+romaji = "suupaa"
+english = "supermarket"
+
+[[vocabulary]]
+kanji = "空港"
+hiragana = "くうこう"
+romaji = "kuukou"
+english = "airport"
+
+[[activities]]
+id = "n5-42-taxi-destination-builder"
+type = "sentence_builder"
+prompt = 'Build_ the sentence_ "To the station, please."'
+solutionTokenIds = [ "n5-42-tok-eki", "n5-42-tok-made", "n5-42-tok-onegaishimasu" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "駅までお願いします。"
+  hiragana = "えきまでおねがいします。"
+  romaji = "eki madeo negai shimasu."
+  english = "To the station, please."
+
+  [[activities.tokens]]
+  id = "n5-42-tok-eki"
+
+    [activities.tokens.line]
+    kanji = "駅"
+    hiragana = "えき"
+    romaji = "eki"
+    english = "station"
+
+  [[activities.tokens]]
+  id = "n5-42-tok-made"
+
+    [activities.tokens.line]
+    kanji = "まで"
+    hiragana = "まで"
+    romaji = "made"
+    english = "to"
+
+  [[activities.tokens]]
+  id = "n5-42-tok-onegaishimasu"
+
+    [activities.tokens.line]
+    kanji = "お願いします"
+    hiragana = "おねがいします"
+    romaji = "o negai shimasu"
+    english = "please"
+
+[[activities]]
+id = "n5-42-hotel-builder"
+type = "sentence_builder"
+prompt = 'Build_ the sentence_ "To the hotel, please."'
+solutionTokenIds = [
+  "n5-42-tok-hoteru",
+  "n5-42-tok-made",
+  "n5-42-tok-onegaishimasu"
+]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "ホテルまでお願いします。"
+  hiragana = "ほてるまでおねがいします。"
+  romaji = "hoteru madeo negai shimasu."
+  english = "To the hotel, please."
+
+  [[activities.tokens]]
+  id = "n5-42-tok-hoteru"
+
+    [activities.tokens.line]
+    kanji = "ホテル"
+    hiragana = "ほてる"
+    romaji = "hoteru"
+    english = "hotel"
+
+  [[activities.tokens]]
+  id = "n5-42-tok-made"
+
+    [activities.tokens.line]
+    kanji = "まで"
+    hiragana = "まで"
+    romaji = "made"
+    english = "to"
+
+  [[activities.tokens]]
+  id = "n5-42-tok-onegaishimasu"
+
+    [activities.tokens.line]
+    kanji = "お願いします"
+    hiragana = "おねがいします"
+    romaji = "o negai shimasu"
+    english = "please"
+
+[[activities]]
+id = "n5-42-convenience-store-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that says "To the convenience store, please."'
+
+  [[activities.options]]
+  id = "n5-42-convini-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "コンビニまでお願いします。"
+    hiragana = "こんびにまでおねがいします。"
+    romaji = "konbini madeo negai shimasu."
+    english = "To the convenience store, please."
+
+  [[activities.options]]
+  id = "n5-42-convini-distractor-1"
+  isCorrect = false
+  feedback = "Using (は) instead of (まで) changes the meaning."
+
+    [activities.options.choice]
+    kanji = "コンビニはお願いします。"
+    hiragana = "こんびにはおねがいします。"
+    romaji = "konbini hao negai shimasu."
+    english = "As for the convenience store, please."
+
+  [[activities.options]]
+  id = "n5-42-convini-distractor-2"
+  isCorrect = false
+  feedback = "This is just a statement."
+
+    [activities.options.choice]
+    kanji = "コンビニです。"
+    hiragana = "こんびにです。"
+    romaji = "konbini desu."
+    english = "It is a convenience store."
+
+[[activities]]
+id = "n5-42-destination-particle"
+type = "particle_sniper"
+prompt = "Select the correct particle."
+
+  [activities.target]
+  kanji = "駅までお願いします。"
+  hiragana = "えきまでおねがいします。"
+  romaji = "eki madeo negai shimasu."
+  english = "To the station, please."
+
+  [activities.beforeGap]
+  kanji = "駅"
+  hiragana = "えき"
+  romaji = "eki"
+  english = "station"
+
+  [activities.afterGap]
+  kanji = "お願いします。"
+  hiragana = "おねがいします。"
+  romaji = "o negai shimasu."
+  english = "please"
+
+  [[activities.choices]]
+  id = "n5-42-sniper-made"
+  particle = "まで"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "まで marks the destination."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n5-42-sniper-wa"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Not quite."
+
+  [[activities.choices]]
+  id = "n5-42-sniper-o"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the direct object."
+  feedback = "Try again."
+
+[[activities]]
+id = "n5-42-address-choice"
+type = "multiple_choice"
+prompt = 'Which sentence says "The address is there"?'
+
+  [[activities.options]]
+  id = "n5-42-address-soko-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "住所はそこです。"
+    hiragana = "じゅうしょはそこです。"
+    romaji = "juusho hasokodesu."
+    english = "The address is there."
+
+  [[activities.options]]
+  id = "n5-42-address-soko-distractor-1"
+  isCorrect = false
+  feedback = 'This says "here" instead of "there".'
+
+    [activities.options.choice]
+    kanji = "住所はここです。"
+    hiragana = "じゅうしょはここです。"
+    romaji = "juusho hakokodesu."
+    english = "The address is here."
+
+  [[activities.options]]
+  id = "n5-42-address-soko-distractor-2"
+  isCorrect = false
+  feedback = "That doesn't make sense!"
+
+    [activities.options.choice]
+    kanji = "住所はタクシーです。"
+    hiragana = "じゅうしょはたくしーです。"
+    romaji = "juusho ha takushii desu."
+    english = "The address is a taxi."
+
+[[activities]]
+id = "n5-42-restaurant-builder"
+type = "sentence_builder"
+prompt = 'Build_ the sentence_ "To the restaurant, please."'
+solutionTokenIds = [
+  "n5-42-tok-resutoran",
+  "n5-42-tok-made",
+  "n5-42-tok-onegaishimasu"
+]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "レストランまでお願いします。"
+  hiragana = "れすとらんまでおねがいします。"
+  romaji = "resutoran madeo negai shimasu."
+  english = "To the restaurant, please."
+
+  [[activities.tokens]]
+  id = "n5-42-tok-resutoran"
+
+    [activities.tokens.line]
+    kanji = "レストラン"
+    hiragana = "れすとらん"
+    romaji = "resutoran"
+    english = "restaurant"
+
+  [[activities.tokens]]
+  id = "n5-42-tok-made"
+
+    [activities.tokens.line]
+    kanji = "まで"
+    hiragana = "まで"
+    romaji = "made"
+    english = "to"
+
+  [[activities.tokens]]
+  id = "n5-42-tok-onegaishimasu"
+
+    [activities.tokens.line]
+    kanji = "お願いします"
+    hiragana = "おねがいします"
+    romaji = "o negai shimasu"
+    english = "please"
+
+[[activities]]
+id = "n5-42-library-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that says "To the library, please."'
+
+  [[activities.options]]
+  id = "n5-42-library-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "図書館までお願いします。"
+    hiragana = "としょかんまでおねがいします。"
+    romaji = "toshokan madeo negai shimasu."
+    english = "To the library, please."
+
+  [[activities.options]]
+  id = "n5-42-library-distractor-1"
+  isCorrect = false
+  feedback = "This asks for the location, not to go there."
+
+    [activities.options.choice]
+    kanji = "図書館はどこですか。"
+    hiragana = "としょかんはどこですか。"
+    romaji = "toshokan hadokodesuka."
+    english = "Where is the library?"
+
+  [[activities.options]]
+  id = "n5-42-library-distractor-2"
+  isCorrect = false
+  feedback = "This is a statement of existence."
+
+    [activities.options.choice]
+    kanji = "図書館があります。"
+    hiragana = "としょかんがあります。"
+    romaji = "toshokan gaarimasu."
+    english = "There is a library."
+
+[[activities]]
+id = "n5-42-school-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle."
+
+  [activities.target]
+  kanji = "学校までお願いします。"
+  hiragana = "がっこうまでおねがいします。"
+  romaji = "gakkou madeo negai shimasu."
+  english = "To the school, please."
+
+  [activities.beforeGap]
+  kanji = "学校"
+  hiragana = "がっこう"
+  romaji = "gakkou"
+  english = "school"
+
+  [activities.afterGap]
+  kanji = "お願いします。"
+  hiragana = "おねがいします。"
+  romaji = "o negai shimasu."
+  english = "please"
+
+  [[activities.choices]]
+  id = "n5-42-sniper-made"
+  particle = "まで"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "まで marks the destination."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n5-42-sniper-wa"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n5-42-sniper-o"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the direct object."
+  feedback = "Try again."
+
+[[activities]]
+id = "n5-42-hospital-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that says "To the hospital, please."'
+
+  [[activities.options]]
+  id = "n5-42-hospital-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "病院までお願いします。"
+    hiragana = "びょういんまでおねがいします。"
+    romaji = "byouin madeo negai shimasu."
+    english = "To the hospital, please."
+
+  [[activities.options]]
+  id = "n5-42-hospital-distractor-1"
+  isCorrect = false
+  feedback = "This asks where it is."
+
+    [activities.options.choice]
+    kanji = "病院はどこですか。"
+    hiragana = "びょういんはどこですか。"
+    romaji = "byouin hadokodesuka."
+    english = "Where is the hospital?"
+
+  [[activities.options]]
+  id = "n5-42-hospital-distractor-2"
+  isCorrect = false
+  feedback = "This is just a statement."
+
+    [activities.options.choice]
+    kanji = "病院です。"
+    hiragana = "びょういんです。"
+    romaji = "byouin desu."
+    english = "It is a hospital."
+
+[[activities]]
+id = "n5-42-airport-builder"
+type = "sentence_builder"
+prompt = 'Build_ the sentence_ "To the airport, please."'
+solutionTokenIds = [
+  "n5-42-tok-kuukou",
+  "n5-42-tok-made",
+  "n5-42-tok-onegaishimasu"
+]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "空港までお願いします。"
+  hiragana = "くうこうまでおねがいします。"
+  romaji = "kuukou madeo negai shimasu."
+  english = "To the airport, please."
+
+  [[activities.tokens]]
+  id = "n5-42-tok-kuukou"
+
+    [activities.tokens.line]
+    kanji = "空港"
+    hiragana = "くうこう"
+    romaji = "kuukou"
+    english = "airport"
+
+  [[activities.tokens]]
+  id = "n5-42-tok-made"
+
+    [activities.tokens.line]
+    kanji = "まで"
+    hiragana = "まで"
+    romaji = "made"
+    english = "to"
+
+  [[activities.tokens]]
+  id = "n5-42-tok-onegaishimasu"
+
+    [activities.tokens.line]
+    kanji = "お願いします"
+    hiragana = "おねがいします"
+    romaji = "o negai shimasu"
+    english = "please"
+
+[[activities]]
+id = "n5-42-supermarket-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that says "To the supermarket, please."'
+
+  [[activities.options]]
+  id = "n5-42-super-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "スーパーまでお願いします。"
+    hiragana = "すーぱーまでおねがいします。"
+    romaji = "suupaa madeo negai shimasu."
+    english = "To the supermarket, please."
+
+  [[activities.options]]
+  id = "n5-42-super-distractor-1"
+  isCorrect = false
+  feedback = "This asks where it is."
+
+    [activities.options.choice]
+    kanji = "スーパーはどこですか。"
+    hiragana = "すーぱーはどこですか。"
+    romaji = "suupaa hadokodesuka."
+    english = "Where is the supermarket?"
+
+  [[activities.options]]
+  id = "n5-42-super-distractor-2"
+  isCorrect = false
+  feedback = "This is a statement of existence."
+
+    [activities.options.choice]
+    kanji = "スーパーがあります。"
+    hiragana = "すーぱーがあります。"
+    romaji = "suupaa gaarimasu."
+    english = "There is a supermarket."
+
+[[grammarDetails]]
+pattern = "～までお願いします"
+meaning = "A polite way to request travel to a certain destination."
+
+  [grammarDetails.example]
+  kanji = "駅までお願いします。"
+  hiragana = "えきまでおねがいします。"
+  romaji = "eki madeo negai shimasu."
+  english = "To the station, please."
+
+[[practiceLines]]
+kanji = "ここまでお願いします。"
+hiragana = "ここまでおねがいします。"
+romaji = "kokomadeo negai shimasu."
+english = "To here, please."
+
+[[practiceLines]]
+kanji = "住所はここです。"
+hiragana = "じゅうしょはここです。"
+romaji = "juusho hakokodesu."
+english = "The address is here."
+
+[[practiceLines]]
+kanji = "ホテルまでお願いします。"
+hiragana = "ほてるまでおねがいします。"
+romaji = "hoteru madeo negai shimasu."
+english = "To the hotel, please."
+
+[[practiceLines]]
+kanji = "コンビニまでお願いします。"
+hiragana = "こんびにまでおねがいします。"
+romaji = "konbini madeo negai shimasu."
+english = "To the convenience store, please."
+
+[[practiceLines]]
+kanji = "デパートまでお願いします。"
+hiragana = "でぱーとまでおねがいします。"
+romaji = "depaato madeo negai shimasu."
+english = "To the department store, please."
+
+[[practiceLines]]
+kanji = "公園までお願いします。"
+hiragana = "こうえんまでおねがいします。"
+romaji = "kouen madeo negai shimasu."
+english = "To the park, please."
+
+[[practiceLines]]
+kanji = "レストランまでお願いします。"
+hiragana = "れすとらんまでおねがいします。"
+romaji = "resutoran madeo negai shimasu."
+english = "To the restaurant, please."
+
+[[practiceLines]]
+kanji = "図書館までお願いします。"
+hiragana = "としょかんまでおねがいします。"
+romaji = "toshokan madeo negai shimasu."
+english = "To the library, please."
+
+[[practiceLines]]
+kanji = "学校までお願いします。"
+hiragana = "がっこうまでおねがいします。"
+romaji = "gakkou madeo negai shimasu."
+english = "To the school, please."
+
+[[practiceLines]]
+kanji = "病院までお願いします。"
+hiragana = "びょういんまでおねがいします。"
+romaji = "byouin madeo negai shimasu."
+english = "To the hospital, please."
+
+[[practiceLines]]
+kanji = "スーパーまでお願いします。"
+hiragana = "すーぱーまでおねがいします。"
+romaji = "suupaa madeo negai shimasu."
+english = "To the supermarket, please."
+
+[[practiceLines]]
+kanji = "空港までお願いします。"
+hiragana = "くうこうまでおねがいします。"
+romaji = "kuukou madeo negai shimasu."
+english = "To the airport, please."

@@ -1,0 +1,654 @@
+id = "N4-25"
+level = "N4"
+title = "Experiences & Memories (経験と思い出)"
+scenario = "Talking about things you have done before or things you have never experienced."
+canDoStatements = [
+  "Express past experiences using ～たことがあります.",
+  "Say you have never done something using ～たことがありません.",
+  "Talk about past memories."
+]
+culturalNotes = [
+  "Sharing experiences is a great way to connect with people in Japan, especially about travel and food."
+]
+grammarPoints = [ "～たことがあります", "～たことがありません" ]
+
+[[vocabulary]]
+kanji = "経験"
+hiragana = "けいけん"
+romaji = "tbd"
+english = "experience"
+
+[[vocabulary]]
+kanji = "思い出"
+hiragana = "おもいで"
+romaji = "tbd"
+english = "memory"
+
+[[vocabulary]]
+kanji = "行く"
+hiragana = "いく"
+romaji = "tbd"
+english = "to go"
+
+[[vocabulary]]
+kanji = "食べる"
+hiragana = "たべる"
+romaji = "tbd"
+english = "to eat"
+
+[[vocabulary]]
+kanji = "見る"
+hiragana = "みる"
+romaji = "tbd"
+english = "to see"
+
+[[vocabulary]]
+kanji = "日本"
+hiragana = "にほん"
+romaji = "tbd"
+english = "Japan"
+
+[[vocabulary]]
+kanji = "旅行"
+hiragana = "りょこう"
+romaji = "tbd"
+english = "travel"
+
+[[vocabulary]]
+kanji = "富士山"
+hiragana = "ふじさん"
+romaji = "tbd"
+english = "Mt. Fuji"
+
+[[vocabulary]]
+kanji = "寿司"
+hiragana = "すし"
+romaji = "tbd"
+english = "sushi"
+
+[[vocabulary]]
+kanji = "映画"
+hiragana = "えいが"
+romaji = "tbd"
+english = "movie"
+
+[[activities]]
+id = "n4-25-ita-builder"
+type = "sentence_builder"
+prompt = "Build_ I have been to Japan."
+solutionTokenIds = [ "n4-25-it-1", "n4-25-it-2", "n4-25-it-3", "n4-25-it-4" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "日本へ行ったことがあります。"
+  hiragana = "にほんへいったことがあります。"
+  romaji = "tbd"
+  english = "I have been to Japan."
+
+  [[activities.tokens]]
+  id = "n4-25-it-1"
+
+    [activities.tokens.line]
+    kanji = "日本へ"
+    hiragana = "にほんへ"
+    romaji = "tbd"
+    english = "to Japan"
+
+  [[activities.tokens]]
+  id = "n4-25-it-2"
+
+    [activities.tokens.line]
+    kanji = "行った"
+    hiragana = "いった"
+    romaji = "tbd"
+    english = "went"
+
+  [[activities.tokens]]
+  id = "n4-25-it-3"
+
+    [activities.tokens.line]
+    kanji = "ことが"
+    hiragana = "ことが"
+    romaji = "tbd"
+    english = "experience (subject)"
+
+  [[activities.tokens]]
+  id = "n4-25-it-4"
+
+    [activities.tokens.line]
+    kanji = "あります。"
+    hiragana = "あります。"
+    romaji = "tbd"
+    english = "there is."
+
+  [[activities.tokens]]
+  id = "n4-25-it-x"
+
+    [activities.tokens.line]
+    kanji = "ありません。"
+    hiragana = "ありません。"
+    romaji = "tbd"
+    english = "there is not."
+
+[[activities]]
+id = "n4-25-tabeta-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I have never eaten sushi'?"
+
+  [[activities.options]]
+  id = "n4-25-tb-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "寿司を食べたことがありません。"
+    hiragana = "すしをたべたことがありません。"
+    romaji = "tbd"
+    english = "I have never eaten sushi."
+
+  [[activities.options]]
+  id = "n4-25-tb-c-1"
+  isCorrect = false
+  feedback = "This is the positive form."
+
+    [activities.options.choice]
+    kanji = "寿司を食べたことがあります。"
+    hiragana = "すしをたべたことがあります。"
+    romaji = "tbd"
+    english = "I have eaten sushi."
+
+  [[activities.options]]
+  id = "n4-25-tb-c-2"
+  isCorrect = false
+  feedback = "This is a simple present/future."
+
+    [activities.options.choice]
+    kanji = "寿司を食べます。"
+    hiragana = "すしをたべます。"
+    romaji = "tbd"
+    english = "I eat sushi."
+
+  [activities.listeningCue]
+  kanji = "寿司を食べたことがありません。"
+  hiragana = "すしをたべたことがありません。"
+  romaji = "tbd"
+  english = "I have never eaten sushi."
+
+[[activities]]
+id = "n4-25-mita-builder"
+type = "sentence_builder"
+prompt = "Build_ I have seen Mt. Fuji."
+solutionTokenIds = [ "n4-25-mi-1", "n4-25-mi-2", "n4-25-mi-3", "n4-25-mi-4" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "富士山を見たことがあります。"
+  hiragana = "ふじさんをみたことがあります。"
+  romaji = "tbd"
+  english = "I have seen Mt. Fuji."
+
+  [[activities.tokens]]
+  id = "n4-25-mi-1"
+
+    [activities.tokens.line]
+    kanji = "富士山を"
+    hiragana = "ふじさんを"
+    romaji = "tbd"
+    english = "Mt. Fuji (object)"
+
+  [[activities.tokens]]
+  id = "n4-25-mi-2"
+
+    [activities.tokens.line]
+    kanji = "見た"
+    hiragana = "みた"
+    romaji = "tbd"
+    english = "saw"
+
+  [[activities.tokens]]
+  id = "n4-25-mi-3"
+
+    [activities.tokens.line]
+    kanji = "ことが"
+    hiragana = "ことが"
+    romaji = "tbd"
+    english = "thing (subject)"
+
+  [[activities.tokens]]
+  id = "n4-25-mi-4"
+
+    [activities.tokens.line]
+    kanji = "あります。"
+    hiragana = "あります。"
+    romaji = "tbd"
+    english = "there is."
+
+  [[activities.tokens]]
+  id = "n4-25-mi-x"
+
+    [activities.tokens.line]
+    kanji = "ありません。"
+    hiragana = "ありません。"
+    romaji = "tbd"
+    english = "there is not."
+
+[[activities]]
+id = "n4-25-ryokou-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I have traveled'?"
+
+  [[activities.options]]
+  id = "n4-25-ry-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "旅行したことがあります。"
+    hiragana = "りょこうしたことがあります。"
+    romaji = "tbd"
+    english = "I have traveled."
+
+  [[activities.options]]
+  id = "n4-25-ry-c-1"
+  isCorrect = false
+  feedback = "This is future/habitual."
+
+    [activities.options.choice]
+    kanji = "旅行します。"
+    hiragana = "りょこうします。"
+    romaji = "tbd"
+    english = "I will travel."
+
+  [[activities.options]]
+  id = "n4-25-ry-c-2"
+  isCorrect = false
+  feedback = "This is past desire."
+
+    [activities.options.choice]
+    kanji = "旅行したかったです。"
+    hiragana = "りょこうしたかったです。"
+    romaji = "tbd"
+    english = "I wanted to travel."
+
+  [activities.listeningCue]
+  kanji = "旅行したことがあります。"
+  hiragana = "りょこうしたことがあります。"
+  romaji = "tbd"
+  english = "I have traveled."
+
+[[activities]]
+id = "n4-25-piano-builder"
+type = "sentence_builder"
+prompt = "Build_ I have played the piano."
+solutionTokenIds = [ "n4-25-pi-1", "n4-25-pi-2", "n4-25-pi-3", "n4-25-pi-4" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "ピアノを弾いたことがあります。"
+  hiragana = "ぴあのをひいたことがあります。"
+  romaji = "tbd"
+  english = "I have played the piano."
+
+  [[activities.tokens]]
+  id = "n4-25-pi-1"
+
+    [activities.tokens.line]
+    kanji = "ピアノを"
+    hiragana = "ぴあのを"
+    romaji = "tbd"
+    english = "piano (object)"
+
+  [[activities.tokens]]
+  id = "n4-25-pi-2"
+
+    [activities.tokens.line]
+    kanji = "弾いた"
+    hiragana = "ひいた"
+    romaji = "tbd"
+    english = "played"
+
+  [[activities.tokens]]
+  id = "n4-25-pi-3"
+
+    [activities.tokens.line]
+    kanji = "ことが"
+    hiragana = "ことが"
+    romaji = "tbd"
+    english = "experience (subject)"
+
+  [[activities.tokens]]
+  id = "n4-25-pi-4"
+
+    [activities.tokens.line]
+    kanji = "あります。"
+    hiragana = "あります。"
+    romaji = "tbd"
+    english = "there is."
+
+  [[activities.tokens]]
+  id = "n4-25-pi-x"
+
+    [activities.tokens.line]
+    kanji = "ありません。"
+    hiragana = "ありません。"
+    romaji = "tbd"
+    english = "there is not."
+
+[[activities]]
+id = "n4-25-kanji-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I have written kanji'?"
+
+  [[activities.options]]
+  id = "n4-25-ka-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "漢字を書いたことがあります。"
+    hiragana = "かんじをかいたことがあります。"
+    romaji = "tbd"
+    english = "I have written kanji."
+
+  [[activities.options]]
+  id = "n4-25-ka-c-1"
+  isCorrect = false
+  feedback = "This is a simple present/future."
+
+    [activities.options.choice]
+    kanji = "漢字を書きます。"
+    hiragana = "かんじをかきます。"
+    romaji = "tbd"
+    english = "I write kanji."
+
+  [[activities.options]]
+  id = "n4-25-ka-c-2"
+  isCorrect = false
+  feedback = "This is ability, not experience."
+
+    [activities.options.choice]
+    kanji = "漢字が書けます。"
+    hiragana = "かんじがかけます。"
+    romaji = "tbd"
+    english = "I can write kanji."
+
+  [activities.listeningCue]
+  kanji = "漢字を書いたことがあります。"
+  hiragana = "かんじをかいたことがあります。"
+  romaji = "tbd"
+  english = "I have written kanji."
+
+[[activities]]
+id = "n4-25-swim-builder"
+type = "sentence_builder"
+prompt = "Build_ I have swum."
+solutionTokenIds = [ "n4-25-sw-1", "n4-25-sw-2", "n4-25-sw-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "泳いだことがあります。"
+  hiragana = "およいだことがあります。"
+  romaji = "tbd"
+  english = "I have swum."
+
+  [[activities.tokens]]
+  id = "n4-25-sw-1"
+
+    [activities.tokens.line]
+    kanji = "泳いだ"
+    hiragana = "およいだ"
+    romaji = "tbd"
+    english = "swum"
+
+  [[activities.tokens]]
+  id = "n4-25-sw-2"
+
+    [activities.tokens.line]
+    kanji = "ことが"
+    hiragana = "ことが"
+    romaji = "tbd"
+    english = "thing (subject)"
+
+  [[activities.tokens]]
+  id = "n4-25-sw-3"
+
+    [activities.tokens.line]
+    kanji = "あります。"
+    hiragana = "あります。"
+    romaji = "tbd"
+    english = "there is."
+
+  [[activities.tokens]]
+  id = "n4-25-sw-x"
+
+    [activities.tokens.line]
+    kanji = "ありません。"
+    hiragana = "ありません。"
+    romaji = "tbd"
+    english = "there is not."
+
+[[activities]]
+id = "n4-25-never-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I have never gone even once'?"
+
+  [[activities.options]]
+  id = "n4-25-ne-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "一度も行ったことがありません。"
+    hiragana = "いちどもいったことがありません。"
+    romaji = "tbd"
+    english = "I have never gone even once."
+
+  [[activities.options]]
+  id = "n4-25-ne-c-1"
+  isCorrect = false
+  feedback = "This is the opposite."
+
+    [activities.options.choice]
+    kanji = "一度行きました。"
+    hiragana = "いちどいきました。"
+    romaji = "tbd"
+    english = "I went once."
+
+  [[activities.options]]
+  id = "n4-25-ne-c-2"
+  isCorrect = false
+  feedback = "This is the positive form."
+
+    [activities.options.choice]
+    kanji = "行ったことがあります。"
+    hiragana = "いったことがあります。"
+    romaji = "tbd"
+    english = "I have been there."
+
+  [activities.listeningCue]
+  kanji = "一度も行ったことがありません。"
+  hiragana = "いちどもいったことがありません。"
+  romaji = "tbd"
+  english = "I have never gone even once."
+
+[[activities]]
+id = "n4-25-movie-builder"
+type = "sentence_builder"
+prompt = "Build_ I have seen a movie."
+solutionTokenIds = [ "n4-25-mv-1", "n4-25-mv-2", "n4-25-mv-3", "n4-25-mv-4" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "映画を見たことがあります。"
+  hiragana = "えいがをみたことがあります。"
+  romaji = "tbd"
+  english = "I have seen a movie."
+
+  [[activities.tokens]]
+  id = "n4-25-mv-1"
+
+    [activities.tokens.line]
+    kanji = "映画を"
+    hiragana = "えいがを"
+    romaji = "tbd"
+    english = "a movie (object)"
+
+  [[activities.tokens]]
+  id = "n4-25-mv-2"
+
+    [activities.tokens.line]
+    kanji = "見た"
+    hiragana = "みた"
+    romaji = "tbd"
+    english = "saw"
+
+  [[activities.tokens]]
+  id = "n4-25-mv-3"
+
+    [activities.tokens.line]
+    kanji = "ことが"
+    hiragana = "ことが"
+    romaji = "tbd"
+    english = "thing (subject)"
+
+  [[activities.tokens]]
+  id = "n4-25-mv-4"
+
+    [activities.tokens.line]
+    kanji = "あります。"
+    hiragana = "あります。"
+    romaji = "tbd"
+    english = "there is."
+
+  [[activities.tokens]]
+  id = "n4-25-mv-x"
+
+    [activities.tokens.line]
+    kanji = "ありません。"
+    hiragana = "ありません。"
+    romaji = "tbd"
+    english = "there is not."
+
+[[activities]]
+id = "n4-25-sushi-choice"
+type = "multiple_choice"
+prompt = "If someone asks 'Have you eaten sushi?', how do you say 'I have eaten sushi'?"
+
+  [[activities.options]]
+  id = "n4-25-ss-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "寿司を食べたことがあります。"
+    hiragana = "すしをたべたことがあります。"
+    romaji = "tbd"
+    english = "I have eaten sushi."
+
+  [[activities.options]]
+  id = "n4-25-ss-c-1"
+  isCorrect = false
+  feedback = "This is a simple present/future."
+
+    [activities.options.choice]
+    kanji = "寿司を食べます。"
+    hiragana = "すしをたべます。"
+    romaji = "tbd"
+    english = "I eat sushi."
+
+  [[activities.options]]
+  id = "n4-25-ss-c-2"
+  isCorrect = false
+  feedback = "This is past tense, not experience."
+
+    [activities.options.choice]
+    kanji = "寿司を食べました。"
+    hiragana = "すしをたべました。"
+    romaji = "tbd"
+    english = "I ate sushi."
+
+  [activities.listeningCue]
+  kanji = "寿司を食べたことがあります。"
+  hiragana = "すしをたべたことがあります。"
+  romaji = "tbd"
+  english = "I have eaten sushi."
+
+[[grammarDetails]]
+pattern = "(Verb Ta-form) ことがあります"
+meaning = "Have experienced (doing something)."
+
+  [grammarDetails.example]
+  kanji = "日本へ行ったことがあります。"
+  hiragana = "にほんへいったことがあります。"
+  romaji = "tbd"
+  english = "I have been to Japan."
+
+[[grammarDetails]]
+pattern = "(Verb Ta-form) ことがありません"
+meaning = "Have never experienced (doing something)."
+
+  [grammarDetails.example]
+  kanji = "寿司を食べたことがありません。"
+  hiragana = "すしをたべたことがありません。"
+  romaji = "tbd"
+  english = "I have never eaten sushi."
+
+[[practiceLines]]
+kanji = "日本へ行ったことがあります。"
+hiragana = "にほんへいったことがあります。"
+romaji = "tbd"
+english = "I have been to Japan."
+
+[[practiceLines]]
+kanji = "寿司を食べたことがありません。"
+hiragana = "すしをたべたことがありません。"
+romaji = "tbd"
+english = "I have never eaten sushi."
+
+[[practiceLines]]
+kanji = "富士山を見たことがあります。"
+hiragana = "ふじさんをみたことがあります。"
+romaji = "tbd"
+english = "I have seen Mt. Fuji."
+
+[[practiceLines]]
+kanji = "映画を見たことがあります。"
+hiragana = "えいがをみたことがあります。"
+romaji = "tbd"
+english = "I have seen a movie."
+
+[[practiceLines]]
+kanji = "日本料理を食べたことがあります。"
+hiragana = "にほんりょうりをたべたことがあります。"
+romaji = "tbd"
+english = "I have eaten Japanese food."
+
+[[practiceLines]]
+kanji = "旅行したことがあります。"
+hiragana = "りょこうしたことがあります。"
+romaji = "tbd"
+english = "I have traveled."
+
+[[practiceLines]]
+kanji = "ピアノを弾いたことがあります。"
+hiragana = "ぴあのをひいたことがあります。"
+romaji = "tbd"
+english = "I have played the piano."
+
+[[practiceLines]]
+kanji = "漢字を書いたことがあります。"
+hiragana = "かんじをかいたことがあります。"
+romaji = "tbd"
+english = "I have written kanji."
+
+[[practiceLines]]
+kanji = "一度も行ったことがありません。"
+hiragana = "いちどもいったことがありません。"
+romaji = "tbd"
+english = "I have never gone even once."
+
+[[practiceLines]]
+kanji = "泳いだことがあります。"
+hiragana = "およいだことがあります。"
+romaji = "tbd"
+english = "I have swum."

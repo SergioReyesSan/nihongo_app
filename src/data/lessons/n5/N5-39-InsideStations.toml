@@ -1,0 +1,518 @@
+id = "N5-39"
+level = "N5"
+title = "Inside Stations (駅の中)"
+scenario = "You are navigating through a train station and looking for facilities."
+canDoStatements = [
+  "Identify common station facilities.",
+  "Understand location descriptions within a station."
+]
+culturalNotes = [
+  "Train stations in Japan are often very large and can contain shops, restaurants, and many different exits. Following signs is essential."
+]
+grammarPoints = [ "～にあります" ]
+
+[[vocabulary]]
+kanji = "改札"
+hiragana = "かいさつ"
+romaji = "kaisatsu"
+english = "ticket gate"
+
+[[vocabulary]]
+kanji = "ホーム"
+hiragana = "ほーむ"
+romaji = "hoomu"
+english = "platform"
+
+[[vocabulary]]
+kanji = "階段"
+hiragana = "かいだん"
+romaji = "kaidan"
+english = "stairs"
+
+[[vocabulary]]
+kanji = "エレベーター"
+hiragana = "えれべーたー"
+romaji = "erebeetaa"
+english = "elevator"
+
+[[vocabulary]]
+kanji = "トイレ"
+hiragana = "といれ"
+romaji = "toire"
+english = "toilet"
+
+[[vocabulary]]
+kanji = "出口"
+hiragana = "でぐち"
+romaji = "deguchi"
+english = "exit"
+
+[[activities]]
+id = "n5-39-station-facility-matrix"
+type = "reading_matrix"
+prompt = "Match the location description to the correct facility."
+
+  [[activities.passage]]
+  kanji = "階段は改札の隣にあります。"
+  hiragana = "かいだんはかいさつのとなりにあります。"
+  romaji = "kaidan ha kaisatsu no tonari niarimasu."
+  english = "The stairs are next to the ticket gate."
+
+  [[activities.questions]]
+  id = "n5-39-q1"
+  prompt = "Where are the stairs?"
+
+    [activities.questions.line]
+    kanji = "階段はどこにありますか？"
+    hiragana = "かいだんはどこにありますか？"
+    romaji = "kaidan hadokoniarimasuka ？"
+    english = "Where are the stairs?"
+
+    [[activities.questions.options]]
+    id = "correct-next-to-gate"
+    isCorrect = true
+    feedback = "Correct! The passage says 'kaisatsu no tonari'."
+
+      [activities.questions.options.choice]
+      kanji = "改札の隣"
+      hiragana = "かいさつのとなり"
+      romaji = "kaisatsu no tonari"
+      english = "Next to the ticket gate"
+
+    [[activities.questions.options]]
+    id = "wrong-on-platform"
+    isCorrect = false
+    feedback = "Incorrect. The passage says they are next to the gate."
+
+      [activities.questions.options.choice]
+      kanji = "ホームの上"
+      hiragana = "ほーむのうえ"
+      romaji = "hoomu no ue"
+      english = "On the platform"
+
+[[activities]]
+id = "n5-39-elevator-location-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "The elevator is on the platform."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "ホームにエレベーターがあります。"
+    hiragana = "ほーむにえれべーたーがあります。"
+    romaji = "hoomu ni erebeetaa gaarimasu."
+    english = "There is an elevator on the platform."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "ホームにエレベーターはどこですか。"
+    hiragana = "ほーむにえれべーたーはどこですか。"
+    romaji = "hoomu ni erebeetaa hadokodesuka."
+    english = "Where is the elevator on the platform? (Not a statement)"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "エレベーターがホームにあります。"
+    hiragana = "えれべーたーがほーむにあります。"
+    romaji = "erebeetaa ga hoomu niarimasu."
+    english = "The elevator is on the platform. (Grammatically okay, but not the target sentence)"
+
+[[activities]]
+id = "n5-39-toilet-location-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "The toilet is next to the ticket gate."'
+solutionTokenIds = [ "t1", "t2", "t3", "t4" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "トイレは改札の隣にあります。"
+  hiragana = "といれはかいさつのとなりにあります。"
+  romaji = "toire ha kaisatsu no tonari niarimasu."
+  english = "The toilet is next to the ticket gate."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "トイレは"
+    hiragana = "といれは"
+    romaji = "toire ha"
+    english = "the toilet is"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "改札の"
+    hiragana = "かいさつの"
+    romaji = "kaisatsu no"
+    english = "the ticket gate's"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "隣に"
+    hiragana = "となりに"
+    romaji = "tonari ni"
+    english = "next to"
+
+  [[activities.tokens]]
+  id = "t4"
+
+    [activities.tokens.line]
+    kanji = "あります"
+    hiragana = "あります"
+    romaji = "arimasu"
+    english = "exists."
+
+[[activities]]
+id = "n5-39-stairs-location-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "The stairs are over there."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "階段はあそこにあります。"
+    hiragana = "かいだんはあそこにあります。"
+    romaji = "kaidan haasokoniarimasu."
+    english = "The stairs are over there."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "階段はここにあります。"
+    hiragana = "かいだんはここにあります。"
+    romaji = "kaidan hakokoniarimasu."
+    english = "The stairs are here."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "階段はそこにあります。"
+    hiragana = "かいだんはそこにあります。"
+    romaji = "kaidan hasokoniarimasu."
+    english = "The stairs are there."
+
+[[activities]]
+id = "n5-39-exit-location-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "The exit is over there."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "出口はあそこにあります。"
+  hiragana = "でぐちはあそこにあります。"
+  romaji = "deguchi haasokoniarimasu."
+  english = "The exit is over there."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "出口は"
+    hiragana = "でぐちは"
+    romaji = "deguchi ha"
+    english = "the exit is"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "あそこに"
+    hiragana = "あそこに"
+    romaji = "asokoni"
+    english = "over there"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "あります"
+    hiragana = "あります"
+    romaji = "arimasu"
+    english = "exists."
+
+[[activities]]
+id = "n5-39-ticket-gate-location-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "Where is the ticket gate?"'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "改札はどこですか。"
+    hiragana = "かいさつはどこですか。"
+    romaji = "kaisatsu hadokodesuka."
+    english = "Where is the ticket gate?"
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "改札にあります。"
+    hiragana = "かいさつにあります。"
+    romaji = "kaisatsu niarimasu."
+    english = "It is at the ticket gate."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "改札はどこにありますか。"
+    hiragana = "かいさつはどこにありますか。"
+    romaji = "kaisatsu hadokoniarimasuka."
+    english = "Where is the ticket gate located? (Technically correct, but less common than 'doko desu ka' for simple questions)"
+
+[[activities]]
+id = "n5-39-platform-location-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "The platform is over there."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "ホームはあそこにあります。"
+    hiragana = "ほーむはあそこにあります。"
+    romaji = "hoomu haasokoniarimasu."
+    english = "The platform is over there."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "ホームはここにあります。"
+    hiragana = "ほーむはここにあります。"
+    romaji = "hoomu hakokoniarimasu."
+    english = "The platform is here."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "ホームにあります。"
+    hiragana = "ほーむにあります。"
+    romaji = "hoomu niarimasu."
+    english = "It is on the platform."
+
+[[activities]]
+id = "n5-39-where-is-stairs-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "Where are the stairs?"'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "階段はどこですか。"
+  hiragana = "かいだんはどこですか。"
+  romaji = "kaidan hadokodesuka."
+  english = "Where are the stairs?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "階段は"
+    hiragana = "かいだんは"
+    romaji = "kaidan ha"
+    english = "the stairs are"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "どこですか"
+    hiragana = "どこですか"
+    romaji = "dokodesuka"
+    english = "where?"
+
+[[activities]]
+id = "n5-39-where-is-toilet-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "Where is the toilet?"'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "トイレはどこですか。"
+    hiragana = "といれはどこですか。"
+    romaji = "toire hadokodesuka."
+    english = "Where is the toilet?"
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "トイレにあります。"
+    hiragana = "といれにあります。"
+    romaji = "toire niarimasu."
+    english = "It is in the toilet."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "トイレはどこにありますか。"
+    hiragana = "といれはどこにありますか。"
+    romaji = "toire hadokoniarimasuka."
+    english = "Where is the toilet located? (Technically correct, but less common)"
+
+[[activities]]
+id = "n5-39-station-facility-sniper"
+type = "particle_sniper"
+prompt = "Choose the correct particle to indicate the location of existence."
+
+  [activities.target]
+  kanji = "階段はあそこにあります。"
+  hiragana = "かいだんはあそこにあります。"
+  romaji = "kaidan haasokoniarimasu."
+  english = "The stairs are over there."
+
+  [activities.beforeGap]
+  kanji = "あそこに"
+  hiragana = "あそこに"
+  romaji = "asokoni"
+  english = "over there"
+
+  [activities.afterGap]
+  kanji = "あります。"
+  hiragana = "あります。"
+  romaji = "arimasu."
+  english = "exists."
+
+  [[activities.choices]]
+  id = "n5-39-station-facility-sniper-choice-0"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "に is used to indicate the location where something exists."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-39-station-facility-sniper-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is the object marker."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-39-station-facility-sniper-choice-2"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks a subject."
+  feedback = "N/A"
+
+[[grammarDetails]]
+pattern = "～にあります"
+meaning = "Indicates the existence of an inanimate object at a location."
+
+  [grammarDetails.example]
+  kanji = "階段はあそこにあります。"
+  hiragana = "かいだんはあそこにあります。"
+  romaji = "kaidan haasokoniarimasu."
+  english = "The stairs are over there."
+
+[[practiceLines]]
+kanji = "ホームにエレベーターがあります。"
+hiragana = "ほーむにえれべーたーがあります。"
+romaji = "hoomu ni erebeetaa gaarimasu."
+english = "There is an elevator on the platform."
+
+[[practiceLines]]
+kanji = "改札の近くにトイレがあります。"
+hiragana = "かいさつのちかくにといれがあります。"
+romaji = "kaisatsu no chikaku ni toire gaarimasu."
+english = "There is a toilet near the ticket gate."
+
+[[practiceLines]]
+kanji = "階段はあそこにあります。"
+hiragana = "かいだんはあそこにあります。"
+romaji = "kaidan haasokoniarimasu."
+english = "The stairs are over there."
+
+[[practiceLines]]
+kanji = "トイレはどこですか。"
+hiragana = "といれはどこですか。"
+romaji = "toire hadokodesuka."
+english = "Where is the toilet?"
+
+[[practiceLines]]
+kanji = "改札はどこですか。"
+hiragana = "かいさつはどこですか。"
+romaji = "kaisatsu hadokodesuka."
+english = "Where is the ticket gate?"
+
+[[practiceLines]]
+kanji = "出口はあそこにあります。"
+hiragana = "でぐちはあそこにあります。"
+romaji = "deguchi haasokoniarimasu."
+english = "The exit is over there."
+
+[[practiceLines]]
+kanji = "ホームに階段があります。"
+hiragana = "ほーむにかいだんがあります。"
+romaji = "hoomu ni kaidan gaarimasu."
+english = "There are stairs on the platform."
+
+[[practiceLines]]
+kanji = "エレベーターはどこですか。"
+hiragana = "えれべーたーはどこですか。"
+romaji = "erebeetaa hadokodesuka."
+english = "Where is the elevator?"
+
+[[practiceLines]]
+kanji = "トイレは改札の隣にあります。"
+hiragana = "といれはかいさつのとなりにあります。"
+romaji = "toire ha kaisatsu no tonari niarimasu."
+english = "The toilet is next to the ticket gate."
+
+[[practiceLines]]
+kanji = "ホームはあそこにあります。"
+hiragana = "ほーむはあそこにあります。"
+romaji = "hoomu haasokoniarimasu."
+english = "The platform is over there."

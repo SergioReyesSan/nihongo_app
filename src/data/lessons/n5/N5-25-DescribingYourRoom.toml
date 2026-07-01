@@ -1,0 +1,530 @@
+id = "N5-25"
+level = "N5"
+title = "Describing Your Room (部屋の説明)"
+scenario = "Using adjectives to describe the characteristics of a room."
+canDoStatements = [
+  "Use i-adjectives and na-adjectives with \"です\" to describe rooms.",
+  "Express qualities like size, brightness, and cleanliness."
+]
+culturalNotes = [
+  "A \"kirei\" (clean/beautiful) room is highly valued in Japanese culture."
+]
+
+[[vocabulary]]
+kanji = "広い"
+hiragana = "ひろい"
+romaji = "hiroi"
+english = "spacious/wide"
+
+[[vocabulary]]
+kanji = "狭い"
+hiragana = "せまい"
+romaji = "semai"
+english = "narrow/small"
+
+[[vocabulary]]
+kanji = "明るい"
+hiragana = "あかるい"
+romaji = "akarui"
+english = "bright"
+
+[[vocabulary]]
+kanji = "暗い"
+hiragana = "くらい"
+romaji = "kurai"
+english = "dark"
+
+[[vocabulary]]
+kanji = "きれい"
+hiragana = "きれい"
+romaji = "kirei"
+english = "clean/beautiful (na-adj)"
+
+[[vocabulary]]
+kanji = "静か"
+hiragana = "しずか"
+romaji = "shizuka"
+english = "quiet (na-adj)"
+
+[[vocabulary]]
+kanji = "大きい"
+hiragana = "おおきい"
+romaji = "ookii"
+english = "big"
+
+[[vocabulary]]
+kanji = "小さい"
+hiragana = "ちいさい"
+romaji = "chiisai"
+english = "small"
+
+[[vocabulary]]
+kanji = "新しい"
+hiragana = "あたらしい"
+romaji = "atarashii"
+english = "new"
+
+[[vocabulary]]
+kanji = "古い"
+hiragana = "ふるい"
+romaji = "furui"
+english = "old"
+
+[[activities]]
+id = "n5-25-adjective-choice"
+type = "multiple_choice"
+prompt = 'Which sentence means "The room is quiet"?'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = 'Correct! "静か" is a na-adjective, so it uses "です" directly.'
+
+    [activities.options.choice]
+    kanji = "部屋は静かです。"
+    hiragana = "へやはしずかです。"
+    romaji = "heya ha shizuka desu."
+    english = "The room is quiet."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = 'Incorrect. "静か" is a na-adjective, it does not follow i-adjective conjugation.'
+
+    [activities.options.choice]
+    kanji = "部屋は静いです。"
+    hiragana = "へやはしずいです。"
+    romaji = "heya ha sei idesu."
+    english = "The room is quiet. (Incorrect conjugation)"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = 'Incorrect. "明るい" means "bright".'
+
+    [activities.options.choice]
+    kanji = "部屋は明るいです。"
+    hiragana = "へやはあかるいです。"
+    romaji = "heya ha akarui desu."
+    english = "The room is bright. (Wrong adjective)"
+
+[[activities]]
+id = "n5-25-description-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "This room is narrow."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct! You described the room accurately."
+
+  [activities.target]
+  kanji = "この部屋は狭いです。"
+  hiragana = "このへやはせまいです。"
+  romaji = "kono heya ha semai desu."
+  english = "This room is narrow."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "この部屋は"
+    hiragana = "このへやは"
+    romaji = "kono heya ha"
+    english = "this room (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "狭いです"
+    hiragana = "せまいです"
+    romaji = "semai desu"
+    english = "is narrow"
+
+[[activities]]
+id = "n5-25-bright-choice"
+type = "multiple_choice"
+prompt = 'Which word means "bright"?'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "明るい"
+    hiragana = "あかるい"
+    romaji = "akarui"
+    english = "bright"
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "暗い"
+    hiragana = "くらい"
+    romaji = "kurai"
+    english = "dark"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "広い"
+    hiragana = "ひろい"
+    romaji = "hiroi"
+    english = "spacious"
+
+  [[activities.options]]
+  id = "distractor3"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "狭い"
+    hiragana = "せまい"
+    romaji = "semai"
+    english = "narrow"
+
+[[activities]]
+id = "n5-25-small-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "The room is small."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "部屋は小さいです。"
+  hiragana = "へやはちいさいです。"
+  romaji = "heya ha chiisai desu."
+  english = "The room is small."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "部屋は"
+    hiragana = "へやは"
+    romaji = "heya ha"
+    english = "room (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "小さいです"
+    hiragana = "ちいさいです"
+    romaji = "chiisai desu"
+    english = "is small"
+
+[[activities]]
+id = "n5-25-quiet-choice"
+type = "multiple_choice"
+prompt = 'Which word means "quiet"?'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "静か"
+    hiragana = "しずか"
+    romaji = "shizuka"
+    english = "quiet"
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "きれい"
+    hiragana = "きれい"
+    romaji = "kirei"
+    english = "clean"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "賑やか"
+    hiragana = "にぎやか"
+    romaji = "nigiyaka"
+    english = "lively"
+
+  [[activities.options]]
+  id = "distractor3"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "不便"
+    hiragana = "ふべん"
+    romaji = "fuben"
+    english = "inconvenient"
+
+[[activities]]
+id = "n5-25-new-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "The room is new."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "部屋は新しいです。"
+  hiragana = "へやはあたらしいです。"
+  romaji = "heya ha atarashii desu."
+  english = "The room is new."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "部屋は"
+    hiragana = "へやは"
+    romaji = "heya ha"
+    english = "room (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "新しいです"
+    hiragana = "あたらしいです"
+    romaji = "atarashii desu"
+    english = "is new"
+
+[[activities]]
+id = "n5-25-big-choice"
+type = "multiple_choice"
+prompt = 'Which word means "big"?'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "大きい"
+    hiragana = "おおきい"
+    romaji = "ookii"
+    english = "big"
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "小さい"
+    hiragana = "ちいさい"
+    romaji = "chiisai"
+    english = "small"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "広い"
+    hiragana = "ひろい"
+    romaji = "hiroi"
+    english = "spacious"
+
+  [[activities.options]]
+  id = "distractor3"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "狭い"
+    hiragana = "せまい"
+    romaji = "semai"
+    english = "narrow"
+
+[[activities]]
+id = "n5-25-dark-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "The room is dark."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "部屋は暗いです。"
+  hiragana = "へやはくらいです。"
+  romaji = "heya ha kurai desu."
+  english = "The room is dark."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "部屋は"
+    hiragana = "へやは"
+    romaji = "heya ha"
+    english = "room (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "暗いです"
+    hiragana = "くらいです"
+    romaji = "kurai desu"
+    english = "is dark"
+
+[[activities]]
+id = "n5-25-clean-choice"
+type = "multiple_choice"
+prompt = 'Which word means "clean"?'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "きれい"
+    hiragana = "きれい"
+    romaji = "kirei"
+    english = "clean"
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "静か"
+    hiragana = "しずか"
+    romaji = "shizuka"
+    english = "quiet"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "明るい"
+    hiragana = "あかるい"
+    romaji = "akarui"
+    english = "bright"
+
+  [[activities.options]]
+  id = "distractor3"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "広い"
+    hiragana = "ひろい"
+    romaji = "hiroi"
+    english = "spacious"
+
+[[activities]]
+id = "n5-25-narrow-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "The room is narrow."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "部屋は狭いです。"
+  hiragana = "へやはせまいです。"
+  romaji = "heya ha semai desu."
+  english = "The room is narrow."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "部屋は"
+    hiragana = "へやは"
+    romaji = "heya ha"
+    english = "room (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "狭いです"
+    hiragana = "せまいです"
+    romaji = "semai desu"
+    english = "is narrow"
+
+[[grammarDetails]]
+pattern = "形容詞 + です"
+meaning = "It is [adjective]."
+
+  [grammarDetails.example]
+  kanji = "部屋は広いです。"
+  hiragana = "へやはひろいです。"
+  romaji = "heya ha hiroi desu."
+  english = "The room is spacious."
+
+[[practiceLines]]
+kanji = "部屋は明るいです。"
+hiragana = "へやはあかるいです。"
+romaji = "heya ha akarui desu."
+english = "The room is bright."
+
+[[practiceLines]]
+kanji = "部屋はきれいです。"
+hiragana = "へやはきれいです。"
+romaji = "heya hakireidesu."
+english = "The room is clean."
+
+[[practiceLines]]
+kanji = "部屋は広いです。"
+hiragana = "へやはひろいです。"
+romaji = "heya ha hiroi desu."
+english = "The room is spacious."
+
+[[practiceLines]]
+kanji = "部屋は狭いです。"
+hiragana = "へやはせまいです。"
+romaji = "heya ha semai desu."
+english = "The room is narrow."
+
+[[practiceLines]]
+kanji = "部屋は暗いです。"
+hiragana = "へやはくらいです。"
+romaji = "heya ha kurai desu."
+english = "The room is dark."
+
+[[practiceLines]]
+kanji = "部屋は静かです。"
+hiragana = "へやはしずかです。"
+romaji = "heya ha shizuka desu."
+english = "The room is quiet."
+
+[[practiceLines]]
+kanji = "部屋は大きいです。"
+hiragana = "へやはおおきいです。"
+romaji = "heya ha ookii desu."
+english = "The room is big."
+
+[[practiceLines]]
+kanji = "部屋は小さいです。"
+hiragana = "へやはちいさいです。"
+romaji = "heya ha chiisai desu."
+english = "The room is small."
+
+[[practiceLines]]
+kanji = "部屋は新しいです。"
+hiragana = "へやはあたらしいです。"
+romaji = "heya ha atarashii desu."
+english = "The room is new."
+
+[[practiceLines]]
+kanji = "部屋は古いです。"
+hiragana = "へやはふるいです。"
+romaji = "heya ha furui desu."
+english = "The room is old."

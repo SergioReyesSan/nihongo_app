@@ -1,0 +1,842 @@
+id = "N5-08"
+level = "N5"
+title = "Daily Routine & Time (日常の習慣と時間)"
+scenario = "Learning how to talk about daily schedules, telling time, and using time particles."
+canDoStatements = [
+  "Tell the time.",
+  "Describe your daily routine using time and particles."
+]
+culturalNotes = [
+  "Japanese time uses \"ji\" for hours and \"fun/pun\" for minutes."
+]
+grammarPoints = [ "～に", "～から ～まで" ]
+
+[[vocabulary]]
+kanji = "起きる"
+hiragana = "おきる"
+romaji = "oki ru"
+english = "to wake up"
+
+[[vocabulary]]
+kanji = "寝る"
+hiragana = "ねる"
+romaji = "neru"
+english = "to sleep"
+
+[[vocabulary]]
+kanji = "行く"
+hiragana = "いく"
+romaji = "iku"
+english = "to go"
+
+[[vocabulary]]
+kanji = "学校"
+hiragana = "がっこう"
+romaji = "gakkou"
+english = "school"
+
+[[vocabulary]]
+kanji = "毎日"
+hiragana = "まいにち"
+romaji = "mainichi"
+english = "every day"
+
+[[vocabulary]]
+kanji = "何時"
+hiragana = "なんじ"
+romaji = "nanji"
+english = "what time"
+
+[[vocabulary]]
+kanji = "七時"
+hiragana = "しちじ"
+romaji = "shichiji"
+english = "7 o’clock"
+
+[[vocabulary]]
+kanji = "九時"
+hiragana = "くじ"
+romaji = "kuji"
+english = "9 o’clock"
+
+[[vocabulary]]
+kanji = "十一時"
+hiragana = "じゅういちじ"
+romaji = "juuichi toki"
+english = "11 o’clock"
+
+[[vocabulary]]
+kanji = "勉強する"
+hiragana = "べんきょうする"
+romaji = "benkyou suru"
+english = "to study"
+
+[[vocabulary]]
+kanji = "一時"
+hiragana = "いちじ"
+romaji = "ichiji"
+english = "1 o'clock"
+
+[[vocabulary]]
+kanji = "八時"
+hiragana = "はちじ"
+romaji = "hachi toki"
+english = "8 o'clock"
+
+[[vocabulary]]
+kanji = "五時"
+hiragana = "ごじ"
+romaji = "goji"
+english = "5 o'clock"
+
+[[vocabulary]]
+kanji = "十時"
+hiragana = "じゅうじ"
+romaji = "totoki"
+english = "10 o'clock"
+
+[[vocabulary]]
+kanji = "六時"
+hiragana = "ろくじ"
+romaji = "roku toki"
+english = "6 o'clock"
+
+[[vocabulary]]
+kanji = "三時"
+hiragana = "さんじ"
+romaji = "sanji"
+english = "3 o'clock"
+
+[[vocabulary]]
+kanji = "東京"
+hiragana = "とうきょう"
+romaji = "toukyou"
+english = "Tokyo"
+
+[[vocabulary]]
+kanji = "あります"
+hiragana = "あります"
+romaji = "arimasu"
+english = "there is/are"
+
+[[vocabulary]]
+kanji = "です"
+hiragana = "です"
+romaji = "desu"
+english = "is"
+
+[[vocabulary]]
+kanji = "から"
+hiragana = "から"
+romaji = "kara"
+english = "from"
+
+[[vocabulary]]
+kanji = "まで"
+hiragana = "まで"
+romaji = "made"
+english = "until"
+
+[[activities]]
+id = "n5-08-routine-builder"
+type = "sentence_builder"
+prompt = "Build_  I wake up at 7 o’clock every day."
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "毎日、七時に起きます。"
+  hiragana = "まいにち、しちじにおきます。"
+  romaji = "mainichi , shichiji ni oki masu."
+  english = "I wake up at 7 o’clock every day."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "毎日、"
+    hiragana = "まいにち、"
+    romaji = "mainichi ,"
+    english = "every day,"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "七時に"
+    hiragana = "しちじに"
+    romaji = "shichiji ni"
+    english = "at 7 o’clock"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "起きます。"
+    hiragana = "おきます。"
+    romaji = "oki masu."
+    english = "wake up."
+
+  [[activities.tokens]]
+  id = "t4"
+
+    [activities.tokens.line]
+    kanji = "寝ます。"
+    hiragana = "ねます。"
+    romaji = "nema su."
+    english = "sleep."
+
+[[activities]]
+id = "n5-08-time-choice"
+type = "multiple_choice"
+prompt = 'How do you say "It is 9 o’clock"?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct! 九時 (kuji) is 9 o’clock."
+
+    [activities.options.choice]
+    kanji = "九時です。"
+    hiragana = "くじです。"
+    romaji = "kuji desu."
+    english = "It is 9 o’clock."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. 分 (fun) means minutes."
+
+    [activities.options.choice]
+    kanji = "九分です。"
+    hiragana = "きゅうふんです。"
+    romaji = "kubu desu."
+    english = "It is 9 minutes."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. 人 (nin) is for counting people."
+
+    [activities.options.choice]
+    kanji = "九人です。"
+    hiragana = "きゅうにんです。"
+    romaji = "kyuu nin desu."
+    english = "It is 9 people."
+
+[[activities]]
+id = "n5-08-time-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for a specific time."
+
+  [activities.target]
+  kanji = "八時に学校へ行きます。"
+  hiragana = "はちじにがっこうへいきます。"
+  romaji = "hachi tokini gakkou he iki masu."
+  english = "I go to school at 8 o’clock."
+
+  [activities.beforeGap]
+  kanji = "八時"
+  hiragana = "はちじ"
+  romaji = "hachi toki"
+  english = "8 o’clock"
+
+  [activities.afterGap]
+  kanji = "学校へ行きます。"
+  hiragana = "がっこうへいきます。"
+  romaji = "gakkou he iki masu."
+  english = "go to school"
+
+  [[activities.choices]]
+  id = "n5-08-time-particle-choice-0"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "に marks the specific time."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-08-time-particle-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is for direct objects."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-08-time-particle-choice-2"
+  particle = "で"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "で marks a place or means."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-08-study-range"
+type = "sentence_builder"
+prompt = "Build_  I study from 9:00 to 11:00."
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "九時から十一時まで勉強します。"
+  hiragana = "くじからじゅういちじまでべんきょうします。"
+  romaji = "kuji kara juuichi toki made benkyou shimasu."
+  english = "I study from 9:00 to 11:00."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "九時から"
+    hiragana = "くじから"
+    romaji = "kuji kara"
+    english = "from 9:00"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "十一時まで"
+    hiragana = "じゅういちじまで"
+    romaji = "juuichi toki made"
+    english = "until 11:00"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "勉強します。"
+    hiragana = "べんきょうします。"
+    romaji = "benkyou shimasu."
+    english = "study."
+
+  [[activities.tokens]]
+  id = "t4"
+
+    [activities.tokens.line]
+    kanji = "寝ます。"
+    hiragana = "ねます。"
+    romaji = "nema su."
+    english = "sleep."
+
+[[activities]]
+id = "n5-08-one-o-clock-builder"
+type = "sentence_builder"
+prompt = "Build_  \"It is 1 o'clock.\""
+solutionTokenIds = [ "ichiji", "desu" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "一時です。"
+  hiragana = "いちじです。"
+  romaji = "ichiji desu."
+  english = "It is 1 o'clock."
+
+  [[activities.tokens]]
+  id = "ichiji"
+
+    [activities.tokens.line]
+    kanji = "一時"
+    hiragana = "いちじ"
+    romaji = "ichiji"
+    english = "1 o'clock"
+
+  [[activities.tokens]]
+  id = "desu"
+
+    [activities.tokens.line]
+    kanji = "です。"
+    hiragana = "です。"
+    romaji = "desu."
+    english = "is"
+
+[[activities]]
+id = "n5-08-from-to-builder"
+type = "sentence_builder"
+prompt = 'Build_  "From 8:00 to 5:00."'
+solutionTokenIds = [ "hachiji-kara", "goji-made", "desu" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "八時から五時までです。"
+  hiragana = "はちじからごじまでです。"
+  romaji = "hachi toki kara goji madedesu."
+  english = "From 8:00 to 5:00."
+
+  [[activities.tokens]]
+  id = "hachiji-kara"
+
+    [activities.tokens.line]
+    kanji = "八時から"
+    hiragana = "はちじから"
+    romaji = "hachi toki kara"
+    english = "from 8:00"
+
+  [[activities.tokens]]
+  id = "goji-made"
+
+    [activities.tokens.line]
+    kanji = "五時まで"
+    hiragana = "ごじまで"
+    romaji = "goji made"
+    english = "until 5:00"
+
+  [[activities.tokens]]
+  id = "desu"
+
+    [activities.tokens.line]
+    kanji = "です。"
+    hiragana = "です。"
+    romaji = "desu."
+    english = "is"
+
+[[activities]]
+id = "n5-08-time-particle-sniper"
+type = "particle_sniper"
+prompt = "Select the particle."
+
+  [activities.target]
+  kanji = "十時に寝ます。"
+  hiragana = "じゅうじにねます。"
+  romaji = "totoki ni nema su."
+  english = "I sleep at 10 o'clock."
+
+  [activities.beforeGap]
+  kanji = "十時"
+  hiragana = "じゅうじ"
+  romaji = "totoki"
+  english = "10 o'clock"
+
+  [activities.afterGap]
+  kanji = "寝ます。"
+  hiragana = "ねます。"
+  romaji = "nema su."
+  english = "sleep"
+
+  [[activities.choices]]
+  id = "n5-08-time-ni-0"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "に marks the specific time."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n5-08-time-ni-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the direct object."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n5-08-time-ni-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Try again."
+
+[[activities]]
+id = "n5-08-wake-up-choice"
+type = "multiple_choice"
+prompt = "Choose the sentence for \"I wake up at 6 o'clock.\""
+
+  [[activities.options]]
+  id = "n5-08-wake-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "六時に起きます。"
+    hiragana = "ろくじにおきます。"
+    romaji = "roku tokini oki masu."
+    english = "I wake up at 6 o'clock."
+
+  [[activities.options]]
+  id = "n5-08-wake-distractor-1"
+  isCorrect = false
+  feedback = "This is for sleeping."
+
+    [activities.options.choice]
+    kanji = "六時に寝ます。"
+    hiragana = "ろくじにねます。"
+    romaji = "roku tokini nema su."
+    english = "I sleep at 6 o'clock."
+
+  [[activities.options]]
+  id = "n5-08-wake-distractor-2"
+  isCorrect = false
+  feedback = "This is just the time."
+
+    [activities.options.choice]
+    kanji = "六時です。"
+    hiragana = "ろくじです。"
+    romaji = "roku toki desu."
+    english = "It is 6 o'clock."
+
+[[activities]]
+id = "n5-08-study-time-builder"
+type = "sentence_builder"
+prompt = "Build_  \"I study at 9 o'clock.\""
+solutionTokenIds = [ "kuji-ni", "benkyou-shimasu" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "九時に勉強します。"
+  hiragana = "くじにべんきょうします。"
+  romaji = "kuji ni benkyou shimasu."
+  english = "I study at 9 o'clock."
+
+  [[activities.tokens]]
+  id = "kuji-ni"
+
+    [activities.tokens.line]
+    kanji = "九時に"
+    hiragana = "くじに"
+    romaji = "kuji ni"
+    english = "at 9 o'clock"
+
+  [[activities.tokens]]
+  id = "benkyou-shimasu"
+
+    [activities.tokens.line]
+    kanji = "勉強します。"
+    hiragana = "べんきょうします。"
+    romaji = "benkyou shimasu."
+    english = "study"
+
+[[activities]]
+id = "n5-08-every-day-sniper"
+type = "particle_sniper"
+prompt = "Select the particle."
+
+  [activities.target]
+  kanji = "毎日、学校へ行きます。"
+  hiragana = "まいにち、がっこうへいきます。"
+  romaji = "mainichi , gakkou he iki masu."
+  english = "Every day, I go to school."
+
+  [activities.beforeGap]
+  kanji = "毎日"
+  hiragana = "まいにち"
+  romaji = "mainichi"
+  english = "every day"
+
+  [activities.afterGap]
+  kanji = "学校へ行きます。"
+  hiragana = "がっこうへいきます。"
+  romaji = "gakkou he iki masu."
+  english = "go to school"
+
+  [[activities.choices]]
+  id = "n5-08-every-day-wa-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は marks the topic (every day)."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n5-08-every-day-ga-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n5-08-every-day-o-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the direct object."
+  feedback = "Try again."
+
+[[activities]]
+id = "n5-08-dialogue-schedule"
+type = "dialogue_branch"
+prompt = "Discuss your schedule."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "Friend"
+
+    [activities.nodes.line]
+    kanji = "毎日、何時に起きますか。"
+    hiragana = "まいにち、なんじにおきますか。"
+    romaji = "mainichi , nanji ni oki masuka."
+    english = "What time do you wake up every day?"
+
+    [[activities.nodes.choices]]
+    id = "choice-7"
+    feedback = "Good!"
+    nextNodeId = "node-school"
+
+      [activities.nodes.choices.response]
+      kanji = "七時に起きます。"
+      hiragana = "しちじにおきます。"
+      romaji = "shichiji ni oki masu."
+      english = "I wake up at 7."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+    [[activities.nodes.choices]]
+    id = "choice-8"
+    feedback = "Good!"
+    nextNodeId = "node-school"
+
+      [activities.nodes.choices.response]
+      kanji = "八時に起きます。"
+      hiragana = "はちじにおきます。"
+      romaji = "hachi tokini oki masu."
+      english = "I wake up at 8."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-school"
+  speaker = "Friend"
+
+    [activities.nodes.line]
+    kanji = "学校は何時からですか。"
+    hiragana = "がっこうはなんじからですか。"
+    romaji = "gakkou ha nanji karadesuka."
+    english = "From what time is school?"
+
+    [[activities.nodes.choices]]
+    id = "choice-9"
+    feedback = "Correct."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "九時からです。"
+      hiragana = "くじからです。"
+      romaji = "kuji karadesu."
+      english = "It is from 9."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+    [[activities.nodes.choices]]
+    id = "choice-8"
+    feedback = "Correct."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "八時からです。"
+      hiragana = "はちじからです。"
+      romaji = "hachi toki karadesu."
+      english = "It is from 8."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Friend"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "そうですか。"
+    hiragana = "そうですか。"
+    romaji = "soudesuka."
+    english = "I see."
+
+[[activities]]
+id = "n5-08-reading-schedule"
+type = "reading_matrix"
+prompt = "Read the schedule and answer."
+
+  [[activities.passage]]
+  kanji = "学校 九時から三時まで"
+  hiragana = "がっこう くじからさんじまで"
+  romaji = "gakkou   kuji kara sanji made"
+  english = "School 9:00 to 3:00"
+
+  [[activities.passage]]
+  kanji = "勉強 七時から九時まで"
+  hiragana = "べんきょう しちじからくじまで"
+  romaji = "benkyou   shichiji kara kuji made"
+  english = "Study 7:00 to 9:00"
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "When is school?"
+
+    [activities.questions.line]
+    kanji = "学校は何時ですか。"
+    hiragana = "がっこうはなんじですか。"
+    romaji = "gakkou ha nanji desuka."
+    english = "When is school?"
+
+    [[activities.questions.options]]
+    id = "opt-9-3"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "九時から三時まで"
+      hiragana = "くじからさんじまで"
+      romaji = "kuji kara sanji made"
+      english = "9:00 to 3:00"
+
+    [[activities.questions.options]]
+    id = "opt-7-9"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "七時から九時まで"
+      hiragana = "しちじからくじまで"
+      romaji = "shichiji kara kuji made"
+      english = "7:00 to 9:00"
+
+    [[activities.questions.options]]
+    id = "opt-8-5"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "八時から五時まで"
+      hiragana = "はちじからごじまで"
+      romaji = "hachi toki kara goji made"
+      english = "8:00 to 5:00"
+
+[[activities]]
+id = "n5-08-school-time-choice"
+type = "multiple_choice"
+prompt = "I go to school at 8 o'clock."
+
+  [[activities.options]]
+  id = "n5-08-school-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "八時に学校へ行きます。"
+    hiragana = "はちじにがっこうへいきます。"
+    romaji = "hachi tokini gakkou he iki masu."
+    english = "I go to school at 8 o'clock."
+
+  [[activities.options]]
+  id = "n5-08-school-distractor-1"
+  isCorrect = false
+  feedback = "This is a bit awkward."
+
+    [activities.options.choice]
+    kanji = "八時に学校です。"
+    hiragana = "はちじにがっこうです。"
+    romaji = "hachi tokini gakkou desu."
+    english = "At 8 o'clock is school."
+
+  [[activities.options]]
+  id = "n5-08-school-distractor-2"
+  isCorrect = false
+  feedback = 'This means "from 8:00".'
+
+    [activities.options.choice]
+    kanji = "八時から学校です。"
+    hiragana = "はちじからがっこうです。"
+    romaji = "hachi toki kara gakkou desu."
+    english = "School is from 8:00."
+
+[[grammarDetails]]
+pattern = "～に"
+meaning = "Particle used to indicate a specific point in time."
+
+  [grammarDetails.example]
+  kanji = "七時に起きます。"
+  hiragana = "しちじにおきます。"
+  romaji = "shichiji ni oki masu."
+  english = "I wake up at seven o’clock."
+
+[[grammarDetails]]
+pattern = "～から ～まで"
+meaning = "Indicates a range from a starting point to an ending point."
+
+  [grammarDetails.example]
+  kanji = "九時から十一時まで勉強します。"
+  hiragana = "くじからじゅういちじまでべんきょうします。"
+  romaji = "kuji kara juuichi toki made benkyou shimasu."
+  english = "I study from 9:00 to 11:00."
+
+[[practiceLines]]
+kanji = "毎日、七時に起きます。"
+hiragana = "まいにち、しちじにおきます。"
+romaji = "mainichi , shichiji ni oki masu."
+english = "I wake up at 7 o’clock every day."
+
+[[practiceLines]]
+kanji = "九時から十一時まで勉強します。"
+hiragana = "くじからじゅういちじまでべんきょうします。"
+romaji = "kuji kara juuichi toki made benkyou shimasu."
+english = "I study from 9:00 to 11:00."
+
+[[practiceLines]]
+kanji = "一時です。"
+hiragana = "いちじです。"
+romaji = "ichiji desu."
+english = "It is 1 o'clock."
+
+[[practiceLines]]
+kanji = "何時ですか。"
+hiragana = "なんじですか。"
+romaji = "nanji desuka."
+english = "What time is it?"
+
+[[practiceLines]]
+kanji = "八時から五時までです。"
+hiragana = "はちじからごじまでです。"
+romaji = "hachi toki kara goji madedesu."
+english = "It is from 8:00 to 5:00."
+
+[[practiceLines]]
+kanji = "十時に寝ます。"
+hiragana = "じゅうじにねます。"
+romaji = "totoki ni nema su."
+english = "I sleep at 10 o'clock."
+
+[[practiceLines]]
+kanji = "六時に起きます。"
+hiragana = "ろくじにおきます。"
+romaji = "roku tokini oki masu."
+english = "I wake up at 6 o'clock."
+
+[[practiceLines]]
+kanji = "九時に勉強します。"
+hiragana = "くじにべんきょうします。"
+romaji = "kuji ni benkyou shimasu."
+english = "I study at 9 o'clock."
+
+[[practiceLines]]
+kanji = "毎日、学校へ行きます。"
+hiragana = "まいにち、がっこうへいきます。"
+romaji = "mainichi , gakkou he iki masu."
+english = "Every day, I go to school."
+
+[[practiceLines]]
+kanji = "学校は八時からです。"
+hiragana = "がっこうははちじからです。"
+romaji = "gakkou ha hachi toki karadesu."
+english = "School is from 8:00."
+
+[[practiceLines]]
+kanji = "十時まで寝ます。"
+hiragana = "じゅうじまでねます。"
+romaji = "totoki made nema su."
+english = "I sleep until 10 o'clock."
+
+[[practiceLines]]
+kanji = "何時に起きますか。"
+hiragana = "なんじにおきますか。"
+romaji = "nanji ni oki masuka."
+english = "What time do you wake up?"

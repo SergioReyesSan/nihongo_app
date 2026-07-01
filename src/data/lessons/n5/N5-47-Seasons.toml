@@ -1,0 +1,501 @@
+id = "N5-47"
+level = "N5"
+title = "Seasons (季節)"
+scenario = "Talking about your favorite seasons and the weather associated with them."
+canDoStatements = [
+  "Name the four seasons.",
+  "Express preferences using ～が好きです."
+]
+culturalNotes = [
+  "Japan has four distinct seasons, and people often talk about them."
+]
+grammarPoints = [ "～が好きです" ]
+
+[[vocabulary]]
+kanji = "春"
+hiragana = "はる"
+romaji = "haru"
+english = "spring"
+
+[[vocabulary]]
+kanji = "夏"
+hiragana = "なつ"
+romaji = "natsu"
+english = "summer"
+
+[[vocabulary]]
+kanji = "秋"
+hiragana = "あき"
+romaji = "aki"
+english = "autumn"
+
+[[vocabulary]]
+kanji = "冬"
+hiragana = "ふゆ"
+romaji = "fuyu"
+english = "winter"
+
+[[vocabulary]]
+kanji = "暑い"
+hiragana = "あつい"
+romaji = "atsui"
+english = "hot"
+
+[[vocabulary]]
+kanji = "寒い"
+hiragana = "さむい"
+romaji = "samui"
+english = "cold"
+
+[[vocabulary]]
+kanji = "好き"
+hiragana = "すき"
+romaji = "suki"
+english = "like"
+
+[[vocabulary]]
+kanji = "季節"
+hiragana = "きせつ"
+romaji = "kisetsu"
+english = "season"
+
+[[vocabulary]]
+kanji = "天気"
+hiragana = "てんき"
+romaji = "tenki"
+english = "weather"
+
+[[vocabulary]]
+kanji = "暖かい"
+hiragana = "あたたかい"
+romaji = "atatakai"
+english = "warm"
+
+[[activities]]
+id = "n5-47-spring-choice"
+type = "multiple_choice"
+prompt = 'Choose the word for "spring".'
+
+  [[activities.options]]
+  id = "opt-spring-correct"
+  isCorrect = true
+  feedback = "Correct! 春 (haru) is spring."
+
+    [activities.options.choice]
+    kanji = "春"
+    hiragana = "はる"
+    romaji = "haru"
+    english = "spring"
+
+  [[activities.options]]
+  id = "opt-spring-distractor-1"
+  isCorrect = false
+  feedback = "Incorrect. 夏 (natsu) is summer."
+
+    [activities.options.choice]
+    kanji = "夏"
+    hiragana = "なつ"
+    romaji = "natsu"
+    english = "summer"
+
+  [[activities.options]]
+  id = "opt-spring-distractor-2"
+  isCorrect = false
+  feedback = "Incorrect. 秋 (aki) is autumn."
+
+    [activities.options.choice]
+    kanji = "秋"
+    hiragana = "あき"
+    romaji = "aki"
+    english = "autumn"
+
+[[activities]]
+id = "n5-47-summer-hot-builder"
+type = "sentence_builder"
+prompt = "Build_  Summer is hot."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "夏は暑いです。"
+  hiragana = "なつはあついです。"
+  romaji = "natsu ha atsui desu."
+  english = "Summer is hot."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "夏は"
+    hiragana = "なつは"
+    romaji = "natsu ha"
+    english = "summer is"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "暑いです。"
+    hiragana = "あついです。"
+    romaji = "atsui desu."
+    english = "hot."
+
+[[activities]]
+id = "n5-47-winter-cold-choice"
+type = "multiple_choice"
+prompt = 'Which one means "Winter is cold"?'
+
+  [[activities.options]]
+  id = "n5-47-winter-cold-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "冬は寒いです。"
+    hiragana = "ふゆはさむいです。"
+    romaji = "fuyu ha samui desu."
+    english = "Winter is cold."
+
+  [[activities.options]]
+  id = "n5-47-winter-cold-distractor-1"
+  isCorrect = false
+  feedback = "Winter is not hot!"
+
+    [activities.options.choice]
+    kanji = "冬は暑いです。"
+    hiragana = "ふゆはあついです。"
+    romaji = "fuyu ha atsui desu."
+    english = "Winter is hot."
+
+  [[activities.options]]
+  id = "n5-47-winter-cold-distractor-2"
+  isCorrect = false
+  feedback = "Summer is not cold."
+
+    [activities.options.choice]
+    kanji = "夏は寒いです。"
+    hiragana = "なつはさむいです。"
+    romaji = "natsu ha samui desu."
+    english = "Summer is cold."
+
+[[activities]]
+id = "n5-47-like-autumn-builder"
+type = "sentence_builder"
+prompt = "Build_  I like autumn."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "秋が好きです。"
+  hiragana = "あきがすきです。"
+  romaji = "aki ga suki desu."
+  english = "I like autumn."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "秋が"
+    hiragana = "あきが"
+    romaji = "aki ga"
+    english = "autumn"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "好きです。"
+    hiragana = "すきです。"
+    romaji = "suki desu."
+    english = "like."
+
+[[activities]]
+id = "n5-47-spring-warm-choice"
+type = "multiple_choice"
+prompt = 'Choose "Spring is warm."'
+
+  [[activities.options]]
+  id = "n5-47-spring-warm-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "春は暖かいです。"
+    hiragana = "はるはあたたかいです。"
+    romaji = "haru ha atatakai desu."
+    english = "Spring is warm."
+
+  [[activities.options]]
+  id = "n5-47-spring-warm-distractor-1"
+  isCorrect = false
+  feedback = "Spring is usually warm, not hot."
+
+    [activities.options.choice]
+    kanji = "春は暑いです。"
+    hiragana = "はるはあついです。"
+    romaji = "haru ha atsui desu."
+    english = "Spring is hot."
+
+  [[activities.options]]
+  id = "n5-47-spring-warm-distractor-2"
+  isCorrect = false
+  feedback = "Spring is warmer than winter."
+
+    [activities.options.choice]
+    kanji = "春は寒いです。"
+    hiragana = "はるはさむいです。"
+    romaji = "haru ha samui desu."
+    english = "Spring is cold."
+
+[[activities]]
+id = "n5-47-autumn-choice"
+type = "multiple_choice"
+prompt = 'How do you say "autumn"?'
+
+  [[activities.options]]
+  id = "n5-47-autumn-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "秋"
+    hiragana = "あき"
+    romaji = "aki"
+    english = "autumn"
+
+  [[activities.options]]
+  id = "n5-47-autumn-distractor-1"
+  isCorrect = false
+  feedback = "That is spring."
+
+    [activities.options.choice]
+    kanji = "春"
+    hiragana = "はる"
+    romaji = "haru"
+    english = "spring"
+
+  [[activities.options]]
+  id = "n5-47-autumn-distractor-2"
+  isCorrect = false
+  feedback = "That is winter."
+
+    [activities.options.choice]
+    kanji = "冬"
+    hiragana = "ふゆ"
+    romaji = "fuyu"
+    english = "winter"
+
+[[activities]]
+id = "n5-47-like-summer-builder"
+type = "sentence_builder"
+prompt = "Build_  I like summer."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "夏が好きです。"
+  hiragana = "なつがすきです。"
+  romaji = "natsu ga suki desu."
+  english = "I like summer."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "夏が"
+    hiragana = "なつが"
+    romaji = "natsu ga"
+    english = "summer"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "好きです。"
+    hiragana = "すきです。"
+    romaji = "suki desu."
+    english = "like."
+
+[[activities]]
+id = "n5-47-weather-choice"
+type = "multiple_choice"
+prompt = 'Choose "weather".'
+
+  [[activities.options]]
+  id = "n5-47-weather-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "天気"
+    hiragana = "てんき"
+    romaji = "tenki"
+    english = "weather"
+
+  [[activities.options]]
+  id = "n5-47-weather-distractor-1"
+  isCorrect = false
+  feedback = "That is season."
+
+    [activities.options.choice]
+    kanji = "季節"
+    hiragana = "きせつ"
+    romaji = "kisetsu"
+    english = "season"
+
+  [[activities.options]]
+  id = "n5-47-weather-distractor-2"
+  isCorrect = false
+  feedback = "That is spring."
+
+    [activities.options.choice]
+    kanji = "春"
+    hiragana = "はる"
+    romaji = "haru"
+    english = "spring"
+
+[[activities]]
+id = "n5-47-cold-choice"
+type = "multiple_choice"
+prompt = 'How do you say "cold"?'
+
+  [[activities.options]]
+  id = "n5-47-cold-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "寒い"
+    hiragana = "さむい"
+    romaji = "samui"
+    english = "cold"
+
+  [[activities.options]]
+  id = "n5-47-cold-distractor-1"
+  isCorrect = false
+  feedback = "That is hot."
+
+    [activities.options.choice]
+    kanji = "暑い"
+    hiragana = "あつい"
+    romaji = "atsui"
+    english = "hot"
+
+  [[activities.options]]
+  id = "n5-47-cold-distractor-2"
+  isCorrect = false
+  feedback = "That is warm."
+
+    [activities.options.choice]
+    kanji = "暖かい"
+    hiragana = "あたたかい"
+    romaji = "atatakai"
+    english = "warm"
+
+[[activities]]
+id = "n5-47-winter-choice"
+type = "multiple_choice"
+prompt = 'Choose "winter".'
+
+  [[activities.options]]
+  id = "n5-47-winter-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "冬"
+    hiragana = "ふゆ"
+    romaji = "fuyu"
+    english = "winter"
+
+  [[activities.options]]
+  id = "n5-47-winter-distractor-1"
+  isCorrect = false
+  feedback = "That is spring."
+
+    [activities.options.choice]
+    kanji = "春"
+    hiragana = "はる"
+    romaji = "haru"
+    english = "spring"
+
+  [[activities.options]]
+  id = "n5-47-winter-distractor-2"
+  isCorrect = false
+  feedback = "That is summer."
+
+    [activities.options.choice]
+    kanji = "夏"
+    hiragana = "なつ"
+    romaji = "natsu"
+    english = "summer"
+
+[[grammarDetails]]
+pattern = "～が好きです"
+meaning = "To like ~"
+
+  [grammarDetails.example]
+  kanji = "春が好きです。"
+  hiragana = "はるがすきです。"
+  romaji = "haru ga suki desu."
+  english = "I like spring."
+
+[[practiceLines]]
+kanji = "春が好きです。"
+hiragana = "はるがすきです。"
+romaji = "haru ga suki desu."
+english = "I like spring."
+
+[[practiceLines]]
+kanji = "夏は暑いです。"
+hiragana = "なつはあついです。"
+romaji = "natsu ha atsui desu."
+english = "Summer is hot."
+
+[[practiceLines]]
+kanji = "秋が好きです。"
+hiragana = "あきがすきです。"
+romaji = "aki ga suki desu."
+english = "I like autumn."
+
+[[practiceLines]]
+kanji = "冬は寒いです。"
+hiragana = "ふゆはさむいです。"
+romaji = "fuyu ha samui desu."
+english = "Winter is cold."
+
+[[practiceLines]]
+kanji = "夏は楽しいです。"
+hiragana = "なつはたのしいです。"
+romaji = "natsu ha tanoshii desu."
+english = "Summer is fun."
+
+[[practiceLines]]
+kanji = "春は暖かいです。"
+hiragana = "はるはあたたかいです。"
+romaji = "haru ha atatakai desu."
+english = "Spring is warm."
+
+[[practiceLines]]
+kanji = "私は秋が好きです。"
+hiragana = "わたしはあきがすきです。"
+romaji = "watashi ha aki ga suki desu."
+english = "I like autumn."
+
+[[practiceLines]]
+kanji = "季節は何が好きですか。"
+hiragana = "きせつはなにがすきですか。"
+romaji = "kisetsu ha nani ga suki desuka."
+english = "What season do you like?"
+
+[[practiceLines]]
+kanji = "冬はとても寒いです。"
+hiragana = "ふゆはとてもさむいです。"
+romaji = "fuyu hatotemo samui desu."
+english = "Winter is very cold."
+
+[[practiceLines]]
+kanji = "夏が大好きです。"
+hiragana = "なつがだいすきです。"
+romaji = "natsu ga daisuki desu."
+english = "I love summer."

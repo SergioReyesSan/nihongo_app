@@ -1,0 +1,557 @@
+id = "N4-16"
+level = "N4"
+title = "Dietary Restrictions (食事制限)"
+scenario = "Asking about ingredients to manage allergies or dietary preferences."
+canDoStatements = [
+  "Ask if an ingredient is present using ～が入っていますか.",
+  "Inquire about specific ingredients for allergy reasons."
+]
+culturalNotes = [
+  "In Japan, being careful about allergies is highly respected. It's common to ask \"Is there [ingredient] in this?\" to ensure safety."
+]
+grammarPoints = [ "～が入っていますか" ]
+
+[[vocabulary]]
+kanji = "アレルギー"
+hiragana = "あれるぎー"
+romaji = "tbd"
+english = "allergy"
+
+[[vocabulary]]
+kanji = "肉"
+hiragana = "にく"
+romaji = "tbd"
+english = "meat"
+
+[[vocabulary]]
+kanji = "魚"
+hiragana = "さかな"
+romaji = "tbd"
+english = "fish"
+
+[[vocabulary]]
+kanji = "乳製品"
+hiragana = "にゅうせいひん"
+romaji = "tbd"
+english = "dairy products"
+
+[[vocabulary]]
+kanji = "入っている"
+hiragana = "はいっている"
+romaji = "tbd"
+english = "to be inside / to contain"
+
+[[vocabulary]]
+kanji = "抜く"
+hiragana = "ぬく"
+romaji = "tbd"
+english = "to remove / to extract"
+
+[[vocabulary]]
+kanji = "牛乳"
+hiragana = "ぎゅうにゅう"
+romaji = "tbd"
+english = "milk"
+
+[[vocabulary]]
+kanji = "卵"
+hiragana = "たまご"
+romaji = "tbd"
+english = "egg"
+
+[[vocabulary]]
+kanji = "食べ物"
+hiragana = "たべもの"
+romaji = "tbd"
+english = "food"
+
+[[vocabulary]]
+kanji = "質問"
+hiragana = "しつもん"
+romaji = "tbd"
+english = "question"
+
+[[activities]]
+id = "n4-16-meat-builder"
+type = "sentence_builder"
+prompt = "Build_ Does it contain meat?"
+solutionTokenIds = [ "n4-16-mt-1", "n4-16-mt-2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "肉が入っていますか。"
+  hiragana = "にくがはいっていますか。"
+  romaji = "tbd"
+  english = "Does it contain meat?"
+
+  [[activities.tokens]]
+  id = "n4-16-mt-1"
+
+    [activities.tokens.line]
+    kanji = "肉が"
+    hiragana = "にくが"
+    romaji = "tbd"
+    english = "meat (subject)"
+
+  [[activities.tokens]]
+  id = "n4-16-mt-2"
+
+    [activities.tokens.line]
+    kanji = "入っていますか。"
+    hiragana = "はいっていますか。"
+    romaji = "tbd"
+    english = "is it in?"
+
+  [[activities.tokens]]
+  id = "n4-16-mt-x"
+
+    [activities.tokens.line]
+    kanji = "入っています。"
+    hiragana = "はいっています。"
+    romaji = "tbd"
+    english = "is in."
+
+[[activities]]
+id = "n4-16-egg-particle"
+type = "particle_sniper"
+prompt = "Choose the particle: [ ] eggs are in it?"
+
+  [activities.target]
+  kanji = "卵は入っていますか。"
+  hiragana = "たまごははいっていますか。"
+  romaji = "tbd"
+  english = "Does it contain eggs?"
+
+  [activities.beforeGap]
+  kanji = "卵"
+  hiragana = "たまご"
+  romaji = "tbd"
+  english = "egg"
+
+  [activities.afterGap]
+  kanji = "入っていますか。"
+  hiragana = "はいっていますか。"
+  romaji = "tbd"
+  english = "is it in?"
+
+  [[activities.choices]]
+  id = "n4-16-eg-p-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-16-eg-p-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-16-eg-p-2"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+[[activities]]
+id = "n4-16-allergy-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I have a fish allergy'?"
+
+  [[activities.options]]
+  id = "n4-16-al-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "魚のアレルギーがあります。"
+    hiragana = "さかなのあれるぎーがあります。"
+    romaji = "tbd"
+    english = "I have a fish allergy."
+
+  [[activities.options]]
+  id = "n4-16-al-c-1"
+  isCorrect = false
+  feedback = "This is the opposite."
+
+    [activities.options.choice]
+    kanji = "魚が好きです。"
+    hiragana = "さかながすきです。"
+    romaji = "tbd"
+    english = "I like fish."
+
+  [[activities.options]]
+  id = "n4-16-al-c-2"
+  isCorrect = false
+  feedback = "This doesn't mention an allergy."
+
+    [activities.options.choice]
+    kanji = "魚を食べます。"
+    hiragana = "さかなをたべます。"
+    romaji = "tbd"
+    english = "I eat fish."
+
+  [activities.listeningCue]
+  kanji = "魚のアレルギーがあります。"
+  hiragana = "さかなのあれるぎーがあります。"
+  romaji = "tbd"
+  english = "I have a fish allergy."
+
+[[activities]]
+id = "n4-16-remove-builder"
+type = "sentence_builder"
+prompt = "Build_ Please remove the vegetables."
+solutionTokenIds = [ "n4-16-rv-1", "n4-16-rv-2", "n4-16-rv-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "野菜を抜いてください。"
+  hiragana = "やさいをぬいてください。"
+  romaji = "tbd"
+  english = "Please remove the vegetables."
+
+  [[activities.tokens]]
+  id = "n4-16-rv-1"
+
+    [activities.tokens.line]
+    kanji = "野菜を"
+    hiragana = "やさいを"
+    romaji = "tbd"
+    english = "vegetables (object)"
+
+  [[activities.tokens]]
+  id = "n4-16-rv-2"
+
+    [activities.tokens.line]
+    kanji = "抜いて"
+    hiragana = "ぬいて"
+    romaji = "tbd"
+    english = "removing"
+
+  [[activities.tokens]]
+  id = "n4-16-rv-3"
+
+    [activities.tokens.line]
+    kanji = "ください。"
+    hiragana = "ください。"
+    romaji = "tbd"
+    english = "please."
+
+  [[activities.tokens]]
+  id = "n4-16-rv-x"
+
+    [activities.tokens.line]
+    kanji = "抜きます。"
+    hiragana = "ぬきます。"
+    romaji = "tbd"
+    english = "will remove."
+
+[[activities]]
+id = "n4-16-milk-choice"
+type = "multiple_choice"
+prompt = "Which question asks if there is milk in it?"
+
+  [[activities.options]]
+  id = "n4-16-mk-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "牛乳は入っていますか。"
+    hiragana = "ぎゅうにゅうははいっていますか。"
+    romaji = "tbd"
+    english = "Does it contain milk?"
+
+  [[activities.options]]
+  id = "n4-16-mk-c-1"
+  isCorrect = false
+  feedback = "This asks if milk exists, not if it's an ingredient."
+
+    [activities.options.choice]
+    kanji = "牛乳がありますか。"
+    hiragana = "ぎゅうにゅうがありますか。"
+    romaji = "tbd"
+    english = "Is there milk?"
+
+  [[activities.options]]
+  id = "n4-16-mk-c-2"
+  isCorrect = false
+  feedback = "This asks about an action."
+
+    [activities.options.choice]
+    kanji = "牛乳を飲みますか。"
+    hiragana = "ぎゅうにゅうをのみますか。"
+    romaji = "tbd"
+    english = "Will you drink milk?"
+
+  [activities.listeningCue]
+  kanji = "牛乳は入っていますか。"
+  hiragana = "ぎゅうにゅうははいっていますか。"
+  romaji = "tbd"
+  english = "Does it contain milk?"
+
+[[activities]]
+id = "n4-16-question-builder"
+type = "sentence_builder"
+prompt = "Build_ I will ask about allergies."
+solutionTokenIds = [ "n4-16-qs-1", "n4-16-qs-2", "n4-16-qs-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "アレルギーについて質問します。"
+  hiragana = "あれるぎーについてしつもんします。"
+  romaji = "tbd"
+  english = "I will ask about allergies."
+
+  [[activities.tokens]]
+  id = "n4-16-qs-1"
+
+    [activities.tokens.line]
+    kanji = "アレルギーに"
+    hiragana = "あれるぎーに"
+    romaji = "tbd"
+    english = "about allergy"
+
+  [[activities.tokens]]
+  id = "n4-16-qs-2"
+
+    [activities.tokens.line]
+    kanji = "ついて"
+    hiragana = "ついて"
+    romaji = "tbd"
+    english = "regarding"
+
+  [[activities.tokens]]
+  id = "n4-16-qs-3"
+
+    [activities.tokens.line]
+    kanji = "質問します。"
+    hiragana = "しつもんします。"
+    romaji = "tbd"
+    english = "will ask."
+
+  [[activities.tokens]]
+  id = "n4-16-qs-x"
+
+    [activities.tokens.line]
+    kanji = "質問します。"
+    hiragana = "しつもんします。"
+    romaji = "tbd"
+    english = "ask."
+
+[[activities]]
+id = "n4-16-egg-builder"
+type = "sentence_builder"
+prompt = "Build_ Without eggs, please."
+solutionTokenIds = [ "n4-16-eg-b-1", "n4-16-eg-b-2", "n4-16-eg-b-3" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "卵は抜きでお願いします。"
+  hiragana = "たまごはぬきでおねがいします。"
+  romaji = "tbd"
+  english = "Without eggs, please."
+
+  [[activities.tokens]]
+  id = "n4-16-eg-b-1"
+
+    [activities.tokens.line]
+    kanji = "卵は"
+    hiragana = "たまごは"
+    romaji = "tbd"
+    english = "eggs (topic)"
+
+  [[activities.tokens]]
+  id = "n4-16-eg-b-2"
+
+    [activities.tokens.line]
+    kanji = "抜きで"
+    hiragana = "ぬきで"
+    romaji = "tbd"
+    english = "without"
+
+  [[activities.tokens]]
+  id = "n4-16-eg-b-3"
+
+    [activities.tokens.line]
+    kanji = "お願いします。"
+    hiragana = "おねがいします。"
+    romaji = "tbd"
+    english = "please."
+
+  [[activities.tokens]]
+  id = "n4-16-eg-b-x"
+
+    [activities.tokens.line]
+    kanji = "ください。"
+    hiragana = "ください。"
+    romaji = "tbd"
+    english = "please."
+
+[[activities]]
+id = "n4-16-fish-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'It contains fish'?"
+
+  [[activities.options]]
+  id = "n4-16-fs-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "魚が入っています。"
+    hiragana = "さかながはいっています。"
+    romaji = "tbd"
+    english = "It contains fish."
+
+  [[activities.options]]
+  id = "n4-16-fs-c-1"
+  isCorrect = false
+  feedback = "This is an action."
+
+    [activities.options.choice]
+    kanji = "魚を食べます。"
+    hiragana = "さかなをたべます。"
+    romaji = "tbd"
+    english = "I eat fish."
+
+  [[activities.options]]
+  id = "n4-16-fs-c-2"
+  isCorrect = false
+  feedback = "This is a preference."
+
+    [activities.options.choice]
+    kanji = "魚が好きです。"
+    hiragana = "さかながすきです。"
+    romaji = "tbd"
+    english = "I like fish."
+
+  [activities.listeningCue]
+  kanji = "魚が入っています。"
+  hiragana = "さかながはいっています。"
+  romaji = "tbd"
+  english = "It contains fish."
+
+[[activities]]
+id = "n4-16-dairy-builder"
+type = "sentence_builder"
+prompt = "Build_ It does not contain dairy products."
+solutionTokenIds = [ "n4-16-dy-1", "n4-16-dy-2", "n4-16-dy-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "乳製品は入っていません。"
+  hiragana = "にゅうせいひんははいっていません。"
+  romaji = "tbd"
+  english = "It does not contain dairy products."
+
+  [[activities.tokens]]
+  id = "n4-16-dy-1"
+
+    [activities.tokens.line]
+    kanji = "乳製品は"
+    hiragana = "にゅうせいひんは"
+    romaji = "tbd"
+    english = "dairy products (topic)"
+
+  [[activities.tokens]]
+  id = "n4-16-dy-2"
+
+    [activities.tokens.line]
+    kanji = "入って"
+    hiragana = "はいって"
+    romaji = "tbd"
+    english = "being in"
+
+  [[activities.tokens]]
+  id = "n4-16-dy-3"
+
+    [activities.tokens.line]
+    kanji = "いません。"
+    hiragana = "いません。"
+    romaji = "tbd"
+    english = "is not."
+
+  [[activities.tokens]]
+  id = "n4-16-dy-x"
+
+    [activities.tokens.line]
+    kanji = "あります。"
+    hiragana = "あります。"
+    romaji = "tbd"
+    english = "is."
+
+[[grammarDetails]]
+pattern = "～が入っていますか"
+meaning = "Does it contain [something]?"
+
+  [grammarDetails.example]
+  kanji = "肉が入っていますか。"
+  hiragana = "にくがはいっていますか。"
+  romaji = "tbd"
+  english = "Does it contain meat?"
+
+[[practiceLines]]
+kanji = "肉が入っていますか。"
+hiragana = "にくがはいっていますか。"
+romaji = "tbd"
+english = "Does it contain meat?"
+
+[[practiceLines]]
+kanji = "卵は入っていますか。"
+hiragana = "たまごははいっていますか。"
+romaji = "tbd"
+english = "Does it contain eggs?"
+
+[[practiceLines]]
+kanji = "乳製品は入っていません。"
+hiragana = "にゅうせいひんははいっていません。"
+romaji = "tbd"
+english = "It does not contain dairy products."
+
+[[practiceLines]]
+kanji = "魚のアレルギーがあります。"
+hiragana = "さかなのあれるぎーがあります。"
+romaji = "tbd"
+english = "I have a fish allergy."
+
+[[practiceLines]]
+kanji = "野菜を抜いてください。"
+hiragana = "やさいをぬいてください。"
+romaji = "tbd"
+english = "Please remove the vegetables."
+
+[[practiceLines]]
+kanji = "牛乳は入っていますか。"
+hiragana = "ぎゅうにゅうははいっていますか。"
+romaji = "tbd"
+english = "Does it contain milk?"
+
+[[practiceLines]]
+kanji = "これは肉ですか。"
+hiragana = "これはにくですか。"
+romaji = "tbd"
+english = "Is this meat?"
+
+[[practiceLines]]
+kanji = "アレルギーについて質問します。"
+hiragana = "あれるぎーについてしつもんします。"
+romaji = "tbd"
+english = "I will ask about allergies."
+
+[[practiceLines]]
+kanji = "卵は抜きでお願いします。"
+hiragana = "たまごはぬきでおねがいします。"
+romaji = "tbd"
+english = "Without eggs, please."
+
+[[practiceLines]]
+kanji = "魚が入っています。"
+hiragana = "さかながはいっています。"
+romaji = "tbd"
+english = "It contains fish."

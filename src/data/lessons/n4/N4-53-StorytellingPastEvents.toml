@@ -1,0 +1,542 @@
+id = "N4-53"
+level = "N4"
+title = "Storytelling Past Events (過去の出来事)"
+scenario = "Sharing a story about multiple activities you did in the past, such as during a trip or weekend, using the '～たり～たり' pattern."
+canDoStatements = [
+  "List multiple actions in the past using the '～たり～たり' pattern.",
+  "Describe weekend or holiday activities.",
+  "Use past tense of verbs correctly in a list."
+]
+culturalNotes = [
+  "When telling a story in Japanese, it is common to focus on a few highlights using '～たり～たり' rather than listing every single thing you did."
+]
+grammarPoints = [ "～たり～たりします" ]
+
+[[vocabulary]]
+kanji = "昨日"
+hiragana = "きのう"
+romaji = "tbd"
+english = "yesterday"
+
+[[vocabulary]]
+kanji = "先週"
+hiragana = "せんしゅう"
+romaji = "tbd"
+english = "last week"
+
+[[vocabulary]]
+kanji = "旅行"
+hiragana = "りょこう"
+romaji = "tbd"
+english = "trip/travel"
+
+[[vocabulary]]
+kanji = "会う"
+hiragana = "あう"
+romaji = "tbd"
+english = "to meet"
+
+[[vocabulary]]
+kanji = "食べる"
+hiragana = "たべる"
+romaji = "tbd"
+english = "to eat"
+
+[[vocabulary]]
+kanji = "見る"
+hiragana = "みる"
+romaji = "tbd"
+english = "to see/watch"
+
+[[vocabulary]]
+kanji = "買い物"
+hiragana = "かいもの"
+romaji = "tbd"
+english = "shopping"
+
+[[vocabulary]]
+kanji = "泳ぐ"
+hiragana = "およぐ"
+romaji = "tbd"
+english = "to swim"
+
+[[vocabulary]]
+kanji = "話す"
+hiragana = "はなす"
+romaji = "tbd"
+english = "to talk"
+
+[[vocabulary]]
+kanji = "遊ぶ"
+hiragana = "あそぶ"
+romaji = "tbd"
+english = "to play"
+
+[[vocabulary]]
+kanji = "写真"
+hiragana = "しゃしん"
+romaji = "tbd"
+english = "photo"
+
+[[vocabulary]]
+kanji = "撮る"
+hiragana = "とる"
+romaji = "tbd"
+english = "to take (a photo)"
+
+[[activities]]
+id = "n4-53-yesterday-builder"
+type = "sentence_builder"
+prompt = 'Build_ "Yesterday, I did things like meeting a friend and watching a movie."'
+solutionTokenIds = [ "kinou-tomodachi-ni", "attari-eiga-o", "mitari-shimashita" ]
+feedback = "Excellent! You used the ～たり～たり pattern correctly in the past tense."
+
+  [activities.target]
+  kanji = "昨日、友達に会ったり、映画を見たりしました。"
+  hiragana = "きのう、ともだちにあったり、えいがをみたりしました。"
+  romaji = "tbd"
+  english = "Yesterday, I did things like meeting a friend and watching a movie."
+
+  [[activities.tokens]]
+  id = "kinou-tomodachi-ni"
+
+    [activities.tokens.line]
+    kanji = "昨日、友達に"
+    hiragana = "きのう、ともだちに"
+    romaji = "tbd"
+    english = "Yesterday, to a friend"
+
+  [[activities.tokens]]
+  id = "attari-eiga-o"
+
+    [activities.tokens.line]
+    kanji = "会ったり、映画を"
+    hiragana = "あったり、えいがを"
+    romaji = "tbd"
+    english = "meeting, (and) movie (object)"
+
+  [[activities.tokens]]
+  id = "mitari-shimashita"
+
+    [activities.tokens.line]
+    kanji = "見たりしました。"
+    hiragana = "みたりしました。"
+    romaji = "tbd"
+    english = "watched (and other things)."
+
+[[activities]]
+id = "n4-53-lastweek-builder"
+type = "sentence_builder"
+prompt = 'Build_ "Last week, I did things like going on a trip and shopping."'
+solutionTokenIds = [
+  "senshuu-ryokou-ni",
+  "ittari-kaimono-o",
+  "shitari-shimashita"
+]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "先週は旅行に行ったり、買い物をしたりしました。"
+  hiragana = "せんしゅうはりょこうにいったり、かいものをしたりしました。"
+  romaji = "tbd"
+  english = "Last week, I did things like going on a trip and shopping."
+
+  [[activities.tokens]]
+  id = "senshuu-ryokou-ni"
+
+    [activities.tokens.line]
+    kanji = "先週は旅行に"
+    hiragana = "せんしゅうはりょこうに"
+    romaji = "tbd"
+    english = "Last week, on a trip"
+
+  [[activities.tokens]]
+  id = "ittari-kaimono-o"
+
+    [activities.tokens.line]
+    kanji = "行ったり、買い物を"
+    hiragana = "いったり、かいものを"
+    romaji = "tbd"
+    english = "went, (and) shopping (object)"
+
+  [[activities.tokens]]
+  id = "shitari-shimashita"
+
+    [activities.tokens.line]
+    kanji = "したりしました。"
+    hiragana = "したりしました。"
+    romaji = "tbd"
+    english = "did (and other things)."
+
+[[activities]]
+id = "n4-53-pattern-choice"
+type = "multiple_choice"
+prompt = "Which is the correct way to list actions in the past using '～たり'?"
+
+  [[activities.options]]
+  id = "n4-53-pattern-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "本を読んだり、音楽を聴いたりしました。"
+    hiragana = "ほんをよんだり、おんがくをきいたりしました。"
+    romaji = "tbd"
+    english = "I did things like reading books and listening to music."
+
+  [[activities.options]]
+  id = "n4-53-pattern-distractor-1"
+  isCorrect = false
+  feedback = "This is a simple sequence of actions, not the '～たり～たり' pattern."
+
+    [activities.options.choice]
+    kanji = "本を読んで、音楽を聴きました。"
+    hiragana = "ほんをよんで、おんがくをききました。"
+    romaji = "tbd"
+    english = "I read a book and listened to music."
+
+  [[activities.options]]
+  id = "n4-53-pattern-distractor-2"
+  isCorrect = false
+  feedback = "The pattern requires '～たり' to be repeated before the final verb."
+
+    [activities.options.choice]
+    kanji = "本を読んだり、音楽を聴きました。"
+    hiragana = "ほんをよんだり、おんがくをききました。"
+    romaji = "tbd"
+    english = "I read books and listened to music."
+
+[[activities]]
+id = "n4-53-friend-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for 'meeting a friend'."
+
+  [activities.target]
+  kanji = "友達に会ったりしました。"
+  hiragana = "ともだちにあったりしました。"
+  romaji = "tbd"
+  english = "I did things like meeting a friend."
+
+  [activities.beforeGap]
+  kanji = "友達"
+  hiragana = "ともだち"
+  romaji = "tbd"
+  english = "friend"
+
+  [activities.afterGap]
+  kanji = "会ったりしました。"
+  hiragana = "あったりしました。"
+  romaji = "tbd"
+  english = "did things like meeting."
+
+  [[activities.choices]]
+  id = "n4-53-sniper-0"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! に is the target particle for the verb '会う' (to meet)."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-53-sniper-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "In standard Japanese, '会う' takes the particle 'に' for the person met."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-53-sea-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I swam and took photos at the sea."'
+solutionTokenIds = [ "umi-de", "oyoidari-shashin-o", "tottari-shimashita" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "海で泳いだり、写真を撮ったりしました。"
+  hiragana = "うみでおよいだり、しゃしんをとったりしました。"
+  romaji = "tbd"
+  english = "I did things like swimming in the sea and taking photos."
+
+  [[activities.tokens]]
+  id = "umi-de"
+
+    [activities.tokens.line]
+    kanji = "海で"
+    hiragana = "うみで"
+    romaji = "tbd"
+    english = "at the sea"
+
+  [[activities.tokens]]
+  id = "oyoidari-shashin-o"
+
+    [activities.tokens.line]
+    kanji = "泳いだり、写真を"
+    hiragana = "およいだり、しゃしんを"
+    romaji = "tbd"
+    english = "swam, (and) photo (object)"
+
+  [[activities.tokens]]
+  id = "tottari-shimashita"
+
+    [activities.tokens.line]
+    kanji = "撮ったりしました。"
+    hiragana = "とったりしました。"
+    romaji = "tbd"
+    english = "took (and other things)."
+
+[[activities]]
+id = "n4-53-weekend-dialogue"
+type = "dialogue_branch"
+prompt = "Talk about your weekend activities."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "A"
+
+    [activities.nodes.line]
+    kanji = "週末は何をしましたか。"
+    hiragana = "しゅうまつはなにをしましたか。"
+    romaji = "shuumatsu ha naniwo shimashitaka."
+    english = "What did you do this weekend?"
+
+    [[activities.nodes.choices]]
+    id = "choice-activities"
+    feedback = "Great! Using the ～たり pattern."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "買い物に行ったり、友達と会ったりしました。"
+      hiragana = "かいものにいったり、ともだちとあったりしました。"
+      romaji = "kaimono ni itta ri , tomodachi to atsu tarishimashita."
+      english = "I did things like going shopping and meeting friends."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-simple"
+    feedback = "A bit simple, but okay!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "本を読みました。"
+      hiragana = "ほんをよみました。"
+      romaji = "hon wo yomi mashita."
+      english = "I read a book."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "B"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "それは楽しそうですね。"
+    hiragana = "それはたのしそうですね。"
+    romaji = "soreha tanoshisou desune."
+    english = "That sounds like fun."
+
+[[activities]]
+id = "n4-53-diary-reading"
+type = "reading_matrix"
+prompt = "Read the diary entry and answer."
+
+  [[activities.passage]]
+  kanji = "先週の土曜日、友達と海へ行きました。"
+  hiragana = "せんしゅうのどようび、ともだちとうみへいきました。"
+  romaji = "tbd"
+  english = "Last Saturday, I went to the sea with my friend."
+
+  [[activities.passage]]
+  kanji = "海で泳いだり、写真を撮ったりしました。"
+  hiragana = "うみでおよいだり、しゃしんをとったりしました。"
+  romaji = "tbd"
+  english = "We did things like swimming and taking photos."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "What did they do at the sea?"
+
+    [activities.questions.line]
+    kanji = "海で何をしましたか。"
+    hiragana = "うみでなにをしましたか。"
+    romaji = "tbd"
+    english = "What did they do at the sea?"
+
+    [[activities.questions.options]]
+    id = "opt-swim-photo"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "泳いだり、写真を撮ったり"
+      hiragana = "およいだり、しゃしんをとったり"
+      romaji = "tbd"
+      english = "Swimming and taking photos"
+
+    [[activities.questions.options]]
+    id = "opt-eat"
+    isCorrect = false
+    feedback = "They didn't mention eating in the text."
+
+      [activities.questions.options.choice]
+      kanji = "食べたり"
+      hiragana = "たべたり"
+      romaji = "tbd"
+      english = "Eating"
+
+[[activities]]
+id = "n4-53-japan-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I went to Japan and saw temples."'
+solutionTokenIds = [ "nihon-e-ittari", "otera-o-mitari", "shimashita" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "日本へ行ったり、お寺を見たりしました。"
+  hiragana = "にほんへいったり、おてらをみたりしました。"
+  romaji = "tbd"
+  english = "I did things like going to Japan and seeing temples."
+
+  [[activities.tokens]]
+  id = "nihon-e-ittari"
+
+    [activities.tokens.line]
+    kanji = "日本へ行ったり、"
+    hiragana = "にほんへいったり、"
+    romaji = "tbd"
+    english = "went to Japan (and...)"
+
+  [[activities.tokens]]
+  id = "otera-o-mitari"
+
+    [activities.tokens.line]
+    kanji = "お寺を見たり"
+    hiragana = "おてらをみたり"
+    romaji = "tbd"
+    english = "saw temples (and...)"
+
+  [[activities.tokens]]
+  id = "shimashita"
+
+    [activities.tokens.line]
+    kanji = "しました。"
+    hiragana = "しました。"
+    romaji = "tbd"
+    english = "did."
+
+[[activities]]
+id = "n4-53-friend-talk-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I talked and played with my friend."'
+solutionTokenIds = [ "tomodachi-to", "hanashitari-asondari", "shimashita" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "友達と話したり、遊んだりしました。"
+  hiragana = "ともだちとはなしたり、あそんだりしました。"
+  romaji = "tbd"
+  english = "I did things like talking and playing with my friend."
+
+  [[activities.tokens]]
+  id = "tomodachi-to"
+
+    [activities.tokens.line]
+    kanji = "友達と"
+    hiragana = "ともだちと"
+    romaji = "tbd"
+    english = "with my friend"
+
+  [[activities.tokens]]
+  id = "hanashitari-asondari"
+
+    [activities.tokens.line]
+    kanji = "話したり、遊んだり"
+    hiragana = "はなしたり、あそんだり"
+    romaji = "tbd"
+    english = "talking, (and) playing"
+
+  [[activities.tokens]]
+  id = "shimashita"
+
+    [activities.tokens.line]
+    kanji = "しました。"
+    hiragana = "しました。"
+    romaji = "tbd"
+    english = "did."
+
+[[grammarDetails]]
+pattern = "～たり～たりします"
+meaning = "Doing things like [action A] and [action B] (listing non-exhaustive actions)."
+
+  [grammarDetails.example]
+  kanji = "昨日、友達に会ったり、映画を見たりしました。"
+  hiragana = "きのう、ともだちにあったり、えいがをみたりしました。"
+  romaji = "tbd"
+  english = "Yesterday, I did things like meeting a friend and watching a movie."
+
+[[practiceLines]]
+kanji = "昨日、友達に会ったり、映画を見たりしました。"
+hiragana = "きのう、ともだちにあったり、えいがをみたりしました。"
+romaji = "tbd"
+english = "Yesterday, I did things like meeting a friend and watching a movie."
+
+[[practiceLines]]
+kanji = "先週は旅行に行ったり、買い物をしたりしました。"
+hiragana = "せんしゅうはりょこうにいったり、かいものをしたりしました。"
+romaji = "tbd"
+english = "Last week, I did things like going on a trip and shopping."
+
+[[practiceLines]]
+kanji = "週末は泳いだり、本を読んだりしました。"
+hiragana = "しゅうまつはおよいだり、ほんをよんだりしました。"
+romaji = "tbd"
+english = "On the weekend, I did things like swimming and reading books."
+
+[[practiceLines]]
+kanji = "旅行でいろいろなものを食べたりしました。"
+hiragana = "りょこうでいろいろなものをたべたりしました。"
+romaji = "tbd"
+english = "I did things like eating various things on my trip."
+
+[[practiceLines]]
+kanji = "友達と話したり、遊んだりしました。"
+hiragana = "ともだちとはなしたり、あそんだりしました。"
+romaji = "tbd"
+english = "I did things like talking and playing with my friend."
+
+[[practiceLines]]
+kanji = "昨日は買い物に行ったり、掃除をしたりしました。"
+hiragana = "きのうはかいものにいったり、そうじをしたりしました。"
+romaji = "tbd"
+english = "Yesterday, I did things like going shopping and cleaning."
+
+[[practiceLines]]
+kanji = "海で泳いだり、写真を撮ったりしました。"
+hiragana = "うみでおよいだり、しゃしんをとったりしました。"
+romaji = "tbd"
+english = "I did things like swimming in the sea and taking photos."
+
+[[practiceLines]]
+kanji = "日本へ行ったり、お寺を見たりしました。"
+hiragana = "にほんへいったり、おてらをみたりしました。"
+romaji = "tbd"
+english = "I did things like going to Japan and seeing temples."
+
+[[practiceLines]]
+kanji = "友達と会って、たくさん話しました。"
+hiragana = "ともだちとあって、たくさんはなしました。"
+romaji = "tbd"
+english = "I met my friend and talked a lot."
+
+[[practiceLines]]
+kanji = "先週は忙しくて、何もできませんでした。"
+hiragana = "せんしゅうはいそがしくて、なにもできませんでした。"
+romaji = "tbd"
+english = "I was busy last week and couldn't do anything."

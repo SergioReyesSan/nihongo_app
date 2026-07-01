@@ -1,0 +1,650 @@
+id = "N3-24"
+level = "N3"
+title = "Clarifying Assignments (仕事の確認)"
+scenario = "A manager and employee clarify work assignments and responsibilities, including deadlines and expectations."
+canDoStatements = [
+  "Ask for clarification about work assignments and responsibilities.",
+  "Explain work expectations and deadlines clearly.",
+  "Negotiate time constraints and priorities for tasks."
+]
+culturalNotes = [
+  "In Japanese workplace culture, it's common to ask for clarification to avoid misunderstandings.",
+  "There's an emphasis on being polite and respectful when asking for clarification.",
+  "The concept of \"shūmei\" (周明) - being clear and explicit in communication - is important in workplace settings."
+]
+grammarPoints = [ "～てはいけない", "～なくてもかまわない", "～たらどうですか" ]
+
+[[vocabulary]]
+kanji = "依頼"
+hiragana = "いらい"
+romaji = "tbd"
+english = "request/assignment"
+
+[[vocabulary]]
+kanji = "期限"
+hiragana = "きげん"
+romaji = "tbd"
+english = "deadline"
+
+[[vocabulary]]
+kanji = "課題"
+hiragana = "かだい"
+romaji = "tbd"
+english = "task/problem"
+
+[[vocabulary]]
+kanji = "説明"
+hiragana = "せつめい"
+romaji = "tbd"
+english = "explanation"
+
+[[vocabulary]]
+kanji = "時間"
+hiragana = "じかん"
+romaji = "tbd"
+english = "time"
+
+[[vocabulary]]
+kanji = "必要"
+hiragana = "ひつよう"
+romaji = "tbd"
+english = "necessary"
+
+[[vocabulary]]
+kanji = "情報"
+hiragana = "じょうほう"
+romaji = "tbd"
+english = "information"
+
+[[vocabulary]]
+kanji = "詳細"
+hiragana = "しょうさい"
+romaji = "tbd"
+english = "details"
+
+[[vocabulary]]
+kanji = "作業"
+hiragana = "さぎょう"
+romaji = "tbd"
+english = "work/task"
+
+[[vocabulary]]
+kanji = "課長"
+hiragana = "かちょう"
+romaji = "tbd"
+english = "section chief"
+
+[[vocabulary]]
+kanji = "部長"
+hiragana = "ぶちょう"
+romaji = "tbd"
+english = "department head"
+
+[[vocabulary]]
+kanji = "社員"
+hiragana = "しゃいん"
+romaji = "tbd"
+english = "employee"
+
+[[vocabulary]]
+kanji = "課題"
+hiragana = "かだい"
+romaji = "tbd"
+english = "task/issue"
+
+[[vocabulary]]
+kanji = "依頼者"
+hiragana = "いらいしゃ"
+romaji = "tbd"
+english = "requester"
+
+[[vocabulary]]
+kanji = "課題解決"
+hiragana = "かだいかいけつ"
+romaji = "tbd"
+english = "problem solving"
+
+[[vocabulary]]
+kanji = "確認"
+hiragana = "かくにん"
+romaji = "tbd"
+english = "confirmation"
+
+[[activities]]
+id = "n3-24-deadline"
+type = "sentence_builder"
+prompt = "Build_ The work deadline is tomorrow afternoon."
+solutionTokenIds = [ "n3-24-sagyou-no-kigen-wa", "n3-24-asu-no-gogo-desu" ]
+feedback = "Correct! Using ～の for possession and ～です for statement."
+
+  [activities.target]
+  kanji = "作業の期限は、明日の午後です。"
+  hiragana = "さぎょうのきげんは、あすのごごです。"
+  romaji = "tbd"
+  english = "The work deadline is tomorrow afternoon."
+
+  [[activities.tokens]]
+  id = "n3-24-sagyou-no-kigen-wa"
+
+    [activities.tokens.line]
+    kanji = "作業の期限は"
+    hiragana = "さぎょうのきげんは"
+    romaji = "tbd"
+    english = "The work deadline is"
+
+  [[activities.tokens]]
+  id = "n3-24-asu-no-gogo-desu"
+
+    [activities.tokens.line]
+    kanji = "明日の午後です。"
+    hiragana = "あすのごごです。"
+    romaji = "tbd"
+    english = "tomorrow afternoon."
+
+[[activities]]
+id = "n3-24-not-allowed"
+type = "multiple_choice"
+prompt = 'What does "これは使ってはいけません" mean?'
+
+  [[activities.options]]
+  id = "n3-24-not-allowed-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "これは使ってはいけません"
+    hiragana = "これはつかってはいけません"
+    romaji = "tbd"
+    english = "This must not be used"
+
+  [[activities.options]]
+  id = "n3-24-not-allowed-distractor-1"
+  isCorrect = false
+  feedback = "That would be the opposite."
+
+    [activities.options.choice]
+    kanji = "これは使ってもいいです"
+    hiragana = "これはつかってもいいです"
+    romaji = "tbd"
+    english = "This is okay to use"
+
+  [[activities.options]]
+  id = "n3-24-not-allowed-distractor-2"
+  isCorrect = false
+  feedback = "That would be a question about permission."
+
+    [activities.options.choice]
+    kanji = "これは使ってもいいですか"
+    hiragana = "これはつかってもいいですか"
+    romaji = "tbd"
+    english = "Is it okay to use this?"
+
+[[activities]]
+id = "n3-24-no-need-buy"
+type = "particle_sniper"
+prompt = "Complete the sentence This is sufficient. You don't need to buy it again."
+
+  [activities.target]
+  kanji = "これで十分です。もう一度買わなくてもかまいません。"
+  hiragana = "これでじゅうぶんです。もういちどかわなくてもかまいません。"
+  romaji = "tbd"
+  english = "This is sufficient. You don't need to buy it again."
+
+  [activities.beforeGap]
+  kanji = "これで十分です。"
+  hiragana = "これでじゅうぶんです。"
+  romaji = "tbd"
+  english = "This is sufficient."
+
+  [activities.afterGap]
+  kanji = "もう一度買わなくてもかまいません。"
+  hiragana = "もういちどかわなくてもかまいません。"
+  romaji = "tbd"
+  english = "You don't need to buy it again."
+
+  [[activities.choices]]
+  id = "n3-24-no-need-buy-choice-0"
+  particle = "なくてもかまわない"
+  romaji = "takedo mo kamai masen"
+  isCorrect = true
+  explanation = "Correct! ～なくてもかまわない expresses that it's okay if something doesn't happen."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n3-24-no-need-buy-choice-1"
+  particle = "でも"
+  romaji = "demo"
+  isCorrect = false
+  explanation = "でも is used for contrast, not expressing lack of necessity."
+  feedback = "Try again."
+
+[[activities]]
+id = "n3-24-clarify-request"
+type = "sentence_builder"
+prompt = "Build_ Please confirm the content of the request again."
+solutionTokenIds = [
+  "n3-24-irai-no-naiyou-ni-tsuite",
+  "n3-24-mou-ichido-kakunin-shite-kudasai"
+]
+feedback = "Good! Using ～について to indicate the topic of discussion."
+
+  [activities.target]
+  kanji = "依頼の内容について、もう一度確認してください。"
+  hiragana = "いらいのないようについて、もういちどかくにんしてください。"
+  romaji = "tbd"
+  english = "Please confirm the content of the request again."
+
+  [[activities.tokens]]
+  id = "n3-24-irai-no-naiyou-ni-tsuite"
+
+    [activities.tokens.line]
+    kanji = "依頼の内容について"
+    hiragana = "いらいのないようについて"
+    romaji = "tbd"
+    english = "about the content of the request"
+
+  [[activities.tokens]]
+  id = "n3-24-mou-ichido-kakunin-shite-kudasai"
+
+    [activities.tokens.line]
+    kanji = "もう一度確認してください。"
+    hiragana = "もういちどかくにんしてください。"
+    romaji = "tbd"
+    english = "please confirm again."
+
+[[activities]]
+id = "n3-24-explain-details"
+type = "sentence_builder"
+prompt = "Build_ Please explain the details before starting the work."
+solutionTokenIds = [
+  "n3-24-sagyou-wo-kaishi-surumae-ni",
+  "n3-24-shousai-wo-setsumei-shite-kudasai"
+]
+feedback = "Perfect! Using ～前に to express timing."
+
+  [activities.target]
+  kanji = "作業を開始する前に、詳細を説明してください。"
+  hiragana = "さぎょうをかいしするまえに、しょうさいをせつめいしてください。"
+  romaji = "tbd"
+  english = "Please explain the details before starting the work."
+
+  [[activities.tokens]]
+  id = "n3-24-sagyou-wo-kaishi-surumae-ni"
+
+    [activities.tokens.line]
+    kanji = "作業を開始する前に"
+    hiragana = "さぎょうをかいしするまえに"
+    romaji = "tbd"
+    english = "before starting the work"
+
+  [[activities.tokens]]
+  id = "n3-24-shousai-wo-setsumei-shite-kudasai"
+
+    [activities.tokens.line]
+    kanji = "詳細を説明してください。"
+    hiragana = "しょうさいをせつめいしてください。"
+    romaji = "tbd"
+    english = "please explain the details."
+
+[[activities]]
+id = "n3-24-suggest-approach"
+type = "reading_matrix"
+prompt = "Read the suggestions and answer questions."
+
+  [[activities.passage]]
+  kanji = "これは、新しい方法を試してみたらどうですか。"
+  hiragana = "これは、あたらしいほうほうをためしてみたらどうですか。"
+  romaji = "tbd"
+  english = "What if we try a new approach?"
+
+  [[activities.passage]]
+  kanji = "これを使ってみたらどうですか。"
+  hiragana = "これをつかってみたらどうですか。"
+  romaji = "tbd"
+  english = "What if we try using this?"
+
+  [[activities.passage]]
+  kanji = "作業の内容は、明確に伝える必要があります。"
+  hiragana = "さぎょうのないようは、めいかくにつたえるひつようがあります。"
+  romaji = "tbd"
+  english = "The work content needs to be clearly communicated."
+
+  [[activities.questions]]
+  id = "n3-24-what-suggestion"
+  prompt = "What is being suggested?"
+
+    [activities.questions.line]
+    kanji = "新しい方法を試してみたらどうですか。"
+    hiragana = "あたらしいほうほうをためしてみたらどうですか。"
+    romaji = "tbd"
+    english = "What if we try a new approach?"
+
+    [[activities.questions.options]]
+    id = "n3-24-new-approach"
+    isCorrect = true
+    feedback = "Correct! The suggestion is to try a new approach."
+
+      [activities.questions.options.choice]
+      kanji = "新しい方法を試してみる"
+      hiragana = "あたらしいほうほうをためしてみる"
+      romaji = "tbd"
+      english = "try a new approach"
+
+    [[activities.questions.options]]
+    id = "n3-24-clear-communication"
+    isCorrect = false
+    feedback = "This is a requirement, not a suggestion."
+
+      [activities.questions.options.choice]
+      kanji = "明確に伝える"
+      hiragana = "めいかくにつたえる"
+      romaji = "tbd"
+      english = "communicate clearly"
+
+    [[activities.questions.options]]
+    id = "n3-24-try-using"
+    isCorrect = false
+    feedback = "This is part of the suggestion but not the full meaning."
+
+      [activities.questions.options.choice]
+      kanji = "使ってみる"
+      hiragana = "つかってみる"
+      romaji = "tbd"
+      english = "try using it"
+
+[[activities]]
+id = "n3-24-work-clarification"
+type = "dialogue_branch"
+prompt = "A manager asks an employee to clarify work details."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "A"
+
+    [activities.nodes.line]
+    kanji = "依頼の内容がはっきりしないので、確認させてください。"
+    hiragana = "いらいのないようがはっきりしないので、かくにんさせてください。"
+    romaji = "irai no naiyou ga hakkiri shinai node , kakunin sasete kudasai."
+    english = "Since the content of the request is unclear, please let me confirm."
+
+    [[activities.nodes.choices]]
+    id = "choice-confirm-details"
+    feedback = "Good, clear communication."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "はい、内容について説明します。"
+      hiragana = "はい、ないようについてせつめいします。"
+      romaji = "hai , naiyou ni tsuite setsumei shimasu."
+      english = "Yes, I will explain the content."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-ignore"
+    feedback = "Not appropriate. Should ask for clarification."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "それは分からないです。"
+      hiragana = "それはわからんです。"
+      romaji = "sore wa wakaran desu."
+      english = "I don't understand that."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "B"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "ありがとうございます。理解しました。"
+    hiragana = "ありがとうございます。りかいしました。"
+    romaji = "arigatou gozaimasu. rikai shimashita."
+    english = "Thank you very much. I understand."
+
+[[activities]]
+id = "n3-24-priority-confirmation"
+type = "multiple_choice"
+prompt = "How do you ask to confirm priority?"
+
+  [[activities.options]]
+  id = "n3-24-priority-correct"
+  isCorrect = true
+  feedback = "Correct! Using ～ので for cause and ～を確認してください for confirmation request."
+
+    [activities.options.choice]
+    kanji = "期限が近いので、優先順位を確認してください。"
+    hiragana = "きげんがちかいので、ゆうせんじゅんいをかくにんしてください。"
+    romaji = "tbd"
+    english = "Since the deadline is approaching, please confirm the priority."
+
+  [[activities.options]]
+  id = "n3-24-priority-distractor-1"
+  isCorrect = false
+  feedback = "This is more of a statement than a request."
+
+    [activities.options.choice]
+    kanji = "期限が近いので、優先順位を確認します。"
+    hiragana = "きげんがちかいので、ゆうせんじゅんいをかくにんします。"
+    romaji = "tbd"
+    english = "Since the deadline is approaching, I will confirm the priority."
+
+  [[activities.options]]
+  id = "n3-24-priority-distractor-2"
+  isCorrect = false
+  feedback = "This uses ～ですが instead of ～ので for cause."
+
+    [activities.options.choice]
+    kanji = "期限が近いですが、優先順位を確認してください。"
+    hiragana = "きげんがちかいですが、ゆうせんじゅんいをかくにんしてください。"
+    romaji = "tbd"
+    english = "The deadline is approaching, but please confirm the priority."
+
+[[activities]]
+id = "n3-24-work-details"
+type = "sentence_builder"
+prompt = "Build_ Please confirm the details before starting."
+solutionTokenIds = [
+  "n3-24-sagyou-no-shousai-wo-kakunin-shite-kara",
+  "n3-24-kaishi-shite-kudasai"
+]
+feedback = "Good! Using ～してから to indicate sequence."
+
+  [activities.target]
+  kanji = "作業の詳細を確認してから、開始してください。"
+  hiragana = "さぎょうのしょうさいをかくにんしてから、かいししてください。"
+  romaji = "tbd"
+  english = "Please confirm the details before starting."
+
+  [[activities.tokens]]
+  id = "n3-24-sagyou-no-shousai-wo-kakunin-shite-kara"
+
+    [activities.tokens.line]
+    kanji = "作業の詳細を確認してから"
+    hiragana = "さぎょうのしょうさいをかくにんしてから"
+    romaji = "tbd"
+    english = "after confirming the details"
+
+  [[activities.tokens]]
+  id = "n3-24-kaishi-shite-kudasai"
+
+    [activities.tokens.line]
+    kanji = "開始してください。"
+    hiragana = "かいししてください。"
+    romaji = "tbd"
+    english = "please start."
+
+[[activities]]
+id = "n3-24-clarification-needed"
+type = "reading_matrix"
+prompt = "Read the situation and determine what is needed."
+
+  [[activities.passage]]
+  kanji = "依頼の内容が分からないので、説明してください。"
+  hiragana = "いらいのないようがわからんので、せつめいしてください。"
+  romaji = "tbd"
+  english = "Since I don't understand the content of the request, please explain."
+
+  [[activities.passage]]
+  kanji = "作業の内容は、明確に伝える必要があります。"
+  hiragana = "さぎょうのないようは、めいかくにつたえるひつようがあります。"
+  romaji = "tbd"
+  english = "The work content needs to be clearly communicated."
+
+  [[activities.passage]]
+  kanji = "期限が近いので、優先順位を確認してください。"
+  hiragana = "きげんがちかいので、ゆうせんじゅんいをかくにんしてください。"
+  romaji = "tbd"
+  english = "Since the deadline is approaching, please confirm the priority."
+
+  [[activities.questions]]
+  id = "n3-24-what-needed"
+  prompt = "What is needed in this situation?"
+
+    [activities.questions.line]
+    kanji = "説明が必要です。"
+    hiragana = "せつめいがひつようです。"
+    romaji = "tbd"
+    english = "Explanation is needed."
+
+    [[activities.questions.options]]
+    id = "n3-24-explanation-needed"
+    isCorrect = true
+    feedback = "Correct! The situation requires explanation."
+
+      [activities.questions.options.choice]
+      kanji = "説明が必要です"
+      hiragana = "せつめいがひつようです"
+      romaji = "tbd"
+      english = "Explanation is needed"
+
+    [[activities.questions.options]]
+    id = "n3-24-priority-check"
+    isCorrect = false
+    feedback = "This is also needed but not the main issue."
+
+      [activities.questions.options.choice]
+      kanji = "優先順位を確認"
+      hiragana = "ゆうせんじゅんいをかくにん"
+      romaji = "tbd"
+      english = "confirm priority"
+
+    [[activities.questions.options]]
+    id = "n3-24-work-start"
+    isCorrect = false
+    feedback = "Work shouldn't start without clarification."
+
+      [activities.questions.options.choice]
+      kanji = "作業を開始"
+      hiragana = "さぎょうをかいし"
+      romaji = "tbd"
+      english = "start the work"
+
+[[grammarDetails]]
+pattern = "～てはいけない"
+meaning = "It is not allowed to do X (prohibition)"
+
+  [grammarDetails.example]
+  kanji = "これを使ってはいけません。"
+  hiragana = "これをつかってはいけません。"
+  romaji = "tbd"
+  english = "You must not use this."
+
+[[grammarDetails]]
+pattern = "～なくてもかまわない"
+meaning = "It's okay if X doesn't happen (no need to do X)"
+
+  [grammarDetails.example]
+  kanji = "これで十分です。もう一度買わなくてもかまいません。"
+  hiragana = "これでじゅうぶんです。もういちどかわなくてもかまいません。"
+  romaji = "tbd"
+  english = "This is sufficient. You don't need to buy it again."
+
+[[grammarDetails]]
+pattern = "～たらどうですか"
+meaning = "What if we do X? (suggestion)"
+
+  [grammarDetails.example]
+  kanji = "これを使ってみたらどうですか。"
+  hiragana = "これをつかってみたらどうですか。"
+  romaji = "tbd"
+  english = "What if we try using this?"
+
+[[practiceLines]]
+kanji = "作業の期限は、明日の午後です。"
+hiragana = "さぎょうのきげんは、あすのごごです。"
+romaji = "tbd"
+english = "The work deadline is tomorrow afternoon."
+
+[[practiceLines]]
+kanji = "これは使ってはいけません。"
+hiragana = "これはつかってはいけません。"
+romaji = "tbd"
+english = "This must not be used."
+
+[[practiceLines]]
+kanji = "これで十分です。もう一度買わなくてもかまいません。"
+hiragana = "これでじゅうぶんです。もういちどかわなくてもかまいません。"
+romaji = "tbd"
+english = "This is sufficient. You don't need to buy it again."
+
+[[practiceLines]]
+kanji = "依頼の内容について、もう一度確認してください。"
+hiragana = "いらいのないようについて、もういちどかくにんしてください。"
+romaji = "tbd"
+english = "Please confirm the content of the request again."
+
+[[practiceLines]]
+kanji = "作業を開始する前に、詳細を説明してください。"
+hiragana = "さぎょうをかいしするまえに、しょうさいをせつめいしてください。"
+romaji = "tbd"
+english = "Please explain the details before starting the work."
+
+[[practiceLines]]
+kanji = "これは、新しい方法を試してみたらどうですか。"
+hiragana = "これは、あたらしいほうほうをためしてみたらどうですか。"
+romaji = "tbd"
+english = "What if we try a new approach?"
+
+[[practiceLines]]
+kanji = "作業の内容は、明確に伝える必要があります。"
+hiragana = "さぎょうのないようは、めいかくにつたえるひつようがあります。"
+romaji = "tbd"
+english = "The work content needs to be clearly communicated."
+
+[[practiceLines]]
+kanji = "依頼の内容がはっきりしないので、確認させてください。"
+hiragana = "いらいのないようがはっきりしないので、かくにんさせてください。"
+romaji = "tbd"
+english = "Since the content of the request is unclear, please let me confirm."
+
+[[practiceLines]]
+kanji = "期限が近いので、優先順位を確認してください。"
+hiragana = "きげんがちかいので、ゆうせんじゅんいをかくにんしてください。"
+romaji = "tbd"
+english = "Since the deadline is approaching, please confirm the priority."
+
+[[practiceLines]]
+kanji = "作業の詳細を確認してから、開始してください。"
+hiragana = "さぎょうのしょうさいをかくにんしてから、かいししてください。"
+romaji = "tbd"
+english = "Please confirm the details before starting."
+
+[[practiceLines]]
+kanji = "依頼の内容が分からないので、説明してください。"
+hiragana = "いらいのないようがわからんので、せつめいしてください。"
+romaji = "tbd"
+english = "Since I don't understand the content of the request, please explain."
+
+[[practiceLines]]
+kanji = "これを使ってみたらどうですか。"
+hiragana = "これをつかってみたらどうですか。"
+romaji = "tbd"
+english = "What if we try using this?"

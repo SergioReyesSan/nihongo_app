@@ -1,0 +1,555 @@
+id = "N4-54"
+level = "N4"
+title = "Personal Experiences (経験を話す)"
+scenario = "Talking about things you have done in your life, such as travel, food, or activities, using the '～たことがあります' pattern."
+canDoStatements = [
+  "Express past experiences using the '～たことがあります' pattern.",
+  "State whether you have or have not done something (negative experience).",
+  "Use frequency words like 'ichido' (once) or 'nankai mo' (many times) with experiences."
+]
+culturalNotes = [
+  "When sharing experiences in Japanese, it's common to use '～たことがあります' to provide conversational hooks for others to follow up on."
+]
+grammarPoints = [ "～たことがあります" ]
+
+[[vocabulary]]
+kanji = "経験"
+hiragana = "けいけん"
+romaji = "tbd"
+english = "experience"
+
+[[vocabulary]]
+kanji = "一度"
+hiragana = "いちど"
+romaji = "tbd"
+english = "once"
+
+[[vocabulary]]
+kanji = "何回"
+hiragana = "なんかい"
+romaji = "tbd"
+english = "how many times"
+
+[[vocabulary]]
+kanji = "行ったこと"
+hiragana = "いったこと"
+romaji = "tbd"
+english = "having gone"
+
+[[vocabulary]]
+kanji = "食べたこと"
+hiragana = "たべたこと"
+romaji = "tbd"
+english = "having eaten"
+
+[[vocabulary]]
+kanji = "見たこと"
+hiragana = "みたこと"
+romaji = "tbd"
+english = "having seen"
+
+[[vocabulary]]
+kanji = "日本"
+hiragana = "にほん"
+romaji = "tbd"
+english = "Japan"
+
+[[vocabulary]]
+kanji = "富士山"
+hiragana = "ふじさん"
+romaji = "tbd"
+english = "Mt. Fuji"
+
+[[vocabulary]]
+kanji = "寿司"
+hiragana = "すし"
+romaji = "tbd"
+english = "sushi"
+
+[[vocabulary]]
+kanji = "泳ぐ"
+hiragana = "およぐ"
+romaji = "tbd"
+english = "to swim"
+
+[[activities]]
+id = "n4-54-japan-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I have been to Japan."'
+solutionTokenIds = [ "nihon-e", "itta-koto-ga", "arimasu" ]
+feedback = "Correct! Using the '～たことがあります' pattern."
+
+  [activities.target]
+  kanji = "日本へ行ったことがあります。"
+  hiragana = "にほんへいったことがあります。"
+  romaji = "tbd"
+  english = "I have been to Japan."
+
+  [[activities.tokens]]
+  id = "nihon-e"
+
+    [activities.tokens.line]
+    kanji = "日本へ"
+    hiragana = "にほんへ"
+    romaji = "tbd"
+    english = "to Japan"
+
+  [[activities.tokens]]
+  id = "itta-koto-ga"
+
+    [activities.tokens.line]
+    kanji = "行ったことが"
+    hiragana = "いったことが"
+    romaji = "tbd"
+    english = "the experience of going"
+
+  [[activities.tokens]]
+  id = "arimasu"
+
+    [activities.tokens.line]
+    kanji = "あります。"
+    hiragana = "あります。"
+    romaji = "tbd"
+    english = "exists."
+
+[[activities]]
+id = "n4-54-sushi-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I have eaten sushi."'
+solutionTokenIds = [ "sushi-o", "tabeta-koto-ga", "arimasu" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "寿司を食べたことがあります。"
+  hiragana = "すしをたべたことがあります。"
+  romaji = "tbd"
+  english = "I have eaten sushi."
+
+  [[activities.tokens]]
+  id = "sushi-o"
+
+    [activities.tokens.line]
+    kanji = "寿司を"
+    hiragana = "すしを"
+    romaji = "tbd"
+    english = "sushi (object)"
+
+  [[activities.tokens]]
+  id = "tabeta-koto-ga"
+
+    [activities.tokens.line]
+    kanji = "食べたことが"
+    hiragana = "たべたことが"
+    romaji = "tbd"
+    english = "the experience of eating"
+
+  [[activities.tokens]]
+  id = "arimasu"
+
+    [activities.tokens.line]
+    kanji = "あります。"
+    hiragana = "あります。"
+    romaji = "tbd"
+    english = "exists."
+
+[[activities]]
+id = "n4-54-fujisan-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I have seen Mt. Fuji'?"
+
+  [[activities.options]]
+  id = "n4-54-fujisan-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "富士山を見たことがあります。"
+    hiragana = "ふじさんをみたことがあります。"
+    romaji = "tbd"
+    english = "I have seen Mt. Fuji."
+
+  [[activities.options]]
+  id = "n4-54-fujisan-distractor-1"
+  isCorrect = false
+  feedback = "This is just simple past tense, not expressing life experience."
+
+    [activities.options.choice]
+    kanji = "富士山を見ました。"
+    hiragana = "ふじさんをみました。"
+    romaji = "tbd"
+    english = "I saw Mt. Fuji."
+
+  [[activities.options]]
+  id = "n4-54-fujisan-distractor-2"
+  isCorrect = false
+  feedback = "This is expressing desire, not experience."
+
+    [activities.options.choice]
+    kanji = "富士山を見たいです。"
+    hiragana = "ふじさんをみたいです。"
+    romaji = "tbd"
+    english = "I want to see Mt. Fuji."
+
+[[activities]]
+id = "n4-54-destination-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for 'have been to Japan'."
+
+  [activities.target]
+  kanji = "日本へ行ったことがあります。"
+  hiragana = "にほんへいったことがあります。"
+  romaji = "tbd"
+  english = "I have been to Japan."
+
+  [activities.beforeGap]
+  kanji = "日本"
+  hiragana = "にほん"
+  romaji = "tbd"
+  english = "Japan"
+
+  [activities.afterGap]
+  kanji = "行ったことがあります。"
+  hiragana = "いったことがあります。"
+  romaji = "tbd"
+  english = "have gone."
+
+  [[activities.choices]]
+  id = "n4-54-sniper-0"
+  particle = "へ"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! 'へ' or 'に' can be used to indicate direction/destination."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-54-sniper-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject, not the destination."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-54-never-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I have never swum."'
+solutionTokenIds = [ "oyoida-koto-ga", "arimasen" ]
+feedback = "Great! Using the negative form '～ことがありません'."
+
+  [activities.target]
+  kanji = "泳いだことがありません。"
+  hiragana = "およいだことがありません。"
+  romaji = "tbd"
+  english = "I have never swum."
+
+  [[activities.tokens]]
+  id = "oyoida-koto-ga"
+
+    [activities.tokens.line]
+    kanji = "泳いだことが"
+    hiragana = "およいだことが"
+    romaji = "tbd"
+    english = "the experience of swimming"
+
+  [[activities.tokens]]
+  id = "arimasen"
+
+    [activities.tokens.line]
+    kanji = "ありません。"
+    hiragana = "ありません。"
+    romaji = "tbd"
+    english = "does not exist."
+
+[[activities]]
+id = "n4-54-food-dialogue"
+type = "dialogue_branch"
+prompt = "Ask if someone has eaten sushi."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "A"
+
+    [activities.nodes.line]
+    kanji = "寿司を食べたことがありますか。"
+    hiragana = "すしをたべたことがありますか。"
+    romaji = "sushi wo tabeta kotogaarimasuka."
+    english = "Have you ever eaten sushi?"
+
+    [[activities.nodes.choices]]
+    id = "choice-yes"
+    feedback = "Simple and correct!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "はい、あります。"
+      hiragana = "はい、あります。"
+      romaji = "hai , arimasu."
+      english = "Yes, I have."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+    [[activities.nodes.choices]]
+    id = "choice-no"
+    feedback = "Correct negative response."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "いいえ、ありません。"
+      hiragana = "いいえ、ありません。"
+      romaji = "iie , arimasen."
+      english = "No, I haven't."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "B"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "美味しいですよ。"
+    hiragana = "おいしいですよ。"
+    romaji = "oishii desuyo."
+    english = "It's delicious!"
+
+[[activities]]
+id = "n4-54-profile-reading"
+type = "reading_matrix"
+prompt = "Read the profile and answer."
+
+  [[activities.passage]]
+  kanji = "田中さんは、日本へ行ったことがあります。"
+  hiragana = "たなかさんは、にほんへいったことがあります。"
+  romaji = "tbd"
+  english = "Mr. Tanaka has been to Japan."
+
+  [[activities.passage]]
+  kanji = "でも、寿司を食べたことはありません。"
+  hiragana = "でも、すしをたべたことはありません。"
+  romaji = "tbd"
+  english = "But, he has never eaten sushi."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "Has Mr. Tanaka been to Japan?"
+
+    [activities.questions.line]
+    kanji = "田中さんは日本へ行ったことがありますか。"
+    hiragana = "たなかさんはにほんへいったことがありますか。"
+    romaji = "tbd"
+    english = "Has Mr. Tanaka been to Japan?"
+
+    [[activities.questions.options]]
+    id = "opt-yes"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "はい、あります。"
+      hiragana = "はい、あります。"
+      romaji = "tbd"
+      english = "Yes, he has."
+
+    [[activities.questions.options]]
+    id = "opt-no"
+    isCorrect = false
+    feedback = "Incorrect. The text says he HAS been to Japan."
+
+      [activities.questions.options.choice]
+      kanji = "いいえ、ありません。"
+      hiragana = "いいえ、ありません。"
+      romaji = "tbd"
+      english = "No, he hasn't."
+
+[[activities]]
+id = "n4-54-frequency-choice"
+type = "multiple_choice"
+prompt = "Which phrase means 'many times'?"
+
+  [[activities.options]]
+  id = "n4-54-freq-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "何回も"
+    hiragana = "なんかいも"
+    romaji = "tbd"
+    english = "many times"
+
+  [[activities.options]]
+  id = "n4-54-freq-distractor-1"
+  isCorrect = false
+  feedback = "That means 'once'."
+
+    [activities.options.choice]
+    kanji = "一度"
+    hiragana = "いちど"
+    romaji = "tbd"
+    english = "once"
+
+  [[activities.options]]
+  id = "n4-54-freq-distractor-2"
+  isCorrect = false
+  feedback = "That means 'sometimes'."
+
+    [activities.options.choice]
+    kanji = "時々"
+    hiragana = "ときどき"
+    romaji = "tbd"
+    english = "sometimes"
+
+[[activities]]
+id = "n4-54-kimono-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I have worn a kimono."'
+solutionTokenIds = [ "kimono-o", "kita-koto-ga", "arimasu" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "着物を着たことがあります。"
+  hiragana = "きものをきたことがあります。"
+  romaji = "tbd"
+  english = "I have worn a kimono."
+
+  [[activities.tokens]]
+  id = "kimono-o"
+
+    [activities.tokens.line]
+    kanji = "着物を"
+    hiragana = "きものを"
+    romaji = "tbd"
+    english = "kimono (object)"
+
+  [[activities.tokens]]
+  id = "kita-koto-ga"
+
+    [activities.tokens.line]
+    kanji = "着たことが"
+    hiragana = "きたことが"
+    romaji = "tbd"
+    english = "the experience of wearing"
+
+  [[activities.tokens]]
+  id = "arimasu"
+
+    [activities.tokens.line]
+    kanji = "あります。"
+    hiragana = "あります。"
+    romaji = "tbd"
+    english = "exists."
+
+[[activities]]
+id = "n4-54-piano-builder-2"
+type = "sentence_builder"
+prompt = 'Build_ "I have played the piano."'
+solutionTokenIds = [ "piano-o", "hiita-koto-ga", "arimasu" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "ピアノを弾いたことがあります。"
+  hiragana = "ぴあのをひいたことがあります。"
+  romaji = "tbd"
+  english = "I have played the piano."
+
+  [[activities.tokens]]
+  id = "piano-o"
+
+    [activities.tokens.line]
+    kanji = "ピアノを"
+    hiragana = "ぴあのを"
+    romaji = "tbd"
+    english = "the piano (object)"
+
+  [[activities.tokens]]
+  id = "hiita-koto-ga"
+
+    [activities.tokens.line]
+    kanji = "弾いたことが"
+    hiragana = "ひいたことが"
+    romaji = "tbd"
+    english = "the experience of playing"
+
+  [[activities.tokens]]
+  id = "arimasu"
+
+    [activities.tokens.line]
+    kanji = "あります。"
+    hiragana = "あります。"
+    romaji = "tbd"
+    english = "exists."
+
+[[grammarDetails]]
+pattern = "～たことがあります"
+meaning = "Have the experience of [action]."
+
+  [grammarDetails.example]
+  kanji = "日本へ行ったことがあります。"
+  hiragana = "にほんへいったことがあります。"
+  romaji = "tbd"
+  english = "I have been to Japan."
+
+[[practiceLines]]
+kanji = "日本へ行ったことがあります。"
+hiragana = "にほんへいったことがあります。"
+romaji = "tbd"
+english = "I have been to Japan."
+
+[[practiceLines]]
+kanji = "寿司を食べたことがあります。"
+hiragana = "すしをたべたことがあります。"
+romaji = "tbd"
+english = "I have eaten sushi."
+
+[[practiceLines]]
+kanji = "富士山を見たことがあります。"
+hiragana = "ふじさんをみたことがあります。"
+romaji = "tbd"
+english = "I have seen Mt. Fuji."
+
+[[practiceLines]]
+kanji = "一度、京都へ行ったことがあります。"
+hiragana = "いちど、きょうとへいったことがあります。"
+romaji = "tbd"
+english = "I have been to Kyoto once."
+
+[[practiceLines]]
+kanji = "何回も、その映画を見たことがあります。"
+hiragana = "なんかいも、そのえいがをみたことがあります。"
+romaji = "tbd"
+english = "I have seen that movie many times."
+
+[[practiceLines]]
+kanji = "泳いだことがありません。"
+hiragana = "およいだことがありません。"
+romaji = "tbd"
+english = "I have never swum."
+
+[[practiceLines]]
+kanji = "着物を着たことがあります。"
+hiragana = "きものをきたことがあります。"
+romaji = "tbd"
+english = "I have worn a kimono."
+
+[[practiceLines]]
+kanji = "納豆を食べたことがあります。"
+hiragana = "なっとうをたべたことがあります。"
+romaji = "tbd"
+english = "I have eaten natto."
+
+[[practiceLines]]
+kanji = "ピアノを弾いたことがあります。"
+hiragana = "ぴあのをひいたことがあります。"
+romaji = "tbd"
+english = "I have played the piano."
+
+[[practiceLines]]
+kanji = "日本語を話したことがあります。"
+hiragana = "にほんごをはなしたことがあります。"
+romaji = "tbd"
+english = "I have spoken Japanese."

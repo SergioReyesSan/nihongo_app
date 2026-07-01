@@ -1,0 +1,588 @@
+id = "N5-40"
+level = "N5"
+title = "Asking for Help (助けを求める)"
+scenario = "You are lost or didn't catch something and need to ask for assistance."
+canDoStatements = [
+  "Politely ask someone to explain or teach something.",
+  "Request someone to repeat what they said."
+]
+culturalNotes = [
+  "Starting a request with \"Sumimasen\" (Excuse me) is essential in Japan to get someone's attention politely."
+]
+grammarPoints = [ "～てください", "～をお願いします" ]
+
+[[vocabulary]]
+kanji = "すみません"
+hiragana = "すみません"
+romaji = "sumimasen"
+english = "excuse me / sorry"
+
+[[vocabulary]]
+kanji = "わかりません"
+hiragana = "わかりません"
+romaji = "wakarimasen"
+english = "I don't understand"
+
+[[vocabulary]]
+kanji = "教える"
+hiragana = "おしえる"
+romaji = "oshie ru"
+english = "to teach / to tell"
+
+[[vocabulary]]
+kanji = "助ける"
+hiragana = "たすける"
+romaji = "tasuke ru"
+english = "to help"
+
+[[vocabulary]]
+kanji = "もう一度"
+hiragana = "もういちど"
+romaji = "mou ichido"
+english = "one more time"
+
+[[vocabulary]]
+kanji = "ゆっくり"
+hiragana = "ゆっくり"
+romaji = "yukkuri"
+english = "slowly"
+
+[[vocabulary]]
+kanji = "質問"
+hiragana = "しつもん"
+romaji = "shitsumon"
+english = "question"
+
+[[vocabulary]]
+kanji = "言う"
+hiragana = "いう"
+romaji = "iu"
+english = "to say"
+
+[[vocabulary]]
+kanji = "聞く"
+hiragana = "きく"
+romaji = "kiku"
+english = "to listen / ask"
+
+[[vocabulary]]
+kanji = "話す"
+hiragana = "はなす"
+romaji = "hanasu"
+english = "to speak"
+
+[[vocabulary]]
+kanji = "何"
+hiragana = "なに"
+romaji = "nani"
+english = "what"
+
+[[vocabulary]]
+kanji = "どういう"
+hiragana = "どういう"
+romaji = "douiu"
+english = "what kind of"
+
+[[vocabulary]]
+kanji = "意味"
+hiragana = "いみ"
+romaji = "imi"
+english = "meaning"
+
+[[activities]]
+id = "n5-40-repeat-request-dialogue"
+type = "multiple_choice"
+prompt = "A staff member gives you directions very quickly. How do you politely ask them to repeat?"
+
+  [[activities.options]]
+  id = "request-repeat"
+  isCorrect = true
+  feedback = "Perfect! This is the most natural and polite way to ask for repetition."
+
+    [activities.options.choice]
+    kanji = "すみません、もう一度お願いします。"
+    hiragana = "すみません、もういちどおねがいします。"
+    romaji = "sumimasen , mou ichido o negai shimasu."
+    english = "Excuse me, one more time please."
+
+  [[activities.options]]
+  id = "demand-repeat"
+  isCorrect = false
+  feedback = "This is very rude and sounds like a command. Always use (onegaishimasu) or (kudasai)."
+
+    [activities.options.choice]
+    kanji = "もう一度言え！"
+    hiragana = "もういちどいえ！"
+    romaji = "mou ichido ie!"
+    english = "Say it again!"
+
+[[activities]]
+id = "n5-40-slowly-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "Please speak slowly."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "ゆっくり言ってください。"
+  hiragana = "ゆっくりいってください。"
+  romaji = "yukkuri itte kudasai."
+  english = "Please speak slowly."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "ゆっくり"
+    hiragana = "ゆっくり"
+    romaji = "yukkuri"
+    english = "slowly"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "言って"
+    hiragana = "いって"
+    romaji = "itte"
+    english = "say"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "ください。"
+    hiragana = "ください。"
+    romaji = "kudasai."
+    english = "please."
+
+[[activities]]
+id = "n5-40-question-choice"
+type = "multiple_choice"
+prompt = 'Choose "I have a question."'
+
+  [[activities.options]]
+  id = "n5-40-q-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "質問があります。"
+    hiragana = "しつもんがあります。"
+    romaji = "shitsumon gaarimasu."
+    english = "I have a question."
+
+  [[activities.options]]
+  id = "n5-40-q-distractor-1"
+  isCorrect = false
+  feedback = 'This is also correct, but "arimasu" means "I have".'
+
+    [activities.options.choice]
+    kanji = "質問をします。"
+    hiragana = "しつもんをします。"
+    romaji = "shitsumon woshimasu."
+    english = "I ask a question."
+
+  [[activities.options]]
+  id = "n5-40-q-distractor-2"
+  isCorrect = false
+  feedback = "This is the opposite."
+
+    [activities.options.choice]
+    kanji = "質問がありません。"
+    hiragana = "しつもんがありません。"
+    romaji = "shitsumon gaarimasen."
+    english = "I don't have a question."
+
+[[activities]]
+id = "n5-40-meaning-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "What does it mean?"'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "どういう意味ですか。"
+  hiragana = "どういういみですか。"
+  romaji = "douiu imi desuka."
+  english = "What does it mean?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "どういう"
+    hiragana = "どういう"
+    romaji = "douiu"
+    english = "what kind of"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "意味"
+    hiragana = "いみ"
+    romaji = "imi"
+    english = "meaning"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "ですか。"
+    hiragana = "ですか。"
+    romaji = "desuka."
+    english = "is it?"
+
+[[activities]]
+id = "n5-40-say-it-choice"
+type = "multiple_choice"
+prompt = 'Choose "Please say it."'
+
+  [[activities.options]]
+  id = "n5-40-say-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "言ってください。"
+    hiragana = "いってください。"
+    romaji = "itte kudasai."
+    english = "Please say it."
+
+  [[activities.options]]
+  id = "n5-40-say-distractor-1"
+  isCorrect = false
+  feedback = "This is a statement."
+
+    [activities.options.choice]
+    kanji = "言います。"
+    hiragana = "いいます。"
+    romaji = "ii masu."
+    english = "I say."
+
+  [[activities.options]]
+  id = "n5-40-say-distractor-2"
+  isCorrect = false
+  feedback = "This is the opposite."
+
+    [activities.options.choice]
+    kanji = "言わないでください。"
+    hiragana = "いわないでください。"
+    romaji = "iwa naidekudasai."
+    english = "Please don't say it."
+
+[[activities]]
+id = "n5-40-listen-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "Please listen."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "聞いてください。"
+  hiragana = "きいてください。"
+  romaji = "kii tekudasai."
+  english = "Please listen."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "聞いて"
+    hiragana = "きいて"
+    romaji = "kii te"
+    english = "listen"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "ください。"
+    hiragana = "ください。"
+    romaji = "kudasai."
+    english = "please."
+
+[[activities]]
+id = "n5-40-speak-choice"
+type = "multiple_choice"
+prompt = 'Choose "Please speak."'
+
+  [[activities.options]]
+  id = "n5-40-speak-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "話してください。"
+    hiragana = "はなしてください。"
+    romaji = "hanashi tekudasai."
+    english = "Please speak."
+
+  [[activities.options]]
+  id = "n5-40-speak-distractor-1"
+  isCorrect = false
+  feedback = "This is a statement."
+
+    [activities.options.choice]
+    kanji = "話します。"
+    hiragana = "はなします。"
+    romaji = "hanashi masu."
+    english = "I speak."
+
+  [[activities.options]]
+  id = "n5-40-speak-distractor-2"
+  isCorrect = false
+  feedback = "This is the opposite."
+
+    [activities.options.choice]
+    kanji = "話さないでください。"
+    hiragana = "はなさないでください。"
+    romaji = "hanasa naidekudasai."
+    english = "Please don't speak."
+
+[[activities]]
+id = "n5-40-help-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "Please help me."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "助けてください。"
+  hiragana = "たすけてください。"
+  romaji = "tasuke tekudasai."
+  english = "Please help me."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "助けて"
+    hiragana = "たすけて"
+    romaji = "tasuke te"
+    english = "help"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "ください。"
+    hiragana = "ください。"
+    romaji = "kudasai."
+    english = "please."
+
+[[activities]]
+id = "n5-40-repeat-choice"
+type = "multiple_choice"
+prompt = 'Choose "One more time, please."'
+
+  [[activities.options]]
+  id = "n5-40-repeat-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "もう一度お願いします。"
+    hiragana = "もういちどおねがいします。"
+    romaji = "mou ichido o negai shimasu."
+    english = "One more time, please."
+
+  [[activities.options]]
+  id = "n5-40-repeat-distractor-1"
+  isCorrect = false
+  feedback = "Too rude."
+
+    [activities.options.choice]
+    kanji = "もう一度言え！"
+    hiragana = "もういちどいえ！"
+    romaji = "mou ichido ie!"
+    english = "Say it again!"
+
+  [[activities.options]]
+  id = "n5-40-repeat-distractor-2"
+  isCorrect = false
+  feedback = "This is a bit too short for a polite request."
+
+    [activities.options.choice]
+    kanji = "もう一度。"
+    hiragana = "もういちど。"
+    romaji = "mou ichido."
+    english = "One more time."
+
+[[activities]]
+id = "n5-40-what-is-it-sniper"
+type = "particle_sniper"
+prompt = "Select the correct word."
+
+  [activities.target]
+  kanji = "これは何ですか。"
+  hiragana = "これはなんですか。"
+  romaji = "koreha nande suka."
+  english = "What is this?"
+
+  [activities.beforeGap]
+  kanji = "これ"
+  hiragana = "これ"
+  romaji = "kore"
+  english = "this"
+
+  [activities.afterGap]
+  kanji = "ですか。"
+  hiragana = "ですか。"
+  romaji = "desuka."
+  english = "is it?"
+
+  [[activities.choices]]
+  id = "n5-40-sniper-nan"
+  particle = "何"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = '何 (nan) means "what".'
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n5-40-sniper-doko"
+  particle = "どこ"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = 'どこ means "where".'
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n5-40-sniper-itsu"
+  particle = "いつ"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = 'いつ means "when".'
+  feedback = "Try again."
+
+[[activities]]
+id = "n5-40-understand-choice"
+type = "multiple_choice"
+prompt = "Choose \"I don't understand.\""
+
+  [[activities.options]]
+  id = "n5-40-understand-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "わかりません。"
+    hiragana = "わかりません。"
+    romaji = "wakarimasen."
+    english = "I don't understand."
+
+  [[activities.options]]
+  id = "n5-40-understand-distractor-1"
+  isCorrect = false
+  feedback = "This is the opposite."
+
+    [activities.options.choice]
+    kanji = "わかります。"
+    hiragana = "わかります。"
+    romaji = "wakarimasu."
+    english = "I understand."
+
+  [[activities.options]]
+  id = "n5-40-understand-distractor-2"
+  isCorrect = false
+  feedback = "This means \"I don't know\", which is slightly different from \"I don't understand\"."
+
+    [activities.options.choice]
+    kanji = "しりません。"
+    hiragana = "しりません。"
+    romaji = "shirimasen."
+    english = "I don't know."
+
+[[grammarDetails]]
+pattern = "～てください"
+meaning = "A polite way to ask someone to do something."
+
+  [grammarDetails.example]
+  kanji = "教えてください。"
+  hiragana = "おしえてください。"
+  romaji = "oshie tekudasai."
+  english = "Please teach/tell me."
+
+[[grammarDetails]]
+pattern = "～をお願いします"
+meaning = "A polite way to make a request."
+
+  [grammarDetails.example]
+  kanji = "もう一度お願いします。"
+  hiragana = "もういちどおねがいします。"
+  romaji = "mou ichido o negai shimasu."
+  english = "One more time, please."
+
+[[practiceLines]]
+kanji = "すみません、わかりません。"
+hiragana = "すみません、わかりません。"
+romaji = "sumimasen , wakarimasen."
+english = "Excuse me, I don't understand."
+
+[[practiceLines]]
+kanji = "もう一度教えてください。"
+hiragana = "もういちどおしえてください。"
+romaji = "mou ichido oshie tekudasai."
+english = "Please tell me one more time."
+
+[[practiceLines]]
+kanji = "ゆっくり言ってください。"
+hiragana = "ゆっくりいってください。"
+romaji = "yukkuri itte kudasai."
+english = "Please speak slowly."
+
+[[practiceLines]]
+kanji = "質問があります。"
+hiragana = "しつもんがあります。"
+romaji = "shitsumon gaarimasu."
+english = "I have a question."
+
+[[practiceLines]]
+kanji = "もう一度お願いします。"
+hiragana = "もういちどおねがいします。"
+romaji = "mou ichido o negai shimasu."
+english = "One more time, please."
+
+[[practiceLines]]
+kanji = "わかりません。"
+hiragana = "わかりません。"
+romaji = "wakarimasen."
+english = "I don't understand."
+
+[[practiceLines]]
+kanji = "どういう意味ですか。"
+hiragana = "どういういみですか。"
+romaji = "douiu imi desuka."
+english = "What does it mean?"
+
+[[practiceLines]]
+kanji = "言ってください。"
+hiragana = "いってください。"
+romaji = "itte kudasai."
+english = "Please say it."
+
+[[practiceLines]]
+kanji = "聞いてください。"
+hiragana = "きいてください。"
+romaji = "kii tekudasai."
+english = "Please listen."
+
+[[practiceLines]]
+kanji = "話してください。"
+hiragana = "はなしてください。"
+romaji = "hanashi tekudasai."
+english = "Please speak."
+
+[[practiceLines]]
+kanji = "助けてください。"
+hiragana = "たすけてください。"
+romaji = "tasuke tekudasai."
+english = "Please help."
+
+[[practiceLines]]
+kanji = "すみません、もう一度お願いします。"
+hiragana = "すみません、もういちどおねがいします。"
+romaji = "sumimasen , mou ichido o negai shimasu."
+english = "Excuse me, one more time please."

@@ -1,0 +1,573 @@
+id = "N4-79"
+level = "N4"
+title = "Delivery Tracking (配送状況)"
+scenario = "Checking the status of a package, inquiring about delivery times, and expressing conjecture about delivery situations using the '～ようです' pattern."
+canDoStatements = [
+  "Use '～ようです' to express conjecture based on observed information or status.",
+  "Inquire about delivery tracking and arrival times.",
+  "Understand common terms related to package delivery and status."
+]
+culturalNotes = [
+  "In Japan, many delivery services provide real-time tracking and precise arrival windows, which is highly appreciated for convenience."
+]
+grammarPoints = [ "～ようです" ]
+
+[[vocabulary]]
+kanji = "配送"
+hiragana = "はいそう"
+romaji = "tbd"
+english = "delivery"
+
+[[vocabulary]]
+kanji = "追跡"
+hiragana = "ついせき"
+romaji = "tbd"
+english = "tracking"
+
+[[vocabulary]]
+kanji = "到着"
+hiragana = "とうちゃく"
+romaji = "tbd"
+english = "arrival"
+
+[[vocabulary]]
+kanji = "遅れる"
+hiragana = "おくれる"
+romaji = "tbd"
+english = "to be late"
+
+[[vocabulary]]
+kanji = "受け取り"
+hiragana = "うけとり"
+romaji = "tbd"
+english = "receipt/receiving"
+
+[[vocabulary]]
+kanji = "不在"
+hiragana = "ふざい"
+romaji = "tbd"
+english = "absence"
+
+[[vocabulary]]
+kanji = "荷物"
+hiragana = "にもつ"
+romaji = "tbd"
+english = "package/luggage"
+
+[[vocabulary]]
+kanji = "予定"
+hiragana = "よてい"
+romaji = "tbd"
+english = "schedule"
+
+[[vocabulary]]
+kanji = "状況"
+hiragana = "じょうきょう"
+romaji = "tbd"
+english = "situation/status"
+
+[[vocabulary]]
+kanji = "確認"
+hiragana = "かくにん"
+romaji = "tbd"
+english = "confirmation"
+
+[[vocabulary]]
+kanji = "配達員"
+hiragana = "はいたついん"
+romaji = "tbd"
+english = "delivery person"
+
+[[vocabulary]]
+kanji = "すぐ"
+hiragana = "すぐ"
+romaji = "tbd"
+english = "soon/immediately"
+
+[[activities]]
+id = "n4-79-arrival-builder"
+type = "sentence_builder"
+prompt = 'Build_ "It seems the package has arrived."'
+solutionTokenIds = [ "nimotsu-wa", "todoita-you", "desu" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "荷物は届いたようです。"
+  hiragana = "にもつはとどいたようです。"
+  romaji = "tbd"
+  english = "It seems the package has arrived."
+
+  [[activities.tokens]]
+  id = "nimotsu-wa"
+
+    [activities.tokens.line]
+    kanji = "荷物は"
+    hiragana = "にもつは"
+    romaji = "tbd"
+    english = "the package (topic)"
+
+  [[activities.tokens]]
+  id = "todoita-you"
+
+    [activities.tokens.line]
+    kanji = "届いたよう"
+    hiragana = "とどいたよう"
+    romaji = "tbd"
+    english = "seems to have arrived"
+
+  [[activities.tokens]]
+  id = "desu"
+
+    [activities.tokens.line]
+    kanji = "です。"
+    hiragana = "です。"
+    romaji = "tbd"
+    english = "is."
+
+[[activities]]
+id = "n4-79-delay-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'It looks like the delivery will be late'?"
+
+  [[activities.options]]
+  id = "delay-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "配送が遅れるようです。"
+    hiragana = "はいそうがおくれるようです。"
+    romaji = "tbd"
+    english = "It looks like the delivery will be late."
+
+  [[activities.options]]
+  id = "delay-distractor-1"
+  isCorrect = false
+  feedback = "This is a statement of fact, not a conjecture."
+
+    [activities.options.choice]
+    kanji = "配送が遅れました。"
+    hiragana = "はいそうがおれました。"
+    romaji = "tbd"
+    english = "The delivery was late."
+
+  [[activities.options]]
+  id = "delay-distractor-2"
+  isCorrect = false
+  feedback = "This expresses intention, not appearance."
+
+    [activities.options.choice]
+    kanji = "配送が遅れるつもりです。"
+    hiragana = "はいそうがおくれるつもりです。"
+    romaji = "tbd"
+    english = "I intend to delay the delivery."
+
+[[activities]]
+id = "n4-79-absence-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle: 'The person [is] absent.'"
+
+  [activities.target]
+  kanji = "彼は不在のようです。"
+  hiragana = "かれはふざいのようです。"
+  romaji = "tbd"
+  english = "It seems he is absent."
+
+  [activities.beforeGap]
+  kanji = "彼は不在"
+  hiragana = "かれはふざい"
+  romaji = "tbd"
+  english = "He is absent"
+
+  [activities.afterGap]
+  kanji = "ようです。"
+  hiragana = "ようです。"
+  romaji = "tbd"
+  english = "seems like."
+
+  [[activities.choices]]
+  id = "n4-79-sniper-0"
+  particle = "の"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! 'の' connects the noun '不在' to 'ようです'."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-79-sniper-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is an object marker."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-79-tracking-dialogue"
+type = "dialogue_branch"
+prompt = "Inquire about a package."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "荷物の追跡ができますか。"
+    hiragana = "にもつのついせきができますか。"
+    romaji = "nimotsu no tsuiseki gadekimasuka."
+    english = "Can I track the package?"
+
+    [[activities.nodes.choices]]
+    id = "choice-yes"
+    feedback = "Great!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "はい、できますよ。"
+      hiragana = "はい、できますよ。"
+      romaji = "hai , dekimasuyo."
+      english = "Yes, you can."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-no"
+    feedback = "Good."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "いいえ、できません。"
+      hiragana = "いいえ、できません。"
+      romaji = "iie , dekimasen."
+      english = "No, you can't."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Clerk"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "こちらの番号で確認してください。"
+    hiragana = "こちらのばんごうでかくにんしてください。"
+    romaji = "kochirano bangou de kakuninshi tekudasai."
+    english = "Please check with this number."
+
+[[activities]]
+id = "n4-79-arrival-reading"
+type = "reading_matrix"
+prompt = "Read the arrival info and answer."
+
+  [[activities.passage]]
+  kanji = "荷物は午後二時に到着する予定です。"
+  hiragana = "にもつはごごにじにとうちゃくするよていです。"
+  romaji = "tbd"
+  english = "The package is scheduled to arrive at 2 PM."
+
+  [[activities.passage]]
+  kanji = "配達員はもうすぐ来るようです。"
+  hiragana = "はいたついんはもうすぐくるようです。"
+  romaji = "tbd"
+  english = "It seems the delivery person will arrive soon."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "When is the arrival scheduled?"
+
+    [activities.questions.line]
+    kanji = "到着予定は何時ですか。"
+    hiragana = "とうちゃくよていはなんじですか。"
+    romaji = "tbd"
+    english = "What time is the scheduled arrival?"
+
+    [[activities.questions.options]]
+    id = "opt-2pm"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "午後二時"
+      hiragana = "ごごにじ"
+      romaji = "tbd"
+      english = "2 PM"
+
+    [[activities.questions.options]]
+    id = "opt-other"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "午前十時"
+      hiragana = "ごぜんじゅうじ"
+      romaji = "tbd"
+      english = "10 AM"
+
+[[activities]]
+id = "n4-79-status-builder"
+type = "sentence_builder"
+prompt = "Build_ \"It seems the status is 'in transit'.\""
+solutionTokenIds = [ "joukyou-wa", "haisouchuu-no", "you-desu" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "状況は配送中のようです。"
+  hiragana = "じょうきょうははいそうちゅうのようです。"
+  romaji = "tbd"
+  english = "The status seems to be 'in transit'."
+
+  [[activities.tokens]]
+  id = "joukyou-wa"
+
+    [activities.tokens.line]
+    kanji = "状況は"
+    hiragana = "じょうきょうは"
+    romaji = "tbd"
+    english = "the status (topic)"
+
+  [[activities.tokens]]
+  id = "haisouchuu-no"
+
+    [activities.tokens.line]
+    kanji = "配送中の"
+    hiragana = "はいそうちゅうの"
+    romaji = "tbd"
+    english = "in transit (noun + particle)"
+
+  [[activities.tokens]]
+  id = "you-desu"
+
+    [activities.tokens.line]
+    kanji = "ようです。"
+    hiragana = "ようです。"
+    romaji = "tbd"
+    english = "seems like."
+
+[[activities]]
+id = "n4-79-delivery-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'It seems the delivery person is coming soon'?"
+
+  [[activities.options]]
+  id = "delivery-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "配達員はもうすぐ来るようです。"
+    hiragana = "はいたついんはもうすぐくるようです。"
+    romaji = "tbd"
+    english = "It seems the delivery person will arrive soon."
+
+  [[activities.options]]
+  id = "delivery-distractor-1"
+  isCorrect = false
+  feedback = "This is a statement, not a conjecture."
+
+    [activities.options.choice]
+    kanji = "配達員はもうすぐ来ます。"
+    hiragana = "はいたついんはもうすぐきます。"
+    romaji = "tbd"
+    english = "The delivery person will come soon."
+
+  [[activities.options]]
+  id = "delivery-distractor-2"
+  isCorrect = false
+  feedback = "This is past tense."
+
+    [activities.options.choice]
+    kanji = "配達員はもうすぐ来ました。"
+    hiragana = "はいたついんはもうすぐきました。"
+    romaji = "tbd"
+    english = "The delivery person came soon."
+
+[[activities]]
+id = "n4-79-tracking-builder"
+type = "sentence_builder"
+prompt = 'Build_ "It seems it is possible to track it."'
+solutionTokenIds = [ "tsuiseki-ga", "dekiru-you", "desu" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "追跡ができるようです。"
+  hiragana = "ついせきができるようです。"
+  romaji = "tbd"
+  english = "It seems it is possible to track it."
+
+  [[activities.tokens]]
+  id = "tsuiseki-ga"
+
+    [activities.tokens.line]
+    kanji = "追跡が"
+    hiragana = "ついせきが"
+    romaji = "tbd"
+    english = "tracking (subject)"
+
+  [[activities.tokens]]
+  id = "dekiru-you"
+
+    [activities.tokens.line]
+    kanji = "できるよう"
+    hiragana = "できるよう"
+    romaji = "tbd"
+    english = "seems possible"
+
+  [[activities.tokens]]
+  id = "desu"
+
+    [activities.tokens.line]
+    kanji = "です。"
+    hiragana = "です。"
+    romaji = "tbd"
+    english = "is."
+
+[[activities]]
+id = "n4-79-late-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle: 'It seems the package [is] late.'"
+
+  [activities.target]
+  kanji = "荷物が遅れているようです。"
+  hiragana = "にもつがおくれているようです。"
+  romaji = "tbd"
+  english = "It seems the package is late."
+
+  [activities.beforeGap]
+  kanji = "荷物が"
+  hiragana = "にもつが"
+  romaji = "tbd"
+  english = "The package"
+
+  [activities.afterGap]
+  kanji = "遅れているようです。"
+  hiragana = "おくれているようです。"
+  romaji = "tbd"
+  english = "seems to be late."
+
+  [[activities.choices]]
+  id = "n4-79-sniper-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! が marks the subject of the state."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-79-sniper-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is an object marker."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-79-status-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'The status looks like delivered'?"
+
+  [[activities.options]]
+  id = "status-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "配達済みようです。"
+    hiragana = "はいたつずみようです。"
+    romaji = "tbd"
+    english = "It looks like it has been delivered."
+
+  [[activities.options]]
+  id = "status-distractor-1"
+  isCorrect = false
+  feedback = "This is a statement of fact."
+
+    [activities.options.choice]
+    kanji = "配達しました。"
+    hiragana = "はいたつしました。"
+    romaji = "tbd"
+    english = "Delivered."
+
+  [[activities.options]]
+  id = "status-distractor-2"
+  isCorrect = false
+  feedback = "This refers to a future action, not a current state."
+
+    [activities.options.choice]
+    kanji = "配達するようです。"
+    hiragana = "はいたつするようです。"
+    romaji = "tbd"
+    english = "It seems it will deliver."
+
+[[grammarDetails]]
+pattern = "～ようです"
+meaning = "It seems that... / It appears that..."
+
+  [grammarDetails.example]
+  kanji = "荷物はもう届いたようです。"
+  hiragana = "にもつはもうとどいたようです。"
+  romaji = "tbd"
+  english = "It seems the package has already arrived."
+
+[[practiceLines]]
+kanji = "荷物はもう届いたようです。"
+hiragana = "にもつはもうとどいたようです。"
+romaji = "tbd"
+english = "It seems the package has already arrived."
+
+[[practiceLines]]
+kanji = "配達員はもう来たようです。"
+hiragana = "はいたついんはもうきたようです。"
+romaji = "tbd"
+english = "It seems the delivery person has already come."
+
+[[practiceLines]]
+kanji = "荷物は明日届くようです。"
+hiragana = "にもつはあしたとどくようです。"
+romaji = "tbd"
+english = "It seems the package will arrive tomorrow."
+
+[[practiceLines]]
+kanji = "配送が遅れているようです。"
+hiragana = "はいそうがおくれているようです。"
+romaji = "tbd"
+english = "It seems the delivery is late."
+
+[[practiceLines]]
+kanji = "彼は不在のようです。"
+hiragana = "かれはふざいのようです。"
+romaji = "tbd"
+english = "It seems he is absent."
+
+[[practiceLines]]
+kanji = "状況は良さそうです。"
+hiragana = "じょうきょうはよさそうです。"
+romaji = "tbd"
+english = "The situation seems good."
+
+[[practiceLines]]
+kanji = "追跡ができます。"
+hiragana = "ついせきができます。"
+romaji = "tbd"
+english = "Tracking is possible."
+
+[[practiceLines]]
+kanji = "荷物は今、配送中です。"
+hiragana = "にもつはいま、はいそうちゅうです。"
+romaji = "tbd"
+english = "The package is currently in transit."
+
+[[practiceLines]]
+kanji = "到着予定は午後です。"
+hiragana = "とうちゃくよていはごごです。"
+romaji = "tbd"
+english = "The scheduled arrival is in the afternoon."
+
+[[practiceLines]]
+kanji = "受取人が不在のようです。"
+hiragana = "うけとりにんがふざいのようです。"
+romaji = "tbd"
+english = "It seems the recipient is absent."

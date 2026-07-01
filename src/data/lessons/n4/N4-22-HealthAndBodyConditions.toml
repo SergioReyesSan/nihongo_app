@@ -1,0 +1,576 @@
+id = "N4-22"
+level = "N4"
+title = "Health & Body Conditions (健康と体調)"
+scenario = "Talking about how you are feeling physically and visiting the doctor."
+canDoStatements = [
+  "Describe physical symptoms.",
+  "Say which part of the body hurts.",
+  "Talk about having a cold or fever."
+]
+culturalNotes = [
+  "In Japan, wearing a mask when you have a cold is a common social courtesy to prevent spreading germs."
+]
+grammarPoints = [ "Expressing pain", "Describing symptoms" ]
+
+[[vocabulary]]
+kanji = "頭"
+hiragana = "あたま"
+romaji = "tbd"
+english = "head"
+
+[[vocabulary]]
+kanji = "お腹"
+hiragana = "おなか"
+romaji = "tbd"
+english = "stomach"
+
+[[vocabulary]]
+kanji = "のど"
+hiragana = "のど"
+romaji = "tbd"
+english = "throat"
+
+[[vocabulary]]
+kanji = "痛い"
+hiragana = "いたい"
+romaji = "tbd"
+english = "painful"
+
+[[vocabulary]]
+kanji = "熱"
+hiragana = "ねつ"
+romaji = "tbd"
+english = "fever"
+
+[[vocabulary]]
+kanji = "風邪"
+hiragana = "かぜ"
+romaji = "tbd"
+english = "cold (illness)"
+
+[[vocabulary]]
+kanji = "病院"
+hiragana = "びょういん"
+romaji = "tbd"
+english = "hospital"
+
+[[vocabulary]]
+kanji = "薬"
+hiragana = "くすり"
+romaji = "tbd"
+english = "medicine"
+
+[[vocabulary]]
+kanji = "体調"
+hiragana = "たいちょう"
+romaji = "tbd"
+english = "physical condition"
+
+[[vocabulary]]
+kanji = "喉"
+hiragana = "のど"
+romaji = "tbd"
+english = "throat"
+
+[[activities]]
+id = "n4-22-headache-builder"
+type = "sentence_builder"
+prompt = "Build_ I have a headache."
+solutionTokenIds = [ "n4-22-hd-1", "n4-22-hd-2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "頭が痛いです。"
+  hiragana = "あたまがいたいです。"
+  romaji = "tbd"
+  english = "I have a headache."
+
+  [[activities.tokens]]
+  id = "n4-22-hd-1"
+
+    [activities.tokens.line]
+    kanji = "頭が"
+    hiragana = "あたまが"
+    romaji = "tbd"
+    english = "head (subject)"
+
+  [[activities.tokens]]
+  id = "n4-22-hd-2"
+
+    [activities.tokens.line]
+    kanji = "痛いです。"
+    hiragana = "いたいです。"
+    romaji = "tbd"
+    english = "is painful."
+
+  [[activities.tokens]]
+  id = "n4-22-hd-x"
+
+    [activities.tokens.line]
+    kanji = "痛いです。"
+    hiragana = "いたいです。"
+    romaji = "tbd"
+    english = "is painful."
+
+[[activities]]
+id = "n4-22-fever-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I have a fever'?"
+
+  [[activities.options]]
+  id = "n4-22-fv-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "熱があります。"
+    hiragana = "ねつがあります。"
+    romaji = "tbd"
+    english = "I have a fever."
+
+  [[activities.options]]
+  id = "n4-22-fv-c-1"
+  isCorrect = false
+  feedback = "This is the negative form."
+
+    [activities.options.choice]
+    kanji = "熱がありません。"
+    hiragana = "ねつがありません。"
+    romaji = "tbd"
+    english = "I don't have a fever."
+
+  [[activities.options]]
+  id = "n4-22-fv-c-2"
+  isCorrect = false
+  feedback = "You drink medicine, not fever."
+
+    [activities.options.choice]
+    kanji = "熱を飲みます。"
+    hiragana = "ねつをのみます。"
+    romaji = "tbd"
+    english = "I drink a fever (incorrect)."
+
+  [activities.listeningCue]
+  kanji = "熱があります。"
+  hiragana = "ねつがあります。"
+  romaji = "tbd"
+  english = "I have a fever."
+
+[[activities]]
+id = "n4-22-stomach-builder"
+type = "sentence_builder"
+prompt = "Build_ My stomach hurts."
+solutionTokenIds = [ "n4-22-st-1", "n4-22-st-2" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "お腹が痛いです。"
+  hiragana = "おなかがいたいです。"
+  romaji = "tbd"
+  english = "My stomach hurts."
+
+  [[activities.tokens]]
+  id = "n4-22-st-1"
+
+    [activities.tokens.line]
+    kanji = "お腹が"
+    hiragana = "おなかが"
+    romaji = "tbd"
+    english = "stomach (subject)"
+
+  [[activities.tokens]]
+  id = "n4-22-st-2"
+
+    [activities.tokens.line]
+    kanji = "痛いです。"
+    hiragana = "いたいです。"
+    romaji = "tbd"
+    english = "is painful."
+
+  [[activities.tokens]]
+  id = "n4-22-st-x"
+
+    [activities.tokens.line]
+    kanji = "痛いです。"
+    hiragana = "いたいです。"
+    romaji = "tbd"
+    english = "is painful."
+
+[[activities]]
+id = "n4-22-medicine-particle"
+type = "particle_sniper"
+prompt = "Choose the particle: 薬 [ ] 飲みます。"
+
+  [activities.target]
+  kanji = "薬を飲みます。"
+  hiragana = "くすりをのみます。"
+  romaji = "tbd"
+  english = "I will take medicine."
+
+  [activities.beforeGap]
+  kanji = "薬"
+  hiragana = "くすり"
+  romaji = "tbd"
+  english = "medicine"
+
+  [activities.afterGap]
+  kanji = "飲みます。"
+  hiragana = "のみます。"
+  romaji = "tbd"
+  english = "drink / take."
+
+  [[activities.choices]]
+  id = "n4-22-md-p-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the object (the medicine being taken)."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-22-md-p-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-22-md-p-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に is used for direction/time."
+  feedback = "N/A"
+
+[[activities]]
+id = "n4-22-cold-builder"
+type = "sentence_builder"
+prompt = "Build_ I caught a cold."
+solutionTokenIds = [ "n4-22-cl-1", "n4-22-cl-2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "風邪をひきました。"
+  hiragana = "かぜをひきました。"
+  romaji = "tbd"
+  english = "I caught a cold."
+
+  [[activities.tokens]]
+  id = "n4-22-cl-1"
+
+    [activities.tokens.line]
+    kanji = "風邪を"
+    hiragana = "かぜを"
+    romaji = "tbd"
+    english = "a cold (object)"
+
+  [[activities.tokens]]
+  id = "n4-22-cl-2"
+
+    [activities.tokens.line]
+    kanji = "ひきました。"
+    hiragana = "ひきました。"
+    romaji = "tbd"
+    english = "caught."
+
+  [[activities.tokens]]
+  id = "n4-22-cl-x"
+
+    [activities.tokens.line]
+    kanji = "ひきます。"
+    hiragana = "ひきます。"
+    romaji = "tbd"
+    english = "catch."
+
+[[activities]]
+id = "n4-22-hospital-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I will go to the hospital'?"
+
+  [[activities.options]]
+  id = "n4-22-hp-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "病院へ行きます。"
+    hiragana = "びょういんへいきます。"
+    romaji = "tbd"
+    english = "I will go to the hospital."
+
+  [[activities.options]]
+  id = "n4-22-hp-c-1"
+  isCorrect = false
+  feedback = "This uses 'come' instead of 'go'."
+
+    [activities.options.choice]
+    kanji = "病院に来ます。"
+    hiragana = "びょういんにきます。"
+    romaji = "tbd"
+    english = "I will come to the hospital."
+
+  [[activities.options]]
+  id = "n4-22-hp-c-2"
+  isCorrect = false
+  feedback = "This means resting at the hospital."
+
+    [activities.options.choice]
+    kanji = "病院で休みます。"
+    hiragana = "びょういんでやすみます。"
+    romaji = "tbd"
+    english = "I will rest at the hospital."
+
+  [activities.listeningCue]
+  kanji = "病院へ行きます。"
+  hiragana = "びょういんへいきます。"
+  romaji = "tbd"
+  english = "I will go to the hospital."
+
+[[activities]]
+id = "n4-22-throat-builder"
+type = "sentence_builder"
+prompt = "Build_ My throat hurts."
+solutionTokenIds = [ "n4-22-th-1", "n4-22-th-2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "のどが痛いです。"
+  hiragana = "のどがいたいです。"
+  romaji = "tbd"
+  english = "My throat hurts."
+
+  [[activities.tokens]]
+  id = "n4-22-th-1"
+
+    [activities.tokens.line]
+    kanji = "のどが"
+    hiragana = "のどが"
+    romaji = "tbd"
+    english = "throat (subject)"
+
+  [[activities.tokens]]
+  id = "n4-22-th-2"
+
+    [activities.tokens.line]
+    kanji = "痛いです。"
+    hiragana = "いたいです。"
+    romaji = "tbd"
+    english = "is painful."
+
+  [[activities.tokens]]
+  id = "n4-22-th-x"
+
+    [activities.tokens.line]
+    kanji = "痛い。"
+    hiragana = "いたい。"
+    romaji = "tbd"
+    english = "painful."
+
+[[activities]]
+id = "n4-22-condition-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I feel unwell'?"
+
+  [[activities.options]]
+  id = "n4-22-co-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "体調が悪いです。"
+    hiragana = "たいちょうがわるいです。"
+    romaji = "tbd"
+    english = "I feel unwell."
+
+  [[activities.options]]
+  id = "n4-22-co-c-1"
+  isCorrect = false
+  feedback = "This is the opposite."
+
+    [activities.options.choice]
+    kanji = "体調がいいです。"
+    hiragana = "たいちょうがいいです。"
+    romaji = "tbd"
+    english = "I feel well."
+
+  [[activities.options]]
+  id = "n4-22-co-c-2"
+  isCorrect = false
+  feedback = "This doesn't make sense."
+
+    [activities.options.choice]
+    kanji = "体調がありません。"
+    hiragana = "たいちょうがありません。"
+    romaji = "tbd"
+    english = "I don't have a physical condition (incorrect)."
+
+  [activities.listeningCue]
+  kanji = "体調が悪いです。"
+  hiragana = "たいちょうがわるいです。"
+  romaji = "tbd"
+  english = "I feel unwell."
+
+[[activities]]
+id = "n4-22-well-builder"
+type = "sentence_builder"
+prompt = "Build_ I feel well."
+solutionTokenIds = [ "n4-22-wl-1", "n4-22-wl-2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "体調がいいです。"
+  hiragana = "たいちょうがいいです。"
+  romaji = "tbd"
+  english = "I feel well."
+
+  [[activities.tokens]]
+  id = "n4-22-wl-1"
+
+    [activities.tokens.line]
+    kanji = "体調が"
+    hiragana = "たいちょうが"
+    romaji = "tbd"
+    english = "condition (subject)"
+
+  [[activities.tokens]]
+  id = "n4-22-wl-2"
+
+    [activities.tokens.line]
+    kanji = "いいです。"
+    hiragana = "いいです。"
+    romaji = "tbd"
+    english = "is good."
+
+  [[activities.tokens]]
+  id = "n4-22-wl-x"
+
+    [activities.tokens.line]
+    kanji = "わるいです。"
+    hiragana = "わるいです。"
+    romaji = "tbd"
+    english = "is bad."
+
+[[activities]]
+id = "n4-22-stomach-choice"
+type = "multiple_choice"
+prompt = "If someone asks 'Does your stomach hurt?', how do you respond if it does?"
+
+  [[activities.options]]
+  id = "n4-22-st-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "お腹が痛いです。"
+    hiragana = "おなかがいたいです。"
+    romaji = "tbd"
+    english = "My stomach hurts."
+
+  [[activities.options]]
+  id = "n4-22-st-c-1"
+  isCorrect = false
+  feedback = "This is the negative form."
+
+    [activities.options.choice]
+    kanji = "お腹が痛くないです。"
+    hiragana = "おなかがいたくないです。"
+    romaji = "tbd"
+    english = "My stomach doesn't hurt."
+
+  [[activities.options]]
+  id = "n4-22-st-c-2"
+  isCorrect = false
+  feedback = "This is a question."
+
+    [activities.options.choice]
+    kanji = "お腹が痛いですか。"
+    hiragana = "おなかがいたいですか。"
+    romaji = "tbd"
+    english = "Does your stomach hurt?"
+
+  [activities.listeningCue]
+  kanji = "お腹が痛いです。"
+  hiragana = "おなかがいたいです。"
+  romaji = "tbd"
+  english = "My stomach hurts."
+
+[[grammarDetails]]
+pattern = "(Body Part) が 痛いです"
+meaning = "(Body part) is painful / hurts."
+
+  [grammarDetails.example]
+  kanji = "頭が痛いです。"
+  hiragana = "あたまがいたいです。"
+  romaji = "tbd"
+  english = "I have a headache."
+
+[[grammarDetails]]
+pattern = "(Symptom) が あります"
+meaning = "To have [symptom]."
+
+  [grammarDetails.example]
+  kanji = "熱があります。"
+  hiragana = "ねつがあります。"
+  romaji = "tbd"
+  english = "I have a fever."
+
+[[practiceLines]]
+kanji = "頭が痛いです。"
+hiragana = "あたまがいたいです。"
+romaji = "tbd"
+english = "I have a headache."
+
+[[practiceLines]]
+kanji = "お腹が痛いです。"
+hiragana = "おなかがいたいです。"
+romaji = "tbd"
+english = "I have a stomachache."
+
+[[practiceLines]]
+kanji = "のどが痛いです。"
+hiragana = "のどがいたいです。"
+romaji = "tbd"
+english = "My throat hurts."
+
+[[practiceLines]]
+kanji = "熱があります。"
+hiragana = "ねつがあります。"
+romaji = "tbd"
+english = "I have a fever."
+
+[[practiceLines]]
+kanji = "風邪をひきました。"
+hiragana = "かぜをひきました。"
+romaji = "tbd"
+english = "I caught a cold."
+
+[[practiceLines]]
+kanji = "薬を飲みます。"
+hiragana = "くすりをのみます。"
+romaji = "tbd"
+english = "I will take medicine."
+
+[[practiceLines]]
+kanji = "病院へ行きます。"
+hiragana = "びょういんへいきます。"
+romaji = "tbd"
+english = "I will go to the hospital."
+
+[[practiceLines]]
+kanji = "体調が悪いです。"
+hiragana = "たいちょうがわるいです。"
+romaji = "tbd"
+english = "I feel unwell."
+
+[[practiceLines]]
+kanji = "体調がいいです。"
+hiragana = "たいちょうがいいです。"
+romaji = "tbd"
+english = "I feel well."
+
+[[practiceLines]]
+kanji = "お腹が痛いですか。"
+hiragana = "おなかがいたいですか。"
+romaji = "tbd"
+english = "Does your stomach hurt?"

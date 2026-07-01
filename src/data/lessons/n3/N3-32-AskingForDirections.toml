@@ -1,0 +1,553 @@
+id = "N3-32"
+level = "N3"
+title = "Asking for Directions (方向を尋ねる)"
+scenario = "A learner is asking for directions to a landmark or destination with a local person, discussing routes and navigation."
+canDoStatements = [
+  "Ask for directions to a specific location or landmark.",
+  "Explain the route and navigation details clearly.",
+  "Follow and understand the directions given by others.",
+  "Request clarification if directions are unclear."
+]
+culturalNotes = [
+  "In Japan, people are generally helpful when asked for directions.",
+  "It's polite to use ～てください (te kudasai) when requesting directions.",
+  "The concept of 'kata' (way) is important in giving directions.",
+  "It's common to give directions in a step-by-step manner."
+]
+grammarPoints = [ "～てから", "～なくてもいいです", "～てはいけません" ]
+
+[[vocabulary]]
+kanji = "方向"
+hiragana = "ほうこう"
+romaji = "tbd"
+english = "direction"
+
+[[vocabulary]]
+kanji = "駅"
+hiragana = "えき"
+romaji = "tbd"
+english = "station"
+
+[[vocabulary]]
+kanji = "通り"
+hiragana = "とおり"
+romaji = "tbd"
+english = "street"
+
+[[vocabulary]]
+kanji = "左"
+hiragana = "ひだり"
+romaji = "tbd"
+english = "left"
+
+[[vocabulary]]
+kanji = "右"
+hiragana = "みぎ"
+romaji = "tbd"
+english = "right"
+
+[[vocabulary]]
+kanji = "曲がる"
+hiragana = "まがる"
+romaji = "tbd"
+english = "to turn"
+
+[[vocabulary]]
+kanji = "向かう"
+hiragana = "むかう"
+romaji = "tbd"
+english = "to head toward"
+
+[[vocabulary]]
+kanji = "教える"
+hiragana = "おしえる"
+romaji = "tbd"
+english = "to teach/inform"
+
+[[vocabulary]]
+kanji = "住所"
+hiragana = "じゅうしょ"
+romaji = "tbd"
+english = "address"
+
+[[vocabulary]]
+kanji = "ルート"
+hiragana = "るーと"
+romaji = "tbd"
+english = "route"
+
+[[vocabulary]]
+kanji = "経路"
+hiragana = "けいろ"
+romaji = "tbd"
+english = "path"
+
+[[vocabulary]]
+kanji = "ナビ"
+hiragana = "なび"
+romaji = "tbd"
+english = "navigation"
+
+[[vocabulary]]
+kanji = "順序"
+hiragana = "じゅんじょ"
+romaji = "tbd"
+english = "order"
+
+[[vocabulary]]
+kanji = "明確"
+hiragana = "めいかく"
+romaji = "tbd"
+english = "clear"
+
+[[vocabulary]]
+kanji = "伝える"
+hiragana = "つたえる"
+romaji = "tbd"
+english = "to convey"
+
+[[activities]]
+id = "n3-32-route-sequence-builder"
+type = "sentence_builder"
+prompt = "Build_  After passing by, I return."
+solutionTokenIds = [ "n3-32-route-sequence-1" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "通り過ぎてから、戻ります。"
+  hiragana = "とおりすぎてから、もどります。"
+  romaji = "tbd"
+  english = "After passing by, I return."
+
+  [[activities.tokens]]
+  id = "n3-32-route-sequence-1"
+
+    [activities.tokens.line]
+    kanji = "通り過ぎてから、戻ります。"
+    hiragana = "とおりすぎてから、もどります。"
+    romaji = "tbd"
+    english = "After passing by, I return"
+
+  [[activities.tokens]]
+  id = "n3-32-route-sequence-2"
+
+    [activities.tokens.line]
+    kanji = "通り過ぎる"
+    hiragana = "とおりすぎる"
+    romaji = "tbd"
+    english = "to pass by"
+
+  [[activities.tokens]]
+  id = "n3-32-route-sequence-3"
+
+    [activities.tokens.line]
+    kanji = "戻る"
+    hiragana = "もどる"
+    romaji = "tbd"
+    english = "to return"
+
+  [[activities.tokens]]
+  id = "n3-32-route-sequence-x"
+
+    [activities.tokens.line]
+    kanji = "通りを通る"
+    hiragana = "とおりをとおる"
+    romaji = "tbd"
+    english = "to go through the street"
+
+[[activities]]
+id = "n3-32-route-sequence-mc"
+type = "multiple_choice"
+prompt = "Which sentence correctly uses ～てから?"
+
+  [[activities.options]]
+  id = "opt-correct"
+  isCorrect = true
+  feedback = "Correct! ～てから indicates sequence of actions."
+
+    [activities.options.choice]
+    kanji = "通り過ぎてから、戻ります。"
+    hiragana = "とおりすぎてから、もどります。"
+    romaji = "tbd"
+    english = "After passing by, I return."
+
+  [[activities.options]]
+  id = "opt-distractor-1"
+  isCorrect = false
+  feedback = "This is just a simple statement without showing the sequence."
+
+    [activities.options.choice]
+    kanji = "行きます。"
+    hiragana = "いきます。"
+    romaji = "tbd"
+    english = "I go."
+
+  [[activities.options]]
+  id = "opt-distractor-2"
+  isCorrect = false
+  feedback = "This doesn't use the correct ～てから pattern."
+
+    [activities.options.choice]
+    kanji = "過ぎて戻ります。"
+    hiragana = "すぎてもどります。"
+    romaji = "tbd"
+    english = "Passing by and returning."
+
+[[activities]]
+id = "n3-32-ask-directions-dialogue"
+type = "dialogue_branch"
+prompt = "You are asking for directions. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "駅の方向へ向かってください。"
+    hiragana = "えきのほうこうへむかってください。"
+    romaji = "eki no houkou e mukatte kudasai."
+    english = "Please head toward the station."
+
+    [[activities.nodes.choices]]
+    id = "choice-direction"
+    feedback = "Good! You're asking about turning left."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "左に曲がってください。"
+      hiragana = "ひだりにまがってください。"
+      romaji = "hidari ni magatte kudasai."
+      english = "Please turn left."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-destination"
+    feedback = "Good! You're asking about the address."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "住所を教えてください。"
+      hiragana = "じゅうしょをおしえてください。"
+      romaji = "juu sho wo oshiete kudasai."
+      english = "Please tell me the address."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Local"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "駅の方向へ向かってください。"
+    hiragana = "えきのほうこうへむかってください。"
+    romaji = "eki no houkou e mukatte kudasai."
+    english = "Please head toward the station."
+
+[[activities]]
+id = "n3-32-directions-sb"
+type = "sentence_builder"
+prompt = 'Build a sentence meaning "I go."'
+solutionTokenIds = [ "ikimasu" ]
+feedback = "Perfect! This is the basic form for going."
+
+  [activities.target]
+  kanji = "行きます。"
+  hiragana = "いきます。"
+  romaji = "tbd"
+  english = "I go."
+
+  [[activities.tokens]]
+  id = "ikimasu"
+
+    [activities.tokens.line]
+    kanji = "行きます"
+    hiragana = "いきます"
+    romaji = "tbd"
+    english = "I go"
+
+[[activities]]
+id = "n3-32-directions-reading-rm"
+type = "reading_matrix"
+prompt = "Match the terms with their descriptions."
+
+  [[activities.passage]]
+  kanji = "通り過ぎてから、戻ります。"
+  hiragana = "とおりすぎてから、もどります。"
+  romaji = "tbd"
+  english = "After passing by, I return."
+
+  [[activities.passage]]
+  kanji = "これも食べてもいいです。"
+  hiragana = "これもたべてもいいです。"
+  romaji = "tbd"
+  english = "It is okay to eat this too."
+
+  [[activities.passage]]
+  kanji = "行ってはいけません。"
+  hiragana = "いってはいけません。"
+  romaji = "tbd"
+  english = "You must not go."
+
+  [[activities.passage]]
+  kanji = "駅の方向へ向かってください。"
+  hiragana = "えきのほうこうへむかってください。"
+  romaji = "tbd"
+  english = "Please head toward the station."
+
+  [[activities.questions]]
+  id = "q-directions"
+  prompt = "Which term refers to directions?"
+
+    [activities.questions.line]
+    kanji = "駅の方向へ向かってください。"
+    hiragana = "えきのほうこうへむかってください。"
+    romaji = "tbd"
+    english = "Please head toward the station."
+
+    [[activities.questions.options]]
+    id = "opt-directions"
+    isCorrect = true
+    feedback = "Correct! This refers to giving directions."
+
+      [activities.questions.options.choice]
+      kanji = "駅の方向へ向かってください。"
+      hiragana = "えきのほうこうへむかってください。"
+      romaji = "tbd"
+      english = "Please head toward the station."
+
+    [[activities.questions.options]]
+    id = "opt-permission"
+    isCorrect = false
+    feedback = "This refers to permission, not directions."
+
+      [activities.questions.options.choice]
+      kanji = "これも食べてもいいです。"
+      hiragana = "これもたべてもいいです。"
+      romaji = "tbd"
+      english = "It is okay to eat this too."
+
+  [[activities.questions]]
+  id = "q-street"
+  prompt = "Which term expresses street inquiry?"
+
+    [activities.questions.line]
+    kanji = "通りを教えてください。"
+    hiragana = "とおりをおしえてください。"
+    romaji = "tbd"
+    english = "Please tell me the street."
+
+    [[activities.questions.options]]
+    id = "opt-street"
+    isCorrect = true
+    feedback = "Correct! This expresses asking about a street."
+
+      [activities.questions.options.choice]
+      kanji = "通りを教えてください。"
+      hiragana = "とおりをおしえてください。"
+      romaji = "tbd"
+      english = "Please tell me the street."
+
+    [[activities.questions.options]]
+    id = "opt-direction"
+    isCorrect = false
+    feedback = "This expresses asking about direction, not street."
+
+      [activities.questions.options.choice]
+      kanji = "方向を教えてください。"
+      hiragana = "ほうこうをおしえてください。"
+      romaji = "tbd"
+      english = "Please tell me the direction."
+
+[[activities]]
+id = "n3-32-ask-street-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Street [gap] to tell)."
+
+  [activities.target]
+  kanji = "通りを教えてください。"
+  hiragana = "とおりをおしえてください。"
+  romaji = "tbd"
+  english = "Please tell me the street."
+
+  [activities.beforeGap]
+  kanji = "通り"
+  hiragana = "とおり"
+  romaji = "tbd"
+  english = "street"
+
+  [activities.afterGap]
+  kanji = "を教えてください。"
+  hiragana = "をおしえてください。"
+  romaji = "tbd"
+  english = "tell me (polite)"
+
+  [[activities.choices]]
+  id = "n3-32-ask-street-ps-choice-0"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object of the action."
+  feedback = "Correct! ～を is used for the object being told."
+
+  [[activities.choices]]
+  id = "n3-32-ask-street-ps-choice-1"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is telling, not what is being told."
+
+  [[activities.choices]]
+  id = "n3-32-ask-street-ps-choice-2"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に marks direction or target."
+  feedback = "Incorrect. に would indicate direction or target of the action."
+
+[[activities]]
+id = "n3-32-ask-destination-mc"
+type = "multiple_choice"
+prompt = "What does 駅の方向へ向かってください mean?"
+
+  [[activities.options]]
+  id = "opt-direction"
+  isCorrect = true
+  feedback = "Correct! This expresses heading toward the station."
+
+    [activities.options.choice]
+    kanji = "駅の方向へ向かってください"
+    hiragana = "えきのほうこうへむかってください"
+    romaji = "tbd"
+    english = "Please head toward the station"
+
+  [[activities.options]]
+  id = "opt-go"
+  isCorrect = false
+  feedback = "This expresses going, not heading toward a destination."
+
+    [activities.options.choice]
+    kanji = "行きます"
+    hiragana = "いきます"
+    romaji = "tbd"
+    english = "I go"
+
+  [[activities.options]]
+  id = "opt-turn"
+  isCorrect = false
+  feedback = "This expresses turning, not heading toward a destination."
+
+    [activities.options.choice]
+    kanji = "左に曲がってください"
+    hiragana = "ひだりにまがってください"
+    romaji = "tbd"
+    english = "Please turn left"
+
+[[grammarDetails]]
+pattern = "～てから"
+meaning = "After doing one action, another action follows."
+
+  [grammarDetails.example]
+  kanji = "通り過ぎてから、戻ります。"
+  hiragana = "とおりすぎてから、もどります。"
+  romaji = "tbd"
+  english = "After passing by, I return."
+
+[[grammarDetails]]
+pattern = "～なくてもいいです"
+meaning = "It's okay not to do something; permission to not do it is granted"
+
+  [grammarDetails.example]
+  kanji = "これも食べなくてもいいです。"
+  hiragana = "これもたべなくてもいいです。"
+  romaji = "tbd"
+  english = "It is okay not to eat this too."
+
+[[grammarDetails]]
+pattern = "～てはいけません"
+meaning = "Must not do something; prohibition"
+
+  [grammarDetails.example]
+  kanji = "行ってはいけません。"
+  hiragana = "いってはいけません。"
+  romaji = "tbd"
+  english = "You must not go."
+
+[[practiceLines]]
+kanji = "通り過ぎてから、戻ります。"
+hiragana = "とおりすぎてから、もどります。"
+romaji = "tbd"
+english = "After passing by, I return."
+
+[[practiceLines]]
+kanji = "これも食べなくてもいいです。"
+hiragana = "これもたべなくてもいいです。"
+romaji = "tbd"
+english = "It is okay not to eat this too."
+
+[[practiceLines]]
+kanji = "行ってはいけません。"
+hiragana = "いってはいけません。"
+romaji = "tbd"
+english = "You must not go."
+
+[[practiceLines]]
+kanji = "駅の方向へ向かってください。"
+hiragana = "えきのほうこうへむかってください。"
+romaji = "tbd"
+english = "Please head toward the station."
+
+[[practiceLines]]
+kanji = "通りを教えてください。"
+hiragana = "とおりをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the street."
+
+[[practiceLines]]
+kanji = "左に曲がってください。"
+hiragana = "ひだりにまがってください。"
+romaji = "tbd"
+english = "Please turn left."
+
+[[practiceLines]]
+kanji = "右に曲がってください。"
+hiragana = "みぎにまがってください。"
+romaji = "tbd"
+english = "Please turn right."
+
+[[practiceLines]]
+kanji = "住所を教えてください。"
+hiragana = "じゅうしょをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the address."
+
+[[practiceLines]]
+kanji = "方向を教えてください。"
+hiragana = "ほうこうをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the direction."
+
+[[practiceLines]]
+kanji = "それから右に曲がってください。"
+hiragana = "それからみぎにまがってください。"
+romaji = "tbd"
+english = "Then turn right."
+
+[[practiceLines]]
+kanji = "駅まで少し歩きます。"
+hiragana = "えきまですこしあるきます。"
+romaji = "tbd"
+english = "I walk a little to the station."
+
+[[practiceLines]]
+kanji = "ここから駅までの道のりを教えてください。"
+hiragana = "ここからえきまでのだおりをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the way from here to the station."

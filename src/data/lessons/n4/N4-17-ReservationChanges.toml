@@ -1,0 +1,604 @@
+id = "N4-17"
+level = "N4"
+title = "Reservation Changes (予約変更)"
+scenario = "Requesting to change or cancel a reservation, such as the time, number of people, or name."
+canDoStatements = [
+  "Ask to change a reservation using ～に変更できますか.",
+  "Request a cancellation."
+]
+culturalNotes = [
+  "In Japan, if you need to change or cancel a reservation, it is polite to notify the establishment as early as possible."
+]
+grammarPoints = [ "～に変更できますか" ]
+
+[[vocabulary]]
+kanji = "予約"
+hiragana = "よやく"
+romaji = "tbd"
+english = "reservation"
+
+[[vocabulary]]
+kanji = "変更"
+hiragana = "へんこう"
+romaji = "tbd"
+english = "change"
+
+[[vocabulary]]
+kanji = "キャンセル"
+hiragana = "きゃんせる"
+romaji = "tbd"
+english = "cancellation"
+
+[[vocabulary]]
+kanji = "人数"
+hiragana = "にんずう"
+romaji = "tbd"
+english = "number of people"
+
+[[vocabulary]]
+kanji = "時間"
+hiragana = "じかん"
+romaji = "tbd"
+english = "time"
+
+[[vocabulary]]
+kanji = "名前"
+hiragana = "なまえ"
+romaji = "tbd"
+english = "name"
+
+[[vocabulary]]
+kanji = "七時"
+hiragana = "しちじ"
+romaji = "tbd"
+english = "420"
+
+[[vocabulary]]
+kanji = "明日"
+hiragana = "あした"
+romaji = "tbd"
+english = "tomorrow"
+
+[[vocabulary]]
+kanji = "変更する"
+hiragana = "へんこうする"
+romaji = "tbd"
+english = "to change"
+
+[[vocabulary]]
+kanji = "キャンセルする"
+hiragana = "きゃんせるする"
+romaji = "tbd"
+english = "to cancel"
+
+[[activities]]
+id = "n4-17-change-builder"
+type = "sentence_builder"
+prompt = "Build_ I want to change my reservation."
+solutionTokenIds = [ "n4-17-ch-1", "n4-17-ch-2", "n4-17-ch-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "予約を変更したいです。"
+  hiragana = "よやくをへんこうしたいです。"
+  romaji = "tbd"
+  english = "I want to change my reservation."
+
+  [[activities.tokens]]
+  id = "n4-17-ch-1"
+
+    [activities.tokens.line]
+    kanji = "予約を"
+    hiragana = "よやくを"
+    romaji = "tbd"
+    english = "reservation (object)"
+
+  [[activities.tokens]]
+  id = "n4-17-ch-2"
+
+    [activities.tokens.line]
+    kanji = "変更"
+    hiragana = "へんこう"
+    romaji = "tbd"
+    english = "change"
+
+  [[activities.tokens]]
+  id = "n4-17-ch-3"
+
+    [activities.tokens.line]
+    kanji = "したいです。"
+    hiragana = "したいです。"
+    romaji = "tbd"
+    english = "want to do."
+
+  [[activities.tokens]]
+  id = "n4-17-ch-x"
+
+    [activities.tokens.line]
+    kanji = "します。"
+    hiragana = "します。"
+    romaji = "tbd"
+    english = "do."
+
+[[activities]]
+id = "n4-17-cancel-builder"
+type = "sentence_builder"
+prompt = "Build_ Can I cancel my reservation?"
+solutionTokenIds = [ "n4-17-ca-1", "n4-17-ca-2", "n4-17-ca-3" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "予約をキャンセルできますか。"
+  hiragana = "よやくをきゃんせるできますか。"
+  romaji = "tbd"
+  english = "Can I cancel my reservation?"
+
+  [[activities.tokens]]
+  id = "n4-17-ca-1"
+
+    [activities.tokens.line]
+    kanji = "予約を"
+    hiragana = "よやくを"
+    romaji = "tbd"
+    english = "reservation (object)"
+
+  [[activities.tokens]]
+  id = "n4-17-ca-2"
+
+    [activities.tokens.line]
+    kanji = "キャンセル"
+    hiragana = "きゃんせる"
+    romaji = "tbd"
+    english = "cancel"
+
+  [[activities.tokens]]
+  id = "n4-17-ca-3"
+
+    [activities.tokens.line]
+    kanji = "できますか。"
+    hiragana = "できますか。"
+    romaji = "tbd"
+    english = "can I?"
+
+  [[activities.tokens]]
+  id = "n4-17-ca-x"
+
+    [activities.tokens.line]
+    kanji = "します。"
+    hiragana = "します。"
+    romaji = "tbd"
+    english = "do."
+
+[[activities]]
+id = "n4-17-time-particle"
+type = "particle_sniper"
+prompt = "Choose the particle: Can I change [ ] 7:00?"
+
+  [activities.target]
+  kanji = "七時に変更できますか。"
+  hiragana = "しちじにへんこうできますか。"
+  romaji = "tbd"
+  english = "Can I change it to 7:00?"
+
+  [activities.beforeGap]
+  kanji = "七時"
+  hiragana = "しちじ"
+  romaji = "tbd"
+  english = "420"
+
+  [activities.afterGap]
+  kanji = "に変更できますか。"
+  hiragana = "にへんこうできますか。"
+  romaji = "tbd"
+  english = "can I change to?"
+
+  [[activities.choices]]
+  id = "n4-17-ti-p-0"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "に marks the time/point of change."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-17-ti-p-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-17-ti-p-2"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+[[activities]]
+id = "n4-17-name-builder"
+type = "sentence_builder"
+prompt = "Build_ Please tell me your name."
+solutionTokenIds = [ "n4-17-na-1", "n4-17-na-2", "n4-17-na-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "名前を教えてください。"
+  hiragana = "なまえをおしえてください。"
+  romaji = "tbd"
+  english = "Please tell me your name."
+
+  [[activities.tokens]]
+  id = "n4-17-na-1"
+
+    [activities.tokens.line]
+    kanji = "名前を"
+    hiragana = "なまえを"
+    romaji = "tbd"
+    english = "name (object)"
+
+  [[activities.tokens]]
+  id = "n4-17-na-2"
+
+    [activities.tokens.line]
+    kanji = "教えて"
+    hiragana = "おしえて"
+    romaji = "tbd"
+    english = "tell"
+
+  [[activities.tokens]]
+  id = "n4-17-na-3"
+
+    [activities.tokens.line]
+    kanji = "ください。"
+    hiragana = "ください。"
+    romaji = "tbd"
+    english = "please."
+
+  [[activities.tokens]]
+  id = "n4-17-na-x"
+
+    [activities.tokens.line]
+    kanji = "きます。"
+    hiragana = "きます。"
+    romaji = "tbd"
+    english = "come."
+
+[[activities]]
+id = "n4-17-change-choice"
+type = "multiple_choice"
+prompt = "Which phrase is most natural to request a reservation change?"
+
+  [[activities.options]]
+  id = "n4-17-ch-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "予約の変更をお願いします。"
+    hiragana = "よやくのへんこうをおねがいします。"
+    romaji = "tbd"
+    english = "Reservation change, please."
+
+  [[activities.options]]
+  id = "n4-17-ch-c-1"
+  isCorrect = false
+  feedback = "This is making a reservation, not changing one."
+
+    [activities.options.choice]
+    kanji = "予約をします。"
+    hiragana = "よやくをします。"
+    romaji = "tbd"
+    english = "I will make a reservation."
+
+  [[activities.options]]
+  id = "n4-17-ch-c-2"
+  isCorrect = false
+  feedback = "This is a statement of intent, not a request."
+
+    [activities.options.choice]
+    kanji = "予約を変更します。"
+    hiragana = "よやくをへんこうします。"
+    romaji = "tbd"
+    english = "I will change the reservation."
+
+  [activities.listeningCue]
+  kanji = "予約の変更をお願いします。"
+  hiragana = "よやくのへんこうをおねがいします。"
+  romaji = "tbd"
+  english = "Reservation change, please."
+
+[[activities]]
+id = "n4-17-people-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I want to change the number of people'?"
+
+  [[activities.options]]
+  id = "n4-17-pp-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "人数を変更したいです。"
+    hiragana = "にんずうをへんこうしたいです。"
+    romaji = "tbd"
+    english = "I want to change the number of people."
+
+  [[activities.options]]
+  id = "n4-17-pp-c-1"
+  isCorrect = false
+  feedback = "This is awkward grammar."
+
+    [activities.options.choice]
+    kanji = "人数が変更です。"
+    hiragana = "にんずうがへんこうです。"
+    romaji = "tbd"
+    english = "The number of people is a change."
+
+  [[activities.options]]
+  id = "n4-17-pp-c-2"
+  isCorrect = false
+  feedback = "This doesn't express wanting to change it."
+
+    [activities.options.choice]
+    kanji = "人数をお願いします。"
+    hiragana = "にんずうをおねがいします。"
+    romaji = "tbd"
+    english = "Number of people, please."
+
+  [activities.listeningCue]
+  kanji = "人数を変更したいです。"
+  hiragana = "にんずうをへんこうしたいです。"
+  romaji = "tbd"
+  english = "I want to change the number of people."
+
+[[activities]]
+id = "n4-17-cancel-request-builder"
+type = "sentence_builder"
+prompt = "Build_ Cancellation, please."
+solutionTokenIds = [ "n4-17-ca-b-1", "n4-17-ca-b-2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "キャンセルをお願いします。"
+  hiragana = "きゃんせるをおねがいします。"
+  romaji = "tbd"
+  english = "Cancellation, please."
+
+  [[activities.tokens]]
+  id = "n4-17-ca-b-1"
+
+    [activities.tokens.line]
+    kanji = "キャンセルを"
+    hiragana = "きゃんせるを"
+    romaji = "tbd"
+    english = "cancellation (object)"
+
+  [[activities.tokens]]
+  id = "n4-17-ca-b-2"
+
+    [activities.tokens.line]
+    kanji = "お願いします。"
+    hiragana = "おねがいします。"
+    romaji = "tbd"
+    english = "please."
+
+  [[activities.tokens]]
+  id = "n4-17-ca-b-x"
+
+    [activities.tokens.line]
+    kanji = "します。"
+    hiragana = "します。"
+    romaji = "tbd"
+    english = "do."
+
+[[activities]]
+id = "n4-17-tomorrow-builder"
+type = "sentence_builder"
+prompt = "Build_ I will change tomorrow's reservation."
+solutionTokenIds = [ "n4-17-tm-1", "n4-17-tm-2", "n4-17-tm-3" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "明日の予約を変更します。"
+  hiragana = "あしたのよやくをへんこうします。"
+  romaji = "tbd"
+  english = "I will change tomorrow's reservation."
+
+  [[activities.tokens]]
+  id = "n4-17-tm-1"
+
+    [activities.tokens.line]
+    kanji = "明日の"
+    hiragana = "あしたの"
+    romaji = "tbd"
+    english = "tomorrow's"
+
+  [[activities.tokens]]
+  id = "n4-17-tm-2"
+
+    [activities.tokens.line]
+    kanji = "予約を"
+    hiragana = "よやくを"
+    romaji = "tbd"
+    english = "reservation (object)"
+
+  [[activities.tokens]]
+  id = "n4-17-tm-3"
+
+    [activities.tokens.line]
+    kanji = "変更します。"
+    hiragana = "へんこうします。"
+    romaji = "tbd"
+    english = "will change."
+
+  [[activities.tokens]]
+  id = "n4-17-tm-x"
+
+    [activities.tokens.line]
+    kanji = "します。"
+    hiragana = "します。"
+    romaji = "tbd"
+    english = "do."
+
+[[activities]]
+id = "n4-17-change-particle"
+type = "particle_sniper"
+prompt = "Choose the particle: I want to change [ ] the reservation."
+
+  [activities.target]
+  kanji = "予約を変更したいです。"
+  hiragana = "よやくをへんこうしたいです。"
+  romaji = "tbd"
+  english = "I want to change my reservation."
+
+  [activities.beforeGap]
+  kanji = "予約"
+  hiragana = "よやく"
+  romaji = "tbd"
+  english = "reservation"
+
+  [activities.afterGap]
+  kanji = "を変更したいです。"
+  hiragana = "をへんこうしたいです。"
+  romaji = "tbd"
+  english = "want to change."
+
+  [[activities.choices]]
+  id = "n4-17-ch-p-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-17-ch-p-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-17-ch-p-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に marks destination/time."
+  feedback = "N/A"
+
+[[activities]]
+id = "n4-17-can-change-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'Can I change the time?'"
+
+  [[activities.options]]
+  id = "n4-17-ct-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "時間を変更できますか。"
+    hiragana = "じかんをへんこうできますか。"
+    romaji = "tbd"
+    english = "Can I change the time?"
+
+  [[activities.options]]
+  id = "n4-17-ct-c-1"
+  isCorrect = false
+  feedback = "This is a statement of intent, not a question."
+
+    [activities.options.choice]
+    kanji = "時間を変更します。"
+    hiragana = "じかんをへんこうします。"
+    romaji = "tbd"
+    english = "I will change the time."
+
+  [[activities.options]]
+  id = "n4-17-ct-c-2"
+  isCorrect = false
+  feedback = "This is past tense."
+
+    [activities.options.choice]
+    kanji = "時間を変更しました。"
+    hiragana = "じかんをへんこうしました。"
+    romaji = "tbd"
+    english = "I changed the time."
+
+  [activities.listeningCue]
+  kanji = "時間を変更できますか。"
+  hiragana = "じかんをへんこうできますか。"
+  romaji = "tbd"
+  english = "Can I change the time?"
+
+[[grammarDetails]]
+pattern = "～に変更できますか"
+meaning = "Can I change to [something]?"
+
+  [grammarDetails.example]
+  kanji = "予約を七時に変更できますか。"
+  hiragana = "よやくをしちじにへんこうできますか。"
+  romaji = "tbd"
+  english = "Can I change the reservation to 7:00?"
+
+[[practiceLines]]
+kanji = "予約を変更したいです。"
+hiragana = "よやくをへんこうしたいです。"
+romaji = "tbd"
+english = "I want to change my reservation."
+
+[[practiceLines]]
+kanji = "予約をキャンセルできますか。"
+hiragana = "よやくをきゃんせるできますか。"
+romaji = "tbd"
+english = "Can I cancel my reservation?"
+
+[[practiceLines]]
+kanji = "時間を変更できますか。"
+hiragana = "じかんをへんこうできますか。"
+romaji = "tbd"
+english = "Can I change the time?"
+
+[[practiceLines]]
+kanji = "人数を変更したいです。"
+hiragana = "にんずうをへんこうしたいです。"
+romaji = "tbd"
+english = "I want to change the number of people."
+
+[[practiceLines]]
+kanji = "名前を教えてください。"
+hiragana = "なまえをおしえてください。"
+romaji = "tbd"
+english = "Please tell me your name."
+
+[[practiceLines]]
+kanji = "明日の予約を変更します。"
+hiragana = "あしたのよやくをへんこうします。"
+romaji = "tbd"
+english = "I will change tomorrow's reservation."
+
+[[practiceLines]]
+kanji = "キャンセルをお願いします。"
+hiragana = "きゃんせるをおねがいします。"
+romaji = "tbd"
+english = "Cancellation, please."
+
+[[practiceLines]]
+kanji = "七時に変更できますか。"
+hiragana = "しちじにへんこうできますか。"
+romaji = "tbd"
+english = "Can I change it to 7:00?"
+
+[[practiceLines]]
+kanji = "予約の変更をお願いします。"
+hiragana = "よやくのへんこうをおねがいします。"
+romaji = "tbd"
+english = "Reservation change, please."
+
+[[practiceLines]]
+kanji = "人数を変更したいです。"
+hiragana = "にんずうをへんこうしたいです。"
+romaji = "tbd"
+english = "I want to change the number of people."

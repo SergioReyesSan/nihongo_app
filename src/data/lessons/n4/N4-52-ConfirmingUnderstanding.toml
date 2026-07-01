@@ -1,0 +1,525 @@
+id = "N4-52"
+level = "N4"
+title = "Confirming Understanding (理解の確認)"
+scenario = "Confirming instructions, meanings, or details to ensure there is no misunderstanding during a conversation."
+canDoStatements = [
+  "Use '～ということですか' to confirm if an understanding is correct.",
+  "Ask for clarification or a repeat of an explanation.",
+  "Use expressions like 'tsumari' to summarize or rephrase."
+]
+culturalNotes = [
+  "In Japanese culture, confirming information is seen as being polite and careful, rather than appearing slow or incapable."
+]
+grammarPoints = [ "～ということですか" ]
+
+[[vocabulary]]
+kanji = "つまり"
+hiragana = "つまり"
+romaji = "tbd"
+english = "in other words"
+
+[[vocabulary]]
+kanji = "ということ"
+hiragana = "ということ"
+romaji = "tbd"
+english = "the thing that / that..."
+
+[[vocabulary]]
+kanji = "確認"
+hiragana = "かくにん"
+romaji = "tbd"
+english = "confirmation"
+
+[[vocabulary]]
+kanji = "合っている"
+hiragana = "あっている"
+romaji = "tbd"
+english = "to be correct"
+
+[[vocabulary]]
+kanji = "もう一度"
+hiragana = "もういちど"
+romaji = "tbd"
+english = "once more"
+
+[[vocabulary]]
+kanji = "了解"
+hiragana = "りょうかい"
+romaji = "tbd"
+english = "understood / roger"
+
+[[vocabulary]]
+kanji = "意味"
+hiragana = "いみ"
+romaji = "tbd"
+english = "meaning"
+
+[[vocabulary]]
+kanji = "わかりました"
+hiragana = "わかりました"
+romaji = "tbd"
+english = "understood"
+
+[[vocabulary]]
+kanji = "説明"
+hiragana = "せつめい"
+romaji = "tbd"
+english = "explanation"
+
+[[vocabulary]]
+kanji = "詳しく"
+hiragana = "くわしく"
+romaji = "tbd"
+english = "in detail"
+
+[[vocabulary]]
+kanji = "質問"
+hiragana = "しつもん"
+romaji = "tbd"
+english = "question"
+
+[[activities]]
+id = "n4-52-meaning-builder"
+type = "sentence_builder"
+prompt = 'Build_ "Does it mean that...?"'
+solutionTokenIds = [ "to-iu-koto", "desu-ka" ]
+feedback = "Correct! Using '～ということですか' for confirmation."
+
+  [activities.target]
+  kanji = "～ということですか。"
+  hiragana = "～ということですか。"
+  romaji = "tbd"
+  english = "Does it mean that...?"
+
+  [[activities.tokens]]
+  id = "to-iu-koto"
+
+    [activities.tokens.line]
+    kanji = "ということ"
+    hiragana = "ということ"
+    romaji = "tbd"
+    english = "that/the thing that"
+
+  [[activities.tokens]]
+  id = "desu-ka"
+
+    [activities.tokens.line]
+    kanji = "ですか。"
+    hiragana = "ですか。"
+    romaji = "tbd"
+    english = "is it?"
+
+[[activities]]
+id = "n4-52-explain-builder"
+type = "sentence_builder"
+prompt = 'Build_ "Please explain once more."'
+solutionTokenIds = [ "mou-ichido", "setsumei-shite-kudasai" ]
+feedback = "Good! A polite way to ask for repetition."
+
+  [activities.target]
+  kanji = "もう一度説明してください。"
+  hiragana = "もういちどせつめいしてください。"
+  romaji = "tbd"
+  english = "Please explain once more."
+
+  [[activities.tokens]]
+  id = "mou-ichido"
+
+    [activities.tokens.line]
+    kanji = "もう一度"
+    hiragana = "もういちど"
+    romaji = "tbd"
+    english = "once more"
+
+  [[activities.tokens]]
+  id = "setsumei-shite-kudasai"
+
+    [activities.tokens.line]
+    kanji = "説明してください。"
+    hiragana = "せつめいしてください。"
+    romaji = "tbd"
+    english = "please explain."
+
+[[activities]]
+id = "n4-52-tsumari-choice"
+type = "multiple_choice"
+prompt = "Which phrase means 'In other words'?"
+
+  [[activities.options]]
+  id = "n4-52-tsumari-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "つまり"
+    hiragana = "つまり"
+    romaji = "tbd"
+    english = "in other words"
+
+  [[activities.options]]
+  id = "n4-52-tsumari-distractor-1"
+  isCorrect = false
+  feedback = "That means 'probably'."
+
+    [activities.options.choice]
+    kanji = "たぶん"
+    hiragana = "たぶん"
+    romaji = "tbd"
+    english = "probably"
+
+  [[activities.options]]
+  id = "n4-52-tsumari-distractor-2"
+  isCorrect = false
+  feedback = "That means 'very'."
+
+    [activities.options.choice]
+    kanji = "とても"
+    hiragana = "とても"
+    romaji = "tbd"
+    english = "very"
+
+[[activities]]
+id = "n4-52-meaning-sniper"
+type = "particle_sniper"
+prompt = "Complete the phrase for 'Does it mean that...?'"
+
+  [activities.target]
+  kanji = "～ということですか。"
+  hiragana = "～ということですか。"
+  romaji = "tbd"
+  english = "Does it mean that...?"
+
+  [activities.beforeGap]
+  kanji = "～"
+  hiragana = "～"
+  romaji = "tbd"
+  english = "(topic)"
+
+  [activities.afterGap]
+  kanji = "ですか。"
+  hiragana = "ですか。"
+  romaji = "tbd"
+  english = "is it?"
+
+  [[activities.choices]]
+  id = "n4-52-sniper-0"
+  particle = "という"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! '～ということ' is used to nominalize the preceding clause."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-52-sniper-1"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に is not used for nominalizing clauses in this way."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-52-detail-builder"
+type = "sentence_builder"
+prompt = 'Build_ "Please explain in detail."'
+solutionTokenIds = [ "kuwashiku", "setsumei-shite-kudasai" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "詳しく説明してください。"
+  hiragana = "くわしくせつめいしてください。"
+  romaji = "tbd"
+  english = "Please explain in detail."
+
+  [[activities.tokens]]
+  id = "kuwashiku"
+
+    [activities.tokens.line]
+    kanji = "詳しく"
+    hiragana = "くわしく"
+    romaji = "tbd"
+    english = "in detail"
+
+  [[activities.tokens]]
+  id = "setsumei-shite-kudasai"
+
+    [activities.tokens.line]
+    kanji = "説明してください。"
+    hiragana = "せつめいしてください。"
+    romaji = "tbd"
+    english = "please explain."
+
+[[activities]]
+id = "n4-52-appointment-dialogue"
+type = "dialogue_branch"
+prompt = "Confirm an appointment time."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "明日の午後三時に来ますか。"
+    hiragana = "あしたのごごさんじにきますか。"
+    romaji = "ashita no gogo sanji ni kima suka."
+    english = "Are you coming at 3 PM tomorrow?"
+
+    [[activities.nodes.choices]]
+    id = "choice-confirm"
+    feedback = "Correct confirmation!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "はい、三時ですね。"
+      hiragana = "はい、さんじですね。"
+      romaji = "hai , sanji desune."
+      english = "Yes, 3 o'clock, right?"
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-confirm-wrong"
+    feedback = "A bit too direct; adding 'ne' is more natural for confirmation."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "はい、三時です。"
+      hiragana = "はい、さんじです。"
+      romaji = "hai , sanji desu."
+      english = "Yes, it is 3 o'clock."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Clerk"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "はい、その通りです。"
+    hiragana = "はい、そのとおりです。"
+    romaji = "hai , sono touri desu."
+    english = "Yes, that's correct."
+
+[[activities]]
+id = "n4-52-reading-confirmation"
+type = "reading_matrix"
+prompt = "Read the confirmation and answer."
+
+  [[activities.passage]]
+  kanji = "予約は明日、十時です。"
+  hiragana = "よやくはあした、じゅうじです。"
+  romaji = "tbd"
+  english = "The reservation is tomorrow at 10:00."
+
+  [[activities.passage]]
+  kanji = "はい、明日、十時ですね。"
+  hiragana = "はい、あした、じゅうじですね。"
+  romaji = "tbd"
+  english = "Yes, tomorrow at 10:00, right?"
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "When is the reservation?"
+
+    [activities.questions.line]
+    kanji = "予約は何時ですか。"
+    hiragana = "よやくはなんじですか。"
+    romaji = "tbd"
+    english = "What time is the reservation?"
+
+    [[activities.questions.options]]
+    id = "opt-10"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "十時"
+      hiragana = "じゅうじ"
+      romaji = "tbd"
+      english = "600"
+
+    [[activities.questions.options]]
+    id = "opt-3"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "三時"
+      hiragana = "さんじ"
+      romaji = "tbd"
+      english = "180"
+
+[[activities]]
+id = "n4-52-correctness-choice"
+type = "multiple_choice"
+prompt = "How do you ask 'Is it correct?'"
+
+  [[activities.options]]
+  id = "n4-52-correct-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "合っていますか。"
+    hiragana = "あっていますか。"
+    romaji = "tbd"
+    english = "Is it correct?"
+
+  [[activities.options]]
+  id = "n4-52-correct-distractor-1"
+  isCorrect = false
+  feedback = "This is future tense, not current state."
+
+    [activities.options.choice]
+    kanji = "合いますか。"
+    hiragana = "あいますか。"
+    romaji = "tbd"
+    english = "Will it match?"
+
+  [[activities.options]]
+  id = "n4-52-correct-distractor-2"
+  isCorrect = false
+  feedback = "This is a statement, not a question."
+
+    [activities.options.choice]
+    kanji = "合います。"
+    hiragana = "あいます。"
+    romaji = "tbd"
+    english = "It matches."
+
+[[activities]]
+id = "n4-52-understand-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I understood."'
+solutionTokenIds = [ "wakarimashita" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "わかりました。"
+  hiragana = "わかりました。"
+  romaji = "tbd"
+  english = "I understood."
+
+  [[activities.tokens]]
+  id = "wakarimashita"
+
+    [activities.tokens.line]
+    kanji = "わかりました。"
+    hiragana = "わかりました。"
+    romaji = "tbd"
+    english = "understood."
+
+[[activities]]
+id = "n4-52-meaning-builder-2"
+type = "sentence_builder"
+prompt = 'Build_ "What does that mean?"'
+solutionTokenIds = [ "sore-wa", "dou-iu-imi", "desu-ka" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "それはどういう意味ですか。"
+  hiragana = "それはどういういみですか。"
+  romaji = "tbd"
+  english = "What does that mean?"
+
+  [[activities.tokens]]
+  id = "sore-wa"
+
+    [activities.tokens.line]
+    kanji = "それは"
+    hiragana = "それは"
+    romaji = "tbd"
+    english = "That (topic)"
+
+  [[activities.tokens]]
+  id = "dou-iu-imi"
+
+    [activities.tokens.line]
+    kanji = "どういう意味"
+    hiragana = "どういういみ"
+    romaji = "tbd"
+    english = "what kind of meaning"
+
+  [[activities.tokens]]
+  id = "desu-ka"
+
+    [activities.tokens.line]
+    kanji = "ですか。"
+    hiragana = "ですか。"
+    romaji = "tbd"
+    english = "is it?"
+
+[[grammarDetails]]
+pattern = "～ということですか"
+meaning = "Does it mean that... / Are you saying that...?"
+
+  [grammarDetails.example]
+  kanji = "明日、駅に来るということですか。"
+  hiragana = "あした、えきにくるということですか。"
+  romaji = "tbd"
+  english = "Are you saying that you are coming to the station tomorrow?"
+
+[[practiceLines]]
+kanji = "つまり、駅はあそこですか。"
+hiragana = "つまり、えきはあそこですか。"
+romaji = "tbd"
+english = "In other words, is the station over there?"
+
+[[practiceLines]]
+kanji = "～ということですか。"
+hiragana = "～ということですか。"
+romaji = "tbd"
+english = "Does it mean that...?"
+
+[[practiceLines]]
+kanji = "もう一度説明してください。"
+hiragana = "もういちどせつめいしてください。"
+romaji = "tbd"
+english = "Please explain once more."
+
+[[practiceLines]]
+kanji = "確認してもいいですか。"
+hiragana = "かくにんしてもいいですか。"
+romaji = "tbd"
+english = "May I confirm?"
+
+[[practiceLines]]
+kanji = "了解しました。"
+hiragana = "りょうかいしました。"
+romaji = "tbd"
+english = "Understood."
+
+[[practiceLines]]
+kanji = "詳しく教えてください。"
+hiragana = "くわしくおしえてください。"
+romaji = "tbd"
+english = "Please tell me in detail."
+
+[[practiceLines]]
+kanji = "その意味がわかりません。"
+hiragana = "そのいみがわかりません。"
+romaji = "tbd"
+english = "I don't understand that meaning."
+
+[[practiceLines]]
+kanji = "合っていますか。"
+hiragana = "あっていますか。"
+romaji = "tbd"
+english = "Is it correct?"
+
+[[practiceLines]]
+kanji = "わかりました。"
+hiragana = "わかりました。"
+romaji = "tbd"
+english = "I understood."
+
+[[practiceLines]]
+kanji = "つまり、明日ですね。"
+hiragana = "つまり、あしたですね。"
+romaji = "tbd"
+english = "In other words, it's tomorrow, right?"

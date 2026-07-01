@@ -1,0 +1,1024 @@
+id = "N3-20"
+level = "N3"
+title = "Clarifying Assignments (仕事の依頼の確認)"
+scenario = "You are working in an office and need to clarify work assignments with your supervisor or colleague to ensure you understand the requirements, scope, and expectations properly."
+canDoStatements = [
+  "Ask for clarification about work assignments and responsibilities.",
+  "Explain the scope and requirements of a work assignment.",
+  "Express concerns about unclear assignments and request specific details.",
+  "Negotiate the scope of work when the assignment is too broad or unclear."
+]
+culturalNotes = [
+  "In Japanese workplaces, it's common to ask for clarification to ensure understanding before starting a task.",
+  "Being thorough in understanding assignments helps avoid mistakes and demonstrates professionalism.",
+  "It's polite to acknowledge understanding and ask follow-up questions rather than assume."
+]
+
+[[vocabulary]]
+kanji = "依頼"
+hiragana = "いらい"
+romaji = "tbd"
+english = "assignment/request"
+
+[[vocabulary]]
+kanji = "確認"
+hiragana = "かくにん"
+romaji = "tbd"
+english = "confirmation"
+
+[[vocabulary]]
+kanji = "説明"
+hiragana = "せつめい"
+romaji = "tbd"
+english = "explanation"
+
+[[vocabulary]]
+kanji = "情報"
+hiragana = "じょうほう"
+romaji = "tbd"
+english = "information"
+
+[[vocabulary]]
+kanji = "要求"
+hiragana = "ようきゅう"
+romaji = "tbd"
+english = "requirement"
+
+[[vocabulary]]
+kanji = "作業"
+hiragana = "さぎょう"
+romaji = "tbd"
+english = "work/task"
+
+[[vocabulary]]
+kanji = "スケジュール"
+hiragana = "すけじゅーる"
+romaji = "tbd"
+english = "schedule"
+
+[[vocabulary]]
+kanji = "期限"
+hiragana = "きげん"
+romaji = "tbd"
+english = "deadline"
+
+[[vocabulary]]
+kanji = "混乱"
+hiragana = "こんらん"
+romaji = "tbd"
+english = "confusion"
+
+[[vocabulary]]
+kanji = "詳細"
+hiragana = "しょうさい"
+romaji = "tbd"
+english = "details"
+
+[[vocabulary]]
+kanji = "結果"
+hiragana = "けっか"
+romaji = "tbd"
+english = "result"
+
+[[vocabulary]]
+kanji = "運用"
+hiragana = "うんよう"
+romaji = "tbd"
+english = "operation"
+
+[[vocabulary]]
+kanji = "責任"
+hiragana = "せきにん"
+romaji = "tbd"
+english = "responsibility"
+
+[[vocabulary]]
+kanji = "指示"
+hiragana = "しじ"
+romaji = "tbd"
+english = "instruction"
+
+[[vocabulary]]
+kanji = "懸念"
+hiragana = "けんねん"
+romaji = "tbd"
+english = "concern"
+
+[[activities]]
+id = "n3-20-clarification-mc"
+type = "multiple_choice"
+prompt = "Choose the correct way to say (You must not misreport important information)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. ～てはいけません indicates prohibition."
+
+    [activities.options.choice]
+    kanji = "重要な情報を誤ってはいけません。"
+    hiragana = "じゅうようなじょうほうをあやってはいけません。"
+    romaji = "tbd"
+    english = "You must not misreport important information."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This would mean it's okay to misreport, which contradicts the meaning."
+
+    [activities.options.choice]
+    kanji = "重要な情報を誤ってもいいです。"
+    hiragana = "じゅうようなじょうほうをあやってもいいです。"
+    romaji = "tbd"
+    english = "It's okay to misreport important information."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "The correct pattern is ～てはいけません, not ～てはいけます."
+
+    [activities.options.choice]
+    kanji = "重要な情報を誤ってはいけます。"
+    hiragana = "じゅうようなじょうほうをあやってはいけます。"
+    romaji = "tbd"
+    english = "You must not misreport important information."
+
+[[activities]]
+id = "n3-20-schedule-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (Please confirm the content of the assignment)."
+solutionTokenIds = [ "irai-no-naiyō-wo", "kakunin-shite-kudasai", "", "" ]
+feedback = "Correct. This is a polite request using ～てください."
+
+  [activities.target]
+  kanji = "依頼の内容を確認してください。"
+  hiragana = "いらいのないようをかくにんしてください。"
+  romaji = "tbd"
+  english = "Please confirm the content of the assignment."
+
+  [[activities.tokens]]
+  id = "irai-no-naiyō-wo"
+
+    [activities.tokens.line]
+    kanji = "依頼の内容を"
+    hiragana = "いらいのないようを"
+    romaji = "tbd"
+    english = "The content of the assignment (object)"
+
+  [[activities.tokens]]
+  id = "kakunin-shite-kudasai"
+
+    [activities.tokens.line]
+    kanji = "確認してください"
+    hiragana = "かくにんしてください"
+    romaji = "tbd"
+    english = "please confirm"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[activities]]
+id = "n3-20-particle-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Important information [gap] must not be misreported)."
+
+  [activities.target]
+  kanji = "重要な情報を誤ってはいけません。"
+  hiragana = "じゅうようなじょうほうをあやってはいけません。"
+  romaji = "tbd"
+  english = "Important information must not be misreported."
+
+  [activities.beforeGap]
+  kanji = "重要な情報"
+  hiragana = "じゅうようなじょうほう"
+  romaji = "tbd"
+  english = "important information"
+
+  [activities.afterGap]
+  kanji = "誤ってはいけません。"
+  hiragana = "あやってはいけません。"
+  romaji = "tbd"
+  english = "must not be misreported"
+
+  [[activities.choices]]
+  id = "opt-wo"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object of the action."
+  feedback = "Correct. 重要な情報を誤ってはいけません - the important information is the object being misreported."
+
+  [[activities.choices]]
+  id = "opt-ga"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is misreported, not what must not be misreported."
+
+  [[activities.choices]]
+  id = "opt-wa"
+  particle = "は"
+  romaji = "wa"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Incorrect. は is not used to indicate the object of misreporting."
+
+[[activities]]
+id = "n3-20-dialogue-branch"
+type = "dialogue_branch"
+prompt = "You're working on a project and need clarification from your supervisor. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "依頼の内容について詳しく説明してください。"
+    hiragana = "いらいのないようについてくわしくせつめいしてください。"
+    romaji = "irai no naiyō ni tsuite kuwashiku setsumei shite kudasai."
+    english = "Please explain the details about the assignment."
+
+    [[activities.nodes.choices]]
+    id = "choice-correct"
+    feedback = "Good example of using ～てはいけません to emphasize the importance of accuracy."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "依頼の内容を確認してください。重要な情報を誤ってはいけません。"
+      hiragana = "いらいのないようをかくにんしてください。じゅうようなじょうほうをあやってはいけません。"
+      romaji = "irai no naiyō wo kakunin shite kudasai. juuyou na jōhō wo ayatte wa ikemasu."
+      english = "Please confirm the content of the assignment. You must not misreport important information."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-wrong"
+    feedback = "While correct, it doesn't emphasize the need for accuracy like the more complex sentence does."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "依頼の内容について確認します。"
+      hiragana = "いらいのないようについてかくにんします。"
+      romaji = "irai no naiyō ni tsuite kakunin shimasu."
+      english = "I will confirm the content of the assignment."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Supervisor"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "了解しました。確認してから作業を進めます。"
+    hiragana = "りょうかいしました。かくにんしてからさぎょうをすすめます。"
+    romaji = "ryoukai shimashita. kakunin shite kara sagyō wo susumemasu."
+    english = "Understood. I will confirm and then proceed with the work."
+
+[[activities]]
+id = "n3-20-reading-matrix"
+type = "reading_matrix"
+prompt = "Match the term to its definition."
+
+  [[activities.passage]]
+  kanji = "重要な情報を誤ってはいけません。"
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = "じゅうようなじょうほうをあやってはいけません。"
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = "You must not misreport important information."
+
+  [[activities.passage]]
+  kanji = "作業の範囲を確認してください。"
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = "さぎょうのはんいをかくにんしてください。"
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = "Please confirm the scope of the work."
+
+  [[activities.questions]]
+  id = "q-information"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "情報"
+    hiragana = "じょうほう"
+    romaji = "tbd"
+    english = "information"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = true
+    feedback = "Correct. Information is the object of misreporting in this sentence."
+
+      [activities.questions.options.choice]
+      kanji = "重要な情報を誤ってはいけません。"
+      hiragana = "じゅうようなじょうほうをあやってはいけません。"
+      romaji = "tbd"
+      english = "You must not misreport important information."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = false
+    feedback = "This refers to confirming the scope of work, not defining information."
+
+      [activities.questions.options.choice]
+      kanji = "作業の範囲を確認してください。"
+      hiragana = "さぎょうのはんいをかくにんしてください。"
+      romaji = "tbd"
+      english = "Please confirm the scope of the work."
+
+  [[activities.questions]]
+  id = "q-scope"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "範囲"
+    hiragana = "はんい"
+    romaji = "tbd"
+    english = "scope"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = false
+    feedback = "This sentence is about information accuracy, not scope."
+
+      [activities.questions.options.choice]
+      kanji = "重要な情報を誤ってはいけません。"
+      hiragana = "じゅうようなじょうほうをあやってはいけません。"
+      romaji = "tbd"
+      english = "You must not misreport important information."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = true
+    feedback = "Correct. The scope of work is being confirmed in this sentence."
+
+      [activities.questions.options.choice]
+      kanji = "作業の範囲を確認してください。"
+      hiragana = "さぎょうのはんいをかくにんしてください。"
+      romaji = "tbd"
+      english = "Please confirm the scope of the work."
+
+[[activities]]
+id = "n3-20-assignment-mc"
+type = "multiple_choice"
+prompt = "Choose the best way to say (Is it okay if I extend this work a little?)"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This uses ～てもいいですか to ask for permission."
+
+    [activities.options.choice]
+    kanji = "この仕事を少し延ばしてもいいですか。"
+    hiragana = "このしごとをすこしのばしてもいいですか。"
+    romaji = "tbd"
+    english = "Is it okay if I extend this work a little?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is just stating the action without asking for permission."
+
+    [activities.options.choice]
+    kanji = "この仕事を少し延ばします。"
+    hiragana = "このしごとをすこしのばします。"
+    romaji = "tbd"
+    english = "I will extend this work a little."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This indicates prohibition rather than asking for permission."
+
+    [activities.options.choice]
+    kanji = "この仕事を少し延ばしてはいけません。"
+    hiragana = "このしごとをすこしのばしてはいけません。"
+    romaji = "tbd"
+    english = "You must not extend this work a little."
+
+[[activities]]
+id = "n3-20-work-scope-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (Please confirm the scope of the work)."
+solutionTokenIds = [ "sagyō-no-han-i-wo", "kakunin-shite-kudasai", "", "" ]
+feedback = "Correct. This is a polite request using ～てください."
+
+  [activities.target]
+  kanji = "作業の範囲を確認してください。"
+  hiragana = "さぎょうのはんいをかくにんしてください。"
+  romaji = "tbd"
+  english = "Please confirm the scope of the work."
+
+  [[activities.tokens]]
+  id = "sagyō-no-han-i-wo"
+
+    [activities.tokens.line]
+    kanji = "作業の範囲を"
+    hiragana = "さぎょうのはんいを"
+    romaji = "tbd"
+    english = "The scope of the work (object)"
+
+  [[activities.tokens]]
+  id = "kakunin-shite-kudasai"
+
+    [activities.tokens.line]
+    kanji = "確認してください"
+    hiragana = "かくにんしてください"
+    romaji = "tbd"
+    english = "please confirm"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[activities]]
+id = "n3-20-clarification-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Work deadline [gap] approaching)."
+
+  [activities.target]
+  kanji = "期限が近づいてきました。"
+  hiragana = "きげんがちかづいてきました。"
+  romaji = "tbd"
+  english = "The deadline is approaching."
+
+  [activities.beforeGap]
+  kanji = "期限"
+  hiragana = "きげん"
+  romaji = "tbd"
+  english = "deadline"
+
+  [activities.afterGap]
+  kanji = "近づいてきました。"
+  hiragana = "ちかづいてきました。"
+  romaji = "tbd"
+  english = "approaching"
+
+  [[activities.choices]]
+  id = "opt-ga"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = true
+  explanation = "が marks the subject of the sentence."
+  feedback = "Correct. 期限が近づいてきました - the deadline is the subject that is approaching."
+
+  [[activities.choices]]
+  id = "opt-wa"
+  particle = "は"
+  romaji = "wa"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Incorrect. は would not be used here to express the subject of approaching."
+
+  [[activities.choices]]
+  id = "opt-wo"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = false
+  explanation = "を marks the direct object."
+  feedback = "Incorrect. が is needed to indicate what is approaching."
+
+[[activities]]
+id = "n3-20-sequence-mc"
+type = "multiple_choice"
+prompt = "Which sentence uses ～てはいけません correctly?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. ～てはいけません indicates prohibition."
+
+    [activities.options.choice]
+    kanji = "重要な情報を誤ってはいけません。"
+    hiragana = "じゅうようなじょうほうをあやってはいけません。"
+    romaji = "tbd"
+    english = "You must not misreport important information."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This would mean it's okay to misreport, which contradicts the meaning."
+
+    [activities.options.choice]
+    kanji = "重要な情報を誤ってもいいです。"
+    hiragana = "じゅうようなじょうほうをあやってもいいです。"
+    romaji = "tbd"
+    english = "It's okay to misreport important information."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "The correct pattern is ～てはいけません, not ～てはいけます."
+
+    [activities.options.choice]
+    kanji = "重要な情報を誤ってはいけます。"
+    hiragana = "じゅうようなじょうほうをあやってはいけます。"
+    romaji = "tbd"
+    english = "You must not misreport important information."
+
+[[activities]]
+id = "n3-20-schedule-confirmation-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I have confirmed the details of the assignment)."
+solutionTokenIds = [ "irai-no-shōsai-wo", "kakunin-shimashita", "", "" ]
+feedback = "Correct. This uses the past tense ～ました to express completed action."
+
+  [activities.target]
+  kanji = "依頼の詳細を確認しました。"
+  hiragana = "いらいのしょうさいをかくにんしました。"
+  romaji = "tbd"
+  english = "I have confirmed the details of the assignment."
+
+  [[activities.tokens]]
+  id = "irai-no-shōsai-wo"
+
+    [activities.tokens.line]
+    kanji = "依頼の詳細を"
+    hiragana = "いらいのしょうさいを"
+    romaji = "tbd"
+    english = "The details of the assignment (object)"
+
+  [[activities.tokens]]
+  id = "kakunin-shimashita"
+
+    [activities.tokens.line]
+    kanji = "確認しました"
+    hiragana = "かくにんしました"
+    romaji = "tbd"
+    english = "confirmed"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[grammarDetails]]
+pattern = "～てはいけない"
+meaning = "Indicates a prohibition or what should not be done."
+
+  [grammarDetails.example]
+  kanji = "重要な情報を誤ってはいけません。"
+  hiragana = "じゅうようなじょうほうをあやってはいけません。"
+  romaji = "tbd"
+  english = "You must not misreport important information."
+
+[[grammarDetails]]
+pattern = "～てもいいですか"
+meaning = "Asks for permission or confirmation to do something, showing respect for others' opinions."
+
+  [grammarDetails.example]
+  kanji = "この仕事を少し延ばしてもいいですか。"
+  hiragana = "このしごとをすこしのばしてもいいですか。"
+  romaji = "tbd"
+  english = "Is it okay if I extend this work a little?"
+
+[[grammarDetails]]
+pattern = "～てもよい"
+meaning = "Indicates permission or allowance to do something."
+
+  [grammarDetails.example]
+  kanji = "休憩時間は十分にとれます。"
+  hiragana = "きゅうけいじかんはじゅうぶんにとれます。"
+  romaji = "tbd"
+  english = "You can take a full break time."
+
+[[practiceLines]]
+kanji = "依頼の内容を確認してください。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "いらいのないようをかくにんしてください。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Please confirm the content of the assignment."
+
+[[practiceLines]]
+kanji = "重要な情報を誤ってはいけません。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "じゅうようなじょうほうをあやってはいけません。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "You must not misreport important information."
+
+[[practiceLines]]
+kanji = "仕事の内容について詳しく説明してください。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "しごとのないようについてくわしくせつめいしてください。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Please explain the details of the work."
+
+[[practiceLines]]
+kanji = "期限までに完成するようにしてください。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "きげんまでにかんせいするようにしてください。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Please complete it by the deadline."
+
+[[practiceLines]]
+kanji = "この仕事を少し延ばしてもいいですか。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "このしごとをすこしのばしてもいいですか。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Is it okay if I extend this work a little?"
+
+[[practiceLines]]
+kanji = "重要な指示を誤ってはいけません。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "じゅうようなしじをあやってはいけません。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "You must not misinterpret important instructions."
+
+[[practiceLines]]
+kanji = "結果を確認し、必要に応じて調整してください。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "けっかをかくにんし、ひつようにおうじてちょうせいしてください。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Confirm the results and adjust as necessary."
+
+[[practiceLines]]
+kanji = "混乱を避けるために詳しく説明してください。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "こんらんをさけるためにくわしくせつめいしてください。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Please explain in detail to avoid confusion."
+
+[[practiceLines]]
+kanji = "作業の範囲を確認してください。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "さぎょうのはんいをかくにんしてください。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Please confirm the scope of the work."
+
+[[practiceLines]]
+kanji = "重要な情報を正確に伝える必要があります。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "じゅうようなじょうほうをせきかくにつたえるひつようがあります。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "It is necessary to convey important information accurately."
+
+[[practiceLines]]
+kanji = "依頼の詳細を確認しました。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "いらいのしょうさいをかくにんしました。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I have confirmed the details of the assignment."
+
+[[practiceLines]]
+kanji = "重要な情報を誤ってはいけません。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "じゅうようなじょうほうをあやってはいけません。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "You must not misreport important information."
+
+[[practiceLines]]
+kanji = "要求に応じて作業を進めます。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "ようきゅうにおうじてさぎょうをすすめます。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "We will proceed with work according to the requirements."
+
+[[practiceLines]]
+kanji = "期限が近づいてきました。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "きげんがちかづいてきました。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "The deadline is approaching."
+
+[[practiceLines]]
+kanji = "作業のスケジュールを調整しました。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "さぎょうのすけじゅーるをちょうせいしました。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I have adjusted the work schedule."

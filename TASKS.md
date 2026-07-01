@@ -4,15 +4,16 @@
 
 ## Current Progress Snapshot
 
-- **Overall status:** Phase 3 N5-N1 curriculum content standardized as YAML files. Level-specific TypeScript index files and a combined public JSON file are generated automatically at dev/build time.
+- **Overall status:** Phase 3 N5-N1 curriculum content standardized as TOML files. Level-specific TypeScript index files and a combined public JSON file are generated automatically at dev/build time.
 - **Completed setup:** Vite React TypeScript scaffold, npm dependencies, Tailwind CSS, dark-first baseline UI, TypeScript aliases, learning type definitions, persisted Zustand user store, and `@hello-pangea/dnd` dependency.
 - **Validation:** `npm run build`, `npm run lint`, and `npm run validate:curriculum` pass successfully, with all validation running against compile-generated TypeScript files.
+- [x] Lesson migration pipeline rewritten to normalize legacy YAML backups into TOML and dedupe duplicate lesson IDs.
 - **Repository status:** Local git repository initialized for the AGENTS task-to-commit workflow.
 - **Next pending task:** Review and refine expanded N5-N1 curriculum quality, translations, and UI surfacing.
-- **Curriculum structure:** Source lesson files live as `.yaml` under `src/data/lessons/<level>/`; each lesson file owns its full metadata, grammar, vocabulary, practice lines, and activities. The build process compiles them into TypeScript indexes and a unified `public/lessons.json` file.
+- **Curriculum structure:** Source lesson files live as `.toml` under `src/data/lessons/<level>/`; legacy `.yaml` backups remain available for migration fallback. Each lesson file owns its full metadata, grammar, vocabulary, practice lines, and activities. The build process compiles them into TypeScript indexes and a unified `public/lessons.json` file.
 - **New Standardization Rule:** All lessons must contain $\ge 10$ `practiceLines` and $\ge 10$ `activities`.
 - **Complexity Progression Rule:** As level increases (N5 $\to$ N1), lessons must become progressively more content-rich, with more complex scenarios and more challenging activities. See `docs/LESSON_DESIGN_REFERENCE.md` for details.
-- **Lesson authoring reference:** Follow `docs/LESSON_DESIGN_REFERENCE.md` before creating or editing any lesson content in the new YAML standard.
+- **Lesson authoring reference:** Follow `docs/LESSON_DESIGN_REFERENCE.md` before creating or editing any lesson content in the TOML standard.
 - **Curriculum expansion target:** Grow N5, N4, and N3 to 100 total lessons each for the next content-production milestone.
 
 ---

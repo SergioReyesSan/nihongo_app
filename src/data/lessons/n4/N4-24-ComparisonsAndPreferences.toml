@@ -1,0 +1,606 @@
+id = "N4-24"
+level = "N4"
+title = "Comparisons & Preferences (比較と好み)"
+scenario = "Comparing objects, people, or places, and expressing what you like or dislike."
+canDoStatements = [
+  "Compare two things using ～より and ～のほうが.",
+  "Express superlatives using ～で一番.",
+  "Express likes and dislikes using ～が好きです and ～が嫌いです."
+]
+culturalNotes = [
+  "When comparing things in Japan, politeness is important, especially when comparing people."
+]
+grammarPoints = [
+  "Comparisons (A vs B)",
+  "Superlatives (Top of group)",
+  "Likes and Dislikes"
+]
+
+[[vocabulary]]
+kanji = "好き"
+hiragana = "すき"
+romaji = "tbd"
+english = "like"
+
+[[vocabulary]]
+kanji = "嫌い"
+hiragana = "きらい"
+romaji = "tbd"
+english = "dislike"
+
+[[vocabulary]]
+kanji = "どちら"
+hiragana = "どちら"
+romaji = "tbd"
+english = "which (of two)"
+
+[[vocabulary]]
+kanji = "一番"
+hiragana = "いちばん"
+romaji = "tbd"
+english = "most / number one"
+
+[[vocabulary]]
+kanji = "より"
+hiragana = "より"
+romaji = "tbd"
+english = "than"
+
+[[vocabulary]]
+kanji = "ほう"
+hiragana = "ほう"
+romaji = "tbd"
+english = "direction / side"
+
+[[vocabulary]]
+kanji = "犬"
+hiragana = "いぬ"
+romaji = "tbd"
+english = "dog"
+
+[[vocabulary]]
+kanji = "猫"
+hiragana = "ねこ"
+romaji = "tbd"
+english = "cat"
+
+[[vocabulary]]
+kanji = "りんご"
+hiragana = "りんご"
+romaji = "tbd"
+english = "apple"
+
+[[vocabulary]]
+kanji = "みかん"
+hiragana = "みかん"
+romaji = "tbd"
+english = "orange"
+
+[[activities]]
+id = "n4-24-cat-dog-builder"
+type = "sentence_builder"
+prompt = "Build_ I like cats more than dogs."
+solutionTokenIds = [ "n4-24-cd-1", "n4-24-cd-2", "n4-24-cd-3", "n4-24-cd-4" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "猫のほうが犬より好きです。"
+  hiragana = "ねこのほうがいぬよりすきです。"
+  romaji = "tbd"
+  english = "I like cats more than dogs."
+
+  [[activities.tokens]]
+  id = "n4-24-cd-1"
+
+    [activities.tokens.line]
+    kanji = "猫の"
+    hiragana = "ねこの"
+    romaji = "tbd"
+    english = "cat's"
+
+  [[activities.tokens]]
+  id = "n4-24-cd-2"
+
+    [activities.tokens.line]
+    kanji = "ほうが"
+    hiragana = "ほうが"
+    romaji = "tbd"
+    english = "is more"
+
+  [[activities.tokens]]
+  id = "n4-24-cd-3"
+
+    [activities.tokens.line]
+    kanji = "犬より"
+    hiragana = "いぬより"
+    romaji = "tbd"
+    english = "than dogs"
+
+  [[activities.tokens]]
+  id = "n4-24-cd-4"
+
+    [activities.tokens.line]
+    kanji = "好きです。"
+    hiragana = "すきです。"
+    romaji = "tbd"
+    english = "like."
+
+  [[activities.tokens]]
+  id = "n4-24-cd-x"
+
+    [activities.tokens.line]
+    kanji = "嫌いです。"
+    hiragana = "きらいです。"
+    romaji = "tbd"
+    english = "dislike."
+
+[[activities]]
+id = "n4-24-apple-orange-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'Apples are redder than oranges'?"
+
+  [[activities.options]]
+  id = "n4-24-ao-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "りんごはみかんより赤いです。"
+    hiragana = "りんごはみかんよりあかいです。"
+    romaji = "tbd"
+    english = "Apples are redder than oranges."
+
+  [[activities.options]]
+  id = "n4-24-ao-c-1"
+  isCorrect = false
+  feedback = "This is the opposite."
+
+    [activities.options.choice]
+    kanji = "みかんはりんごより赤いです。"
+    hiragana = "みかんはりんごよりあかいです。"
+    romaji = "tbd"
+    english = "Oranges are redder than apples."
+
+  [[activities.options]]
+  id = "n4-24-ao-c-2"
+  isCorrect = false
+  feedback = "This is a simple statement of fact."
+
+    [activities.options.choice]
+    kanji = "りんごとみかんは赤いです。"
+    hiragana = "りんごとみかんはあかいです。"
+    romaji = "tbd"
+    english = "Apples and oranges are red."
+
+  [activities.listeningCue]
+  kanji = "りんごはみかんより赤いです。"
+  hiragana = "りんごはみかんよりあかいです。"
+  romaji = "tbd"
+  english = "Apples are redder than oranges."
+
+[[activities]]
+id = "n4-24-fuji-builder"
+type = "sentence_builder"
+prompt = "Build_ The highest mountain in Japan is Mt. Fuji."
+solutionTokenIds = [ "n4-24-fj-1", "n4-24-fj-2", "n4-24-fj-3", "n4-24-fj-4" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "日本で一番高い山は富士山です。"
+  hiragana = "にほんでいちばんたかいやまはふじさんです。"
+  romaji = "tbd"
+  english = "The highest mountain in Japan is Mt. Fuji."
+
+  [[activities.tokens]]
+  id = "n4-24-fj-1"
+
+    [activities.tokens.line]
+    kanji = "日本で"
+    hiragana = "にほんで"
+    romaji = "tbd"
+    english = "in Japan"
+
+  [[activities.tokens]]
+  id = "n4-24-fj-2"
+
+    [activities.tokens.line]
+    kanji = "一番高い"
+    hiragana = "いちばんたかい"
+    romaji = "tbd"
+    english = "highest"
+
+  [[activities.tokens]]
+  id = "n4-24-fj-3"
+
+    [activities.tokens.line]
+    kanji = "山は"
+    hiragana = "やまは"
+    romaji = "tbd"
+    english = "mountain (topic)"
+
+  [[activities.tokens]]
+  id = "n4-24-fj-4"
+
+    [activities.tokens.line]
+    kanji = "富士山です。"
+    hiragana = "ふじさんです。"
+    romaji = "tbd"
+    english = "is Mt. Fuji."
+
+  [[activities.tokens]]
+  id = "n4-24-fj-x"
+
+    [activities.tokens.line]
+    kanji = "富士山でした。"
+    hiragana = "ふじさんでした。"
+    romaji = "tbd"
+    english = "was Mt. Fuji."
+
+[[activities]]
+id = "n4-24-dislike-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I dislike cats'?"
+
+  [[activities.options]]
+  id = "n4-24-dk-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "私は猫が嫌いです。"
+    hiragana = "わたしはねこがきらいです。"
+    romaji = "tbd"
+    english = "I dislike cats."
+
+  [[activities.options]]
+  id = "n4-24-dk-c-1"
+  isCorrect = false
+  feedback = "This is the opposite."
+
+    [activities.options.choice]
+    kanji = "私は猫が好きです。"
+    hiragana = "わたしはねこがすきです。"
+    romaji = "tbd"
+    english = "I like cats."
+
+  [[activities.options]]
+  id = "n4-24-dk-c-2"
+  isCorrect = false
+  feedback = "This is a statement of action."
+
+    [activities.options.choice]
+    kanji = "私は猫を買いました。"
+    hiragana = "わたしはねこをかいました。"
+    romaji = "tbd"
+    english = "I bought a cat."
+
+  [activities.listeningCue]
+  kanji = "私は猫が嫌いです。"
+  hiragana = "わたしはねこがきらいです。"
+  romaji = "tbd"
+  english = "I dislike cats."
+
+[[activities]]
+id = "n4-24-summer-builder"
+type = "sentence_builder"
+prompt = "Build_ Summer is hotter than winter."
+solutionTokenIds = [ "n4-24-sw-1", "n4-24-sw-2", "n4-24-sw-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "夏は冬より暑いです。"
+  hiragana = "なつはふゆよりあついです。"
+  romaji = "tbd"
+  english = "Summer is hotter than winter."
+
+  [[activities.tokens]]
+  id = "n4-24-sw-1"
+
+    [activities.tokens.line]
+    kanji = "夏は"
+    hiragana = "なつは"
+    romaji = "tbd"
+    english = "summer (topic)"
+
+  [[activities.tokens]]
+  id = "n4-24-sw-2"
+
+    [activities.tokens.line]
+    kanji = "冬より"
+    hiragana = "ふゆより"
+    romaji = "tbd"
+    english = "than winter"
+
+  [[activities.tokens]]
+  id = "n4-24-sw-3"
+
+    [activities.tokens.line]
+    kanji = "暑いです。"
+    hiragana = "あついです。"
+    romaji = "tbd"
+    english = "is hot."
+
+  [[activities.tokens]]
+  id = "n4-24-sw-x"
+
+    [activities.tokens.line]
+    kanji = "寒いです。"
+    hiragana = "さむいです。"
+    romaji = "tbd"
+    english = "is cold."
+
+[[activities]]
+id = "n4-24-which-choice"
+type = "multiple_choice"
+prompt = "If someone asks 'Which do you like, dogs or cats?', how do you say 'I like dogs more than cats'?"
+
+  [[activities.options]]
+  id = "n4-24-wh-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "犬のほうが猫より好きです。"
+    hiragana = "いぬのほうがねこよりすきです。"
+    romaji = "tbd"
+    english = "I like dogs more than cats."
+
+  [[activities.options]]
+  id = "n4-24-wh-c-1"
+  isCorrect = false
+  feedback = "This is the opposite."
+
+    [activities.options.choice]
+    kanji = "猫のほうが犬より好きです。"
+    hiragana = "ねこのほうがいぬよりすきです。"
+    romaji = "tbd"
+    english = "I like cats more than dogs."
+
+  [[activities.options]]
+  id = "n4-24-wh-c-2"
+  isCorrect = false
+  feedback = "This doesn't make the comparison."
+
+    [activities.options.choice]
+    kanji = "犬が好きです。"
+    hiragana = "いぬがすきです。"
+    romaji = "tbd"
+    english = "I like dogs."
+
+  [activities.listeningCue]
+  kanji = "犬のほうが猫より好きです。"
+  hiragana = "いぬのほうがねこよりすきです。"
+  romaji = "tbd"
+  english = "I like dogs more than cats."
+
+[[activities]]
+id = "n4-24-book-builder"
+type = "sentence_builder"
+prompt = "Build_ This book is more interesting than that book."
+solutionTokenIds = [ "n4-24-bk-1", "n4-24-bk-2", "n4-24-bk-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "この本はあの本より面白いです。"
+  hiragana = "このほんはあのほんよりおもしろいです。"
+  romaji = "tbd"
+  english = "This book is more interesting than that book."
+
+  [[activities.tokens]]
+  id = "n4-24-bk-1"
+
+    [activities.tokens.line]
+    kanji = "この本は"
+    hiragana = "このほんは"
+    romaji = "tbd"
+    english = "this book (topic)"
+
+  [[activities.tokens]]
+  id = "n4-24-bk-2"
+
+    [activities.tokens.line]
+    kanji = "あの本より"
+    hiragana = "あのほんより"
+    romaji = "tbd"
+    english = "than that book"
+
+  [[activities.tokens]]
+  id = "n4-24-bk-3"
+
+    [activities.tokens.line]
+    kanji = "面白いです。"
+    hiragana = "おもしろいです。"
+    romaji = "tbd"
+    english = "is interesting."
+
+  [[activities.tokens]]
+  id = "n4-24-bk-x"
+
+    [activities.tokens.line]
+    kanji = "面白くないです。"
+    hiragana = "おもしろくないです。"
+    romaji = "tbd"
+    english = "is not interesting."
+
+[[activities]]
+id = "n4-24-which-choice-2"
+type = "multiple_choice"
+prompt = "Which phrase means 'Which one is better?'"
+
+  [[activities.options]]
+  id = "n4-24-wh-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "どちらのほうがいいですか。"
+    hiragana = "どちらのほうがいいですか。"
+    romaji = "tbd"
+    english = "Which one is better?"
+
+  [[activities.options]]
+  id = "n4-24-wh-c-1"
+  isCorrect = false
+  feedback = "This asks for preference, not quality."
+
+    [activities.options.choice]
+    kanji = "どちらが好きですか。"
+    hiragana = "どちらがすきですか。"
+    romaji = "tbd"
+    english = "Which do you like?"
+
+  [[activities.options]]
+  id = "n4-24-wh-c-2"
+  isCorrect = false
+  feedback = "This is too simple."
+
+    [activities.options.choice]
+    kanji = "どちらですか。"
+    hiragana = "どちらですか。"
+    romaji = "tbd"
+    english = "Which is it?"
+
+  [activities.listeningCue]
+  kanji = "どちらのほうがいいですか。"
+  hiragana = "どちらのほうがいいですか。"
+  romaji = "tbd"
+  english = "Which one is better?"
+
+[[activities]]
+id = "n4-24-apple-builder"
+type = "sentence_builder"
+prompt = "Build_ Apples are redder than oranges."
+solutionTokenIds = [ "n4-24-ap-1", "n4-24-ap-2", "n4-24-ap-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "りんごはみかんより赤いです。"
+  hiragana = "りんごはみかんよりあかいです。"
+  romaji = "tbd"
+  english = "Apples are redder than oranges."
+
+  [[activities.tokens]]
+  id = "n4-24-ap-1"
+
+    [activities.tokens.line]
+    kanji = "りんごは"
+    hiragana = "りんごは"
+    romaji = "tbd"
+    english = "apples (topic)"
+
+  [[activities.tokens]]
+  id = "n4-24-ap-2"
+
+    [activities.tokens.line]
+    kanji = "みかんより"
+    hiragana = "みかんより"
+    romaji = "tbd"
+    english = "than oranges"
+
+  [[activities.tokens]]
+  id = "n4-24-ap-3"
+
+    [activities.tokens.line]
+    kanji = "赤いです。"
+    hiragana = "あかいです。"
+    romaji = "tbd"
+    english = "are red."
+
+  [[activities.tokens]]
+  id = "n4-24-ap-x"
+
+    [activities.tokens.line]
+    kanji = "青いです。"
+    hiragana = "あおいです。"
+    romaji = "tbd"
+    english = "are blue."
+
+[[grammarDetails]]
+pattern = "(A) は (B) より (adj) です"
+meaning = "A is more (adj) than B."
+
+  [grammarDetails.example]
+  kanji = "りんごはみかんより赤いです。"
+  hiragana = "りんごはみかんよりあかいです。"
+  romaji = "tbd"
+  english = "Apples are redder than oranges."
+
+[[grammarDetails]]
+pattern = "(B) のほうが (A) より (adj) です"
+meaning = "B is more (adj) than A."
+
+  [grammarDetails.example]
+  kanji = "猫のほうが犬より好きです。"
+  hiragana = "ねこのほうがいぬよりすきです。"
+  romaji = "tbd"
+  english = "I like cats more than dogs."
+
+[[grammarDetails]]
+pattern = "(Group) で (A) が 一番 (adj) です"
+meaning = "In (group), A is the most (adj)."
+
+  [grammarDetails.example]
+  kanji = "クラスで田中さんが一番背が高いです。"
+  hiragana = "くらすでたなかさんがいちばんせがたかいです。"
+  romaji = "tbd"
+  english = "Tanaka-san is the tallest in the class."
+
+[[practiceLines]]
+kanji = "りんごはみかんより赤いです。"
+hiragana = "りんごはみかんよりあかいです。"
+romaji = "tbd"
+english = "Apples are redder than oranges."
+
+[[practiceLines]]
+kanji = "猫のほうが犬より好きです。"
+hiragana = "ねこのほうがいぬよりすきです。"
+romaji = "tbd"
+english = "I like cats more than dogs."
+
+[[practiceLines]]
+kanji = "クラスで田中さんが一番背が高いです。"
+hiragana = "くらすでたなかさんがいちばんせがたかいです。"
+romaji = "tbd"
+english = "Tanaka-san is the tallest in the class."
+
+[[practiceLines]]
+kanji = "犬のほうが猫より好きです。"
+hiragana = "いぬのほうがねこよりすきです。"
+romaji = "tbd"
+english = "I like dogs more than cats."
+
+[[practiceLines]]
+kanji = "この本はあの本より面白いです。"
+hiragana = "このほんはあのほんよりおもしろいです。"
+romaji = "tbd"
+english = "This book is more interesting than that book."
+
+[[practiceLines]]
+kanji = "どちらが好きですか。"
+hiragana = "どちらがすきですか。"
+romaji = "tbd"
+english = "Which do you like (of the two)?"
+
+[[practiceLines]]
+kanji = "日本で一番高い山は富士山です。"
+hiragana = "にほんでいちばんたかいやまはふじさんです。"
+romaji = "tbd"
+english = "The highest mountain in Japan is Mt. Fuji."
+
+[[practiceLines]]
+kanji = "私は猫が嫌いです。"
+hiragana = "わたしはねこがきらいです。"
+romaji = "tbd"
+english = "I dislike cats."
+
+[[practiceLines]]
+kanji = "夏は冬より暑いです。"
+hiragana = "なつはふゆよりあついです。"
+romaji = "tbd"
+english = "Summer is hotter than winter."
+
+[[practiceLines]]
+kanji = "どちらのほうがいいですか。"
+hiragana = "どちらのほうがいいですか。"
+romaji = "tbd"
+english = "Which one is better?"

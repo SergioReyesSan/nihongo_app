@@ -1,0 +1,620 @@
+id = "N4-19"
+level = "N4"
+title = "Giving & Receiving (授受表現)"
+scenario = "Talking about giving things to others, receiving things from others, or someone giving something to you."
+canDoStatements = [
+  "Use ～をあげます to say you give something to someone.",
+  "Use ～をもらいます to say you receive something from someone.",
+  "Use ～をくれます to say someone gives something to you."
+]
+culturalNotes = [
+  "The choice between ageru, morau, and kureru depends heavily on the direction of the action and the social relationship between the giver and receiver."
+]
+grammarPoints = [ "～をあげます", "～をもらいます", "～をくれます" ]
+
+[[vocabulary]]
+kanji = "あげる"
+hiragana = "あげる"
+romaji = "tbd"
+english = "to give"
+
+[[vocabulary]]
+kanji = "もらう"
+hiragana = "もらう"
+romaji = "tbd"
+english = "to receive"
+
+[[vocabulary]]
+kanji = "くれる"
+hiragana = "くれる"
+romaji = "tbd"
+english = "to give (to me)"
+
+[[vocabulary]]
+kanji = "プレゼント"
+hiragana = "ぷれぜんと"
+romaji = "tbd"
+english = "present"
+
+[[vocabulary]]
+kanji = "本"
+hiragana = "ほん"
+romaji = "tbd"
+english = "book"
+
+[[vocabulary]]
+kanji = "花"
+hiragana = "はな"
+romaji = "tbd"
+english = "flower"
+
+[[vocabulary]]
+kanji = "お菓子"
+hiragana = "おかし"
+romaji = "tbd"
+english = "sweets/snacks"
+
+[[vocabulary]]
+kanji = "お金"
+hiragana = "おかね"
+romaji = "tbd"
+english = "money"
+
+[[vocabulary]]
+kanji = "友達"
+hiragana = "ともだち"
+romaji = "tbd"
+english = "friend"
+
+[[vocabulary]]
+kanji = "先生"
+hiragana = "せんせい"
+romaji = "tbd"
+english = "teacher"
+
+[[activities]]
+id = "n4-19-age-builder"
+type = "sentence_builder"
+prompt = "Build_ I give a present to my friend."
+solutionTokenIds = [ "n4-19-age-1", "n4-19-age-2", "n4-19-age-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "友達にプレゼントをあげます。"
+  hiragana = "ともだちにぷれぜんとをあげます。"
+  romaji = "tbd"
+  english = "I give a present to my friend."
+
+  [[activities.tokens]]
+  id = "n4-19-age-1"
+
+    [activities.tokens.line]
+    kanji = "友達に"
+    hiragana = "ともだちに"
+    romaji = "tbd"
+    english = "to my friend"
+
+  [[activities.tokens]]
+  id = "n4-19-age-2"
+
+    [activities.tokens.line]
+    kanji = "プレゼントを"
+    hiragana = "ぷれぜんとを"
+    romaji = "tbd"
+    english = "a present (object)"
+
+  [[activities.tokens]]
+  id = "n4-19-age-3"
+
+    [activities.tokens.line]
+    kanji = "あげます。"
+    hiragana = "あげます。"
+    romaji = "tbd"
+    english = "give."
+
+  [[activities.tokens]]
+  id = "n4-19-age-x"
+
+    [activities.tokens.line]
+    kanji = "もらいます。"
+    hiragana = "もらいます。"
+    romaji = "tbd"
+    english = "receive."
+
+[[activities]]
+id = "n4-19-morau-builder"
+type = "sentence_builder"
+prompt = "Build_ I received a book from my teacher."
+solutionTokenIds = [ "n4-19-mor-1", "n4-19-mor-2", "n4-19-mor-3" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "先生に本をもらいました。"
+  hiragana = "せんせいにほんをもらいました。"
+  romaji = "tbd"
+  english = "I received a book from my teacher."
+
+  [[activities.tokens]]
+  id = "n4-19-mor-1"
+
+    [activities.tokens.line]
+    kanji = "先生に"
+    hiragana = "せんせいに"
+    romaji = "tbd"
+    english = "from my teacher"
+
+  [[activities.tokens]]
+  id = "n4-19-mor-2"
+
+    [activities.tokens.line]
+    kanji = "本を"
+    hiragana = "ほんを"
+    romaji = "tbd"
+    english = "a book (object)"
+
+  [[activities.tokens]]
+  id = "n4-19-mor-3"
+
+    [activities.tokens.line]
+    kanji = "もらいました。"
+    hiragana = "もらいました。"
+    romaji = "tbd"
+    english = "received."
+
+  [[activities.tokens]]
+  id = "n4-19-mor-x"
+
+    [activities.tokens.line]
+    kanji = "あげました。"
+    hiragana = "あげました。"
+    romaji = "tbd"
+    english = "gave."
+
+[[activities]]
+id = "n4-19-kureru-builder"
+type = "sentence_builder"
+prompt = "Build_ My mother gave me flowers."
+solutionTokenIds = [ "n4-19-kur-1", "n4-19-kur-2", "n4-19-kur-3" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "母が花をくれました。"
+  hiragana = "ははがはなをくれました。"
+  romaji = "tbd"
+  english = "My mother gave me flowers."
+
+  [[activities.tokens]]
+  id = "n4-19-kur-1"
+
+    [activities.tokens.line]
+    kanji = "母が"
+    hiragana = "ははが"
+    romaji = "tbd"
+    english = "my mother (subject)"
+
+  [[activities.tokens]]
+  id = "n4-19-kur-2"
+
+    [activities.tokens.line]
+    kanji = "花を"
+    hiragana = "はなを"
+    romaji = "tbd"
+    english = "flowers (object)"
+
+  [[activities.tokens]]
+  id = "n4-19-kur-3"
+
+    [activities.tokens.line]
+    kanji = "くれました。"
+    hiragana = "くれました。"
+    romaji = "tbd"
+    english = "gave (to me)."
+
+  [[activities.tokens]]
+  id = "n4-19-kur-x"
+
+    [activities.tokens.line]
+    kanji = "あげました。"
+    hiragana = "あげました。"
+    romaji = "tbd"
+    english = "gave."
+
+[[activities]]
+id = "n4-19-direction-choice"
+type = "multiple_choice"
+prompt = "If someone gives something TO YOU, which verb do you use?"
+
+  [[activities.options]]
+  id = "n4-19-dir-c-0"
+  isCorrect = true
+  feedback = "Correct! Kureru is used when the receiver is 'me' or someone in my group."
+
+    [activities.options.choice]
+    kanji = "くれました"
+    hiragana = "くれました"
+    romaji = "tbd"
+    english = "gave (to me)"
+
+  [[activities.options]]
+  id = "n4-19-dir-c-1"
+  isCorrect = false
+  feedback = "Ageru is used when I give to someone, or someone gives to someone else."
+
+    [activities.options.choice]
+    kanji = "あげました"
+    hiragana = "あげました"
+    romaji = "tbd"
+    english = "gave (to someone else)"
+
+  [[activities.options]]
+  id = "n4-19-dir-c-2"
+  isCorrect = false
+  feedback = 'Morau means "to receive", not "to give".'
+
+    [activities.options.choice]
+    kanji = "もらいました"
+    hiragana = "もらいました"
+    romaji = "tbd"
+    english = "received"
+
+  [activities.listeningCue]
+  kanji = "友達が本をくれました。"
+  hiragana = "ともだちがほんをくれました。"
+  romaji = "tbd"
+  english = "My friend gave me a book."
+
+[[activities]]
+id = "n4-19-gift-builder"
+type = "sentence_builder"
+prompt = "Build_ I will give some sweets."
+solutionTokenIds = [ "n4-19-gft-1", "n4-19-gft-2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "お菓子をあげます。"
+  hiragana = "おかしをあげます。"
+  romaji = "tbd"
+  english = "I will give some sweets."
+
+  [[activities.tokens]]
+  id = "n4-19-gft-1"
+
+    [activities.tokens.line]
+    kanji = "お菓子を"
+    hiragana = "おかしを"
+    romaji = "tbd"
+    english = "sweets (object)"
+
+  [[activities.tokens]]
+  id = "n4-19-gft-2"
+
+    [activities.tokens.line]
+    kanji = "あげます。"
+    hiragana = "あげます。"
+    romaji = "tbd"
+    english = "will give."
+
+  [[activities.tokens]]
+  id = "n4-19-gft-x"
+
+    [activities.tokens.line]
+    kanji = "もらいます。"
+    hiragana = "もらいます。"
+    romaji = "tbd"
+    english = "receive."
+
+[[activities]]
+id = "n4-19-money-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I received money'?"
+
+  [[activities.options]]
+  id = "n4-19-mon-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "お金をもらいました。"
+    hiragana = "おかねをもらいました。"
+    romaji = "tbd"
+    english = "I received money."
+
+  [[activities.options]]
+  id = "n4-19-mon-c-1"
+  isCorrect = false
+  feedback = "This is the opposite meaning."
+
+    [activities.options.choice]
+    kanji = "お金をあげました。"
+    hiragana = "おかねをあげました。"
+    romaji = "tbd"
+    english = "I gave money."
+
+  [[activities.options]]
+  id = "n4-19-mon-c-2"
+  isCorrect = false
+  feedback = "This is someone giving to me."
+
+    [activities.options.choice]
+    kanji = "お金をくれました。"
+    hiragana = "おかねをくれました。"
+    romaji = "tbd"
+    english = "Someone gave me money."
+
+  [activities.listeningCue]
+  kanji = "お金をもらいました。"
+  hiragana = "おかねをもらいました。"
+  romaji = "tbd"
+  english = "I received money."
+
+[[activities]]
+id = "n4-19-sister-builder"
+type = "sentence_builder"
+prompt = "Build_ I received a doll from my sister."
+solutionTokenIds = [ "n4-19-sis-1", "n4-19-sis-2", "n4-19-sis-3" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "妹に人形をもらいました。"
+  hiragana = "いもうとににんぎょうをもらいました。"
+  romaji = "tbd"
+  english = "I received a doll from my sister."
+
+  [[activities.tokens]]
+  id = "n4-19-sis-1"
+
+    [activities.tokens.line]
+    kanji = "妹に"
+    hiragana = "いもうとに"
+    romaji = "tbd"
+    english = "from my sister"
+
+  [[activities.tokens]]
+  id = "n4-19-sis-2"
+
+    [activities.tokens.line]
+    kanji = "人形を"
+    hiragana = "にんぎょうを"
+    romaji = "tbd"
+    english = "a doll (object)"
+
+  [[activities.tokens]]
+  id = "n4-19-sis-3"
+
+    [activities.tokens.line]
+    kanji = "もらいました。"
+    hiragana = "もらいました。"
+    romaji = "tbd"
+    english = "received."
+
+  [[activities.tokens]]
+  id = "n4-19-sis-x"
+
+    [activities.tokens.line]
+    kanji = "あげました。"
+    hiragana = "あげました。"
+    romaji = "tbd"
+    english = "gave."
+
+[[activities]]
+id = "n4-19-dog-builder"
+type = "sentence_builder"
+prompt = "Build_ I give food to the dog."
+solutionTokenIds = [ "n4-19-dog-1", "n4-19-dog-2", "n4-19-dog-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "犬に食べ物をあげます。"
+  hiragana = "いぬにたべものをあげます。"
+  romaji = "tbd"
+  english = "I give food to the dog."
+
+  [[activities.tokens]]
+  id = "n4-19-dog-1"
+
+    [activities.tokens.line]
+    kanji = "犬に"
+    hiragana = "いぬに"
+    romaji = "tbd"
+    english = "to the dog"
+
+  [[activities.tokens]]
+  id = "n4-19-dog-2"
+
+    [activities.tokens.line]
+    kanji = "食べ物を"
+    hiragana = "たべものを"
+    romaji = "tbd"
+    english = "food (object)"
+
+  [[activities.tokens]]
+  id = "n4-19-dog-3"
+
+    [activities.tokens.line]
+    kanji = "あげます。"
+    hiragana = "あげます。"
+    romaji = "tbd"
+    english = "give."
+
+  [[activities.tokens]]
+  id = "n4-19-dog-x"
+
+    [activities.tokens.line]
+    kanji = "もらいます。"
+    hiragana = "もらいます。"
+    romaji = "tbd"
+    english = "receive."
+
+[[activities]]
+id = "n4-19-brother-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'My brother gave me a watch'?"
+
+  [[activities.options]]
+  id = "n4-19-br-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "弟が時計をくれました。"
+    hiragana = "おとうとがとけいをくれました。"
+    romaji = "tbd"
+    english = "My brother gave me a watch."
+
+  [[activities.options]]
+  id = "n4-19-br-c-1"
+  isCorrect = false
+  feedback = "This is the opposite direction."
+
+    [activities.options.choice]
+    kanji = "弟に時計をあげました。"
+    hiragana = "おとうとにとけいをあげました。"
+    romaji = "tbd"
+    english = "I gave a watch to my brother."
+
+  [[activities.options]]
+  id = "n4-19-br-c-2"
+  isCorrect = false
+  feedback = "This means my brother received it."
+
+    [activities.options.choice]
+    kanji = "弟が時計をもらいました。"
+    hiragana = "おとうとがとけいをもらいました。"
+    romaji = "tbd"
+    english = "My brother received a watch."
+
+  [activities.listeningCue]
+  kanji = "弟が時計をくれました。"
+  hiragana = "おとうとがとけいをくれました。"
+  romaji = "tbd"
+  english = "My brother gave me a watch."
+
+[[activities]]
+id = "n4-19-flower-builder"
+type = "sentence_builder"
+prompt = "Build_ I give flowers."
+solutionTokenIds = [ "n4-19-fl-1", "n4-19-fl-2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "花をあげます。"
+  hiragana = "はなをあげます。"
+  romaji = "tbd"
+  english = "I give flowers."
+
+  [[activities.tokens]]
+  id = "n4-19-fl-1"
+
+    [activities.tokens.line]
+    kanji = "花を"
+    hiragana = "はなを"
+    romaji = "tbd"
+    english = "flowers (object)"
+
+  [[activities.tokens]]
+  id = "n4-19-fl-2"
+
+    [activities.tokens.line]
+    kanji = "あげます。"
+    hiragana = "あげます。"
+    romaji = "tbd"
+    english = "give."
+
+  [[activities.tokens]]
+  id = "n4-19-fl-x"
+
+    [activities.tokens.line]
+    kanji = "もらいます。"
+    hiragana = "もらいます。"
+    romaji = "tbd"
+    english = "receive."
+
+[[grammarDetails]]
+pattern = "～をあげます"
+meaning = "(I/someone) gives (something) to (someone)."
+
+  [grammarDetails.example]
+  kanji = "友達にプレゼントをあげます。"
+  hiragana = "ともだちにぷれぜんとをあげます。"
+  romaji = "tbd"
+  english = "I give a present to my friend."
+
+[[grammarDetails]]
+pattern = "～をもらいます"
+meaning = "(I/someone) receives (something) from (someone)."
+
+  [grammarDetails.example]
+  kanji = "先生に本をもらいました。"
+  hiragana = "せんせいにほんをもらいました。"
+  romaji = "tbd"
+  english = "I received a book from my teacher."
+
+[[grammarDetails]]
+pattern = "～をくれます"
+meaning = "(Someone) gives (something) to me."
+
+  [grammarDetails.example]
+  kanji = "母が花をくれました。"
+  hiragana = "ははがはなをくれました。"
+  romaji = "tbd"
+  english = "My mother gave me flowers."
+
+[[practiceLines]]
+kanji = "友達にプレゼントをあげます。"
+hiragana = "ともだちにぷれぜんとをあげます。"
+romaji = "tbd"
+english = "I give a present to my friend."
+
+[[practiceLines]]
+kanji = "先生に本をもらいました。"
+hiragana = "せんせいにほんをもらいました。"
+romaji = "tbd"
+english = "I received a book from my teacher."
+
+[[practiceLines]]
+kanji = "母が花をくれました。"
+hiragana = "ははがはなをくれました。"
+romaji = "tbd"
+english = "My mother gave me flowers."
+
+[[practiceLines]]
+kanji = "お菓子をあげます。"
+hiragana = "おかしをあげます。"
+romaji = "tbd"
+english = "I will give some sweets."
+
+[[practiceLines]]
+kanji = "お金をもらいました。"
+hiragana = "おかねをもらいました。"
+romaji = "tbd"
+english = "I received money."
+
+[[practiceLines]]
+kanji = "友達が本をくれました。"
+hiragana = "ともだちがほんをくれました。"
+romaji = "tbd"
+english = "My friend gave me a book."
+
+[[practiceLines]]
+kanji = "犬に食べ物をあげます。"
+hiragana = "いぬにたべものをあげます。"
+romaji = "tbd"
+english = "I give food to the dog."
+
+[[practiceLines]]
+kanji = "妹に人形をもらいました。"
+hiragana = "いもうとににんぎょうをもらいました。"
+romaji = "tbd"
+english = "I received a doll from my sister."
+
+[[practiceLines]]
+kanji = "弟が時計をくれました。"
+hiragana = "おとうとがとけいをくれました。"
+romaji = "tbd"
+english = "My brother gave me a watch."
+
+[[practiceLines]]
+kanji = "花をあげます。"
+hiragana = "はなをあげます。"
+romaji = "tbd"
+english = "I give flowers."

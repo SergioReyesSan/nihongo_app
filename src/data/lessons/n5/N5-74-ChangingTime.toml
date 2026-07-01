@@ -1,0 +1,540 @@
+id = "N5-74"
+level = "N5"
+title = "Changing Time (時間を変える)"
+scenario = "You are arranging a meeting time with someone and want to suggest a different time."
+canDoStatements = [
+  "Suggest a different time using (～はどうですか).",
+  "Ask what time it is or when something happens."
+]
+culturalNotes = [
+  "When suggesting a time in Japan, it's common to offer a specific time and then ask for the other person's opinion to remain polite."
+]
+grammarPoints = [ "～はどうですか" ]
+
+[[vocabulary]]
+kanji = "時間"
+hiragana = "じかん"
+romaji = "jikan"
+english = "time"
+
+[[vocabulary]]
+kanji = "何時"
+hiragana = "なんじ"
+romaji = "nanji"
+english = "what time"
+
+[[vocabulary]]
+kanji = "いつ"
+hiragana = "いつ"
+romaji = "itsu"
+english = "when"
+
+[[vocabulary]]
+kanji = "どう"
+hiragana = "どう"
+romaji = "dou"
+english = "how"
+
+[[vocabulary]]
+kanji = "ですか"
+hiragana = "ですか"
+romaji = "desuka"
+english = "is it? (question marker)"
+
+[[vocabulary]]
+kanji = "明日"
+hiragana = "あした"
+romaji = "ashita"
+english = "tomorrow"
+
+[[vocabulary]]
+kanji = "午後"
+hiragana = "ごご"
+romaji = "gogo"
+english = "PM"
+
+[[vocabulary]]
+kanji = "午前"
+hiragana = "ごぜん"
+romaji = "gozen"
+english = "AM"
+
+[[vocabulary]]
+kanji = "休み"
+hiragana = "やすみ"
+romaji = "yasumi"
+english = "holiday/rest"
+
+[[vocabulary]]
+kanji = "土曜日"
+hiragana = "どようび"
+romaji = "doyoubi"
+english = "Saturday"
+
+[[vocabulary]]
+kanji = "日曜日"
+hiragana = "にちようび"
+romaji = "nichiyoubi"
+english = "Sunday"
+
+[[vocabulary]]
+kanji = "来週"
+hiragana = "らいしゅう"
+romaji = "raishuu"
+english = "next week"
+
+[[activities]]
+id = "n5-74-tomorrow-choice"
+type = "multiple_choice"
+prompt = 'Which one means "How about tomorrow?"?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "明日はどうですか。"
+    hiragana = "あしたはどうですか。"
+    romaji = "ashita hadoudesuka."
+    english = "How about tomorrow?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "明日はです。"
+    hiragana = "あしたはです。"
+    romaji = "ashita hadesu."
+    english = "Tomorrow is. (incorrect)"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is not a question."
+
+    [activities.options.choice]
+    kanji = "明日はどうです。"
+    hiragana = "あしたはどうです。"
+    romaji = "ashita hadoudesu."
+    english = "Tomorrow is how."
+
+[[activities]]
+id = "n5-74-afternoon-builder"
+type = "sentence_builder"
+prompt = 'Build "How about the afternoon?"'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "午後はどうですか。"
+  hiragana = "ごごはどうですか。"
+  romaji = "gogo hadoudesuka."
+  english = "How about the afternoon?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "午後は"
+    hiragana = "ごごは"
+    romaji = "gogo ha"
+    english = "afternoon (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "どうですか。"
+    hiragana = "どうですか。"
+    romaji = "doudesuka."
+    english = "how is it?"
+
+[[activities]]
+id = "n5-74-tomorrow-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "How about tomorrow?"'
+
+  [activities.target]
+  kanji = "明日はどうですか。"
+  hiragana = "あしたはどうですか。"
+  romaji = "ashita hadoudesuka."
+  english = "How about tomorrow?"
+
+  [activities.beforeGap]
+  kanji = "明日"
+  hiragana = "あした"
+  romaji = "ashita"
+  english = "tomorrow"
+
+  [activities.afterGap]
+  kanji = "どうですか。"
+  hiragana = "どうですか。"
+  romaji = "doudesuka."
+  english = "how is it?"
+
+  [[activities.choices]]
+  id = "n5-74-p1-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-74-p1-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-74-p1-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-74-time-choice"
+type = "multiple_choice"
+prompt = 'Which one means "What time is it?"?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "何時ですか。"
+    hiragana = "なんじですか。"
+    romaji = "nanji desuka."
+    english = "What time is it?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is not a question."
+
+    [activities.options.choice]
+    kanji = "何時です。"
+    hiragana = "なんじです。"
+    romaji = "nanji desu."
+    english = "It is what time."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is past tense."
+
+    [activities.options.choice]
+    kanji = "何時でしたか。"
+    hiragana = "なんじでしたか。"
+    romaji = "nanji deshitaka."
+    english = "What time was it?"
+
+[[activities]]
+id = "n5-74-nextweek-builder"
+type = "sentence_builder"
+prompt = 'Build "How about next week?"'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "来週はどうですか。"
+  hiragana = "らいしゅうはどうですか。"
+  romaji = "raishuu hadoudesuka."
+  english = "How about next week?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "来週は"
+    hiragana = "らいしゅうは"
+    romaji = "raishuu ha"
+    english = "next week (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "どうですか。"
+    hiragana = "どうですか。"
+    romaji = "doudesuka."
+    english = "how is it?"
+
+[[activities]]
+id = "n5-74-saturday-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "How about Saturday?"'
+
+  [activities.target]
+  kanji = "土曜日はどうですか。"
+  hiragana = "どようびはどうですか。"
+  romaji = "doyoubi hadoudesuka."
+  english = "How about Saturday?"
+
+  [activities.beforeGap]
+  kanji = "土曜日"
+  hiragana = "どようび"
+  romaji = "doyoubi"
+  english = "Saturday"
+
+  [activities.afterGap]
+  kanji = "どうですか。"
+  hiragana = "どうですか。"
+  romaji = "doudesuka."
+  english = "how is it?"
+
+  [[activities.choices]]
+  id = "n5-74-p2-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-74-p2-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-74-p2-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に (ni) marks time/direction."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-74-sunday-choice"
+type = "multiple_choice"
+prompt = 'Which one means "How about Sunday?"?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "日曜日はどうですか。"
+    hiragana = "にちようびはどうですか。"
+    romaji = "nichiyoubi hadoudesuka."
+    english = "How about Sunday?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is a statement."
+
+    [activities.options.choice]
+    kanji = "日曜日です。"
+    hiragana = "にちようびです。"
+    romaji = "nichiyoubi desu."
+    english = "It is Sunday."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is past tense."
+
+    [activities.options.choice]
+    kanji = "日曜日でした。"
+    hiragana = "にちようびでした。"
+    romaji = "nichiyoubi deshita."
+    english = "It was Sunday."
+
+[[activities]]
+id = "n5-74-time-builder"
+type = "sentence_builder"
+prompt = 'Build "How about the time?"'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "時間はどうですか。"
+  hiragana = "じかんはどうですか。"
+  romaji = "jikan hadoudesuka."
+  english = "How about the time?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "時間は"
+    hiragana = "じかんは"
+    romaji = "jikan ha"
+    english = "time (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "どうですか。"
+    hiragana = "どうですか。"
+    romaji = "doudesuka."
+    english = "how is it?"
+
+[[activities]]
+id = "n5-74-10am-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "How about 10:00 tomorrow?"'
+
+  [activities.target]
+  kanji = "明日の10時はどうですか。"
+  hiragana = "あしたのじゅうじはどうですか。"
+  romaji = "ashita no 10 toki hadoudesuka."
+  english = "How about 10:00 tomorrow?"
+
+  [activities.beforeGap]
+  kanji = "明日の10時"
+  hiragana = "あしたのじゅうじ"
+  romaji = "ashita no 10 toki"
+  english = "10:00 tomorrow"
+
+  [activities.afterGap]
+  kanji = "どうですか。"
+  hiragana = "どうですか。"
+  romaji = "doudesuka."
+  english = "how is it?"
+
+  [[activities.choices]]
+  id = "n5-74-p3-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-74-p3-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-74-p3-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-74-good-choice"
+type = "multiple_choice"
+prompt = 'Which one means "What time is good?"?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "何時がいいですか。"
+    hiragana = "なんじがいいですか。"
+    romaji = "nanji gaiidesuka."
+    english = "What time is good?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = 'This is "What time is it?".'
+
+    [activities.options.choice]
+    kanji = "何時ですか。"
+    hiragana = "なんじですか。"
+    romaji = "nanji desuka."
+    english = "What time is it?"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is a statement."
+
+    [activities.options.choice]
+    kanji = "何時がいいです。"
+    hiragana = "なんじがいいです。"
+    romaji = "nanji gaiidesu."
+    english = "What time is good."
+
+[[grammarDetails]]
+pattern = "～はどうですか"
+meaning = "How about ~?"
+
+  [grammarDetails.example]
+  kanji = "明日はどうですか。"
+  hiragana = "あしたはどうですか。"
+  romaji = "ashita hadoudesuka."
+  english = "How about tomorrow?"
+
+[[practiceLines]]
+kanji = "何時ですか。"
+hiragana = "なんじですか。"
+romaji = "nanji desuka."
+english = "What time is it?"
+
+[[practiceLines]]
+kanji = "明日はどうですか。"
+hiragana = "あしたはどうですか。"
+romaji = "ashita hadoudesuka."
+english = "How about tomorrow?"
+
+[[practiceLines]]
+kanji = "午後はどうですか。"
+hiragana = "ごごはどうですか。"
+romaji = "gogo hadoudesuka."
+english = "How about the afternoon?"
+
+[[practiceLines]]
+kanji = "時間はどうですか。"
+hiragana = "じかんはどうですか。"
+romaji = "jikan hadoudesuka."
+english = "How about the time?"
+
+[[practiceLines]]
+kanji = "明日の午後はどうですか。"
+hiragana = "あしたのごごはどうですか。"
+romaji = "ashita no gogo hadoudesuka."
+english = "How about tomorrow afternoon?"
+
+[[practiceLines]]
+kanji = "来週はどうですか。"
+hiragana = "らいしゅうはどうですか。"
+romaji = "raishuu hadoudesuka."
+english = "How about next week?"
+
+[[practiceLines]]
+kanji = "土曜日はどうですか。"
+hiragana = "どようびはどうですか。"
+romaji = "doyoubi hadoudesuka."
+english = "How about Saturday?"
+
+[[practiceLines]]
+kanji = "日曜日はどうですか。"
+hiragana = "にちようびはどうですか。"
+romaji = "nichiyoubi hadoudesuka."
+english = "How about Sunday?"
+
+[[practiceLines]]
+kanji = "何時がいいですか。"
+hiragana = "なんじがいいですか。"
+romaji = "nanji gaiidesuka."
+english = "What time is good?"
+
+[[practiceLines]]
+kanji = "明日の10時はどうですか。"
+hiragana = "あしたのじゅうじはどうですか。"
+romaji = "ashita no 10 toki hadoudesuka."
+english = "How about 10:00 tomorrow?"

@@ -1,0 +1,606 @@
+id = "N5-22"
+level = "N5"
+title = "Furniture & Appliances (家具と家電)"
+scenario = "Identifying and describing household items."
+canDoStatements = [
+  "Use \"～があります\" to express the existence of inanimate objects.",
+  "Identify common household furniture and appliances."
+]
+culturalNotes = [
+  "Many Japanese homes use \"kotatsu\" (heated tables) during the winter months."
+]
+
+[[vocabulary]]
+kanji = "机"
+hiragana = "つくえ"
+romaji = "tsukue"
+english = "desk"
+
+[[vocabulary]]
+kanji = "椅子"
+hiragana = "いす"
+romaji = "isu"
+english = "chair"
+
+[[vocabulary]]
+kanji = "ベッド"
+hiragana = "べっど"
+romaji = "beddo"
+english = "bed"
+
+[[vocabulary]]
+kanji = "冷蔵庫"
+hiragana = "れいぞうこ"
+romaji = "reizouko"
+english = "refrigerator"
+
+[[vocabulary]]
+kanji = "テレビ"
+hiragana = "てれび"
+romaji = "terebi"
+english = "television"
+
+[[vocabulary]]
+kanji = "電気"
+hiragana = "でんき"
+romaji = "denki"
+english = "electricity/light"
+
+[[activities]]
+id = "n5-22-item-existence-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for: "The refrigerator exists."'
+
+  [activities.target]
+  kanji = "冷蔵庫があります。"
+  hiragana = "れいぞうこがあります。"
+  romaji = "reizouko gaarimasu."
+  english = "The refrigerator exists."
+
+  [activities.beforeGap]
+  kanji = "冷蔵庫"
+  hiragana = "れいぞうこ"
+  romaji = "reizouko"
+  english = "refrigerator"
+
+  [activities.afterGap]
+  kanji = "あります。"
+  hiragana = "あります。"
+  romaji = "arimasu."
+  english = "exists."
+
+  [[activities.choices]]
+  id = "n5-22-item-existence-sniper-choice-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "が is used to mark the subject in existence sentences."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-22-item-existence-sniper-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is used for direct objects of actions."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-22-item-existence-sniper-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = 'While "は" can be used, "が" is more natural for existence.'
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-22-furniture-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "The chair is in the room."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Correct! You successfully placed the chair in the room."
+
+  [activities.target]
+  kanji = "椅子は部屋にあります。"
+  hiragana = "いすはへやにあります。"
+  romaji = "isu ha heya niarimasu."
+  english = "The chair is in the room."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "椅子は"
+    hiragana = "いすは"
+    romaji = "isu ha"
+    english = "chair (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "部屋に"
+    hiragana = "へやに"
+    romaji = "heya ni"
+    english = "in the room"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "あります"
+    hiragana = "あります"
+    romaji = "arimasu"
+    english = "is/exists"
+
+[[activities]]
+id = "n5-22-table-existence-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for: "There is a table."'
+
+  [activities.target]
+  kanji = "テーブルがあります。"
+  hiragana = "てーぶるがあります。"
+  romaji = "teeburu gaarimasu."
+  english = "There is a table."
+
+  [activities.beforeGap]
+  kanji = "テーブル"
+  hiragana = "てーぶる"
+  romaji = "teeburu"
+  english = "table"
+
+  [activities.afterGap]
+  kanji = "あります。"
+  hiragana = "あります。"
+  romaji = "arimasu."
+  english = "exists."
+
+  [[activities.choices]]
+  id = "n5-22-table-existence-sniper-choice-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "が is used to mark the subject in existence sentences."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-22-table-existence-sniper-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is used for direct objects of actions."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-22-table-existence-sniper-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = 'While "は" can be used, "が" is more natural for existence.'
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-22-sofa-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "There is a sofa."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "ソファーがあります。"
+  hiragana = "そふぁーがあります。"
+  romaji = "sofaa gaarimasu."
+  english = "There is a sofa."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "ソファーが"
+    hiragana = "そふぁーが"
+    romaji = "sofaa ga"
+    english = "sofa (subject)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "あります"
+    hiragana = "あります"
+    romaji = "arimasu"
+    english = "is/exists"
+
+[[activities]]
+id = "n5-22-clock-existence-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for: "There is a clock."'
+
+  [activities.target]
+  kanji = "時計があります。"
+  hiragana = "とけいがあります。"
+  romaji = "tokei gaarimasu."
+  english = "There is a clock."
+
+  [activities.beforeGap]
+  kanji = "時計"
+  hiragana = "とけい"
+  romaji = "tokei"
+  english = "clock"
+
+  [activities.afterGap]
+  kanji = "あります。"
+  hiragana = "あります。"
+  romaji = "arimasu."
+  english = "exists."
+
+  [[activities.choices]]
+  id = "n5-22-clock-existence-sniper-choice-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "が is used to mark the subject in existence sentences."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-22-clock-existence-sniper-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is used for direct objects of actions."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-22-clock-existence-sniper-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = 'While "は" can be used, "が" is more natural for existence.'
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-22-bookshelf-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "There is a bookshelf."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "本棚があります。"
+  hiragana = "ほんだながあります。"
+  romaji = "hondana gaarimasu."
+  english = "There is a bookshelf."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "本棚が"
+    hiragana = "ほんだなが"
+    romaji = "hondana ga"
+    english = "bookshelf (subject)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "あります"
+    hiragana = "あります"
+    romaji = "arimasu"
+    english = "is/exists"
+
+[[activities]]
+id = "n5-22-telephone-existence-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for: "There is a telephone."'
+
+  [activities.target]
+  kanji = "電話があります。"
+  hiragana = "でんわがあります。"
+  romaji = "denwa gaarimasu."
+  english = "There is a telephone."
+
+  [activities.beforeGap]
+  kanji = "電話"
+  hiragana = "でんわ"
+  romaji = "denwa"
+  english = "telephone"
+
+  [activities.afterGap]
+  kanji = "あります。"
+  hiragana = "あります。"
+  romaji = "arimasu."
+  english = "exists."
+
+  [[activities.choices]]
+  id = "n5-22-telephone-existence-sniper-choice-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "が is used to mark the subject in existence sentences."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-22-telephone-existence-sniper-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is used for direct objects of actions."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-22-telephone-existence-sniper-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = 'While "は" can be used, "が" is more natural for existence.'
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-22-computer-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "There is a computer."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "パソコンがあります。"
+  hiragana = "ぱそこんがあります。"
+  romaji = "pasokon gaarimasu."
+  english = "There is a computer."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "パソコンが"
+    hiragana = "ぱそこんが"
+    romaji = "pasokon ga"
+    english = "computer (subject)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "あります"
+    hiragana = "あります"
+    romaji = "arimasu"
+    english = "is/exists"
+
+[[activities]]
+id = "n5-22-tv-existence-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for: "There are two televisions."'
+
+  [activities.target]
+  kanji = "テレビが二つあります。"
+  hiragana = "てれびがふたつあります。"
+  romaji = "terebi ga futatsu arimasu."
+  english = "There are two televisions."
+
+  [activities.beforeGap]
+  kanji = "テレビが"
+  hiragana = "てれびが"
+  romaji = "terebi ga"
+  english = "television (subject)"
+
+  [activities.afterGap]
+  kanji = "二つあります。"
+  hiragana = "ふたつあります。"
+  romaji = "futatsu arimasu."
+  english = "are two."
+
+  [[activities.choices]]
+  id = "n5-22-tv-existence-sniper-choice-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-22-tv-existence-sniper-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is for direct objects."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-22-tv-existence-sniper-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = 'While "は" can be used, "が" is more natural for existence.'
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-22-desk-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "There are three desks."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "机が三つあります。"
+  hiragana = "つくえがみっつあります。"
+  romaji = "tsukue ga mittsu arimasu."
+  english = "There are three desks."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "机が"
+    hiragana = "つくえが"
+    romaji = "tsukue ga"
+    english = "desk (subject)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "三つあります"
+    hiragana = "みっつあります"
+    romaji = "mittsu arimasu"
+    english = "there are three"
+
+[[activities]]
+id = "n5-22-chair-existence-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for: "There is a chair."'
+
+  [activities.target]
+  kanji = "椅子があります。"
+  hiragana = "いすがあります。"
+  romaji = "isu gaarimasu."
+  english = "There is a chair."
+
+  [activities.beforeGap]
+  kanji = "椅子"
+  hiragana = "いす"
+  romaji = "isu"
+  english = "chair"
+
+  [activities.afterGap]
+  kanji = "あります。"
+  hiragana = "あります。"
+  romaji = "arimasu."
+  english = "exists."
+
+  [[activities.choices]]
+  id = "n5-22-chair-existence-sniper-choice-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "が is used to mark the subject in existence sentences."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-22-chair-existence-sniper-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is used for direct objects of actions."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-22-chair-existence-sniper-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = 'While "は" can be used, "が" is more natural for existence.'
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-22-fridge-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "There is a refrigerator."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "冷蔵庫があります。"
+  hiragana = "れいぞうこがあります。"
+  romaji = "reizouko gaarimasu."
+  english = "There is a refrigerator."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "冷蔵庫が"
+    hiragana = "れいぞうこが"
+    romaji = "reizouko ga"
+    english = "refrigerator (subject)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "あります"
+    hiragana = "あります"
+    romaji = "arimasu"
+    english = "is/exists"
+
+[[grammarDetails]]
+pattern = "～があります"
+meaning = "There is/are [something] (inanimate)."
+
+  [grammarDetails.example]
+  kanji = "冷蔵庫があります。"
+  hiragana = "れいぞうこがあります。"
+  romaji = "reizouko gaarimasu."
+  english = "There is a refrigerator."
+
+[[practiceLines]]
+kanji = "机があります。"
+hiragana = "つくえがあります。"
+romaji = "tsukue gaarimasu."
+english = "There is a desk."
+
+[[practiceLines]]
+kanji = "椅子が二つあります。"
+hiragana = "いすがふたつあります。"
+romaji = "isu ga futatsu arimasu."
+english = "There are two chairs."
+
+[[practiceLines]]
+kanji = "テーブルがあります。"
+hiragana = "てーぶるがあります。"
+romaji = "teeburu gaarimasu."
+english = "There is a table."
+
+[[practiceLines]]
+kanji = "ソファーがあります。"
+hiragana = "そふぁーがあります。"
+romaji = "sofaa gaarimasu."
+english = "There is a sofa."
+
+[[practiceLines]]
+kanji = "時計があります。"
+hiragana = "とけいがあります。"
+romaji = "tokei gaarimasu."
+english = "There is a clock."
+
+[[practiceLines]]
+kanji = "本棚があります。"
+hiragana = "ほんだながあります。"
+romaji = "hondana gaarimasu."
+english = "There is a bookshelf."
+
+[[practiceLines]]
+kanji = "電話があります。"
+hiragana = "でんわがあります。"
+romaji = "denwa gaarimasu."
+english = "There is a telephone."
+
+[[practiceLines]]
+kanji = "パソコンがあります。"
+hiragana = "ぱそこんがあります。"
+romaji = "pasokon gaarimasu."
+english = "There is a computer."
+
+[[practiceLines]]
+kanji = "テレビが二つあります。"
+hiragana = "てれびがふたつあります。"
+romaji = "terebi ga futatsu arimasu."
+english = "There are two televisions."
+
+[[practiceLines]]
+kanji = "机が三つあります。"
+hiragana = "つくえがみっつあります。"
+romaji = "tsukue ga mittsu arimasu."
+english = "There are three desks."
+
+[[practiceLines]]
+kanji = "椅子があります。"
+hiragana = "いすがあります。"
+romaji = "isu gaarimasu."
+english = "There is a chair."
+
+[[practiceLines]]
+kanji = "冷蔵庫があります。"
+hiragana = "れいぞうこがあります。"
+romaji = "reizouko gaarimasu."
+english = "There is a refrigerator."

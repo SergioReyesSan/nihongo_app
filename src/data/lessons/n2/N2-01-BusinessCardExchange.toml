@@ -1,0 +1,393 @@
+id = "N2-01"
+level = "N2"
+title = "Corporate Introductions & Exchanging Business Cards (名刺交換)"
+scenario = "Business-card exchange and first client greeting with honorific and humble transitions."
+canDoStatements = [
+  "Use humble forms for your own receiving and guiding.",
+  "Detect incorrect humble-honorific combinations."
+]
+culturalNotes = [
+  "Business cards are treated as a representation of the person and company."
+]
+grammarPoints = [ "Keigo Core", "～ております", "～ていらっしゃる" ]
+
+[[vocabulary]]
+kanji = "頂戴いたします"
+hiragana = "ちょうだいいたします"
+romaji = "tbd"
+english = "humbly receive"
+
+[[vocabulary]]
+kanji = "弊社"
+hiragana = "へいしゃ"
+romaji = "tbd"
+english = "our company"
+
+[[vocabulary]]
+kanji = "貴社"
+hiragana = "きしゃ"
+romaji = "tbd"
+english = "your company"
+
+[[vocabulary]]
+kanji = "担当"
+hiragana = "たんとう"
+romaji = "tbd"
+english = "person in charge"
+
+[[vocabulary]]
+kanji = "拝見する"
+hiragana = "はいけんする"
+romaji = "tbd"
+english = "humbly look"
+
+[[vocabulary]]
+kanji = "お世話"
+hiragana = "おせわ"
+romaji = "tbd"
+english = "support; care"
+
+[[activities]]
+id = "n2-card-exchange-dialogue"
+type = "dialogue_branch"
+prompt = "Choose a humble phrase during business-card exchange."
+openingNodeId = "n2-card-exchange-dialogue-opening"
+
+  [[activities.nodes]]
+  id = "n2-card-exchange-dialogue-opening"
+  speaker = "Client"
+
+    [activities.nodes.line]
+    kanji = "こちらが私の名刺です。"
+    hiragana = "こちらがわたしのめいしです。"
+    romaji = "kochiraga watashi no meishi desu."
+    english = "Here is my business card."
+
+    [[activities.nodes.choices]]
+    id = "n2-card-exchange-dialogue-response-1"
+    feedback = "Correct humble phrasing for receiving a card."
+    nextNodeId = "n2-card-exchange-dialogue-closing"
+
+      [activities.nodes.choices.response]
+      kanji = "頂戴いたします。"
+      hiragana = "ちょうだいいたします。"
+      romaji = "choudai itashimasu."
+      english = "I humbly receive it."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "n2-card-exchange-dialogue-response-2"
+    feedback = "This improperly combines humble 拝見 with honorific/passive されます."
+    nextNodeId = "n2-card-exchange-dialogue-closing"
+
+      [activities.nodes.choices.response]
+      kanji = "拝見されます。"
+      hiragana = "はいけんされます。"
+      romaji = "haiken saremasu."
+      english = "It is humbly looked by honorific passive."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = -1
+      xp = 0
+
+  [[activities.nodes]]
+  id = "n2-card-exchange-dialogue-closing"
+  speaker = "Client"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "確認しました。ありがとうございます。"
+    hiragana = "かくにんしました。ありがとうございます。"
+    romaji = "kakuninshi mashita. arigatougozaimasu."
+    english = "I confirmed it. Thank you very much."
+
+[[activities]]
+id = "n2-client-arrival-dialogue"
+type = "dialogue_branch"
+prompt = "Respond to a client arrival with honorific language."
+openingNodeId = "n2-client-arrival-dialogue-opening"
+
+  [[activities.nodes]]
+  id = "n2-client-arrival-dialogue-opening"
+  speaker = "Receptionist"
+
+    [activities.nodes.line]
+    kanji = "田中様がいらっしゃいました。"
+    hiragana = "たなかさまがいらっしゃいました。"
+    romaji = "tanaka sama gairasshaimashita."
+    english = "Mr. Tanaka has arrived."
+
+    [[activities.nodes.choices]]
+    id = "n2-client-arrival-dialogue-response-1"
+    feedback = "Good humble service phrasing."
+    nextNodeId = "n2-client-arrival-dialogue-closing"
+
+      [activities.nodes.choices.response]
+      kanji = "会議室へご案内いたします。"
+      hiragana = "かいぎしつへごあんないいたします。"
+      romaji = "kaigishitsu hego annai itashimasu."
+      english = "I will humbly guide him to the meeting room."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "n2-client-arrival-dialogue-response-2"
+    feedback = "参る is humble and should not be attached to honorific れます for the client."
+    nextNodeId = "n2-client-arrival-dialogue-closing"
+
+      [activities.nodes.choices.response]
+      kanji = "会議室へ参られます。"
+      hiragana = "かいぎしつへまいられます。"
+      romaji = "kaigishitsu he maira remasu."
+      english = "He humbly-honorifically goes to the meeting room."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = -1
+      xp = 0
+
+  [[activities.nodes]]
+  id = "n2-client-arrival-dialogue-closing"
+  speaker = "Receptionist"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "確認しました。ありがとうございます。"
+    hiragana = "かくにんしました。ありがとうございます。"
+    romaji = "kakuninshi mashita. arigatougozaimasu."
+    english = "I confirmed it. Thank you very much."
+
+[[activities]]
+id = "n2-business-role-dialogue"
+type = "dialogue_branch"
+prompt = "Introduce your company role."
+openingNodeId = "n2-business-role-dialogue-opening"
+
+  [[activities.nodes]]
+  id = "n2-business-role-dialogue-opening"
+  speaker = "Client"
+
+    [activities.nodes.line]
+    kanji = "ご担当はどなたですか。"
+    hiragana = "ごたんとうはどなたですか。"
+    romaji = "go tantou hadonatadesuka."
+    english = "Who is the person in charge?"
+
+    [[activities.nodes.choices]]
+    id = "n2-business-role-dialogue-response-1"
+    feedback = "Appropriate humble ongoing form."
+    nextNodeId = "n2-business-role-dialogue-closing"
+
+      [activities.nodes.choices.response]
+      kanji = "弊社の営業を担当しております。"
+      hiragana = "へいしゃのえいぎょうをたんとうしております。"
+      romaji = "heisha no eigyou wo tantou shiteorimasu."
+      english = "I am in charge of sales at our company."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "n2-business-role-dialogue-response-2"
+    feedback = "Do not use honorific いらっしゃいます for your own action."
+    nextNodeId = "n2-business-role-dialogue-closing"
+
+      [activities.nodes.choices.response]
+      kanji = "弊社の営業を担当していらっしゃいます。"
+      hiragana = "へいしゃのえいぎょうをたんとうしていらっしゃいます。"
+      romaji = "heisha no eigyou wo tantou shiteirasshaimasu."
+      english = "I honorifically am in charge of sales at our company."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = -1
+      xp = 0
+
+  [[activities.nodes]]
+  id = "n2-business-role-dialogue-closing"
+  speaker = "Client"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "確認しました。ありがとうございます。"
+    hiragana = "かくにんしました。ありがとうございます。"
+    romaji = "kakuninshi mashita. arigatougozaimasu."
+    english = "I confirmed it. Thank you very much."
+
+[[activities]]
+id = "n2-card-o-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for receiving a business card."
+
+  [activities.target]
+  kanji = "名刺を頂戴いたします。"
+  hiragana = "めいしをちょうだいいたします。"
+  romaji = "tbd"
+  english = "I humbly receive your business card."
+
+  [activities.beforeGap]
+  kanji = "名刺"
+  hiragana = "めいし"
+  romaji = "tbd"
+  english = "business card"
+
+  [activities.afterGap]
+  kanji = "頂戴いたします。"
+  hiragana = "ちょうだいいたします。"
+  romaji = "tbd"
+  english = "humbly receive"
+
+  [[activities.choices]]
+  id = "n2-card-o-particle-choice-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the card being received."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n2-card-o-particle-choice-1"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に would not mark the item received."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n2-card-o-particle-choice-2"
+  particle = "で"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "で marks a means or place."
+  feedback = "N/A"
+
+[[activities]]
+id = "n2-company-no-particle"
+type = "particle_sniper"
+prompt = "Choose the particle connecting company and representative."
+
+  [activities.target]
+  kanji = "弊社の担当です。"
+  hiragana = "へいしゃのたんとうです。"
+  romaji = "tbd"
+  english = "I am the person in charge from our company."
+
+  [activities.beforeGap]
+  kanji = "弊社"
+  hiragana = "へいしゃ"
+  romaji = "tbd"
+  english = "our company"
+
+  [activities.afterGap]
+  kanji = "担当です。"
+  hiragana = "たんとうです。"
+  romaji = "tbd"
+  english = "person in charge"
+
+  [[activities.choices]]
+  id = "n2-company-no-particle-choice-0"
+  particle = "の"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "の links the company to the role."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n2-company-no-particle-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を would incorrectly mark 弊社 as an object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n2-company-no-particle-choice-2"
+  particle = "へ"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "へ marks direction, not possession or affiliation."
+  feedback = "N/A"
+
+[[activities]]
+id = "n2-card-position-reading"
+type = "reading_matrix"
+prompt = "Identify the correct business-card action."
+
+  [[activities.passage]]
+  kanji = "名刺は両手で受け取り、すぐにしまわないでください。"
+  hiragana = "めいしはりょうてでうけとり、すぐにしまわないでください。"
+  romaji = "tbd"
+  english = "Receive the business card with both hands and do not put it away immediately."
+
+  [[activities.questions]]
+  id = "n2-card-position-reading-question"
+  prompt = "Identify the correct business-card action."
+
+    [activities.questions.line]
+    kanji = "名刺をどう扱いますか。"
+    hiragana = "めいしをどうあつかいますか。"
+    romaji = "tbd"
+    english = "How should you handle the business card?"
+
+    [[activities.questions.options]]
+    id = "n2-card-position-reading-correct"
+    isCorrect = true
+    feedback = "Correct reading of 両手で."
+
+      [activities.questions.options.choice]
+      kanji = "両手で受け取ります。"
+      hiragana = "りょうてでうけとります。"
+      romaji = "tbd"
+      english = "Receive it with both hands."
+
+    [[activities.questions.options]]
+    id = "n2-card-position-reading-distractor-1"
+    isCorrect = false
+    feedback = "The passage says not to do this."
+
+      [activities.questions.options.choice]
+      kanji = "すぐにしまいます。"
+      hiragana = "すぐにしまいます。"
+      romaji = "tbd"
+      english = "Put it away immediately."
+
+    [[activities.questions.options]]
+    id = "n2-card-position-reading-distractor-2"
+    isCorrect = false
+    feedback = "片手 is not stated and conflicts with etiquette."
+
+      [activities.questions.options.choice]
+      kanji = "片手で渡します。"
+      hiragana = "かたてでわたします。"
+      romaji = "tbd"
+      english = "Hand it with one hand."
+
+[[grammarDetails]]
+pattern = "Keigo Core"
+meaning = "Switches between humble self-actions and honorific client actions."
+
+  [grammarDetails.example]
+  kanji = "名刺を頂戴いたします。"
+  hiragana = "めいしをちょうだいいたします。"
+  romaji = "tbd"
+  english = "I humbly receive your business card."
+
+[[grammarDetails]]
+pattern = "～ております"
+meaning = "Humble ongoing state or action."
+
+  [grammarDetails.example]
+  kanji = "営業を担当しております。"
+  hiragana = "えいぎょうをたんとうしております。"
+  romaji = "tbd"
+  english = "I am in charge of sales."
+
+[[practiceLines]]
+kanji = "田中様がいらっしゃいました。"
+hiragana = "たなかさまがいらっしゃいました。"
+romaji = "tbd"
+english = "Mr. Tanaka has arrived."

@@ -1,0 +1,579 @@
+id = "N4-36"
+level = "N4"
+title = "Discussing Social Events and Festivals (社会的な行事や祭り)"
+scenario = "Discussing seasonal traditions, festivals, and upcoming holidays in Japan."
+canDoStatements = [
+  "Talk about participating in festivals using ～に行きます or ～に参加します.",
+  "Mention having experienced a festival using ～たことがあります.",
+  "Discuss seasonal events like New Year or summer holidays."
+]
+culturalNotes = [
+  "Japanese festivals (matsuri) are a significant part of local culture and often involve food stalls and traditional clothing like yukata."
+]
+grammarPoints = [ "～に行きます", "～たことがあります", "～に参加します" ]
+
+[[vocabulary]]
+kanji = "祭り"
+hiragana = "まつり"
+romaji = "tbd"
+english = "festival"
+
+[[vocabulary]]
+kanji = "行事"
+hiragana = "ぎょうじ"
+romaji = "tbd"
+english = "event/occasion"
+
+[[vocabulary]]
+kanji = "お正月"
+hiragana = "おしょうがつ"
+romaji = "tbd"
+english = "New Year"
+
+[[vocabulary]]
+kanji = "お盆"
+hiragana = "おぼん"
+romaji = "tbd"
+english = "Obon (festival)"
+
+[[vocabulary]]
+kanji = "夏休み"
+hiragana = "なつやすみ"
+romaji = "tbd"
+english = "summer vacation"
+
+[[vocabulary]]
+kanji = "冬休み"
+hiragana = "ふゆやすみ"
+romaji = "tbd"
+english = "winter vacation"
+
+[[vocabulary]]
+kanji = "伝統"
+hiragana = "でんとう"
+romaji = "tbd"
+english = "tradition"
+
+[[vocabulary]]
+kanji = "参加"
+hiragana = "さんか"
+romaji = "tbd"
+english = "participation"
+
+[[vocabulary]]
+kanji = "楽しむ"
+hiragana = "たのしむ"
+romaji = "tbd"
+english = "to enjoy"
+
+[[vocabulary]]
+kanji = "花火"
+hiragana = "はなび"
+romaji = "tbd"
+english = "fireworks"
+
+[[vocabulary]]
+kanji = "浴衣"
+hiragana = "ゆかた"
+romaji = "tbd"
+english = "yukata"
+
+[[vocabulary]]
+kanji = "準備"
+hiragana = "じゅんび"
+romaji = "tbd"
+english = "preparation"
+
+[[vocabulary]]
+kanji = "見る"
+hiragana = "みる"
+romaji = "tbd"
+english = "to see/watch"
+
+[[vocabulary]]
+kanji = "行く"
+hiragana = "いく"
+romaji = "tbd"
+english = "to go"
+
+[[activities]]
+id = "n4-36-festival-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I went to a festival."'
+solutionTokenIds = [ "omatsuri-ni", "ikimashita" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "お祭りに行きました。"
+  hiragana = "おまつりにいきました。"
+  romaji = "tbd"
+  english = "I went to a festival."
+
+  [[activities.tokens]]
+  id = "omatsuri-ni"
+
+    [activities.tokens.line]
+    kanji = "お祭りに"
+    hiragana = "おまつりに"
+    romaji = "tbd"
+    english = "to a festival"
+
+  [[activities.tokens]]
+  id = "ikimashita"
+
+    [activities.tokens.line]
+    kanji = "行きました。"
+    hiragana = "いきました。"
+    romaji = "tbd"
+    english = "went."
+
+[[activities]]
+id = "n4-36-summer-choice"
+type = "multiple_choice"
+prompt = 'Choose the correct way to say "I want to go to the summer festival."'
+
+  [[activities.options]]
+  id = "n4-36-summer-correct"
+  isCorrect = true
+  feedback = "Correct! ～に行きたい means 'want to go to'."
+
+    [activities.options.choice]
+    kanji = "夏祭りに行きたいです。"
+    hiragana = "なつまつりにいきたいです。"
+    romaji = "tbd"
+    english = "I want to go to the summer festival."
+
+  [[activities.options]]
+  id = "n4-36-summer-distractor-1"
+  isCorrect = false
+  feedback = "This implies you want to host/do the festival, not attend it."
+
+    [activities.options.choice]
+    kanji = "夏祭りをしたいです。"
+    hiragana = "なつまつりをしたいです。"
+    romaji = "tbd"
+    english = "I want to do a summer festival."
+
+  [[activities.options]]
+  id = "n4-36-summer-distractor-2"
+  isCorrect = false
+  feedback = "This is past tense."
+
+    [activities.options.choice]
+    kanji = "夏祭りにいきました。"
+    hiragana = "なつまつりにいきました。"
+    romaji = "tbd"
+    english = "I went to the summer festival."
+
+  [activities.listeningCue]
+  kanji = "夏祭りに行きたいです。"
+  hiragana = "なつまつりにいきたいです。"
+  romaji = "tbd"
+  english = "I want to go to the summer festival."
+
+[[activities]]
+id = "n4-36-festival-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for 'to (an event)'."
+
+  [activities.target]
+  kanji = "お祭りに参加します。"
+  hiragana = "おまつりにさんかします。"
+  romaji = "tbd"
+  english = "I will participate in a festival."
+
+  [activities.beforeGap]
+  kanji = "お祭りに"
+  hiragana = "おまつりに"
+  romaji = "tbd"
+  english = "to a festival"
+
+  [activities.afterGap]
+  kanji = "参加します。"
+  hiragana = "さんかします。"
+  romaji = "tbd"
+  english = "will participate"
+
+  [[activities.choices]]
+  id = "n4-36-festival-sniper-0"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! に marks the destination/target of participation."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-36-festival-sniper-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is for direct objects."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n4-36-festival-sniper-2"
+  particle = "へ"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "へ can be used for direction, but に is more common for participating in an event."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-36-plan-dialogue"
+type = "dialogue_branch"
+prompt = "Plan a trip to a festival with a friend."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "Ken"
+
+    [activities.nodes.line]
+    kanji = "今週末、お祭りに行きませんか。"
+    hiragana = "こんしゅうまつ、おまつりにいきませんか。"
+    romaji = "konshuumatsu , o matsuri ni iki masenka."
+    english = "Would you like to go to a festival this weekend?"
+
+    [[activities.nodes.choices]]
+    id = "choice-yes"
+    feedback = "Exciting plans!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "いいですね！行きましょう。"
+      hiragana = "いいですね！いきましょう。"
+      romaji = "iidesune! iki mashou."
+      english = "That sounds good! Let's go."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-no"
+    feedback = "A polite refusal."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "すみません、用事があります。"
+      hiragana = "すみません、ようじがあります。"
+      romaji = "sumimasen , youji gaarimasu."
+      english = "Sorry, I have some things to do."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Ken"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "わかりました。また今度。"
+    hiragana = "わかりました。またこんど。"
+    romaji = "wakarimashita. mata kondo."
+    english = "Understood. Next time then."
+
+[[activities]]
+id = "n4-36-fireworks-reading"
+type = "reading_matrix"
+prompt = "Read the passage and answer the question."
+
+  [[activities.passage]]
+  kanji = "昨日は花火大会がありました。"
+  hiragana = "きのうははなびたいかいがありました。"
+  romaji = "tbd"
+  english = "There was a fireworks festival yesterday."
+
+  [[activities.passage]]
+  kanji = "とても綺麗でした。"
+  hiragana = "とてもきれいでした。"
+  romaji = "tbd"
+  english = "It was very beautiful."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "What happened yesterday?"
+
+    [activities.questions.line]
+    kanji = "昨日は何がありましたか。"
+    hiragana = "きのうはなにがありましたか。"
+    romaji = "tbd"
+    english = "What happened yesterday?"
+
+    [[activities.questions.options]]
+    id = "opt-fireworks"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "花火大会"
+      hiragana = "はなびたいかい"
+      romaji = "tbd"
+      english = "fireworks festival"
+
+    [[activities.questions.options]]
+    id = "opt-newyear"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "お正月"
+      hiragana = "おしょうがつ"
+      romaji = "tbd"
+      english = "New Year"
+
+    [[activities.questions.options]]
+    id = "opt-obon"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "お盆"
+      hiragana = "おぼん"
+      romaji = "tbd"
+      english = "Obon"
+
+[[activities]]
+id = "n4-36-yukata-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I wore a yukata."'
+solutionTokenIds = [ "yukata-o", "kimashita" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "浴衣を着ました。"
+  hiragana = "ゆかたをきました。"
+  romaji = "tbd"
+  english = "I wore a yukata."
+
+  [[activities.tokens]]
+  id = "yukata-o"
+
+    [activities.tokens.line]
+    kanji = "浴衣を"
+    hiragana = "ゆかたを"
+    romaji = "tbd"
+    english = "a yukata"
+
+  [[activities.tokens]]
+  id = "kimashita"
+
+    [activities.tokens.line]
+    kanji = "着ました。"
+    hiragana = "きました。"
+    romaji = "tbd"
+    english = "wore."
+
+[[activities]]
+id = "n4-36-participation-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I will participate in the event."'
+solutionTokenIds = [ "gyouji-ni", "sanka-shimasu" ]
+feedback = "Perfect!"
+
+  [activities.target]
+  kanji = "行事に参加します。"
+  hiragana = "ぎょうじにさんかします。"
+  romaji = "tbd"
+  english = "I will participate in the event."
+
+  [[activities.tokens]]
+  id = "gyouji-ni"
+
+    [activities.tokens.line]
+    kanji = "行事に"
+    hiragana = "ぎょうじに"
+    romaji = "tbd"
+    english = "in the event"
+
+  [[activities.tokens]]
+  id = "sanka-shimasu"
+
+    [activities.tokens.line]
+    kanji = "参加します。"
+    hiragana = "さんかします。"
+    romaji = "tbd"
+    english = "will participate."
+
+[[activities]]
+id = "n4-36-festival-choice-distractor"
+type = "multiple_choice"
+prompt = "Choose the correct way to say 'I like festivals'."
+
+  [[activities.options]]
+  id = "n4-36-festival-correct"
+  isCorrect = true
+  feedback = "Correct! が is the standard particle for likes."
+
+    [activities.options.choice]
+    kanji = "お祭りが好きです。"
+    hiragana = "おまつりがすきです。"
+    romaji = "tbd"
+    english = "I like festivals."
+
+  [[activities.options]]
+  id = "n4-36-festival-distractor-1"
+  isCorrect = false
+  feedback = "Incorrect. 好き uses が, not を."
+
+    [activities.options.choice]
+    kanji = "お祭りを好きです。"
+    hiragana = "おまつりをすきです。"
+    romaji = "tbd"
+    english = "I like festivals (incorrect particle)."
+
+  [[activities.options]]
+  id = "n4-36-festival-distractor-2"
+  isCorrect = false
+  feedback = "While possible, が is the more standard particle for expressing likes."
+
+    [activities.options.choice]
+    kanji = "お祭りは好きです。"
+    hiragana = "おまつりはすきです。"
+    romaji = "tbd"
+    english = "As for festivals, I like them."
+
+[[activities]]
+id = "n4-36-participation-builder-2"
+type = "sentence_builder"
+prompt = 'Build_ "I have participated in a festival."'
+solutionTokenIds = [ "omatsuri-ni-sanka-shita", "koto-ga-arimasu" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "お祭りに参加したことがあります。"
+  hiragana = "おまつりにさんかしたことがあります。"
+  romaji = "tbd"
+  english = "I have participated in a festival."
+
+  [[activities.tokens]]
+  id = "omatsuri-ni-sanka-shita"
+
+    [activities.tokens.line]
+    kanji = "お祭りに参加した"
+    hiragana = "おまつりにさんかした"
+    romaji = "tbd"
+    english = "participated in a festival"
+
+  [[activities.tokens]]
+  id = "koto-ga-arimasu"
+
+    [activities.tokens.line]
+    kanji = "ことがあります。"
+    hiragana = "ことがあります。"
+    romaji = "tbd"
+    english = "have done."
+
+[[activities]]
+id = "n4-36-traditional-builder"
+type = "sentence_builder"
+prompt = 'Build_ "There is a tradition."'
+solutionTokenIds = [ "dentou-ga-arimasu" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "伝統があります。"
+  hiragana = "でんとうがあります。"
+  romaji = "tbd"
+  english = "There is a tradition."
+
+  [[activities.tokens]]
+  id = "dentou-ga-arimasu"
+
+    [activities.tokens.line]
+    kanji = "伝統があります。"
+    hiragana = "でんとうがあります。"
+    romaji = "tbd"
+    english = "There is a tradition."
+
+[[grammarDetails]]
+pattern = "～に行きます"
+meaning = "To go to a place or event."
+
+  [grammarDetails.example]
+  kanji = "お祭りに行きます。"
+  hiragana = "おまつりにいきます。"
+  romaji = "tbd"
+  english = "I will go to a festival."
+
+[[grammarDetails]]
+pattern = "～たことがあります"
+meaning = "Indicates having experienced an event in the past."
+
+  [grammarDetails.example]
+  kanji = "花火を見たことがあります。"
+  hiragana = "はなびをみたことがあります。"
+  romaji = "tbd"
+  english = "I have seen fireworks."
+
+[[grammarDetails]]
+pattern = "～に参加します"
+meaning = "To participate in an event."
+
+  [grammarDetails.example]
+  kanji = "お祭りに参加します。"
+  hiragana = "おまつりにさんかします。"
+  romaji = "tbd"
+  english = "I will participate in a festival."
+
+[[practiceLines]]
+kanji = "夏休みにお祭りに行きました。"
+hiragana = "なつやすみにおまつりにいきました。"
+romaji = "tbd"
+english = "I went to a festival during summer vacation."
+
+[[practiceLines]]
+kanji = "花火を見たことがあります。"
+hiragana = "はなびをみたことがあります。"
+romaji = "tbd"
+english = "I have seen fireworks."
+
+[[practiceLines]]
+kanji = "お正月は家族と過ごします。"
+hiragana = "おしょうがつはかぞくとすごします。"
+romaji = "tbd"
+english = "I spend New Year's with my family."
+
+[[practiceLines]]
+kanji = "お祭りに参加したいです。"
+hiragana = "おまつりにさんかしたいです。"
+romaji = "tbd"
+english = "I want to participate in a festival."
+
+[[practiceLines]]
+kanji = "伝統的な行事があります。"
+hiragana = "でんとうてきなぎょうじがあります。"
+romaji = "tbd"
+english = "There are traditional events."
+
+[[practiceLines]]
+kanji = "浴衣を着てお祭りに来ました。"
+hiragana = "ゆかたをきておまつりにきました。"
+romaji = "tbd"
+english = "I came to the festival wearing a yukata."
+
+[[practiceLines]]
+kanji = "冬休みはどこに行きますか。"
+hiragana = "ふゆやすみはどこにいきますか。"
+romaji = "tbd"
+english = "Where will you go during winter vacation?"
+
+[[practiceLines]]
+kanji = "花火がとても綺麗でした。"
+hiragana = "はなびがとてもきれいでした。"
+romaji = "tbd"
+english = "The fireworks were very beautiful."
+
+[[practiceLines]]
+kanji = "お盆に帰省します。"
+hiragana = "おぼんにきせいします。"
+romaji = "tbd"
+english = "I will return home during Obon."
+
+[[practiceLines]]
+kanji = "お祭りはとても楽しいです。"
+hiragana = "おまつりはとてもたのしいです。"
+romaji = "tbd"
+english = "Festivals are very fun."

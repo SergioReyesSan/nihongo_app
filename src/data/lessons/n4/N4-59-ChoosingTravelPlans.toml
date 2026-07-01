@@ -1,0 +1,541 @@
+id = "N4-59"
+level = "N4"
+title = "Choosing Travel Plans (旅行プランの選択)"
+scenario = "Choosing between different travel options (e.g., budget vs luxury, mountain vs beach) using the '～なら' (if/as for...) pattern."
+canDoStatements = [
+  "Use '～なら' to make suggestions or choices based on a topic or condition.",
+  "Discuss travel preferences such as budget, accommodation, and activities.",
+  "Compare and select plans based on specific criteria."
+]
+culturalNotes = [
+  "In Japan, travel agencies often offer highly structured 'plans' (puran) that include accommodation and transport, making it easy for travelers to choose based on their specific needs like 'onsen' or 'sightseeing'."
+]
+grammarPoints = [ "～なら" ]
+
+[[vocabulary]]
+kanji = "予算"
+hiragana = "よさん"
+romaji = "tbd"
+english = "budget"
+
+[[vocabulary]]
+kanji = "温泉"
+hiragana = "おんせん"
+romaji = "tbd"
+english = "hot spring"
+
+[[vocabulary]]
+kanji = "観光"
+hiragana = "かんこう"
+romaji = "tbd"
+english = "sightseeing"
+
+[[vocabulary]]
+kanji = "食事"
+hiragana = "しょくじ"
+romaji = "tbd"
+english = "meal"
+
+[[vocabulary]]
+kanji = "交通"
+hiragana = "こうつう"
+romaji = "tbd"
+english = "transport"
+
+[[vocabulary]]
+kanji = "宿泊"
+hiragana = "しゅくはく"
+romaji = "tbd"
+english = "accommodation"
+
+[[vocabulary]]
+kanji = "温泉プラン"
+hiragana = "おんせんぷらん"
+romaji = "tbd"
+english = "hot spring plan"
+
+[[vocabulary]]
+kanji = "予算重視"
+hiragana = "よさんじゅうし"
+romaji = "tbd"
+english = "budget-focused"
+
+[[vocabulary]]
+kanji = "贅沢"
+hiragana = "ぜいたく"
+romaji = "tbd"
+english = "luxury"
+
+[[vocabulary]]
+kanji = "おすすめ"
+hiragana = "おすすめ"
+romaji = "tbd"
+english = "recommendation"
+
+[[activities]]
+id = "n4-59-hotspring-builder"
+type = "sentence_builder"
+prompt = 'Build_ "If you want to go to a hot spring, this plan is recommended."'
+solutionTokenIds = [ "onsen-ni-ikitai-nara", "kono-puran-ga", "osusume-desu" ]
+feedback = "Correct! Using '～なら' for a recommendation based on a condition."
+
+  [activities.target]
+  kanji = "温泉に行きたいなら、このプランがおすすめです。"
+  hiragana = "おんせんにいきたいなら、このぷらんがおすすめです。"
+  romaji = "tbd"
+  english = "If you want to go to a hot spring, this plan is recommended."
+
+  [[activities.tokens]]
+  id = "onsen-ni-ikitai-nara"
+
+    [activities.tokens.line]
+    kanji = "温泉に行きたいなら、"
+    hiragana = "おんせんにいきたいなら、"
+    romaji = "tbd"
+    english = "if you want to go to a hot spring,"
+
+  [[activities.tokens]]
+  id = "kono-puran-ga"
+
+    [activities.tokens.line]
+    kanji = "このプランが"
+    hiragana = "このぷらんが"
+    romaji = "tbd"
+    english = "this plan (subject)"
+
+  [[activities.tokens]]
+  id = "osusume-desu"
+
+    [activities.tokens.line]
+    kanji = "おすすめです。"
+    hiragana = "おすすめです。"
+    romaji = "tbd"
+    english = "is recommended."
+
+[[activities]]
+id = "n4-59-sightseeing-builder"
+type = "sentence_builder"
+prompt = 'Build_ "If you want to do sightseeing, Kyoto is good."'
+solutionTokenIds = [ "kankou-o-shitai-nara", "kyouto-ga-ii" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "観光をしたいなら、京都がいいです。"
+  hiragana = "かんこうをしたいなら、きょうとがいいです。"
+  romaji = "tbd"
+  english = "If you want to do sightseeing, Kyoto is good."
+
+  [[activities.tokens]]
+  id = "kankou-o-shitai-nara"
+
+    [activities.tokens.line]
+    kanji = "観光をしたいなら、"
+    hiragana = "かんこうをしたいなら、"
+    romaji = "tbd"
+    english = "if you want to do sightseeing,"
+
+  [[activities.tokens]]
+  id = "kyouto-ga-ii"
+
+    [activities.tokens.line]
+    kanji = "京都がいいです。"
+    hiragana = "きょうとがいいです。"
+    romaji = "tbd"
+    english = "Kyoto is good."
+
+[[activities]]
+id = "n4-59-nara-choice"
+type = "multiple_choice"
+prompt = "Which phrase means 'if/as for' in a conditional context?"
+
+  [[activities.options]]
+  id = "n4-59-nara-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "なら"
+    hiragana = "なら"
+    romaji = "tbd"
+    english = "if/as for"
+
+  [[activities.options]]
+  id = "n4-59-nara-distractor-1"
+  isCorrect = false
+  feedback = "That means 'because'."
+
+    [activities.options.choice]
+    kanji = "から"
+    hiragana = "から"
+    romaji = "tbd"
+    english = "because"
+
+  [[activities.options]]
+  id = "n4-59-nara-distractor-2"
+  isCorrect = false
+  feedback = "That means 'but'."
+
+    [activities.options.choice]
+    kanji = "でも"
+    hiragana = "でも"
+    romaji = "tbd"
+    english = "but"
+
+[[activities]]
+id = "n4-59-budget-sniper"
+type = "particle_sniper"
+prompt = "Complete the sentence: 'If your budget is low...'"
+
+  [activities.target]
+  kanji = "予算が少ないなら、このプランがいいです。"
+  hiragana = "よさんがすくないなら、このぷらんがいいです。"
+  romaji = "tbd"
+  english = "If your budget is low, this plan is good."
+
+  [activities.beforeGap]
+  kanji = "予算"
+  hiragana = "よさん"
+  romaji = "tbd"
+  english = "budget"
+
+  [activities.afterGap]
+  kanji = "が少ないなら、このプランがいいです。"
+  hiragana = "がすくないなら、このぷらんがいいです。"
+  romaji = "tbd"
+  english = "is low, this plan is good."
+
+  [[activities.choices]]
+  id = "n4-59-sniper-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! が marks the subject (the budget) that is being described as low."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-59-sniper-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the object, but budget is the subject here."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-59-luxury-builder"
+type = "sentence_builder"
+prompt = 'Build_ "If you want luxury, please choose a high-class hotel."'
+solutionTokenIds = [
+  "zeitaku-o-shitai-nara",
+  "koukyuu-hoteru-o",
+  "erande-kudasai"
+]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "贅沢をしたいなら、高級ホテルを選んでください。"
+  hiragana = "ぜいたくをしたいなら、こうきゅうほてるをえらんでください。"
+  romaji = "tbd"
+  english = "If you want luxury, please choose a high-class hotel."
+
+  [[activities.tokens]]
+  id = "zeitaku-o-shitai-nara"
+
+    [activities.tokens.line]
+    kanji = "贅沢をしたいなら、"
+    hiragana = "ぜいたくをしたいなら、"
+    romaji = "tbd"
+    english = "if you want luxury,"
+
+  [[activities.tokens]]
+  id = "koukyuu-hoteru-o"
+
+    [activities.tokens.line]
+    kanji = "高級ホテルを"
+    hiragana = "こうきゅうほてるを"
+    romaji = "tbd"
+    english = "a high-class hotel (object)"
+
+  [[activities.tokens]]
+  id = "erande-kudasai"
+
+    [activities.tokens.line]
+    kanji = "選んでください。"
+    hiragana = "えらんでください。"
+    romaji = "tbd"
+    english = "please choose."
+
+[[activities]]
+id = "n4-59-budget-dialogue"
+type = "dialogue_branch"
+prompt = "Choosing a travel plan based on budget."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "A"
+
+    [activities.nodes.line]
+    kanji = "どのプランがいいですか。"
+    hiragana = "どのぷらんがいいですか。"
+    romaji = "dono puran gaiidesuka."
+    english = "Which plan would you like?"
+
+    [[activities.nodes.choices]]
+    id = "choice-budget"
+    feedback = "Smart choice!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "予算重視なら、この宿にしましょう。"
+      hiragana = "よさんじゅうしなら、このやどにしましょう。"
+      romaji = "yosan juushi nara , kono yado nishimashou."
+      english = "If we're focusing on budget, let's go with this inn."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-luxury"
+    feedback = "Sounds wonderful!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "贅沢をしたいなら、高級ホテルにしましょう。"
+      hiragana = "ぜいたくをしたいなら、こうきゅうほてるにしましょう。"
+      romaji = "zeitaku woshitainara , koukyuu hoteru nishimashou."
+      english = "If we want luxury, let's go with a high-class hotel."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "B"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "わかりました。そうしましょう。"
+    hiragana = "わかりました。そうしましょう。"
+    romaji = "wakarimashita. soushimashou."
+    english = "Understood. Let's do that."
+
+[[activities]]
+id = "n4-59-plan-reading"
+type = "reading_matrix"
+prompt = "Read the travel plan and answer."
+
+  [[activities.passage]]
+  kanji = "プランA：温泉プラン。"
+  hiragana = "ぷらんA：おんせんぷらん。"
+  romaji = "tbd"
+  english = "Plan A: Hot spring plan."
+
+  [[activities.passage]]
+  kanji = "プランB：観光プラン。"
+  hiragana = "ぷらんB：かんこうぷらん。"
+  romaji = "tbd"
+  english = "Plan B: Sightseeing plan."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "What is Plan A?"
+
+    [activities.questions.line]
+    kanji = "プランAは何ですか。"
+    hiragana = "ぷらんAはなんですか。"
+    romaji = "tbd"
+    english = "What is Plan A?"
+
+    [[activities.questions.options]]
+    id = "opt-onsen"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "温泉プラン"
+      hiragana = "おんせんぷらん"
+      romaji = "tbd"
+      english = "Hot spring plan"
+
+    [[activities.questions.options]]
+    id = "opt-kankou"
+    isCorrect = false
+    feedback = "Incorrect. That is Plan B."
+
+      [activities.questions.options.choice]
+      kanji = "観光プラン"
+      hiragana = "かんこうぷらん"
+      romaji = "tbd"
+      english = "Sightseeing plan"
+
+[[activities]]
+id = "n4-59-convenience-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'If the transport is convenient, this place is good'?"
+
+  [[activities.options]]
+  id = "n4-59-conv-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "交通の便がいいなら、ここがいいです。"
+    hiragana = "こうつうのべんがいいなら、ここがいいです。"
+    romaji = "tbd"
+    english = "If the transport is convenient, this place is good."
+
+  [[activities.options]]
+  id = "n4-59-conv-distractor-1"
+  isCorrect = false
+  feedback = "This is a statement, not a conditional."
+
+    [activities.options.choice]
+    kanji = "交通の便がよくて、ここがいいです。"
+    hiragana = "こうつうのべんがよくて、ここがいいです。"
+    romaji = "tbd"
+    english = "The transport is convenient and this place is good."
+
+  [[activities.options]]
+  id = "n4-59-conv-distractor-2"
+  isCorrect = false
+  feedback = "This is a cause/effect statement, not a conditional 'if'."
+
+    [activities.options.choice]
+    kanji = "交通の便がいいので、ここがいいです。"
+    hiragana = "こうつうのべんがいいので、ここがいいです。"
+    romaji = "tbd"
+    english = "Because the transport is convenient, this place is good."
+
+[[activities]]
+id = "n4-59-bus-builder"
+type = "sentence_builder"
+prompt = "Build_ \"If you don't have much budget, let's go by bus.\""
+solutionTokenIds = [ "yosan-amari-nai-nara", "basu-de-ikimashou" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "予算があまりないなら、バスで行きましょう。"
+  hiragana = "よさんがあまりないなら、ばすでいきましょう。"
+  romaji = "tbd"
+  english = "If you don't have much budget, let's go by bus."
+
+  [[activities.tokens]]
+  id = "yosan-amari-nai-nara"
+
+    [activities.tokens.line]
+    kanji = "予算があまりないなら、"
+    hiragana = "よさんがあまりないなら、"
+    romaji = "tbd"
+    english = "if there is not much budget,"
+
+  [[activities.tokens]]
+  id = "basu-de-ikimashou"
+
+    [activities.tokens.line]
+    kanji = "バスで行きましょう。"
+    hiragana = "ばすでいきましょう。"
+    romaji = "tbd"
+    english = "let's go by bus."
+
+[[activities]]
+id = "n4-59-scenery-builder"
+type = "sentence_builder"
+prompt = "Build_ \"If the view is good, let's go to the mountains.\""
+solutionTokenIds = [ "keshiki-ga-ii-nara", "yama-ni-ikimashou" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "景色がいいなら、山に行きましょう。"
+  hiragana = "けしきがいいなら、やまにいきましょう。"
+  romaji = "tbd"
+  english = "If the view is good, let's go to the mountains."
+
+  [[activities.tokens]]
+  id = "keshiki-ga-ii-nara"
+
+    [activities.tokens.line]
+    kanji = "景色がいいなら、"
+    hiragana = "けしきがいいなら、"
+    romaji = "tbd"
+    english = "if the view is good,"
+
+  [[activities.tokens]]
+  id = "yama-ni-ikimashou"
+
+    [activities.tokens.line]
+    kanji = "山に行きましょう。"
+    hiragana = "やまにいきましょう。"
+    romaji = "tbd"
+    english = "let's go to the mountains."
+
+[[grammarDetails]]
+pattern = "～なら"
+meaning = "If it is [topic] / As for [topic]..."
+
+  [grammarDetails.example]
+  kanji = "温泉に行きたいなら、このプランがおすすめです。"
+  hiragana = "おんせんにいきたいなら、このぷらんがおすすめです。"
+  romaji = "tbd"
+  english = "If you want to go to a hot spring, this plan is recommended."
+
+[[practiceLines]]
+kanji = "予算が少ないなら、このプランがいいです。"
+hiragana = "よさんがすくないなら、このぷらんがいいです。"
+romaji = "tbd"
+english = "If your budget is low, this plan is good."
+
+[[practiceLines]]
+kanji = "温泉に行きたいなら、このプランがおすすめです。"
+hiragana = "おんせんにいきたいなら、このぷらんがおすすめです。"
+romaji = "tbd"
+english = "If you want to go to a hot spring, this plan is recommended."
+
+[[practiceLines]]
+kanji = "観光をしたいなら、京都がいいです。"
+hiragana = "かんこうをしたいなら、きょうとがいいです。"
+romaji = "tbd"
+english = "If you want to do sightseeing, Kyoto is good."
+
+[[practiceLines]]
+kanji = "贅沢をしたいなら、高級ホテルを選んでください。"
+hiragana = "ぜいたくをしたいなら、こうきゅうほてるをえらんでください。"
+romaji = "tbd"
+english = "If you want luxury, please choose a high-class hotel."
+
+[[practiceLines]]
+kanji = "予算重視なら、この宿にしましょう。"
+hiragana = "よさんじゅうしなら、このやどにしましょう。"
+romaji = "tbd"
+english = "If you are budget-focused, let's go with this inn."
+
+[[practiceLines]]
+kanji = "温泉プランなら、これが一番人気です。"
+hiragana = "おんせんぷらんなら、これがいちばいにんきです。"
+romaji = "tbd"
+english = "If it's a hot spring plan, this is the most popular one."
+
+[[practiceLines]]
+kanji = "交通の便がいいなら、ここがいいです。"
+hiragana = "こうつうのべんがいいなら、ここがいいです。"
+romaji = "tbd"
+english = "If the transport is convenient, this place is good."
+
+[[practiceLines]]
+kanji = "食べ物が美味しいなら、そこに行きたいです。"
+hiragana = "たべものがおいしいなら、そこにいきたいです。"
+romaji = "tbd"
+english = "If the food is delicious, I want to go there."
+
+[[practiceLines]]
+kanji = "景色がいいなら、山に行きましょう。"
+hiragana = "けしきがいいなら、やまにいきましょう。"
+romaji = "tbd"
+english = "If the view is good, let's go to the mountains."
+
+[[practiceLines]]
+kanji = "予算があまりないなら、バスで行きましょう。"
+hiragana = "よさんがあまりないなら、ばすでいきましょう。"
+romaji = "tbd"
+english = "If you don't have much budget, let's go by bus."

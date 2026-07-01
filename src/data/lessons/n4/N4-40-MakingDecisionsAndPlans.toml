@@ -1,0 +1,533 @@
+id = "N4-40"
+level = "N4"
+title = "Making Decisions and Plans (決断と計画)"
+scenario = "Discussing decisions made or habits established, such as lifestyle choices or regular activities."
+canDoStatements = [
+  "Express a decision to do something using ～ことにする.",
+  "Express a habit or something you've made it a rule to do using ～ことにしている.",
+  "Talk about personal routines and plans."
+]
+culturalNotes = [
+  "In Japan, many people follow specific routines (like eating breakfast or exercising) to maintain balance. Using ～ことにしている can be a good way to talk about your commitment to a healthy lifestyle."
+]
+grammarPoints = [ "～ことにする", "～ことにしている" ]
+
+[[vocabulary]]
+kanji = "決める"
+hiragana = "きめる"
+romaji = "tbd"
+english = "to decide"
+
+[[vocabulary]]
+kanji = "習慣"
+hiragana = "しゅうかん"
+romaji = "tbd"
+english = "habit"
+
+[[vocabulary]]
+kanji = "毎日"
+hiragana = "まいにち"
+romaji = "tbd"
+english = "every day"
+
+[[vocabulary]]
+kanji = "運動する"
+hiragana = "うんどうする"
+romaji = "tbd"
+english = "to exercise"
+
+[[vocabulary]]
+kanji = "勉強する"
+hiragana = "べんきょうする"
+romaji = "tbd"
+english = "to study"
+
+[[vocabulary]]
+kanji = "買い物に行く"
+hiragana = "かいものにいく"
+romaji = "tbd"
+english = "to go shopping"
+
+[[vocabulary]]
+kanji = "健康"
+hiragana = "けんこう"
+romaji = "tbd"
+english = "health"
+
+[[vocabulary]]
+kanji = "決心"
+hiragana = "けっしん"
+romaji = "tbd"
+english = "decision/determination"
+
+[[vocabulary]]
+kanji = "計画"
+hiragana = "けいかく"
+romaji = "tbd"
+english = "plan"
+
+[[vocabulary]]
+kanji = "予定"
+hiragana = "よてい"
+romaji = "tbd"
+english = "schedule"
+
+[[vocabulary]]
+kanji = "週末"
+hiragana = "しゅうまつ"
+romaji = "tbd"
+english = "weekend"
+
+[[vocabulary]]
+kanji = "朝"
+hiragana = "あさ"
+romaji = "tbd"
+english = "morning"
+
+[[activities]]
+id = "n4-40-decision-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I decided to run every day."'
+solutionTokenIds = [ "mainichi-hashiru", "koto-ni-shimashita" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "毎日、走ることにしました。"
+  hiragana = "まいにち、はしることにしました。"
+  romaji = "tbd"
+  english = "I decided to run every day."
+
+  [[activities.tokens]]
+  id = "mainichi-hashiru"
+
+    [activities.tokens.line]
+    kanji = "毎日、走る"
+    hiragana = "まいにち、はしる"
+    romaji = "tbd"
+    english = "every day, run"
+
+  [[activities.tokens]]
+  id = "koto-ni-shimashita"
+
+    [activities.tokens.line]
+    kanji = "ことにしました。"
+    hiragana = "ことにしました。"
+    romaji = "tbd"
+    english = "decided to."
+
+[[activities]]
+id = "n4-40-habit-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I make it a rule to read a book before sleeping."'
+solutionTokenIds = [ "neru-mae-ni", "hon-o-yomu-koto", "shite-imasu" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "寝る前に、本を読むことにしています。"
+  hiragana = "ねるまえに、ほんをよむことにしています。"
+  romaji = "tbd"
+  english = "I make it a rule to read a book before sleeping."
+
+  [[activities.tokens]]
+  id = "neru-mae-ni"
+
+    [activities.tokens.line]
+    kanji = "寝る前に、"
+    hiragana = "ねるまえに、"
+    romaji = "tbd"
+    english = "before sleeping,"
+
+  [[activities.tokens]]
+  id = "hon-o-yomu-koto"
+
+    [activities.tokens.line]
+    kanji = "本を読むことに"
+    hiragana = "ほんをよむことに"
+    romaji = "tbd"
+    english = "making it a rule to read a book"
+
+  [[activities.tokens]]
+  id = "shite-imasu"
+
+    [activities.tokens.line]
+    kanji = "しています。"
+    hiragana = "しています。"
+    romaji = "tbd"
+    english = "doing."
+
+[[activities]]
+id = "n4-40-plan-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I decided to go to Japan'?"
+
+  [[activities.options]]
+  id = "n4-40-plan-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "日本へ行くことにしました。"
+    hiragana = "にほんへいくことにしました。"
+    romaji = "tbd"
+    english = "I decided to go to Japan."
+
+  [[activities.options]]
+  id = "n4-40-plan-distractor-1"
+  isCorrect = false
+  feedback = "This is currently going, not a decision."
+
+    [activities.options.choice]
+    kanji = "日本へ行っています。"
+    hiragana = "にほんへいっています。"
+    romaji = "tbd"
+    english = "I am going to Japan."
+
+  [[activities.options]]
+  id = "n4-40-plan-distractor-2"
+  isCorrect = false
+  feedback = "This is a desire, not a decision."
+
+    [activities.options.choice]
+    kanji = "日本へ行きたいです。"
+    hiragana = "にほんへいきたいです。"
+    romaji = "tbd"
+    english = "I want to go to Japan."
+
+[[activities]]
+id = "n4-40-habit-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for 'make it a rule to...'"
+
+  [activities.target]
+  kanji = "週末は買い物に行くことにしています。"
+  hiragana = "しゅうまつはかいものにいくことにしています。"
+  romaji = "tbd"
+  english = "I make it a rule to go shopping on weekends."
+
+  [activities.beforeGap]
+  kanji = "買い物にいく"
+  hiragana = "かいものにいく"
+  romaji = "tbd"
+  english = "go shopping"
+
+  [activities.afterGap]
+  kanji = "しています。"
+  hiragana = "しています。"
+  romaji = "tbd"
+  english = "making it a rule."
+
+  [[activities.choices]]
+  id = "n4-40-habit-sniper-0"
+  particle = "ことに"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! ～ことにしている is the phrase."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-40-habit-sniper-1"
+  particle = "ことへ"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "へ is a direction particle, not used here."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n4-40-habit-sniper-2"
+  particle = "ことの"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "の is a possessive particle, not used here."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-40-health-dialogue"
+type = "dialogue_branch"
+prompt = "Talk about your health habits."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "A"
+
+    [activities.nodes.line]
+    kanji = "健康のために、何かしていますか。"
+    hiragana = "けんこうのために、なにかしていますか。"
+    romaji = "kenkou notameni , nanika shiteimasuka."
+    english = "Are you doing anything for your health?"
+
+    [[activities.nodes.choices]]
+    id = "choice-exercise"
+    feedback = "That's good for you!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "毎日、運動することにしています。"
+      hiragana = "まいにち、うんどうすることにしています。"
+      romaji = "mainichi , undou surukotonishiteimasu."
+      english = "I make it a rule to exercise every day."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-nothing"
+    feedback = "You should try to do something!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "いいえ、特に何もしていません。"
+      hiragana = "いいえ、とくになにもしていません。"
+      romaji = "iie , tokuni nanimo shiteimasen."
+      english = "No, I'm not doing anything in particular."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "A"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "そうですか。"
+    hiragana = "そうですか。"
+    romaji = "soudesuka."
+    english = "I see."
+
+[[activities]]
+id = "n4-40-decision-builder-2"
+type = "sentence_builder"
+prompt = 'Build_ "I decided to eat vegetables."'
+solutionTokenIds = [ "yasai-o-taberu", "koto-ni-shimashita" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "野菜を食べることにしました。"
+  hiragana = "やさいをたべることにしました。"
+  romaji = "tbd"
+  english = "I decided to eat vegetables."
+
+  [[activities.tokens]]
+  id = "yasai-o-taberu"
+
+    [activities.tokens.line]
+    kanji = "野菜を食べる"
+    hiragana = "やさいをたべる"
+    romaji = "tbd"
+    english = "eat vegetables"
+
+  [[activities.tokens]]
+  id = "koto-ni-shimashita"
+
+    [activities.tokens.line]
+    kanji = "ことにしました。"
+    hiragana = "ことにしました。"
+    romaji = "tbd"
+    english = "decided to."
+
+[[activities]]
+id = "n4-40-routine-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I make it a rule to study Japanese every day."'
+solutionTokenIds = [ "mainichi-nihongo-benkyou", "koto-ni-shite-imasu" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "毎日、日本語を勉強することにしています。"
+  hiragana = "まいにち、にほんごをべんきょうすることにしています。"
+  romaji = "tbd"
+  english = "I make it a rule to study Japanese every day."
+
+  [[activities.tokens]]
+  id = "mainichi-nihongo-benkyou"
+
+    [activities.tokens.line]
+    kanji = "毎日、日本語を勉強する"
+    hiragana = "まいにち、にほんごをべんきょうする"
+    romaji = "tbd"
+    english = "study Japanese every day"
+
+  [[activities.tokens]]
+  id = "koto-ni-shite-imasu"
+
+    [activities.tokens.line]
+    kanji = "ことにしています。"
+    hiragana = "ことにしています。"
+    romaji = "tbd"
+    english = "making it a rule."
+
+[[activities]]
+id = "n4-40-morning-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I decided to wake up early."'
+solutionTokenIds = [ "hayaoki-suru", "koto-ni-shimashita" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "早起きすることにしました。"
+  hiragana = "はやおきすることにしました。"
+  romaji = "tbd"
+  english = "I decided to wake up early."
+
+  [[activities.tokens]]
+  id = "hayaoki-suru"
+
+    [activities.tokens.line]
+    kanji = "早起きする"
+    hiragana = "はやおきする"
+    romaji = "tbd"
+    english = "wake up early"
+
+  [[activities.tokens]]
+  id = "koto-ni-shimashita"
+
+    [activities.tokens.line]
+    kanji = "ことにしました。"
+    hiragana = "ことにしました。"
+    romaji = "tbd"
+    english = "decided to."
+
+[[activities]]
+id = "n4-40-alcohol-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I make it a rule not to drink alcohol."'
+solutionTokenIds = [ "osake-o-nomanai", "koto-ni-shite-imasu" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "お酒を飲まないことにしています。"
+  hiragana = "おさけをのまないことにしています。"
+  romaji = "tbd"
+  english = "I make it a rule not to drink alcohol."
+
+  [[activities.tokens]]
+  id = "osake-o-nomanai"
+
+    [activities.tokens.line]
+    kanji = "お酒を飲まない"
+    hiragana = "おさけをのまない"
+    romaji = "tbd"
+    english = "not to drink alcohol"
+
+  [[activities.tokens]]
+  id = "koto-ni-shite-imasu"
+
+    [activities.tokens.line]
+    kanji = "ことにしています。"
+    hiragana = "ことにしています。"
+    romaji = "tbd"
+    english = "making it a rule."
+
+[[activities]]
+id = "n4-40-travel-builder-2"
+type = "sentence_builder"
+prompt = 'Build_ "I decided to travel next month."'
+solutionTokenIds = [ "raigetsu-ryokou", "koto-ni-shimashita" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "来月、旅行することにしました。"
+  hiragana = "らいげつ、りょこうすることにしました。"
+  romaji = "tbd"
+  english = "I decided to travel next month."
+
+  [[activities.tokens]]
+  id = "raigetsu-ryokou"
+
+    [activities.tokens.line]
+    kanji = "来月、旅行する"
+    hiragana = "らいげつ、りょこうする"
+    romaji = "tbd"
+    english = "travel next month"
+
+  [[activities.tokens]]
+  id = "koto-ni-shimashita"
+
+    [activities.tokens.line]
+    kanji = "ことにしました。"
+    hiragana = "ことにしました。"
+    romaji = "tbd"
+    english = "decided to."
+
+[[grammarDetails]]
+pattern = "～ことにする"
+meaning = "To decide to do something."
+
+  [grammarDetails.example]
+  kanji = "毎日、走ることにしました。"
+  hiragana = "まいにち、はしることにしました。"
+  romaji = "tbd"
+  english = "I decided to run every day."
+
+[[grammarDetails]]
+pattern = "～ことにしている"
+meaning = "To make it a rule or a habit to do something."
+
+  [grammarDetails.example]
+  kanji = "寝る前に、本を読むことにしています。"
+  hiragana = "ねるまえに、ほんをよむことにしています。"
+  romaji = "tbd"
+  english = "I make it a rule to read a book before sleeping."
+
+[[practiceLines]]
+kanji = "毎日、走ることにしました。"
+hiragana = "まいにち、はしることにしました。"
+romaji = "tbd"
+english = "I decided to run every day."
+
+[[practiceLines]]
+kanji = "寝る前に、本を読むことにしています。"
+hiragana = "ねるまえに、ほんをよむことにしています。"
+romaji = "tbd"
+english = "I make it a rule to read a book before sleeping."
+
+[[practiceLines]]
+kanji = "日本へ行くことにしました。"
+hiragana = "にほんへいくことにしました。"
+romaji = "tbd"
+english = "I decided to go to Japan."
+
+[[practiceLines]]
+kanji = "週末は買い物に行くことにしています。"
+hiragana = "しゅうまつはかいものにいくことにしています。"
+romaji = "tbd"
+english = "I make it a rule to go shopping on weekends."
+
+[[practiceLines]]
+kanji = "野菜を食べることにしました。"
+hiragana = "やさいをたべることにしました。"
+romaji = "tbd"
+english = "I decided to eat vegetables."
+
+[[practiceLines]]
+kanji = "毎日、日本語を勉強することにしています。"
+hiragana = "まいにち、にほんごをべんきょうすることにしています。"
+romaji = "tbd"
+english = "I make it a rule to study Japanese every day."
+
+[[practiceLines]]
+kanji = "早起きすることにしました。"
+hiragana = "はやおきすることにしました。"
+romaji = "tbd"
+english = "I decided to wake up early."
+
+[[practiceLines]]
+kanji = "お酒を飲まないことにしています。"
+hiragana = "おさけをのまないことにしています。"
+romaji = "tbd"
+english = "I make it a rule not to drink alcohol."
+
+[[practiceLines]]
+kanji = "来月、旅行することにしました。"
+hiragana = "らいげつ、りょこうすることにしました。"
+romaji = "tbd"
+english = "I decided to travel next month."
+
+[[practiceLines]]
+kanji = "健康のために、歩くことにしています。"
+hiragana = "けんこうのために、あるくことにしています。"
+romaji = "tbd"
+english = "I make it a rule to walk for my health."

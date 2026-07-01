@@ -1,0 +1,585 @@
+id = "N5-56"
+level = "N5"
+title = "Classroom Objects (教室の物)"
+scenario = "Identifying objects in a classroom using the (This is...) pattern."
+canDoStatements = [
+  "Identify common classroom objects.",
+  "Use the (Kore wa ... desu) pattern to name things."
+]
+culturalNotes = [
+  "When pointing at things in Japan, it is polite to use your whole hand or a gentle gesture rather than just a finger."
+]
+grammarPoints = [ "これは～です" ]
+
+[[vocabulary]]
+kanji = "机"
+hiragana = "つくえ"
+romaji = "tsukue"
+english = "desk"
+
+[[vocabulary]]
+kanji = "椅子"
+hiragana = "いす"
+romaji = "isu"
+english = "chair"
+
+[[vocabulary]]
+kanji = "本"
+hiragana = "ほん"
+romaji = "hon"
+english = "book"
+
+[[vocabulary]]
+kanji = "ペン"
+hiragana = "ぺん"
+romaji = "pen"
+english = "pen"
+
+[[vocabulary]]
+kanji = "消しゴム"
+hiragana = "けしごむ"
+romaji = "keshigomu"
+english = "eraser"
+
+[[vocabulary]]
+kanji = "ノート"
+hiragana = "のーと"
+romaji = "nooto"
+english = "notebook"
+
+[[vocabulary]]
+kanji = "時計"
+hiragana = "とけい"
+romaji = "tokei"
+english = "clock"
+
+[[vocabulary]]
+kanji = "窓"
+hiragana = "まど"
+romaji = "mado"
+english = "window"
+
+[[vocabulary]]
+kanji = "ドア"
+hiragana = "どあ"
+romaji = "doa"
+english = "door"
+
+[[vocabulary]]
+kanji = "辞書"
+hiragana = "じしょ"
+romaji = "jisho"
+english = "dictionary"
+
+[[vocabulary]]
+kanji = "鉛筆"
+hiragana = "えんぴつ"
+romaji = "enpitsu"
+english = "pencil"
+
+[[vocabulary]]
+kanji = "カバン"
+hiragana = "かばん"
+romaji = "kaban"
+english = "bag"
+
+[[vocabulary]]
+kanji = "これ"
+hiragana = "これ"
+romaji = "kore"
+english = "this"
+
+[[vocabulary]]
+kanji = "は"
+hiragana = "は"
+romaji = "ha"
+english = "topic marker"
+
+[[vocabulary]]
+kanji = "です"
+hiragana = "です"
+romaji = "desu"
+english = "is (polite)"
+
+[[activities]]
+id = "n5-56-desk-choice"
+type = "multiple_choice"
+prompt = 'How do you say "This is a desk"?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "これは机です。"
+    hiragana = "これはつくえです。"
+    romaji = "koreha tsukue desu."
+    english = "This is a desk."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = 'Incorrect. This means "This is a chair."'
+
+    [activities.options.choice]
+    kanji = "これは椅子です。"
+    hiragana = "これはいすです。"
+    romaji = "koreha isu desu."
+    english = "This is a chair."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = 'Incorrect. This means "This is a book."'
+
+    [activities.options.choice]
+    kanji = "これは本です。"
+    hiragana = "これはほんです。"
+    romaji = "koreha hon desu."
+    english = "This is a book."
+
+[[activities]]
+id = "n5-56-eraser-builder"
+type = "sentence_builder"
+prompt = 'Build "This is an eraser."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "これは消しゴムです。"
+  hiragana = "これはけしごむです。"
+  romaji = "koreha keshigomu desu."
+  english = "This is an eraser."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "これは"
+    hiragana = "これは"
+    romaji = "koreha"
+    english = "this (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "消しゴム"
+    hiragana = "けしごむ"
+    romaji = "keshigomu"
+    english = "eraser"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "です。"
+    hiragana = "です。"
+    romaji = "desu."
+    english = "is."
+
+[[activities]]
+id = "n5-56-pen-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "This is a pen."'
+
+  [activities.target]
+  kanji = "これはペンです。"
+  hiragana = "これはぺんです。"
+  romaji = "koreha pen desu."
+  english = "This is a pen."
+
+  [activities.beforeGap]
+  kanji = "これ"
+  hiragana = "これ"
+  romaji = "kore"
+  english = "this"
+
+  [activities.afterGap]
+  kanji = "ペンです。"
+  hiragana = "ぺんです。"
+  romaji = "pen desu."
+  english = "is a pen."
+
+  [[activities.choices]]
+  id = "n5-56-p1-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-56-p1-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks an object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-56-p1-2"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks a subject."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-56-clock-choice"
+type = "multiple_choice"
+prompt = 'Which sentence means "This is a clock"?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "これは時計です。"
+    hiragana = "これはとけいです。"
+    romaji = "koreha tokei desu."
+    english = "This is a clock."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = 'Incorrect. This means "This is a window."'
+
+    [activities.options.choice]
+    kanji = "これは窓です。"
+    hiragana = "これはまどです。"
+    romaji = "koreha mado desu."
+    english = "This is a window."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = 'Incorrect. This means "This is a door."'
+
+    [activities.options.choice]
+    kanji = "これはドアです。"
+    hiragana = "これはどあです。"
+    romaji = "koreha doa desu."
+    english = "This is a door."
+
+[[activities]]
+id = "n5-56-notebook-builder"
+type = "sentence_builder"
+prompt = 'Build "This is a notebook."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "これはノートです。"
+  hiragana = "これはのーとです。"
+  romaji = "koreha nooto desu."
+  english = "This is a notebook."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "これは"
+    hiragana = "これは"
+    romaji = "koreha"
+    english = "this (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "ノート"
+    hiragana = "のーと"
+    romaji = "nooto"
+    english = "notebook"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "です。"
+    hiragana = "です。"
+    romaji = "desu."
+    english = "is."
+
+[[activities]]
+id = "n5-56-dictionary-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "This is a dictionary."'
+
+  [activities.target]
+  kanji = "これは辞書です。"
+  hiragana = "これはじしょです。"
+  romaji = "koreha jisho desu."
+  english = "This is a dictionary."
+
+  [activities.beforeGap]
+  kanji = "これ"
+  hiragana = "これ"
+  romaji = "kore"
+  english = "this"
+
+  [activities.afterGap]
+  kanji = "辞書です。"
+  hiragana = "じしょです。"
+  romaji = "jisho desu."
+  english = "is a dictionary."
+
+  [[activities.choices]]
+  id = "n5-56-p2-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-56-p2-1"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に (ni) is for time/location."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-56-p2-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks an object."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-56-pencil-choice"
+type = "multiple_choice"
+prompt = 'How do you say "This is a pencil"?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "これは鉛筆です。"
+    hiragana = "これはえんぴつです。"
+    romaji = "koreha enpitsu desu."
+    english = "This is a pencil."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = 'Incorrect. This means "This is a pen."'
+
+    [activities.options.choice]
+    kanji = "これはペンです。"
+    hiragana = "これはぺんです。"
+    romaji = "koreha pen desu."
+    english = "This is a pen."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = 'Incorrect. This means "This is a book."'
+
+    [activities.options.choice]
+    kanji = "これは本です。"
+    hiragana = "これはほんです。"
+    romaji = "koreha hon desu."
+    english = "This is a book."
+
+[[activities]]
+id = "n5-56-bag-builder"
+type = "sentence_builder"
+prompt = 'Build "This is a bag."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "これはカバンです。"
+  hiragana = "これはかばんです。"
+  romaji = "koreha kaban desu."
+  english = "This is a bag."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "これは"
+    hiragana = "これは"
+    romaji = "koreha"
+    english = "this (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "カバン"
+    hiragana = "かばん"
+    romaji = "kaban"
+    english = "bag"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "です。"
+    hiragana = "です。"
+    romaji = "desu."
+    english = "is."
+
+[[activities]]
+id = "n5-56-window-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "This is a window."'
+
+  [activities.target]
+  kanji = "これは窓です。"
+  hiragana = "これはまどです。"
+  romaji = "koreha mado desu."
+  english = "This is a window."
+
+  [activities.beforeGap]
+  kanji = "これ"
+  hiragana = "これ"
+  romaji = "kore"
+  english = "this"
+
+  [activities.afterGap]
+  kanji = "窓です。"
+  hiragana = "まどです。"
+  romaji = "mado desu."
+  english = "is a window."
+
+  [[activities.choices]]
+  id = "n5-56-p3-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-56-p3-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks a subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-56-p3-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks an object."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-56-door-choice"
+type = "multiple_choice"
+prompt = 'Which sentence means "This is a door"?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "これはドアです。"
+    hiragana = "これはどあです。"
+    romaji = "koreha doa desu."
+    english = "This is a door."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = 'Incorrect. This means "This is a window."'
+
+    [activities.options.choice]
+    kanji = "これは窓です。"
+    hiragana = "これはまどです。"
+    romaji = "koreha mado desu."
+    english = "This is a window."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = 'Incorrect. This means "This is a chair."'
+
+    [activities.options.choice]
+    kanji = "これは椅子です。"
+    hiragana = "これはいすです。"
+    romaji = "koreha isu desu."
+    english = "This is a chair."
+
+[[grammarDetails]]
+pattern = "これは～です"
+meaning = "This is (something)."
+
+  [grammarDetails.example]
+  kanji = "これは机です。"
+  hiragana = "これはつくえです。"
+  romaji = "koreha tsukue desu."
+  english = "This is a desk."
+
+[[practiceLines]]
+kanji = "これは机です。"
+hiragana = "これはつくえです。"
+romaji = "koreha tsukue desu."
+english = "This is a desk."
+
+[[practiceLines]]
+kanji = "これは椅子です。"
+hiragana = "これはいすです。"
+romaji = "koreha isu desu."
+english = "This is a chair."
+
+[[practiceLines]]
+kanji = "これは本です。"
+hiragana = "これはほんです。"
+romaji = "koreha hon desu."
+english = "This is a book."
+
+[[practiceLines]]
+kanji = "これはペンです。"
+hiragana = "これはぺんです。"
+romaji = "koreha pen desu."
+english = "This is a pen."
+
+[[practiceLines]]
+kanji = "これは消しゴムです。"
+hiragana = "これはけしごむです。"
+romaji = "koreha keshigomu desu."
+english = "This is an eraser."
+
+[[practiceLines]]
+kanji = "これはノートです。"
+hiragana = "これはのーとです。"
+romaji = "koreha nooto desu."
+english = "This is a notebook."
+
+[[practiceLines]]
+kanji = "これは時計です。"
+hiragana = "これはとけいです。"
+romaji = "koreha tokei desu."
+english = "This is a clock."
+
+[[practiceLines]]
+kanji = "これは窓です。"
+hiragana = "これはまどです。"
+romaji = "koreha mado desu."
+english = "This is a window."
+
+[[practiceLines]]
+kanji = "これはドアです。"
+hiragana = "これはどあです。"
+romaji = "koreha doa desu."
+english = "This is a door."
+
+[[practiceLines]]
+kanji = "これは辞書です。"
+hiragana = "これはじしょです。"
+romaji = "koreha jisho desu."
+english = "This is a dictionary."

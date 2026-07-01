@@ -1,0 +1,740 @@
+id = "N5-06"
+level = "N5"
+title = "Numbers & Counters (数字と数え方)"
+scenario = "Learn how to count various objects like food, small items, and flat objects using correct Japanese counters."
+canDoStatements = [
+  "Count general objects using ～つ.",
+  "Count small, round objects using ～個.",
+  "Count flat objects using ～枚."
+]
+culturalNotes = [
+  "Counters change depending on the shape and type of the object."
+]
+grammarPoints = [ "～つ", "～個", "～枚" ]
+
+[[vocabulary]]
+kanji = "一つ"
+hiragana = "ひとつ"
+romaji = "hitotsu"
+english = "one (general counter)"
+
+[[vocabulary]]
+kanji = "二つ"
+hiragana = "ふたつ"
+romaji = "futatsu"
+english = "two (general counter)"
+
+[[vocabulary]]
+kanji = "三つ"
+hiragana = "みっつ"
+romaji = "mittsu"
+english = "three (general counter)"
+
+[[vocabulary]]
+kanji = "個"
+hiragana = "こ"
+romaji = "ko"
+english = "counter for small, round objects"
+
+[[vocabulary]]
+kanji = "枚"
+hiragana = "まい"
+romaji = "mai"
+english = "counter for flat objects (paper, shirts)"
+
+[[vocabulary]]
+kanji = "りんご"
+hiragana = "りんご"
+romaji = "ringo"
+english = "apple"
+
+[[vocabulary]]
+kanji = "紙"
+hiragana = "かみ"
+romaji = "kami"
+english = "paper"
+
+[[vocabulary]]
+kanji = "お菓子"
+hiragana = "おかし"
+romaji = "o kashi"
+english = "sweets"
+
+[[vocabulary]]
+kanji = "切符"
+hiragana = "きっぷ"
+romaji = "kippu"
+english = "ticket"
+
+[[vocabulary]]
+kanji = "一枚"
+hiragana = "いちまい"
+romaji = "ichimai"
+english = "one sheet"
+
+[[vocabulary]]
+kanji = "二枚"
+hiragana = "にまい"
+romaji = "nimai"
+english = "two sheets"
+
+[[vocabulary]]
+kanji = "三枚"
+hiragana = "さんまい"
+romaji = "sanmai"
+english = "three sheets"
+
+[[vocabulary]]
+kanji = "五枚"
+hiragana = "ごまい"
+romaji = "go mai"
+english = "five sheets"
+
+[[vocabulary]]
+kanji = "二個"
+hiragana = "にこ"
+romaji = "niko"
+english = "two small items"
+
+[[vocabulary]]
+kanji = "一個"
+hiragana = "いっこ"
+romaji = "ikko"
+english = "one small item"
+
+[[vocabulary]]
+kanji = "三つ"
+hiragana = "みっつ"
+romaji = "mittsu"
+english = "three (general)"
+
+[[vocabulary]]
+kanji = "五つ"
+hiragana = "いつつ"
+romaji = "itsutsu"
+english = "five (general)"
+
+[[activities]]
+id = "n5-06-act-01"
+type = "multiple_choice"
+prompt = 'How do you say "Two apples" using a general counter?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = 'Correct! "Futatsu" is a general counter.'
+
+    [activities.options.choice]
+    kanji = "りんごが 二つ あります。"
+    hiragana = "りんごが ふたつ あります。"
+    romaji = "ringoga   futatsu   arimasu."
+    english = "There are two apples."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = 'Incorrect. "Mai" is for flat objects.'
+
+    [activities.options.choice]
+    kanji = "りんごが 二枚 あります。"
+    hiragana = "りんごが にまい あります。"
+    romaji = "ringoga   nimai   arimasu."
+    english = "There are two sheets of apples."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = 'Incorrect. "Futari" is for two people.'
+
+    [activities.options.choice]
+    kanji = "りんごが 二人 あります。"
+    hiragana = "りんごが ふたり あります。"
+    romaji = "ringoga   futari   arimasu."
+    english = "There are two people (apples)."
+
+[[activities]]
+id = "n5-06-act-02"
+type = "sentence_builder"
+prompt = 'Construct the sentence_ "Please give me three sheets of paper."'
+solutionTokenIds = [ "t1", "t2", "t3", "t4" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "紙を三枚ください。"
+  hiragana = "かみをさんまいください。"
+  romaji = "kami wo sanmai kudasai."
+  english = "Please give me three sheets of paper."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "紙を"
+    hiragana = "かみを"
+    romaji = "kami wo"
+    english = "paper (obj)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "三枚"
+    hiragana = "さんまい"
+    romaji = "sanmai"
+    english = "three sheets"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "ください"
+    hiragana = "ください"
+    romaji = "kudasai"
+    english = "please give me"
+
+  [[activities.tokens]]
+  id = "t4"
+
+    [activities.tokens.line]
+    kanji = "。"
+    hiragana = "。"
+    romaji = "."
+    english = "."
+
+[[activities]]
+id = "n5-06-three-apples-builder"
+type = "sentence_builder"
+prompt = 'Build_  "Three apples, please."'
+solutionTokenIds = [ "ringo-o", "mittsu", "kudasai" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "りんごを三つください。"
+  hiragana = "りんごをみっつください。"
+  romaji = "ringowo mittsu kudasai."
+  english = "Three apples, please."
+
+  [[activities.tokens]]
+  id = "ringo-o"
+
+    [activities.tokens.line]
+    kanji = "りんごを"
+    hiragana = "りんごを"
+    romaji = "ringowo"
+    english = "apples"
+
+  [[activities.tokens]]
+  id = "mittsu"
+
+    [activities.tokens.line]
+    kanji = "三つ"
+    hiragana = "みっつ"
+    romaji = "mittsu"
+    english = "three"
+
+  [[activities.tokens]]
+  id = "kudasai"
+
+    [activities.tokens.line]
+    kanji = "ください。"
+    hiragana = "ください。"
+    romaji = "kudasai."
+    english = "please"
+
+[[activities]]
+id = "n5-06-one-sheet-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence for "One sheet of paper, please."'
+
+  [[activities.options]]
+  id = "n5-06-one-sheet-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "紙を一枚ください。"
+    hiragana = "かみをいちまいください。"
+    romaji = "kami wo ichimai kudasai."
+    english = "One sheet of paper, please."
+
+  [[activities.options]]
+  id = "n5-06-one-sheet-distractor-1"
+  isCorrect = false
+  feedback = "Hitotsu is a general counter, but 'ichimai' is better for paper."
+
+    [activities.options.choice]
+    kanji = "紙を一つください。"
+    hiragana = "かみをひとつください。"
+    romaji = "kami wo hitotsu kudasai."
+    english = "One paper, please."
+
+  [[activities.options]]
+  id = "n5-06-one-sheet-distractor-2"
+  isCorrect = false
+  feedback = "Ko is for small round objects."
+
+    [activities.options.choice]
+    kanji = "紙を一個ください。"
+    hiragana = "かみをいっこください。"
+    romaji = "kami wo ikko kudasai."
+    english = "One paper, please (round)."
+
+[[activities]]
+id = "n5-06-two-small-objects-builder"
+type = "sentence_builder"
+prompt = "Build Two small items please."
+solutionTokenIds = [ "kore-o", "niko", "kudasai" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "これを二個ください。"
+  hiragana = "これをにこください。"
+  romaji = "korewo niko kudasai."
+  english = "Two small items, please."
+
+  [[activities.tokens]]
+  id = "kore-o"
+
+    [activities.tokens.line]
+    kanji = "これを"
+    hiragana = "これを"
+    romaji = "korewo"
+    english = "these"
+
+  [[activities.tokens]]
+  id = "niko"
+
+    [activities.tokens.line]
+    kanji = "二個"
+    hiragana = "にこ"
+    romaji = "niko"
+    english = "two small items"
+
+  [[activities.tokens]]
+  id = "kudasai"
+
+    [activities.tokens.line]
+    kanji = "ください。"
+    hiragana = "ください。"
+    romaji = "kudasai."
+    english = "please"
+
+[[activities]]
+id = "n5-06-paper-object-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle."
+
+  [activities.target]
+  kanji = "紙を一枚ください。"
+  hiragana = "かみをいちまいください。"
+  romaji = "kami wo ichimai kudasai."
+  english = "One sheet of paper, please."
+
+  [activities.beforeGap]
+  kanji = "紙"
+  hiragana = "かみ"
+  romaji = "kami"
+  english = "paper"
+
+  [activities.afterGap]
+  kanji = "一枚ください。"
+  hiragana = "いちまいください。"
+  romaji = "ichimai kudasai."
+  english = "one sheet, please"
+
+  [[activities.choices]]
+  id = "n5-06-paper-sniper-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the direct object."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n5-06-paper-sniper-1"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n5-06-paper-sniper-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に marks destination or time."
+  feedback = "Try again."
+
+[[activities]]
+id = "n5-06-three-items-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence for "Three items, please."'
+
+  [[activities.options]]
+  id = "n5-06-three-items-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "三つください。"
+    hiragana = "みっつください。"
+    romaji = "mittsu kudasai."
+    english = "Three items, please."
+
+  [[activities.options]]
+  id = "n5-06-three-items-distractor-1"
+  isCorrect = false
+  feedback = "This is for flat objects."
+
+    [activities.options.choice]
+    kanji = "三枚ください。"
+    hiragana = "さんまいください。"
+    romaji = "sanmai kudasai."
+    english = "Three sheets, please."
+
+  [[activities.options]]
+  id = "n5-06-three-items-distractor-2"
+  isCorrect = false
+  feedback = "This is for small round objects."
+
+    [activities.options.choice]
+    kanji = "三個ください。"
+    hiragana = "さんこください。"
+    romaji = "san ko kudasai."
+    english = "Three small items, please."
+
+[[activities]]
+id = "n5-06-two-sheets-builder"
+type = "sentence_builder"
+prompt = 'Build_  "Two sheets, please."'
+solutionTokenIds = [ "nimai", "kudasai" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "二枚ください。"
+  hiragana = "にまいください。"
+  romaji = "nimai kudasai."
+  english = "Two sheets, please."
+
+  [[activities.tokens]]
+  id = "nimai"
+
+    [activities.tokens.line]
+    kanji = "二枚"
+    hiragana = "にまい"
+    romaji = "nimai"
+    english = "two sheets"
+
+  [[activities.tokens]]
+  id = "kudasai"
+
+    [activities.tokens.line]
+    kanji = "ください。"
+    hiragana = "ください。"
+    romaji = "kudasai."
+    english = "please"
+
+[[activities]]
+id = "n5-06-small-object-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle."
+
+  [activities.target]
+  kanji = "りんごを二個ください。"
+  hiragana = "りんごをにこください。"
+  romaji = "ringowo niko kudasai."
+  english = "Two apples, please."
+
+  [activities.beforeGap]
+  kanji = "りんご"
+  hiragana = "りんご"
+  romaji = "ringo"
+  english = "apples"
+
+  [activities.afterGap]
+  kanji = "二個ください。"
+  hiragana = "にこください。"
+  romaji = "niko kudasai."
+  english = "two small items, please"
+
+  [[activities.choices]]
+  id = "n5-06-small-sniper-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the direct object."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n5-06-small-sniper-1"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n5-06-small-sniper-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に marks destination."
+  feedback = "Try again."
+
+[[activities]]
+id = "n5-06-dialogue-counting"
+type = "dialogue_branch"
+prompt = "Count items in a shop."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "Clerk"
+
+    [activities.nodes.line]
+    kanji = "何をいくつ買いますか。"
+    hiragana = "なにをいくつかいますか。"
+    romaji = "naniwo ikutsu kai masuka."
+    english = "How many of what would you like to buy?"
+
+    [[activities.nodes.choices]]
+    id = "choice-apples"
+    feedback = "Correct!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "りんごを三つください。"
+      hiragana = "りんごをみっつください。"
+      romaji = "ringowo mittsu kudasai."
+      english = "Three apples, please."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+    [[activities.nodes.choices]]
+    id = "choice-paper"
+    feedback = "Correct!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "紙を二枚ください。"
+      hiragana = "かみをにまいください。"
+      romaji = "kami wo nimai kudasai."
+      english = "Two sheets of paper, please."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Clerk"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "ありがとうございました。"
+    hiragana = "ありがとうございました。"
+    romaji = "arigatougozaimashita."
+    english = "Thank you very much."
+
+[[activities]]
+id = "n5-06-reading-order"
+type = "reading_matrix"
+prompt = "Read the order slip and answer."
+
+  [[activities.passage]]
+  kanji = "りんご 3"
+  hiragana = "りんご 3"
+  romaji = "ringo  3"
+  english = "Apple 3"
+
+  [[activities.passage]]
+  kanji = "紙 1"
+  hiragana = "かみ 1"
+  romaji = "kami  1"
+  english = "Paper 1"
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "How many apples?"
+
+    [activities.questions.line]
+    kanji = "りんごは何ですか。"
+    hiragana = "りんごはなんですか。"
+    romaji = "ringoha nande suka."
+    english = "How many apples?"
+
+    [[activities.questions.options]]
+    id = "opt-3"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "三つ"
+      hiragana = "みっつ"
+      romaji = "mittsu"
+      english = "Three"
+
+    [[activities.questions.options]]
+    id = "opt-1"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "一つ"
+      hiragana = "ひとつ"
+      romaji = "hitotsu"
+      english = "One"
+
+    [[activities.questions.options]]
+    id = "opt-2"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "二つ"
+      hiragana = "ふたつ"
+      romaji = "futatsu"
+      english = "Two"
+
+[[activities]]
+id = "n5-06-one-item-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence for "One item, please."'
+
+  [[activities.options]]
+  id = "n5-06-one-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "一つください。"
+    hiragana = "ひとつください。"
+    romaji = "hitotsu kudasai."
+    english = "One item, please."
+
+  [[activities.options]]
+  id = "n5-06-one-distractor-1"
+  isCorrect = false
+  feedback = "This is for two."
+
+    [activities.options.choice]
+    kanji = "二つください。"
+    hiragana = "ふたつください。"
+    romaji = "futatsu kudasai."
+    english = "Two items, please."
+
+  [[activities.options]]
+  id = "n5-06-one-distractor-2"
+  isCorrect = false
+  feedback = "This is for three."
+
+    [activities.options.choice]
+    kanji = "三つください。"
+    hiragana = "みっつください。"
+    romaji = "mittsu kudasai."
+    english = "Three items, please."
+
+[[grammarDetails]]
+pattern = "～つ (general counter)"
+meaning = "Used for counting most general objects."
+
+  [grammarDetails.example]
+  kanji = "りんごが三つあります。"
+  hiragana = "りんごがみっつあります。"
+  romaji = "ringoga mittsu arimasu."
+  english = "There are three apples."
+
+[[grammarDetails]]
+pattern = "～個 (small/round counter)"
+meaning = "Used for small, round objects like fruit or candies."
+
+  [grammarDetails.example]
+  kanji = "りんごを二個ください。"
+  hiragana = "りんごをにこください。"
+  romaji = "ringowo niko kudasai."
+  english = "Two apples, please."
+
+[[grammarDetails]]
+pattern = "～枚 (flat counter)"
+meaning = "Used for flat objects like paper, shirts, or plates."
+
+  [grammarDetails.example]
+  kanji = "紙を一枚ください。"
+  hiragana = "かみをいちまいください。"
+  romaji = "kami wo ichimai kudasai."
+  english = "One sheet of paper, please."
+
+[[practiceLines]]
+kanji = "りんごが三つあります。"
+hiragana = "りんごがみっつあります。"
+romaji = "ringoga mittsu arimasu."
+english = "There are three apples."
+
+[[practiceLines]]
+kanji = "紙を一枚ください。"
+hiragana = "かみをいちまいください。"
+romaji = "kami wo ichimai kudasai."
+english = "One sheet of paper, please."
+
+[[practiceLines]]
+kanji = "これを二つください。"
+hiragana = "これをふたつください。"
+romaji = "korewo futatsu kudasai."
+english = "Two of these, please."
+
+[[practiceLines]]
+kanji = "りんごを二個ください。"
+hiragana = "りんごをにこください。"
+romaji = "ringowo niko kudasai."
+english = "Two apples, please."
+
+[[practiceLines]]
+kanji = "紙が五枚あります。"
+hiragana = "かみがごまいあります。"
+romaji = "kami ga go mai arimasu."
+english = "There are five sheets of paper."
+
+[[practiceLines]]
+kanji = "りんごが一つあります。"
+hiragana = "りんごがひとつあります。"
+romaji = "ringoga hitotsu arimasu."
+english = "There is one apple."
+
+[[practiceLines]]
+kanji = "これを三枚ください。"
+hiragana = "これをさんまいください。"
+romaji = "korewo sanmai kudasai."
+english = "Three of these, please."
+
+[[practiceLines]]
+kanji = "お菓子を二個ください。"
+hiragana = "おかしをにこください。"
+romaji = "o kashi wo niko kudasai."
+english = "Two sweets, please."
+
+[[practiceLines]]
+kanji = "切符を一枚ください。"
+hiragana = "きっぷをいちまいください。"
+romaji = "kippu wo ichimai kudasai."
+english = "One ticket, please."
+
+[[practiceLines]]
+kanji = "リンゴを三つください。"
+hiragana = "りんごをみっつください。"
+romaji = "ringo wo mittsu kudasai."
+english = "Three apples, please."
+
+[[practiceLines]]
+kanji = "紙を二枚ください。"
+hiragana = "かみをにまいください。"
+romaji = "kami wo nimai kudasai."
+english = "Two sheets of paper, please."
+
+[[practiceLines]]
+kanji = "これを一個ください。"
+hiragana = "これをいっこください。"
+romaji = "korewo ikko kudasai."
+english = "One of these, please."

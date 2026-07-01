@@ -1,0 +1,587 @@
+id = "N4-05"
+level = "N4"
+title = "Comparing & Choosing (比較と選択)"
+scenario = "A customer comparing two items (like electronics or hotels) or deciding which option is better based on price or convenience."
+canDoStatements = [
+  "Compare two things using ～より～のほうが.",
+  "Express a preference for one over the other."
+]
+culturalNotes = [
+  "When comparing, Japanese often uses \"A yori B no hou ga...\" to clearly highlight B as the superior option."
+]
+grammarPoints = [ "～より～のほうが" ]
+
+[[vocabulary]]
+kanji = "比べる"
+hiragana = "くらべる"
+romaji = "tbd"
+english = "to compare"
+
+[[vocabulary]]
+kanji = "安い"
+hiragana = "やすい"
+romaji = "tbd"
+english = "cheap"
+
+[[vocabulary]]
+kanji = "便利"
+hiragana = "べんり"
+romaji = "tbd"
+english = "convenient"
+
+[[vocabulary]]
+kanji = "近い"
+hiragana = "ちかい"
+romaji = "tbd"
+english = "near"
+
+[[vocabulary]]
+kanji = "遠い"
+hiragana = "とおい"
+romaji = "tbd"
+english = "far"
+
+[[vocabulary]]
+kanji = "ほう"
+hiragana = "ほう"
+romaji = "tbd"
+english = "side / way (comparative)"
+
+[[activities]]
+id = "n4-05-shop-price-builder"
+type = "sentence_builder"
+prompt = "Build_ This shop is cheaper than that shop."
+solutionTokenIds = [ "n4-05-shop-1", "n4-05-shop-2", "n4-05-shop-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "この店はあの店より安いです。"
+  hiragana = "このみせはあのみせよりやすいです。"
+  romaji = "tbd"
+  english = "This shop is cheaper than that shop."
+
+  [[activities.tokens]]
+  id = "n4-05-shop-1"
+
+    [activities.tokens.line]
+    kanji = "この店は"
+    hiragana = "このみせは"
+    romaji = "tbd"
+    english = "This shop"
+
+  [[activities.tokens]]
+  id = "n4-05-shop-2"
+
+    [activities.tokens.line]
+    kanji = "あの店より"
+    hiragana = "あのみせより"
+    romaji = "tbd"
+    english = "than that shop"
+
+  [[activities.tokens]]
+  id = "n4-05-shop-3"
+
+    [activities.tokens.line]
+    kanji = "安いです。"
+    hiragana = "やすいです。"
+    romaji = "tbd"
+    english = "is cheap."
+
+  [[activities.tokens]]
+  id = "n4-05-shop-x"
+
+    [activities.tokens.line]
+    kanji = "安いですか。"
+    hiragana = "やすいですか。"
+    romaji = "tbd"
+    english = "is it cheap?"
+
+[[activities]]
+id = "n4-05-train-conv-builder"
+type = "sentence_builder"
+prompt = "Build_ Trains are more convenient than buses."
+solutionTokenIds = [ "n4-05-train-1", "n4-05-train-2", "n4-05-train-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "電車はバスより便利です。"
+  hiragana = "でんしゃはばすよりべんりです。"
+  romaji = "tbd"
+  english = "Trains are more convenient than buses."
+
+  [[activities.tokens]]
+  id = "n4-05-train-1"
+
+    [activities.tokens.line]
+    kanji = "電車は"
+    hiragana = "でんしゃは"
+    romaji = "tbd"
+    english = "Trains"
+
+  [[activities.tokens]]
+  id = "n4-05-train-2"
+
+    [activities.tokens.line]
+    kanji = "バスより"
+    hiragana = "ばすより"
+    romaji = "tbd"
+    english = "than buses"
+
+  [[activities.tokens]]
+  id = "n4-05-train-3"
+
+    [activities.tokens.line]
+    kanji = "便利です。"
+    hiragana = "べんりです。"
+    romaji = "tbd"
+    english = "are convenient."
+
+  [[activities.tokens]]
+  id = "n4-05-train-x"
+
+    [activities.tokens.line]
+    kanji = "便利ではないです。"
+    hiragana = "べんりではないです。"
+    romaji = "tbd"
+    english = "are not convenient."
+
+[[activities]]
+id = "n4-05-tokyo-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for comparison: Tokyo [ ] Osaka is closer."
+
+  [activities.target]
+  kanji = "東京より大阪のほうが近いです。"
+  hiragana = "とうきょうよりおおさかのほうがちかいです。"
+  romaji = "tbd"
+  english = "Osaka is closer than Tokyo."
+
+  [activities.beforeGap]
+  kanji = "東京"
+  hiragana = "とうきょう"
+  romaji = "tbd"
+  english = "Tokyo"
+
+  [activities.afterGap]
+  kanji = "大阪のほうが近いです。"
+  hiragana = "おおさかのほうがちかいです。"
+  romaji = "tbd"
+  english = "Osaka is closer."
+
+  [[activities.choices]]
+  id = "n4-05-tokyo-p-0"
+  particle = "より"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "より marks the point of comparison."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-05-tokyo-p-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is an object marker."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-05-tokyo-p-2"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が is a subject marker."
+  feedback = "N/A"
+
+[[activities]]
+id = "n4-05-shop-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for comparison: This shop [ ] that shop is cheaper."
+
+  [activities.target]
+  kanji = "この店はあの店より安いです。"
+  hiragana = "このみせはあのみせよりやすいです。"
+  romaji = "tbd"
+  english = "This shop is cheaper than that shop."
+
+  [activities.beforeGap]
+  kanji = "この店はあの店"
+  hiragana = "このみせはあのみせ"
+  romaji = "tbd"
+  english = "This shop, that shop"
+
+  [activities.afterGap]
+  kanji = "安いです。"
+  hiragana = "やすいです。"
+  romaji = "tbd"
+  english = "is cheap."
+
+  [[activities.choices]]
+  id = "n4-05-shop-p-0"
+  particle = "より"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "より marks the point of comparison."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-05-shop-p-1"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に marks destination or time."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-05-shop-p-2"
+  particle = "で"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "で marks location or means."
+  feedback = "N/A"
+
+[[activities]]
+id = "n4-05-speed-choice"
+type = "multiple_choice"
+prompt = "Choose the correct sentence comparing speed."
+
+  [[activities.options]]
+  id = "n4-05-speed-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "飛行機より新幹線のほうが早いです。"
+    hiragana = "ひこうきよりしんかんせんのほうがはやいです。"
+    romaji = "tbd"
+    english = "Shinkansen is faster than planes."
+
+  [[activities.options]]
+  id = "n4-05-speed-c-1"
+  isCorrect = false
+  feedback = "This is grammatically okay but the meaning is wrong."
+
+    [activities.options.choice]
+    kanji = "飛行機は新幹線より早いです。"
+    hiragana = "ひこうきはしんかんせんよりはやいです。"
+    romaji = "tbd"
+    english = "Planes are faster than Shinkansen."
+
+  [[activities.options]]
+  id = "n4-05-speed-c-2"
+  isCorrect = false
+  feedback = "The lesson uses polite form (です/ます)."
+
+    [activities.options.choice]
+    kanji = "飛行機より新幹線のほうがはやい。"
+    hiragana = "ひこうきよりしんかんせんのほうがはやい。"
+    romaji = "tbd"
+    english = "Shinkansen is faster than planes (informal)."
+
+  [activities.listeningCue]
+  kanji = "飛行機より新幹線のほうが早いです。"
+  hiragana = "ひこうきよりしんかんせんのほうがはやいです。"
+  romaji = "tbd"
+  english = "Shinkansen is faster than planes."
+
+[[activities]]
+id = "n4-05-shirt-builder"
+type = "sentence_builder"
+prompt = "Build_ I like the white shirt better than the blue one."
+solutionTokenIds = [ "n4-05-shirt-1", "n4-05-shirt-2", "n4-05-shirt-3" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "青いシャツより白いシャツのほうが好きです。"
+  hiragana = "あおいしゃつよりしろいしゃつのほうがすきです。"
+  romaji = "tbd"
+  english = "I like the white shirt better than the blue one."
+
+  [[activities.tokens]]
+  id = "n4-05-shirt-1"
+
+    [activities.tokens.line]
+    kanji = "青いシャツより"
+    hiragana = "あおいしゃつより"
+    romaji = "tbd"
+    english = "than the blue shirt"
+
+  [[activities.tokens]]
+  id = "n4-05-shirt-2"
+
+    [activities.tokens.line]
+    kanji = "白いシャツのほうが"
+    hiragana = "しろいしゃつのほうが"
+    romaji = "tbd"
+    english = "the white shirt"
+
+  [[activities.tokens]]
+  id = "n4-05-shirt-3"
+
+    [activities.tokens.line]
+    kanji = "好きです。"
+    hiragana = "すきです。"
+    romaji = "tbd"
+    english = "is liked."
+
+  [[activities.tokens]]
+  id = "n4-05-shirt-x"
+
+    [activities.tokens.line]
+    kanji = "好きではありません。"
+    hiragana = "すきではありません。"
+    romaji = "tbd"
+    english = "is not liked."
+
+[[activities]]
+id = "n4-05-shirt-particle"
+type = "particle_sniper"
+prompt = "Choose the particle: Blue shirt [ ] white shirt is better."
+
+  [activities.target]
+  kanji = "青いシャツより白いシャツのほうが好きです。"
+  hiragana = "あおいしゃつよりしろいしゃつのほうがすきです。"
+  romaji = "tbd"
+  english = "I like the white shirt better than the blue one."
+
+  [activities.beforeGap]
+  kanji = "青いシャツ"
+  hiragana = "あおいしゃつ"
+  romaji = "tbd"
+  english = "blue shirt"
+
+  [activities.afterGap]
+  kanji = "白いシャツのほうが好きです。"
+  hiragana = "しろいしゃつのほうがすきです。"
+  romaji = "tbd"
+  english = "white shirt is better."
+
+  [[activities.choices]]
+  id = "n4-05-shirt-p-0"
+  particle = "より"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "より marks the comparison point."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-05-shirt-p-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is an object marker."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-05-shirt-p-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は is a topic marker."
+  feedback = "N/A"
+
+[[activities]]
+id = "n4-05-pc-choice"
+type = "multiple_choice"
+prompt = "Which is more convenient?"
+
+  [[activities.options]]
+  id = "n4-05-pc-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "パソコンのほうが便利です。"
+    hiragana = "ぱそこんのほうがべんりです。"
+    romaji = "tbd"
+    english = "PCs are more convenient."
+
+  [[activities.options]]
+  id = "n4-05-pc-c-1"
+  isCorrect = false
+  feedback = "The audio said PCs are more convenient."
+
+    [activities.options.choice]
+    kanji = "携帯のほうが便利です。"
+    hiragana = "けいたいのほうがべんりです。"
+    romaji = "tbd"
+    english = "Mobile phones are more convenient."
+
+  [[activities.options]]
+  id = "n4-05-pc-c-2"
+  isCorrect = false
+  feedback = "This doesn't answer the comparison question."
+
+    [activities.options.choice]
+    kanji = "携帯は便利です。"
+    hiragana = "けいたいはべんりです。"
+    romaji = "tbd"
+    english = "Mobile phones are convenient."
+
+  [activities.listeningCue]
+  kanji = "携帯よりパソコンのほうが便利です。"
+  hiragana = "けいたいよりぱそこんのほうがべんりです。"
+  romaji = "tbd"
+  english = "PCs are more convenient than mobile phones."
+
+[[activities]]
+id = "n4-05-sea-builder"
+type = "sentence_builder"
+prompt = "Build_ I like the sea better than the mountains."
+solutionTokenIds = [ "n4-05-sea-1", "n4-05-sea-2", "n4-05-sea-3" ]
+feedback = "Nice work!"
+
+  [activities.target]
+  kanji = "山より海のほうが好きです。"
+  hiragana = "やまよりうみのほうがすきです。"
+  romaji = "tbd"
+  english = "I like the sea better than the mountains."
+
+  [[activities.tokens]]
+  id = "n4-05-sea-1"
+
+    [activities.tokens.line]
+    kanji = "山より"
+    hiragana = "やまより"
+    romaji = "tbd"
+    english = "than mountains"
+
+  [[activities.tokens]]
+  id = "n4-05-sea-2"
+
+    [activities.tokens.line]
+    kanji = "海のほうが"
+    hiragana = "うみのほうが"
+    romaji = "tbd"
+    english = "the sea"
+
+  [[activities.tokens]]
+  id = "n4-05-sea-3"
+
+    [activities.tokens.line]
+    kanji = "好きです。"
+    hiragana = "すきです。"
+    romaji = "tbd"
+    english = "is liked."
+
+  [[activities.tokens]]
+  id = "n4-05-sea-x"
+
+    [activities.tokens.line]
+    kanji = "好きではありません。"
+    hiragana = "すきではありません。"
+    romaji = "tbd"
+    english = "is not liked."
+
+[[activities]]
+id = "n4-05-nara-choice"
+type = "multiple_choice"
+prompt = "Choose the correct comparison for Nara and Kyoto."
+
+  [[activities.options]]
+  id = "n4-05-nara-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "奈良のほうが近いです。"
+    hiragana = "ならのほうがちかいです。"
+    romaji = "tbd"
+    english = "Nara is closer."
+
+  [[activities.options]]
+  id = "n4-05-nara-c-1"
+  isCorrect = false
+  feedback = "The audio said Nara is closer."
+
+    [activities.options.choice]
+    kanji = "京都のほうが近いです。"
+    hiragana = "きょうとのほうがちかいです。"
+    romaji = "tbd"
+    english = "Kyoto is closer."
+
+  [[activities.options]]
+  id = "n4-05-nara-c-2"
+  isCorrect = false
+  feedback = "While correct, it's not the specific pattern taught."
+
+    [activities.options.choice]
+    kanji = "奈良は京都より近いです。"
+    hiragana = "ならがきょうとよりちかいです。"
+    romaji = "tbd"
+    english = "Nara is closer than Kyoto."
+
+  [activities.listeningCue]
+  kanji = "京都より奈良のほうが近いです。"
+  hiragana = "きょうとよりならのほうがちかいです。"
+  romaji = "tbd"
+  english = "Nara is closer than Kyoto."
+
+[[grammarDetails]]
+pattern = "～より～のほうがいい"
+meaning = "B is better than A."
+
+  [grammarDetails.example]
+  kanji = "AよりBのほうがいいです。"
+  hiragana = "AよりBのほうがいいです。"
+  romaji = "tbd"
+  english = "B is better than A."
+
+[[practiceLines]]
+kanji = "東京より大阪のほうが近いです。"
+hiragana = "とうきょうよりおおさかのほうがちかいです。"
+romaji = "tbd"
+english = "Osaka is closer than Tokyo."
+
+[[practiceLines]]
+kanji = "この店はあの店より安いです。"
+hiragana = "このみせはあのみせよりやすいです。"
+romaji = "tbd"
+english = "This shop is cheaper than that shop."
+
+[[practiceLines]]
+kanji = "バスより電車のほうが便利です。"
+hiragana = "ばすよりでんしゃのほうがべんりです。"
+romaji = "tbd"
+english = "Trains are more convenient than buses."
+
+[[practiceLines]]
+kanji = "京都より奈良のほうが近いです。"
+hiragana = "きょうとよりならのほうがちかいです。"
+romaji = "tbd"
+english = "Nara is closer than Kyoto."
+
+[[practiceLines]]
+kanji = "携帯よりパソコンのほうが便利です。"
+hiragana = "けいたいよりぱそこんのほうがべんりです。"
+romaji = "tbd"
+english = "PCs are more convenient than mobile phones."
+
+[[practiceLines]]
+kanji = "駅からホテルはあのホテルより近いです。"
+hiragana = "えきからほてるはあのほてるよりちかいです。"
+romaji = "tbd"
+english = "The hotel from the station is closer than that hotel."
+
+[[practiceLines]]
+kanji = "青いシャツより白いシャツのほうが好きです。"
+hiragana = "あおいしゃつよりしろいしゃつのほうがすきです。"
+romaji = "tbd"
+english = "I like the white shirt better than the blue one."
+
+[[practiceLines]]
+kanji = "飛行機より新幹線のほうが早いです。"
+hiragana = "ひこうきよりしんかんせんのほうがはやいです。"
+romaji = "tbd"
+english = "Shinkansen is faster than planes."
+
+[[practiceLines]]
+kanji = "このバッグはあのバッグより安いです。"
+hiragana = "このばっぐはあのばっぐよりやすいです。"
+romaji = "tbd"
+english = "This bag is cheaper than that bag."
+
+[[practiceLines]]
+kanji = "山より海のほうが好きです。"
+hiragana = "やまよりうみのほうがすきです。"
+romaji = "tbd"
+english = "I like the sea better than the mountains."

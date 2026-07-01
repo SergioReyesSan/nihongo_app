@@ -1,0 +1,628 @@
+id = "N4-29"
+level = "N4"
+title = "Daily Routine and Habits (日常生活と習慣)"
+scenario = "A conversation about daily life, discussing habits, experiences, and the order of activities."
+canDoStatements = [
+  "Talk about past experiences using ～たことがあります.",
+  "Describe the sequence of actions using ～まえに and ～あとで.",
+  "Describe ongoing habits or states using ～ています."
+]
+culturalNotes = [
+  "In Japan, punctuality is very important for daily routines and appointments."
+]
+grammarPoints = [ "～たことがあります", "～まえに", "～あとで", "～ています" ]
+
+[[vocabulary]]
+kanji = "経験"
+hiragana = "けいけん"
+romaji = "tbd"
+english = "experience"
+
+[[vocabulary]]
+kanji = "習慣"
+hiragana = "しゅうかん"
+romaji = "tbd"
+english = "habit"
+
+[[vocabulary]]
+kanji = "毎日"
+hiragana = "まいにち"
+romaji = "tbd"
+english = "every day"
+
+[[vocabulary]]
+kanji = "いつも"
+hiragana = "いつも"
+romaji = "tbd"
+english = "always"
+
+[[vocabulary]]
+kanji = "時々"
+hiragana = "ときどき"
+romaji = "tbd"
+english = "sometimes"
+
+[[vocabulary]]
+kanji = "よく"
+hiragana = "よく"
+romaji = "tbd"
+english = "often"
+
+[[vocabulary]]
+kanji = "寝る"
+hiragana = "ねる"
+romaji = "tbd"
+english = "to sleep"
+
+[[vocabulary]]
+kanji = "起きる"
+hiragana = "おきる"
+romaji = "tbd"
+english = "to wake up"
+
+[[vocabulary]]
+kanji = "勉強する"
+hiragana = "べんきょうする"
+romaji = "tbd"
+english = "to study"
+
+[[vocabulary]]
+kanji = "食べる"
+hiragana = "たべる"
+romaji = "tbd"
+english = "to eat"
+
+[[vocabulary]]
+kanji = "飲む"
+hiragana = "のむ"
+romaji = "tbd"
+english = "to drink"
+
+[[vocabulary]]
+kanji = "行く"
+hiragana = "いく"
+romaji = "tbd"
+english = "to go"
+
+[[vocabulary]]
+kanji = "薬"
+hiragana = "くすり"
+romaji = "tbd"
+english = "medicine"
+
+[[vocabulary]]
+kanji = "本"
+hiragana = "ほん"
+romaji = "tbd"
+english = "book"
+
+[[activities]]
+id = "n4-29-experience-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I have eaten sushi."'
+solutionTokenIds = [ "sushi-o", "tabeta-koto-ga", "arimasu" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "寿司を食べたことがあります。"
+  hiragana = "すしをたべたことがあります。"
+  romaji = "tbd"
+  english = "I have eaten sushi."
+
+  [[activities.tokens]]
+  id = "sushi-o"
+
+    [activities.tokens.line]
+    kanji = "寿司を"
+    hiragana = "すしを"
+    romaji = "tbd"
+    english = "sushi"
+
+  [[activities.tokens]]
+  id = "tabeta-koto-ga"
+
+    [activities.tokens.line]
+    kanji = "食べたことが"
+    hiragana = "たべたことが"
+    romaji = "tbd"
+    english = "have eaten"
+
+  [[activities.tokens]]
+  id = "arimasu"
+
+    [activities.tokens.line]
+    kanji = "あります。"
+    hiragana = "あります。"
+    romaji = "tbd"
+    english = "exists / have"
+
+[[activities]]
+id = "n4-29-before-choice"
+type = "multiple_choice"
+prompt = 'Choose the correct way to say "Before sleeping, I read a book."'
+
+  [[activities.options]]
+  id = "n4-29-before-correct"
+  isCorrect = true
+  feedback = "Correct! ～まえに is used for 'before'."
+
+    [activities.options.choice]
+    kanji = "寝るまえに、本を読みます。"
+    hiragana = "ねるまえに、ほんをよみます。"
+    romaji = "tbd"
+    english = "Before sleeping, I read a book."
+
+  [[activities.options]]
+  id = "n4-29-before-distractor-1"
+  isCorrect = false
+  feedback = "This says 'after' sleeping."
+
+    [activities.options.choice]
+    kanji = "寝たあとで、本を読みます。"
+    hiragana = "ねたあとで、ほんをよみます。"
+    romaji = "tbd"
+    english = "After sleeping, I read a book."
+
+  [[activities.options]]
+  id = "n4-29-before-distractor-2"
+  isCorrect = false
+  feedback = "While grammatically possible, the prompt was present tense."
+
+    [activities.options.choice]
+    kanji = "寝るまえに、本を読みました。"
+    hiragana = "ねるまえに、ほんをよみました。"
+    romaji = "tbd"
+    english = "Before sleeping, I read a book (past)."
+
+  [activities.listeningCue]
+  kanji = "寝るまえに、本を読みます。"
+  hiragana = "ねるまえに、ほんをよみます。"
+  romaji = "tbd"
+  english = "Before sleeping, I read a book."
+
+[[activities]]
+id = "n4-29-after-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for 'after'."
+
+  [activities.target]
+  kanji = "ご飯を食べたあとで、薬を飲みます。"
+  hiragana = "ごはんをたべたあとで、くすりをのみます。"
+  romaji = "tbd"
+  english = "After eating a meal, I take medicine."
+
+  [activities.beforeGap]
+  kanji = "食べた"
+  hiragana = "たべた"
+  romaji = "tbd"
+  english = "ate"
+
+  [activities.afterGap]
+  kanji = "薬を飲みます。"
+  hiragana = "くすりをのみます。"
+  romaji = "tbd"
+  english = "take medicine"
+
+  [[activities.choices]]
+  id = "n4-29-after-sniper-0"
+  particle = "あとで"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! た + あとで means 'after doing'."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-29-after-sniper-1"
+  particle = "まえに"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "This would mean 'before eating'."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n4-29-after-sniper-2"
+  particle = "から"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "から can mean 'from' or 'because', but not 'after' in this grammatical structure."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-29-continuous-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that says "I am studying Japanese now."'
+
+  [[activities.options]]
+  id = "n4-29-continuous-correct"
+  isCorrect = true
+  feedback = "Correct! ～ています describes an ongoing action."
+
+    [activities.options.choice]
+    kanji = "今、日本語を勉強しています。"
+    hiragana = "いま、にほんごをべんきょうしています。"
+    romaji = "tbd"
+    english = "I am studying Japanese now."
+
+  [[activities.options]]
+  id = "n4-29-continuous-distractor-1"
+  isCorrect = false
+  feedback = "This is future/habitual, not continuous."
+
+    [activities.options.choice]
+    kanji = "今、日本語を勉強します。"
+    hiragana = "いま、にほんごをべんきょうします。"
+    romaji = "tbd"
+    english = "I will study Japanese now."
+
+  [[activities.options]]
+  id = "n4-29-continuous-distractor-2"
+  isCorrect = false
+  feedback = "This is past tense."
+
+    [activities.options.choice]
+    kanji = "今、日本語を勉強しました。"
+    hiragana = "いま、にほんごをべんきょうしました。"
+    romaji = "tbd"
+    english = "I studied Japanese now (grammatically awkward)."
+
+  [activities.listeningCue]
+  kanji = "今、日本語を勉強しています。"
+  hiragana = "いま、にほんごをべんきょうしています。"
+  romaji = "tbd"
+  english = "I am studying Japanese now."
+
+[[activities]]
+id = "n4-29-habit-dialogue"
+type = "dialogue_branch"
+prompt = "Talk about your daily habits."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "Ken"
+
+    [activities.nodes.line]
+    kanji = "毎日、何をしていますか。"
+    hiragana = "まいにち、なにをしていますか。"
+    romaji = "mainichi , naniwo shiteimasuka."
+    english = "What do you do every day?"
+
+    [[activities.nodes.choices]]
+    id = "choice-study"
+    feedback = "Great habit!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "毎日、日本語を勉強しています。"
+      hiragana = "まいにち、にほんごをべんきょうしています。"
+      romaji = "mainichi , nihongo wo benkyou shiteimasu."
+      english = "I am studying Japanese every day."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+    [[activities.nodes.choices]]
+    id = "choice-sleep"
+    feedback = "Sounds relaxing!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "毎日、たくさん寝ています。"
+      hiragana = "まいにち、たくさんねています。"
+      romaji = "mainichi , takusan nete imasu."
+      english = "I sleep a lot every day."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Ken"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "そうですか。いいですね。"
+    hiragana = "そうですか。いいですね。"
+    romaji = "soudesuka. iidesune."
+    english = "I see. That's nice."
+
+[[activities]]
+id = "n4-29-experience-reading"
+type = "reading_matrix"
+prompt = "Read the passage and answer the question."
+
+  [[activities.passage]]
+  kanji = "私は毎日、七時に起きます。"
+  hiragana = "わたしはまいにち、しちじにおきます。"
+  romaji = "tbd"
+  english = "I wake up at 7 o'clock every day."
+
+  [[activities.passage]]
+  kanji = "朝ご飯を食べてから、学校へ行きます。"
+  hiragana = "あさごはんをたべてから、がっこうへいきます。"
+  romaji = "tbd"
+  english = "After eating breakfast, I go to school."
+
+  [[activities.passage]]
+  kanji = "日本へ行ったことがあります。"
+  hiragana = "にほんへいったことがあります。"
+  romaji = "tbd"
+  english = "I have been to Japan."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "Has the person been to Japan?"
+
+    [activities.questions.line]
+    kanji = "この人は日本へ行ったことがありますか。"
+    hiragana = "このひとはにほんへいったことがありますか。"
+    romaji = "tbd"
+    english = "Has this person been to Japan?"
+
+    [[activities.questions.options]]
+    id = "opt-yes"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "はい、あります。"
+      hiragana = "はい、あります。"
+      romaji = "tbd"
+      english = "Yes, they have."
+
+    [[activities.questions.options]]
+    id = "opt-no"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "いいえ、ありません。"
+      hiragana = "いいえ、ありません。"
+      romaji = "tbd"
+      english = "No, they haven't."
+
+[[activities]]
+id = "n4-29-routine-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I always study every day."'
+solutionTokenIds = [ "mainichi-itsumo", "benkyou-shite-imasu" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "毎日、いつも勉強しています。"
+  hiragana = "まいにち、いつもべんきょうしています。"
+  romaji = "tbd"
+  english = "I always study every day."
+
+  [[activities.tokens]]
+  id = "mainichi-itsumo"
+
+    [activities.tokens.line]
+    kanji = "毎日、いつも"
+    hiragana = "まいにち、いつも"
+    romaji = "tbd"
+    english = "Every day, always"
+
+  [[activities.tokens]]
+  id = "benkyou-shite-imasu"
+
+    [activities.tokens.line]
+    kanji = "勉強しています。"
+    hiragana = "べんきょうしています。"
+    romaji = "tbd"
+    english = "am studying."
+
+[[activities]]
+id = "n4-29-breakfast-builder"
+type = "sentence_builder"
+prompt = 'Build_ "Before eating breakfast, I drink water."'
+solutionTokenIds = [ "asagohan-mae-ni", "mizu-o-nomimasu" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "朝ご飯を食べるまえに、水を飲みます。"
+  hiragana = "あさごはんをたべるまえに、みずをのみます。"
+  romaji = "tbd"
+  english = "Before eating breakfast, I drink water."
+
+  [[activities.tokens]]
+  id = "asagohan-mae-ni"
+
+    [activities.tokens.line]
+    kanji = "朝ご飯を食べるまえに"
+    hiragana = "あさごはんをたべるまえに"
+    romaji = "tbd"
+    english = "Before eating breakfast"
+
+  [[activities.tokens]]
+  id = "mizu-o-nomimasu"
+
+    [activities.tokens.line]
+    kanji = "水を飲みます。"
+    hiragana = "みずをのみます。"
+    romaji = "tbd"
+    english = "I drink water."
+
+[[activities]]
+id = "n4-29-habit-choice-distractor"
+type = "multiple_choice"
+prompt = "Choose the sentence that describes an ongoing habit."
+
+  [[activities.options]]
+  id = "n4-29-habit-correct"
+  isCorrect = true
+  feedback = "Correct! ～ています can describe a habitual action."
+
+    [activities.options.choice]
+    kanji = "毎日、本を読んでいます。"
+    hiragana = "まいにち、ほんをよんでいます。"
+    romaji = "tbd"
+    english = "I read books every day."
+
+  [[activities.options]]
+  id = "n4-29-habit-distractor-1"
+  isCorrect = false
+  feedback = "This is past tense."
+
+    [activities.options.choice]
+    kanji = "毎日、本を読みました。"
+    hiragana = "まいにち、ほんをよみました。"
+    romaji = "tbd"
+    english = "I read books every day (past)."
+
+  [[activities.options]]
+  id = "n4-29-habit-distractor-2"
+  isCorrect = false
+  feedback = "While this works for habits, ～ています is more descriptive of an ongoing routine in this context."
+
+    [activities.options.choice]
+    kanji = "毎日、本を読みます。"
+    hiragana = "まいにち、ほんをよみます。"
+    romaji = "tbd"
+    english = "I read books every day (habitual/future)."
+
+[[activities]]
+id = "n4-29-experience-choice"
+type = "multiple_choice"
+prompt = 'Choose the correct way to say "I have been to Kyoto."'
+
+  [[activities.options]]
+  id = "n4-29-experience-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "京都へ行ったことがあります。"
+    hiragana = "きょうとへいったことがあります。"
+    romaji = "tbd"
+    english = "I have been to Kyoto."
+
+  [[activities.options]]
+  id = "n4-29-experience-distractor-1"
+  isCorrect = false
+  feedback = "This is just the past tense, not the experience form."
+
+    [activities.options.choice]
+    kanji = "京都へ行きました。"
+    hiragana = "きょうとへいきました。"
+    romaji = "tbd"
+    english = "I went to Kyoto."
+
+  [[activities.options]]
+  id = "n4-29-experience-distractor-2"
+  isCorrect = false
+  feedback = "This is ability, not experience."
+
+    [activities.options.choice]
+    kanji = "京都へ行くことができます。"
+    hiragana = "きょうとへいくことができます。"
+    romaji = "tbd"
+    english = "I can go to Kyoto."
+
+  [activities.listeningCue]
+  kanji = "京都へ行ったことがあります。"
+  hiragana = "きょうとへいったことがあります。"
+  romaji = "tbd"
+  english = "I have been to Kyoto."
+
+[[grammarDetails]]
+pattern = "～たことがあります"
+meaning = "Indicates that one has had a certain experience in the past."
+
+  [grammarDetails.example]
+  kanji = "日本へ行ったことがあります。"
+  hiragana = "にほんへいったことがあります。"
+  romaji = "tbd"
+  english = "I have been to Japan."
+
+[[grammarDetails]]
+pattern = "～まえに"
+meaning = "Indicates that one action happens before another."
+
+  [grammarDetails.example]
+  kanji = "寝るまえに、本を読みます。"
+  hiragana = "ねるまえに、ほんをよみます。"
+  romaji = "tbd"
+  english = "Before sleeping, I read a book."
+
+[[grammarDetails]]
+pattern = "～あとで"
+meaning = "Indicates that one action happens after another."
+
+  [grammarDetails.example]
+  kanji = "ご飯を食べたあとで、薬を飲みます。"
+  hiragana = "ごはんをたべたあとで、くすりをのみます。"
+  romaji = "tbd"
+  english = "After eating a meal, I take medicine."
+
+[[grammarDetails]]
+pattern = "～ています"
+meaning = "Describes a continuous action or a habitual state."
+
+  [grammarDetails.example]
+  kanji = "毎日、日本語を勉強しています。"
+  hiragana = "まいにち、にほんごをべんきょうしています。"
+  romaji = "tbd"
+  english = "I am studying Japanese every day."
+
+[[practiceLines]]
+kanji = "日本へ行ったことがあります。"
+hiragana = "にほんへいったことがあります。"
+romaji = "tbd"
+english = "I have been to Japan."
+
+[[practiceLines]]
+kanji = "ご飯を食べるまえに、手を洗います。"
+hiragana = "ごはんをたべるまえに、てをあらいます。"
+romaji = "tbd"
+english = "Before eating a meal, I wash my hands."
+
+[[practiceLines]]
+kanji = "仕事のあとで、買い物に行きます。"
+hiragana = "しごとのあとで、かいものにいきます。"
+romaji = "tbd"
+english = "After work, I go shopping."
+
+[[practiceLines]]
+kanji = "今、日本語を勉強しています。"
+hiragana = "いま、にほんごをべんきょうしています。"
+romaji = "tbd"
+english = "I am studying Japanese now."
+
+[[practiceLines]]
+kanji = "毎日、七時に起きます。"
+hiragana = "まいにち、しちじにおきます。"
+romaji = "tbd"
+english = "I wake up at 7 o'clock every day."
+
+[[practiceLines]]
+kanji = "寿司を食べたことがあります。"
+hiragana = "すしをたべたことがあります。"
+romaji = "tbd"
+english = "I have eaten sushi."
+
+[[practiceLines]]
+kanji = "寝るまえに、歯を磨きます。"
+hiragana = "ねるまえに、はをみがきます。"
+romaji = "tbd"
+english = "Before sleeping, I brush my teeth."
+
+[[practiceLines]]
+kanji = "学校へ行くまえに、朝ご飯を食べます。"
+hiragana = "がっこうへいくまえにあさごはんをたべます。"
+romaji = "tbd"
+english = "Before going to school, I eat breakfast."
+
+[[practiceLines]]
+kanji = "映画を見たあとで、カフェに行きました。"
+hiragana = "えいがをみたあとで、かふぇにいきました。"
+romaji = "tbd"
+english = "After watching a movie, I went to a cafe."
+
+[[practiceLines]]
+kanji = "彼は今、仕事をしています。"
+hiragana = "かれはいま、しごとをしています。"
+romaji = "tbd"
+english = "He is working now."

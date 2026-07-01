@@ -1,0 +1,498 @@
+id = "N4-97"
+level = "N4"
+title = "N4 Capstone: Conversational Independence (N4総合：会話の自立)"
+scenario = "A comprehensive review of N4 grammar and vocabulary through various conversational scenarios, testing your ability to navigate real-world situations."
+canDoStatements = [
+  "Successfully use various N4 grammar patterns in context.",
+  "Communicate effectively in travel, service, and social scenarios.",
+  "Demonstrate understanding of politeness and formal/informal nuances."
+]
+culturalNotes = [
+  "This capstone lesson combines all the N4 grammar points into practical, real-world conversations.",
+  "It's designed to test your ability to use multiple grammar patterns together in natural speech.",
+  "The ability to maintain conversation flow while using appropriate politeness levels is key."
+]
+grammarPoints = [ "～てもらいます", "～てはいけません", "～ばいいです" ]
+
+[[vocabulary]]
+kanji = "お世話"
+hiragana = "おせわ"
+romaji = "tbd"
+english = "favor, attention"
+
+[[vocabulary]]
+kanji = "頂く"
+hiragana = "いただく"
+romaji = "tbd"
+english = "to receive (humble)"
+
+[[vocabulary]]
+kanji = "禁止"
+hiragana = "きんし"
+romaji = "tbd"
+english = "prohibition"
+
+[[vocabulary]]
+kanji = "申し訳"
+hiragana = "もうしわけ"
+romaji = "tbd"
+english = "apology, regret"
+
+[[vocabulary]]
+kanji = "お礼"
+hiragana = "おれい"
+romaji = "tbd"
+english = "thanks, gratitude"
+
+[[activities]]
+id = "n4-capstone-favor-builder"
+type = "sentence_builder"
+prompt = 'Build_ the sentence "I received help/attention."'
+solutionTokenIds = [
+  "n4-capstone-favor-1",
+  "n4-capstone-favor-2",
+  "n4-capstone-favor-3",
+  "n4-capstone-favor-4"
+]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "お世話になってもらいました。"
+  hiragana = "おせわになってもらいました。"
+  romaji = "tbd"
+  english = "I received help/attention."
+
+  [[activities.tokens]]
+  id = "n4-capstone-favor-1"
+
+    [activities.tokens.line]
+    kanji = "お世話"
+    hiragana = "おせわ"
+    romaji = "tbd"
+    english = "favor, attention"
+
+  [[activities.tokens]]
+  id = "n4-capstone-favor-2"
+
+    [activities.tokens.line]
+    kanji = "に"
+    hiragana = "に"
+    romaji = "tbd"
+    english = "(particle)"
+
+  [[activities.tokens]]
+  id = "n4-capstone-favor-3"
+
+    [activities.tokens.line]
+    kanji = "なって"
+    hiragana = "なって"
+    romaji = "tbd"
+    english = "becoming"
+
+  [[activities.tokens]]
+  id = "n4-capstone-favor-4"
+
+    [activities.tokens.line]
+    kanji = "もらいました"
+    hiragana = "もらいました"
+    romaji = "tbd"
+    english = "received"
+
+  [[activities.tokens]]
+  id = "n4-capstone-favor-x"
+
+    [activities.tokens.line]
+    kanji = "です"
+    hiragana = "です"
+    romaji = "tbd"
+    english = "is"
+
+[[activities]]
+id = "n4-capstone-prohibition-builder"
+type = "sentence_builder"
+prompt = 'Build_ the sentence "You must not drink here."'
+solutionTokenIds = [
+  "n4-capstone-prohibition-1",
+  "n4-capstone-prohibition-2",
+  "n4-capstone-prohibition-3",
+  "n4-capstone-prohibition-4",
+  "n4-capstone-prohibition-5",
+  "n4-capstone-prohibition-6"
+]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "ここでは飲んではいけません。"
+  hiragana = "ここでは饮んではいけません。"
+  romaji = "tbd"
+  english = "You must not drink here."
+
+  [[activities.tokens]]
+  id = "n4-capstone-prohibition-1"
+
+    [activities.tokens.line]
+    kanji = "ここ"
+    hiragana = "ここ"
+    romaji = "tbd"
+    english = "here"
+
+  [[activities.tokens]]
+  id = "n4-capstone-prohibition-2"
+
+    [activities.tokens.line]
+    kanji = "で"
+    hiragana = "で"
+    romaji = "tbd"
+    english = "(particle)"
+
+  [[activities.tokens]]
+  id = "n4-capstone-prohibition-3"
+
+    [activities.tokens.line]
+    kanji = "は"
+    hiragana = "は"
+    romaji = "tbd"
+    english = "(particle)"
+
+  [[activities.tokens]]
+  id = "n4-capstone-prohibition-4"
+
+    [activities.tokens.line]
+    kanji = "飲ん"
+    hiragana = "饮ん"
+    romaji = "tbd"
+    english = "drink"
+
+  [[activities.tokens]]
+  id = "n4-capstone-prohibition-5"
+
+    [activities.tokens.line]
+    kanji = "では"
+    hiragana = "では"
+    romaji = "tbd"
+    english = "(particle)"
+
+  [[activities.tokens]]
+  id = "n4-capstone-prohibition-6"
+
+    [activities.tokens.line]
+    kanji = "いけません"
+    hiragana = "いけません"
+    romaji = "tbd"
+    english = "must not"
+
+  [[activities.tokens]]
+  id = "n4-capstone-prohibition-x"
+
+    [activities.tokens.line]
+    kanji = "。"
+    hiragana = "。"
+    romaji = "tbd"
+    english = "(punctuation)"
+
+[[activities]]
+id = "n4-capstone-suggestion-builder"
+type = "sentence_builder"
+prompt = 'Build_ the sentence "It would be good if you came early."'
+solutionTokenIds = [
+  "n4-capstone-suggestion-1",
+  "n4-capstone-suggestion-2",
+  "n4-capstone-suggestion-3",
+  "n4-capstone-suggestion-4"
+]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "早く来ればいいです。"
+  hiragana = "はやくきればいいです。"
+  romaji = "tbd"
+  english = "It would be good if you came early."
+
+  [[activities.tokens]]
+  id = "n4-capstone-suggestion-1"
+
+    [activities.tokens.line]
+    kanji = "早く"
+    hiragana = "はやく"
+    romaji = "tbd"
+    english = "early"
+
+  [[activities.tokens]]
+  id = "n4-capstone-suggestion-2"
+
+    [activities.tokens.line]
+    kanji = "来れば"
+    hiragana = "きれば"
+    romaji = "tbd"
+    english = "if you come"
+
+  [[activities.tokens]]
+  id = "n4-capstone-suggestion-3"
+
+    [activities.tokens.line]
+    kanji = "いい"
+    hiragana = "いい"
+    romaji = "tbd"
+    english = "good"
+
+  [[activities.tokens]]
+  id = "n4-capstone-suggestion-4"
+
+    [activities.tokens.line]
+    kanji = "です"
+    hiragana = "です"
+    romaji = "tbd"
+    english = "is"
+
+  [[activities.tokens]]
+  id = "n4-capstone-suggestion-x"
+
+    [activities.tokens.line]
+    kanji = "。"
+    hiragana = "。"
+    romaji = "tbd"
+    english = "(punctuation)"
+
+[[activities]]
+id = "n4-capstone-favor-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for expressing receiving a favor."
+
+  [activities.target]
+  kanji = "お世話になってもらいました。"
+  hiragana = "おせわになってもらいました。"
+  romaji = "tbd"
+  english = "I received help/attention."
+
+  [activities.beforeGap]
+  kanji = "お世話になって"
+  hiragana = "おせわになって"
+  romaji = "tbd"
+  english = "by being in your care"
+
+  [activities.afterGap]
+  kanji = "もらいました。"
+  hiragana = "もらいました。"
+  romaji = "tbd"
+  english = "received"
+
+  [[activities.choices]]
+  id = "n4-capstone-favor-particle-choice-0"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "に marks the direction or target of an action"
+  feedback = "Correct! に marks the target of the action."
+
+  [[activities.choices]]
+  id = "n4-capstone-favor-particle-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the direct object"
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-capstone-favor-particle-choice-2"
+  particle = "で"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "で marks the place or means"
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-capstone-favor-particle-choice-3"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject"
+  feedback = "N/A"
+
+[[activities]]
+id = "n4-capstone-prohibition-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for expressing prohibition."
+
+  [activities.target]
+  kanji = "ここでは飲んではいけません。"
+  hiragana = "ここでは饮んではいけません。"
+  romaji = "tbd"
+  english = "You must not drink here."
+
+  [activities.beforeGap]
+  kanji = "ここでは飲ん"
+  hiragana = "ここでは饮ん"
+  romaji = "tbd"
+  english = "here, you must not drink"
+
+  [activities.afterGap]
+  kanji = "ではいけません。"
+  hiragana = "ではいけません。"
+  romaji = "tbd"
+  english = "must not"
+
+  [[activities.choices]]
+  id = "n4-capstone-prohibition-particle-choice-0"
+  particle = "で"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "で marks the place where an action occurs"
+  feedback = "Correct! で marks the location."
+
+  [[activities.choices]]
+  id = "n4-capstone-prohibition-particle-choice-1"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に marks the direction or target"
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-capstone-prohibition-particle-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は marks the topic of a sentence"
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-capstone-prohibition-particle-choice-3"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject"
+  feedback = "N/A"
+
+[[activities]]
+id = "n4-capstone-suggestion-choice"
+type = "multiple_choice"
+prompt = 'Choose the natural way to say "It would be good if you came early."'
+
+  [[activities.options]]
+  id = "n4-capstone-suggestion-choice-correct"
+  isCorrect = true
+  feedback = "Correct! This uses the ～ればいい structure for suggesting a good outcome."
+
+    [activities.options.choice]
+    kanji = "早く来ればいいです。"
+    hiragana = "はやくきればいいです。"
+    romaji = "tbd"
+    english = "It would be good if you came early."
+
+  [[activities.options]]
+  id = "n4-capstone-suggestion-choice-distractor-1"
+  isCorrect = false
+  feedback = "This states a fact, not a suggestion."
+
+    [activities.options.choice]
+    kanji = "早く来ました。"
+    hiragana = "はやくきました。"
+    romaji = "tbd"
+    english = "You came early."
+
+  [[activities.options]]
+  id = "n4-capstone-suggestion-choice-distractor-2"
+  isCorrect = false
+  feedback = "This expresses a future action, not a suggestion."
+
+    [activities.options.choice]
+    kanji = "早く来ます。"
+    hiragana = "はやくきます。"
+    romaji = "tbd"
+    english = "You will come early."
+
+  [activities.listeningCue]
+  kanji = "早く来ればいいです。"
+  hiragana = "はやくきればいいです。"
+  romaji = "tbd"
+  english = "It would be good if you came early."
+
+[[grammarDetails]]
+pattern = "～てもらいます"
+meaning = "Receive a favor/action from someone else"
+
+  [grammarDetails.example]
+  kanji = "お世話になってもらいました。"
+  hiragana = "おせわになってもらいました。"
+  romaji = "tbd"
+  english = "I received help/attention."
+
+[[grammarDetails]]
+pattern = "～てはいけません"
+meaning = "Must not do something (prohibition)"
+
+  [grammarDetails.example]
+  kanji = "ここでは飲んではいけません。"
+  hiragana = "ここでは饮んではいけません。"
+  romaji = "tbd"
+  english = "You must not drink here."
+
+[[grammarDetails]]
+pattern = "～ばいいです"
+meaning = "It would be good if..."
+
+  [grammarDetails.example]
+  kanji = "早く来ればいいです。"
+  hiragana = "はやくきればいいです。"
+  romaji = "tbd"
+  english = "It would be good if you came early."
+
+[[practiceLines]]
+kanji = "お世話になってもらいました。"
+hiragana = "おせわになってもらいました。"
+romaji = "tbd"
+english = "I received help/attention."
+
+[[practiceLines]]
+kanji = "ここでは飲んではいけません。"
+hiragana = "ここでは饮んではいけません。"
+romaji = "tbd"
+english = "You must not drink here."
+
+[[practiceLines]]
+kanji = "早く来ればいいです。"
+hiragana = "はやくきればいいです。"
+romaji = "tbd"
+english = "It would be good if you came early."
+
+[[practiceLines]]
+kanji = "お礼を申し上げます。"
+hiragana = "おれいをもうしあげます。"
+romaji = "tbd"
+english = "I express my gratitude."
+
+[[practiceLines]]
+kanji = "お世話になります。"
+hiragana = "おせわになります。"
+romaji = "tbd"
+english = "I am in your care."
+
+[[practiceLines]]
+kanji = "お手数をおかけします。"
+hiragana = "おてすうをおかけします。"
+romaji = "tbd"
+english = "I am troubling you."
+
+[[practiceLines]]
+kanji = "ごめんください。"
+hiragana = "ごめんください。"
+romaji = "tbd"
+english = "Please excuse me."
+
+[[practiceLines]]
+kanji = "すみません、ちょっと。"
+hiragana = "すみません、ちょっと。"
+romaji = "tbd"
+english = "Excuse me, please."
+
+[[practiceLines]]
+kanji = "ちょっと待ってください。"
+hiragana = "ちょっとまってください。"
+romaji = "tbd"
+english = "Please wait a moment."
+
+[[practiceLines]]
+kanji = "お願いします。"
+hiragana = "おねがいします。"
+romaji = "tbd"
+english = "Please."

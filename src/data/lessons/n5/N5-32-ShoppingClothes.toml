@@ -1,0 +1,651 @@
+id = "N5-32"
+level = "N5"
+title = "Shopping for Clothes (服を買う)"
+scenario = "Buying clothes and describing their size."
+canDoStatements = [
+  "Identify common clothing items.",
+  "Use \"～を買います\" to describe buying something.",
+  "Use adjectives to describe size."
+]
+culturalNotes = [
+  "In Japan, when shopping, you might use \"sumimasen\" to call a shop assistant."
+]
+grammarPoints = [ "～を買います" ]
+
+[[vocabulary]]
+kanji = "服"
+hiragana = "ふく"
+romaji = "fuku"
+english = "clothes"
+
+[[vocabulary]]
+kanji = "シャツ"
+hiragana = "しゃつ"
+romaji = "shatsu"
+english = "shirt"
+
+[[vocabulary]]
+kanji = "靴"
+hiragana = "くつ"
+romaji = "kutsu"
+english = "shoes"
+
+[[vocabulary]]
+kanji = "大きい"
+hiragana = "おおきい"
+romaji = "ookii"
+english = "big"
+
+[[vocabulary]]
+kanji = "小さい"
+hiragana = "ちいさい"
+romaji = "chiisai"
+english = "small"
+
+[[vocabulary]]
+kanji = "買う"
+hiragana = "かう"
+romaji = "kau"
+english = "to buy"
+
+[[vocabulary]]
+kanji = "パンツ"
+hiragana = "ぱんつ"
+romaji = "pantsu"
+english = "pants"
+
+[[vocabulary]]
+kanji = "スカート"
+hiragana = "すかーと"
+romaji = "sukaato"
+english = "skirt"
+
+[[vocabulary]]
+kanji = "帽子"
+hiragana = "ぼうし"
+romaji = "boushi"
+english = "hat"
+
+[[vocabulary]]
+kanji = "青い"
+hiragana = "あおい"
+romaji = "aoi"
+english = "blue"
+
+[[vocabulary]]
+kanji = "赤い"
+hiragana = "あかい"
+romaji = "akai"
+english = "red"
+
+[[vocabulary]]
+kanji = "黒い"
+hiragana = "くろい"
+romaji = "kuroi"
+english = "black"
+
+[[vocabulary]]
+kanji = "白い"
+hiragana = "しろい"
+romaji = "shiroi"
+english = "white"
+
+[[vocabulary]]
+kanji = "これ"
+hiragana = "これ"
+romaji = "kore"
+english = "this"
+
+[[vocabulary]]
+kanji = "それ"
+hiragana = "それ"
+romaji = "sore"
+english = "that"
+
+[[vocabulary]]
+kanji = "あれ"
+hiragana = "あれ"
+romaji = "are"
+english = "that over there"
+
+[[vocabulary]]
+kanji = "いくら"
+hiragana = "いくら"
+romaji = "ikura"
+english = "how much"
+
+[[vocabulary]]
+kanji = "です"
+hiragana = "です"
+romaji = "desu"
+english = "is"
+
+[[activities]]
+id = "n5-32-buy-choice"
+type = "multiple_choice"
+prompt = 'Which sentence means "I buy clothes"?'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct! (服) is the object and (を買います) is the verb for buying."
+
+    [activities.options.choice]
+    kanji = "服を買います。"
+    hiragana = "ふくをかいます。"
+    romaji = "fuku wo kai masu."
+    english = "I buy clothes."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect. Use (買います) instead of (します)."
+
+    [activities.options.choice]
+    kanji = "服をします。"
+    hiragana = "ふくをします。"
+    romaji = "fuku woshimasu."
+    english = "I do clothes."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect. This implies the clothes are doing the buying."
+
+    [activities.options.choice]
+    kanji = "服が買います。"
+    hiragana = "ふくがかいます。"
+    romaji = "fuku ga kai masu."
+    english = "Clothes buy."
+
+[[activities]]
+id = "n5-32-shirt-builder"
+type = "sentence_builder"
+prompt = 'Build_ the sentence_ "I buy a shirt."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct! You successfully built the sentence for buying a shirt."
+
+  [activities.target]
+  kanji = "シャツを買います。"
+  hiragana = "しゃつをかいます。"
+  romaji = "shatsu wo kai masu."
+  english = "I buy a shirt."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "シャツを"
+    hiragana = "しゃつを"
+    romaji = "shatsu wo"
+    english = "shirt (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "買います"
+    hiragana = "かいます"
+    romaji = "kai masu"
+    english = "buy"
+
+[[activities]]
+id = "n5-32-pants-builder"
+type = "sentence_builder"
+prompt = 'Build_ the sentence_ "I buy pants."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "パンツを買います。"
+  hiragana = "ぱんつをかいます。"
+  romaji = "pantsu wo kai masu."
+  english = "I buy pants."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "パンツを"
+    hiragana = "ぱんつを"
+    romaji = "pantsu wo"
+    english = "pants (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "買います"
+    hiragana = "かいます"
+    romaji = "kai masu"
+    english = "buy"
+
+[[activities]]
+id = "n5-32-skirt-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that says "I buy a skirt."'
+
+  [[activities.options]]
+  id = "n5-32-skirt-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "スカートを買います。"
+    hiragana = "すかーとをかいます。"
+    romaji = "sukaato wo kai masu."
+    english = "I buy a skirt."
+
+  [[activities.options]]
+  id = "n5-32-skirt-distractor-1"
+  isCorrect = false
+  feedback = "Using (は) instead of (を) changes the focus."
+
+    [activities.options.choice]
+    kanji = "スカートは買います。"
+    hiragana = "すかーとはかいます。"
+    romaji = "sukaato ha kai masu."
+    english = "As for the skirt, I buy it."
+
+  [[activities.options]]
+  id = "n5-32-skirt-distractor-2"
+  isCorrect = false
+  feedback = "This is a question."
+
+    [activities.options.choice]
+    kanji = "スカートを買いますか。"
+    hiragana = "すかーとはかいまか。"
+    romaji = "sukaato wo kai masuka."
+    english = "Do you buy a skirt?"
+
+[[activities]]
+id = "n5-32-blue-shirt-builder"
+type = "sentence_builder"
+prompt = 'Build_ the sentence_ "I buy a blue shirt."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "青いシャツを買います。"
+  hiragana = "あおいしゃつをかいます。"
+  romaji = "aoi shatsu wo kai masu."
+  english = "I buy a blue shirt."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "青い"
+    hiragana = "あおい"
+    romaji = "aoi"
+    english = "blue"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "シャツを"
+    hiragana = "しゃつを"
+    romaji = "shatsu wo"
+    english = "shirt (object)"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "買います"
+    hiragana = "かいます"
+    romaji = "kai masu"
+    english = "buy"
+
+[[activities]]
+id = "n5-32-red-shoes-builder"
+type = "sentence_builder"
+prompt = 'Build_ the sentence_ "I buy red shoes."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "赤い靴を買います。"
+  hiragana = "あかいくつをかいます。"
+  romaji = "akaikutsu wo kai masu."
+  english = "I buy red shoes."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "赤い"
+    hiragana = "あかい"
+    romaji = "akai"
+    english = "red"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "靴を"
+    hiragana = "くつを"
+    romaji = "kutsu wo"
+    english = "shoes (object)"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "買います"
+    hiragana = "かいます"
+    romaji = "kai masu"
+    english = "buy"
+
+[[activities]]
+id = "n5-32-black-clothes-choice"
+type = "multiple_choice"
+prompt = 'Which sentence says "I buy black clothes"?'
+
+  [[activities.options]]
+  id = "n5-32-black-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "黒い服を買います。"
+    hiragana = "くろいふくをかいます。"
+    romaji = "kuroi fuku wo kai masu."
+    english = "I buy black clothes."
+
+  [[activities.options]]
+  id = "n5-32-black-distractor-1"
+  isCorrect = false
+  feedback = "This is a statement of being."
+
+    [activities.options.choice]
+    kanji = "黒い服です。"
+    hiragana = "くろいふくです。"
+    romaji = "kuroi fuku desu."
+    english = "It is black clothes."
+
+  [[activities.options]]
+  id = "n5-32-black-distractor-2"
+  isCorrect = false
+  feedback = "This is a question."
+
+    [activities.options.choice]
+    kanji = "黒い服を買いますか。"
+    hiragana = "くろいふくをかいまか。"
+    romaji = "kuroi fuku wo kai masuka."
+    english = "Do you buy black clothes?"
+
+[[activities]]
+id = "n5-32-white-shirt-choice"
+type = "multiple_choice"
+prompt = 'Choose "I buy a white shirt."'
+
+  [[activities.options]]
+  id = "n5-32-white-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "白いシャツを買います。"
+    hiragana = "しろいしゃつをかいます。"
+    romaji = "shiroi shatsu wo kai masu."
+    english = "I buy a white shirt."
+
+  [[activities.options]]
+  id = "n5-32-white-distractor-1"
+  isCorrect = false
+  feedback = "This is a statement of being."
+
+    [activities.options.choice]
+    kanji = "白いシャツです。"
+    hiragana = "しろいしゃつです。"
+    romaji = "shiroi shatsu desu."
+    english = "It is a white shirt."
+
+  [[activities.options]]
+  id = "n5-32-white-distractor-2"
+  isCorrect = false
+  feedback = "This describes the shirt, but doesn't say you buy it."
+
+    [activities.options.choice]
+    kanji = "シャツは白いです。"
+    hiragana = "しゃつはしろいです。"
+    romaji = "shatsu ha shiroi desu."
+    english = "The shirt is white."
+
+[[activities]]
+id = "n5-32-this-builder"
+type = "sentence_builder"
+prompt = 'Build_ the sentence_ "I buy this."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "これを買います。"
+  hiragana = "これをかいます。"
+  romaji = "korewo kai masu."
+  english = "I buy this."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "これを"
+    hiragana = "これを"
+    romaji = "korewo"
+    english = "this (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "買います"
+    hiragana = "かいます"
+    romaji = "kai masu"
+    english = "buy"
+
+[[activities]]
+id = "n5-32-that-choice"
+type = "multiple_choice"
+prompt = 'Which one says "I buy that"?'
+
+  [[activities.options]]
+  id = "n5-32-sore-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "それを買います。"
+    hiragana = "それをかいます。"
+    romaji = "sorewo kai masu."
+    english = "I buy that."
+
+  [[activities.options]]
+  id = "n5-32-sore-distractor-1"
+  isCorrect = false
+  feedback = 'This says "this".'
+
+    [activities.options.choice]
+    kanji = "これを買います。"
+    hiragana = "これをかいます。"
+    romaji = "korewo kai masu."
+    english = "I buy this."
+
+  [[activities.options]]
+  id = "n5-32-sore-distractor-2"
+  isCorrect = false
+  feedback = 'This says "that over there".'
+
+    [activities.options.choice]
+    kanji = "あれを買います。"
+    hiragana = "あれをかいます。"
+    romaji = "arewo kai masu."
+    english = "I buy that over there."
+
+[[activities]]
+id = "n5-32-how-much-sniper"
+type = "particle_sniper"
+prompt = "Select the correct word."
+
+  [activities.target]
+  kanji = "これはいくらですか。"
+  hiragana = "これはいくらですか。"
+  romaji = "korehaikuradesuka."
+  english = "How much is this?"
+
+  [activities.beforeGap]
+  kanji = "これ"
+  hiragana = "これ"
+  romaji = "kore"
+  english = "this"
+
+  [activities.afterGap]
+  kanji = "ですか。"
+  hiragana = "ですか。"
+  romaji = "desuka."
+  english = "is it?"
+
+  [[activities.choices]]
+  id = "n5-32-sniper-ikura"
+  particle = "いくら"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "いくら is used for asking price."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n5-32-sniper-nani"
+  particle = "何"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "何 means what, not how much."
+  feedback = "Not quite."
+
+  [[activities.choices]]
+  id = "n5-32-sniper-doko"
+  particle = "どこ"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "どこ means where."
+  feedback = "Try again."
+
+[[activities]]
+id = "n5-32-size-choice"
+type = "multiple_choice"
+prompt = 'Choose "The shoes are big."'
+
+  [[activities.options]]
+  id = "n5-32-size-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "靴は大きいです。"
+    hiragana = "くつはおおきいです。"
+    romaji = "kutsu ha ookii desu."
+    english = "The shoes are big."
+
+  [[activities.options]]
+  id = "n5-32-size-distractor-1"
+  isCorrect = false
+  feedback = "This says you buy them."
+
+    [activities.options.choice]
+    kanji = "靴を買います。"
+    hiragana = "くつをかいます。"
+    romaji = "kutsu wo kai masu."
+    english = "I buy shoes."
+
+  [[activities.options]]
+  id = "n5-32-size-distractor-2"
+  isCorrect = false
+  feedback = "This says they are small."
+
+    [activities.options.choice]
+    kanji = "靴は小さいです。"
+    hiragana = "くつはちいさいです。"
+    romaji = "kutsu ha chiisai desu."
+    english = "The shoes are small."
+
+[[grammarDetails]]
+pattern = "～を買います"
+meaning = "To buy [something]."
+
+  [grammarDetails.example]
+  kanji = "服を買います。"
+  hiragana = "ふくをかいます。"
+  romaji = "fuku wo kai masu."
+  english = "I buy clothes."
+
+[[practiceLines]]
+kanji = "シャツを買います。"
+hiragana = "しゃつをかいます。"
+romaji = "shatsu wo kai masu."
+english = "I buy a shirt."
+
+[[practiceLines]]
+kanji = "大きい靴を買います。"
+hiragana = "おおきいくつをかいます。"
+romaji = "ookii kutsu wo kai masu."
+english = "I buy big shoes."
+
+[[practiceLines]]
+kanji = "パンツを買います。"
+hiragana = "ぱんつをかいます。"
+romaji = "pantsu wo kai masu."
+english = "I buy pants."
+
+[[practiceLines]]
+kanji = "スカートを買います。"
+hiragana = "すかーとをかいます。"
+romaji = "sukaato wo kai masu."
+english = "I buy a skirt."
+
+[[practiceLines]]
+kanji = "帽子を買います。"
+hiragana = "ぼうしをかいます。"
+romaji = "boushi wo kai masu."
+english = "I buy a hat."
+
+[[practiceLines]]
+kanji = "青いシャツを買います。"
+hiragana = "あおいしゃつをかいます。"
+romaji = "aoi shatsu wo kai masu."
+english = "I buy a blue shirt."
+
+[[practiceLines]]
+kanji = "赤い靴を買います。"
+hiragana = "あかいくつをかいます。"
+romaji = "akaikutsu wo kai masu."
+english = "I buy red shoes."
+
+[[practiceLines]]
+kanji = "黒い服を買います。"
+hiragana = "くろいふくをかいます。"
+romaji = "kuroi fuku wo kai masu."
+english = "I buy black clothes."
+
+[[practiceLines]]
+kanji = "白いシャツを買います。"
+hiragana = "しろいしゃつをかいます。"
+romaji = "shiroi shatsu wo kai masu."
+english = "I buy a white shirt."
+
+[[practiceLines]]
+kanji = "これを買います。"
+hiragana = "これをかいます。"
+romaji = "korewo kai masu."
+english = "I buy this."
+
+[[practiceLines]]
+kanji = "それを買います。"
+hiragana = "それをかいます。"
+romaji = "sorewo kai masu."
+english = "I buy that."
+
+[[practiceLines]]
+kanji = "あれを買います。"
+hiragana = "あれをかいます。"
+romaji = "arewo kai masu."
+english = "I buy that over there."

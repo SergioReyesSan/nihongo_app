@@ -1,0 +1,732 @@
+id = "N3-31"
+level = "N3"
+title = "Shopping at a Department Store (百貨店で買い物)"
+scenario = "A learner is shopping at a department store, asking for assistance, inquiring about prices, and comparing products."
+canDoStatements = [
+  "Ask for help or assistance at a department store.",
+  "Inquire about product prices and availability.",
+  "Compare different products or items.",
+  "Make requests for specific items or sizes.",
+  "Negotiate or discuss payment methods."
+]
+culturalNotes = [
+  "Department stores in Japan often have knowledgeable staff who provide assistance.",
+  "It's common for staff to greet customers upon entering the store.",
+  "Stores may have different sections for different types of products.",
+  "Japanese customers may ask many questions before making a purchase.",
+  "Prices are often displayed, but staff may be needed to provide detailed information."
+]
+
+[[vocabulary]]
+kanji = "買い物"
+hiragana = "かいもの"
+romaji = "tbd"
+english = "shopping"
+
+[[vocabulary]]
+kanji = "買う"
+hiragana = "かう"
+romaji = "tbd"
+english = "to buy"
+
+[[vocabulary]]
+kanji = "売り物"
+hiragana = "うりもの"
+romaji = "tbd"
+english = "item for sale"
+
+[[vocabulary]]
+kanji = "価格"
+hiragana = "かかく"
+romaji = "tbd"
+english = "price"
+
+[[vocabulary]]
+kanji = "値段"
+hiragana = "ねだん"
+romaji = "tbd"
+english = "price"
+
+[[vocabulary]]
+kanji = "サイズ"
+hiragana = "サイズ"
+romaji = "tbd"
+english = "size"
+
+[[vocabulary]]
+kanji = "色"
+hiragana = "いろ"
+romaji = "tbd"
+english = "color"
+
+[[vocabulary]]
+kanji = "布地"
+hiragana = "ぬのじ"
+romaji = "tbd"
+english = "fabric"
+
+[[vocabulary]]
+kanji = "お試し"
+hiragana = "おためし"
+romaji = "tbd"
+english = "try on"
+
+[[vocabulary]]
+kanji = "お試しに"
+hiragana = "おためしに"
+romaji = "tbd"
+english = "for trying on"
+
+[[vocabulary]]
+kanji = "お試し用"
+hiragana = "おためしよう"
+romaji = "tbd"
+english = "for trying on"
+
+[[vocabulary]]
+kanji = "お試し用に"
+hiragana = "おためしように"
+romaji = "tbd"
+english = "for trying on"
+
+[[vocabulary]]
+kanji = "お試し用に"
+hiragana = "おためしように"
+romaji = "tbd"
+english = "for trying on"
+
+[[vocabulary]]
+kanji = "お試し用に"
+hiragana = "おためしように"
+romaji = "tbd"
+english = "for trying on"
+
+[[vocabulary]]
+kanji = "お試し用に"
+hiragana = "おためしように"
+romaji = "tbd"
+english = "for trying on"
+
+[[activities]]
+id = "n3-31-shopping-mc"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "After buying, I go home."'
+
+  [[activities.options]]
+  id = "opt-correct"
+  isCorrect = true
+  feedback = "Correct. ～てから indicates sequence of actions."
+
+    [activities.options.choice]
+    kanji = "買ってから、帰ります。"
+    hiragana = "かってから、かえります。"
+    romaji = "tbd"
+    english = "After buying, I go home."
+
+  [[activities.options]]
+  id = "opt-distractor-1"
+  isCorrect = false
+  feedback = "This is just a simple statement without showing the sequence."
+
+    [activities.options.choice]
+    kanji = "買います。"
+    hiragana = "かいます。"
+    romaji = "tbd"
+    english = "I buy."
+
+  [[activities.options]]
+  id = "opt-distractor-2"
+  isCorrect = false
+  feedback = "This doesn't use the correct ～てから pattern."
+
+    [activities.options.choice]
+    kanji = "買って帰ります。"
+    hiragana = "かってかえります。"
+    romaji = "tbd"
+    english = "Buying and going home."
+
+[[activities]]
+id = "n3-31-price-inquiry-sb"
+type = "sentence_builder"
+prompt = 'Build a sentence meaning "Please tell me the price."'
+solutionTokenIds = [ "kakaku-wo", "oshiete-kudasai" ]
+feedback = "Perfect! This uses the proper request pattern."
+
+  [activities.target]
+  kanji = "価格を教えてください。"
+  hiragana = "かかくをおしえてください。"
+  romaji = "tbd"
+  english = "Please tell me the price."
+
+  [[activities.tokens]]
+  id = "kakaku-wo"
+
+    [activities.tokens.line]
+    kanji = "価格を"
+    hiragana = "かかくを"
+    romaji = "tbd"
+    english = "price (object)"
+
+  [[activities.tokens]]
+  id = "oshiete-kudasai"
+
+    [activities.tokens.line]
+    kanji = "教えてください"
+    hiragana = "おしえてください"
+    romaji = "tbd"
+    english = "please tell me"
+
+[[activities]]
+id = "n3-31-price-prohibition-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Price [gap] to tell)."
+
+  [activities.target]
+  kanji = "価格を教えてください。"
+  hiragana = "かかくをおしえてください。"
+  romaji = "tbd"
+  english = "Please tell me the price."
+
+  [activities.beforeGap]
+  kanji = "価格"
+  hiragana = "かかく"
+  romaji = "tbd"
+  english = "price"
+
+  [activities.afterGap]
+  kanji = "を教えてください。"
+  hiragana = "をおしえてください。"
+  romaji = "tbd"
+  english = "tell me (polite)"
+
+  [[activities.choices]]
+  id = "n3-31-price-prohibition-ps-choice-0"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object of the action."
+  feedback = "Correct! ～を is used for the object being told."
+
+  [[activities.choices]]
+  id = "n3-31-price-prohibition-ps-choice-1"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is telling, not what is being told."
+
+  [[activities.choices]]
+  id = "n3-31-price-prohibition-ps-choice-2"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に marks direction or target."
+  feedback = "Incorrect. に would indicate direction or target of the action."
+
+[[activities]]
+id = "n3-31-store-dialogue"
+type = "dialogue_branch"
+prompt = "You are shopping in a department store. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "買ってから、帰ります。"
+    hiragana = "かってから、かえります。"
+    romaji = "katte kara, kaerimasu."
+    english = "After buying, I go home."
+
+    [[activities.nodes.choices]]
+    id = "choice-buy"
+    feedback = "Good! You're making a purchase."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "買います。"
+      hiragana = "かいます。"
+      romaji = "kaimasu."
+      english = "I buy."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+    [[activities.nodes.choices]]
+    id = "choice-please"
+    feedback = "Good! You're being polite."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "お願いします。"
+      hiragana = "おねがいします。"
+      romaji = "onegai shimasu."
+      english = "Please."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Store staff"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "了解しました。お買い上げありがとうございます。"
+    hiragana = "りょうかいしました。おかいあげありがとうごさいます。"
+    romaji = "ryoukai shimashita. okaiage arigatou gozaimasu."
+    english = "Understood. Thank you for your purchase."
+
+[[activities]]
+id = "n3-31-size-request-mc"
+type = "multiple_choice"
+prompt = "Which sentence correctly uses ～てから?"
+
+  [[activities.options]]
+  id = "opt-correct"
+  isCorrect = true
+  feedback = "Correct! ～てから indicates sequence of actions."
+
+    [activities.options.choice]
+    kanji = "買ってから、帰ります。"
+    hiragana = "かってから、かえります。"
+    romaji = "tbd"
+    english = "After buying, I go home."
+
+  [[activities.options]]
+  id = "opt-distractor-1"
+  isCorrect = false
+  feedback = "This is just a simple statement without showing the sequence."
+
+    [activities.options.choice]
+    kanji = "買います。"
+    hiragana = "かいます。"
+    romaji = "tbd"
+    english = "I buy."
+
+  [[activities.options]]
+  id = "opt-distractor-2"
+  isCorrect = false
+  feedback = "This doesn't use the correct ～てから pattern."
+
+    [activities.options.choice]
+    kanji = "買って帰ります。"
+    hiragana = "かってかえります。"
+    romaji = "tbd"
+    english = "Buying and going home."
+
+[[activities]]
+id = "n3-31-shopping-hungry-dialogue"
+type = "dialogue_branch"
+prompt = "You are asking for help with shopping. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "価格を教えてください。"
+    hiragana = "かかくをおしえてください。"
+    romaji = "kakaku wo oshiete kudasai."
+    english = "Please tell me the price."
+
+    [[activities.nodes.choices]]
+    id = "choice-price"
+    feedback = "Good! You're asking about size."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "サイズを教えてください。"
+      hiragana = "サイズをおしえてください。"
+      romaji = "saizu wo oshiete kudasai."
+      english = "Please tell me the size."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-color"
+    feedback = "Good! You're asking about color."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "色を教えてください。"
+      hiragana = "いろをおしえてください。"
+      romaji = "iro wo oshiete kudasai."
+      english = "Please tell me the color."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Store staff"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "お探しの商品はありますか？"
+    hiragana = "おさがしのしょうひんはありますか？"
+    romaji = "osagashi no shouhin wa arimasu ka?"
+    english = "Do you have the product you're looking for?"
+
+[[activities]]
+id = "n3-31-shopping-sb"
+type = "sentence_builder"
+prompt = 'Build a sentence meaning "I buy."'
+solutionTokenIds = [ "kaimasu" ]
+feedback = "Perfect! This is the basic form for buying."
+
+  [activities.target]
+  kanji = "買います。"
+  hiragana = "かいます。"
+  romaji = "tbd"
+  english = "I buy."
+
+  [[activities.tokens]]
+  id = "kaimasu"
+
+    [activities.tokens.line]
+    kanji = "買います"
+    hiragana = "かいます"
+    romaji = "tbd"
+    english = "I buy"
+
+[[activities]]
+id = "n3-31-shopping-reading-rm"
+type = "reading_matrix"
+prompt = "Match the terms with their descriptions."
+
+  [[activities.passage]]
+  kanji = "買ってから、帰ります。"
+  hiragana = "かってから、かえります。"
+  romaji = "tbd"
+  english = "After buying, I go home."
+
+  [[activities.passage]]
+  kanji = "これも食べてもいいです。"
+  hiragana = "これもたべてもいいです。"
+  romaji = "tbd"
+  english = "It is okay to eat this too."
+
+  [[activities.passage]]
+  kanji = "食べてはいけません。"
+  hiragana = "たべてはいけません。"
+  romaji = "tbd"
+  english = "You must not eat."
+
+  [[activities.passage]]
+  kanji = "価格を教えてください。"
+  hiragana = "かかくをおしえてください。"
+  romaji = "tbd"
+  english = "Please tell me the price."
+
+  [[activities.questions]]
+  id = "q-shopping"
+  prompt = "Which term refers to shopping?"
+
+    [activities.questions.line]
+    kanji = "買ってから、帰ります。"
+    hiragana = "かってから、かえります。"
+    romaji = "tbd"
+    english = "After buying, I go home."
+
+    [[activities.questions.options]]
+    id = "opt-shopping"
+    isCorrect = true
+    feedback = "Correct! This refers to the act of shopping."
+
+      [activities.questions.options.choice]
+      kanji = "買ってから、帰ります。"
+      hiragana = "かってから、かえります。"
+      romaji = "tbd"
+      english = "After buying, I go home."
+
+    [[activities.questions.options]]
+    id = "opt-permission"
+    isCorrect = false
+    feedback = "This refers to permission, not shopping."
+
+      [activities.questions.options.choice]
+      kanji = "これも食べてもいいです。"
+      hiragana = "これもたべてもいいです。"
+      romaji = "tbd"
+      english = "It is okay to eat this too."
+
+  [[activities.questions]]
+  id = "q-price"
+  prompt = "Which term expresses price inquiry?"
+
+    [activities.questions.line]
+    kanji = "価格を教えてください。"
+    hiragana = "かかくをおしえてください。"
+    romaji = "tbd"
+    english = "Please tell me the price."
+
+    [[activities.questions.options]]
+    id = "opt-price"
+    isCorrect = true
+    feedback = "Correct! This expresses asking about price."
+
+      [activities.questions.options.choice]
+      kanji = "価格を教えてください。"
+      hiragana = "かかくをおしえてください。"
+      romaji = "tbd"
+      english = "Please tell me the price."
+
+    [[activities.questions.options]]
+    id = "opt-buy"
+    isCorrect = false
+    feedback = "This expresses buying, not asking about price."
+
+      [activities.questions.options.choice]
+      kanji = "買います。"
+      hiragana = "かいます。"
+      romaji = "tbd"
+      english = "I buy."
+
+[[activities]]
+id = "n3-31-store-size-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Size [gap] to tell)."
+
+  [activities.target]
+  kanji = "サイズを教えてください。"
+  hiragana = "サイズをおしえてください。"
+  romaji = "tbd"
+  english = "Please tell me the size."
+
+  [activities.beforeGap]
+  kanji = "サイズ"
+  hiragana = "サイズ"
+  romaji = "tbd"
+  english = "size"
+
+  [activities.afterGap]
+  kanji = "を教えてください。"
+  hiragana = "をおしえてください。"
+  romaji = "tbd"
+  english = "tell me (polite)"
+
+  [[activities.choices]]
+  id = "n3-31-store-size-ps-choice-0"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object of the action."
+  feedback = "Correct! ～を is used for the object being told."
+
+  [[activities.choices]]
+  id = "n3-31-store-size-ps-choice-1"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is telling, not what is being told."
+
+  [[activities.choices]]
+  id = "n3-31-store-size-ps-choice-2"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に marks direction or target."
+  feedback = "Incorrect. に would indicate direction or target of the action."
+
+[[activities]]
+id = "n3-31-store-price-mc"
+type = "multiple_choice"
+prompt = "What does 価格を教えてください mean?"
+
+  [[activities.options]]
+  id = "opt-price"
+  isCorrect = true
+  feedback = "Correct! This expresses asking for the price."
+
+    [activities.options.choice]
+    kanji = "価格を教えてください"
+    hiragana = "かかくをおしえてください"
+    romaji = "tbd"
+    english = "Please tell me the price"
+
+  [[activities.options]]
+  id = "opt-buy"
+  isCorrect = false
+  feedback = "This expresses buying, not asking for price."
+
+    [activities.options.choice]
+    kanji = "買います"
+    hiragana = "かいます"
+    romaji = "tbd"
+    english = "I buy"
+
+  [[activities.options]]
+  id = "opt-size"
+  isCorrect = false
+  feedback = "This expresses asking for size, not price."
+
+    [activities.options.choice]
+    kanji = "サイズを教えてください"
+    hiragana = "サイズをおしえてください"
+    romaji = "tbd"
+    english = "Please tell me the size"
+
+[[grammarDetails]]
+pattern = "～てはいけません"
+meaning = "Used to express that an action is not allowed or forbidden."
+
+  [grammarDetails.example]
+  kanji = "食べてはいけません。"
+  hiragana = "たべてはいけません。"
+  romaji = "tbd"
+  english = "You must not eat."
+
+[[grammarDetails]]
+pattern = "～てもいいです"
+meaning = "Indicates permission to do something."
+
+  [grammarDetails.example]
+  kanji = "これも食べてもいいです。"
+  hiragana = "これもたべてもいいです。"
+  romaji = "tbd"
+  english = "It is okay to eat this too."
+
+[[grammarDetails]]
+pattern = "～てから"
+meaning = "Indicates that one action happens after another action."
+
+  [grammarDetails.example]
+  kanji = "買ってから、帰ります。"
+  hiragana = "かってから、かえります。"
+  romaji = "tbd"
+  english = "After buying, I go home."
+
+[[practiceLines]]
+kanji = "買ってから、帰ります。"
+hiragana = "かってから、かえります。"
+romaji = "tbd"
+english = "After buying, I go home."
+
+[[practiceLines]]
+kanji = "これも食べてもいいです。"
+hiragana = "これもたべてもいいです。"
+romaji = "tbd"
+english = "It is okay to eat this too."
+
+[[practiceLines]]
+kanji = "食べてはいけません。"
+hiragana = "たべてはいけません。"
+romaji = "tbd"
+english = "You must not eat."
+
+[[practiceLines]]
+kanji = "価格を教えてください。"
+hiragana = "かかくをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the price."
+
+[[practiceLines]]
+kanji = "サイズを教えてください。"
+hiragana = "サイズをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the size."
+
+[[practiceLines]]
+kanji = "色を教えてください。"
+hiragana = "いろをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the color."
+
+[[practiceLines]]
+kanji = "お試しにします。"
+hiragana = "おためしにします。"
+romaji = "tbd"
+english = "I will try on."
+
+[[practiceLines]]
+kanji = "お試し用にします。"
+hiragana = "おためしようにします。"
+romaji = "tbd"
+english = "I will try on."
+
+[[practiceLines]]
+kanji = "お試し用にします。"
+hiragana = "おためしようにします。"
+romaji = "tbd"
+english = "I will try on."
+
+[[practiceLines]]
+kanji = "お試し用にします。"
+hiragana = "おためしようにします。"
+romaji = "tbd"
+english = "I will try on."
+
+[[practiceLines]]
+kanji = "お試し用にします。"
+hiragana = "おためしようにします。"
+romaji = "tbd"
+english = "I will try on."
+
+[[practiceLines]]
+kanji = "お試し用にします。"
+hiragana = "おためしようにします。"
+romaji = "tbd"
+english = "I will try on."
+
+[[practiceLines]]
+kanji = "お試し用にします。"
+hiragana = "おためしようにします。"
+romaji = "tbd"
+english = "I will try on."
+
+[[practiceLines]]
+kanji = "お試し用にします。"
+hiragana = "おためしようにします。"
+romaji = "tbd"
+english = "I will try on."
+
+[[practiceLines]]
+kanji = "お試し用にします。"
+hiragana = "おためしようにします。"
+romaji = "tbd"
+english = "I will try on."
+
+[[practiceLines]]
+kanji = "お試し用にします。"
+hiragana = "おためしようにします。"
+romaji = "tbd"
+english = "I will try on."
+
+[[practiceLines]]
+kanji = "お試し用にします。"
+hiragana = "おためしようにします。"
+romaji = "tbd"
+english = "I will try on."
+
+[[practiceLines]]
+kanji = "お試し用にします。"
+hiragana = "おためしようにします。"
+romaji = "tbd"
+english = "I will try on."
+
+[[practiceLines]]
+kanji = "お試し用にします。"
+hiragana = "おためしようにします。"
+romaji = "tbd"
+english = "I will try on."
+
+[[practiceLines]]
+kanji = "お試し用にします。"
+hiragana = "おためしようにします。"
+romaji = "tbd"
+english = "I will try on."
+
+[[practiceLines]]
+kanji = "お試し用にします。"
+hiragana = "おためしようにします。"
+romaji = "tbd"
+english = "I will try on."

@@ -1,0 +1,493 @@
+id = "N5-38"
+level = "N5"
+title = "Meeting Places (待ち合わせ場所)"
+scenario = "You are arranging a time and place to meet a friend."
+canDoStatements = [
+  "Use location markers to specify a meeting place.",
+  "Understand positional words for meeting points."
+]
+culturalNotes = [
+  "Meeting at station exits (like \"Hachiko\" in Shibuya) is a very common way to meet friends in Japan."
+]
+grammarPoints = [ "～で会います" ]
+
+[[vocabulary]]
+kanji = "入口"
+hiragana = "いりぐち"
+romaji = "iriguchi"
+english = "entrance"
+
+[[vocabulary]]
+kanji = "出口"
+hiragana = "でぐち"
+romaji = "deguchi"
+english = "exit"
+
+[[vocabulary]]
+kanji = "前"
+hiragana = "まえ"
+romaji = "mae"
+english = "front"
+
+[[vocabulary]]
+kanji = "後ろ"
+hiragana = "うしろ"
+romaji = "ushiro"
+english = "back/behind"
+
+[[vocabulary]]
+kanji = "中"
+hiragana = "なか"
+romaji = "naka"
+english = "inside"
+
+[[vocabulary]]
+kanji = "外"
+hiragana = "そと"
+romaji = "soto"
+english = "outside"
+
+[[activities]]
+id = "n5-38-meeting-place-sniper"
+type = "particle_sniper"
+prompt = "Choose the correct particle for the meeting location."
+
+  [activities.target]
+  kanji = "出口で会います。"
+  hiragana = "でぐちであいます。"
+  romaji = "deguchi de ai masu."
+  english = "I will meet you at the exit."
+
+  [activities.beforeGap]
+  kanji = "出口"
+  hiragana = "でぐち"
+  romaji = "deguchi"
+  english = "exit"
+
+  [activities.afterGap]
+  kanji = "会います。"
+  hiragana = "あいます。"
+  romaji = "ai masu."
+  english = "I will meet."
+
+  [[activities.choices]]
+  id = "n5-38-meeting-place-sniper-choice-0"
+  particle = "で"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! で marks the location where an action takes place."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-38-meeting-place-sniper-choice-1"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "Incorrect. に is for destination or existence, but で is for the location of the action."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-38-entrance-builder"
+type = "sentence_builder"
+prompt = "Build the sentence \"Let's meet at the entrance.\""
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "入口で待ち合わせます。"
+  hiragana = "いりぐちでまちあわせます。"
+  romaji = "iriguchi de machiawase masu."
+  english = "Let's meet at the entrance."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "入口で"
+    hiragana = "いりぐちで"
+    romaji = "iriguchi de"
+    english = "at the entrance"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "待ち合わせます"
+    hiragana = "まちあわせます"
+    romaji = "machiawase masu"
+    english = "let's meet"
+
+[[activities]]
+id = "n5-38-exit-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I will meet you at the exit."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "出口で会います。"
+  hiragana = "でぐちであいます。"
+  romaji = "deguchi de ai masu."
+  english = "I will meet you at the exit."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "出口で"
+    hiragana = "でぐちで"
+    romaji = "deguchi de"
+    english = "at the exit"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "会います"
+    hiragana = "あいます"
+    romaji = "ai masu"
+    english = "will meet"
+
+[[activities]]
+id = "n5-38-inside-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "I will meet you inside."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "中で会います。"
+    hiragana = "なかであいます。"
+    romaji = "naka de ai masu."
+    english = "I will meet you inside."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "外で会います。"
+    hiragana = "そとであいます。"
+    romaji = "soto de ai masu."
+    english = "I will meet you outside."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "中へ行きます。"
+    hiragana = "なかへいきます。"
+    romaji = "naka he iki masu."
+    english = "I go inside."
+
+[[activities]]
+id = "n5-38-outside-choice"
+type = "multiple_choice"
+prompt = "Choose the sentence that means \"Let's meet outside.\""
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "外で待ち合わせます。"
+    hiragana = "そとでまちあわせます。"
+    romaji = "soto de machiawase masu."
+    english = "Let's meet outside."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "中で待ち合わせます。"
+    hiragana = "なかでまちあわせます。"
+    romaji = "naka de machiawase masu."
+    english = "Let's meet inside."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "外へ行きます。"
+    hiragana = "そとへいきます。"
+    romaji = "soto he iki masu."
+    english = "I go outside."
+
+[[activities]]
+id = "n5-38-front-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I will meet you in front of the exit."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "出口の前で会います。"
+  hiragana = "でぐちのまえであいます。"
+  romaji = "deguchi no mae de ai masu."
+  english = "I will meet you in front of the exit."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "出口の"
+    hiragana = "でぐちの"
+    romaji = "deguchi no"
+    english = "the exit's"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "前で"
+    hiragana = "まえで"
+    romaji = "mae de"
+    english = "in front"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "会います"
+    hiragana = "あいます"
+    romaji = "ai masu"
+    english = "will meet"
+
+[[activities]]
+id = "n5-38-back-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I will meet you behind the school."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "学校の後ろで会います。"
+  hiragana = "がっこうのうしろであいます。"
+  romaji = "gakkou no ushiro de ai masu."
+  english = "I will meet you behind the school."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "学校の"
+    hiragana = "がっこうの"
+    romaji = "gakkou no"
+    english = "the school's"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "後ろで"
+    hiragana = "うしろで"
+    romaji = "ushiro de"
+    english = "behind"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "会います"
+    hiragana = "あいます"
+    romaji = "ai masu"
+    english = "will meet"
+
+[[activities]]
+id = "n5-38-meeting-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "I will meet you at the station exit."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "駅の出口で会います。"
+    hiragana = "えきのでぐちであいます。"
+    romaji = "eki no deguchi de ai masu."
+    english = "I will meet you at the station exit."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "駅の入口で会います。"
+    hiragana = "えきのいりぐちであいます。"
+    romaji = "eki no iriguchi de ai masu."
+    english = "I will meet you at the station entrance."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "駅の出口へ行きます。"
+    hiragana = "えきのでぐちへいきます。"
+    romaji = "eki no deguchi he iki masu."
+    english = "I go to the station exit."
+
+[[activities]]
+id = "n5-38-station-exit-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I will meet you at the station exit."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "駅の出口で会います。"
+  hiragana = "えきのでぐちであいます。"
+  romaji = "eki no deguchi de ai masu."
+  english = "I will meet you at the station exit."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "駅の"
+    hiragana = "えきの"
+    romaji = "eki no"
+    english = "the station's"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "出口で"
+    hiragana = "でぐちで"
+    romaji = "deguchi de"
+    english = "at the exit"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "会います"
+    hiragana = "あいます"
+    romaji = "ai masu"
+    english = "will meet"
+
+[[activities]]
+id = "n5-38-station-entrance-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I will meet you at the station entrance."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "駅の入口で会います。"
+  hiragana = "えきのいりぐちであいます。"
+  romaji = "eki no iriguchi de ai masu."
+  english = "I will meet you at the station entrance."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "駅の"
+    hiragana = "えきの"
+    romaji = "eki no"
+    english = "the station's"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "入口で"
+    hiragana = "いりぐちで"
+    romaji = "iriguchi de"
+    english = "at the entrance"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "会います"
+    hiragana = "あいます"
+    romaji = "ai masu"
+    english = "will meet"
+
+[[grammarDetails]]
+pattern = "～で会います"
+meaning = 'Specifies the location of an action (meeting) using the particle "de".'
+
+  [grammarDetails.example]
+  kanji = "駅の出口で会います。"
+  hiragana = "えきのでぐちであいます。"
+  romaji = "eki no deguchi de ai masu."
+  english = "I will meet you at the station exit."
+
+[[practiceLines]]
+kanji = "入口で待ち合わせます。"
+hiragana = "いりぐちでまちあわせます。"
+romaji = "iriguchi de machiawase masu."
+english = "Let's meet at the entrance."
+
+[[practiceLines]]
+kanji = "出口の前で会います。"
+hiragana = "でぐちのまえであいます。"
+romaji = "deguchi no mae de ai masu."
+english = "I will meet you in front of the exit."
+
+[[practiceLines]]
+kanji = "駅の入口で会います。"
+hiragana = "えきのいりぐちであいます。"
+romaji = "eki no iriguchi de ai masu."
+english = "I will meet you at the station entrance."
+
+[[practiceLines]]
+kanji = "駅の出口で会います。"
+hiragana = "えきのでぐちであいます。"
+romaji = "eki no deguchi de ai masu."
+english = "I will meet you at the station exit."
+
+[[practiceLines]]
+kanji = "公園の中で会います。"
+hiragana = "こうえんのなかであいます。"
+romaji = "kouen no naka de ai masu."
+english = "I will meet you inside the park."
+
+[[practiceLines]]
+kanji = "店の外で待ち合わせます。"
+hiragana = "みせのそとでまちあわせます。"
+romaji = "mise no soto de machiawase masu."
+english = "Let's meet outside the shop."
+
+[[practiceLines]]
+kanji = "学校の後ろで会います。"
+hiragana = "がっこうのうしろであいます。"
+romaji = "gakkou no ushiro de ai masu."
+english = "I will meet you behind the school."
+
+[[practiceLines]]
+kanji = "銀行の前で待ち合わせます。"
+hiragana = "ぎんこうのまえでまちあわせます。"
+romaji = "ginkou no mae de machiawase masu."
+english = "Let's meet in front of the bank."
+
+[[practiceLines]]
+kanji = "中で会います。"
+hiragana = "なかであいます。"
+romaji = "naka de ai masu."
+english = "I will meet you inside."
+
+[[practiceLines]]
+kanji = "外で待ち合わせます。"
+hiragana = "そとでまちあわせます。"
+romaji = "soto de machiawase masu."
+english = "Let's meet outside."

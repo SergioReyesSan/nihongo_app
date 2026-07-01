@@ -1,0 +1,726 @@
+id = "N3-37"
+level = "N3"
+title = "Buying Tickets (切符を買う)"
+scenario = "A learner is buying tickets for transportation, asking for information about schedules, and making arrangements for travel."
+canDoStatements = [
+  "Buy tickets for transportation.",
+  "Ask for information about schedules and departure times.",
+  "Make arrangements for travel using tickets.",
+  "Request specific ticket types or seating arrangements.",
+  "Communicate with ticket sellers about travel plans."
+]
+culturalNotes = [
+  "In Japan, tickets are often purchased at ticket offices or machines.",
+  "It's common to ask for information about schedules and prices.",
+  "Ticket sellers may provide information about routes and connections.",
+  "People may need to purchase tickets in advance for popular routes.",
+  "Ticket purchasing often involves specific procedures and rules."
+]
+
+[[vocabulary]]
+kanji = "切符"
+hiragana = "きっぷ"
+romaji = "tbd"
+english = "ticket"
+
+[[vocabulary]]
+kanji = "購入"
+hiragana = "こうにゅう"
+romaji = "tbd"
+english = "purchase"
+
+[[vocabulary]]
+kanji = "乗車"
+hiragana = "じょうしゃ"
+romaji = "tbd"
+english = "boarding"
+
+[[vocabulary]]
+kanji = "電車"
+hiragana = "でんしゃ"
+romaji = "tbd"
+english = "train"
+
+[[vocabulary]]
+kanji = "飛行機"
+hiragana = "ひこうき"
+romaji = "tbd"
+english = "airplane"
+
+[[vocabulary]]
+kanji = "バス"
+hiragana = "バス"
+romaji = "tbd"
+english = "bus"
+
+[[vocabulary]]
+kanji = "空港"
+hiragana = "くうこう"
+romaji = "tbd"
+english = "airport"
+
+[[vocabulary]]
+kanji = "駅"
+hiragana = "えき"
+romaji = "tbd"
+english = "station"
+
+[[vocabulary]]
+kanji = "出発"
+hiragana = "しゅっぱつ"
+romaji = "tbd"
+english = "departure"
+
+[[vocabulary]]
+kanji = "到着"
+hiragana = "とうちゃく"
+romaji = "tbd"
+english = "arrival"
+
+[[vocabulary]]
+kanji = "時刻表"
+hiragana = "じこくひょう"
+romaji = "tbd"
+english = "timetable"
+
+[[vocabulary]]
+kanji = "乗車券"
+hiragana = "じょうしゃけん"
+romaji = "tbd"
+english = "boarding ticket"
+
+[[vocabulary]]
+kanji = "予約"
+hiragana = "よやく"
+romaji = "tbd"
+english = "reservation"
+
+[[vocabulary]]
+kanji = "一等席"
+hiragana = "いちとうせき"
+romaji = "tbd"
+english = "first class seat"
+
+[[vocabulary]]
+kanji = "二等席"
+hiragana = "にとうせき"
+romaji = "tbd"
+english = "second class seat"
+
+[[activities]]
+id = "n3-37-ticket-purchase-mc"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "After purchasing, I board."'
+
+  [[activities.options]]
+  id = "opt-correct"
+  isCorrect = true
+  feedback = "Correct. ～てから indicates sequence of actions."
+
+    [activities.options.choice]
+    kanji = "購入してから、乗車します。"
+    hiragana = "こうにゅうしてから、じょうしゃします。"
+    romaji = "tbd"
+    english = "After purchasing, I board."
+
+  [[activities.options]]
+  id = "opt-distractor-1"
+  isCorrect = false
+  feedback = "This is just a simple statement without showing the sequence."
+
+    [activities.options.choice]
+    kanji = "購入します。"
+    hiragana = "こうにゅうします。"
+    romaji = "tbd"
+    english = "I purchase."
+
+  [[activities.options]]
+  id = "opt-distractor-2"
+  isCorrect = false
+  feedback = "This doesn't use the correct ～てから pattern."
+
+    [activities.options.choice]
+    kanji = "購入して乗車します。"
+    hiragana = "こうにゅうしてじょうしゃします。"
+    romaji = "tbd"
+    english = "Purchasing and boarding."
+
+[[activities]]
+id = "n3-37-ticket-buying-sb"
+type = "sentence_builder"
+prompt = 'Build a sentence meaning "I purchase a ticket."'
+solutionTokenIds = [ "kippu-wo", "kounyuu-shimasu" ]
+feedback = "Perfect! This uses the proper request pattern."
+
+  [activities.target]
+  kanji = "切符を購入します。"
+  hiragana = "きっぷをこうにゅうします。"
+  romaji = "tbd"
+  english = "I purchase a ticket."
+
+  [[activities.tokens]]
+  id = "kippu-wo"
+
+    [activities.tokens.line]
+    kanji = "切符を"
+    hiragana = "きっぷを"
+    romaji = "tbd"
+    english = "ticket (object)"
+
+  [[activities.tokens]]
+  id = "kounyuu-shimasu"
+
+    [activities.tokens.line]
+    kanji = "購入します"
+    hiragana = "こうにゅうします"
+    romaji = "tbd"
+    english = "I purchase"
+
+[[activities]]
+id = "n3-37-ticket-prohibition-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Eat [gap] not to eat)."
+
+  [activities.target]
+  kanji = "食べてはいけません。"
+  hiragana = "たべてはいけません。"
+  romaji = "tbd"
+  english = "You must not eat."
+
+  [activities.beforeGap]
+  kanji = "食べ"
+  hiragana = "たべ"
+  romaji = "tbd"
+  english = "eat"
+
+  [activities.afterGap]
+  kanji = "てはいけません。"
+  hiragana = "てはいけません。"
+  romaji = "tbd"
+  english = "must not do"
+
+  [[activities.choices]]
+  id = "n3-37-ticket-prohibition-ps-choice-0"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object of the action."
+  feedback = "Correct! ～を is used for the object being eaten."
+
+  [[activities.choices]]
+  id = "n3-37-ticket-prohibition-ps-choice-1"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is eating, not what is eaten."
+
+  [[activities.choices]]
+  id = "n3-37-ticket-prohibition-ps-choice-2"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に marks direction or target."
+  feedback = "Incorrect. に would indicate direction or target of the action."
+
+[[activities]]
+id = "n3-37-buy-ticket-dialogue"
+type = "dialogue_branch"
+prompt = "You are buying a ticket. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "購入してから、乗車します。"
+    hiragana = "こうにゅうしてから、じょうしゃします。"
+    romaji = "kounyuu shite kara, jousha shimasu."
+    english = "After purchasing, I board."
+
+    [[activities.nodes.choices]]
+    id = "choice-purchase"
+    feedback = "Good! You're making a purchase."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "購入します。"
+      hiragana = "こうにゅうします。"
+      romaji = "kounyuu shimasu."
+      english = "I purchase."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+    [[activities.nodes.choices]]
+    id = "choice-please"
+    feedback = "Good! You're being polite."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "お願いします。"
+      hiragana = "おねがいします。"
+      romaji = "onegai shimasu."
+      english = "Please."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Ticket seller"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "切符を購入しましたか？"
+    hiragana = "きっぷをこうにゅうしましたか？"
+    romaji = "kippu wo kounyuu shimashita ka?"
+    english = "Have you purchased a ticket?"
+
+[[activities]]
+id = "n3-37-purchase-sequence-mc"
+type = "multiple_choice"
+prompt = "Which sentence correctly uses ～てから?"
+
+  [[activities.options]]
+  id = "opt-correct"
+  isCorrect = true
+  feedback = "Correct! ～てから indicates sequence of actions."
+
+    [activities.options.choice]
+    kanji = "購入してから、乗車します。"
+    hiragana = "こうにゅうしてから、じょうしゃします。"
+    romaji = "tbd"
+    english = "After purchasing, I board."
+
+  [[activities.options]]
+  id = "opt-distractor-1"
+  isCorrect = false
+  feedback = "This is just a simple statement without showing the sequence."
+
+    [activities.options.choice]
+    kanji = "購入します。"
+    hiragana = "こうにゅうします。"
+    romaji = "tbd"
+    english = "I purchase."
+
+  [[activities.options]]
+  id = "opt-distractor-2"
+  isCorrect = false
+  feedback = "This doesn't use the correct ～てから pattern."
+
+    [activities.options.choice]
+    kanji = "購入して乗車します。"
+    hiragana = "こうにゅうしてじょうしゃします。"
+    romaji = "tbd"
+    english = "Purchasing and boarding."
+
+[[activities]]
+id = "n3-37-ask-ticket-dialogue"
+type = "dialogue_branch"
+prompt = "You are asking about tickets. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "切符を購入します。"
+    hiragana = "きっぷをこうにゅうします。"
+    romaji = "kippu wo kounyuu shimasu."
+    english = "I purchase a ticket."
+
+    [[activities.nodes.choices]]
+    id = "choice-ticket"
+    feedback = "Good! You're asking about ticket types."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "切符の種類を教えてください。"
+      hiragana = "きっぷのしゅるいをおしえてください。"
+      romaji = "kippu no shurui wo oshiete kudasai."
+      english = "Please tell me the ticket types."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-price"
+    feedback = "Good! You're asking about the price."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "切符の価格を教えてください。"
+      hiragana = "きっぷのかかくをおしえてください。"
+      romaji = "kippu no kakaku wo oshiete kudasai."
+      english = "Please tell me the ticket price."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Ticket seller"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "電車の時刻表を教えてください。"
+    hiragana = "でんしゃのじこくひょうをおしえてください。"
+    romaji = "densha no jikokuhyou wo oshiete kudasai."
+    english = "Please tell me the train timetable."
+
+[[activities]]
+id = "n3-37-ticket-sb"
+type = "sentence_builder"
+prompt = 'Build a sentence meaning "I purchase."'
+solutionTokenIds = [ "kounyuu-shimasu" ]
+feedback = "Perfect! This is the basic form for purchasing."
+
+  [activities.target]
+  kanji = "購入します。"
+  hiragana = "こうにゅうします。"
+  romaji = "tbd"
+  english = "I purchase."
+
+  [[activities.tokens]]
+  id = "kounyuu-shimasu"
+
+    [activities.tokens.line]
+    kanji = "購入します"
+    hiragana = "こうにゅうします"
+    romaji = "tbd"
+    english = "I purchase"
+
+[[activities]]
+id = "n3-37-ticket-reading-rm"
+type = "reading_matrix"
+prompt = "Match the terms with their descriptions."
+
+  [[activities.passage]]
+  kanji = "購入してから、乗車します。"
+  hiragana = "こうにゅうしてから、じょうしゃします。"
+  romaji = "tbd"
+  english = "After purchasing, I board."
+
+  [[activities.passage]]
+  kanji = "これも食べてもいいです。"
+  hiragana = "これもたべてもいいです。"
+  romaji = "tbd"
+  english = "It is okay to eat this too."
+
+  [[activities.passage]]
+  kanji = "食べてはいけません。"
+  hiragana = "たべてはいけません。"
+  romaji = "tbd"
+  english = "You must not eat."
+
+  [[activities.passage]]
+  kanji = "切符を購入します。"
+  hiragana = "きっぷをこうにゅうします。"
+  romaji = "tbd"
+  english = "I purchase a ticket."
+
+  [[activities.questions]]
+  id = "q-purchase"
+  prompt = "Which term refers to purchasing?"
+
+    [activities.questions.line]
+    kanji = "購入してから、乗車します。"
+    hiragana = "こうにゅうしてから、じょうしゃします。"
+    romaji = "tbd"
+    english = "After purchasing, I board."
+
+    [[activities.questions.options]]
+    id = "opt-purchase"
+    isCorrect = true
+    feedback = "Correct! This refers to the purchasing process."
+
+      [activities.questions.options.choice]
+      kanji = "購入してから、乗車します。"
+      hiragana = "こうにゅうしてから、じょうしゃします。"
+      romaji = "tbd"
+      english = "After purchasing, I board."
+
+    [[activities.questions.options]]
+    id = "opt-permission"
+    isCorrect = false
+    feedback = "This refers to permission, not purchasing."
+
+      [activities.questions.options.choice]
+      kanji = "これも食べてもいいです。"
+      hiragana = "これもたべてもいいです。"
+      romaji = "tbd"
+      english = "It is okay to eat this too."
+
+  [[activities.questions]]
+  id = "q-ticket"
+  prompt = "Which term expresses ticket purchase?"
+
+    [activities.questions.line]
+    kanji = "切符を購入します。"
+    hiragana = "きっぷをこうにゅうします。"
+    romaji = "tbd"
+    english = "I purchase a ticket."
+
+    [[activities.questions.options]]
+    id = "opt-ticket"
+    isCorrect = true
+    feedback = "Correct! This expresses purchasing a ticket."
+
+      [activities.questions.options.choice]
+      kanji = "切符を購入します。"
+      hiragana = "きっぷをこうにゅうします。"
+      romaji = "tbd"
+      english = "I purchase a ticket."
+
+    [[activities.questions.options]]
+    id = "opt-board"
+    isCorrect = false
+    feedback = "This expresses boarding, not purchasing."
+
+      [activities.questions.options.choice]
+      kanji = "乗車します。"
+      hiragana = "じょうしゃします。"
+      romaji = "tbd"
+      english = "I board."
+
+[[activities]]
+id = "n3-37-ask-ticket-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Ticket [gap] to purchase)."
+
+  [activities.target]
+  kanji = "切符を購入します。"
+  hiragana = "きっぷをこうにゅうします。"
+  romaji = "tbd"
+  english = "I purchase a ticket."
+
+  [activities.beforeGap]
+  kanji = "切符"
+  hiragana = "きっぷ"
+  romaji = "tbd"
+  english = "ticket"
+
+  [activities.afterGap]
+  kanji = "を購入します。"
+  hiragana = "をこうにゅうします。"
+  romaji = "tbd"
+  english = "purchase (polite)"
+
+  [[activities.choices]]
+  id = "n3-37-ask-ticket-ps-choice-0"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object of the action."
+  feedback = "Correct! ～を is used for the object being purchased."
+
+  [[activities.choices]]
+  id = "n3-37-ask-ticket-ps-choice-1"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is purchasing, not what is purchased."
+
+  [[activities.choices]]
+  id = "n3-37-ask-ticket-ps-choice-2"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に marks direction or target."
+  feedback = "Incorrect. に would indicate direction or target of the action."
+
+[[activities]]
+id = "n3-37-ask-schedule-mc"
+type = "multiple_choice"
+prompt = "What does 切符を購入します mean?"
+
+  [[activities.options]]
+  id = "opt-ticket"
+  isCorrect = true
+  feedback = "Correct! This expresses purchasing a ticket."
+
+    [activities.options.choice]
+    kanji = "切符を購入します"
+    hiragana = "きっぷをこうにゅうします"
+    romaji = "tbd"
+    english = "I purchase a ticket"
+
+  [[activities.options]]
+  id = "opt-purchase"
+  isCorrect = false
+  feedback = "This expresses purchasing in general, not specifically a ticket."
+
+    [activities.options.choice]
+    kanji = "購入します"
+    hiragana = "こうにゅうします"
+    romaji = "tbd"
+    english = "I purchase"
+
+  [[activities.options]]
+  id = "opt-board"
+  isCorrect = false
+  feedback = "This expresses boarding, not purchasing."
+
+    [activities.options.choice]
+    kanji = "乗車します"
+    hiragana = "じょうしゃします"
+    romaji = "tbd"
+    english = "I board"
+
+[[grammarDetails]]
+pattern = "～てはいけません"
+meaning = "Used to express that an action is not allowed or forbidden."
+
+  [grammarDetails.example]
+  kanji = "食べてはいけません。"
+  hiragana = "たべてはいけません。"
+  romaji = "tbd"
+  english = "You must not eat."
+
+[[grammarDetails]]
+pattern = "～てもいいです"
+meaning = "Indicates permission to do something."
+
+  [grammarDetails.example]
+  kanji = "これも食べてもいいです。"
+  hiragana = "これもたべてもいいです。"
+  romaji = "tbd"
+  english = "It is okay to eat this too."
+
+[[grammarDetails]]
+pattern = "～てから"
+meaning = "Indicates that one action happens after another action."
+
+  [grammarDetails.example]
+  kanji = "購入してから、乗車します。"
+  hiragana = "こうにゅうしてから、じょうしゃします。"
+  romaji = "tbd"
+  english = "After purchasing, I board."
+
+[[practiceLines]]
+kanji = "購入してから、乗車します。"
+hiragana = "こうにゅうしてから、じょうしゃします。"
+romaji = "tbd"
+english = "After purchasing, I board."
+
+[[practiceLines]]
+kanji = "これも食べてもいいです。"
+hiragana = "これもたべてもいいです。"
+romaji = "tbd"
+english = "It is okay to eat this too."
+
+[[practiceLines]]
+kanji = "食べてはいけません。"
+hiragana = "たべてはいけません。"
+romaji = "tbd"
+english = "You must not eat."
+
+[[practiceLines]]
+kanji = "切符を購入します。"
+hiragana = "きっぷをこうにゅうします。"
+romaji = "tbd"
+english = "I purchase a ticket."
+
+[[practiceLines]]
+kanji = "電車の時刻表を教えてください。"
+hiragana = "でんしゃのじこくひょうをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the train timetable."
+
+[[practiceLines]]
+kanji = "飛行機の出発を教えてください。"
+hiragana = "ひこうきのしゅっぱつをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the airplane departure."
+
+[[practiceLines]]
+kanji = "バスの到着を教えてください。"
+hiragana = "バスのとうちゃくをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the bus arrival."
+
+[[practiceLines]]
+kanji = "駅の出発時刻を教えてください。"
+hiragana = "えきのしゅっぱつじこくをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the station departure time."
+
+[[practiceLines]]
+kanji = "空港の到着時刻を教えてください。"
+hiragana = "くうこうのとうちゃくじこくをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the airport arrival time."
+
+[[practiceLines]]
+kanji = "切符の種類を教えてください。"
+hiragana = "きっぷのしゅるいをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the ticket types."
+
+[[practiceLines]]
+kanji = "乗車券を購入します。"
+hiragana = "じょうしゃけんをこうにゅうします。"
+romaji = "tbd"
+english = "I purchase a boarding ticket."
+
+[[practiceLines]]
+kanji = "一等席の切符を購入します。"
+hiragana = "いちとうせきのきっぷをこうにゅうします。"
+romaji = "tbd"
+english = "I purchase a first class ticket."
+
+[[practiceLines]]
+kanji = "二等席の切符を購入します。"
+hiragana = "にとうせきのきっぷをこうにゅうします。"
+romaji = "tbd"
+english = "I purchase a second class ticket."
+
+[[practiceLines]]
+kanji = "予約をします。"
+hiragana = "よやくをします。"
+romaji = "tbd"
+english = "I make a reservation."
+
+[[practiceLines]]
+kanji = "切符を買う場所を教えてください。"
+hiragana = "きっぷをかうばしょをおしえてください。"
+romaji = "tbd"
+english = "Please tell me where to buy tickets."
+
+[[practiceLines]]
+kanji = "切符の価格を教えてください。"
+hiragana = "きっぷのかかくをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the ticket price."
+
+[[practiceLines]]
+kanji = "切符の有効期限を教えてください。"
+hiragana = "きっぷのゆうこうきげんをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the ticket validity period."
+
+[[practiceLines]]
+kanji = "切符の座席を教えてください。"
+hiragana = "きっぷのざせきをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the seat on the ticket."
+
+[[practiceLines]]
+kanji = "切符の種類を教えてください。"
+hiragana = "きっぷのしゅるいをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the ticket types."
+
+[[practiceLines]]
+kanji = "切符の種類を教えてください。"
+hiragana = "きっぷのしゅるいをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the ticket types."

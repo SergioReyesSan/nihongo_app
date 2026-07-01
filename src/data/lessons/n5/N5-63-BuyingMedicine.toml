@@ -1,0 +1,543 @@
+id = "N5-63"
+level = "N5"
+title = "Buying Medicine (薬を買う)"
+scenario = "Asking a pharmacist for specific medicine to treat symptoms."
+canDoStatements = [ "Request specific medicine using (~no kusuri o kudasai)." ]
+culturalNotes = [
+  "In a pharmacy, it is polite to clearly state your symptoms before asking for medicine."
+]
+grammarPoints = [ "～の薬をください" ]
+
+[[vocabulary]]
+kanji = "薬"
+hiragana = "くすり"
+romaji = "kusuri"
+english = "medicine"
+
+[[vocabulary]]
+kanji = "ください"
+hiragana = "ください"
+romaji = "kudasai"
+english = "please give me"
+
+[[vocabulary]]
+kanji = "風邪"
+hiragana = "かぜ"
+romaji = "kaze"
+english = "cold"
+
+[[vocabulary]]
+kanji = "頭痛"
+hiragana = "ずつう"
+romaji = "zutsuu"
+english = "headache"
+
+[[vocabulary]]
+kanji = "腹痛"
+hiragana = "ふくつう"
+romaji = "fukutsuu"
+english = "stomachache"
+
+[[vocabulary]]
+kanji = "熱"
+hiragana = "ねつ"
+romaji = "netsu"
+english = "fever"
+
+[[vocabulary]]
+kanji = "咳"
+hiragana = "せき"
+romaji = "seki"
+english = "cough"
+
+[[vocabulary]]
+kanji = "喉"
+hiragana = "のど"
+romaji = "nodo"
+english = "throat"
+
+[[vocabulary]]
+kanji = "鼻水"
+hiragana = "はなみず"
+romaji = "hanamizu"
+english = "runny nose"
+
+[[vocabulary]]
+kanji = "痛み"
+hiragana = "いたみ"
+romaji = "itami"
+english = "pain"
+
+[[vocabulary]]
+kanji = "胃"
+hiragana = "い"
+romaji = "i"
+english = "stomach"
+
+[[vocabulary]]
+kanji = "の"
+hiragana = "の"
+romaji = "no"
+english = "(possessive/linking particle)"
+
+[[vocabulary]]
+kanji = "を"
+hiragana = "を"
+romaji = "wo"
+english = "(object marker)"
+
+[[activities]]
+id = "n5-63-cold-medicine-choice"
+type = "multiple_choice"
+prompt = 'How do you say "Please give me medicine for a cold?"'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "風邪の薬をください。"
+    hiragana = "かぜのくすりをください。"
+    romaji = "kaze no kusuri wokudasai."
+    english = "Please give me medicine for a cold."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. Use の (no) to connect the symptom to the medicine."
+
+    [activities.options.choice]
+    kanji = "風邪を薬をください。"
+    hiragana = "かぜをくすりをください。"
+    romaji = "kaze wo kusuri wokudasai."
+    english = "Please give me cold medicine. (incorrect particle)"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = 'Incorrect. This uses "do" instead of "please give me."'
+
+    [activities.options.choice]
+    kanji = "風邪の薬をします。"
+    hiragana = "かぜのくすりをします。"
+    romaji = "kaze no kusuri woshimasu."
+    english = "I do cold medicine."
+
+[[activities]]
+id = "n5-63-headache-builder"
+type = "sentence_builder"
+prompt = 'Build "Please give me medicine for a headache."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "頭痛の薬をください。"
+  hiragana = "ずつうのくすりをください。"
+  romaji = "zutsuu no kusuri wokudasai."
+  english = "Please give me medicine for a headache."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "頭痛の"
+    hiragana = "ずつうの"
+    romaji = "zutsuu no"
+    english = "headache (modifier)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "薬をください。"
+    hiragana = "くすりをください。"
+    romaji = "kusuri wokudasai."
+    english = "please give me medicine."
+
+[[activities]]
+id = "n5-63-fever-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "Please give me medicine for a fever."'
+
+  [activities.target]
+  kanji = "熱の薬をください。"
+  hiragana = "ねつのくすりをください。"
+  romaji = "netsu no kusuri wokudasai."
+  english = "Please give me medicine for a fever."
+
+  [activities.beforeGap]
+  kanji = "熱"
+  hiragana = "ねつ"
+  romaji = "netsu"
+  english = "fever"
+
+  [activities.afterGap]
+  kanji = "薬をください。"
+  hiragana = "くすりをください。"
+  romaji = "kusuri wokudasai."
+  english = "please give me medicine."
+
+  [[activities.choices]]
+  id = "n5-63-p1-0"
+  particle = "の"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "の (no) connects the noun (fever) to the next noun (medicine)."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-63-p1-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-63-p1-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-63-cough-choice"
+type = "multiple_choice"
+prompt = 'Which one means "Please give me medicine for a cough?"'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "咳の薬をください。"
+    hiragana = "せきのくすりをください。"
+    romaji = "seki no kusuri wokudasai."
+    english = "Please give me medicine for a cough."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. Use の (no) to link the symptom."
+
+    [activities.options.choice]
+    kanji = "咳を薬をください。"
+    hiragana = "せきをくすりをください。"
+    romaji = "seki wo kusuri wokudasai."
+    english = "Please give me cough medicine. (incorrect particle)"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = 'Incorrect. This uses "do" instead of "please give me."'
+
+    [activities.options.choice]
+    kanji = "咳の薬をします。"
+    hiragana = "せきのくすりをします。"
+    romaji = "seki no kusuri woshimasu."
+    english = "I do cough medicine."
+
+[[activities]]
+id = "n5-63-stomachache-builder"
+type = "sentence_builder"
+prompt = 'Build "Please give me medicine for a stomachache."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "腹痛の薬をください。"
+  hiragana = "ふくつうのくすりをください。"
+  romaji = "fukutsuu no kusuri wokudasai."
+  english = "Please give me medicine for a stomachache."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "腹痛の"
+    hiragana = "ふくつうの"
+    romaji = "fukutsuu no"
+    english = "stomachache (modifier)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "薬をください。"
+    hiragana = "くすりをください。"
+    romaji = "kusuri wokudasai."
+    english = "please give me medicine."
+
+[[activities]]
+id = "n5-63-sore-throat-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "Please give me medicine for a sore throat."'
+
+  [activities.target]
+  kanji = "喉の薬をください。"
+  hiragana = "のどのくすりをください。"
+  romaji = "nodo no kusuri wokudasai."
+  english = "Please give me medicine for a sore throat."
+
+  [activities.beforeGap]
+  kanji = "喉"
+  hiragana = "のど"
+  romaji = "nodo"
+  english = "throat"
+
+  [activities.afterGap]
+  kanji = "薬をください。"
+  hiragana = "くすりをください。"
+  romaji = "kusuri wokudasai."
+  english = "please give me medicine."
+
+  [[activities.choices]]
+  id = "n5-63-p2-0"
+  particle = "の"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "の (no) connects the noun (throat) to the next noun (medicine)."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-63-p2-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-63-p2-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-63-runny-nose-choice"
+type = "multiple_choice"
+prompt = 'Which sentence means "Please give me medicine for a runny nose?"'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "鼻水の薬をください。"
+    hiragana = "はなみずのくすりをください。"
+    romaji = "hanamizu no kusuri wokudasai."
+    english = "Please give me medicine for a runny nose."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. Use の (no) to link the symptom."
+
+    [activities.options.choice]
+    kanji = "鼻水を薬をください。"
+    hiragana = "はなみずをくすりをください。"
+    romaji = "hanamizu wo kusuri wokudasai."
+    english = "Please give me runny nose medicine. (incorrect particle)"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = 'Incorrect. This uses "do" instead of "please give me."'
+
+    [activities.options.choice]
+    kanji = "鼻水の薬をします。"
+    hiragana = "はなみずのくすりをします。"
+    romaji = "hanamizu no kusuri woshimasu."
+    english = "I do runny nose medicine."
+
+[[activities]]
+id = "n5-63-pain-builder"
+type = "sentence_builder"
+prompt = 'Build "Please give me medicine for pain."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "痛みの薬をください。"
+  hiragana = "いたみのくすりをください。"
+  romaji = "itami no kusuri wokudasai."
+  english = "Please give me medicine for pain."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "痛みの"
+    hiragana = "いたみの"
+    romaji = "itami no"
+    english = "pain (modifier)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "薬をください。"
+    hiragana = "くすりをください。"
+    romaji = "kusuri wokudasai."
+    english = "please give me medicine."
+
+[[activities]]
+id = "n5-63-stomach-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "Please give me medicine for my stomach."'
+
+  [activities.target]
+  kanji = "胃の薬をください。"
+  hiragana = "いのくすりをください。"
+  romaji = "i no kusuri wokudasai."
+  english = "Please give me medicine for my stomach."
+
+  [activities.beforeGap]
+  kanji = "胃"
+  hiragana = "い"
+  romaji = "i"
+  english = "stomach"
+
+  [activities.afterGap]
+  kanji = "薬をください。"
+  hiragana = "くすりをください。"
+  romaji = "kusuri wokudasai."
+  english = "please give me medicine."
+
+  [[activities.choices]]
+  id = "n5-63-p3-0"
+  particle = "の"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "の (no) connects the noun (stomach) to the next noun (medicine)."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-63-p3-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-63-p3-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-63-medicine-choice"
+type = "multiple_choice"
+prompt = 'Which one means "Please give me medicine?"'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "薬をください。"
+    hiragana = "くすりをください。"
+    romaji = "kusuri wokudasai."
+    english = "Please give me medicine."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = 'Incorrect. This uses "do" instead of "please give me."'
+
+    [activities.options.choice]
+    kanji = "薬をします。"
+    hiragana = "くすりをします。"
+    romaji = "kusuri woshimasu."
+    english = "I do medicine."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. This is a statement of identity."
+
+    [activities.options.choice]
+    kanji = "薬です。"
+    hiragana = "くすりです。"
+    romaji = "kusuri desu."
+    english = "It is medicine."
+
+[[grammarDetails]]
+pattern = "～の薬をください"
+meaning = "Please give me medicine for (something)"
+
+  [grammarDetails.example]
+  kanji = "風邪の薬をください。"
+  hiragana = "かぜのくすりをください。"
+  romaji = "kaze no kusuri wokudasai."
+  english = "Please give me medicine for a cold."
+
+[[practiceLines]]
+kanji = "風邪の薬をください。"
+hiragana = "かぜのくすりをください。"
+romaji = "kaze no kusuri wokudasai."
+english = "Please give me medicine for a cold."
+
+[[practiceLines]]
+kanji = "頭痛の薬をください。"
+hiragana = "ずつうのくすりをください。"
+romaji = "zutsuu no kusuri wokudasai."
+english = "Please give me medicine for a headache."
+
+[[practiceLines]]
+kanji = "腹痛の薬をください。"
+hiragana = "ふくつうのくすりをください。"
+romaji = "fukutsuu no kusuri wokudasai."
+english = "Please give me medicine for a stomachache."
+
+[[practiceLines]]
+kanji = "熱の薬をください。"
+hiragana = "ねつのくすりをください。"
+romaji = "netsu no kusuri wokudasai."
+english = "Please give me medicine for a fever."
+
+[[practiceLines]]
+kanji = "咳の薬をください。"
+hiragana = "せきのくすりをください。"
+romaji = "seki no kusuri wokudasai."
+english = "Please give me medicine for a cough."
+
+[[practiceLines]]
+kanji = "喉の薬をください。"
+hiragana = "のどのくすりをください。"
+romaji = "nodo no kusuri wokudasai."
+english = "Please give me medicine for a sore throat."
+
+[[practiceLines]]
+kanji = "鼻水の薬をください。"
+hiragana = "はなみずのくすりをください。"
+romaji = "hanamizu no kusuri wokudasai."
+english = "Please give me medicine for a runny nose."
+
+[[practiceLines]]
+kanji = "痛みの薬をください。"
+hiragana = "いたみのくすりをください。"
+romaji = "itami no kusuri wokudasai."
+english = "Please give me medicine for pain."
+
+[[practiceLines]]
+kanji = "胃の薬をください。"
+hiragana = "いのくすりをください。"
+romaji = "i no kusuri wokudasai."
+english = "Please give me medicine for my stomach."
+
+[[practiceLines]]
+kanji = "薬をください。"
+hiragana = "くすりをください。"
+romaji = "kusuri wokudasai."
+english = "Please give me medicine."

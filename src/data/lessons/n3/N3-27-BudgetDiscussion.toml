@@ -1,0 +1,899 @@
+id = "N3-27"
+level = "N3"
+title = "Budget Discussion (予算議論)"
+scenario = "A learner is discussing budget planning with a financial advisor, family member, or colleague, covering income, expenses, saving goals, and financial decisions."
+canDoStatements = [
+  "Explain their financial situation and budget to a financial advisor or family member.",
+  "Propose changes or adjustments to their budget plan.",
+  "Discuss saving goals and financial priorities with others.",
+  "Evaluate different financial options and make decisions based on budget constraints.",
+  "Request financial advice or assistance within budget limitations."
+]
+culturalNotes = [
+  "In Japan, financial planning and budgeting are common practices, especially for major expenses like housing, education, and retirement.",
+  "It's polite to be direct and clear when discussing money matters, but also respectful of others' financial situations.",
+  "Budget discussions often involve considering future goals and long-term planning rather than just immediate needs."
+]
+
+[[vocabulary]]
+kanji = "予算"
+hiragana = "よさん"
+romaji = "tbd"
+english = "budget"
+
+[[vocabulary]]
+kanji = "支出"
+hiragana = "ししゅつ"
+romaji = "tbd"
+english = "expense, outflow"
+
+[[vocabulary]]
+kanji = "収入"
+hiragana = "しゅうにゅう"
+romaji = "tbd"
+english = "income, inflow"
+
+[[vocabulary]]
+kanji = "貯金"
+hiragana = "ちょきん"
+romaji = "tbd"
+english = "savings"
+
+[[vocabulary]]
+kanji = "費用"
+hiragana = "ひよう"
+romaji = "tbd"
+english = "cost, fee"
+
+[[vocabulary]]
+kanji = "目標"
+hiragana = "もくひょう"
+romaji = "tbd"
+english = "goal, target"
+
+[[vocabulary]]
+kanji = "優先順位"
+hiragana = "ゆうせんじゅんい"
+romaji = "tbd"
+english = "priority order"
+
+[[vocabulary]]
+kanji = "計画"
+hiragana = "けいかく"
+romaji = "tbd"
+english = "plan"
+
+[[vocabulary]]
+kanji = "経費"
+hiragana = "けいひ"
+romaji = "tbd"
+english = "expense, cost"
+
+[[vocabulary]]
+kanji = "金額"
+hiragana = "きんがく"
+romaji = "tbd"
+english = "amount of money"
+
+[[vocabulary]]
+kanji = "分配"
+hiragana = "ぶんぱい"
+romaji = "tbd"
+english = "distribution"
+
+[[vocabulary]]
+kanji = "予算案"
+hiragana = "よさんあん"
+romaji = "tbd"
+english = "budget proposal"
+
+[[vocabulary]]
+kanji = "価格"
+hiragana = "かかく"
+romaji = "tbd"
+english = "price"
+
+[[vocabulary]]
+kanji = "割り当て"
+hiragana = "わりあて"
+romaji = "tbd"
+english = "allocation"
+
+[[vocabulary]]
+kanji = "保守"
+hiragana = "ほしゅ"
+romaji = "tbd"
+english = "maintenance, conservation"
+
+[[activities]]
+id = "n3-budget-discussion-builder-1"
+type = "sentence_builder"
+prompt = "Build_ The budget must be checked on the date of each month."
+solutionTokenIds = [ "n3-budget-discussion-builder-1-token-1" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "予算は毎月の日付に確認する必要があります。"
+  hiragana = "よさんはじつげつのひづけにかくにんするひつようがあります。"
+  romaji = "tbd"
+  english = "The budget must be checked on the date of each month."
+
+  [[activities.tokens]]
+  id = "n3-budget-discussion-builder-1-token-1"
+
+    [activities.tokens.line]
+    kanji = "予算は毎月の日付に確認する必要があります。"
+    hiragana = "よさんはじつげつのひづけにかくにんするひつようがあります。"
+    romaji = "tbd"
+    english = "The budget must be checked on the date of each month"
+
+  [[activities.tokens]]
+  id = "n3-budget-discussion-builder-1-token-2"
+
+    [activities.tokens.line]
+    kanji = "予算は毎月の日付に確認します。"
+    hiragana = "よさんはじつげつのひづけにかくにんします。"
+    romaji = "tbd"
+    english = "The budget is checked on the date of each month"
+
+  [[activities.tokens]]
+  id = "n3-budget-discussion-builder-1-token-3"
+
+    [activities.tokens.line]
+    kanji = "予算を毎月の日付に確認する必要があります。"
+    hiragana = "よさんをまいつきのひづけにかくにんするひつようがあります。"
+    romaji = "tbd"
+    english = "The budget must be checked on the date of each month"
+
+  [[activities.tokens]]
+  id = "n3-budget-discussion-builder-1-token-x"
+
+    [activities.tokens.line]
+    kanji = "予算を確認する必要があります。"
+    hiragana = "よさんをかくにんするひつようがあります。"
+    romaji = "tbd"
+    english = "The budget must be checked"
+
+[[activities]]
+id = "n3-budget-discussion-builder-2"
+type = "sentence_builder"
+prompt = "Build_ After checking the budget, I will adjust the expenses."
+solutionTokenIds = [ "n3-budget-discussion-builder-2-token-1" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "予算を確認した後から、支出を調整します。"
+  hiragana = "よさんをかくにんしたあとから、ししゅつをちょうせいします。"
+  romaji = "tbd"
+  english = "After checking the budget, I will adjust the expenses."
+
+  [[activities.tokens]]
+  id = "n3-budget-discussion-builder-2-token-1"
+
+    [activities.tokens.line]
+    kanji = "予算を確認した後から、支出を調整します。"
+    hiragana = "よさんをかくにんしたあとから、ししゅつをちょうせいします。"
+    romaji = "tbd"
+    english = "After checking the budget, I will adjust the expenses"
+
+  [[activities.tokens]]
+  id = "n3-budget-discussion-builder-2-token-2"
+
+    [activities.tokens.line]
+    kanji = "予算を確認してから、支出を調整します。"
+    hiragana = "よさんをかくにんしてから、ししゅつをちょうせいします。"
+    romaji = "tbd"
+    english = "After checking the budget, I will adjust the expenses"
+
+  [[activities.tokens]]
+  id = "n3-budget-discussion-builder-2-token-3"
+
+    [activities.tokens.line]
+    kanji = "予算を確認した後、支出を調整します。"
+    hiragana = "よさんをかくにんしたあと、ししゅつをちょうせいします。"
+    romaji = "tbd"
+    english = "After checking the budget, I will adjust the expenses"
+
+  [[activities.tokens]]
+  id = "n3-budget-discussion-builder-2-token-x"
+
+    [activities.tokens.line]
+    kanji = "予算を確認します。"
+    hiragana = "よさんをかくにんします。"
+    romaji = "tbd"
+    english = "I will check the budget"
+
+[[activities]]
+id = "n3-budget-discussion-builder-3"
+type = "sentence_builder"
+prompt = "Build_ It is okay to change the priority order."
+solutionTokenIds = [ "n3-budget-discussion-builder-3-token-1" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "優先順位を変更してもいいです。"
+  hiragana = "ゆうせんじゅんいをへんこうしてもいいです。"
+  romaji = "tbd"
+  english = "It is okay to change the priority order."
+
+  [[activities.tokens]]
+  id = "n3-budget-discussion-builder-3-token-1"
+
+    [activities.tokens.line]
+    kanji = "優先順位を変更してもいいです。"
+    hiragana = "ゆうせんじゅんいをへんこうしてもいいです。"
+    romaji = "tbd"
+    english = "It is okay to change the priority order"
+
+  [[activities.tokens]]
+  id = "n3-budget-discussion-builder-3-token-2"
+
+    [activities.tokens.line]
+    kanji = "優先順位を変更できます。"
+    hiragana = "ゆうせんじゅんいをへんこうできます。"
+    romaji = "tbd"
+    english = "The priority order can be changed"
+
+  [[activities.tokens]]
+  id = "n3-budget-discussion-builder-3-token-3"
+
+    [activities.tokens.line]
+    kanji = "優先順位を変更する必要があります。"
+    hiragana = "ゆうせんじゅんいをへんこうするひつようがあります。"
+    romaji = "tbd"
+    english = "The priority order must be changed"
+
+  [[activities.tokens]]
+  id = "n3-budget-discussion-builder-3-token-x"
+
+    [activities.tokens.line]
+    kanji = "優先順位を変更します。"
+    hiragana = "ゆうせんじゅんいをへんこうします。"
+    romaji = "tbd"
+    english = "I will change the priority order"
+
+[[activities]]
+id = "n3-budget-discussion-particle-1"
+type = "particle_sniper"
+prompt = "Choose the particle for budget planning."
+
+  [activities.target]
+  kanji = "予算を確認する必要があります。"
+  hiragana = "よさんをかくにんするひつようがあります。"
+  romaji = "tbd"
+  english = "The budget must be checked."
+
+  [activities.beforeGap]
+  kanji = "予算"
+  hiragana = "よさん"
+  romaji = "tbd"
+  english = "budget"
+
+  [activities.afterGap]
+  kanji = "を確認する必要があります。"
+  hiragana = "をかくにんするひつようがあります。"
+  romaji = "tbd"
+  english = "must be checked"
+
+  [[activities.choices]]
+  id = "n3-budget-discussion-particle-1-choice-0"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the budget as the object being checked."
+  feedback = 'Correct. を marks the object of the action "to check."'
+
+  [[activities.choices]]
+  id = "n3-budget-discussion-particle-1-choice-1"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が would indicate the subject of the verb, but here we want to mark the object being checked."
+  feedback = "This marks the subject, not the object being checked."
+
+  [[activities.choices]]
+  id = "n3-budget-discussion-particle-1-choice-2"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に would point toward a destination or recipient, not the object being checked."
+  feedback = "This marks direction or target, not the object being checked."
+
+[[activities]]
+id = "n3-budget-discussion-particle-2"
+type = "particle_sniper"
+prompt = "Choose the particle for budget deadline."
+
+  [activities.target]
+  kanji = "予算は毎月の日付に確認する必要があります。"
+  hiragana = "よさんはじつげつのひづけにかくにんするひつようがあります。"
+  romaji = "tbd"
+  english = "The budget must be checked on the date of each month."
+
+  [activities.beforeGap]
+  kanji = "予算は毎月の日付"
+  hiragana = "よさんはじつげつのひづけ"
+  romaji = "tbd"
+  english = "budget on the date of each month"
+
+  [activities.afterGap]
+  kanji = "確認する必要があります。"
+  hiragana = "かくにんするひつようがあります。"
+  romaji = "tbd"
+  english = "must be checked"
+
+  [[activities.choices]]
+  id = "n3-budget-discussion-particle-2-choice-0"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = true
+  explanation = "に marks the time or deadline by which the action must occur."
+  feedback = "Correct. に marks the deadline by which the budget must be checked."
+
+  [[activities.choices]]
+  id = "n3-budget-discussion-particle-2-choice-1"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = false
+  explanation = "を would mark an object, but here we want to mark the deadline."
+  feedback = "This marks the object, but we want to mark the deadline."
+
+  [[activities.choices]]
+  id = "n3-budget-discussion-particle-2-choice-2"
+  particle = "で"
+  romaji = "de"
+  isCorrect = false
+  explanation = "で marks a place or means, not a deadline."
+  feedback = "This marks a place or means, not the deadline."
+
+[[activities]]
+id = "n3-budget-discussion-particle-3"
+type = "particle_sniper"
+prompt = "Choose the particle for budget method."
+
+  [activities.target]
+  kanji = "予算内で買い物をします。"
+  hiragana = "よさんないでかいものをします。"
+  romaji = "tbd"
+  english = "I will shop within the budget."
+
+  [activities.beforeGap]
+  kanji = "予算内"
+  hiragana = "よさんない"
+  romaji = "tbd"
+  english = "within the budget"
+
+  [activities.afterGap]
+  kanji = "買い物をします。"
+  hiragana = "かいものをします。"
+  romaji = "tbd"
+  english = "I will shop"
+
+  [[activities.choices]]
+  id = "n3-budget-discussion-particle-3-choice-0"
+  particle = "で"
+  romaji = "de"
+  isCorrect = true
+  explanation = "で marks the means or method by which an action is done."
+  feedback = "Correct. で marks the method or means of staying within budget."
+
+  [[activities.choices]]
+  id = "n3-budget-discussion-particle-3-choice-1"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に would mark the destination or target of the action."
+  feedback = "This marks the target, not the method."
+
+  [[activities.choices]]
+  id = "n3-budget-discussion-particle-3-choice-2"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = false
+  explanation = "を would mark the object of the action, but here we mark the method."
+  feedback = "This marks the object of the action, not the method of staying within budget."
+
+[[activities]]
+id = "n3-budget-discussion-choice-1"
+type = "multiple_choice"
+prompt = 'Choose the natural way to say "The budget must be checked on the date of each month."'
+
+  [[activities.options]]
+  id = "n3-budget-discussion-choice-1-correct"
+  isCorrect = true
+  feedback = "Correct. This expresses the obligation to check the budget on the set date."
+
+    [activities.options.choice]
+    kanji = "予算は毎月の日付に確認する必要があります。"
+    hiragana = "よさんはじつげつのひづけにかくにんするひつようがあります。"
+    romaji = "tbd"
+    english = "The budget must be checked on the date of each month."
+
+  [[activities.options]]
+  id = "n3-budget-discussion-choice-1-distractor-1"
+  isCorrect = false
+  feedback = "This is a request, not an obligation."
+
+    [activities.options.choice]
+    kanji = "予算を毎月の日付に確認してください。"
+    hiragana = "よさんをまいつきのひづけにかくにんしてください。"
+    romaji = "tbd"
+    english = "Please check the budget on the date of each month."
+
+  [[activities.options]]
+  id = "n3-budget-discussion-choice-1-distractor-2"
+  isCorrect = false
+  feedback = "This expresses ability, not obligation."
+
+    [activities.options.choice]
+    kanji = "予算を毎月の日付に確認できます。"
+    hiragana = "よさんをまいつきのひづけにかくにんできます。"
+    romaji = "tbd"
+    english = "The budget can be checked on the date of each month."
+
+  [activities.listeningCue]
+  kanji = "予算は毎月の日付に確認する必要があります。"
+  hiragana = "よさんはじつげつのひづけにかくにんするひつようがあります。"
+  romaji = "tbd"
+  english = "The budget must be checked on the date of each month."
+
+[[activities]]
+id = "n3-budget-discussion-choice-2"
+type = "multiple_choice"
+prompt = 'Choose the natural way to say "After checking the budget, I will adjust the expenses."'
+
+  [[activities.options]]
+  id = "n3-budget-discussion-choice-2-correct"
+  isCorrect = true
+  feedback = "Correct. This shows a logical sequence of actions."
+
+    [activities.options.choice]
+    kanji = "予算を確認した後から、支出を調整します。"
+    hiragana = "よさんをかくにんしたあとから、ししゅつをちょうせいします。"
+    romaji = "tbd"
+    english = "After checking the budget, I will adjust the expenses."
+
+  [[activities.options]]
+  id = "n3-budget-discussion-choice-2-distractor-1"
+  isCorrect = false
+  feedback = "This is almost correct but uses してから which is less natural than したあとから."
+
+    [activities.options.choice]
+    kanji = "予算を確認してから、支出を調整します。"
+    hiragana = "よさんをかくにんしてから、ししゅつをちょうせいします。"
+    romaji = "tbd"
+    english = "After checking the budget, I will adjust the expenses."
+
+  [[activities.options]]
+  id = "n3-budget-discussion-choice-2-distractor-2"
+  isCorrect = false
+  feedback = "This combines actions but doesn't show the temporal relationship."
+
+    [activities.options.choice]
+    kanji = "予算を確認し、支出を調整します。"
+    hiragana = "よさんをかくにんし、ししゅつをちょうせいします。"
+    romaji = "tbd"
+    english = "I will check the budget and adjust expenses."
+
+  [activities.listeningCue]
+  kanji = "予算を確認した後から、支出を調整します。"
+  hiragana = "よさんをかくにんしたあとから、ししゅつをちょうせいします。"
+  romaji = "tbd"
+  english = "After checking the budget, I will adjust the expenses."
+
+[[activities]]
+id = "n3-budget-discussion-choice-3"
+type = "multiple_choice"
+prompt = 'Choose the natural way to say "It is okay to change the priority order."'
+
+  [[activities.options]]
+  id = "n3-budget-discussion-choice-3-correct"
+  isCorrect = true
+  feedback = "Correct. This expresses that changing the priority is allowed."
+
+    [activities.options.choice]
+    kanji = "優先順位を変更してもいいです。"
+    hiragana = "ゆうせんじゅんいをへんこうしてもいいです。"
+    romaji = "tbd"
+    english = "It is okay to change the priority order."
+
+  [[activities.options]]
+  id = "n3-budget-discussion-choice-3-distractor-1"
+  isCorrect = false
+  feedback = "This expresses prohibition, not permission."
+
+    [activities.options.choice]
+    kanji = "優先順位を変更してはいけません。"
+    hiragana = "ゆうせんじゅんいをへんこうしてはいけません。"
+    romaji = "tbd"
+    english = "One must not change the priority order."
+
+  [[activities.options]]
+  id = "n3-budget-discussion-choice-3-distractor-2"
+  isCorrect = false
+  feedback = "This expresses obligation, not permission."
+
+    [activities.options.choice]
+    kanji = "優先順位を変更する必要があります。"
+    hiragana = "ゆうせんじゅんいをへんこうするひつようがあります。"
+    romaji = "tbd"
+    english = "One must change the priority order."
+
+  [activities.listeningCue]
+  kanji = "優先順位を変更してもいいです。"
+  hiragana = "ゆうせんじゅんいをへんこうしてもいいです。"
+  romaji = "tbd"
+  english = "It is okay to change the priority order."
+
+[[activities]]
+id = "n3-budget-discussion-dialogue-1"
+type = "dialogue_branch"
+prompt = "Discussing budget planning with a financial advisor"
+openingNodeId = ""
+nodes = [ ]
+
+[[grammarDetails]]
+pattern = "～てから"
+meaning = "After doing one action, another action follows."
+
+  [grammarDetails.example]
+  kanji = "予算を確認した後から、支出を調整します。"
+  hiragana = "よさんをかくにんしたあとから、ししゅつをちょうせいします。"
+  romaji = "tbd"
+  english = "After checking the budget, I will adjust the expenses."
+
+[[grammarDetails]]
+pattern = "～なければなりません"
+meaning = "Must do something; there is an obligation to do it."
+
+  [grammarDetails.example]
+  kanji = "予算は毎月の日付に確認する必要があります。"
+  hiragana = "よさんはじつげつのひづけにかくにんするひつようがあります。"
+  romaji = "tbd"
+  english = "The budget must be checked on the date of each month."
+
+[[grammarDetails]]
+pattern = "～てもいいです"
+meaning = "It is okay to do something; permission to do it is granted."
+
+  [grammarDetails.example]
+  kanji = "優先順位を変更してもいいです。"
+  hiragana = "ゆうせんじゅんいをへんこうしてもいいです。"
+  romaji = "tbd"
+  english = "It is okay to change the priority order."
+
+[[practiceLines]]
+kanji = "予算は毎月の日付に確認する必要があります。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "よさんはじつげつのひづけにかくにんするひつようがあります。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "The budget must be checked on the date of each month."
+
+[[practiceLines]]
+kanji = "予算を確認した後から、支出を調整します。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "よさんをかくにんしたあとから、ししゅつをちょうせいします。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "After checking the budget, I will adjust the expenses."
+
+[[practiceLines]]
+kanji = "優先順位を変更してもいいです。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "ゆうせんじゅんいをへんこうしてもいいです。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "It is okay to change the priority order."
+
+[[practiceLines]]
+kanji = "予算案を提出する必要があります。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "よさんあんをていさんするひつようがあります。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "A budget proposal must be submitted."
+
+[[practiceLines]]
+kanji = "予算内で買い物をします。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "よさんないでかいものをします。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I will shop within the budget."
+
+[[practiceLines]]
+kanji = "月の収入は30万円です。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "つきのしゅうにゅうはさんじゅうまんえんです。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "My monthly income is 300,000 yen."
+
+[[practiceLines]]
+kanji = "予算に余裕があります。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "よさんによよくがあります。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "There is room in the budget."
+
+[[practiceLines]]
+kanji = "予算を大幅に削減する必要があります。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "よさんをおおはばにさく減するひつようがあります。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "The budget needs to be significantly reduced."
+
+[[practiceLines]]
+kanji = "月の支出は20万円です。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "つきのししゅつはにじゅうまんえんです。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "My monthly expenses are 200,000 yen."
+
+[[practiceLines]]
+kanji = "予算の一部を別の用途に変更できます。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "よさんのいっぶをべつのようもにへんこうできます。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Part of the budget can be changed to another use."
+
+[[practiceLines]]
+kanji = "予算内で買い物をします。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "よさんないでかいものをします。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I will shop within the budget."
+
+[[practiceLines]]
+kanji = "予算に余裕があります。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "よさんによよくがあります。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "There is room in the budget."
+
+[[practiceLines]]
+kanji = "貯金は毎月の日付に自動的に振り込まれます。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "ちょきんはまいつきのひづけにじどうてきにふりこまれます。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Savings are automatically deposited on the date of each month."
+
+[[practiceLines]]
+kanji = "予算の一部を別の用途に変更できます。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "よさんのいっぶをべつのようもにへんこうできます。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Part of the budget can be changed to another use."

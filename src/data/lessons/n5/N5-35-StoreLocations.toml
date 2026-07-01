@@ -1,0 +1,531 @@
+id = "N5-35"
+level = "N5"
+title = "Locations and Directions (場所と方向)"
+scenario = "Asking for and understanding directions to various places."
+canDoStatements = [
+  "Ask where something is.",
+  "Understand basic directions like left, right, and straight."
+]
+culturalNotes = [
+  "In Japan, being able to ask for directions is crucial, especially in complex train stations."
+]
+grammarPoints = [ "～にあります", "～へ行きます" ]
+
+[[vocabulary]]
+kanji = "ここ"
+hiragana = "ここ"
+romaji = "koko"
+english = "here"
+
+[[vocabulary]]
+kanji = "そこ"
+hiragana = "そこ"
+romaji = "soko"
+english = "there"
+
+[[vocabulary]]
+kanji = "あそこ"
+hiragana = "あそこ"
+romaji = "asoko"
+english = "over there"
+
+[[vocabulary]]
+kanji = "どこ"
+hiragana = "どこ"
+romaji = "doko"
+english = "where"
+
+[[vocabulary]]
+kanji = "右"
+hiragana = "みぎ"
+romaji = "migi"
+english = "right"
+
+[[vocabulary]]
+kanji = "左"
+hiragana = "ひだり"
+romaji = "hidari"
+english = "left"
+
+[[vocabulary]]
+kanji = "まっすぐ"
+hiragana = "まっすぐ"
+romaji = "massugu"
+english = "straight"
+
+[[vocabulary]]
+kanji = "前"
+hiragana = "まえ"
+romaji = "mae"
+english = "front"
+
+[[vocabulary]]
+kanji = "後ろ"
+hiragana = "うしろ"
+romaji = "ushiro"
+english = "behind"
+
+[[activities]]
+id = "n5-35-direction-choice"
+type = "multiple_choice"
+prompt = 'How do you say "right" in Japanese?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct! 右 (migi) is right."
+
+    [activities.options.choice]
+    kanji = "右"
+    hiragana = "みぎ"
+    romaji = "migi"
+    english = "right"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. 左 (hidari) is left."
+
+    [activities.options.choice]
+    kanji = "左"
+    hiragana = "ひだり"
+    romaji = "hidari"
+    english = "left"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. 前 (mae) is front."
+
+    [activities.options.choice]
+    kanji = "前"
+    hiragana = "まえ"
+    romaji = "mae"
+    english = "front"
+
+[[activities]]
+id = "n5-35-location-builder"
+type = "sentence_builder"
+prompt = "Build the sentence 'The restroom is over there.'"
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "トイレはあそこにあります。"
+  hiragana = "といれはあそこにあります。"
+  romaji = "toire haasokoniarimasu."
+  english = "The restroom is over there."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "トイレは"
+    hiragana = "といれは"
+    romaji = "toire ha"
+    english = "the restroom is"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "あそこに"
+    hiragana = "あそこに"
+    romaji = "asokoni"
+    english = "over there"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "あります。"
+    hiragana = "あります。"
+    romaji = "arimasu."
+    english = "exists."
+
+  [[activities.tokens]]
+  id = "t4"
+
+    [activities.tokens.line]
+    kanji = "います。"
+    hiragana = "います。"
+    romaji = "imasu."
+    english = "exists (living)."
+
+[[activities]]
+id = "n5-35-direction-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for direction."
+
+  [activities.target]
+  kanji = "学校へ行きます。"
+  hiragana = "がっこうへいきます。"
+  romaji = "gakkou he iki masu."
+  english = "I go to school."
+
+  [activities.beforeGap]
+  kanji = "学校"
+  hiragana = "がっこう"
+  romaji = "gakkou"
+  english = "school"
+
+  [activities.afterGap]
+  kanji = "行きます。"
+  hiragana = "いきます。"
+  romaji = "iki masu."
+  english = "go."
+
+  [[activities.choices]]
+  id = "n5-35-direction-particle-choice-0"
+  particle = "へ"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "へ (e) marks direction."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-35-direction-particle-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks a direct object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-35-direction-particle-choice-2"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks a subject."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-35-where-choice"
+type = "multiple_choice"
+prompt = 'How do you ask "Where is it?"'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "どこですか。"
+    hiragana = "どこですか。"
+    romaji = "dokodesuka."
+    english = "Where is it?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. This asks if it is this object."
+
+    [activities.options.choice]
+    kanji = "これですか。"
+    hiragana = "これですか。"
+    romaji = "koredesuka."
+    english = "Is it this?"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. This asks for time."
+
+    [activities.options.choice]
+    kanji = "いつですか。"
+    hiragana = "いつですか。"
+    romaji = "itsudesuka."
+    english = "When is it?"
+
+  [activities.listeningCue]
+  kanji = "それはどこですか。"
+  hiragana = "それはどこですか。"
+  romaji = "sorehadokodesuka."
+  english = "Where is that?"
+
+[[activities]]
+id = "n5-35-here-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "It is here."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "ここにあります。"
+    hiragana = "ここにあります。"
+    romaji = "kokoniarimasu."
+    english = "It is here."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "そこにあります。"
+    hiragana = "そこにあります。"
+    romaji = "sokoniarimasu."
+    english = "It is there."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "あそこにあります。"
+    hiragana = "あそこにあります。"
+    romaji = "asokoniarimasu."
+    english = "It is over there."
+
+[[activities]]
+id = "n5-35-there-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "It is there."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "そこにあります。"
+    hiragana = "そこにあります。"
+    romaji = "sokoniarimasu."
+    english = "It is there."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "ここにあります。"
+    hiragana = "ここにあります。"
+    romaji = "kokoniarimasu."
+    english = "It is here."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "あそこにあります。"
+    hiragana = "あそこにあります。"
+    romaji = "asokoniarimasu."
+    english = "It is over there."
+
+[[activities]]
+id = "n5-35-over-there-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "It is over there."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "あそこにあります。"
+    hiragana = "あそこにあります。"
+    romaji = "asokoniarimasu."
+    english = "It is over there."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "ここにあります。"
+    hiragana = "ここにあります。"
+    romaji = "kokoniarimasu."
+    english = "It is here."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "そこにあります。"
+    hiragana = "そこにあります。"
+    romaji = "sokoniarimasu."
+    english = "It is there."
+
+[[activities]]
+id = "n5-35-front-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "Go to the front."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "前へ行きます。"
+  hiragana = "まえへいきます。"
+  romaji = "mae he iki masu."
+  english = "Go to the front."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "前へ"
+    hiragana = "まえへ"
+    romaji = "mae he"
+    english = "to the front"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "行きます"
+    hiragana = "いきます"
+    romaji = "iki masu"
+    english = "go."
+
+[[activities]]
+id = "n5-35-back-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "Go to the back."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "後ろへ行きます。"
+  hiragana = "うしろへいきます。"
+  romaji = "ushiro he iki masu."
+  english = "Go to the back."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "後ろへ"
+    hiragana = "うしろへ"
+    romaji = "ushiro he"
+    english = "to the back"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "行きます"
+    hiragana = "いきます"
+    romaji = "iki masu"
+    english = "go."
+
+[[activities]]
+id = "n5-35-right-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "Go to the right."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "右へ行きます。"
+  hiragana = "みぎへいきます。"
+  romaji = "migi he iki masu."
+  english = "Go to the right."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "右へ"
+    hiragana = "みぎへ"
+    romaji = "migi he"
+    english = "to the right"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "行きます"
+    hiragana = "いきます"
+    romaji = "iki masu"
+    english = "go."
+
+[[grammarDetails]]
+pattern = "～にあります"
+meaning = "Used to express the existence of inanimate objects."
+
+  [grammarDetails.example]
+  kanji = "トイレはあそこにあります。"
+  hiragana = "といれはあそこにあります。"
+  romaji = "toire haasokoniarimasu."
+  english = "The restroom is over there."
+
+[[grammarDetails]]
+pattern = "～へ行きます"
+meaning = "To go to a destination."
+
+  [grammarDetails.example]
+  kanji = "駅へ行きます。"
+  hiragana = "えきへいきます。"
+  romaji = "eki he iki masu."
+  english = "I go to the station."
+
+[[practiceLines]]
+kanji = "コンビニはあそこにあります。"
+hiragana = "こんびにはあそこにあります。"
+romaji = "konbini haasokoniarimasu."
+english = "The convenience store is over there."
+
+[[practiceLines]]
+kanji = "駅へまっすぐ行きます。"
+hiragana = "えきへまっすぐいきます。"
+romaji = "eki hemassugu iki masu."
+english = "Go straight to the station."
+
+[[practiceLines]]
+kanji = "トイレはどこですか。"
+hiragana = "といれはどこですか。"
+romaji = "toire hadokodesuka."
+english = "Where is the restroom?"
+
+[[practiceLines]]
+kanji = "ここにあります。"
+hiragana = "ここにあります。"
+romaji = "kokoniarimasu."
+english = "It is here."
+
+[[practiceLines]]
+kanji = "そこにあります。"
+hiragana = "そこにあります。"
+romaji = "sokoniarimasu."
+english = "It is there."
+
+[[practiceLines]]
+kanji = "あそこにあります。"
+hiragana = "あそこにあります。"
+romaji = "asokoniarimasu."
+english = "It is over there."
+
+[[practiceLines]]
+kanji = "前へ行きます。"
+hiragana = "まえへいきます。"
+romaji = "mae he iki masu."
+english = "Go to the front."
+
+[[practiceLines]]
+kanji = "後ろへ行きます。"
+hiragana = "うしろへいきます。"
+romaji = "ushiro he iki masu."
+english = "Go to the back."
+
+[[practiceLines]]
+kanji = "右へ行きます。"
+hiragana = "みぎへいきます。"
+romaji = "migi he iki masu."
+english = "Go to the right."
+
+[[practiceLines]]
+kanji = "左へ行きます。"
+hiragana = "ひだりへいきます。"
+romaji = "hidari he iki masu."
+english = "Go to the left."

@@ -1,0 +1,576 @@
+id = "N5-24"
+level = "N5"
+title = "Finding Lost Items (なくした物)"
+scenario = "Looking for something you lost."
+canDoStatements = [
+  "Ask where something is using \"～はどこですか\".",
+  "Describe the location of an object using \"～の下\" (under/below)."
+]
+culturalNotes = [
+  "Losing things like wallets or keys can be very stressful; people often ask \"すみません\" before asking for help."
+]
+
+[[vocabulary]]
+kanji = "ない"
+hiragana = "ない"
+romaji = "nai"
+english = "not there / non-existent"
+
+[[vocabulary]]
+kanji = "どこ"
+hiragana = "どこ"
+romaji = "doko"
+english = "where"
+
+[[vocabulary]]
+kanji = "探す"
+hiragana = "さがす"
+romaji = "sagasu"
+english = "to look for"
+
+[[vocabulary]]
+kanji = "見つける"
+hiragana = "みつける"
+romaji = "mitsu keru"
+english = "to find"
+
+[[vocabulary]]
+kanji = "机"
+hiragana = "つくえ"
+romaji = "tsukue"
+english = "desk"
+
+[[vocabulary]]
+kanji = "下"
+hiragana = "した"
+romaji = "shita"
+english = "under / below"
+
+[[vocabulary]]
+kanji = "鍵"
+hiragana = "かぎ"
+romaji = "kagi"
+english = "key"
+
+[[vocabulary]]
+kanji = "財布"
+hiragana = "さいふ"
+romaji = "saifu"
+english = "wallet"
+
+[[vocabulary]]
+kanji = "スマホ"
+hiragana = "すまほ"
+romaji = "sumaho"
+english = "smartphone"
+
+[[vocabulary]]
+kanji = "鞄"
+hiragana = "かばん"
+romaji = "kaban"
+english = "bag"
+
+[[vocabulary]]
+kanji = "上"
+hiragana = "うえ"
+romaji = "ue"
+english = "on / above"
+
+[[vocabulary]]
+kanji = "中"
+hiragana = "なか"
+romaji = "naka"
+english = "inside"
+
+[[activities]]
+id = "n5-24-lost-item-choice"
+type = "multiple_choice"
+prompt = 'Which sentence asks "Where is the key?"'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = 'Correct! "～はどこですか" is the standard way to ask for location.'
+
+    [activities.options.choice]
+    kanji = "鍵はどこですか。"
+    hiragana = "かぎはどこですか。"
+    romaji = "kagi hadokodesuka."
+    english = "Where is the key?"
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = 'While not strictly wrong, "～はどこですか" is the more direct and common way to ask.'
+
+    [activities.options.choice]
+    kanji = "鍵はどこにありますか。"
+    hiragana = "かぎはどこにありますか。"
+    romaji = "kagi hadokoniarimasuka."
+    english = 'Where does the key exist? (Grammatically okay but less common than "doko desu ka")'
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "This is a statement that you will look for it, not a question asking where it is."
+
+    [activities.options.choice]
+    kanji = "鍵を探します。"
+    hiragana = "かぎをさがします。"
+    romaji = "kagi wo sagashi masu."
+    english = "I will look for the key."
+
+[[activities]]
+id = "n5-24-location-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "The key is under the desk."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Correct! You found the key under the desk."
+
+  [activities.target]
+  kanji = "鍵は机の下にあります。"
+  hiragana = "かぎはつくえのしたにあります。"
+  romaji = "kagi ha tsukue no shitani arimasu."
+  english = "The key is under the desk."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "鍵は"
+    hiragana = "かぎは"
+    romaji = "kagi ha"
+    english = "key (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "机の下に"
+    hiragana = "つくえのしたに"
+    romaji = "tsukue no shitani"
+    english = "under the desk"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "あります"
+    hiragana = "あります"
+    romaji = "arimasu"
+    english = "is/exists"
+
+[[activities]]
+id = "n5-24-wallet-particle-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for: "Where is the wallet?"'
+
+  [activities.target]
+  kanji = "財布はどこですか。"
+  hiragana = "さいふはどこですか。"
+  romaji = "saifu hadokodesuka."
+  english = "Where is the wallet?"
+
+  [activities.beforeGap]
+  kanji = "財布"
+  hiragana = "さいふ"
+  romaji = "saifu"
+  english = "wallet"
+
+  [activities.afterGap]
+  kanji = "どこですか。"
+  hiragana = "どこですか。"
+  romaji = "dokodesuka."
+  english = "where is it?"
+
+  [[activities.choices]]
+  id = "n5-24-wallet-particle-sniper-choice-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-24-wallet-particle-sniper-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-24-wallet-particle-sniper-choice-2"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-24-bag-inside-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "It is inside the bag."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "鞄の中にあります。"
+  hiragana = "かばんのなかにあります。"
+  romaji = "kaban no nakani arimasu."
+  english = "It is inside the bag."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "鞄の"
+    hiragana = "かばんの"
+    romaji = "kaban no"
+    english = "bag's"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "中に"
+    hiragana = "なかに"
+    romaji = "nakani"
+    english = "inside"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "あります"
+    hiragana = "あります"
+    romaji = "arimasu"
+    english = "is/exists"
+
+[[activities]]
+id = "n5-24-desk-on-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "It is on the desk."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "机の上にあります。"
+  hiragana = "つくえのうえにあります。"
+  romaji = "tsukue no ueni arimasu."
+  english = "It is on the desk."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "机の"
+    hiragana = "つくえの"
+    romaji = "tsukue no"
+    english = "desk's"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "上に"
+    hiragana = "うえに"
+    romaji = "ueni"
+    english = "true"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "あります"
+    hiragana = "あります"
+    romaji = "arimasu"
+    english = "is/exists"
+
+[[activities]]
+id = "n5-24-key-found-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I found the key."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "鍵を見つけました。"
+  hiragana = "かぎをみつけました。"
+  romaji = "kagi wo mitsu kemashita."
+  english = "I found the key."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "鍵を"
+    hiragana = "かぎを"
+    romaji = "kagi wo"
+    english = "key (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "見つけました"
+    hiragana = "みつけました"
+    romaji = "mitsu kemashita"
+    english = "found"
+
+[[activities]]
+id = "n5-24-wallet-search-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for: "I will look for the wallet."'
+
+  [activities.target]
+  kanji = "財布を探します。"
+  hiragana = "さいふをさがします。"
+  romaji = "saifu wo sagashi masu."
+  english = "I will look for the wallet."
+
+  [activities.beforeGap]
+  kanji = "財布"
+  hiragana = "さいふ"
+  romaji = "saifu"
+  english = "wallet"
+
+  [activities.afterGap]
+  kanji = "探します。"
+  hiragana = "さがします。"
+  romaji = "sagashi masu."
+  english = "look for."
+
+  [[activities.choices]]
+  id = "n5-24-wallet-search-sniper-choice-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-24-wallet-search-sniper-choice-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-24-wallet-search-sniper-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = 'While "は" can be used, "を" is used for the object.'
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-24-smartphone-found-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I found the smartphone."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "スマホを見つけました。"
+  hiragana = "すまほをみつけました。"
+  romaji = "sumaho wo mitsu kemashita."
+  english = "I found the smartphone."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "スマホを"
+    hiragana = "すまほを"
+    romaji = "sumaho wo"
+    english = "smartphone (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "見つけました"
+    hiragana = "みつけました"
+    romaji = "mitsu kemashita"
+    english = "found"
+
+[[activities]]
+id = "n5-24-bag-particle-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for: "Where is the bag?"'
+
+  [activities.target]
+  kanji = "鞄はどこですか。"
+  hiragana = "かばんはどこですか。"
+  romaji = "kaban hadokodesuka."
+  english = "Where is the bag?"
+
+  [activities.beforeGap]
+  kanji = "鞄"
+  hiragana = "かばん"
+  romaji = "kaban"
+  english = "bag"
+
+  [activities.afterGap]
+  kanji = "どこですか。"
+  hiragana = "どこですか。"
+  romaji = "dokodesuka."
+  english = "where is it?"
+
+  [[activities.choices]]
+  id = "n5-24-bag-particle-sniper-choice-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-24-bag-particle-sniper-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-24-bag-particle-sniper-choice-2"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-24-key-location-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "Where is the key located?"'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "鍵はどこにありますか。"
+  hiragana = "かぎはどこにありますか。"
+  romaji = "kagi hadokoniarimasuka."
+  english = "Where is the key located?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "鍵は"
+    hiragana = "かぎは"
+    romaji = "kagi ha"
+    english = "key (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "どこに"
+    hiragana = "どこに"
+    romaji = "dokoni"
+    english = "where"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "ありますか"
+    hiragana = "ありますか"
+    romaji = "arimasuka"
+    english = "is it?"
+
+[[grammarDetails]]
+pattern = "～はどこですか"
+meaning = "Where is [something]?"
+
+  [grammarDetails.example]
+  kanji = "鍵はどこですか。"
+  hiragana = "かぎはどこですか。"
+  romaji = "kagi hadokodesuka."
+  english = "Where is the key?"
+
+[[grammarDetails]]
+pattern = "～の下"
+meaning = "Under [something]."
+
+  [grammarDetails.example]
+  kanji = "机の下にあります。"
+  hiragana = "つくえのしたにあります。"
+  romaji = "tsukue no shitani arimasu."
+  english = "It is under the desk."
+
+[[practiceLines]]
+kanji = "鍵がありません。"
+hiragana = "かぎがありません。"
+romaji = "kagi gaarimasen."
+english = "The key is not here."
+
+[[practiceLines]]
+kanji = "机の下にあります。"
+hiragana = "つくえのしたにあります。"
+romaji = "tsukue no shitani arimasu."
+english = "It is under the desk."
+
+[[practiceLines]]
+kanji = "鍵はどこですか。"
+hiragana = "かぎはどこですか。"
+romaji = "kagi hadokodesuka."
+english = "Where is the key?"
+
+[[practiceLines]]
+kanji = "財布はどこですか。"
+hiragana = "さいふはどこですか。"
+romaji = "saifu hadokodesuka."
+english = "Where is the wallet?"
+
+[[practiceLines]]
+kanji = "スマホは机の下にあります。"
+hiragana = "すまほはつくえのしたにあります。"
+romaji = "sumaho ha tsukue no shitani arimasu."
+english = "The smartphone is under the desk."
+
+[[practiceLines]]
+kanji = "鞄はどこですか。"
+hiragana = "かばんはどこですか。"
+romaji = "kaban hadokodesuka."
+english = "Where is the bag?"
+
+[[practiceLines]]
+kanji = "鍵を見つけました。"
+hiragana = "かぎをみつけました。"
+romaji = "kagi wo mitsu kemashita."
+english = "I found the key."
+
+[[practiceLines]]
+kanji = "財布を探します。"
+hiragana = "さいふをさがします。"
+romaji = "saifu wo sagashi masu."
+english = "I will look for the wallet."
+
+[[practiceLines]]
+kanji = "鞄の中にあります。"
+hiragana = "かばんのなかにあります。"
+romaji = "kaban no nakani arimasu."
+english = "It is inside the bag."
+
+[[practiceLines]]
+kanji = "机の上にあります。"
+hiragana = "つくえのうえにあります。"
+romaji = "tsukue no ueni arimasu."
+english = "It is on the desk."
+
+[[practiceLines]]
+kanji = "鍵はどこにありますか。"
+hiragana = "かぎはどこにありますか。"
+romaji = "kagi hadokoniarimasuka."
+english = "Where is the key located?"
+
+[[practiceLines]]
+kanji = "スマホを見つけました。"
+hiragana = "すまほをみつけました。"
+romaji = "sumaho wo mitsu kemashita."
+english = "I found the smartphone."

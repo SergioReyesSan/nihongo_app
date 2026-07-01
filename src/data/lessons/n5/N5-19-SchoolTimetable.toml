@@ -1,0 +1,610 @@
+id = "N5-19"
+level = "N5"
+title = "School Timetable (学校の時間割)"
+scenario = "Reading a simple school schedule."
+canDoStatements = [
+  "Use \"～があります\" to describe existence/events.",
+  "Understand basic school-related vocabulary in a schedule."
+]
+culturalNotes = [
+  "School schedules in Japan are often very structured, with specific times for classes and breaks."
+]
+grammarPoints = [ "～があります" ]
+
+[[vocabulary]]
+kanji = "授業"
+hiragana = "じゅぎょう"
+romaji = "jugyou"
+english = "class"
+
+[[vocabulary]]
+kanji = "休み"
+hiragana = "やすみ"
+romaji = "yasumi"
+english = "break/holiday"
+
+[[vocabulary]]
+kanji = "試験"
+hiragana = "しけん"
+romaji = "shiken"
+english = "exam"
+
+[[vocabulary]]
+kanji = "宿題"
+hiragana = "しゅくだい"
+romaji = "shukudai"
+english = "homework"
+
+[[vocabulary]]
+kanji = "教室"
+hiragana = "きょうしつ"
+romaji = "kyoushitsu"
+english = "classroom"
+
+[[vocabulary]]
+kanji = "図書館"
+hiragana = "としょかん"
+romaji = "toshokan"
+english = "library"
+
+[[vocabulary]]
+kanji = "何時"
+hiragana = "なんじ"
+romaji = "nanji"
+english = "what time"
+
+[[vocabulary]]
+kanji = "勉強"
+hiragana = "べんきょう"
+romaji = "benkyou"
+english = "study"
+
+[[vocabulary]]
+kanji = "休み時間"
+hiragana = "やすみじかん"
+romaji = "yasumijikan"
+english = "break time"
+
+[[vocabulary]]
+kanji = "毎日"
+hiragana = "まいにち"
+romaji = "mainichi"
+english = "every day"
+
+[[activities]]
+id = "n5-19-timetable-reading"
+type = "reading_matrix"
+prompt = "Read the timetable and answer the questions."
+
+  [[activities.passage]]
+  kanji = "九時: 授業"
+  hiragana = "くじ: じゅぎょう"
+  romaji = "kuji :  jugyou"
+  english = "9:00: Class"
+
+  [[activities.passage]]
+  kanji = "十時: 休み"
+  hiragana = "じゅうじ: やすみ"
+  romaji = "totoki :  yasumi"
+  english = "10:00: Break"
+
+  [[activities.passage]]
+  kanji = "十一時: 授業"
+  hiragana = "じゅういちじ: じゅぎょう"
+  romaji = "juuichi toki :  jugyou"
+  english = "11:00: Class"
+
+  [[activities.questions]]
+  id = "q1"
+  prompt = "What is at 9:00?"
+
+    [activities.questions.line]
+    kanji = "九時"
+    hiragana = "くじ"
+    romaji = "kuji"
+    english = "540"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = true
+    feedback = "Correct! At 9:00, there is a class."
+
+      [activities.questions.options.choice]
+      kanji = "授業"
+      hiragana = "じゅぎょう"
+      romaji = "jugyou"
+      english = "class"
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = false
+    feedback = "Incorrect. Break is at 10:00."
+
+      [activities.questions.options.choice]
+      kanji = "休み"
+      hiragana = "やすみ"
+      romaji = "yasumi"
+      english = "break"
+
+    [[activities.questions.options]]
+    id = "opt3"
+    isCorrect = false
+    feedback = "Incorrect. No exam is listed."
+
+      [activities.questions.options.choice]
+      kanji = "試験"
+      hiragana = "しけん"
+      romaji = "shiken"
+      english = "exam"
+
+  [[activities.questions]]
+  id = "q2"
+  prompt = "What is at 10:00?"
+
+    [activities.questions.line]
+    kanji = "十時"
+    hiragana = "じゅうじ"
+    romaji = "totoki"
+    english = "600"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = true
+    feedback = "Correct! At 10:00, there is a break."
+
+      [activities.questions.options.choice]
+      kanji = "休み"
+      hiragana = "やすみ"
+      romaji = "yasumi"
+      english = "break"
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = false
+    feedback = "Incorrect. Class is at 9:00 and 11:00."
+
+      [activities.questions.options.choice]
+      kanji = "授業"
+      hiragana = "じゅぎょう"
+      romaji = "jugyou"
+      english = "class"
+
+    [[activities.questions.options]]
+    id = "opt3"
+    isCorrect = false
+    feedback = "Incorrect. The library is a place, not a scheduled event here."
+
+      [activities.questions.options.choice]
+      kanji = "図書館"
+      hiragana = "としょかん"
+      romaji = "toshokan"
+      english = "library"
+
+[[activities]]
+id = "n5-19-what-time-mc"
+type = "multiple_choice"
+prompt = 'Which word means "what time"?'
+
+  [[activities.options]]
+  id = "nanji-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "何時"
+    hiragana = "なんじ"
+    romaji = "nanji"
+    english = "what time"
+
+  [[activities.options]]
+  id = "nan-sai-distractor"
+  isCorrect = false
+  feedback = 'Incorrect. That is "how old".'
+
+    [activities.options.choice]
+    kanji = "何歳"
+    hiragana = "なんさい"
+    romaji = "nansai"
+    english = "how old"
+
+  [[activities.options]]
+  id = "nani-distractor"
+  isCorrect = false
+  feedback = 'Incorrect. That is "what".'
+
+    [activities.options.choice]
+    kanji = "何"
+    hiragana = "なに"
+    romaji = "nani"
+    english = "what"
+
+[[activities]]
+id = "n5-19-exam-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "There is an exam."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "試験があります。"
+  hiragana = "しけんがあります。"
+  romaji = "shiken gaarimasu."
+  english = "There is an exam."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "試験"
+    hiragana = "しけん"
+    romaji = "shiken"
+    english = "exam"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "が"
+    hiragana = "が"
+    romaji = "ga"
+    english = "particle"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "あります。"
+    hiragana = "あります。"
+    romaji = "arimasu."
+    english = "there is."
+
+[[activities]]
+id = "n5-19-homework-choice"
+type = "multiple_choice"
+prompt = 'Choose "homework".'
+
+  [[activities.options]]
+  id = "shukudai-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "宿題"
+    hiragana = "しゅくだい"
+    romaji = "shukudai"
+    english = "homework"
+
+  [[activities.options]]
+  id = "jugyou-distractor"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "授業"
+    hiragana = "じゅぎょう"
+    romaji = "jugyou"
+    english = "class"
+
+  [[activities.options]]
+  id = "yasumi-distractor"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "休み"
+    hiragana = "やすみ"
+    romaji = "yasumi"
+    english = "break"
+
+[[activities]]
+id = "n5-19-library-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I am in the library."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "図書館にいます。"
+  hiragana = "としょかんにいます。"
+  romaji = "toshokan niimasu."
+  english = "I am in the library."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "図書館"
+    hiragana = "としょかん"
+    romaji = "toshokan"
+    english = "library"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "に"
+    hiragana = "に"
+    romaji = "ni"
+    english = "in/at"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "います。"
+    hiragana = "います。"
+    romaji = "imasu."
+    english = "am."
+
+[[activities]]
+id = "n5-19-classroom-mc"
+type = "multiple_choice"
+prompt = 'Which word means "classroom"?'
+
+  [[activities.options]]
+  id = "kyoushitsu-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "教室"
+    hiragana = "きょうしつ"
+    romaji = "kyoushitsu"
+    english = "classroom"
+
+  [[activities.options]]
+  id = "toshokan-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is library."
+
+    [activities.options.choice]
+    kanji = "図書館"
+    hiragana = "としょかん"
+    romaji = "toshokan"
+    english = "library"
+
+  [[activities.options]]
+  id = "kaisha-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is company."
+
+    [activities.options.choice]
+    kanji = "会社"
+    hiragana = "かいしゃ"
+    romaji = "kaisha"
+    english = "company"
+
+[[activities]]
+id = "n5-19-study-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I study at 9:00."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "九時に勉強します。"
+  hiragana = "くじにべんきょうします。"
+  romaji = "kuji ni benkyou shimasu."
+  english = "I study at 9:00."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "九時に"
+    hiragana = "くじに"
+    romaji = "kuji ni"
+    english = "at 9:00"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "勉強"
+    hiragana = "べんきょう"
+    romaji = "benkyou"
+    english = "study"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "します。"
+    hiragana = "します。"
+    romaji = "shimasu."
+    english = "do."
+
+[[activities]]
+id = "n5-19-break-choice"
+type = "multiple_choice"
+prompt = 'Choose "break".'
+
+  [[activities.options]]
+  id = "yasumi-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "休み"
+    hiragana = "やすみ"
+    romaji = "yasumi"
+    english = "break"
+
+  [[activities.options]]
+  id = "jugyou-distractor"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "授業"
+    hiragana = "じゅぎょう"
+    romaji = "jugyou"
+    english = "class"
+
+  [[activities.options]]
+  id = "shiken-distractor"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "試験"
+    hiragana = "しけん"
+    romaji = "shiken"
+    english = "exam"
+
+[[activities]]
+id = "n5-19-class-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "There is a class."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "授業があります。"
+  hiragana = "じゅぎょうがあります。"
+  romaji = "jugyou gaarimasu."
+  english = "There is a class."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "授業"
+    hiragana = "じゅぎょう"
+    romaji = "jugyou"
+    english = "class"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "が"
+    hiragana = "が"
+    romaji = "ga"
+    english = "particle"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "あります。"
+    hiragana = "あります。"
+    romaji = "arimasu."
+    english = "there is."
+
+[[activities]]
+id = "n5-19-what-time-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle."
+
+  [activities.target]
+  kanji = "九時に勉強します。"
+  hiragana = "くじにべんきょうします。"
+  romaji = "kuji ni benkyou shimasu."
+  english = "I study at 9:00."
+
+  [activities.beforeGap]
+  kanji = "九時"
+  hiragana = "くじ"
+  romaji = "kuji"
+  english = "540"
+
+  [activities.afterGap]
+  kanji = "勉強します。"
+  hiragana = "べんきょうします。"
+  romaji = "benkyou shimasu."
+  english = "study."
+
+  [[activities.choices]]
+  id = "ni-correct"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "に is used to indicate a specific point in time."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "wo-distractor"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is an object marker."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "wa-distractor"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は is a topic marker."
+  feedback = "Try again."
+
+[[grammarDetails]]
+pattern = "～があります"
+meaning = "There is/are [something]."
+
+  [grammarDetails.example]
+  kanji = "授業があります。"
+  hiragana = "じゅぎょうがあります。"
+  romaji = "jugyou gaarimasu."
+  english = "There is a class."
+
+[[practiceLines]]
+kanji = "九時に授業があります。"
+hiragana = "くじにじゅぎょうがあります。"
+romaji = "kuji ni jugyou gaarimasu."
+english = "There is a class at 9:00."
+
+[[practiceLines]]
+kanji = "教室にあります。"
+hiragana = "きょうしつにあります。"
+romaji = "kyoushitsu niarimasu."
+english = "It is in the classroom."
+
+[[practiceLines]]
+kanji = "十時に休みがあります。"
+hiragana = "じゅうじにやすみがあります。"
+romaji = "totoki ni yasumi gaarimasu."
+english = "There is a break at 10:00."
+
+[[practiceLines]]
+kanji = "十一時に授業があります。"
+hiragana = "じゅういちじにじゅぎょうがあります。"
+romaji = "juuichi tokini jugyou gaarimasu."
+english = "There is a class at 11:00."
+
+[[practiceLines]]
+kanji = "図書館にいます。"
+hiragana = "としょかんにいます。"
+romaji = "toshokan niimasu."
+english = "I am in the library."
+
+[[practiceLines]]
+kanji = "宿題があります。"
+hiragana = "しゅくだいがあります。"
+romaji = "shukudai gaarimasu."
+english = "There is homework."
+
+[[practiceLines]]
+kanji = "試験があります。"
+hiragana = "しけんがあります。"
+romaji = "shiken gaarimasu."
+english = "There is an exam."
+
+[[practiceLines]]
+kanji = "何時に休みがありますか。"
+hiragana = "なんじにやすみがありますか。"
+romaji = "nanji ni yasumi gaarimasuka."
+english = "At what time is there a break?"
+
+[[practiceLines]]
+kanji = "九時に勉強します。"
+hiragana = "くじにべんきょうします。"
+romaji = "kuji ni benkyou shimasu."
+english = "I study at 9:00."
+
+[[practiceLines]]
+kanji = "休み時間は十時です。"
+hiragana = "やすみじかんはじゅうじです。"
+romaji = "yasumijikan ha totoki desu."
+english = "Break time is 10:00."

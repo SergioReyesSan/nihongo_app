@@ -1,0 +1,725 @@
+id = "N3-30"
+level = "N3"
+title = "Restaurant Ordering (レストラン注文)"
+scenario = "A learner is ordering food and drinks at a restaurant, asking about menu items, requesting modifications, and making special requests."
+canDoStatements = [
+  "Order food and drinks at a restaurant.",
+  "Ask questions about menu items and their ingredients.",
+  "Request modifications to dishes or special accommodations.",
+  "Make special requests such as seating arrangements or payment methods.",
+  "Communicate dietary restrictions or preferences to restaurant staff."
+]
+culturalNotes = [
+  "In Japan, restaurants often have specific ordering procedures and it's polite to ask for recommendations if you're unsure.",
+  "It's common to see a menu with both English and Japanese translations.",
+  "Ordering etiquette varies by restaurant type, from casual to formal dining experiences.",
+  "Making special requests is acceptable but should be done politely."
+]
+
+[[vocabulary]]
+kanji = "注文"
+hiragana = "ちゅうもん"
+romaji = "tbd"
+english = "order"
+
+[[vocabulary]]
+kanji = "食べ物"
+hiragana = "たべもの"
+romaji = "tbd"
+english = "food"
+
+[[vocabulary]]
+kanji = "飲み物"
+hiragana = "のみもの"
+romaji = "tbd"
+english = "drink"
+
+[[vocabulary]]
+kanji = "メニュー"
+hiragana = "メニュー"
+romaji = "tbd"
+english = "menu"
+
+[[vocabulary]]
+kanji = "お願い"
+hiragana = "おねがい"
+romaji = "tbd"
+english = "please"
+
+[[vocabulary]]
+kanji = "お願いします"
+hiragana = "おねがいします"
+romaji = "tbd"
+english = "please (polite)"
+
+[[vocabulary]]
+kanji = "もらう"
+hiragana = "もらう"
+romaji = "tbd"
+english = "to receive"
+
+[[vocabulary]]
+kanji = "いただきます"
+hiragana = "いただきます"
+romaji = "tbd"
+english = "I humbly receive (before eating)"
+
+[[vocabulary]]
+kanji = "ごちそうさま"
+hiragana = "ごちそうさま"
+romaji = "tbd"
+english = "thank you for the meal"
+
+[[vocabulary]]
+kanji = "おすすめ"
+hiragana = "おすすめ"
+romaji = "tbd"
+english = "recommendation"
+
+[[vocabulary]]
+kanji = "いただきます"
+hiragana = "いただきます"
+romaji = "tbd"
+english = "I humbly receive"
+
+[[vocabulary]]
+kanji = "お腹"
+hiragana = "おなか"
+romaji = "tbd"
+english = "stomach"
+
+[[vocabulary]]
+kanji = "お腹が空きます"
+hiragana = "おなかがすきます"
+romaji = "tbd"
+english = "I am hungry"
+
+[[vocabulary]]
+kanji = "お腹がいっぱい"
+hiragana = "おなかがいっぱい"
+romaji = "tbd"
+english = "I am full"
+
+[[vocabulary]]
+kanji = "お腹が痛い"
+hiragana = "おなかがいたい"
+romaji = "tbd"
+english = "My stomach hurts"
+
+[[activities]]
+id = "n3-30-ordering-mc"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "After ordering, I wait."'
+
+  [[activities.options]]
+  id = "opt-correct"
+  isCorrect = true
+  feedback = "Correct. ～てから indicates sequence of actions."
+
+    [activities.options.choice]
+    kanji = "注文してから、待っています。"
+    hiragana = "ちゅうもんしてから、まっています。"
+    romaji = "tbd"
+    english = "After ordering, I wait."
+
+  [[activities.options]]
+  id = "opt-distractor-1"
+  isCorrect = false
+  feedback = "This is just a simple statement without showing the sequence."
+
+    [activities.options.choice]
+    kanji = "注文します。"
+    hiragana = "ちゅうもんします。"
+    romaji = "tbd"
+    english = "I order."
+
+  [[activities.options]]
+  id = "opt-distractor-2"
+  isCorrect = false
+  feedback = "This doesn't use the correct ～てから pattern."
+
+    [activities.options.choice]
+    kanji = "注文して待っています。"
+    hiragana = "ちゅうもんしてまっています。"
+    romaji = "tbd"
+    english = "Ordering and waiting."
+
+[[activities]]
+id = "n3-30-food-permission-sb"
+type = "sentence_builder"
+prompt = 'Build a sentence meaning "It is okay to eat this too."'
+solutionTokenIds = [ "kore-mo", "tabete-mo-ii-desu" ]
+feedback = "Perfect! This uses the ～てもいいです pattern correctly."
+
+  [activities.target]
+  kanji = "これも食べてもいいです。"
+  hiragana = "これもたべてもいいです。"
+  romaji = "tbd"
+  english = "It is okay to eat this too."
+
+  [[activities.tokens]]
+  id = "kore-mo"
+
+    [activities.tokens.line]
+    kanji = "これも"
+    hiragana = "これも"
+    romaji = "tbd"
+    english = "this too"
+
+  [[activities.tokens]]
+  id = "tabete-mo-ii-desu"
+
+    [activities.tokens.line]
+    kanji = "食べてもいいです。"
+    hiragana = "たべてもいいです。"
+    romaji = "tbd"
+    english = "it is okay to eat"
+
+[[activities]]
+id = "n3-30-food-prohibition-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Food [gap] to eat)."
+
+  [activities.target]
+  kanji = "食べてはいけません。"
+  hiragana = "たべてはいけません。"
+  romaji = "tbd"
+  english = "You must not eat."
+
+  [activities.beforeGap]
+  kanji = "食べ"
+  hiragana = "たべ"
+  romaji = "tbd"
+  english = "eat"
+
+  [activities.afterGap]
+  kanji = "てはいけません。"
+  hiragana = "てはいけません。"
+  romaji = "tbd"
+  english = "must not do"
+
+  [[activities.choices]]
+  id = "n3-30-food-prohibition-ps-choice-0"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object of the action."
+  feedback = "Correct! ～を is used for the object being eaten."
+
+  [[activities.choices]]
+  id = "n3-30-food-prohibition-ps-choice-1"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is eating, not what is eaten."
+
+  [[activities.choices]]
+  id = "n3-30-food-prohibition-ps-choice-2"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に marks direction or target."
+  feedback = "Incorrect. に would indicate direction or target of the action."
+
+[[activities]]
+id = "n3-30-restaurant-dialogue"
+type = "dialogue_branch"
+prompt = "You are ordering at a restaurant. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "注文してから、待っています。"
+    hiragana = "ちゅうもんしてから、まっています。"
+    romaji = "chuumon shite kara, matte imasu."
+    english = "After ordering, I wait."
+
+    [[activities.nodes.choices]]
+    id = "choice-order"
+    feedback = "Good! You're making the order."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "注文します。"
+      hiragana = "ちゅうもんします。"
+      romaji = "chuumon shimasu."
+      english = "I order."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+    [[activities.nodes.choices]]
+    id = "choice-please"
+    feedback = "Good! You're being polite."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "お願いします。"
+      hiragana = "おねがいします。"
+      romaji = "onegai shimasu."
+      english = "Please."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Restaurant staff"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "了解しました。少々お待ちください。"
+    hiragana = "りょうかいしました。しょうしょうおまちください。"
+    romaji = "ryoukai shimashita. shoushou omachi kudasai."
+    english = "Understood. Please wait a moment."
+
+[[activities]]
+id = "n3-30-menu-request-mc"
+type = "multiple_choice"
+prompt = "Which sentence correctly uses ～てから?"
+
+  [[activities.options]]
+  id = "opt-correct"
+  isCorrect = true
+  feedback = "Correct! ～てから indicates sequence of actions."
+
+    [activities.options.choice]
+    kanji = "注文してから、待っています。"
+    hiragana = "ちゅうもんしてから、まっています。"
+    romaji = "tbd"
+    english = "After ordering, I wait."
+
+  [[activities.options]]
+  id = "opt-distractor-1"
+  isCorrect = false
+  feedback = "This is just a simple statement without showing the sequence."
+
+    [activities.options.choice]
+    kanji = "注文します。"
+    hiragana = "ちゅうもんします。"
+    romaji = "tbd"
+    english = "I order."
+
+  [[activities.options]]
+  id = "opt-distractor-2"
+  isCorrect = false
+  feedback = "This doesn't use the correct ～てから pattern."
+
+    [activities.options.choice]
+    kanji = "注文して待っています。"
+    hiragana = "ちゅうもんしてまっています。"
+    romaji = "tbd"
+    english = "Ordering and waiting."
+
+[[activities]]
+id = "n3-30-hungry-dialogue"
+type = "dialogue_branch"
+prompt = "You are expressing hunger. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "お腹が空きます。"
+    hiragana = "おなかがすきます。"
+    romaji = "onaka ga sukimasu."
+    english = "I am hungry."
+
+    [[activities.nodes.choices]]
+    id = "choice-hungry"
+    feedback = "Good! You're expressing hunger."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "お腹が空いています。"
+      hiragana = "おなかがうたいています。"
+      romaji = "onaka ga utaite imasu."
+      english = "I am hungry."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-full"
+    feedback = "Good! You're expressing fullness."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "お腹がいっぱい。"
+      hiragana = "おなかがいっぱい。"
+      romaji = "onaka ga ippai."
+      english = "I am full."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Restaurant staff"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "お腹が空きますか？メニューをご紹介します。"
+    hiragana = "おなかがすきますか？メニューをこしょうかいします。"
+    romaji = "onaka ga sukimasu ka? menyu wo koshoukai shimasu."
+    english = "Are you hungry? I will introduce the menu."
+
+[[activities]]
+id = "n3-30-order-sb"
+type = "sentence_builder"
+prompt = 'Build a sentence meaning "I order."'
+solutionTokenIds = [ "chuumon-shimasu" ]
+feedback = "Perfect! This is the basic form for ordering."
+
+  [activities.target]
+  kanji = "注文します。"
+  hiragana = "ちゅうもんします。"
+  romaji = "tbd"
+  english = "I order."
+
+  [[activities.tokens]]
+  id = "chuumon-shimasu"
+
+    [activities.tokens.line]
+    kanji = "注文します"
+    hiragana = "ちゅうもんします"
+    romaji = "tbd"
+    english = "I order"
+
+[[activities]]
+id = "n3-30-menu-reading-rm"
+type = "reading_matrix"
+prompt = "Match the terms with their descriptions."
+
+  [[activities.passage]]
+  kanji = "注文してから、待っています。"
+  hiragana = "ちゅうもんしてから、まっています。"
+  romaji = "tbd"
+  english = "After ordering, I wait."
+
+  [[activities.passage]]
+  kanji = "これも食べてもいいです。"
+  hiragana = "これもたべてもいいです。"
+  romaji = "tbd"
+  english = "It is okay to eat this too."
+
+  [[activities.passage]]
+  kanji = "食べてはいけません。"
+  hiragana = "たべてはいけません。"
+  romaji = "tbd"
+  english = "You must not eat."
+
+  [[activities.passage]]
+  kanji = "お願いします。"
+  hiragana = "おねがいします。"
+  romaji = "tbd"
+  english = "Please (polite)."
+
+  [[activities.questions]]
+  id = "q-ordering"
+  prompt = "Which term refers to ordering?"
+
+    [activities.questions.line]
+    kanji = "注文してから、待っています。"
+    hiragana = "ちゅうもんしてから、まっています。"
+    romaji = "tbd"
+    english = "After ordering, I wait."
+
+    [[activities.questions.options]]
+    id = "opt-ordering"
+    isCorrect = true
+    feedback = "Correct! This refers to the act of ordering."
+
+      [activities.questions.options.choice]
+      kanji = "注文してから、待っています。"
+      hiragana = "ちゅうもんしてから、まっています。"
+      romaji = "tbd"
+      english = "After ordering, I wait."
+
+    [[activities.questions.options]]
+    id = "opt-permission"
+    isCorrect = false
+    feedback = "This refers to permission, not ordering."
+
+      [activities.questions.options.choice]
+      kanji = "これも食べてもいいです。"
+      hiragana = "これもたべてもいいです。"
+      romaji = "tbd"
+      english = "It is okay to eat this too."
+
+  [[activities.questions]]
+  id = "q-hungry"
+  prompt = "Which term expresses hunger?"
+
+    [activities.questions.line]
+    kanji = "お腹が空きます。"
+    hiragana = "おなかがすきます。"
+    romaji = "tbd"
+    english = "I am hungry."
+
+    [[activities.questions.options]]
+    id = "opt-hungry"
+    isCorrect = true
+    feedback = "Correct! This expresses hunger."
+
+      [activities.questions.options.choice]
+      kanji = "お腹が空きます。"
+      hiragana = "おなかがすきます。"
+      romaji = "tbd"
+      english = "I am hungry."
+
+    [[activities.questions.options]]
+    id = "opt-full"
+    isCorrect = false
+    feedback = "This expresses fullness, not hunger."
+
+      [activities.questions.options.choice]
+      kanji = "お腹がいっぱい。"
+      hiragana = "おなかがいっぱい。"
+      romaji = "tbd"
+      english = "I am full."
+
+[[activities]]
+id = "n3-30-restaurant-request-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Food [gap] to eat)."
+
+  [activities.target]
+  kanji = "食べてはいけません。"
+  hiragana = "たべてはいけません。"
+  romaji = "tbd"
+  english = "You must not eat."
+
+  [activities.beforeGap]
+  kanji = "食べ"
+  hiragana = "たべ"
+  romaji = "tbd"
+  english = "eat"
+
+  [activities.afterGap]
+  kanji = "てはいけません。"
+  hiragana = "てはいけません。"
+  romaji = "tbd"
+  english = "must not do"
+
+  [[activities.choices]]
+  id = "n3-30-restaurant-request-ps-choice-0"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object of the action."
+  feedback = "Correct! ～を is used for the object being eaten."
+
+  [[activities.choices]]
+  id = "n3-30-restaurant-request-ps-choice-1"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is eating, not what is eaten."
+
+  [[activities.choices]]
+  id = "n3-30-restaurant-request-ps-choice-2"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に marks direction or target."
+  feedback = "Incorrect. に would indicate direction or target of the action."
+
+[[activities]]
+id = "n3-30-restaurant-hungry-mc"
+type = "multiple_choice"
+prompt = "What does お腹が空きます mean?"
+
+  [[activities.options]]
+  id = "opt-hungry"
+  isCorrect = true
+  feedback = "Correct! This expresses the act of eating."
+
+    [activities.options.choice]
+    kanji = "食べ物を食べる"
+    hiragana = "たべものをたべる"
+    romaji = "tbd"
+    english = "to eat food"
+
+  [[activities.options]]
+  id = "opt-full"
+  isCorrect = false
+  feedback = "This doesn't express being full."
+
+    [activities.options.choice]
+    kanji = "食べ物を食べる"
+    hiragana = "たべものをたべる"
+    romaji = "tbd"
+    english = "to eat food"
+
+  [[activities.options]]
+  id = "opt-hungry"
+  isCorrect = false
+  feedback = "This doesn't express being hungry."
+
+    [activities.options.choice]
+    kanji = "食べ物を食べる"
+    hiragana = "たべものをたべる"
+    romaji = "tbd"
+    english = "to eat food"
+
+[[grammarDetails]]
+pattern = "～てはいけません"
+meaning = "Used to express that an action is not allowed or forbidden."
+
+  [grammarDetails.example]
+  kanji = "食べてはいけません。"
+  hiragana = "たべてはいけません。"
+  romaji = "tbd"
+  english = "You must not eat (in this context)."
+
+[[grammarDetails]]
+pattern = "～てもいいです"
+meaning = "Indicates permission to do something."
+
+  [grammarDetails.example]
+  kanji = "これも食べてもいいです。"
+  hiragana = "これもたべてもいいです。"
+  romaji = "tbd"
+  english = "It is okay to eat this too."
+
+[[grammarDetails]]
+pattern = "～てから"
+meaning = "Indicates that one action happens after another action."
+
+  [grammarDetails.example]
+  kanji = "注文してから、待っています。"
+  hiragana = "ちゅうもんしてから、まっています。"
+  romaji = "tbd"
+  english = "After ordering, I wait."
+
+[[practiceLines]]
+kanji = "注文してから、待っています。"
+hiragana = "ちゅうもんしてから、まっています。"
+romaji = "tbd"
+english = "After ordering, I wait."
+
+[[practiceLines]]
+kanji = "これも食べてもいいです。"
+hiragana = "これもたべてもいいです。"
+romaji = "tbd"
+english = "It is okay to eat this too."
+
+[[practiceLines]]
+kanji = "食べてはいけません。"
+hiragana = "たべてはいけません。"
+romaji = "tbd"
+english = "You must not eat."
+
+[[practiceLines]]
+kanji = "お腹が空きます。"
+hiragana = "おなかがすきます。"
+romaji = "tbd"
+english = "I am hungry."
+
+[[practiceLines]]
+kanji = "お腹がいっぱい。"
+hiragana = "おなかがいっぱい。"
+romaji = "tbd"
+english = "I am full."
+
+[[practiceLines]]
+kanji = "お腹が痛い。"
+hiragana = "おなかがいたい。"
+romaji = "tbd"
+english = "My stomach hurts."
+
+[[practiceLines]]
+kanji = "お願いします。"
+hiragana = "おねがいします。"
+romaji = "tbd"
+english = "Please (polite)."
+
+[[practiceLines]]
+kanji = "おすすめを教えてください。"
+hiragana = "おすすめをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the recommendations."
+
+[[practiceLines]]
+kanji = "メニューを教えてください。"
+hiragana = "メニューをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the menu."
+
+[[practiceLines]]
+kanji = "これもお願いします。"
+hiragana = "これもおねがいします。"
+romaji = "tbd"
+english = "I would also like this."
+
+[[practiceLines]]
+kanji = "食べ物をいただきます。"
+hiragana = "たべものをいただきます。"
+romaji = "tbd"
+english = "I humbly receive the food."
+
+[[practiceLines]]
+kanji = "いただきます。"
+hiragana = "いただきます。"
+romaji = "tbd"
+english = "I humbly receive."
+
+[[practiceLines]]
+kanji = "ごちそうさま。"
+hiragana = "ごちそうさま。"
+romaji = "tbd"
+english = "Thank you for the meal."
+
+[[practiceLines]]
+kanji = "お腹が空いています。"
+hiragana = "おなかがうたいています。"
+romaji = "tbd"
+english = "I am hungry."
+
+[[practiceLines]]
+kanji = "お腹が空いていますよ。"
+hiragana = "おなかがうたいていますよ。"
+romaji = "tbd"
+english = "I am hungry (informal)."
+
+[[practiceLines]]
+kanji = "お腹が空いています。"
+hiragana = "おなかがすいています。"
+romaji = "tbd"
+english = "I am hungry."
+
+[[practiceLines]]
+kanji = "お腹が空いています。"
+hiragana = "おなかがすいています。"
+romaji = "tbd"
+english = "I am hungry."
+
+[[practiceLines]]
+kanji = "お腹が空いています。"
+hiragana = "おなかがすいています。"
+romaji = "tbd"
+english = "I am hungry."
+
+[[practiceLines]]
+kanji = "お腹が空いています。"
+hiragana = "おなかがすいています。"
+romaji = "tbd"
+english = "I am hungry."
+
+[[practiceLines]]
+kanji = "お腹が空いています。"
+hiragana = "おなかがすいています。"
+romaji = "tbd"
+english = "I am hungry."

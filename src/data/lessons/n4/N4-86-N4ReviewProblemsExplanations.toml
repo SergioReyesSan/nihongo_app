@@ -1,0 +1,553 @@
+id = "N4-86"
+level = "N4"
+title = "N4 Review: Problems & Explanations (N4総復習：問題説明)"
+scenario = "A review of N4 grammar used to explain problems, accidents, and reasons, such as expressing regret or explaining why something happened."
+canDoStatements = [
+  "Use '～てしまいました' to express accidental or regrettable actions.",
+  "Use '～ので' to explain the reason behind a problem.",
+  "Use '～そうです' to describe how something looks or to report information.",
+  "Explain errors or mistakes clearly in social or professional settings."
+]
+culturalNotes = [
+  "In Japan, when explaining a mistake or an accident, it's common to use '～てしまいました' to show that the action was unintentional and that you feel regret."
+]
+grammarPoints = [ "regret, reason, appearance/report" ]
+
+[[vocabulary]]
+kanji = "壊れる"
+hiragana = "こわれる"
+romaji = "tbd"
+english = "to break"
+
+[[vocabulary]]
+kanji = "遅れる"
+hiragana = "おくれる"
+romaji = "tbd"
+english = "to be late"
+
+[[vocabulary]]
+kanji = "間違える"
+hiragana = "まちがえる"
+romaji = "tbd"
+english = "to make a mistake"
+
+[[vocabulary]]
+kanji = "困る"
+hiragana = "こまる"
+romaji = "tbd"
+english = "to be troubled/in trouble"
+
+[[vocabulary]]
+kanji = "連絡"
+hiragana = "れんらく"
+romaji = "tbd"
+english = "contact/notice"
+
+[[vocabulary]]
+kanji = "確認"
+hiragana = "かくにん"
+romaji = "tbd"
+english = "confirmation"
+
+[[vocabulary]]
+kanji = "間違い"
+hiragana = "まちがい"
+romaji = "tbd"
+english = "mistake"
+
+[[vocabulary]]
+kanji = "財布"
+hiragana = "さいふ"
+romaji = "tbd"
+english = "wallet"
+
+[[vocabulary]]
+kanji = "故障"
+hiragana = "こしょう"
+romaji = "tbd"
+english = "breakdown/failure"
+
+[[vocabulary]]
+kanji = "返す"
+hiragana = "かえす"
+romaji = "tbd"
+english = "to return"
+
+[[activities]]
+id = "n4-86-regret-choice"
+type = "multiple_choice"
+prompt = "Which sentence expresses a regrettable/accidental action?"
+
+  [[activities.options]]
+  id = "regret-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "財布を忘れてしまいました。"
+    hiragana = "さいふをわすれてしまいました。"
+    romaji = "tbd"
+    english = "I accidentally forgot my wallet."
+
+  [[activities.options]]
+  id = "regret-distractor-1"
+  isCorrect = false
+  feedback = "This is a simple future/habitual statement."
+
+    [activities.options.choice]
+    kanji = "財布を忘れます。"
+    hiragana = "さいふをわすれます。"
+    romaji = "tbd"
+    english = "I will forget my wallet."
+
+  [[activities.options]]
+  id = "regret-distractor-2"
+  isCorrect = false
+  feedback = "This is a factual past action, but lacks the nuance of regret/accident."
+
+    [activities.options.choice]
+    kanji = "財布を忘れました。"
+    hiragana = "さいふをわすれました。"
+    romaji = "tbd"
+    english = "I forgot my wallet."
+
+[[activities]]
+id = "n4-86-reason-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I was late because the train was late."'
+solutionTokenIds = [ "densha-ga-okureta", "node-chikoku", "shimashita" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "電車が遅れたので、遅刻しました。"
+  hiragana = "でんしゃがおくれたので、ちこくしました。"
+  romaji = "tbd"
+  english = "Because the train was late, I was late."
+
+  [[activities.tokens]]
+  id = "densha-ga-okureta"
+
+    [activities.tokens.line]
+    kanji = "電車が遅れた"
+    hiragana = "でんしゃがおくれた"
+    romaji = "tbd"
+    english = "the train was late"
+
+  [[activities.tokens]]
+  id = "node-chikoku"
+
+    [activities.tokens.line]
+    kanji = "ので、遅刻"
+    hiragana = "ので、ちこく"
+    romaji = "tbd"
+    english = "because, lateness"
+
+  [[activities.tokens]]
+  id = "shimashita"
+
+    [activities.tokens.line]
+    kanji = "しました。"
+    hiragana = "しました。"
+    romaji = "tbd"
+    english = "did."
+
+[[activities]]
+id = "n4-86-mistake-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle: 'There was [a] mistake.'"
+
+  [activities.target]
+  kanji = "間違いがありました。"
+  hiragana = "まちがいがありました。"
+  romaji = "tbd"
+  english = "There was a mistake."
+
+  [activities.beforeGap]
+  kanji = "間違い"
+  hiragana = "まちがい"
+  romaji = "tbd"
+  english = "mistake"
+
+  [activities.afterGap]
+  kanji = "がありました。"
+  hiragana = "がありました。"
+  romaji = "tbd"
+  english = "there was."
+
+  [[activities.choices]]
+  id = "n4-86-sniper-0"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = true
+  explanation = "Correct! が marks the subject (the mistake) that existed."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-86-sniper-1"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = false
+  explanation = "を marks an object of an action."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-86-broken-dialogue"
+type = "dialogue_branch"
+prompt = "Reporting a broken item."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "すみません、パソコンが壊れてしまいました。"
+    hiragana = "すみません、ぱそこんがこわれてしまいました。"
+    romaji = "sumimasen , pasokon ga koware teshimaimashita."
+    english = "Excuse me, my computer broke (accidentally)."
+
+    [[activities.nodes.choices]]
+    id = "choice-ask-help"
+    feedback = "Good."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "どうすればいいですか。"
+      hiragana = "どうすればいいですか。"
+      romaji = "dousurebaiidesuka."
+      english = "What should I do?"
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+    [[activities.nodes.choices]]
+    id = "choice-apology"
+    feedback = "Very polite."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "申し訳ありません。"
+      hiragana = "もうしわけありません。"
+      romaji = "moushiwake arimasen."
+      english = "I am very sorry."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Clerk"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "確認しますので、待ってください。"
+    hiragana = "かくにんしますので、まってください。"
+    romaji = "kakuninshi masunode , matsu tekudasai."
+    english = "I will check, so please wait."
+
+[[activities]]
+id = "n4-86-appearance-reading"
+type = "reading_matrix"
+prompt = "Read the description and answer."
+
+  [[activities.passage]]
+  kanji = "この機械は故障しているようです。"
+  hiragana = "このきかいはこしょうしているようです。"
+  romaji = "tbd"
+  english = "It seems this machine is broken."
+
+  [[activities.passage]]
+  kanji = "故障しているので、使えません。"
+  hiragana = "こしょうしているので、つかえません。"
+  romaji = "tbd"
+  english = "Because it is broken, it cannot be used."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "Why can't the machine be used?"
+
+    [activities.questions.line]
+    kanji = "どうして使えませんか。"
+    hiragana = "どうしてつかえませんか。"
+    romaji = "tbd"
+    english = "Why can't it be used?"
+
+    [[activities.questions.options]]
+    id = "opt-broken"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "故障している"
+      hiragana = "こしょうしている"
+      romaji = "tbd"
+      english = "Because it is broken"
+
+    [[activities.questions.options]]
+    id = "opt-other"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "使いたくない"
+      hiragana = "つかいたくない"
+      romaji = "tbd"
+      english = "Because they don't want to use it"
+
+[[activities]]
+id = "n4-86-lost-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I accidentally lost my keys."'
+solutionTokenIds = [ "kagi-o", "nakushite-shimatta", "shimashita" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "鍵をなくしてしまいました。"
+  hiragana = "かぎをなくしてしまいました。"
+  romaji = "tbd"
+  english = "I accidentally lost my keys."
+
+  [[activities.tokens]]
+  id = "kagi-o"
+
+    [activities.tokens.line]
+    kanji = "鍵を"
+    hiragana = "かぎを"
+    romaji = "tbd"
+    english = "the keys (object)"
+
+  [[activities.tokens]]
+  id = "nakushite-shimatta"
+
+    [activities.tokens.line]
+    kanji = "なくしてしま"
+    hiragana = "なくしてしま"
+    romaji = "tbd"
+    english = "lost (accidentally)"
+
+  [[activities.tokens]]
+  id = "shimashita"
+
+    [activities.tokens.line]
+    kanji = "いました。"
+    hiragana = "いました。"
+    romaji = "tbd"
+    english = "(past tense)"
+
+[[activities]]
+id = "n4-86-reason-choice"
+type = "multiple_choice"
+prompt = "Which sentence explains a reason using '～ので'?"
+
+  [[activities.options]]
+  id = "reason-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "忙しいので、連絡できません。"
+    hiragana = "いそがしいので、れんらくできません。"
+    romaji = "tbd"
+    english = "Because I am busy, I cannot contact [you]."
+
+  [[activities.options]]
+  id = "reason-distractor-1"
+  isCorrect = false
+  feedback = "This is just a statement."
+
+    [activities.options.choice]
+    kanji = "忙しいです。"
+    hiragana = "いそがしいです。"
+    romaji = "tbd"
+    english = "I am busy."
+
+  [[activities.options]]
+  id = "reason-distractor-2"
+  isCorrect = false
+  feedback = "This is a request based on a reason, not just an explanation."
+
+    [activities.options.choice]
+    kanji = "忙しいので、連絡してください。"
+    hiragana = "いそがしいので、れんらくしてください。"
+    romaji = "tbd"
+    english = "Because I am busy, please contact me."
+
+[[activities]]
+id = "n4-86-trouble-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle: 'I am troubled [by] the mistake.'"
+
+  [activities.target]
+  kanji = "間違いで困っています。"
+  hiragana = "まちがいでこまっています。"
+  romaji = "tbd"
+  english = "I am troubled by the mistake."
+
+  [activities.beforeGap]
+  kanji = "間違い"
+  hiragana = "まちがい"
+  romaji = "tbd"
+  english = "mistake"
+
+  [activities.afterGap]
+  kanji = "で困っています。"
+  hiragana = "でこまっています。"
+  romaji = "tbd"
+  english = "am troubled by."
+
+  [[activities.choices]]
+  id = "n4-86-sniper-0"
+  particle = "で"
+  romaji = "de"
+  isCorrect = true
+  explanation = "Correct! で can indicate a cause or reason for a state/problem."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-86-sniper-1"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = false
+  explanation = "を marks an object."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-86-explanation-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I will explain the reason."'
+solutionTokenIds = [ "riyuu-o", "setsumei-shimasu" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "理由を説明します。"
+  hiragana = "りゆうをせつめいします。"
+  romaji = "tbd"
+  english = "I will explain the reason."
+
+  [[activities.tokens]]
+  id = "riyuu-o"
+
+    [activities.tokens.line]
+    kanji = "理由を"
+    hiragana = "りゆうを"
+    romaji = "tbd"
+    english = "the reason (object)"
+
+  [[activities.tokens]]
+  id = "setsumei-shimasu"
+
+    [activities.tokens.line]
+    kanji = "説明します。"
+    hiragana = "せつめいします。"
+    romaji = "tbd"
+    english = "will explain."
+
+[[activities]]
+id = "n4-86-broken-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'The machine is broken'?"
+
+  [[activities.options]]
+  id = "broken-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "機械が壊れています。"
+    hiragana = "きかいがこわれています。"
+    romaji = "tbd"
+    english = "The machine is broken."
+
+  [[activities.options]]
+  id = "broken-distractor-1"
+  isCorrect = false
+  feedback = "This is an active action."
+
+    [activities.options.choice]
+    kanji = "機械を壊します。"
+    hiragana = "きかいをこわします。"
+    romaji = "tbd"
+    english = "I will break the machine."
+
+  [[activities.options]]
+  id = "broken-distractor-2"
+  isCorrect = false
+  feedback = "This is future tense."
+
+    [activities.options.choice]
+    kanji = "機械が壊れます。"
+    hiragana = "きかいがこわれます。"
+    romaji = "tbd"
+    english = "The machine will break."
+
+[[grammarDetails]]
+pattern = "～てしまいました (regret), ～ので (reason), ～そうです (appearance/report)"
+meaning = "did unintentionally/regrettably, because..., looks like..."
+
+  [grammarDetails.example]
+  kanji = "財布を忘れてしまいました。"
+  hiragana = "さいふをわすれてしまいました。"
+  romaji = "tbd"
+  english = "I accidentally forgot my wallet."
+
+[[practiceLines]]
+kanji = "財布を忘れてしまいました。"
+hiragana = "さいふをわすれてしまいました。"
+romaji = "tbd"
+english = "I accidentally forgot my wallet."
+
+[[practiceLines]]
+kanji = "パソコンが壊れてしまいました。"
+hiragana = "ぱそこんがこわれてしまいました。"
+romaji = "tbd"
+english = "The computer broke (accidentally)."
+
+[[practiceLines]]
+kanji = "電車が遅れるので、遅刻しました。"
+hiragana = "でんしゃがおくれるので、ちこくしました。"
+romaji = "tbd"
+english = "Because the train was late, I was late."
+
+[[practiceLines]]
+kanji = "間違いがありました。"
+hiragana = "まちがいがありました。"
+romaji = "tbd"
+english = "There was a mistake."
+
+[[practiceLines]]
+kanji = "困っています。"
+hiragana = "こまっています。"
+romaji = "tbd"
+english = "I am in trouble."
+
+[[practiceLines]]
+kanji = "連絡してください。"
+hiragana = "れんらくしてください。"
+romaji = "tbd"
+english = "Please contact [me]."
+
+[[practiceLines]]
+kanji = "確認が必要です。"
+hiragana = "かくにんがひつようです。"
+romaji = "tbd"
+english = "Confirmation is necessary."
+
+[[practiceLines]]
+kanji = "故障しているようです。"
+hiragana = "こしょうしているようです。"
+romaji = "tbd"
+english = "It seems to be broken."
+
+[[practiceLines]]
+kanji = "鍵をなくしてしまいました。"
+hiragana = "かぎをなくしてしまいました。"
+romaji = "tbd"
+english = "I accidentally lost my keys."
+
+[[practiceLines]]
+kanji = "理由を説明します。"
+hiragana = "りゆうをせつめいします。"
+romaji = "tbd"
+english = "I will explain the reason."

@@ -1,0 +1,1072 @@
+id = "N3-07"
+level = "N3"
+title = "Housing Contract Clarification (物件の契約確認)"
+scenario = "You are reviewing a housing contract with your landlord or real estate agent to understand all the terms and conditions."
+canDoStatements = [
+  "Clarify the specific terms and conditions in a rental contract.",
+  "Ask questions about additional fees and charges not mentioned in the contract.",
+  "Negotiate the terms of a housing contract.",
+  "Understand the process of contract renewal.",
+  "Identify key clauses in a housing agreement."
+]
+
+[[vocabulary]]
+kanji = "契約"
+hiragana = "けいやく"
+romaji = "tbd"
+english = "contract"
+
+[[vocabulary]]
+kanji = "保証金"
+hiragana = "ほしょうきん"
+romaji = "tbd"
+english = "security deposit"
+
+[[vocabulary]]
+kanji = "更新"
+hiragana = "こうしん"
+romaji = "tbd"
+english = "renewal"
+
+[[vocabulary]]
+kanji = "設定"
+hiragana = "せってい"
+romaji = "tbd"
+english = "setting/establishment"
+
+[[vocabulary]]
+kanji = "費用"
+hiragana = "ひよう"
+romaji = "tbd"
+english = "cost/expense"
+
+[[vocabulary]]
+kanji = "詳細"
+hiragana = "しょうさい"
+romaji = "tbd"
+english = "details"
+
+[[vocabulary]]
+kanji = "条件"
+hiragana = "じょうけん"
+romaji = "tbd"
+english = "condition"
+
+[[vocabulary]]
+kanji = "指定"
+hiragana = "してい"
+romaji = "tbd"
+english = "designation"
+
+[[vocabulary]]
+kanji = "契約内容"
+hiragana = "けいやくないよう"
+romaji = "tbd"
+english = "contract content"
+
+[[vocabulary]]
+kanji = "一時停止"
+hiragana = "いちじていし"
+romaji = "tbd"
+english = "temporary suspension"
+
+[[vocabulary]]
+kanji = "継続"
+hiragana = "けいぞく"
+romaji = "tbd"
+english = "continuation"
+
+[[vocabulary]]
+kanji = "約款"
+hiragana = "やくかん"
+romaji = "tbd"
+english = "terms and conditions"
+
+[[vocabulary]]
+kanji = "解除"
+hiragana = "かいじょ"
+romaji = "tbd"
+english = "cancellation"
+
+[[vocabulary]]
+kanji = "契約期間"
+hiragana = "けいやくきかん"
+romaji = "tbd"
+english = "contract period"
+
+[[vocabulary]]
+kanji = "情報"
+hiragana = "じょうほう"
+romaji = "tbd"
+english = "information"
+
+[[activities]]
+id = "n3-07-contract-topic-mc"
+type = "multiple_choice"
+prompt = 'Choose the correct question for "About the contract content?"'
+
+  [[activities.options]]
+  id = "option-1"
+  isCorrect = true
+  feedback = "Correct. ～について is used to ask about a topic or subject."
+
+    [activities.options.choice]
+    kanji = "契約について詳しく教えてください。"
+    hiragana = "けいやくについてくわしくおしえてください。"
+    romaji = "tbd"
+    english = "Please teach me in detail about the contract."
+
+  [[activities.options]]
+  id = "option-2"
+  isCorrect = false
+  feedback = 'This is a direct request but not specifically about "about" the topic.'
+
+    [activities.options.choice]
+    kanji = "契約の内容を教えてください。"
+    hiragana = "けいやくのないようをおしえてください。"
+    romaji = "tbd"
+    english = "Please tell me the contract content."
+
+  [[activities.options]]
+  id = "option-3"
+  isCorrect = false
+  feedback = "This is grammatically correct but not as direct as the first option."
+
+    [activities.options.choice]
+    kanji = "契約の内容について教えてください。"
+    hiragana = "けいやくのないようについておしえてください。"
+    romaji = "tbd"
+    english = "Please tell me about the contract content."
+
+[[activities]]
+id = "n3-07-security-deposit-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning \"I don't know whether the security deposit will be refunded.\""
+solutionTokenIds = [ "hoshoukin-ha", "henkan-sareru", "ka-douka", "wakarimasen" ]
+feedback = "Correct. (Whether X will happen) uses the ～かどうか pattern."
+
+  [activities.target]
+  kanji = "保証金は返還されるかどうか分かりません。"
+  hiragana = "ほしょうきんはへんかんされるかどうかわかりません。"
+  romaji = "tbd"
+  english = "I don't know whether the security deposit will be refunded."
+
+  [[activities.tokens]]
+  id = "hoshoukin-ha"
+
+    [activities.tokens.line]
+    kanji = "保証金は"
+    hiragana = "ほしょうきんは"
+    romaji = "tbd"
+    english = "security deposit (topic)"
+
+  [[activities.tokens]]
+  id = "henkan-sareru"
+
+    [activities.tokens.line]
+    kanji = "返還される"
+    hiragana = "へんかんされる"
+    romaji = "tbd"
+    english = "will be refunded"
+
+  [[activities.tokens]]
+  id = "ka-douka"
+
+    [activities.tokens.line]
+    kanji = "かどうか"
+    hiragana = "かどうか"
+    romaji = "tbd"
+    english = "whether"
+
+  [[activities.tokens]]
+  id = "wakarimasen"
+
+    [activities.tokens.line]
+    kanji = "分かりません"
+    hiragana = "わかりません"
+    romaji = "tbd"
+    english = "I don't know"
+
+[[activities]]
+id = "n3-07-contract-content-ps"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "Contract content [gap] change"'
+
+  [activities.target]
+  kanji = "契約内容に応じて、費用が変更されます。"
+  hiragana = "けいやくないようにおうじて、ひようがへんこうされます。"
+  romaji = "tbd"
+  english = "The cost will change according to the contract content."
+
+  [activities.beforeGap]
+  kanji = "契約内容"
+  hiragana = "けいやくないよう"
+  romaji = "tbd"
+  english = "contract content"
+
+  [activities.afterGap]
+  kanji = "費用が変更されます"
+  hiragana = "ひようがへんこうされます"
+  romaji = "tbd"
+  english = "costs will change"
+
+  [[activities.choices]]
+  id = "opt-ni"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = true
+  explanation = "に indicates the condition or basis for change."
+  feedback = "Correct. (A に応じて B) means (B changes according to A)."
+
+  [[activities.choices]]
+  id = "opt-ga"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect."
+
+  [[activities.choices]]
+  id = "opt-o"
+  particle = "を"
+  romaji = "o"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "Incorrect."
+
+[[activities]]
+id = "n3-07-contract-conditions-db"
+type = "dialogue_branch"
+prompt = "You want to clarify contract conditions. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "契約の条件について確認してください。"
+    hiragana = "けいやくのじょうけんについてかくにんしてください。"
+    romaji = "keiyaku no jouken ni tsuite kakunin shite kudasai."
+    english = "Please confirm the conditions of the contract."
+
+    [[activities.nodes.choices]]
+    id = "choice-correct"
+    feedback = "Correct. Using ～について is appropriate for asking about topics."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "重要な条件について確認してください。"
+      hiragana = "じゅうようなじょうけんについてかくにんしてください。"
+      romaji = "juuyou na jouken ni tsuite kakunin shite kudasai."
+      english = "Please confirm the important conditions."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-wrong"
+    feedback = "While grammatically correct, it's not as specific as using ～について."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "条件は何か教えてください。"
+      hiragana = "じょうけんはなにかおしえてください。"
+      romaji = "jouken ha nani ka oshiete kudasai."
+      english = "Please tell me what the conditions are."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Landlord"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "はい、確認します。"
+    hiragana = "はい、かくにんします。"
+    romaji = "hai, kakunin shimasu."
+    english = "Yes, I'll confirm."
+
+[[activities]]
+id = "n3-07-contract-renewal-matrix"
+type = "reading_matrix"
+prompt = "Match the term to its definition."
+
+  [[activities.passage]]
+  kanji = "契約の期間を延長すること。"
+  hiragana = "けいやくのきかんをえんちょうすること。"
+  romaji = "tbd"
+  english = "The act of extending the contract period."
+
+  [[activities.passage]]
+  kanji = "契約書の内容を確認すること。"
+  hiragana = "けいやくしょのないようをかくにんすること。"
+  romaji = "tbd"
+  english = "The act of confirming the content of the contract."
+
+  [[activities.questions]]
+  id = "q-renewal"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "更新"
+    hiragana = "こうしん"
+    romaji = "tbd"
+    english = "renewal"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = true
+    feedback = "Correct."
+
+      [activities.questions.options.choice]
+      kanji = "契約の期間を延長すること。"
+      hiragana = "けいやくのきかんをえんちょうすること。"
+      romaji = "tbd"
+      english = "The act of extending the contract period."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "契約書の内容を確認すること。"
+      hiragana = "けいやくしょのないようをかくにんすること。"
+      romaji = "tbd"
+      english = "The act of confirming the content of the contract."
+
+  [[activities.questions]]
+  id = "q-contract-content"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "契約内容"
+    hiragana = "けいやくないよう"
+    romaji = "tbd"
+    english = "contract content"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "契約の期間を延長すること。"
+      hiragana = "けいやくのきかんをえんちょうすること。"
+      romaji = "tbd"
+      english = "The act of extending the contract period."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = true
+    feedback = "Correct."
+
+      [activities.questions.options.choice]
+      kanji = "契約書の内容を確認すること。"
+      hiragana = "けいやくしょのないようをかくにんすること。"
+      romaji = "tbd"
+      english = "The act of confirming the content of the contract."
+
+[[activities]]
+id = "n3-07-deposit-refund-mc"
+type = "multiple_choice"
+prompt = "Choose the best way to say \"I don't know if the security deposit will be refunded.\""
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. Uses the ～かどうか pattern."
+
+    [activities.options.choice]
+    kanji = "保証金は返還されるかどうか分かりません。"
+    hiragana = "ほしょうきんはへんかんされるかどうかわかりません。"
+    romaji = "tbd"
+    english = "I don't know whether the security deposit will be refunded."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is a definitive statement, not about uncertainty."
+
+    [activities.options.choice]
+    kanji = "保証金は返還されます。"
+    hiragana = "ほしょうきんはへんかんされます。"
+    romaji = "tbd"
+    english = "The security deposit will be refunded."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This expresses possibility, not uncertainty about whether it will happen."
+
+    [activities.options.choice]
+    kanji = "保証金は返還されるかもしれません。"
+    hiragana = "ほしょうきんはへんかんされるかもしれません。"
+    romaji = "tbd"
+    english = "The security deposit might be refunded."
+
+[[activities]]
+id = "n3-07-contract-period-sb"
+type = "sentence_builder"
+prompt = 'Build a sentence meaning "The contract content will change according to the conditions."'
+solutionTokenIds = [ "jouken-ni-oujite", "keiyaku-naiyou-ga", "henkou-saremasu" ]
+feedback = "Correct. (A に応じて B) means (B changes according to A)."
+
+  [activities.target]
+  kanji = "条件に応じて、契約内容が変更されます。"
+  hiragana = "じょうけんにおうじて、けいやくないようがへんこうされます。"
+  romaji = "tbd"
+  english = "The contract content will change according to the conditions."
+
+  [[activities.tokens]]
+  id = "jouken-ni-oujite"
+
+    [activities.tokens.line]
+    kanji = "条件に応じて"
+    hiragana = "じょうけんにおうじて"
+    romaji = "tbd"
+    english = "according to the conditions"
+
+  [[activities.tokens]]
+  id = "keiyaku-naiyou-ga"
+
+    [activities.tokens.line]
+    kanji = "契約内容が"
+    hiragana = "けいやくないようが"
+    romaji = "tbd"
+    english = "contract content (subject)"
+
+  [[activities.tokens]]
+  id = "henkou-saremasu"
+
+    [activities.tokens.line]
+    kanji = "変更されます"
+    hiragana = "へんこうされます"
+    romaji = "tbd"
+    english = "will change"
+
+[[activities]]
+id = "n3-07-cost-details-ps"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "Costs [gap] detailed information"'
+
+  [activities.target]
+  kanji = "費用について詳細を教えてください。"
+  hiragana = "ひようについてしょうさいをおしえてください。"
+  romaji = "tbd"
+  english = "Please teach me detailed information about costs."
+
+  [activities.beforeGap]
+  kanji = "費用"
+  hiragana = "ひよう"
+  romaji = "tbd"
+  english = "costs"
+
+  [activities.afterGap]
+  kanji = "詳細を教えてください"
+  hiragana = "しょうさいをおしえてください"
+  romaji = "tbd"
+  english = "teach me detailed information"
+
+  [[activities.choices]]
+  id = "opt-ni"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = true
+  explanation = "に indicates the topic or subject."
+  feedback = "Correct. ～について is used to ask about a subject or topic."
+
+  [[activities.choices]]
+  id = "opt-wo"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "Incorrect."
+
+  [[activities.choices]]
+  id = "opt-ga"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect."
+
+[[activities]]
+id = "n3-07-contract-clarification-db"
+type = "dialogue_branch"
+prompt = "You need to understand the contract better. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "契約について詳しく教えてください。"
+    hiragana = "けいやくについてくわしくおしえてください。"
+    romaji = "keiyaku ni tsuite kugushiku oshiete kudasai."
+    english = "Please teach me in detail about the contract."
+
+    [[activities.nodes.choices]]
+    id = "choice-correct"
+    feedback = "Correct. Using ～について to ask about a topic is appropriate."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "契約書の約款をよく確認してください。"
+      hiragana = "けいやくしょのやくかんをよくかくにんしてください。"
+      romaji = "keiyaku sho no yakkan wo yoku kakunin shite kudasai."
+      english = "Please check the terms and conditions of the contract carefully."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-wrong"
+    feedback = "This is a direct request but not as specific as asking about the topic."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "契約の内容を教えてください。"
+      hiragana = "けいやくのないようをおしえてください。"
+      romaji = "keiyaku no naiyou wo oshiete kudasai."
+      english = "Please tell me the contract content."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Landlord"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "了解しました。"
+    hiragana = "りょうかいしました。"
+    romaji = "ryoukai shimashita."
+    english = "Understood."
+
+[[activities]]
+id = "n3-07-renewal-process-matrix"
+type = "reading_matrix"
+prompt = "Match the term to its definition."
+
+  [[activities.passage]]
+  kanji = "契約の期限が切れる前に、更新の手続きをすること。"
+  hiragana = "けいやくのきげんがきれるまえに、こうしんのてつづきをすること。"
+  romaji = "tbd"
+  english = "The act of making renewal procedures before the contract expires."
+
+  [[activities.passage]]
+  kanji = "契約書をもう一度確認すること。"
+  hiragana = "けいやくしょをもういちどかくにんすること。"
+  romaji = "tbd"
+  english = "The act of confirming the contract again."
+
+  [[activities.questions]]
+  id = "q-renewal-procedure"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "更新"
+    hiragana = "こうしん"
+    romaji = "tbd"
+    english = "renewal"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = true
+    feedback = "Correct."
+
+      [activities.questions.options.choice]
+      kanji = "契約の期限が切れる前に、更新の手続きをすること。"
+      hiragana = "けいやくのきげんがきれるまえに、こうしんのてつづきをすること。"
+      romaji = "tbd"
+      english = "The act of making renewal procedures before the contract expires."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "契約書をもう一度確認すること。"
+      hiragana = "けいやくしょをもういちどかくにんすること。"
+      romaji = "tbd"
+      english = "The act of confirming the contract again."
+
+  [[activities.questions]]
+  id = "q-contract-review"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "確認"
+    hiragana = "かくにん"
+    romaji = "tbd"
+    english = "confirmation"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "契約の期限が切れる前に、更新の手続きをすること。"
+      hiragana = "けいやくのきげんがきれるまえに、こうしんのてつづきをすること。"
+      romaji = "tbd"
+      english = "The act of making renewal procedures before the contract expires."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = true
+    feedback = "Correct."
+
+      [activities.questions.options.choice]
+      kanji = "契約書をもう一度確認すること。"
+      hiragana = "けいやくしょをもういちどかくにんすること。"
+      romaji = "tbd"
+      english = "The act of confirming the contract again."
+
+[[activities]]
+id = "n3-07-contract-topic-mc-2"
+type = "multiple_choice"
+prompt = 'Choose the best way to say "About the contract content?"'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. ～について is used to ask about a topic or subject."
+
+    [activities.options.choice]
+    kanji = "けいやくについて詳しく教えてください。"
+    hiragana = "けいやくについてくわしくおしえてください。"
+    romaji = "tbd"
+    english = "Please teach me in detail about the contract."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = 'This is a direct request but not specifically about "about" the topic.'
+
+    [activities.options.choice]
+    kanji = "けいやくの内容を教えてください。"
+    hiragana = "けいやくのないようをおしえてください。"
+    romaji = "tbd"
+    english = "Please tell me the contract content."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is grammatically correct but not as direct as the first option."
+
+    [activities.options.choice]
+    kanji = "けいやくの内容について教えてください。"
+    hiragana = "けいやくのないようについておしえてください。"
+    romaji = "tbd"
+    english = "Please tell me about the contract content."
+
+[[activities]]
+id = "n3-07-security-deposit-sb-2"
+type = "sentence_builder"
+prompt = "Build a sentence meaning \"I don't know if the security deposit will be refunded.\""
+solutionTokenIds = [ "hoshoukin-ha", "henkan-sareru", "ka-douka", "wakarimasen" ]
+feedback = "Correct. (Whether X will happen) uses the ～かどうか pattern."
+
+  [activities.target]
+  kanji = "保証金は返還されるかどうか分かりません。"
+  hiragana = "ほしょうきんはへんかんされるかどうかわかりません。"
+  romaji = "tbd"
+  english = "I don't know whether the security deposit will be refunded."
+
+  [[activities.tokens]]
+  id = "hoshoukin-ha"
+
+    [activities.tokens.line]
+    kanji = "保証金は"
+    hiragana = "ほしょうきんは"
+    romaji = "tbd"
+    english = "security deposit (topic)"
+
+  [[activities.tokens]]
+  id = "henkan-sareru"
+
+    [activities.tokens.line]
+    kanji = "返還される"
+    hiragana = "へんかんされる"
+    romaji = "tbd"
+    english = "will be refunded"
+
+  [[activities.tokens]]
+  id = "ka-douka"
+
+    [activities.tokens.line]
+    kanji = "かどうか"
+    hiragana = "かどうか"
+    romaji = "tbd"
+    english = "whether"
+
+  [[activities.tokens]]
+  id = "wakarimasen"
+
+    [activities.tokens.line]
+    kanji = "分かりません"
+    hiragana = "わかりません"
+    romaji = "tbd"
+    english = "I don't know"
+
+[[activities]]
+id = "n3-07-contract-content-ps-2"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "Contract content [gap] change"'
+
+  [activities.target]
+  kanji = "契約内容に応じて、費用が変更されます。"
+  hiragana = "けいやくないようにおうじて、ひようがへんこうされます。"
+  romaji = "tbd"
+  english = "The cost will change according to the contract content."
+
+  [activities.beforeGap]
+  kanji = "契約内容"
+  hiragana = "けいやくないよう"
+  romaji = "tbd"
+  english = "contract content"
+
+  [activities.afterGap]
+  kanji = "費用が変更されます"
+  hiragana = "ひようがへんこうされます"
+  romaji = "tbd"
+  english = "costs will change"
+
+  [[activities.choices]]
+  id = "opt-ni"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = true
+  explanation = "に indicates the condition or basis for change."
+  feedback = "Correct. (A に応じて B) means (B changes according to A)."
+
+  [[activities.choices]]
+  id = "opt-ga"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect."
+
+  [[activities.choices]]
+  id = "opt-o"
+  particle = "を"
+  romaji = "o"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "Incorrect."
+
+[[activities]]
+id = "n3-07-contract-conditions-db-2"
+type = "dialogue_branch"
+prompt = "You want to understand the contract conditions. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "契約の条件について確認してください。"
+    hiragana = "けいやくのじょうけんについてかくにんしてください。"
+    romaji = "keiyaku no jouken ni tsuite kakunin shite kudasai."
+    english = "Please confirm the conditions of the contract."
+
+    [[activities.nodes.choices]]
+    id = "choice-correct"
+    feedback = "Correct. Using ～について is appropriate for asking about topics."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "重要な条件について確認してください。"
+      hiragana = "じゅうようなじょうけんについてかくにんしてください。"
+      romaji = "juuyou na jouken ni tsuite kakunin shite kudasai."
+      english = "Please confirm the important conditions."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-wrong"
+    feedback = "While grammatically correct, it's not as specific as using ～について."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "条件は何か教えてください。"
+      hiragana = "じょうけんはなにかおしえてください。"
+      romaji = "jouken ha nani ka oshiete kudasai."
+      english = "Please tell me what the conditions are."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Landlord"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "はい、確認します。"
+    hiragana = "はい、かくにんします。"
+    romaji = "hai, kakunin shimasu."
+    english = "Yes, I'll confirm."
+
+[[activities]]
+id = "n3-07-contract-renewal-matrix-2"
+type = "reading_matrix"
+prompt = "Match the term to its definition."
+
+  [[activities.passage]]
+  kanji = "契約の期間を延長すること。"
+  hiragana = "けいやくのきかんをえんちょうすること。"
+  romaji = "tbd"
+  english = "The act of extending the contract period."
+
+  [[activities.passage]]
+  kanji = "契約書の内容を確認すること。"
+  hiragana = "けいやくしょのないようをかくにんすること。"
+  romaji = "tbd"
+  english = "The act of confirming the content of the contract."
+
+  [[activities.questions]]
+  id = "q-renewal"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "更新"
+    hiragana = "こうしん"
+    romaji = "tbd"
+    english = "renewal"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = true
+    feedback = "Correct."
+
+      [activities.questions.options.choice]
+      kanji = "契約の期間を延長すること。"
+      hiragana = "けいやくのきかんをえんちょうすること。"
+      romaji = "tbd"
+      english = "The act of extending the contract period."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "契約書の内容を確認すること。"
+      hiragana = "けいやくしょのないようをかくにんすること。"
+      romaji = "tbd"
+      english = "The act of confirming the content of the contract."
+
+  [[activities.questions]]
+  id = "q-contract-content"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "契約内容"
+    hiragana = "けいやくないよう"
+    romaji = "tbd"
+    english = "contract content"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "契約の期間を延長すること。"
+      hiragana = "けいやくのきかんをえんちょうすること。"
+      romaji = "tbd"
+      english = "The act of extending the contract period."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = true
+    feedback = "Correct."
+
+      [activities.questions.options.choice]
+      kanji = "契約書の内容を確認すること。"
+      hiragana = "けいやくしょのないようをかくにんすること。"
+      romaji = "tbd"
+      english = "The act of confirming the content of the contract."
+
+[[activities]]
+id = "n3-07-deposit-refund-mc-2"
+type = "multiple_choice"
+prompt = "Choose the best way to say \"I don't know if the security deposit will be refunded.\""
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. Uses the ～かどうか pattern."
+
+    [activities.options.choice]
+    kanji = "保証金は返還されるかどうか分かりません。"
+    hiragana = "ほしょうきんはへんかんされるかどうかわかりません。"
+    romaji = "tbd"
+    english = "I don't know whether the security deposit will be refunded."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is a definitive statement, not about uncertainty."
+
+    [activities.options.choice]
+    kanji = "保証金は返還されます。"
+    hiragana = "ほしょうきんはへんかんされます。"
+    romaji = "tbd"
+    english = "The security deposit will be refunded."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This expresses possibility, not uncertainty about whether it will happen."
+
+    [activities.options.choice]
+    kanji = "保証金は返還されるかもしれません。"
+    hiragana = "ほしょうきんはへんかんされるかもしれません。"
+    romaji = "tbd"
+    english = "The security deposit might be refunded."
+
+[[grammarDetails]]
+pattern = "～について"
+meaning = "Used to ask about a topic or subject."
+
+  [grammarDetails.example]
+  kanji = "契約について詳しく教えてください。"
+  hiragana = "けいやくについてくわしくおしえてください。"
+  romaji = "tbd"
+  english = "Please teach me in detail about the contract."
+
+[[grammarDetails]]
+pattern = "～かどうか"
+meaning = "Used to express uncertainty or to ask if something is true."
+
+  [grammarDetails.example]
+  kanji = "保証金は返還されるかどうか分かりません。"
+  hiragana = "ほしょうきんはへんかんされるかどうかわかりません。"
+  romaji = "tbd"
+  english = "I don't know whether the security deposit will be refunded."
+
+[[grammarDetails]]
+pattern = "～に応じて"
+meaning = "Used to express that something changes according to a condition or situation."
+
+  [grammarDetails.example]
+  kanji = "個人的な事情に応じて、契約内容を変更できます。"
+  hiragana = "こじんてきなじょうじょうにおうじて、けいやくないようをへんこうできます。"
+  romaji = "tbd"
+  english = "The contract content can be changed according to personal circumstances."
+
+[[practiceLines]]
+kanji = "契約の内容について詳しく教えてください。"
+hiragana = "けいやくのないようについてくわしくおしえてください。"
+romaji = "tbd"
+english = "Please teach me in detail about the contract content."
+
+[[practiceLines]]
+kanji = "保証金は返還されるかどうか分かりません。"
+hiragana = "ほしょうきんはへんかんされるかどうかわかりません。"
+romaji = "tbd"
+english = "I don't know whether the security deposit will be refunded."
+
+[[practiceLines]]
+kanji = "契約内容に応じて、費用が変更されます。"
+hiragana = "けいやくないようにおうじて、ひようがへんこうされます。"
+romaji = "tbd"
+english = "The cost will change according to the contract content."
+
+[[practiceLines]]
+kanji = "重要な条件について確認してください。"
+hiragana = "じゅうようなじょうけんについてかくにんしてください。"
+romaji = "tbd"
+english = "Please confirm the important conditions."
+
+[[practiceLines]]
+kanji = "契約期間が終わる前に、更新の手続きをしましょう。"
+hiragana = "けいやくきかんがおわるまえに、こうしんのてつづきをしましょう。"
+romaji = "tbd"
+english = "Let's make the renewal procedures before the contract period ends."
+
+[[practiceLines]]
+kanji = "特定の条件に応じて、契約を解除できます。"
+hiragana = "とくていのじょうけんにおうじて、けいやくをかいじょできます。"
+romaji = "tbd"
+english = "The contract can be cancelled according to specific conditions."
+
+[[practiceLines]]
+kanji = "契約書の約款をよく確認してください。"
+hiragana = "けいやくしょのやくかんをよくかくにんしてください。"
+romaji = "tbd"
+english = "Please check the terms and conditions of the contract carefully."
+
+[[practiceLines]]
+kanji = "一時停止の理由について教えてください。"
+hiragana = "いちじていしのりゆうについておしえてください。"
+romaji = "tbd"
+english = "Please tell me the reason for the temporary suspension."
+
+[[practiceLines]]
+kanji = "継続期間の設定についてご相談してください。"
+hiragana = "けいぞくきかんのせっていについてごそうだんしてください。"
+romaji = "tbd"
+english = "Please consult about the setting of the continuation period."
+
+[[practiceLines]]
+kanji = "費用について詳細を教えてください。"
+hiragana = "ひようについてしょうさいをおしえてください。"
+romaji = "tbd"
+english = "Please teach me the details about costs."
+
+[[practiceLines]]
+kanji = "契約内容を確認して、同意します。"
+hiragana = "けいやくないようをかくにんして、どういします。"
+romaji = "tbd"
+english = "I confirm the contract content and agree."
+
+[[practiceLines]]
+kanji = "適用される条件について確認しました。"
+hiragana = "てきようされるじょうけんについてかくにんしました。"
+romaji = "tbd"
+english = "I confirmed the conditions that apply."
+
+[[practiceLines]]
+kanji = "条件に応じて、契約の内容が変更されます。"
+hiragana = "じょうけんにおうじて、けいやくないようがへんこうされます。"
+romaji = "tbd"
+english = "The contract content will change according to the conditions."
+
+[[practiceLines]]
+kanji = "契約期間の延長について話しましょう。"
+hiragana = "けいやくきかんのえんちょうについてはなしましょう。"
+romaji = "tbd"
+english = "Let's talk about extending the contract period."
+
+[[practiceLines]]
+kanji = "契約の内容を確認しました。"
+hiragana = "けいやくのないようをかくにんしました。"
+romaji = "tbd"
+english = "I have confirmed the contract content."
+
+[[practiceLines]]
+kanji = "保証金の返還について話しましょう。"
+hiragana = "ほしょうきんのへんかんについてはなしましょう。"
+romaji = "tbd"
+english = "Let's talk about the refund of the security deposit."

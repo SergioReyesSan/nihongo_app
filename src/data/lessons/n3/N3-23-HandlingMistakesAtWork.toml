@@ -1,0 +1,697 @@
+id = "N3-23"
+level = "N3"
+title = "Handling Mistakes at Work (仕事でのミスの処理)"
+scenario = "You are working in a Japanese company and have made a mistake in an important task. You need to handle the situation professionally, communicate with your supervisor or colleagues, and learn from the experience."
+canDoStatements = [
+  "Explain a work mistake to your supervisor politely and professionally.",
+  "Take responsibility for a mistake without making excuses.",
+  "Propose solutions to prevent similar mistakes in the future.",
+  "Apologize appropriately when making a mistake in the workplace.",
+  "Handle a situation where a mistake has affected a team or project."
+]
+
+[[vocabulary]]
+kanji = "ミス"
+hiragana = "みす"
+romaji = "tbd"
+english = "mistake"
+
+[[vocabulary]]
+kanji = "誤り"
+hiragana = "あやまり"
+romaji = "tbd"
+english = "error"
+
+[[vocabulary]]
+kanji = "説明"
+hiragana = "せつめい"
+romaji = "tbd"
+english = "explanation"
+
+[[vocabulary]]
+kanji = "重要な"
+hiragana = "じゅうような"
+romaji = "tbd"
+english = "important"
+
+[[vocabulary]]
+kanji = "修正"
+hiragana = "しゅうせい"
+romaji = "tbd"
+english = "correction"
+
+[[vocabulary]]
+kanji = "責任"
+hiragana = "せきにん"
+romaji = "tbd"
+english = "responsibility"
+
+[[vocabulary]]
+kanji = "丁寧"
+hiragana = "ていねい"
+romaji = "tbd"
+english = "polite, careful"
+
+[[vocabulary]]
+kanji = "お詫び"
+hiragana = "おわび"
+romaji = "tbd"
+english = "apology"
+
+[[vocabulary]]
+kanji = "仕方"
+hiragana = "しかた"
+romaji = "tbd"
+english = "way, method"
+
+[[vocabulary]]
+kanji = "なければなりません"
+hiragana = "なければなりません"
+romaji = "tbd"
+english = "must do"
+
+[[vocabulary]]
+kanji = "繰り返す"
+hiragana = "くりかえす"
+romaji = "tbd"
+english = "to repeat"
+
+[[vocabulary]]
+kanji = "予防"
+hiragana = "よぼう"
+romaji = "tbd"
+english = "prevention"
+
+[[vocabulary]]
+kanji = "改善"
+hiragana = "かいぜん"
+romaji = "tbd"
+english = "improvement"
+
+[[vocabulary]]
+kanji = "緊急"
+hiragana = "きんきゅう"
+romaji = "tbd"
+english = "urgent"
+
+[[vocabulary]]
+kanji = "指摘"
+hiragana = "してん"
+romaji = "tbd"
+english = "pointing out"
+
+[[vocabulary]]
+kanji = "報告"
+hiragana = "ほうこく"
+romaji = "tbd"
+english = "report"
+
+[[vocabulary]]
+kanji = "レポート"
+hiragana = "れぷぉと"
+romaji = "tbd"
+english = "report"
+
+[[vocabulary]]
+kanji = "作業"
+hiragana = "さぎょう"
+romaji = "tbd"
+english = "work/task"
+
+[[vocabulary]]
+kanji = "進捗"
+hiragana = "しんぷく"
+romaji = "tbd"
+english = "progress"
+
+[[vocabulary]]
+kanji = "課題"
+hiragana = "かだい"
+romaji = "tbd"
+english = "task/challenge"
+
+[[activities]]
+id = "n3-23-mistake-explanation-mc"
+type = "multiple_choice"
+prompt = "Choose the most appropriate way to explain an important mistake to your supervisor."
+
+  [[activities.options]]
+  id = "option-1"
+  isCorrect = true
+  feedback = "Correct. This is a polite and direct way to acknowledge the mistake."
+
+    [activities.options.choice]
+    kanji = "すみません、重要なミスをしました。"
+    hiragana = "すみません、じゅうようなみすをしました。"
+    romaji = "tbd"
+    english = "Excuse me, I made an important mistake."
+
+  [[activities.options]]
+  id = "option-2"
+  isCorrect = false
+  feedback = "While acknowledging the mistake, this doesn't take full responsibility."
+
+    [activities.options.choice]
+    kanji = "すみません、ミスをしましたが、それは仕方ありません。"
+    hiragana = "すみません、みすをしましたが、それはしかたありません。"
+    romaji = "tbd"
+    english = "Excuse me, I made a mistake, but that's unavoidable."
+
+  [[activities.options]]
+  id = "option-3"
+  isCorrect = false
+  feedback = "This shifts focus to the reason rather than taking responsibility."
+
+    [activities.options.choice]
+    kanji = "すみません、ミスをしました。理由を教えてください。"
+    hiragana = "すみません、みすをしました。りゆうをおしえてください。"
+    romaji = "tbd"
+    english = "Excuse me, I made a mistake. Please tell me the reason."
+
+[[activities]]
+id = "n3-23-mistake-dialogue-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I will take responsibility for the mistake and propose a solution)."
+solutionTokenIds = [ "misu-wo-hikiuke", "kaizen-no-tame-no-teian-wo-shimasu" ]
+feedback = "Correct. This shows responsibility and proactive improvement."
+
+  [activities.target]
+  kanji = "ミスを引き受け、改善のための提案をします。"
+  hiragana = "みすをひきうけ、かいぜんのためのていあんをします。"
+  romaji = "tbd"
+  english = "I will take responsibility for the mistake and propose a solution."
+
+  [[activities.tokens]]
+  id = "misu-wo-hikiuke"
+
+    [activities.tokens.line]
+    kanji = "ミスを引き受け"
+    hiragana = "みすをひきうけ"
+    romaji = "tbd"
+    english = "take responsibility for the mistake"
+
+  [[activities.tokens]]
+  id = "kaizen-no-tame-no-teian-wo-shimasu"
+
+    [activities.tokens.line]
+    kanji = "改善のための提案をします"
+    hiragana = "かいぜんのためのていあんをします"
+    romaji = "tbd"
+    english = "propose improvements"
+
+[[activities]]
+id = "n3-23-apology-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for the sentence (I will apologize [gap] the supervisor)."
+
+  [activities.target]
+  kanji = "お詫びいたします。"
+  hiragana = "おわびいたします。"
+  romaji = "tbd"
+  english = "I will apologize."
+
+  [activities.beforeGap]
+  kanji = "お詫び"
+  hiragana = "おわび"
+  romaji = "tbd"
+  english = "apology"
+
+  [activities.afterGap]
+  kanji = "いたします"
+  hiragana = "いたします"
+  romaji = "tbd"
+  english = "I will do (polite form)"
+
+  [[activities.choices]]
+  id = "opt-wa"
+  particle = "は"
+  romaji = "ha"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Incorrect."
+
+  [[activities.choices]]
+  id = "opt-ni"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = true
+  explanation = "に indicates the target of an action."
+  feedback = 'Correct. (お詫びにいたします) means "I will apologize to [someone]".'
+
+  [[activities.choices]]
+  id = "opt-wo"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "Incorrect."
+
+[[activities]]
+id = "n3-23-mistake-dialogue"
+type = "dialogue_branch"
+prompt = "You made a mistake in an important report. What should you say to your supervisor?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "すみません、重要なミスをしました。"
+    hiragana = "すみません、じゅうようなみすをしました。"
+    romaji = "sumimasen, juuyou na misu wo shimashita."
+    english = "Excuse me, I made an important mistake."
+
+    [[activities.nodes.choices]]
+    id = "choice-correct"
+    feedback = "Correct. This shows responsibility, willingness to explain, and commitment to improvement."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "説明させていただきます。次回からはもっと注意します。"
+      hiragana = "せつめいさせていただきます。こんかいからはもっとちゅういします。"
+      romaji = "setsumei sasete itadakimasu. konkai kara wa motto chuu i shimasu."
+      english = "I will explain. I will be more careful next time."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 20
+
+    [[activities.nodes.choices]]
+    id = "choice-wrong"
+    feedback = "While correct, it's too brief. A more complete explanation shows better workplace communication."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "すみません、ミスをしました。"
+      hiragana = "すみません、みすをしました。"
+      romaji = "sumimasen, misu wo shimashita."
+      english = "Excuse me, I made a mistake."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Supervisor"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "ありがとう、責任を持って取り組んでください。"
+    hiragana = "ありがとう、せきにんをもってとりくんでください。"
+    romaji = "arigatou, sekinin wo motte torikunde kudasai."
+    english = "Thank you, please take responsibility and work on it."
+
+[[activities]]
+id = "n3-23-mistake-prevention-mc"
+type = "multiple_choice"
+prompt = "Which sentence correctly uses the pattern ～てはいけません?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This uses ～てはいけません to express prohibition."
+
+    [activities.options.choice]
+    kanji = "重要なミスは繰り返してはいけません。"
+    hiragana = "じゅうようなみすはくりかえしてはいけません。"
+    romaji = "tbd"
+    english = "Important mistakes must not be repeated."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "While the meaning is correct, ～てはなりません is not the same as ～てはいけません."
+
+    [activities.options.choice]
+    kanji = "重要なミスは繰り返してはなりません。"
+    hiragana = "じゅうようなみすはくりかえしてはなりません。"
+    romaji = "tbd"
+    english = "Important mistakes must not be repeated."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This uses ～ないでください which is a different construction."
+
+    [activities.options.choice]
+    kanji = "重要なミスをしないでください。"
+    hiragana = "じゅうようなみすをしないでください。"
+    romaji = "tbd"
+    english = "Please don't make important mistakes."
+
+[[activities]]
+id = "n3-23-mistake-responsibility-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I take responsibility for the mistake and will improve)."
+solutionTokenIds = [ "misu-wo-hikiuke", "kaizen-ni-tukamemasu" ]
+feedback = "Correct. This shows taking responsibility and commitment to improvement."
+
+  [activities.target]
+  kanji = "ミスを引き受け、改善に努めます。"
+  hiragana = "みすをひきうけ、かいぜんにたくめます。"
+  romaji = "tbd"
+  english = "I take responsibility for the mistake and will strive for improvement."
+
+  [[activities.tokens]]
+  id = "misu-wo-hikiuke"
+
+    [activities.tokens.line]
+    kanji = "ミスを引き受け"
+    hiragana = "みすをひきうけ"
+    romaji = "tbd"
+    english = "take responsibility for the mistake"
+
+  [[activities.tokens]]
+  id = "kaizen-ni-tukamemasu"
+
+    [activities.tokens.line]
+    kanji = "改善に努めます"
+    hiragana = "かいぜんにたくめます"
+    romaji = "tbd"
+    english = "strive for improvement"
+
+[[activities]]
+id = "n3-23-mistake-grammar-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle (Important mistake [gap] repeated)."
+
+  [activities.target]
+  kanji = "重要なミスは繰り返してはなりません。"
+  hiragana = "じゅうようなみすはくりかえしてはなりません。"
+  romaji = "tbd"
+  english = "Important mistakes must not be repeated."
+
+  [activities.beforeGap]
+  kanji = "重要なミス"
+  hiragana = "じゅうようなみす"
+  romaji = "tbd"
+  english = "important mistake"
+
+  [activities.afterGap]
+  kanji = "繰り返してはなりません"
+  hiragana = "くりかえしてはなりません"
+  romaji = "tbd"
+  english = "must not be repeated"
+
+  [[activities.choices]]
+  id = "opt-wa"
+  particle = "は"
+  romaji = "ha"
+  isCorrect = true
+  explanation = "は marks the topic."
+  feedback = "Correct. は is used to mark the topic of the sentence."
+
+  [[activities.choices]]
+  id = "opt-ga"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect."
+
+  [[activities.choices]]
+  id = "opt-to"
+  particle = "と"
+  romaji = "to"
+  isCorrect = false
+  explanation = "と is used for listing items."
+  feedback = "Incorrect."
+
+[[activities]]
+id = "n3-23-mistake-avoid-mc"
+type = "multiple_choice"
+prompt = 'Choose the best way to say "Important mistakes must not be repeated."'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. Uses ～てはいけません to express prohibition."
+
+    [activities.options.choice]
+    kanji = "重要なミスを繰り返してはいけません。"
+    hiragana = "じゅうようなみすをくりかえしてはいけません。"
+    romaji = "tbd"
+    english = "Important mistakes must not be repeated."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "While the meaning is the same, ～てはなりません is used differently than ～てはいけません."
+
+    [activities.options.choice]
+    kanji = "重要なミスを繰り返してはなりません。"
+    hiragana = "じゅうようなみすをくりかえしてはなりません。"
+    romaji = "tbd"
+    english = "Important mistakes must not be repeated."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This expresses a plan rather than a prohibition."
+
+    [activities.options.choice]
+    kanji = "重要なミスは繰り返さないようにします。"
+    hiragana = "じゅうようなみすはくりかえさないようにします。"
+    romaji = "tbd"
+    english = "I will make sure not to repeat important mistakes."
+
+[[activities]]
+id = "n3-23-mistake-explanation-matrix"
+type = "reading_matrix"
+prompt = "Match the term to its definition."
+
+  [[activities.passage]]
+  kanji = "仕方ありません、次回からは注意します。"
+  hiragana = "しかたありません、こんかいからはちゅういします。"
+  romaji = "tbd"
+  english = "There's nothing to be done about it, I will be careful next time."
+
+  [[activities.passage]]
+  kanji = "重要なミスは繰り返してはなりません。"
+  hiragana = "じゅうようなみすはくりかえしてはなりません。"
+  romaji = "tbd"
+  english = "Important mistakes must not be repeated."
+
+  [[activities.questions]]
+  id = "q-shikataganai"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "仕方がない"
+    hiragana = "しかたがない"
+    romaji = "tbd"
+    english = "There's nothing to be done about it"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = true
+    feedback = "Correct. This expresses \"shikataganai\" (仕方がない) - there's nothing to be done about it."
+
+      [activities.questions.options.choice]
+      kanji = "仕方ありません、次回からは注意します。"
+      hiragana = "しかたありません、こんかいからはちゅういします。"
+      romaji = "tbd"
+      english = "There's nothing to be done about it, I will be careful next time."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = false
+    feedback = 'This is about not repeating mistakes, not about "shikataganai".'
+
+      [activities.questions.options.choice]
+      kanji = "重要なミスは繰り返してはなりません。"
+      hiragana = "じゅうようなみすはくりかえしてはなりません。"
+      romaji = "tbd"
+      english = "Important mistakes must not be repeated."
+
+  [[activities.questions]]
+  id = "q-mistake-prevention"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "予防"
+    hiragana = "よぼう"
+    romaji = "tbd"
+    english = "prevention"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = false
+    feedback = "This is about accepting responsibility, not prevention."
+
+      [activities.questions.options.choice]
+      kanji = "仕方ありません、次回からは注意します。"
+      hiragana = "しかたありません、こんかいからはちゅういします。"
+      romaji = "tbd"
+      english = "There's nothing to be done about it, I will be careful next time."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = true
+    feedback = "Correct. Prevention of repeating mistakes is the key concept."
+
+      [activities.questions.options.choice]
+      kanji = "重要なミスは繰り返してはなりません。"
+      hiragana = "じゅうようなみすはくりかえしてはなりません。"
+      romaji = "tbd"
+      english = "Important mistakes must not be repeated."
+
+[[activities]]
+id = "n3-23-mistake-acknowledge-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I will acknowledge the mistake and take responsibility)."
+solutionTokenIds = [ "misu-wo-mitomete", "sekinin-wo-mochimasu" ]
+feedback = "Correct. This clearly shows acknowledging and taking responsibility."
+
+  [activities.target]
+  kanji = "ミスを認めて責任を持ちます。"
+  hiragana = "みすをみとめてせきにんをもちます。"
+  romaji = "tbd"
+  english = "I will acknowledge the mistake and take responsibility."
+
+  [[activities.tokens]]
+  id = "misu-wo-mitomete"
+
+    [activities.tokens.line]
+    kanji = "ミスを認めて"
+    hiragana = "みすをみとめて"
+    romaji = "tbd"
+    english = "acknowledge the mistake"
+
+  [[activities.tokens]]
+  id = "sekinin-wo-mochimasu"
+
+    [activities.tokens.line]
+    kanji = "責任を持ちます"
+    hiragana = "せきにんをもちます"
+    romaji = "tbd"
+    english = "take responsibility"
+
+[[activities]]
+id = "n3-23-dialogue-simulator"
+type = "dialogue_branch"
+prompt = "You are a team member who made a mistake in a project that has affected your colleagues. Simulate a dialogue with your supervisor about the mistake and how to handle the situation."
+openingNodeId = ""
+nodes = [ ]
+
+[[grammarDetails]]
+pattern = "～てはいけません"
+meaning = "Used to express that an action is not allowed or forbidden."
+
+  [grammarDetails.example]
+  kanji = "電話で会議をすることはできません。"
+  hiragana = "でんわでかいぎをすることはできません。"
+  romaji = "tbd"
+  english = "You cannot hold a meeting by phone."
+
+[[grammarDetails]]
+pattern = "～てしまう"
+meaning = "Expresses that an action has been completed unintentionally or regretfully."
+
+  [grammarDetails.example]
+  kanji = "重要な資料を間違えて送ってしまいました。"
+  hiragana = "じゅうようなしりょうをまちがえておくつました。"
+  romaji = "tbd"
+  english = "I unintentionally sent the important document incorrectly."
+
+[[grammarDetails]]
+pattern = "～てはなりません"
+meaning = "Used to express that an action is not allowed or must not be done."
+
+  [grammarDetails.example]
+  kanji = "重要なミスは繰り返してはなりません。"
+  hiragana = "じゅうようなみすはくりかえしてはなりません。"
+  romaji = "tbd"
+  english = "Important mistakes must not be repeated."
+
+[[practiceLines]]
+kanji = "重要なミスをしました。"
+hiragana = "じゅうようなみすをしました。"
+romaji = "tbd"
+english = "I made an important mistake."
+
+[[practiceLines]]
+kanji = "誤りを指摘していただきありがとうございます。"
+hiragana = "あやまりをしゅたくしていただきありがとうございます。"
+romaji = "tbd"
+english = "Thank you for pointing out my error."
+
+[[practiceLines]]
+kanji = "丁寧に説明させていただきます。"
+hiragana = "ていねいにせつめいさせていただきます。"
+romaji = "tbd"
+english = "I will explain carefully."
+
+[[practiceLines]]
+kanji = "仕方ありません、次回からは注意します。"
+hiragana = "しかたありません、こんかいからはちゅういします。"
+romaji = "tbd"
+english = "There's nothing to be done about it, I will be careful next time."
+
+[[practiceLines]]
+kanji = "修正が必要です。"
+hiragana = "しゅうせいがひつようです。"
+romaji = "tbd"
+english = "Correction is needed."
+
+[[practiceLines]]
+kanji = "お詫びいたします。"
+hiragana = "おわびいたします。"
+romaji = "tbd"
+english = "I apologize."
+
+[[practiceLines]]
+kanji = "次の機会に、もっと注意して取り組みます。"
+hiragana = "つぎのきかいに、もっとちゅういしてとりくみます。"
+romaji = "tbd"
+english = "I will be more careful in the next opportunity."
+
+[[practiceLines]]
+kanji = "重要なミスは繰り返してはなりません。"
+hiragana = "じゅうようなみすはくりかえしてはなりません。"
+romaji = "tbd"
+english = "Important mistakes must not be repeated."
+
+[[practiceLines]]
+kanji = "予防策を講じます。"
+hiragana = "よぼうさくをこうじます。"
+romaji = "tbd"
+english = "I will implement preventive measures."
+
+[[practiceLines]]
+kanji = "改善のための提案をします。"
+hiragana = "かいぜんのためのていあんをします。"
+romaji = "tbd"
+english = "I will propose improvements."
+
+[[practiceLines]]
+kanji = "重要な情報を誤ってはいけません。"
+hiragana = "じゅうようなじょうほうをあやってはいけません。"
+romaji = "tbd"
+english = "You must not misreport important information."
+
+[[practiceLines]]
+kanji = "重要なミスをしたため、お詫びいたします。"
+hiragana = "じゅうようなみすをしたため、おわびいたします。"
+romaji = "tbd"
+english = "I apologize for making an important mistake."
+
+[[practiceLines]]
+kanji = "作業の進捗を確認してください。"
+hiragana = "さぎょうのしんぷくをかくにんしてください。"
+romaji = "tbd"
+english = "Please confirm the progress of the work."
+
+[[practiceLines]]
+kanji = "重要な指示を誤ってはいけません。"
+hiragana = "じゅうようなしじをあやってはいけません。"
+romaji = "tbd"
+english = "You must not misinterpret important instructions."
+
+[[practiceLines]]
+kanji = "重要な情報を正確に伝える必要があります。"
+hiragana = "じゅうようなじょうほうをせきかくにつたえるひつようがあります。"
+romaji = "tbd"
+english = "It is necessary to convey important information accurately."

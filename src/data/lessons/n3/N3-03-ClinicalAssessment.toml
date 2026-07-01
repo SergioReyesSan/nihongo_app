@@ -1,0 +1,625 @@
+id = "N3-03"
+level = "N3"
+title = "Clinical Assessment & Medical Consultations (病院での診察)"
+scenario = "You are at a clinic or hospital to explain your symptoms to a doctor and receive a diagnosis or treatment."
+canDoStatements = [
+  "Describe physical symptoms (e.g., pain, fever, nausea, etc.).",
+  "Explain the duration and onset of the illness.",
+  "Understand medical instructions and prescriptions."
+]
+grammarPoints = [ "～みたいだ", "～すぎる", "～なければならない" ]
+
+[[vocabulary]]
+kanji = "症状"
+hiragana = "しょうじょう"
+romaji = "tbd"
+english = "symptoms"
+
+[[vocabulary]]
+kanji = "診察"
+hiragana = "しんさつ"
+romaji = "tbd"
+english = "medical examination"
+
+[[vocabulary]]
+kanji = "処方箋"
+hiragana = "しょほうせん"
+romaji = "tbd"
+english = "prescription"
+
+[[vocabulary]]
+kanji = "痛み"
+hiragana = "いたみ"
+romaji = "tbd"
+english = "pain"
+
+[[vocabulary]]
+kanji = "発熱"
+hiragana = "はつねつ"
+romaji = "tbd"
+english = "fever"
+
+[[vocabulary]]
+kanji = "吐き気"
+hiragana = "はきけ"
+romaji = "tbd"
+english = "nausea"
+
+[[vocabulary]]
+kanji = "薬"
+hiragana = "くすり"
+romaji = "tbd"
+english = "medicine"
+
+[[vocabulary]]
+kanji = "検査"
+hiragana = "けんさ"
+romaji = "tbd"
+english = "test/exam"
+
+[[vocabulary]]
+kanji = "病院"
+hiragana = "びょういん"
+romaji = "tbd"
+english = "hospital"
+
+[[vocabulary]]
+kanji = "待ち時間"
+hiragana = "まちじかん"
+romaji = "tbd"
+english = "waiting time"
+
+[[activities]]
+id = "n3-03-nausea-mc"
+type = "multiple_choice"
+prompt = "Choose the correct sentence for (I feel nauseous)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct."
+
+    [activities.options.choice]
+    kanji = "吐き気がします。"
+    hiragana = "はきけがします。"
+    romaji = "tbd"
+    english = "I feel nauseous."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Unnatural."
+
+    [activities.options.choice]
+    kanji = "吐き気です。"
+    hiragana = "はきけです。"
+    romaji = "tbd"
+    english = "It is nausea."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Usually expressed as 吐き気がする."
+
+    [activities.options.choice]
+    kanji = "吐き気があります。"
+    hiragana = "はきけがあります。"
+    romaji = "tbd"
+    english = "There is nausea."
+
+[[activities]]
+id = "n3-03-cold-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (It looks like a cold)."
+solutionTokenIds = [ "0", "1" ]
+feedback = "Correct."
+
+  [activities.target]
+  kanji = "風邪みたいです。"
+  hiragana = "かぜみたいです。"
+  romaji = "tbd"
+  english = "It looks like a cold."
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "風邪"
+    hiragana = "かぜ"
+    romaji = "tbd"
+    english = "cold"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "みたいです。"
+    hiragana = "みたいです。"
+    romaji = "tbd"
+    english = "looks like."
+
+[[activities]]
+id = "n3-03-medicine-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle (Medicine [gap] take)."
+
+  [activities.target]
+  kanji = "薬を飲みます。"
+  hiragana = "くすりをのみます。"
+  romaji = "tbd"
+  english = "Take medicine."
+
+  [activities.beforeGap]
+  kanji = "薬"
+  hiragana = "くすり"
+  romaji = "tbd"
+  english = "medicine"
+
+  [activities.afterGap]
+  kanji = "飲みます。"
+  hiragana = "のみます。"
+  romaji = "tbd"
+  english = "take"
+
+  [[activities.choices]]
+  id = "opt-wo"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object."
+  feedback = "Correct."
+
+  [[activities.choices]]
+  id = "opt-ga"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect."
+
+  [[activities.choices]]
+  id = "opt-ni"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に marks a destination or time."
+  feedback = "Incorrect."
+
+[[activities]]
+id = "n3-03-symptoms-dialogue"
+type = "dialogue_branch"
+prompt = "Describe your symptoms to a doctor."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "どのような症状がありますか。"
+    hiragana = "どのようなしょうじょうがありますか。"
+    romaji = "donoyouna shoujou gaarimasuka."
+    english = "What symptoms do you have?"
+
+    [[activities.nodes.choices]]
+    id = "choice-correct"
+    feedback = "Natural medical response."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "昨日から熱があって、喉が痛いです。"
+      hiragana = "きのうからねつがあって、のどがいたいです。"
+      romaji = "kinou kara netsu gaatte , nodo ga itai desu."
+      english = "I've had a fever since yesterday and my throat hurts."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-wrong"
+    feedback = "Unnatural repetition."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "わかりました。喉が痛いです。"
+      hiragana = "わかりました。のどがいたいです。"
+      romaji = "wakarimashita. nodo ga itai desu."
+      english = "I understand. My throat hurts."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Doctor"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "わかりました。一度検査しましょう。"
+    hiragana = "わかりました。いちどけんさしましょう。"
+    romaji = "wakarimashita. ichido kensa shimashou."
+    english = "I understand. Let's do a test once."
+
+[[activities]]
+id = "n3-03-prescription-matrix"
+type = "reading_matrix"
+prompt = "Match the term to its definition."
+
+  [[activities.passage]]
+  kanji = "薬を飲むための紙です。"
+  hiragana = "くすりをのむためのかみです。"
+  romaji = "tbd"
+  english = "A paper for taking medicine."
+
+  [[activities.passage]]
+  kanji = "体の状態を確認する診察です。"
+  hiragana = "からだのじょうたいをかくにんするしんさつです。"
+  romaji = "tbd"
+  english = "An examination to check the body's condition."
+
+  [[activities.questions]]
+  id = "q-prescription"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "処方箋"
+    hiragana = "しょほうせん"
+    romaji = "tbd"
+    english = "prescription"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = true
+    feedback = "Correct."
+
+      [activities.questions.options.choice]
+      kanji = "薬を飲むための紙です。"
+      hiragana = "くすりをのむためのかみです。"
+      romaji = "tbd"
+      english = "A paper for taking medicine."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "体の状態を確認する診察です。"
+      hiragana = "からだのじょうたいをかくにんするしんさつです。"
+      romaji = "tbd"
+      english = "An examination to check the body's condition."
+
+  [[activities.questions]]
+  id = "q-examination"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "診察"
+    hiragana = "しんさつ"
+    romaji = "tbd"
+    english = "examination"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "薬を飲むための紙です。"
+      hiragana = "くすりをのむためのかみです。"
+      romaji = "tbd"
+      english = "A paper for taking medicine."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = true
+    feedback = "Correct."
+
+      [activities.questions.options.choice]
+      kanji = "体の状態を確認する診察です。"
+      hiragana = "からだのじょうたいをかくにんするしんさつです。"
+      romaji = "tbd"
+      english = "An examination to check the body's condition."
+
+[[activities]]
+id = "n3-03-too-much-mc"
+type = "multiple_choice"
+prompt = "Which sentence means (I ate too much)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. Verb stem + すぎる."
+
+    [activities.options.choice]
+    kanji = "食べすぎました。"
+    hiragana = "たべすぎました。"
+    romaji = "tbd"
+    english = "I ate too much."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect grammar."
+
+    [activities.options.choice]
+    kanji = "食べましたすぎる。"
+    hiragana = "たべましたすぎる。"
+    romaji = "tbd"
+    english = "Ate too much (incorrect grammar)."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = 'Less natural for "I ate too much".'
+
+    [activities.options.choice]
+    kanji = "食べすぎです。"
+    hiragana = "たべすぎです。"
+    romaji = "tbd"
+    english = "It is eating too much."
+
+[[activities]]
+id = "n3-03-must-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I must go to the hospital)."
+solutionTokenIds = [ "0", "1" ]
+feedback = "Correct."
+
+  [activities.target]
+  kanji = "病院へ行かなければならない。"
+  hiragana = "びょういんへいかなければならない。"
+  romaji = "tbd"
+  english = "I must go to the hospital."
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "病院へ"
+    hiragana = "びょういんへ"
+    romaji = "tbd"
+    english = "to the hospital"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "行かなければならない"
+    hiragana = "いかなければならない"
+    romaji = "tbd"
+    english = "must go"
+
+[[activities]]
+id = "n3-03-symptom-desc-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle (Explanation [gap] symptoms)."
+
+  [activities.target]
+  kanji = "症状の説明をします。"
+  hiragana = "しょうじょうのせつめいをします。"
+  romaji = "tbd"
+  english = "Explain the symptoms."
+
+  [activities.beforeGap]
+  kanji = "症状"
+  hiragana = "しょうじょう"
+  romaji = "tbd"
+  english = "symptoms"
+
+  [activities.afterGap]
+  kanji = "の説明をします。"
+  hiragana = "のせつめいをします。"
+  romaji = "tbd"
+  english = "explain"
+
+  [[activities.choices]]
+  id = "opt-no"
+  particle = "の"
+  romaji = "no"
+  isCorrect = true
+  explanation = "の connects two nouns."
+  feedback = "Correct."
+
+  [[activities.choices]]
+  id = "opt-wo"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = false
+  explanation = "を is for direct objects."
+  feedback = "Incorrect."
+
+  [[activities.choices]]
+  id = "opt-ga"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect."
+
+[[activities]]
+id = "n3-03-waiting-dialogue"
+type = "dialogue_branch"
+prompt = "Ask about the waiting time."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "待ち時間はどのくらいですか。"
+    hiragana = "まちじかんはどのくらいですか。"
+    romaji = "machijikan hadonokuraidesuka."
+    english = "How long is the waiting time?"
+
+    [[activities.nodes.choices]]
+    id = "choice-correct"
+    feedback = "Natural response."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "わかりました。待ちます。"
+      hiragana = "わかりました。まちます。"
+      romaji = "wakarimashita. machi masu."
+      english = "I understand. I will wait."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-wrong"
+    feedback = "A bit blunt."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "わかりました。待ちません。"
+      hiragana = "わかりました。まちません。"
+      romaji = "tbd"
+      english = "I understand. I won't wait."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Doctor"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "診察まで三十分ほどお待ちください。"
+    hiragana = "しんさつまでさんじゅっぷんほどおまちください。"
+    romaji = "shinsatsu made sanjuu fun hodoo machi kudasai."
+    english = "Please wait about 30 minutes until the examination."
+
+[[activities]]
+id = "n3-03-looks-like-mc"
+type = "multiple_choice"
+prompt = "Which sentence means (It looks like a fever)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct."
+
+    [activities.options.choice]
+    kanji = "熱みたいです。"
+    hiragana = "ねつみたいです。"
+    romaji = "tbd"
+    english = "It looks like a fever."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "熱はみたいです。"
+    hiragana = "ねつはみたいです。"
+    romaji = "tbd"
+    english = "Fever is like looking."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incomplete sentence."
+
+    [activities.options.choice]
+    kanji = "熱みたいに。"
+    hiragana = "ねつみたいに。"
+    romaji = "tbd"
+    english = "Like a fever."
+
+[[grammarDetails]]
+pattern = "～みたいだ"
+meaning = "Indicates that something looks like or seems like something else."
+
+  [grammarDetails.example]
+  kanji = "風邪みたいです。"
+  hiragana = "かぜみたいです。"
+  romaji = "tbd"
+  english = "It seems like a cold."
+
+[[grammarDetails]]
+pattern = "～すぎる"
+meaning = "Indicates that an action or state is excessive."
+
+  [grammarDetails.example]
+  kanji = "薬を飲みすぎました。"
+  hiragana = "くすりをのみすぎました。"
+  romaji = "tbd"
+  english = "I took too much medicine."
+
+[[grammarDetails]]
+pattern = "～なければならない"
+meaning = "Indicates necessity or obligation."
+
+  [grammarDetails.example]
+  kanji = "今日は病院へ行かなければならない。"
+  hiragana = "きょうはびょういんへいかなければならない。"
+  romaji = "tbd"
+  english = "I must go to the hospital today."
+
+[[practiceLines]]
+kanji = "お腹が痛いです。"
+hiragana = "おなかがいたいです。"
+romaji = "tbd"
+english = "My stomach hurts."
+
+[[practiceLines]]
+kanji = "熱があります。"
+hiragana = "ねつがあります。"
+romaji = "tbd"
+english = "I have a fever."
+
+[[practiceLines]]
+kanji = "吐き気がします。"
+hiragana = "はきけがします。"
+romaji = "tbd"
+english = "I feel nauseous."
+
+[[practiceLines]]
+kanji = "薬を飲んでください。"
+hiragana = "くすりをのんでください。"
+romaji = "tbd"
+english = "Please take the medicine."
+
+[[practiceLines]]
+kanji = "診察券はありますか。"
+hiragana = "しんさつけんはありますか。"
+romaji = "tbd"
+english = "Do you have your patient card?"
+
+[[practiceLines]]
+kanji = "症状を教えてください。"
+hiragana = "しょうじょうをおしえてください。"
+romaji = "tbd"
+english = "Please tell me your symptoms."
+
+[[practiceLines]]
+kanji = "検査が必要です。"
+hiragana = "けんさが必要です。"
+romaji = "tbd"
+english = "A test is necessary."
+
+[[practiceLines]]
+kanji = "処方箋をもらえますか。"
+hiragana = "しょほうせんをもらえますか。"
+romaji = "tbd"
+english = "Can I get a prescription?"
+
+[[practiceLines]]
+kanji = "喉が痛いです。"
+hiragana = "のどがいたいです。"
+romaji = "tbd"
+english = "My throat hurts."
+
+[[practiceLines]]
+kanji = "頭が痛くて、眠れません。"
+hiragana = "あたまがいたくて、ねむれません。"
+romaji = "tbd"
+english = "My head hurts and I cannot sleep."

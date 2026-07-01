@@ -1,0 +1,660 @@
+id = "N4-08"
+level = "N4"
+title = "Cause & Effect (原因と結果)"
+scenario = 'Explaining reasons for delays, accidents, or situations using "because" (kara/node).'
+canDoStatements = [
+  "Express reasons using ～から.",
+  "Express reasons more politely using ～ので."
+]
+culturalNotes = [
+  "～ので is often used in more formal or polite situations to explain a reason without sounding like you are making an excuse."
+]
+grammarPoints = [ "～から", "～ので" ]
+
+[[vocabulary]]
+kanji = "理由"
+hiragana = "りゆう"
+romaji = "tbd"
+english = "reason"
+
+[[vocabulary]]
+kanji = "遅延"
+hiragana = "ちえん"
+romaji = "tbd"
+english = "delay"
+
+[[vocabulary]]
+kanji = "雨"
+hiragana = "あめ"
+romaji = "tbd"
+english = "rain"
+
+[[vocabulary]]
+kanji = "事故"
+hiragana = "じこ"
+romaji = "tbd"
+english = "accident"
+
+[[vocabulary]]
+kanji = "だから"
+hiragana = "だから"
+romaji = "tbd"
+english = "so / therefore"
+
+[[vocabulary]]
+kanji = "ので"
+hiragana = "ので"
+romaji = "tbd"
+english = "because / since"
+
+[[vocabulary]]
+kanji = "遅れる"
+hiragana = "おくれる"
+romaji = "tbd"
+english = "to be late"
+
+[[vocabulary]]
+kanji = "降る"
+hiragana = "ふる"
+romaji = "tbd"
+english = "to fall (rain/snow)"
+
+[[vocabulary]]
+kanji = "止まる"
+hiragana = "とまる"
+romaji = "tbd"
+english = "to stop"
+
+[[vocabulary]]
+kanji = "使う"
+hiragana = "つかう"
+romaji = "tbd"
+english = "to use"
+
+[[activities]]
+id = "n4-08-rain-builder"
+type = "sentence_builder"
+prompt = "Build_ Because it rained, I was late."
+solutionTokenIds = [ "n4-08-rain-1", "n4-08-rain-2", "n4-08-rain-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "雨が降ったから、遅れました。"
+  hiragana = "あめがふったから、おくれました。"
+  romaji = "tbd"
+  english = "Because it rained, I was late."
+
+  [[activities.tokens]]
+  id = "n4-08-rain-1"
+
+    [activities.tokens.line]
+    kanji = "雨が"
+    hiragana = "あめが"
+    romaji = "tbd"
+    english = "rain (subject)"
+
+  [[activities.tokens]]
+  id = "n4-08-rain-2"
+
+    [activities.tokens.line]
+    kanji = "降ったから"
+    hiragana = "ふったから"
+    romaji = "tbd"
+    english = "because it fell"
+
+  [[activities.tokens]]
+  id = "n4-08-rain-3"
+
+    [activities.tokens.line]
+    kanji = "遅れました。"
+    hiragana = "おくれました。"
+    romaji = "tbd"
+    english = "was late."
+
+  [[activities.tokens]]
+  id = "n4-08-rain-x"
+
+    [activities.tokens.line]
+    kanji = "おくれます。"
+    hiragana = "おくれます。"
+    romaji = "tbd"
+    english = "will be late."
+
+[[activities]]
+id = "n4-08-train-particle"
+type = "particle_sniper"
+prompt = "Choose the particle: The train stopped [ ] I was late."
+
+  [activities.target]
+  kanji = "電車が止まったので、遅れました。"
+  hiragana = "でんしゃがとまったので、おくれました。"
+  romaji = "tbd"
+  english = "Because the train stopped, I was late."
+
+  [activities.beforeGap]
+  kanji = "電車が止まった"
+  hiragana = "でんしゃがとまった"
+  romaji = "tbd"
+  english = "the train stopped"
+
+  [activities.afterGap]
+  kanji = "遅れました。"
+  hiragana = "おくれました。"
+  romaji = "tbd"
+  english = "I was late."
+
+  [[activities.choices]]
+  id = "n4-08-tr-p-0"
+  particle = "ので"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "ので provides a polite/objective reason."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-08-tr-p-1"
+  particle = "から"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "から is also correct, but node is often preferred in formal announcements or polite apologies."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-08-tr-p-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is an object marker."
+  feedback = "N/A"
+
+[[activities]]
+id = "n4-08-reason-choice"
+type = "multiple_choice"
+prompt = "Which sentence is most polite when explaining a delay to a boss?"
+
+  [[activities.options]]
+  id = "n4-08-polite-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "電車が遅れたので、遅れました。"
+    hiragana = "でんしゃがおくれたので、おくれました。"
+    romaji = "tbd"
+    english = "Because the train was delayed, I was late (polite)."
+
+  [[activities.options]]
+  id = "n4-08-polite-c-1"
+  isCorrect = false
+  feedback = "This is too informal for a boss."
+
+    [activities.options.choice]
+    kanji = "電車が遅れたから、遅れた。"
+    hiragana = "でんしゃがおくれたから、おくれた。"
+    romaji = "tbd"
+    english = "Because the train was delayed, I was late (informal)."
+
+  [[activities.options]]
+  id = "n4-08-polite-c-2"
+  isCorrect = false
+  feedback = "This lacks a proper conjunction."
+
+    [activities.options.choice]
+    kanji = "電車が遅れた、遅れた。"
+    hiragana = "でんしゃがおくれた、おくれた。"
+    romaji = "tbd"
+    english = "The train was delayed, I was late (no reason marker)."
+
+  [activities.listeningCue]
+  kanji = "電車が遅れたので、遅れました。"
+  hiragana = "でんしゃがおくれたので、おくれました。"
+  romaji = "tbd"
+  english = "Because the train was delayed, I was late."
+
+[[activities]]
+id = "n4-08-busy-builder"
+type = "sentence_builder"
+prompt = "Build_ Because I am busy, I cannot call."
+solutionTokenIds = [
+  "n4-08-busy-1",
+  "n4-08-busy-2",
+  "n4-08-busy-3",
+  "n4-08-busy-4"
+]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "忙しいので、電話できません。"
+  hiragana = "いそがしいので、でんわできません。"
+  romaji = "tbd"
+  english = "Because I am busy, I cannot call."
+
+  [[activities.tokens]]
+  id = "n4-08-busy-1"
+
+    [activities.tokens.line]
+    kanji = "忙しい"
+    hiragana = "いそがしい"
+    romaji = "tbd"
+    english = "busy"
+
+  [[activities.tokens]]
+  id = "n4-08-busy-2"
+
+    [activities.tokens.line]
+    kanji = "ので"
+    hiragana = "ので"
+    romaji = "tbd"
+    english = "because"
+
+  [[activities.tokens]]
+  id = "n4-08-busy-3"
+
+    [activities.tokens.line]
+    kanji = "電話"
+    hiragana = "でんわ"
+    romaji = "tbd"
+    english = "phone call"
+
+  [[activities.tokens]]
+  id = "n4-08-busy-4"
+
+    [activities.tokens.line]
+    kanji = "できません。"
+    hiragana = "できません。"
+    romaji = "tbd"
+    english = "cannot do."
+
+  [[activities.tokens]]
+  id = "n4-08-busy-x"
+
+    [activities.tokens.line]
+    kanji = "します。"
+    hiragana = "します。"
+    romaji = "tbd"
+    english = "will do."
+
+[[activities]]
+id = "n4-08-danger-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'Because it's dangerous, please don't enter'?"
+
+  [[activities.options]]
+  id = "n4-08-danger-c-0"
+  isCorrect = false
+  feedback = "This is the opposite meaning."
+
+    [activities.options.choice]
+    kanji = "危ないから、入ってください。"
+    hiragana = "あぶないから、はいってください。"
+    romaji = "tbd"
+    english = "Because it's dangerous, please enter."
+
+  [[activities.options]]
+  id = "n4-08-danger-c-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "危ないので、入らないでください。"
+    hiragana = "あぶないので、はいらないでください。"
+    romaji = "tbd"
+    english = "Because it is dangerous, please do not enter."
+
+  [[activities.options]]
+  id = "n4-08-danger-c-2"
+  isCorrect = false
+  feedback = "This is a statement of intent, not a request/command."
+
+    [activities.options.choice]
+    kanji = "危ないですから、入りません。"
+    hiragana = "あぶないですから、はいりません。"
+    romaji = "tbd"
+    english = "Because it is dangerous, I won't enter."
+
+  [activities.listeningCue]
+  kanji = "危ないので、入らないでください。"
+  hiragana = "あぶないので、はいらないでください。"
+  romaji = "tbd"
+  english = "Because it is dangerous, please do not enter."
+
+[[activities]]
+id = "n4-08-accident-builder"
+type = "sentence_builder"
+prompt = "Build_ Because there was an accident, I was late."
+solutionTokenIds = [ "n4-08-acc-1", "n4-08-acc-2", "n4-08-acc-3" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "事故があったから、遅れました。"
+  hiragana = "じこがあったから、おくれました。"
+  romaji = "tbd"
+  english = "Because there was an accident, I was late."
+
+  [[activities.tokens]]
+  id = "n4-08-acc-1"
+
+    [activities.tokens.line]
+    kanji = "事故が"
+    hiragana = "じこが"
+    romaji = "tbd"
+    english = "accident (subject)"
+
+  [[activities.tokens]]
+  id = "n4-08-acc-2"
+
+    [activities.tokens.line]
+    kanji = "あったから"
+    hiragana = "あったから"
+    romaji = "tbd"
+    english = "because there was"
+
+  [[activities.tokens]]
+  id = "n4-08-acc-3"
+
+    [activities.tokens.line]
+    kanji = "遅れました。"
+    hiragana = "おくれました。"
+    romaji = "tbd"
+    english = "was late."
+
+  [[activities.tokens]]
+  id = "n4-08-acc-x"
+
+    [activities.tokens.line]
+    kanji = "あります。"
+    hiragana = "あります。"
+    romaji = "tbd"
+    english = "there is."
+
+[[activities]]
+id = "n4-08-time-builder"
+type = "sentence_builder"
+prompt = "Build_ Because there is no time, I will hurry."
+solutionTokenIds = [ "n4-08-time-1", "n4-08-time-2", "n4-08-time-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "時間がないから、急ぎます。"
+  hiragana = "じかんがないから、いそぎます。"
+  romaji = "tbd"
+  english = "Because there is no time, I will hurry."
+
+  [[activities.tokens]]
+  id = "n4-08-time-1"
+
+    [activities.tokens.line]
+    kanji = "時間が"
+    hiragana = "じかんが"
+    romaji = "tbd"
+    english = "time (subject)"
+
+  [[activities.tokens]]
+  id = "n4-08-time-2"
+
+    [activities.tokens.line]
+    kanji = "ないから"
+    hiragana = "ないから"
+    romaji = "tbd"
+    english = "because there isn't"
+
+  [[activities.tokens]]
+  id = "n4-08-time-3"
+
+    [activities.tokens.line]
+    kanji = "急ぎます。"
+    hiragana = "いそぎます。"
+    romaji = "tbd"
+    english = "will hurry."
+
+  [[activities.tokens]]
+  id = "n4-08-time-x"
+
+    [activities.tokens.line]
+    kanji = "急ぎません。"
+    hiragana = "いそぎません。"
+    romaji = "tbd"
+    english = "won't hurry."
+
+[[activities]]
+id = "n4-08-holiday-builder"
+type = "sentence_builder"
+prompt = "Build_ Because it was a holiday, I went on a trip."
+solutionTokenIds = [ "n4-08-hol-1", "n4-08-hol-2", "n4-08-hol-3", "n4-08-hol-4" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "休みだったので、旅行に行きました。"
+  hiragana = "やすみだったので、りょこうにいきました。"
+  romaji = "tbd"
+  english = "Because it was a holiday, I went on a trip."
+
+  [[activities.tokens]]
+  id = "n4-08-hol-1"
+
+    [activities.tokens.line]
+    kanji = "休み"
+    hiragana = "やすみ"
+    romaji = "tbd"
+    english = "holiday"
+
+  [[activities.tokens]]
+  id = "n4-08-hol-2"
+
+    [activities.tokens.line]
+    kanji = "だったので"
+    hiragana = "だったので"
+    romaji = "tbd"
+    english = "because it was"
+
+  [[activities.tokens]]
+  id = "n4-08-hol-3"
+
+    [activities.tokens.line]
+    kanji = "旅行に"
+    hiragana = "りょこうに"
+    romaji = "tbd"
+    english = "on a trip"
+
+  [[activities.tokens]]
+  id = "n4-08-hol-4"
+
+    [activities.tokens.line]
+    kanji = "行きました。"
+    hiragana = "いきました。"
+    romaji = "tbd"
+    english = "went."
+
+  [[activities.tokens]]
+  id = "n4-08-hol-x"
+
+    [activities.tokens.line]
+    kanji = "行きません。"
+    hiragana = "いきません。"
+    romaji = "tbd"
+    english = "won't go."
+
+[[activities]]
+id = "n4-08-like-builder"
+type = "sentence_builder"
+prompt = "Build_ Because I like it, I eat it every day."
+solutionTokenIds = [ "n4-08-lik-1", "n4-08-lik-2", "n4-08-lik-3", "n4-08-lik-4" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "好きだから、毎日食べます。"
+  hiragana = "すきだから、まいにちたべます。"
+  romaji = "tbd"
+  english = "Because I like it, I eat it every day."
+
+  [[activities.tokens]]
+  id = "n4-08-lik-1"
+
+    [activities.tokens.line]
+    kanji = "好き"
+    hiragana = "すき"
+    romaji = "tbd"
+    english = "like"
+
+  [[activities.tokens]]
+  id = "n4-08-lik-2"
+
+    [activities.tokens.line]
+    kanji = "だから"
+    hiragana = "だから"
+    romaji = "tbd"
+    english = "because"
+
+  [[activities.tokens]]
+  id = "n4-08-lik-3"
+
+    [activities.tokens.line]
+    kanji = "毎日"
+    hiragana = "まいにち"
+    romaji = "tbd"
+    english = "every day"
+
+  [[activities.tokens]]
+  id = "n4-08-lik-4"
+
+    [activities.tokens.line]
+    kanji = "食べます。"
+    hiragana = "たべます。"
+    romaji = "tbd"
+    english = "eat."
+
+  [[activities.tokens]]
+  id = "n4-08-lik-x"
+
+    [activities.tokens.line]
+    kanji = "食べません。"
+    hiragana = "たべません。"
+    romaji = "tbd"
+    english = "don't eat."
+
+[[activities]]
+id = "n4-08-reason-particle"
+type = "particle_sniper"
+prompt = "Choose the particle: I'll go [ ] it's sunny."
+
+  [activities.target]
+  kanji = "晴れているので、行きます。"
+  hiragana = "はれているので、いきます。"
+  romaji = "tbd"
+  english = "Because it's sunny, I'll go."
+
+  [activities.beforeGap]
+  kanji = "晴れている"
+  hiragana = "はれている"
+  romaji = "tbd"
+  english = "is sunny"
+
+  [activities.afterGap]
+  kanji = "行きます。"
+  hiragana = "いきます。"
+  romaji = "tbd"
+  english = "will go."
+
+  [[activities.choices]]
+  id = "n4-08-re-p-0"
+  particle = "ので"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "ので is a polite way to state a reason."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-08-re-p-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is an object marker."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-08-re-p-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に is a destination marker."
+  feedback = "N/A"
+
+[[grammarDetails]]
+pattern = "～から"
+meaning = "Because (subjective/personal reason)."
+
+  [grammarDetails.example]
+  kanji = "雨が降ったから、遅れました。"
+  hiragana = "あめがふったから、おくれました。"
+  romaji = "tbd"
+  english = "Because it rained, I was late."
+
+[[grammarDetails]]
+pattern = "～ので"
+meaning = "Because (objective/polite reason)."
+
+  [grammarDetails.example]
+  kanji = "電車が遅れたので、遅れました。"
+  hiragana = "でんしゃがおくれたので、おくれました。"
+  romaji = "tbd"
+  english = "Because the train was delayed, I was late."
+
+[[practiceLines]]
+kanji = "雨が降ったから、行きません。"
+hiragana = "あめがふったから、いきません。"
+romaji = "tbd"
+english = "Because it rained, I won't go."
+
+[[practiceLines]]
+kanji = "忙しいので、電話できません。"
+hiragana = "いそがしいので、でんわできません。"
+romaji = "tbd"
+english = "Because I am busy, I cannot call."
+
+[[practiceLines]]
+kanji = "事故があったから、遅れました。"
+hiragana = "じこがあったから、おくれました。"
+romaji = "tbd"
+english = "Because there was an accident, I was late."
+
+[[practiceLines]]
+kanji = "電車が止まったので、遅れました。"
+hiragana = "でんしゃがとまったので、おくれました。"
+romaji = "tbd"
+english = "Because the train stopped, I was late."
+
+[[practiceLines]]
+kanji = "理由を教えてください。"
+hiragana = "りゆうをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the reason."
+
+[[practiceLines]]
+kanji = "暑いから、窓を開けます。"
+hiragana = "あついから、まどをあけます。"
+romaji = "tbd"
+english = "Because it is hot, I will open the window."
+
+[[practiceLines]]
+kanji = "危ないので、入らないでください。"
+hiragana = "あぶないので、はいらないでください。"
+romaji = "tbd"
+english = "Because it is dangerous, please do not enter."
+
+[[practiceLines]]
+kanji = "時間がないから、急ぎます。"
+hiragana = "じかんがないから、いそぎます。"
+romaji = "tbd"
+english = "Because there is no time, I will hurry."
+
+[[practiceLines]]
+kanji = "休みだったので、旅行に行きました。"
+hiragana = "やすみだったので、りょこうにいきました。"
+romaji = "tbd"
+english = "Because it was a holiday, I went on a trip."
+
+[[practiceLines]]
+kanji = "好きだから、毎日食べます。"
+hiragana = "すきだから、まいにちたべます。"
+romaji = "tbd"
+english = "Because I like it, I eat it every day."

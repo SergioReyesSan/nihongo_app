@@ -1,0 +1,1274 @@
+id = "N3-21"
+level = "N3"
+title = "Reporting Progress (作業の進捗の報告)"
+scenario = "You are working in an office and need to report your work progress to your supervisor or colleague, providing updates on completed tasks and current status."
+canDoStatements = [
+  "Report on work progress and current status.",
+  "Explain delays or setbacks in work progress.",
+  "Provide updates on completed tasks and current assignments.",
+  "Express concerns about work progress and request support.",
+  "Ask for clarification about work progress or next steps."
+]
+culturalNotes = [
+  "In Japanese workplaces, it's common to provide regular updates on work progress to ensure alignment with project goals.",
+  "Providing clear progress reports shows responsibility and helps team members understand project status.",
+  "It's polite to acknowledge challenges and ask for help rather than avoid reporting issues."
+]
+
+[[vocabulary]]
+kanji = "進捗"
+hiragana = "しんけつ"
+romaji = "tbd"
+english = "progress"
+
+[[vocabulary]]
+kanji = "報告"
+hiragana = "ほうこく"
+romaji = "tbd"
+english = "report"
+
+[[vocabulary]]
+kanji = "作業"
+hiragana = "さぎょう"
+romaji = "tbd"
+english = "work/task"
+
+[[vocabulary]]
+kanji = "完成"
+hiragana = "かんせい"
+romaji = "tbd"
+english = "completion"
+
+[[vocabulary]]
+kanji = "進む"
+hiragana = "すすむ"
+romaji = "tbd"
+english = "to advance/progress"
+
+[[vocabulary]]
+kanji = "進行"
+hiragana = "しんこう"
+romaji = "tbd"
+english = "progress/advance"
+
+[[vocabulary]]
+kanji = "割合"
+hiragana = "わらい"
+romaji = "tbd"
+english = "proportion/ratio"
+
+[[vocabulary]]
+kanji = "スケジュール"
+hiragana = "すけじゅーる"
+romaji = "tbd"
+english = "schedule"
+
+[[vocabulary]]
+kanji = "期限"
+hiragana = "きげん"
+romaji = "tbd"
+english = "deadline"
+
+[[vocabulary]]
+kanji = "遅れる"
+hiragana = "おくれる"
+romaji = "tbd"
+english = "to be late"
+
+[[vocabulary]]
+kanji = "計画"
+hiragana = "けいかく"
+romaji = "tbd"
+english = "plan"
+
+[[vocabulary]]
+kanji = "目標"
+hiragana = "もくひょう"
+romaji = "tbd"
+english = "goal"
+
+[[vocabulary]]
+kanji = "課題"
+hiragana = "かだい"
+romaji = "tbd"
+english = "task/issue"
+
+[[vocabulary]]
+kanji = "集中"
+hiragana = "しゅうちゅう"
+romaji = "tbd"
+english = "concentration"
+
+[[vocabulary]]
+kanji = "状況"
+hiragana = "じょうきょう"
+romaji = "tbd"
+english = "situation"
+
+[[activities]]
+id = "n3-21-progress-mc"
+type = "multiple_choice"
+prompt = "Choose the correct way to say (The work is progressing)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. ～ている indicates ongoing action."
+
+    [activities.options.choice]
+    kanji = "作業が進んでいます。"
+    hiragana = "さぎょうがすすんでいます。"
+    romaji = "tbd"
+    english = "The work is progressing."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This uses past tense, not ongoing action."
+
+    [activities.options.choice]
+    kanji = "作業が進みました。"
+    hiragana = "さぎょうがすみました。"
+    romaji = "tbd"
+    english = "The work has progressed."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This uses future tense, not ongoing action."
+
+    [activities.options.choice]
+    kanji = "作業が進むでしょう。"
+    hiragana = "さぎょうがすすむでしょう。"
+    romaji = "tbd"
+    english = "The work will progress."
+
+[[activities]]
+id = "n3-21-report-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I will report on work progress)."
+solutionTokenIds = [ "sagyō-no-shinketsu-wo", "hōkoku-shimasu", "", "" ]
+feedback = "Correct. This uses the standard pattern for reporting."
+
+  [activities.target]
+  kanji = "作業の進捗を報告します。"
+  hiragana = "さぎょうのしんけつをほうこくします。"
+  romaji = "tbd"
+  english = "I will report on work progress."
+
+  [[activities.tokens]]
+  id = "sagyō-no-shinketsu-wo"
+
+    [activities.tokens.line]
+    kanji = "作業の進捗を"
+    hiragana = "さぎょうのしんけつを"
+    romaji = "tbd"
+    english = "work progress (object)"
+
+  [[activities.tokens]]
+  id = "hōkoku-shimasu"
+
+    [activities.tokens.line]
+    kanji = "報告します"
+    hiragana = "ほうこくします"
+    romaji = "tbd"
+    english = "I will report"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[activities]]
+id = "n3-21-particle-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Work progress [gap] delayed)."
+
+  [activities.target]
+  kanji = "作業の進捗が遅れています。"
+  hiragana = "さぎょうのしんけつがおくれています。"
+  romaji = "tbd"
+  english = "Work progress is delayed."
+
+  [activities.beforeGap]
+  kanji = "作業の進捗"
+  hiragana = "さぎょうのしんけつ"
+  romaji = "tbd"
+  english = "work progress"
+
+  [activities.afterGap]
+  kanji = "遅れています。"
+  hiragana = "おくれています。"
+  romaji = "tbd"
+  english = "is delayed"
+
+  [[activities.choices]]
+  id = "opt-ga"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = true
+  explanation = "が marks the subject of the sentence."
+  feedback = "Correct. 作業の進捗が遅れています - work progress is what is delayed."
+
+  [[activities.choices]]
+  id = "opt-wa"
+  particle = "は"
+  romaji = "wa"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Incorrect. は would not be used to express what is delayed."
+
+  [[activities.choices]]
+  id = "opt-wo"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = false
+  explanation = "を marks the direct object."
+  feedback = "Incorrect. が is needed to indicate the subject being delayed."
+
+[[activities]]
+id = "n3-21-dialogue-branch"
+type = "dialogue_branch"
+prompt = "You're working on a project and need to report progress to your supervisor. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "作業の進捗を報告します。"
+    hiragana = "さぎょうのしんけつをほうこくします。"
+    romaji = "sagyō no shinketsu wo hōkoku shimasu."
+    english = "I will report on work progress."
+
+    [[activities.nodes.choices]]
+    id = "choice-correct"
+    feedback = "Good example of using ～てはいけません to emphasize the importance of accuracy."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "作業の進捗を報告します。進捗状況を確認してください。"
+      hiragana = "さぎょうのしんけつをほうこくします。しんけつじょうきょうをかくにんしてください。"
+      romaji = "sagyō no shinketsu wo hōkoku shimasu. shinketsu jōkyō wo kakunin shite kudasai."
+      english = "I will report on work progress. Please confirm the progress status."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-wrong"
+    feedback = "While correct, it doesn't provide the full progress report format."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "作業が進んでいます。"
+      hiragana = "さぎょうがすすんでいます。"
+      romaji = "sagyō ga susunde imasu."
+      english = "The work is progressing."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Supervisor"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "了解しました。確認してから作業を進めます。"
+    hiragana = "りょうかいしました。かくにんしてからさぎょうをすすめます。"
+    romaji = "ryoukai shimashita. kakunin shite kara sagyō wo susumemasu."
+    english = "Understood. I will confirm and then proceed with the work."
+
+[[activities]]
+id = "n3-21-reading-matrix"
+type = "reading_matrix"
+prompt = "Match the term to its definition."
+
+  [[activities.passage]]
+  kanji = "作業が進んでいます。"
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = "さぎょうがすすんでいます。"
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = "The work is progressing."
+
+  [[activities.passage]]
+  kanji = "完成してから報告します。"
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = "かんせいしてからほうこくします。"
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = "I will report after completion."
+
+  [[activities.questions]]
+  id = "q-progress"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "進捗"
+    hiragana = "しんけつ"
+    romaji = "tbd"
+    english = "progress"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = true
+    feedback = "Correct. Progress refers to the advancement of work."
+
+      [activities.questions.options.choice]
+      kanji = "作業が進んでいます。"
+      hiragana = "さぎょうがすすんでいます。"
+      romaji = "tbd"
+      english = "The work is progressing."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = false
+    feedback = "This shows when reporting happens, not what progress means."
+
+      [activities.questions.options.choice]
+      kanji = "完成してから報告します。"
+      hiragana = "かんせいしてからほうこくします。"
+      romaji = "tbd"
+      english = "I will report after completion."
+
+  [[activities.questions]]
+  id = "q-report"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "報告"
+    hiragana = "ほうこく"
+    romaji = "tbd"
+    english = "report"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = false
+    feedback = "This shows the state of work, not what reporting means."
+
+      [activities.questions.options.choice]
+      kanji = "作業が進んでいます。"
+      hiragana = "さぎょうがすすんでいます。"
+      romaji = "tbd"
+      english = "The work is progressing."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = true
+    feedback = "Correct. Reporting refers to the action of informing about work status."
+
+      [activities.questions.options.choice]
+      kanji = "完成してから報告します。"
+      hiragana = "かんせいしてからほうこくします。"
+      romaji = "tbd"
+      english = "I will report after completion."
+
+[[activities]]
+id = "n3-21-completion-mc"
+type = "multiple_choice"
+prompt = "Choose the best way to say (I will report after completion)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This uses ～てから to indicate sequence of actions."
+
+    [activities.options.choice]
+    kanji = "完成してから報告します。"
+    hiragana = "かんせいしてからほうこくします。"
+    romaji = "tbd"
+    english = "I will report after completion."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This only says the completion, not the reporting."
+
+    [activities.options.choice]
+    kanji = "完成します。"
+    hiragana = "かんせいします。"
+    romaji = "tbd"
+    english = "I will complete."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This uses a different structure without the ～てから pattern."
+
+    [activities.options.choice]
+    kanji = "完成を報告します。"
+    hiragana = "かんせいをほうこくします。"
+    romaji = "tbd"
+    english = "I will report completion."
+
+[[activities]]
+id = "n3-21-work-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (The work is completed)."
+solutionTokenIds = [ "sagyō-ga-kanryō-shimashita", "sagyō-ga", "" ]
+feedback = "Correct. This uses the past tense to express completed work."
+
+  [activities.target]
+  kanji = "作業が完了しました。"
+  hiragana = "さぎょうがかんりょうしました。"
+  romaji = "tbd"
+  english = "The work is completed."
+
+  [[activities.tokens]]
+  id = "sagyō-ga-kanryō-shimashita"
+
+    [activities.tokens.line]
+    kanji = "作業が完了しました。"
+    hiragana = "さぎょうがかんりょうしました。"
+    romaji = "tbd"
+    english = "The work is completed (subject + completion)"
+
+  [[activities.tokens]]
+  id = "sagyō-ga"
+
+    [activities.tokens.line]
+    kanji = "作業が"
+    hiragana = "さぎょうが"
+    romaji = "tbd"
+    english = "work (subject)"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[activities]]
+id = "n3-21-confirmation-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Important information [gap] must not be misreported)."
+
+  [activities.target]
+  kanji = "重要な情報を誤ってはいけません。"
+  hiragana = "じゅうようなじょうほうをあやってはいけません。"
+  romaji = "tbd"
+  english = "Important information must not be misreported."
+
+  [activities.beforeGap]
+  kanji = "重要な情報"
+  hiragana = "じゅうようなじょうほう"
+  romaji = "tbd"
+  english = "important information"
+
+  [activities.afterGap]
+  kanji = "誤ってはいけません。"
+  hiragana = "あやってはいけません。"
+  romaji = "tbd"
+  english = "must not be misreported"
+
+  [[activities.choices]]
+  id = "opt-wo"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object of the action."
+  feedback = "Correct. 重要な情報を誤ってはいけません - the important information is the object being misreported."
+
+  [[activities.choices]]
+  id = "opt-ga"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is misreported, not what must not be misreported."
+
+  [[activities.choices]]
+  id = "opt-wa"
+  particle = "は"
+  romaji = "wa"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Incorrect. は is not used to indicate the object of misreporting."
+
+[[activities]]
+id = "n3-21-sequence-mc"
+type = "multiple_choice"
+prompt = "Which sentence uses ～てから correctly?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. ～てから indicates sequence of actions."
+
+    [activities.options.choice]
+    kanji = "完成してから報告します。"
+    hiragana = "かんせいしてからほうこくします。"
+    romaji = "tbd"
+    english = "I will report after completion."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is just stating the completion, not the sequence."
+
+    [activities.options.choice]
+    kanji = "完成します。"
+    hiragana = "かんせいします。"
+    romaji = "tbd"
+    english = "I will complete."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This doesn't use the ～てから pattern."
+
+    [activities.options.choice]
+    kanji = "完成を報告します。"
+    hiragana = "かんせいをほうこくします。"
+    romaji = "tbd"
+    english = "I will report completion."
+
+[[activities]]
+id = "n3-21-progress-confirmation-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (Please confirm the progress status)."
+solutionTokenIds = [ "shinketsu-jōkyō-wo", "kakunin-shite-kudasai", "", "" ]
+feedback = "Correct. This is a polite request using ～てください."
+
+  [activities.target]
+  kanji = "進捗状況を確認してください。"
+  hiragana = "しんけつじょうきょうをかくにんしてください。"
+  romaji = "tbd"
+  english = "Please confirm the progress status."
+
+  [[activities.tokens]]
+  id = "shinketsu-jōkyō-wo"
+
+    [activities.tokens.line]
+    kanji = "進捗状況を"
+    hiragana = "しんけつじょうきょうを"
+    romaji = "tbd"
+    english = "progress status (object)"
+
+  [[activities.tokens]]
+  id = "kakunin-shite-kudasai"
+
+    [activities.tokens.line]
+    kanji = "確認してください"
+    hiragana = "かくにんしてください"
+    romaji = "tbd"
+    english = "please confirm"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[activities]]
+id = "n3-21-delay-mc"
+type = "multiple_choice"
+prompt = "Choose the correct way to say (Work progress is delayed)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. ～ている indicates ongoing state."
+
+    [activities.options.choice]
+    kanji = "作業の進捗が遅れています。"
+    hiragana = "さぎょうのしんけつがおくれています。"
+    romaji = "tbd"
+    english = "Work progress is delayed."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This uses future tense, not ongoing state."
+
+    [activities.options.choice]
+    kanji = "作業の進捗が遅れます。"
+    hiragana = "さぎょうのしんけつがおくれます。"
+    romaji = "tbd"
+    english = "Work progress will be delayed."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This uses past tense, not ongoing state."
+
+    [activities.options.choice]
+    kanji = "作業の進捗が遅かった。"
+    hiragana = "さぎょうのしんけつがおくれた。"
+    romaji = "tbd"
+    english = "Work progress was delayed."
+
+[[activities]]
+id = "n3-21-schedule-update-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I have adjusted the work schedule)."
+solutionTokenIds = [ "sagyō-no-sukejuuru-wo", "chōsei-shimashita", "", "" ]
+feedback = "Correct. This uses the past tense to express completed action."
+
+  [activities.target]
+  kanji = "作業のスケジュールを調整しました。"
+  hiragana = "さぎょうのすけじゅーるをちょうせいしました。"
+  romaji = "tbd"
+  english = "I have adjusted the work schedule."
+
+  [[activities.tokens]]
+  id = "sagyō-no-sukejuuru-wo"
+
+    [activities.tokens.line]
+    kanji = "作業のスケジュールを"
+    hiragana = "さぎょうのすけじゅーるを"
+    romaji = "tbd"
+    english = "work schedule (object)"
+
+  [[activities.tokens]]
+  id = "chōsei-shimashita"
+
+    [activities.tokens.line]
+    kanji = "調整しました"
+    hiragana = "ちょうせいしました"
+    romaji = "tbd"
+    english = "adjusted"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[activities]]
+id = "n3-21-progress-report-mc"
+type = "multiple_choice"
+prompt = 'Which sentence best expresses "I will report on work progress"?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This is the direct translation."
+
+    [activities.options.choice]
+    kanji = "作業の進捗を報告します。"
+    hiragana = "さぎょうのしんけつをほうこくします。"
+    romaji = "tbd"
+    english = "I will report on work progress."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This expresses delay, not reporting."
+
+    [activities.options.choice]
+    kanji = "作業の進捗が遅れています。"
+    hiragana = "さぎょうのしんけつがおくれています。"
+    romaji = "tbd"
+    english = "Work progress is delayed."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This expresses ongoing progress, not reporting."
+
+    [activities.options.choice]
+    kanji = "作業が進んでいます。"
+    hiragana = "さぎょうがすすんでいます。"
+    romaji = "tbd"
+    english = "Work is progressing."
+
+[[activities]]
+id = "n3-21-completion-status-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (The work is completed)."
+solutionTokenIds = [ "sagyō-ga-kanryō-shimashita" ]
+feedback = "Correct. This uses the past tense to express completed work."
+
+  [activities.target]
+  kanji = "作業が完了しました。"
+  hiragana = "さぎょうがかんりょうしました。"
+  romaji = "tbd"
+  english = "The work is completed."
+
+  [[activities.tokens]]
+  id = "sagyō-ga-kanryō-shimashita"
+
+    [activities.tokens.line]
+    kanji = "作業が完了しました。"
+    hiragana = "さぎょうがかんりょうしました。"
+    romaji = "tbd"
+    english = "The work is completed (subject + completion)"
+
+[[activities]]
+id = "n3-21-misreporting-mc"
+type = "multiple_choice"
+prompt = "Choose the correct way to say (You must not misreport important information)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This uses the ～てはいけません pattern for prohibition."
+
+    [activities.options.choice]
+    kanji = "重要な情報を誤ってはいけません。"
+    hiragana = "じゅうようなじょうほうをあやってはいけません。"
+    romaji = "tbd"
+    english = "You must not misreport important information."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This would mean it's okay to misreport, which contradicts the meaning."
+
+    [activities.options.choice]
+    kanji = "重要な情報を誤ってもいいです。"
+    hiragana = "じゅうようなじょうほうをあやってもいいです。"
+    romaji = "tbd"
+    english = "It's okay to misreport important information."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "The correct pattern is ～てはいけません, not ～てはいけます."
+
+    [activities.options.choice]
+    kanji = "重要な情報を誤ってはいけます。"
+    hiragana = "じゅうようなじょうほうをあやってはいけます。"
+    romaji = "tbd"
+    english = "You must not misreport important information."
+
+[[activities]]
+id = "n3-21-progress-update-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (Work progress is delayed)."
+solutionTokenIds = [ "sagyō-no-shinketsu-ga", "okurete-imasu", "", "" ]
+feedback = "Correct. This uses ～ている to express ongoing delay."
+
+  [activities.target]
+  kanji = "作業の進捗が遅れています。"
+  hiragana = "さぎょうのしんけつがおくれています。"
+  romaji = "tbd"
+  english = "Work progress is delayed."
+
+  [[activities.tokens]]
+  id = "sagyō-no-shinketsu-ga"
+
+    [activities.tokens.line]
+    kanji = "作業の進捗が"
+    hiragana = "さぎょうのしんけつが"
+    romaji = "tbd"
+    english = "work progress (subject)"
+
+  [[activities.tokens]]
+  id = "okurete-imasu"
+
+    [activities.tokens.line]
+    kanji = "遅れています"
+    hiragana = "おくれています"
+    romaji = "tbd"
+    english = "is delayed"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[grammarDetails]]
+pattern = "～てから"
+meaning = 'Indicates "after doing something" or sequence of actions.'
+
+  [grammarDetails.example]
+  kanji = "完成してから報告します。"
+  hiragana = "かんせいしてからほうこくします。"
+  romaji = "tbd"
+  english = "I will report after completion."
+
+[[grammarDetails]]
+pattern = "～ている"
+meaning = "Indicates ongoing action or state, often used for progress reports."
+
+  [grammarDetails.example]
+  kanji = "作業が進んでいます。"
+  hiragana = "さぎょうがすすんでいます。"
+  romaji = "tbd"
+  english = "The work is progressing."
+
+[[grammarDetails]]
+pattern = "～てはいけない"
+meaning = "Indicates a prohibition or what should not be done."
+
+  [grammarDetails.example]
+  kanji = "重要な情報を誤ってはいけません。"
+  hiragana = "じゅうようなじょうほうをあやってはいけません。"
+  romaji = "tbd"
+  english = "You must not misreport important information."
+
+[[practiceLines]]
+kanji = "作業が進んでいます。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "さぎょうがすすんでいます。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "The work is progressing."
+
+[[practiceLines]]
+kanji = "完成してから報告します。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "かんせいしてからほうこくします。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I will report after completion."
+
+[[practiceLines]]
+kanji = "重要な情報を誤ってはいけません。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "じゅうようなじょうほうをあやってはいけません。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "You must not misreport important information."
+
+[[practiceLines]]
+kanji = "作業の進捗を報告します。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "さぎょうのしんけつをほうこくします。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I will report on work progress."
+
+[[practiceLines]]
+kanji = "進捗状況を確認してください。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "しんけつじょうきょうをかくにんしてください。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Please confirm the progress status."
+
+[[practiceLines]]
+kanji = "作業が完了しました。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "さぎょうがかんりょうしました。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "The work is completed."
+
+[[practiceLines]]
+kanji = "作業のスケジュールを調整しました。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "さぎょうのすけじゅーるをちょうせいしました。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I have adjusted the work schedule."
+
+[[practiceLines]]
+kanji = "重要な情報の誤報はしてはいけません。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "じゅうようなじょうほうのごほうはしてはいけません。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Misreporting important information is not allowed."
+
+[[practiceLines]]
+kanji = "作業の進捗を確認します。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "さぎょうのしんけつをかくにんします。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I will confirm the progress of the work."
+
+[[practiceLines]]
+kanji = "作業が進行中です。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "さぎょうがしんこうちゅうです。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "The work is in progress."
+
+[[practiceLines]]
+kanji = "重要な課題を確認しました。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "じゅうようなかだいをかくにんしました。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I have confirmed the important issues."
+
+[[practiceLines]]
+kanji = "作業の進捗を報告してください。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "さぎょうのしんけつをほうこくしてください。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Please report the progress of the work."
+
+[[practiceLines]]
+kanji = "作業の進捗が遅れています。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "さぎょうのしんけつがおくれています。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "The work progress is delayed."
+
+[[practiceLines]]
+kanji = "期限までに完成するようにしてください。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "きげんまでにかんせいするようにしてください。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Please complete it by the deadline."
+
+[[practiceLines]]
+kanji = "作業の進行状況を確認してください。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "さぎょうのしんこうじょうきょうをかくにんしてください。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Please confirm the progress status."
+
+[[practiceLines]]
+kanji = "重要な情報を正確に伝える必要があります。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "じゅうようなじょうほうをせきかくにつたえるひつようがあります。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "It is necessary to convey important information accurately."

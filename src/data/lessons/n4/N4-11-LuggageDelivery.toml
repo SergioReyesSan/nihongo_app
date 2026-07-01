@@ -1,0 +1,613 @@
+id = "N4-11"
+level = "N4"
+title = "Luggage Delivery (荷物の配送)"
+scenario = "Arranging for luggage to be sent or delivered, often using delivery services (takkyubin)."
+canDoStatements = [
+  "Use ～ておきます to express preparation.",
+  "Arrange a luggage delivery request."
+]
+culturalNotes = [
+  "Takkyubin (parcel delivery service) is extremely common and convenient in Japan for sending luggage between hotels or to your home."
+]
+grammarPoints = [ "～ておきます" ]
+
+[[vocabulary]]
+kanji = "荷物"
+hiragana = "にもつ"
+romaji = "tbd"
+english = "luggage"
+
+[[vocabulary]]
+kanji = "宅配便"
+hiragana = "たくはいびん"
+romaji = "tbd"
+english = "delivery service"
+
+[[vocabulary]]
+kanji = "送る"
+hiragana = "おくる"
+romaji = "tbd"
+english = "to send"
+
+[[vocabulary]]
+kanji = "届く"
+hiragana = "とどく"
+romaji = "tbd"
+english = "to arrive / to be delivered"
+
+[[vocabulary]]
+kanji = "住所"
+hiragana = "じゅうしょ"
+romaji = "tbd"
+english = "address"
+
+[[vocabulary]]
+kanji = "伝票"
+hiragana = "でんぴょう"
+romaji = "tbd"
+english = "slip / form"
+
+[[vocabulary]]
+kanji = "先に"
+hiragana = "さきに"
+romaji = "tbd"
+english = "in advance / ahead"
+
+[[vocabulary]]
+kanji = "箱"
+hiragana = "はこ"
+romaji = "tbd"
+english = "box"
+
+[[vocabulary]]
+kanji = "使う"
+hiragana = "つかう"
+romaji = "tbd"
+english = "to use"
+
+[[vocabulary]]
+kanji = "書く"
+hiragana = "かく"
+romaji = "tbd"
+english = "to write"
+
+[[activities]]
+id = "n4-11-send-builder"
+type = "sentence_builder"
+prompt = "Build_ I will send the luggage in advance."
+solutionTokenIds = [ "n4-11-send-1", "n4-11-send-2", "n4-11-send-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "荷物を送っておきます。"
+  hiragana = "にもつをおくっておきます。"
+  romaji = "tbd"
+  english = "I will send the luggage in advance."
+
+  [[activities.tokens]]
+  id = "n4-11-send-1"
+
+    [activities.tokens.line]
+    kanji = "荷物を"
+    hiragana = "にもつを"
+    romaji = "tbd"
+    english = "luggage (object)"
+
+  [[activities.tokens]]
+  id = "n4-11-send-2"
+
+    [activities.tokens.line]
+    kanji = "送って"
+    hiragana = "おくって"
+    romaji = "tbd"
+    english = "sending"
+
+  [[activities.tokens]]
+  id = "n4-11-send-3"
+
+    [activities.tokens.line]
+    kanji = "おきます。"
+    hiragana = "おきます。"
+    romaji = "tbd"
+    english = "in advance."
+
+  [[activities.tokens]]
+  id = "n4-11-send-x"
+
+    [activities.tokens.line]
+    kanji = "送ります。"
+    hiragana = "おくります。"
+    romaji = "tbd"
+    english = "will send."
+
+[[activities]]
+id = "n4-11-address-builder"
+type = "sentence_builder"
+prompt = "Build_ I will write the address in advance."
+solutionTokenIds = [ "n4-11-addr-1", "n4-11-addr-2", "n4-11-addr-3" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "住所を書いておきます。"
+  hiragana = "じゅうしょをかいておきます。"
+  romaji = "tbd"
+  english = "I will write the address in advance."
+
+  [[activities.tokens]]
+  id = "n4-11-addr-1"
+
+    [activities.tokens.line]
+    kanji = "住所を"
+    hiragana = "じゅうしょを"
+    romaji = "tbd"
+    english = "address (object)"
+
+  [[activities.tokens]]
+  id = "n4-11-addr-2"
+
+    [activities.tokens.line]
+    kanji = "書いて"
+    hiragana = "かいて"
+    romaji = "tbd"
+    english = "writing"
+
+  [[activities.tokens]]
+  id = "n4-11-addr-3"
+
+    [activities.tokens.line]
+    kanji = "おきます。"
+    hiragana = "おきます。"
+    romaji = "tbd"
+    english = "in advance."
+
+  [[activities.tokens]]
+  id = "n4-11-addr-x"
+
+    [activities.tokens.line]
+    kanji = "書きます。"
+    hiragana = "かきます。"
+    romaji = "tbd"
+    english = "will write."
+
+[[activities]]
+id = "n4-11-delivery-particle"
+type = "particle_sniper"
+prompt = "Choose the particle: I will send it [ ] delivery service."
+
+  [activities.target]
+  kanji = "宅配便で送ります。"
+  hiragana = "たくはいびんでおくります。"
+  romaji = "tbd"
+  english = "I will send it by delivery service."
+
+  [activities.beforeGap]
+  kanji = "宅配便"
+  hiragana = "たくはいびん"
+  romaji = "tbd"
+  english = "delivery service"
+
+  [activities.afterGap]
+  kanji = "送ります。"
+  hiragana = "おくります。"
+  romaji = "tbd"
+  english = "will send."
+
+  [[activities.choices]]
+  id = "n4-11-del-p-0"
+  particle = "で"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "で marks the means or method."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-11-del-p-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-11-del-p-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に marks destination/time."
+  feedback = "N/A"
+
+[[activities]]
+id = "n4-11-arrive-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'The luggage arrived'?"
+
+  [[activities.options]]
+  id = "n4-11-arr-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "荷物が届きました。"
+    hiragana = "にもつがとどきました。"
+    romaji = "tbd"
+    english = "The luggage has arrived."
+
+  [[activities.options]]
+  id = "n4-11-arr-c-1"
+  isCorrect = false
+  feedback = "This means you sent it, not that it arrived."
+
+    [activities.options.choice]
+    kanji = "荷物を送りました。"
+    hiragana = "にもつをおくりました。"
+    romaji = "tbd"
+    english = "I sent the luggage."
+
+  [[activities.options]]
+  id = "n4-11-arr-c-2"
+  isCorrect = false
+  feedback = "This is future tense, not past."
+
+    [activities.options.choice]
+    kanji = "荷物が届きます。"
+    hiragana = "にもつがとどきます。"
+    romaji = "tbd"
+    english = "The luggage will arrive."
+
+  [activities.listeningCue]
+  kanji = "荷物が届きました。"
+  hiragana = "にもつがとどきました。"
+  romaji = "tbd"
+  english = "The luggage has arrived."
+
+[[activities]]
+id = "n4-11-slip-builder"
+type = "sentence_builder"
+prompt = "Build_ I will prepare the slip in advance."
+solutionTokenIds = [ "n4-11-slip-1", "n4-11-slip-2", "n4-11-slip-3" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "伝票を準備しておきます。"
+  hiragana = "でんぴょうをじゅんびしておきます。"
+  romaji = "tbd"
+  english = "I will prepare the slip in advance."
+
+  [[activities.tokens]]
+  id = "n4-11-slip-1"
+
+    [activities.tokens.line]
+    kanji = "伝票を"
+    hiragana = "でんぴょうを"
+    romaji = "tbd"
+    english = "slip (object)"
+
+  [[activities.tokens]]
+  id = "n4-11-slip-2"
+
+    [activities.tokens.line]
+    kanji = "準備して"
+    hiragana = "じゅんびして"
+    romaji = "tbd"
+    english = "preparing"
+
+  [[activities.tokens]]
+  id = "n4-11-slip-3"
+
+    [activities.tokens.line]
+    kanji = "おきます。"
+    hiragana = "おきます。"
+    romaji = "tbd"
+    english = "in advance."
+
+  [[activities.tokens]]
+  id = "n4-11-slip-x"
+
+    [activities.tokens.line]
+    kanji = "準備します。"
+    hiragana = "じゅんびします。"
+    romaji = "tbd"
+    english = "will prepare."
+
+[[activities]]
+id = "n4-11-box-builder"
+type = "sentence_builder"
+prompt = "Build_ I put the luggage in the box."
+solutionTokenIds = [ "n4-11-box-1", "n4-11-box-2", "n4-11-box-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "箱に荷物を入れます。"
+  hiragana = "はこににもつをいれます。"
+  romaji = "tbd"
+  english = "I put the luggage in the box."
+
+  [[activities.tokens]]
+  id = "n4-11-box-1"
+
+    [activities.tokens.line]
+    kanji = "箱に"
+    hiragana = "はこに"
+    romaji = "tbd"
+    english = "in the box"
+
+  [[activities.tokens]]
+  id = "n4-11-box-2"
+
+    [activities.tokens.line]
+    kanji = "荷物を"
+    hiragana = "にもつを"
+    romaji = "tbd"
+    english = "luggage (object)"
+
+  [[activities.tokens]]
+  id = "n4-11-box-3"
+
+    [activities.tokens.line]
+    kanji = "入れます。"
+    hiragana = "いれます。"
+    romaji = "tbd"
+    english = "put in."
+
+  [[activities.tokens]]
+  id = "n4-11-box-x"
+
+    [activities.tokens.line]
+    kanji = "入ります。"
+    hiragana = "はいります。"
+    romaji = "tbd"
+    english = "enter."
+
+[[activities]]
+id = "n4-11-address-particle"
+type = "particle_sniper"
+prompt = "Choose the particle: I write the address [ ] the slip."
+
+  [activities.target]
+  kanji = "住所を伝票に書きます。"
+  hiragana = "じゅうしょをでんぴょうにかきます。"
+  romaji = "tbd"
+  english = "I write the address on the slip."
+
+  [activities.beforeGap]
+  kanji = "住所を伝票"
+  hiragana = "じゅうしょをでんぴょう"
+  romaji = "tbd"
+  english = "address, slip"
+
+  [activities.afterGap]
+  kanji = "書きます。"
+  hiragana = "かきます。"
+  romaji = "tbd"
+  english = "write."
+
+  [[activities.choices]]
+  id = "n4-11-ad-p-0"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "に marks the location/surface where something is written."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-11-ad-p-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-11-ad-p-2"
+  particle = "へ"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "へ marks direction."
+  feedback = "N/A"
+
+[[activities]]
+id = "n4-11-advance-choice"
+type = "multiple_choice"
+prompt = "Which sentence uses 'okimasu' to mean doing something in advance?"
+
+  [[activities.options]]
+  id = "n4-11-adv-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "荷物を送っておきます。"
+    hiragana = "にもつをおくっておきます。"
+    romaji = "tbd"
+    english = "I will send the luggage in advance."
+
+  [[activities.options]]
+  id = "n4-11-adv-c-1"
+  isCorrect = false
+  feedback = "This doesn't emphasize preparation."
+
+    [activities.options.choice]
+    kanji = "荷物を送ります。"
+    hiragana = "にもつをおくります。"
+    romaji = "tbd"
+    english = "I will send the luggage."
+
+  [[activities.options]]
+  id = "n4-11-adv-c-2"
+  isCorrect = false
+  feedback = "This is continuous past tense."
+
+    [activities.options.choice]
+    kanji = "荷物を送っていました。"
+    hiragana = "にもつをおくっていました。"
+    romaji = "tbd"
+    english = "I was sending the luggage."
+
+  [activities.listeningCue]
+  kanji = "荷物を送っておきます。"
+  hiragana = "にもつをおくっておきます。"
+  romaji = "tbd"
+  english = "I will send the luggage in advance."
+
+[[activities]]
+id = "n4-11-tomorrow-builder"
+type = "sentence_builder"
+prompt = "Build_ The luggage will arrive tomorrow."
+solutionTokenIds = [ "n4-11-tm-1", "n4-11-tm-2", "n4-11-tm-3" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "荷物が明日届きます。"
+  hiragana = "にもつがあしたとどきます。"
+  romaji = "tbd"
+  english = "The luggage will arrive tomorrow."
+
+  [[activities.tokens]]
+  id = "n4-11-tm-1"
+
+    [activities.tokens.line]
+    kanji = "荷物が"
+    hiragana = "にもつが"
+    romaji = "tbd"
+    english = "luggage (subject)"
+
+  [[activities.tokens]]
+  id = "n4-11-tm-2"
+
+    [activities.tokens.line]
+    kanji = "明日"
+    hiragana = "あした"
+    romaji = "tbd"
+    english = "tomorrow"
+
+  [[activities.tokens]]
+  id = "n4-11-tm-3"
+
+    [activities.tokens.line]
+    kanji = "届きます。"
+    hiragana = "とどきます。"
+    romaji = "tbd"
+    english = "will arrive."
+
+  [[activities.tokens]]
+  id = "n4-11-tm-x"
+
+    [activities.tokens.line]
+    kanji = "届きました。"
+    hiragana = "とどきました。"
+    romaji = "tbd"
+    english = "arrived."
+
+[[activities]]
+id = "n4-11-write-choice"
+type = "multiple_choice"
+prompt = "Which is the correct way to say 'I will write the address'?"
+
+  [[activities.options]]
+  id = "n4-11-wr-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "住所を書きます。"
+    hiragana = "じゅうしょをかきます。"
+    romaji = "tbd"
+    english = "I will write the address."
+
+  [[activities.options]]
+  id = "n4-11-wr-c-1"
+  isCorrect = false
+  feedback = "This is a question."
+
+    [activities.options.choice]
+    kanji = "住所を書きますか。"
+    hiragana = "じゅうしょをかきますか。"
+    romaji = "tbd"
+    english = "Will you write the address?"
+
+  [[activities.options]]
+  id = "n4-11-wr-c-2"
+  isCorrect = false
+  feedback = "This is past tense."
+
+    [activities.options.choice]
+    kanji = "住所を書きました。"
+    hiragana = "じゅうしょをかきました。"
+    romaji = "tbd"
+    english = "I wrote the address."
+
+  [activities.listeningCue]
+  kanji = "住所を書きます。"
+  hiragana = "じゅうしょをかきます。"
+  romaji = "tbd"
+  english = "I will write the address."
+
+[[grammarDetails]]
+pattern = "～ておきます"
+meaning = "To do something in advance (preparation)."
+
+  [grammarDetails.example]
+  kanji = "荷物を送っておきます。"
+  hiragana = "にもつをおくっておきます。"
+  romaji = "tbd"
+  english = "I will send the luggage in advance."
+
+[[practiceLines]]
+kanji = "荷物を送っておきます。"
+hiragana = "にもつをおくっておきます。"
+romaji = "tbd"
+english = "I will send the luggage in advance."
+
+[[practiceLines]]
+kanji = "住所を書いておきます。"
+hiragana = "じゅうしょをかいておきます。"
+romaji = "tbd"
+english = "I will write down the address in advance."
+
+[[practiceLines]]
+kanji = "伝票を準備しておきます。"
+hiragana = "でんぴょうをじゅんびしておきます。"
+romaji = "tbd"
+english = "I will prepare the slip in advance."
+
+[[practiceLines]]
+kanji = "荷物が届きました。"
+hiragana = "にもつがとどきました。"
+romaji = "tbd"
+english = "The luggage has arrived."
+
+[[practiceLines]]
+kanji = "宅配便で送ります。"
+hiragana = "たくはいびんでおくります。"
+romaji = "tbd"
+english = "I will send it by delivery service."
+
+[[practiceLines]]
+kanji = "箱に荷物を入れます。"
+hiragana = "はこににもつをいれます。"
+romaji = "tbd"
+english = "I put the luggage in the box."
+
+[[practiceLines]]
+kanji = "住所を伝票に書きます。"
+hiragana = "じゅうしょをでんぴょうにかきます。"
+romaji = "tbd"
+english = "I write the address on the slip."
+
+[[practiceLines]]
+kanji = "先に荷物を送っておきましょう。"
+hiragana = "さきににもつをおくっておきましょう。"
+romaji = "tbd"
+english = "Let's send the luggage in advance."
+
+[[practiceLines]]
+kanji = "荷物を送る準備をします。"
+hiragana = "にもつをおくるじゅんびをします。"
+romaji = "tbd"
+english = "I prepare to send the luggage."
+
+[[practiceLines]]
+kanji = "荷物が明日届きます。"
+hiragana = "にもつがあしたとどきます。"
+romaji = "tbd"
+english = "The luggage will arrive tomorrow."

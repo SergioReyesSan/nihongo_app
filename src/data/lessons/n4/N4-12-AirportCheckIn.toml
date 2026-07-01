@@ -1,0 +1,618 @@
+id = "N4-12"
+level = "N4"
+title = "Airport Check-In (空港チェックイン)"
+scenario = "Checking in at the airport, requesting seats, and checking luggage."
+canDoStatements = [
+  "Request a service using ～てもらえますか.",
+  "Ask for a specific seat (window or aisle).",
+  "Check luggage at the counter."
+]
+culturalNotes = [
+  "In Japan, airport staff are extremely polite; using ～てもらえますか is a natural way to make requests."
+]
+grammarPoints = [ "～てもらえますか" ]
+
+[[vocabulary]]
+kanji = "空港"
+hiragana = "くうこう"
+romaji = "tbd"
+english = "airport"
+
+[[vocabulary]]
+kanji = "搭乗券"
+hiragana = "とうじょうけん"
+romaji = "tbd"
+english = "boarding pass"
+
+[[vocabulary]]
+kanji = "窓側"
+hiragana = "まどがわ"
+romaji = "tbd"
+english = "window side"
+
+[[vocabulary]]
+kanji = "通路側"
+hiragana = "つうろがわ"
+romaji = "tbd"
+english = "aisle side"
+
+[[vocabulary]]
+kanji = "預ける"
+hiragana = "あずける"
+romaji = "tbd"
+english = "to check (luggage) / to leave"
+
+[[vocabulary]]
+kanji = "出発"
+hiragana = "しゅっぱつ"
+romaji = "tbd"
+english = "departure"
+
+[[vocabulary]]
+kanji = "荷物"
+hiragana = "にもつ"
+romaji = "tbd"
+english = "luggage"
+
+[[vocabulary]]
+kanji = "席"
+hiragana = "せき"
+romaji = "tbd"
+english = "seat"
+
+[[vocabulary]]
+kanji = "窓"
+hiragana = "まど"
+romaji = "tbd"
+english = "window"
+
+[[vocabulary]]
+kanji = "通路"
+hiragana = "つうろ"
+romaji = "tbd"
+english = "aisle"
+
+[[activities]]
+id = "n4-12-window-builder"
+type = "sentence_builder"
+prompt = "Build_ Could you give me a window seat?"
+solutionTokenIds = [ "n4-12-win-1", "n4-12-win-2", "n4-12-win-3", "n4-12-win-4" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "窓側の席にしてもらえますか。"
+  hiragana = "まどがわのせきにしてもらえますか。"
+  romaji = "tbd"
+  english = "Could you give me a window seat?"
+
+  [[activities.tokens]]
+  id = "n4-12-win-1"
+
+    [activities.tokens.line]
+    kanji = "窓側の"
+    hiragana = "まどがわの"
+    romaji = "tbd"
+    english = "window side"
+
+  [[activities.tokens]]
+  id = "n4-12-win-2"
+
+    [activities.tokens.line]
+    kanji = "席に"
+    hiragana = "せきに"
+    romaji = "tbd"
+    english = "seat (to)"
+
+  [[activities.tokens]]
+  id = "n4-12-win-3"
+
+    [activities.tokens.line]
+    kanji = "して"
+    hiragana = "して"
+    romaji = "tbd"
+    english = "doing"
+
+  [[activities.tokens]]
+  id = "n4-12-win-4"
+
+    [activities.tokens.line]
+    kanji = "もらえますか。"
+    hiragana = "もらえますか。"
+    romaji = "tbd"
+    english = "can I receive?"
+
+  [[activities.tokens]]
+  id = "n4-12-win-x"
+
+    [activities.tokens.line]
+    kanji = "ください。"
+    hiragana = "ください。"
+    romaji = "tbd"
+    english = "please."
+
+[[activities]]
+id = "n4-12-aisle-builder"
+type = "sentence_builder"
+prompt = "Build_ An aisle seat, please."
+solutionTokenIds = [ "n4-12-ais-1", "n4-12-ais-2", "n4-12-ais-3" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "通路側の席をお願いします。"
+  hiragana = "つうろがわのせきをおねがいします。"
+  romaji = "tbd"
+  english = "An aisle seat, please."
+
+  [[activities.tokens]]
+  id = "n4-12-ais-1"
+
+    [activities.tokens.line]
+    kanji = "通路側の"
+    hiragana = "つうろがわの"
+    romaji = "tbd"
+    english = "aisle side"
+
+  [[activities.tokens]]
+  id = "n4-12-ais-2"
+
+    [activities.tokens.line]
+    kanji = "席を"
+    hiragana = "せきを"
+    romaji = "tbd"
+    english = "seat (object)"
+
+  [[activities.tokens]]
+  id = "n4-12-ais-3"
+
+    [activities.tokens.line]
+    kanji = "お願いします。"
+    hiragana = "おねがいします。"
+    romaji = "tbd"
+    english = "please."
+
+  [[activities.tokens]]
+  id = "n4-12-ais-x"
+
+    [activities.tokens.line]
+    kanji = "ください。"
+    hiragana = "ください。"
+    romaji = "tbd"
+    english = "please."
+
+[[activities]]
+id = "n4-12-boarding-particle"
+type = "particle_sniper"
+prompt = "Choose the particle: Please show [ ] your boarding pass."
+
+  [activities.target]
+  kanji = "搭乗券を見せてください。"
+  hiragana = "とうじょうけんをみせてください。"
+  romaji = "tbd"
+  english = "Please show your boarding pass."
+
+  [activities.beforeGap]
+  kanji = "搭乗券を"
+  hiragana = "とうじょうけんを"
+  romaji = "tbd"
+  english = "boarding pass (object)"
+
+  [activities.afterGap]
+  kanji = "見せてください。"
+  hiragana = "みせてください。"
+  romaji = "tbd"
+  english = "please show."
+
+  [[activities.choices]]
+  id = "n4-12-bd-p-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-12-bd-p-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-12-bd-p-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に marks destination/time."
+  feedback = "N/A"
+
+[[activities]]
+id = "n4-12-luggage-choice"
+type = "multiple_choice"
+prompt = "Which is the correct way to ask to check your luggage?"
+
+  [[activities.options]]
+  id = "n4-12-lug-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "荷物を預けてもいいですか。"
+    hiragana = "にもつをあずけてもいいですか。"
+    romaji = "tbd"
+    english = "May I check my luggage?"
+
+  [[activities.options]]
+  id = "n4-12-lug-c-1"
+  isCorrect = false
+  feedback = "This is asking if the other person will check it, not asking permission."
+
+    [activities.options.choice]
+    kanji = "荷物を預けますか。"
+    hiragana = "にもつをあずけますか。"
+    romaji = "tbd"
+    english = "Will you check the luggage?"
+
+  [[activities.options]]
+  id = "n4-12-lug-c-2"
+  isCorrect = false
+  feedback = "Grammatically incorrect."
+
+    [activities.options.choice]
+    kanji = "荷物が預けてもいいですか。"
+    hiragana = "にもつがあずけてもいいですか。"
+    romaji = "tbd"
+    english = "May the luggage check? (incorrect grammar)"
+
+  [activities.listeningCue]
+  kanji = "荷物を預けてもいいですか。"
+  hiragana = "にもつをあずけてもいいですか。"
+  romaji = "tbd"
+  english = "May I check my luggage?"
+
+[[activities]]
+id = "n4-12-seat-builder"
+type = "sentence_builder"
+prompt = "Build_ Is there a window seat available?"
+solutionTokenIds = [ "n4-12-st-1", "n4-12-st-2", "n4-12-st-3" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "窓側の席が空いていますか。"
+  hiragana = "まどがわのせきがあいていますか。"
+  romaji = "tbd"
+  english = "Is there a window seat available?"
+
+  [[activities.tokens]]
+  id = "n4-12-st-1"
+
+    [activities.tokens.line]
+    kanji = "窓側の"
+    hiragana = "まどがわの"
+    romaji = "tbd"
+    english = "window side"
+
+  [[activities.tokens]]
+  id = "n4-12-st-2"
+
+    [activities.tokens.line]
+    kanji = "席が"
+    hiragana = "せきが"
+    romaji = "tbd"
+    english = "seat (subject)"
+
+  [[activities.tokens]]
+  id = "n4-12-st-3"
+
+    [activities.tokens.line]
+    kanji = "空いていますか。"
+    hiragana = "あいていますか。"
+    romaji = "tbd"
+    english = "is open/available?"
+
+  [[activities.tokens]]
+  id = "n4-12-st-x"
+
+    [activities.tokens.line]
+    kanji = "ありますか。"
+    hiragana = "ありますか。"
+    romaji = "tbd"
+    english = "is there?"
+
+[[activities]]
+id = "n4-12-departure-choice"
+type = "multiple_choice"
+prompt = "Which is the correct question for 'What time is the departure?'"
+
+  [[activities.options]]
+  id = "n4-12-dp-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "出発は何時ですか。"
+    hiragana = "しゅっぱつはなんじですか。"
+    romaji = "tbd"
+    english = "What time is the departure?"
+
+  [[activities.options]]
+  id = "n4-12-dp-c-1"
+  isCorrect = false
+  feedback = "While correct, it's not the exact question asked."
+
+    [activities.options.choice]
+    kanji = "何時に出発しますか。"
+    hiragana = "なんじにしゅっぱつしますか。"
+    romaji = "tbd"
+    english = "At what time will you depart?"
+
+  [[activities.options]]
+  id = "n4-12-dp-c-2"
+  isCorrect = false
+  feedback = 'This asks for the date/time generally, not specifically "what time".'
+
+    [activities.options.choice]
+    kanji = "出発はいつですか。"
+    hiragana = "しゅっぱつはいつですか。"
+    romaji = "tbd"
+    english = "When is the departure?"
+
+  [activities.listeningCue]
+  kanji = "出発は何時ですか。"
+  hiragana = "しゅっぱつはなんじですか。"
+  romaji = "tbd"
+  english = "What time is the departure?"
+
+[[activities]]
+id = "n4-12-aisle-particle"
+type = "particle_sniper"
+prompt = "Choose the particle: An aisle seat [ ] please."
+
+  [activities.target]
+  kanji = "通路側の席をお願いします。"
+  hiragana = "つうろがわのせきをおねがいします。"
+  romaji = "tbd"
+  english = "An aisle seat, please."
+
+  [activities.beforeGap]
+  kanji = "通路側の席"
+  hiragana = "つうろがわのせき"
+  romaji = "tbd"
+  english = "aisle side seat"
+
+  [activities.afterGap]
+  kanji = "お願いします。"
+  hiragana = "おねがいします。"
+  romaji = "tbd"
+  english = "please."
+
+  [[activities.choices]]
+  id = "n4-12-as-p-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the object of the request."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-12-as-p-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-12-as-p-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に marks destination/time."
+  feedback = "N/A"
+
+[[activities]]
+id = "n4-12-window-choice"
+type = "multiple_choice"
+prompt = "Which phrase means 'I request a window seat'?"
+
+  [[activities.options]]
+  id = "n4-12-wd-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "窓側の席を希望します。"
+    hiragana = "まどがわのせきをきぼうします。"
+    romaji = "tbd"
+    english = "I request a window seat."
+
+  [[activities.options]]
+  id = "n4-12-wd-c-1"
+  isCorrect = false
+  feedback = "This is a bit more direct/personal than 'kibou shimasu' in a formal setting."
+
+    [activities.options.choice]
+    kanji = "窓側の席がほしいです。"
+    hiragana = "まどがわのせきがほしいです。"
+    romaji = "tbd"
+    english = "I want a window seat."
+
+  [[activities.options]]
+  id = "n4-12-wd-c-2"
+  isCorrect = false
+  feedback = "This is a statement of existence."
+
+    [activities.options.choice]
+    kanji = "窓側の席があります。"
+    hiragana = "まどがわのせきがあります。"
+    romaji = "tbd"
+    english = "There is a window seat."
+
+  [activities.listeningCue]
+  kanji = "窓側の席を希望します。"
+  hiragana = "まどがわのせきをきぼうします。"
+  romaji = "tbd"
+  english = "I request a window seat."
+
+[[activities]]
+id = "n4-12-boarding-builder"
+type = "sentence_builder"
+prompt = "Build_ Please show your boarding pass."
+solutionTokenIds = [ "n4-12-bd-1", "n4-12-bd-2", "n4-12-bd-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "搭乗券を見せてください。"
+  hiragana = "とうじょうけんをみせてください。"
+  romaji = "tbd"
+  english = "Please show your boarding pass."
+
+  [[activities.tokens]]
+  id = "n4-12-bd-1"
+
+    [activities.tokens.line]
+    kanji = "搭乗券を"
+    hiragana = "とうじょうけんを"
+    romaji = "tbd"
+    english = "boarding pass (object)"
+
+  [[activities.tokens]]
+  id = "n4-12-bd-2"
+
+    [activities.tokens.line]
+    kanji = "見せて"
+    hiragana = "みせて"
+    romaji = "tbd"
+    english = "showing"
+
+  [[activities.tokens]]
+  id = "n4-12-bd-3"
+
+    [activities.tokens.line]
+    kanji = "ください。"
+    hiragana = "ください。"
+    romaji = "tbd"
+    english = "please."
+
+  [[activities.tokens]]
+  id = "n4-12-bd-x"
+
+    [activities.tokens.line]
+    kanji = "見せます。"
+    hiragana = "みせます。"
+    romaji = "tbd"
+    english = "will show."
+
+[[activities]]
+id = "n4-12-airport-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I am going to the airport'?"
+
+  [[activities.options]]
+  id = "n4-12-ap-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "空港へ行きます。"
+    hiragana = "くうこうへいきます。"
+    romaji = "tbd"
+    english = "I am going to the airport."
+
+  [[activities.options]]
+  id = "n4-12-ap-c-1"
+  isCorrect = false
+  feedback = "This means you are already there."
+
+    [activities.options.choice]
+    kanji = "空港にいます。"
+    hiragana = "くうこうにいます。"
+    romaji = "tbd"
+    english = "I am at the airport."
+
+  [[activities.options]]
+  id = "n4-12-ap-c-2"
+  isCorrect = false
+  feedback = "This is past tense."
+
+    [activities.options.choice]
+    kanji = "空港へ行きました。"
+    hiragana = "くうこうへいきました。"
+    romaji = "tbd"
+    english = "I went to the airport."
+
+  [activities.listeningCue]
+  kanji = "空港へ行きます。"
+  hiragana = "くうこうへいきます。"
+  romaji = "tbd"
+  english = "I am going to the airport."
+
+[[grammarDetails]]
+pattern = "～てもらえますか"
+meaning = "Could you please [do something] for me? (Polite request)"
+
+  [grammarDetails.example]
+  kanji = "窓側の席にしてもらえますか。"
+  hiragana = "まどがわのせきにしてもらえますか。"
+  romaji = "tbd"
+  english = "Could you give me a window seat?"
+
+[[practiceLines]]
+kanji = "窓側の席にしてもらえますか。"
+hiragana = "まどがわのせきにしてもらえますか。"
+romaji = "tbd"
+english = "Could you give me a window seat?"
+
+[[practiceLines]]
+kanji = "荷物を預けてもいいですか。"
+hiragana = "にもつをあずけてもいいですか。"
+romaji = "tbd"
+english = "May I check my luggage?"
+
+[[practiceLines]]
+kanji = "通路側の席をお願いします。"
+hiragana = "つうろがわのせきをおねがいします。"
+romaji = "tbd"
+english = "An aisle seat, please."
+
+[[practiceLines]]
+kanji = "搭乗券を見せてください。"
+hiragana = "とうじょうけんをみせてください。"
+romaji = "tbd"
+english = "Please show your boarding pass."
+
+[[practiceLines]]
+kanji = "出発は何時ですか。"
+hiragana = "しゅっぱつはなんじですか。"
+romaji = "tbd"
+english = "What time is the departure?"
+
+[[practiceLines]]
+kanji = "窓側の席が空いていますか。"
+hiragana = "まどがわのせきがあいていますか。"
+romaji = "tbd"
+english = "Is there a window seat available?"
+
+[[practiceLines]]
+kanji = "荷物を預かりました。"
+hiragana = "にもつをあずかりました。"
+romaji = "tbd"
+english = "I have checked your luggage."
+
+[[practiceLines]]
+kanji = "窓側の席を希望します。"
+hiragana = "まどがわのせきをきぼうします。"
+romaji = "tbd"
+english = "I request a window seat."
+
+[[practiceLines]]
+kanji = "搭乗券はどこですか。"
+hiragana = "とうじょうけんはどこですか。"
+romaji = "tbd"
+english = "Where is the boarding pass?"
+
+[[practiceLines]]
+kanji = "空港へ行きます。"
+hiragana = "くうこうへいきます。"
+romaji = "tbd"
+english = "I am going to the airport."

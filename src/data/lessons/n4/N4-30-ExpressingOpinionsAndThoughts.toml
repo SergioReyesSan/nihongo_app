@@ -1,0 +1,613 @@
+id = "N4-30"
+level = "N4"
+title = "Expressing Opinions and Thoughts (意見と感想)"
+scenario = "A conversation between friends discussing their impressions of a recent movie or book."
+canDoStatements = [
+  "Express your opinion using ～と思います.",
+  "Report what someone else said using ～と言っていました.",
+  "Talk about a topic using ～について."
+]
+culturalNotes = [
+  "When expressing opinions in Japanese, it is often polite to use ～と思います to soften the statement."
+]
+grammarPoints = [ "～と思います", "～と言っていました", "～について" ]
+
+[[vocabulary]]
+kanji = "思う"
+hiragana = "おもう"
+romaji = "tbd"
+english = "to think"
+
+[[vocabulary]]
+kanji = "言う"
+hiragana = "いう"
+romaji = "tbd"
+english = "to say"
+
+[[vocabulary]]
+kanji = "意見"
+hiragana = "いけん"
+romaji = "tbd"
+english = "opinion"
+
+[[vocabulary]]
+kanji = "感想"
+hiragana = "かんそう"
+romaji = "tbd"
+english = "impression"
+
+[[vocabulary]]
+kanji = "面白い"
+hiragana = "おもしろい"
+romaji = "tbd"
+english = "interesting"
+
+[[vocabulary]]
+kanji = "難しい"
+hiragana = "むずかしい"
+romaji = "tbd"
+english = "difficult"
+
+[[vocabulary]]
+kanji = "楽しい"
+hiragana = "たのしい"
+romaji = "tbd"
+english = "fun"
+
+[[vocabulary]]
+kanji = "文化"
+hiragana = "ぶんか"
+romaji = "tbd"
+english = "culture"
+
+[[vocabulary]]
+kanji = "ニュース"
+hiragana = "にゅーす"
+romaji = "tbd"
+english = "news"
+
+[[vocabulary]]
+kanji = "話す"
+hiragana = "はなす"
+romaji = "tbd"
+english = "to talk"
+
+[[vocabulary]]
+kanji = "考える"
+hiragana = "かんがえる"
+romaji = "tbd"
+english = "to think/consider"
+
+[[vocabulary]]
+kanji = "本当"
+hiragana = "ほんとう"
+romaji = "tbd"
+english = "truth/really"
+
+[[activities]]
+id = "n4-30-opinion-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I think this book is interesting."'
+solutionTokenIds = [ "kono-hon-wa", "omoshiroi-to", "omoi-masu" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "この本は面白いと思います。"
+  hiragana = "このほんはおもしろいとおもいます。"
+  romaji = "tbd"
+  english = "I think this book is interesting."
+
+  [[activities.tokens]]
+  id = "kono-hon-wa"
+
+    [activities.tokens.line]
+    kanji = "この本は"
+    hiragana = "このほんは"
+    romaji = "tbd"
+    english = "this book is"
+
+  [[activities.tokens]]
+  id = "omoshiroi-to"
+
+    [activities.tokens.line]
+    kanji = "面白いと"
+    hiragana = "おもしろいと"
+    romaji = "tbd"
+    english = "interesting that"
+
+  [[activities.tokens]]
+  id = "omoi-masu"
+
+    [activities.tokens.line]
+    kanji = "思います。"
+    hiragana = "おもいます。"
+    romaji = "tbd"
+    english = "think."
+
+[[activities]]
+id = "n4-30-report-choice"
+type = "multiple_choice"
+prompt = 'Choose the correct way to say "He said that it was difficult."'
+
+  [[activities.options]]
+  id = "n4-30-report-correct"
+  isCorrect = true
+  feedback = "Correct! ～と言っていました is used for reporting speech."
+
+    [activities.options.choice]
+    kanji = "彼は難しいと言っていました。"
+    hiragana = "かれはむずかしいといっていました。"
+    romaji = "tbd"
+    english = "He said that it was difficult."
+
+  [[activities.options]]
+  id = "n4-30-report-distractor-1"
+  isCorrect = false
+  feedback = "This says he *thinks* it, not that he *said* it."
+
+    [activities.options.choice]
+    kanji = "彼は難しいと思います。"
+    hiragana = "かれはむずかしいとおもいます。"
+    romaji = "tbd"
+    english = "He thinks it is difficult."
+
+  [[activities.options]]
+  id = "n4-30-report-distractor-2"
+  isCorrect = false
+  feedback = "Incorrect grammar. You say 'X について言う' (say about X), not 'X について言う' where X is an adjective."
+
+    [activities.options.choice]
+    kanji = "彼は難しいについて言いました。"
+    hiragana = "かれはむずかしいについていいました。"
+    romaji = "tbd"
+    english = "He said about difficult (incorrect grammar)."
+
+  [activities.listeningCue]
+  kanji = "彼は難しいと言っていました。"
+  hiragana = "かれはむずかしいといっていました。"
+  romaji = "tbd"
+  english = "He said that it was difficult."
+
+[[activities]]
+id = "n4-30-topic-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for 'about'."
+
+  [activities.target]
+  kanji = "日本の文化について話します。"
+  hiragana = "にほんのぶんかについてはなします。"
+  romaji = "tbd"
+  english = "I will talk about Japanese culture."
+
+  [activities.beforeGap]
+  kanji = "文化"
+  hiragana = "ぶんか"
+  romaji = "tbd"
+  english = "culture"
+
+  [activities.afterGap]
+  kanji = "話します。"
+  hiragana = "はなします。"
+  romaji = "tbd"
+  english = "will talk"
+
+  [[activities.choices]]
+  id = "n4-30-topic-sniper-0"
+  particle = "について"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! ～について means 'about'."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-30-topic-sniper-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the direct object, but 'about' requires について."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n4-30-topic-sniper-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に is for destination or time."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-30-opinion-dialogue"
+type = "dialogue_branch"
+prompt = "Discuss your opinion on a movie."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "Miki"
+
+    [activities.nodes.line]
+    kanji = "あの映画、どうでしたか。"
+    hiragana = "あのえいが、どうでしたか。"
+    romaji = "ano eiga , doudeshitaka."
+    english = "How was that movie?"
+
+    [[activities.nodes.choices]]
+    id = "choice-interesting"
+    feedback = "A positive opinion!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "とても面白いと思います。"
+      hiragana = "とてもおもしろいとおもいます。"
+      romaji = "totemo omoshiroi to omoi masu."
+      english = "I think it was very interesting."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-difficult"
+    feedback = "An honest opinion."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "少し難しいと思います。"
+      hiragana = "すこしむずかしいとおもいます。"
+      romaji = "sukoshi muzukashii to omoi masu."
+      english = "I think it was a little difficult."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Miki"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "そうですね。感想を教えてください。"
+    hiragana = "そうですね。かんそうをおしえてください。"
+    romaji = "soudesune. kansou wo oshie tekudasai."
+    english = "I see. Please tell me your impressions."
+
+[[activities]]
+id = "n4-30-reading-opinion"
+type = "reading_matrix"
+prompt = "Read the passage and answer the question."
+
+  [[activities.passage]]
+  kanji = "私は新しい本を買いました。"
+  hiragana = "あたらしいほんをかいました。"
+  romaji = "tbd"
+  english = "I bought a new book."
+
+  [[activities.passage]]
+  kanji = "この本はとても面白いと思います。"
+  hiragana = "このほんはとてもおもしろいとおもいます。"
+  romaji = "tbd"
+  english = "I think this book is very interesting."
+
+  [[activities.passage]]
+  kanji = "田中さんも面白いと言っていました。"
+  hiragana = "たなかさんもおもしろいといっていました。"
+  romaji = "tbd"
+  english = "Tanaka-san also said it was interesting."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "What does the speaker think of the book?"
+
+    [activities.questions.line]
+    kanji = "話者は本についてどう思いますか。"
+    hiragana = "わしゃはほんについてどうおもいますか。"
+    romaji = "tbd"
+    english = "What does the speaker think about the book?"
+
+    [[activities.questions.options]]
+    id = "opt-interesting"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "面白い"
+      hiragana = "おもしろい"
+      romaji = "tbd"
+      english = "interesting"
+
+    [[activities.questions.options]]
+    id = "opt-difficult"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "難しい"
+      hiragana = "むずかしい"
+      romaji = "tbd"
+      english = "difficult"
+
+    [[activities.questions.options]]
+    id = "opt-boring"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "つまらない"
+      hiragana = "つまらない"
+      romaji = "tbd"
+      english = "boring"
+
+[[activities]]
+id = "n4-30-fun-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I think it is fun."'
+solutionTokenIds = [ "tanoshii-to", "omoi-masu" ]
+feedback = "Perfect!"
+
+  [activities.target]
+  kanji = "楽しいと思います。"
+  hiragana = "たのしいとおもいます。"
+  romaji = "tbd"
+  english = "I think it is fun."
+
+  [[activities.tokens]]
+  id = "tanoshii-to"
+
+    [activities.tokens.line]
+    kanji = "楽しいと"
+    hiragana = "たのしいと"
+    romaji = "tbd"
+    english = "fun that"
+
+  [[activities.tokens]]
+  id = "omoi-masu"
+
+    [activities.tokens.line]
+    kanji = "思います。"
+    hiragana = "おもいます。"
+    romaji = "tbd"
+    english = "think."
+
+[[activities]]
+id = "n4-30-saying-builder"
+type = "sentence_builder"
+prompt = 'Build_ "He said he likes music."'
+solutionTokenIds = [ "kare-wa", "ongaku-ga-suki-da", "to-itte-imashita" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "彼は音楽が好きだと言っていました。"
+  hiragana = "かれはおんがくがすきだといっていました。"
+  romaji = "tbd"
+  english = "He said that he likes music."
+
+  [[activities.tokens]]
+  id = "kare-wa"
+
+    [activities.tokens.line]
+    kanji = "彼は"
+    hiragana = "かれは"
+    romaji = "tbd"
+    english = "He"
+
+  [[activities.tokens]]
+  id = "ongaku-ga-suki-da"
+
+    [activities.tokens.line]
+    kanji = "音楽が好きだ"
+    hiragana = "おんがくがすきだ"
+    romaji = "tbd"
+    english = "likes music"
+
+  [[activities.tokens]]
+  id = "to-itte-imashita"
+
+    [activities.tokens.line]
+    kanji = "と言っていました。"
+    hiragana = "といっていました。"
+    romaji = "tbd"
+    english = "said that"
+
+[[activities]]
+id = "n4-30-about-choice"
+type = "multiple_choice"
+prompt = 'Choose the correct way to say "Talk about Japanese culture."'
+
+  [[activities.options]]
+  id = "n4-30-about-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "日本文化について話します。"
+    hiragana = "にほんぶんかについてはなします。"
+    romaji = "tbd"
+    english = "I will talk about Japanese culture."
+
+  [[activities.options]]
+  id = "n4-30-about-distractor-1"
+  isCorrect = false
+  feedback = "This means you are speaking the culture, not about it."
+
+    [activities.options.choice]
+    kanji = "日本文化を話します。"
+    hiragana = "にほんぶんかをはなします。"
+    romaji = "tbd"
+    english = "I will talk Japanese culture."
+
+  [[activities.options]]
+  id = "n4-30-about-distractor-2"
+  isCorrect = false
+  feedback = "Incorrect particle."
+
+    [activities.options.choice]
+    kanji = "日本文化に話します。"
+    hiragana = "にほんぶんかにはなします。"
+    romaji = "tbd"
+    english = "I will talk to Japanese culture."
+
+  [activities.listeningCue]
+  kanji = "日本文化について話します。"
+  hiragana = "にほんぶんかについてはなします。"
+  romaji = "tbd"
+  english = "I will talk about Japanese culture."
+
+[[activities]]
+id = "n4-30-opinion-choice-distractor"
+type = "multiple_choice"
+prompt = "Choose the sentence that expresses a thought/opinion."
+
+  [[activities.options]]
+  id = "n4-30-opinion-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "面白いと思います。"
+    hiragana = "おもしろいとおもいます。"
+    romaji = "tbd"
+    english = "I think it is interesting."
+
+  [[activities.options]]
+  id = "n4-30-opinion-distractor-1"
+  isCorrect = false
+  feedback = "This is a statement of fact/experience, not an expression of opinion ('I think')."
+
+    [activities.options.choice]
+    kanji = "面白かったです。"
+    hiragana = "おもしろかったです。"
+    romaji = "tbd"
+    english = "It was interesting."
+
+  [[activities.options]]
+  id = "n4-30-opinion-distractor-2"
+  isCorrect = false
+  feedback = "This is a direct statement, not an opinion expression."
+
+    [activities.options.choice]
+    kanji = "面白いです。"
+    hiragana = "おもしろいです。"
+    romaji = "tbd"
+    english = "It is interesting."
+
+[[activities]]
+id = "n4-30-news-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I heard about the news."'
+solutionTokenIds = [ "nyuusu-ni-tsuite", "kikimashita" ]
+feedback = "Perfect!"
+
+  [activities.target]
+  kanji = "ニュースについて聞きました。"
+  hiragana = "にゅーすについてききました。"
+  romaji = "tbd"
+  english = "I heard about the news."
+
+  [[activities.tokens]]
+  id = "nyuusu-ni-tsuite"
+
+    [activities.tokens.line]
+    kanji = "ニュースについて"
+    hiragana = "にゅーすについて"
+    romaji = "tbd"
+    english = "about the news"
+
+  [[activities.tokens]]
+  id = "kikimashita"
+
+    [activities.tokens.line]
+    kanji = "聞きました。"
+    hiragana = "ききました。"
+    romaji = "tbd"
+    english = "heard."
+
+[[grammarDetails]]
+pattern = "～と思います"
+meaning = "Expresses an opinion, thought, or belief."
+
+  [grammarDetails.example]
+  kanji = "この映画は面白いと思います。"
+  hiragana = "このえいがはおもしろいとおもいます。"
+  romaji = "tbd"
+  english = "I think this movie is interesting."
+
+[[grammarDetails]]
+pattern = "～と言っていました"
+meaning = "Reports what someone else said (past tense)."
+
+  [grammarDetails.example]
+  kanji = "田中さんは忙しいと言っていました。"
+  hiragana = "たなかさんはいそがしいといっていました。"
+  romaji = "tbd"
+  english = "Tanaka-san said that he is busy."
+
+[[grammarDetails]]
+pattern = "～について"
+meaning = "Indicates the topic or subject matter."
+
+  [grammarDetails.example]
+  kanji = "日本の文化について話します。"
+  hiragana = "にほんのぶんかについてはなします。"
+  romaji = "tbd"
+  english = "I will talk about Japanese culture."
+
+[[practiceLines]]
+kanji = "その本は面白いと思います。"
+hiragana = "そのほんはおもしろいとおもいます。"
+romaji = "tbd"
+english = "I think that book is interesting."
+
+[[practiceLines]]
+kanji = "彼女は明日来ると思います。"
+hiragana = "かのじょはあしたくるとおもいます。"
+romaji = "tbd"
+english = "I think she will come tomorrow."
+
+[[practiceLines]]
+kanji = "先生は難しいと言っていました。"
+hiragana = "せんせいはむずかしいといっていました。"
+romaji = "tbd"
+english = "The teacher said that it is difficult."
+
+[[practiceLines]]
+kanji = "政治について話したいです。"
+hiragana = "せいじについてはなしたいです。"
+romaji = "tbd"
+english = "I want to talk about politics."
+
+[[practiceLines]]
+kanji = "この映画は楽しいと思います。"
+hiragana = "このえいがはたのしいとおもいます。"
+romaji = "tbd"
+english = "I think this movie is fun."
+
+[[practiceLines]]
+kanji = "田中さんは日本が好きだと言いました。"
+hiragana = "たなかさんはにほんがすきだといいました。"
+romaji = "tbd"
+english = "Tanaka-san said that he likes Japan."
+
+[[practiceLines]]
+kanji = "新しいニュースについて聞きました。"
+hiragana = "あたらしいにゅーすについてききました。"
+romaji = "tbd"
+english = "I heard about the new news."
+
+[[practiceLines]]
+kanji = "あなたの意見を教えてください。"
+hiragana = "あなたのいけんをおしえてください。"
+romaji = "tbd"
+english = "Please tell me your opinion."
+
+[[practiceLines]]
+kanji = "それは本当だと思います。"
+hiragana = "それはほんとうとおもいます。"
+romaji = "tbd"
+english = "I think that is true."
+
+[[practiceLines]]
+kanji = "仕事について考えます。"
+hiragana = "しごとについてかんがえます。"
+romaji = "tbd"
+english = "I will think about work."

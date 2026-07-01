@@ -1,0 +1,815 @@
+id = "N3-11"
+level = "N3"
+title = "[object Object]"
+scenario = "A realistic situation where a tenant needs to report and address mold and moisture issues in a rental apartment."
+canDoStatements = [
+  "Report mold and moisture problems in a rental apartment politely and clearly.",
+  "Request repairs or actions to address moisture and mold issues.",
+  "Explain the potential effects of mold and moisture on health and property.",
+  "Suggest solutions for preventing mold and moisture problems.",
+  "Ask about specific measures to improve ventilation and reduce humidity.",
+  "Communicate with landlords or property management about ongoing maintenance issues."
+]
+culturalNotes = [
+  "In Japan, it's common for tenants to report mold and moisture issues to landlords or property management companies.",
+  "When reporting problems, it's important to be polite and provide specific details about the issue.",
+  "Mold and moisture problems are taken seriously as they can affect health and property value.",
+  "Tenants may be responsible for some preventive actions, but major repairs are usually the landlord's responsibility."
+]
+grammarPoints = [ "～てはいけません", "～てもいいです", "～ほうがいいです", "～てもらう", "～ましょう" ]
+
+[[vocabulary]]
+kanji = "カビ"
+hiragana = "かび"
+romaji = "tbd"
+english = "mold"
+
+[[vocabulary]]
+kanji = "湿気"
+hiragana = "しつけ"
+romaji = "tbd"
+english = "moisture"
+
+[[vocabulary]]
+kanji = "部屋"
+hiragana = "へや"
+romaji = "tbd"
+english = "room"
+
+[[vocabulary]]
+kanji = "修理"
+hiragana = "しゅうり"
+romaji = "tbd"
+english = "repair"
+
+[[vocabulary]]
+kanji = "水"
+hiragana = "みず"
+romaji = "tbd"
+english = "water"
+
+[[vocabulary]]
+kanji = "電気"
+hiragana = "でんき"
+romaji = "tbd"
+english = "electricity"
+
+[[vocabulary]]
+kanji = "窓"
+hiragana = "まど"
+romaji = "tbd"
+english = "window"
+
+[[vocabulary]]
+kanji = "通気"
+hiragana = "つうき"
+romaji = "tbd"
+english = "ventilation"
+
+[[vocabulary]]
+kanji = "健康"
+hiragana = "けんこう"
+romaji = "tbd"
+english = "health"
+
+[[vocabulary]]
+kanji = "財産"
+hiragana = "ざいさん"
+romaji = "tbd"
+english = "property"
+
+[[vocabulary]]
+kanji = "通知"
+hiragana = "つうち"
+romaji = "tbd"
+english = "notification"
+
+[[vocabulary]]
+kanji = "設定"
+hiragana = "せってい"
+romaji = "tbd"
+english = "setting"
+
+[[vocabulary]]
+kanji = "天気"
+hiragana = "てんき"
+romaji = "tbd"
+english = "weather"
+
+[[vocabulary]]
+kanji = "静か"
+hiragana = "しずか"
+romaji = "tbd"
+english = "quiet"
+
+[[vocabulary]]
+kanji = "音"
+hiragana = "おと"
+romaji = "tbd"
+english = "sound/noise"
+
+[[vocabulary]]
+kanji = "管理"
+hiragana = "かんり"
+romaji = "tbd"
+english = "management"
+
+[[vocabulary]]
+kanji = "対策"
+hiragana = "たいさく"
+romaji = "tbd"
+english = "countermeasure"
+
+[[vocabulary]]
+kanji = "サイド"
+hiragana = "サイド"
+romaji = "tbd"
+english = "side"
+
+[[vocabulary]]
+kanji = "潮湿"
+hiragana = "ちょうしつ"
+romaji = "tbd"
+english = "dampness"
+
+[[vocabulary]]
+kanji = "風邪"
+hiragana = "かぜ"
+romaji = "tbd"
+english = "cold"
+
+[[vocabulary]]
+kanji = "病気"
+hiragana = "びょうき"
+romaji = "tbd"
+english = "illness"
+
+[[vocabulary]]
+kanji = "通気口"
+hiragana = "つうきぐち"
+romaji = "tbd"
+english = "ventilation hole"
+
+[[vocabulary]]
+kanji = "湿気防止"
+hiragana = "しつけぼうし"
+romaji = "tbd"
+english = "moisture prevention"
+
+[[vocabulary]]
+kanji = "気温"
+hiragana = "きおん"
+romaji = "tbd"
+english = "temperature"
+
+[[vocabulary]]
+kanji = "除湿機"
+hiragana = "じょしつき"
+romaji = "tbd"
+english = "dehumidifier"
+
+[[activities]]
+id = "n3-11-mold-problem-dialogue-1"
+type = "dialogue_branch"
+prompt = "You are a tenant reporting mold problems in your rental apartment. Complete the dialogue."
+openingNodeId = ""
+nodes = [ ]
+
+[[activities]]
+id = "n3-11-mold-problem-dialogue-2"
+type = "dialogue_branch"
+prompt = "You are a tenant reporting moisture problems in your rental apartment. Complete the dialogue."
+openingNodeId = ""
+nodes = [ ]
+
+[[activities]]
+id = "n3-11-mold-problem-dialogue-3"
+type = "dialogue_branch"
+prompt = "You are a tenant discussing long-term moisture control measures with the landlord. Complete the dialogue."
+openingNodeId = ""
+nodes = [ ]
+
+[[activities]]
+id = "n3-11-mold-vocab-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "Mold grows when there is moisture."'
+solutionTokenIds = [
+  "n3-11-mold-vocab-1",
+  "n3-11-mold-vocab-2",
+  "n3-11-mold-vocab-3",
+  "n3-11-mold-vocab-4"
+]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "湿気があるとカビが生えます。"
+  hiragana = "しつけがあるとかびがえます。"
+  romaji = "tbd"
+  english = "Mold grows when there is moisture."
+
+  [[activities.tokens]]
+  id = "n3-11-mold-vocab-1"
+
+    [activities.tokens.line]
+    kanji = "湿気があると"
+    hiragana = "しつけがあると"
+    romaji = "tbd"
+    english = "when there is moisture"
+
+  [[activities.tokens]]
+  id = "n3-11-mold-vocab-2"
+
+    [activities.tokens.line]
+    kanji = "カビが"
+    hiragana = "かびが"
+    romaji = "tbd"
+    english = "mold"
+
+  [[activities.tokens]]
+  id = "n3-11-mold-vocab-3"
+
+    [activities.tokens.line]
+    kanji = "生えます"
+    hiragana = "えます"
+    romaji = "tbd"
+    english = "grows"
+
+  [[activities.tokens]]
+  id = "n3-11-mold-vocab-4"
+
+    [activities.tokens.line]
+    kanji = "。"
+    hiragana = "。"
+    romaji = "tbd"
+    english = "."
+
+[[activities]]
+id = "n3-11-mold-health-impact"
+type = "sentence_builder"
+prompt = 'Build the sentence "Poor ventilation in the room is bad for health."'
+solutionTokenIds = [
+  "n3-11-mold-health-1",
+  "n3-11-mold-health-2",
+  "n3-11-mold-health-3",
+  "n3-11-mold-health-4",
+  "n3-11-mold-health-5"
+]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "部屋の通気が悪いと健康に悪いです。"
+  hiragana = "へやのつうきがわるいとけんこうにわるいです。"
+  romaji = "tbd"
+  english = "Poor ventilation in the room is bad for health."
+
+  [[activities.tokens]]
+  id = "n3-11-mold-health-1"
+
+    [activities.tokens.line]
+    kanji = "部屋の通気が"
+    hiragana = "へやのつうきが"
+    romaji = "tbd"
+    english = "room ventilation"
+
+  [[activities.tokens]]
+  id = "n3-11-mold-health-2"
+
+    [activities.tokens.line]
+    kanji = "悪いと"
+    hiragana = "わるいと"
+    romaji = "tbd"
+    english = "is bad"
+
+  [[activities.tokens]]
+  id = "n3-11-mold-health-3"
+
+    [activities.tokens.line]
+    kanji = "健康に"
+    hiragana = "けんこうに"
+    romaji = "tbd"
+    english = "for health"
+
+  [[activities.tokens]]
+  id = "n3-11-mold-health-4"
+
+    [activities.tokens.line]
+    kanji = "悪いです"
+    hiragana = "わるいです"
+    romaji = "tbd"
+    english = "bad"
+
+  [[activities.tokens]]
+  id = "n3-11-mold-health-5"
+
+    [activities.tokens.line]
+    kanji = "。"
+    hiragana = "。"
+    romaji = "tbd"
+    english = "."
+
+[[activities]]
+id = "n3-11-mold-repair-request"
+type = "sentence_builder"
+prompt = 'Build the sentence "Repair is necessary."'
+solutionTokenIds = [
+  "n3-11-mold-repair-1",
+  "n3-11-mold-repair-2",
+  "n3-11-mold-repair-3",
+  "n3-11-mold-repair-4"
+]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "修理が必要です。"
+  hiragana = "しゅうりがひつようです。"
+  romaji = "tbd"
+  english = "Repair is necessary."
+
+  [[activities.tokens]]
+  id = "n3-11-mold-repair-1"
+
+    [activities.tokens.line]
+    kanji = "修理が"
+    hiragana = "しゅうりが"
+    romaji = "tbd"
+    english = "repair"
+
+  [[activities.tokens]]
+  id = "n3-11-mold-repair-2"
+
+    [activities.tokens.line]
+    kanji = "必要"
+    hiragana = "ひつよう"
+    romaji = "tbd"
+    english = "necessary"
+
+  [[activities.tokens]]
+  id = "n3-11-mold-repair-3"
+
+    [activities.tokens.line]
+    kanji = "です"
+    hiragana = "です"
+    romaji = "tbd"
+    english = "is"
+
+  [[activities.tokens]]
+  id = "n3-11-mold-repair-4"
+
+    [activities.tokens.line]
+    kanji = "。"
+    hiragana = "。"
+    romaji = "tbd"
+    english = "."
+
+[[activities]]
+id = "n3-11-mold-ventilation"
+type = "sentence_builder"
+prompt = 'Build the sentence "Ventilation is better."'
+solutionTokenIds = [
+  "n3-11-mold-ventilation-1",
+  "n3-11-mold-ventilation-2",
+  "n3-11-mold-ventilation-3",
+  "n3-11-mold-ventilation-4",
+  "n3-11-mold-ventilation-5"
+]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "ventilation がいいです。"
+  hiragana = "べんてんしょんがいいです。"
+  romaji = "tbd"
+  english = "Ventilation is better."
+
+  [[activities.tokens]]
+  id = "n3-11-mold-ventilation-1"
+
+    [activities.tokens.line]
+    kanji = "ventilation"
+    hiragana = "べんてんしょん"
+    romaji = "tbd"
+    english = "ventilation"
+
+  [[activities.tokens]]
+  id = "n3-11-mold-ventilation-2"
+
+    [activities.tokens.line]
+    kanji = "が"
+    hiragana = "が"
+    romaji = "tbd"
+    english = "(particle)"
+
+  [[activities.tokens]]
+  id = "n3-11-mold-ventilation-3"
+
+    [activities.tokens.line]
+    kanji = "いい"
+    hiragana = "いい"
+    romaji = "tbd"
+    english = "good"
+
+  [[activities.tokens]]
+  id = "n3-11-mold-ventilation-4"
+
+    [activities.tokens.line]
+    kanji = "です"
+    hiragana = "です"
+    romaji = "tbd"
+    english = "is"
+
+  [[activities.tokens]]
+  id = "n3-11-mold-ventilation-5"
+
+    [activities.tokens.line]
+    kanji = "。"
+    hiragana = "。"
+    romaji = "tbd"
+    english = "."
+
+[[activities]]
+id = "n3-11-mold-grammar-particle"
+type = "particle_sniper"
+prompt = "Choose the particle that indicates a prohibition or must not be done."
+
+  [activities.target]
+  kanji = "部屋が湿気がしてはいけません。"
+  hiragana = "へやがしつけがしてはいけません。"
+  romaji = "tbd"
+  english = "The room must not be humid."
+
+  [activities.beforeGap]
+  kanji = "部屋が湿気がして"
+  hiragana = "へやがしつけがして"
+  romaji = "tbd"
+  english = "The room being humid"
+
+  [activities.afterGap]
+  kanji = "。"
+  hiragana = "。"
+  romaji = "tbd"
+  english = "."
+
+  [[activities.choices]]
+  id = "n3-11-mold-grammar-particle-choice-0"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject of an action or state"
+  feedback = "This marks the subject of an action."
+
+  [[activities.choices]]
+  id = "n3-11-mold-grammar-particle-choice-1"
+  particle = "は"
+  romaji = "wa"
+  isCorrect = false
+  explanation = "は marks the topic of a sentence"
+  feedback = "This marks the topic."
+
+  [[activities.choices]]
+  id = "n3-11-mold-grammar-particle-choice-2"
+  particle = "ては"
+  romaji = "te wa"
+  isCorrect = true
+  explanation = "ては indicates a prohibition or must not be done"
+  feedback = "Correct! ては indicates a prohibition or must not be done."
+
+  [[activities.choices]]
+  id = "n3-11-mold-grammar-particle-choice-3"
+  particle = "です"
+  romaji = "desu"
+  isCorrect = false
+  explanation = "です is a sentence-ending particle"
+  feedback = "This is a sentence-ending particle."
+
+[[activities]]
+id = "n3-11-mold-grammar-structure-choice"
+type = "multiple_choice"
+prompt = "Choose the correct structure that means \"It's okay for mold to grow.\""
+
+  [[activities.options]]
+  id = "n3-11-mold-grammar-structure-choice-correct"
+  isCorrect = true
+  feedback = "Correct! ～てもいいです means \"it's okay to do something.\""
+
+    [activities.options.choice]
+    kanji = "カビが生えていてもいいです。"
+    hiragana = "かびがえていてもいいです。"
+    romaji = "tbd"
+    english = "It's okay for mold to grow."
+
+  [[activities.options]]
+  id = "n3-11-mold-grammar-structure-choice-distractor-1"
+  isCorrect = false
+  feedback = 'This means "mold must not grow" which is the opposite.'
+
+    [activities.options.choice]
+    kanji = "カビが生えてはいけません。"
+    hiragana = "かびがえてはいけません。"
+    romaji = "tbd"
+    english = "Mold must not grow."
+
+  [[activities.options]]
+  id = "n3-11-mold-grammar-structure-choice-distractor-2"
+  isCorrect = false
+  feedback = "This suggests that mold growing is better, which is not the meaning of the sentence."
+
+    [activities.options.choice]
+    kanji = "カビが生えるほうがいいです。"
+    hiragana = "かびがえるほうがいいです。"
+    romaji = "tbd"
+    english = "It would be better for mold to grow."
+
+  [activities.listeningCue]
+  kanji = "カビが生えていてもいいです。"
+  hiragana = "かびがえていてもいいです。"
+  romaji = "tbd"
+  english = "It's okay for mold to grow."
+
+[[activities]]
+id = "n3-11-mold-grammar-structure-choice-2"
+type = "multiple_choice"
+prompt = "Choose the correct structure that suggests something is better."
+
+  [[activities.options]]
+  id = "n3-11-mold-grammar-structure-choice-2-correct"
+  isCorrect = true
+  feedback = 'Correct! ～ほうがいいです means "it would be better to do something."'
+
+    [activities.options.choice]
+    kanji = "ventilation がいいです。"
+    hiragana = "べんてんしょんがいいです。"
+    romaji = "tbd"
+    english = "Ventilation is better."
+
+  [[activities.options]]
+  id = "n3-11-mold-grammar-structure-choice-2-distractor-1"
+  isCorrect = false
+  feedback = "This simply states that ventilation is good, not that it would be better."
+
+    [activities.options.choice]
+    kanji = "ventilation はいいです。"
+    hiragana = "べんてんしょんはいいです。"
+    romaji = "tbd"
+    english = "Ventilation is good."
+
+  [[activities.options]]
+  id = "n3-11-mold-grammar-structure-choice-2-distractor-2"
+  isCorrect = false
+  feedback = "This means ventilation is possible, not that it's better."
+
+    [activities.options.choice]
+    kanji = "ventilation ができます。"
+    hiragana = "べんてんしょんができます。"
+    romaji = "tbd"
+    english = "Ventilation is possible."
+
+  [activities.listeningCue]
+  kanji = "ventilation がいいです。"
+  hiragana = "べんてんしょんがいいです。"
+  romaji = "tbd"
+  english = "Ventilation is better."
+
+[[activities]]
+id = "n3-11-mold-grammar-structure-choice-3"
+type = "multiple_choice"
+prompt = 'Choose the correct structure that means "I would like to have repairs done."'
+
+  [[activities.options]]
+  id = "n3-11-mold-grammar-structure-choice-3-correct"
+  isCorrect = true
+  feedback = "Correct! ～てもらう is used to express receiving an action from someone else."
+
+    [activities.options.choice]
+    kanji = "修理をてもらいたいです。"
+    hiragana = "しゅうりをてもらいたいです。"
+    romaji = "tbd"
+    english = "I would like to have repairs done."
+
+  [[activities.options]]
+  id = "n3-11-mold-grammar-structure-choice-3-distractor-1"
+  isCorrect = false
+  feedback = "This expresses that you had someone do the repair, not that you want them to do it."
+
+    [activities.options.choice]
+    kanji = "修理をてしてもらいました。"
+    hiragana = "しゅうりをてしてもらいました。"
+    romaji = "tbd"
+    english = "I had someone do the repair."
+
+  [[activities.options]]
+  id = "n3-11-mold-grammar-structure-choice-3-distractor-2"
+  isCorrect = false
+  feedback = "This expresses that you will do the repair yourself."
+
+    [activities.options.choice]
+    kanji = "修理をします。"
+    hiragana = "しゅうりをします。"
+    romaji = "tbd"
+    english = "I will do the repair."
+
+  [activities.listeningCue]
+  kanji = "修理をてもらいたいです。"
+  hiragana = "しゅうりをてもらいたいです。"
+  romaji = "tbd"
+  english = "I would like to have repairs done."
+
+[[activities]]
+id = "n3-11-mold-grammar-structure-choice-4"
+type = "multiple_choice"
+prompt = "Choose the correct structure that means \"Let's think about ventilation together.\""
+
+  [[activities.options]]
+  id = "n3-11-mold-grammar-structure-choice-4-correct"
+  isCorrect = true
+  feedback = "Correct! ～ましょう is used to suggest or propose an action together."
+
+    [activities.options.choice]
+    kanji = "一緒に ventilation を考えましょう。"
+    hiragana = "いっしょに ventilation をかんがえましょう。"
+    romaji = "tbd"
+    english = "Let's think about ventilation together."
+
+  [[activities.options]]
+  id = "n3-11-mold-grammar-structure-choice-4-distractor-1"
+  isCorrect = false
+  feedback = "This expresses that you already did the thinking, not that you're proposing to do it."
+
+    [activities.options.choice]
+    kanji = "一緒に ventilation を考えました。"
+    hiragana = "いっしょに ventilation をかんがえました。"
+    romaji = "tbd"
+    english = "We thought about ventilation together."
+
+  [[activities.options]]
+  id = "n3-11-mold-grammar-structure-choice-4-distractor-2"
+  isCorrect = false
+  feedback = "This just states that you think about it together, without suggestion."
+
+    [activities.options.choice]
+    kanji = "一緒に ventilation を考えます。"
+    hiragana = "いっしょに ventilation をかんがえます。"
+    romaji = "tbd"
+    english = "We think about ventilation together."
+
+  [activities.listeningCue]
+  kanji = "一緒に ventilation を考えましょう。"
+  hiragana = "いっしょに ventilation をかんがえましょう。"
+  romaji = "tbd"
+  english = "Let's think about ventilation together."
+
+[[grammarDetails]]
+pattern = "～てはいけません"
+meaning = "Indicates that an action must not be done"
+
+  [grammarDetails.example]
+  kanji = "部屋が湿気がしてはいけません。"
+  hiragana = "へやがしつけがしてはいけません。"
+  romaji = "tbd"
+  english = "The room must not be humid."
+
+[[grammarDetails]]
+pattern = "～てもいいです"
+meaning = "Indicates that an action is allowed or acceptable"
+
+  [grammarDetails.example]
+  kanji = "カビが生えていてもいいです。"
+  hiragana = "かびがえていてもいいです。"
+  romaji = "tbd"
+  english = "It's okay for mold to grow."
+
+[[grammarDetails]]
+pattern = "～ほうがいいです"
+meaning = "Suggests that one option is better than another"
+
+  [grammarDetails.example]
+  kanji = "ventilation がいいです。"
+  hiragana = "べんてんしょんがいいです。"
+  romaji = "tbd"
+  english = "Ventilation is better."
+
+[[grammarDetails]]
+pattern = "～てもらう"
+meaning = "To receive an action done by someone else (polite form)"
+
+  [grammarDetails.example]
+  kanji = "修理をてもらいたいです。"
+  hiragana = "しゅうりをてもらいたいです。"
+  romaji = "tbd"
+  english = "I would like to have repairs done."
+
+[[grammarDetails]]
+pattern = "～ましょう"
+meaning = "Suggesting an action together, or making a proposal"
+
+  [grammarDetails.example]
+  kanji = "一緒に ventilation を考えましょう。"
+  hiragana = "いっしょに ventilation をかんがえましょう。"
+  romaji = "tbd"
+  english = "Let's think about ventilation together."
+
+[[practiceLines]]
+kanji = "部屋が湿気がしてはいけません。"
+hiragana = "へやがしつけがしてはいけません。"
+romaji = "tbd"
+english = "The room must not be humid."
+
+[[practiceLines]]
+kanji = "カビが生えていてもいいです。"
+hiragana = "かびがえていてもいいです。"
+romaji = "tbd"
+english = "Mold growing is okay too."
+
+[[practiceLines]]
+kanji = "ventilation がいいです。"
+hiragana = "べんてんしょんがいいです。"
+romaji = "tbd"
+english = "Ventilation is better."
+
+[[practiceLines]]
+kanji = "湿気があるとカビが生えます。"
+hiragana = "しつけがあるとかびがえます。"
+romaji = "tbd"
+english = "Mold grows when there is moisture."
+
+[[practiceLines]]
+kanji = "部屋の通気が悪いと健康に悪いです。"
+hiragana = "へやのつうきがわるいとけんこうにわるいです。"
+romaji = "tbd"
+english = "Poor ventilation in the room is bad for health."
+
+[[practiceLines]]
+kanji = "湿気は財産に損害を与えます。"
+hiragana = "しつけはざいさんにしょうがいをあたえます。"
+romaji = "tbd"
+english = "Moisture causes damage to property."
+
+[[practiceLines]]
+kanji = "修理が必要です。"
+hiragana = "しゅうりがひつようです。"
+romaji = "tbd"
+english = "Repair is necessary."
+
+[[practiceLines]]
+kanji = "部屋の窓を開けると通気が良くなります。"
+hiragana = "へやのまどをあけるとつうきがよくなります。"
+romaji = "tbd"
+english = "Opening the room window improves ventilation."
+
+[[practiceLines]]
+kanji = "湿気を減らすには、空気の流れを良くする必要があります。"
+hiragana = "しつけをへらすには、くうきのながれをよくするひつようがあります。"
+romaji = "tbd"
+english = "To reduce moisture, we need to improve air circulation."
+
+[[practiceLines]]
+kanji = "天気が悪いと湿気が増します。"
+hiragana = "てんきがわるいとしつけがふえます。"
+romaji = "tbd"
+english = "When the weather is bad, moisture increases."
+
+[[practiceLines]]
+kanji = "修理をてもらいたいです。"
+hiragana = "しゅうりをてもらいたいです。"
+romaji = "tbd"
+english = "I would like to have repairs done."
+
+[[practiceLines]]
+kanji = "一緒に ventilation を考えましょう。"
+hiragana = "いっしょに ventilation をかんがえましょう。"
+romaji = "tbd"
+english = "Let's think about ventilation together."
+
+[[practiceLines]]
+kanji = "湿気を減らすための対策がほしいです。"
+hiragana = "しつけをへらすためのたいさくがほしいです。"
+romaji = "tbd"
+english = "I want countermeasures to reduce moisture."
+
+[[practiceLines]]
+kanji = "建物の側面が湿気を防いでいます。"
+hiragana = "たてもののそばめんがしつけをぼういでいます。"
+romaji = "tbd"
+english = "The side of the building prevents moisture."
+
+[[practiceLines]]
+kanji = "潮湿が部屋の壁にカビを生やします。"
+hiragana = "ちょうしつがへやのかべにかびをやします。"
+romaji = "tbd"
+english = "Dampness causes mold to grow on the room wall."
+
+[[practiceLines]]
+kanji = "部屋の通気口を塞ぐと湿気が増えます。"
+hiragana = "へやのつうきぐちをふさぐとしつけがふえます。"
+romaji = "tbd"
+english = "Blocking the ventilation hole in the room increases moisture."
+
+[[practiceLines]]
+kanji = "電気を切ると湿度が下がります。"
+hiragana = "でんきをきるとしつどがさがります。"
+romaji = "tbd"
+english = "Turning off the electricity lowers humidity."
+
+[[practiceLines]]
+kanji = "除湿機をつけると湿気が減ります。"
+hiragana = "じょしつきをつけるとしつけがへります。"
+romaji = "tbd"
+english = "Using a dehumidifier reduces moisture."

@@ -1,0 +1,611 @@
+id = "N5-29"
+level = "N5"
+title = "Daily Schedule (一日の予定)"
+scenario = "Describing your daily routines and the times they occur."
+canDoStatements = [
+  "Use time particles \"に\" to indicate specific times.",
+  "Describe daily activities like waking up and sleeping."
+]
+culturalNotes = [
+  "Many people in Japan follow a structured daily routine involving work, school, and specific meal times."
+]
+
+[[vocabulary]]
+kanji = "毎日"
+hiragana = "まいにち"
+romaji = "mainichi"
+english = "every day"
+
+[[vocabulary]]
+kanji = "朝"
+hiragana = "あさ"
+romaji = "asa"
+english = "morning"
+
+[[vocabulary]]
+kanji = "昼"
+hiragana = "ひる"
+romaji = "hiru"
+english = "noon/afternoon"
+
+[[vocabulary]]
+kanji = "晩"
+hiragana = "ばん"
+romaji = "ban"
+english = "evening"
+
+[[vocabulary]]
+kanji = "起きる"
+hiragana = "おきる"
+romaji = "oki ru"
+english = "to wake up"
+
+[[vocabulary]]
+kanji = "寝る"
+hiragana = "ねる"
+romaji = "neru"
+english = "to sleep"
+
+[[vocabulary]]
+kanji = "仕事"
+hiragana = "しごと"
+romaji = "shigoto"
+english = "work"
+
+[[vocabulary]]
+kanji = "学校"
+hiragana = "がっこう"
+romaji = "gakkou"
+english = "school"
+
+[[vocabulary]]
+kanji = "家"
+hiragana = "いえ"
+romaji = "ie"
+english = "house"
+
+[[vocabulary]]
+kanji = "勉強"
+hiragana = "べんきょう"
+romaji = "benkyou"
+english = "study"
+
+[[vocabulary]]
+kanji = "帰る"
+hiragana = "かえる"
+romaji = "kaeru"
+english = "to return home"
+
+[[vocabulary]]
+kanji = "行く"
+hiragana = "いく"
+romaji = "iku"
+english = "to go"
+
+[[vocabulary]]
+kanji = "ご飯"
+hiragana = "ごはん"
+romaji = "go meshi"
+english = "meal/rice"
+
+[[activities]]
+id = "n5-29-time-choice"
+type = "multiple_choice"
+prompt = 'Which sentence means "I wake up at 7:00"?'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = 'Correct! "に" is used to mark the specific time.'
+
+    [activities.options.choice]
+    kanji = "七時に起きます。"
+    hiragana = "しちじにおきます。"
+    romaji = "shichiji ni oki masu."
+    english = "I wake up at 7:00."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = 'Incorrect. Use "に" to indicate the time something happens.'
+
+    [activities.options.choice]
+    kanji = "七時を起きます。"
+    hiragana = "しちじをおきます。"
+    romaji = "shichiji wo oki masu."
+    english = "I wake up 7:00. (Incorrect particle)"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect. This implies the time itself is waking up."
+
+    [activities.options.choice]
+    kanji = "七時が起きます。"
+    hiragana = "しちじがおきます。"
+    romaji = "shichiji ga oki masu."
+    english = "7:00 wakes up. (Incorrect particle/subject)"
+
+[[activities]]
+id = "n5-29-daily-builder"
+type = "sentence_builder"
+prompt = 'Build_ the sentence "I work every day."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Correct! You described your daily work routine."
+
+  [activities.target]
+  kanji = "毎日仕事をします。"
+  hiragana = "まいにちしごとをします。"
+  romaji = "mainichi shigoto woshimasu."
+  english = "I work every day."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "毎日"
+    hiragana = "まいにち"
+    romaji = "mainichi"
+    english = "every day"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "仕事を"
+    hiragana = "しごとを"
+    romaji = "shigoto wo"
+    english = "work (object)"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "します"
+    hiragana = "します"
+    romaji = "shimasu"
+    english = "do"
+
+[[activities]]
+id = "n5-29-school-particle-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for: "I go to school every day."'
+
+  [activities.target]
+  kanji = "毎日学校に行きます。"
+  hiragana = "まいにちがっこうにいきます。"
+  romaji = "mainichi gakkou ni iki masu."
+  english = "I go to school every day."
+
+  [activities.beforeGap]
+  kanji = "毎日学校"
+  hiragana = "まいにちがっこう"
+  romaji = "mainichi gakkou"
+  english = "every day school"
+
+  [activities.afterGap]
+  kanji = "行きます。"
+  hiragana = "いきます。"
+  romaji = "iki masu."
+  english = "go."
+
+  [[activities.choices]]
+  id = "n5-29-school-particle-sniper-choice-0"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "に marks the destination/time."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n5-29-school-particle-sniper-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n5-29-school-particle-sniper-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Try again."
+
+[[activities]]
+id = "n5-29-sleep-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I sleep at 11:00."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "十一時に寝ます。"
+  hiragana = "じゅういちじにねます。"
+  romaji = "juuichi tokini nema su."
+  english = "I sleep at 11:00."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "十一時に"
+    hiragana = "じゅういちじに"
+    romaji = "juuichi tokini"
+    english = "at 11:00"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "寝ます"
+    hiragana = "ねます"
+    romaji = "nema su"
+    english = "sleep"
+
+[[activities]]
+id = "n5-29-dinner-particle-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for: "I eat dinner."'
+
+  [activities.target]
+  kanji = "晩ご飯を食べます。"
+  hiragana = "ばんごはんをたべます。"
+  romaji = "ban go meshi wo tabe masu."
+  english = "I eat dinner."
+
+  [activities.beforeGap]
+  kanji = "晩ご飯"
+  hiragana = "ばんごはん"
+  romaji = "ban go meshi"
+  english = "dinner"
+
+  [activities.afterGap]
+  kanji = "食べます。"
+  hiragana = "たべます。"
+  romaji = "tabe masu."
+  english = "eat."
+
+  [[activities.choices]]
+  id = "n5-29-dinner-particle-sniper-choice-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the object."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n5-29-dinner-particle-sniper-choice-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n5-29-dinner-particle-sniper-choice-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に is used for time or location."
+  feedback = "Try again."
+
+[[activities]]
+id = "n5-29-study-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I study every day."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "毎日勉強をします。"
+  hiragana = "まいにちべんきょうをします。"
+  romaji = "mainichi benkyou woshimasu."
+  english = "I study every day."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "毎日"
+    hiragana = "まいにち"
+    romaji = "mainichi"
+    english = "every day"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "勉強を"
+    hiragana = "べんきょうを"
+    romaji = "benkyou wo"
+    english = "study (object)"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "します"
+    hiragana = "します"
+    romaji = "shimasu"
+    english = "do"
+
+[[activities]]
+id = "n5-29-home-particle-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for: "I return home."'
+
+  [activities.target]
+  kanji = "家に帰ります。"
+  hiragana = "いえにかえります。"
+  romaji = "ie ni kaeri masu."
+  english = "I return home."
+
+  [activities.beforeGap]
+  kanji = "家"
+  hiragana = "いえ"
+  romaji = "ie"
+  english = "house"
+
+  [activities.afterGap]
+  kanji = "帰ります。"
+  hiragana = "かえります。"
+  romaji = "kaeri masu."
+  english = "return home."
+
+  [[activities.choices]]
+  id = "n5-29-home-particle-sniper-choice-0"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "に marks the destination."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n5-29-home-particle-sniper-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n5-29-home-particle-sniper-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Try again."
+
+[[activities]]
+id = "n5-29-wake-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I wake up at 8:00."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "八時に起きます。"
+  hiragana = "はちじにおきます。"
+  romaji = "hachi tokini oki masu."
+  english = "I wake up at 8:00."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "八時に"
+    hiragana = "はちじに"
+    romaji = "hachi tokini"
+    english = "at 8:00"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "起きます"
+    hiragana = "おきます"
+    romaji = "oki masu"
+    english = "wake up"
+
+[[activities]]
+id = "n5-29-school-time-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for: "I go to school at 9:00."'
+
+  [activities.target]
+  kanji = "九時に学校に行きます。"
+  hiragana = "くじにがっこうにいきます。"
+  romaji = "kuji ni gakkou ni iki masu."
+  english = "I go to school at 9:00."
+
+  [activities.beforeGap]
+  kanji = "九時"
+  hiragana = "くじ"
+  romaji = "kuji"
+  english = "540"
+
+  [activities.afterGap]
+  kanji = "学校に行きます。"
+  hiragana = "がっこうにいきます。"
+  romaji = "gakkou ni iki masu."
+  english = "go to school."
+
+  [[activities.choices]]
+  id = "n5-29-school-time-sniper-choice-0"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "に marks the time."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n5-29-school-time-sniper-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n5-29-school-time-sniper-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Try again."
+
+[[activities]]
+id = "n5-29-return-home-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I return home."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "家に帰ります。"
+  hiragana = "いえにかえります。"
+  romaji = "ie ni kaeri masu."
+  english = "I return home."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "家に"
+    hiragana = "いえに"
+    romaji = "ie ni"
+    english = "to house"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "帰ります"
+    hiragana = "かえります"
+    romaji = "kaeri masu"
+    english = "return"
+
+[[activities]]
+id = "n5-29-school-destination-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for: "I go to school."'
+
+  [activities.target]
+  kanji = "学校に行きます。"
+  hiragana = "がっこうにいきます。"
+  romaji = "gakkou ni iki masu."
+  english = "I go to school."
+
+  [activities.beforeGap]
+  kanji = "学校"
+  hiragana = "がっこう"
+  romaji = "gakkou"
+  english = "school"
+
+  [activities.afterGap]
+  kanji = "行きます。"
+  hiragana = "いきます。"
+  romaji = "iki masu."
+  english = "go."
+
+  [[activities.choices]]
+  id = "n5-29-school-particle-sniper-choice-0"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "に marks the destination."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n5-29-school-particle-sniper-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n5-29-school-particle-sniper-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Try again."
+
+[[grammarDetails]]
+pattern = "時（じ）に"
+meaning = "At [specific time]."
+
+  [grammarDetails.example]
+  kanji = "七時に起きます。"
+  hiragana = "しちじにおきます。"
+  romaji = "shichiji ni oki masu."
+  english = "I wake up at 7:00."
+
+[[practiceLines]]
+kanji = "七時に起きます。"
+hiragana = "しちじにおきます。"
+romaji = "shichiji ni oki masu."
+english = "I wake up at 7:00."
+
+[[practiceLines]]
+kanji = "毎日仕事をします。"
+hiragana = "まいにちしごとをします。"
+romaji = "mainichi shigoto woshimasu."
+english = "I work every day."
+
+[[practiceLines]]
+kanji = "毎日学校に行きます。"
+hiragana = "まいにちがっこうにいきます。"
+romaji = "mainichi gakkou ni iki masu."
+english = "I go to school every day."
+
+[[practiceLines]]
+kanji = "十一時に寝ます。"
+hiragana = "じゅういちじにねます。"
+romaji = "juuichi tokini nema su."
+english = "I sleep at 11:00."
+
+[[practiceLines]]
+kanji = "晩ご飯を食べます。"
+hiragana = "ばんごはんをたべます。"
+romaji = "ban go meshi wo tabe masu."
+english = "I eat dinner."
+
+[[practiceLines]]
+kanji = "勉強をします。"
+hiragana = "べんきょうをします。"
+romaji = "benkyou woshimasu."
+english = "I study."
+
+[[practiceLines]]
+kanji = "家に帰ります。"
+hiragana = "いえにかえります。"
+romaji = "ie ni kaeri masu."
+english = "I return home."
+
+[[practiceLines]]
+kanji = "八時に起きます。"
+hiragana = "はちじにおきます。"
+romaji = "hachi tokini oki masu."
+english = "I wake up at 8:00."
+
+[[practiceLines]]
+kanji = "九時に学校に行きます。"
+hiragana = "くじにがっこうにいきます。"
+romaji = "kuji ni gakkou ni iki masu."
+english = "I go to school at 9:00."
+
+[[practiceLines]]
+kanji = "毎日勉強をします。"
+hiragana = "まいにちべんきょうをします。"
+romaji = "mainichi benkyou woshimasu."
+english = "I study every day."
+
+[[practiceLines]]
+kanji = "十時に寝ます。"
+hiragana = "じゅうじにねます。"
+romaji = "totoki ni nema su."
+english = "I sleep at 10:00."

@@ -1,0 +1,556 @@
+id = "N5-12"
+level = "N5"
+title = "Ages & Birthdays (年齢と誕生日)"
+scenario = "Talking about your age and when your birthday is."
+canDoStatements = [
+  "State your age using \"～歳です\".",
+  "State your birthday using month and day expressions."
+]
+culturalNotes = [
+  "In Japan, age is counted using the counter \"歳\" (sai). Birthdays are typically expressed as [Month]月[Day]日."
+]
+grammarPoints = [ "～歳です", "Dates" ]
+
+[[vocabulary]]
+kanji = "歳"
+hiragana = "さい"
+romaji = "toshi"
+english = "years old"
+
+[[vocabulary]]
+kanji = "誕生日"
+hiragana = "たんじょうび"
+romaji = "tanjoubi"
+english = "birthday"
+
+[[vocabulary]]
+kanji = "月"
+hiragana = "がつ"
+romaji = "gatsu"
+english = "month"
+
+[[vocabulary]]
+kanji = "日"
+hiragana = "にち"
+romaji = "nichi"
+english = "day"
+
+[[vocabulary]]
+kanji = "今日"
+hiragana = "きょう"
+romaji = "kyou"
+english = "today"
+
+[[vocabulary]]
+kanji = "明日"
+hiragana = "あした"
+romaji = "ashita"
+english = "tomorrow"
+
+[[vocabulary]]
+kanji = "一月"
+hiragana = "いちがつ"
+romaji = "ichigatsu"
+english = "January"
+
+[[vocabulary]]
+kanji = "二月"
+hiragana = "にがつ"
+romaji = "nigatsu"
+english = "February"
+
+[[vocabulary]]
+kanji = "三月"
+hiragana = "さんがつ"
+romaji = "sangatsu"
+english = "March"
+
+[[vocabulary]]
+kanji = "十日"
+hiragana = "とおか"
+romaji = "touka"
+english = "10th"
+
+[[vocabulary]]
+kanji = "二十日"
+hiragana = "はつか"
+romaji = "hatsuka"
+english = "20th"
+
+[[vocabulary]]
+kanji = "何月"
+hiragana = "なんがつ"
+romaji = "nangatsu"
+english = "what month"
+
+[[vocabulary]]
+kanji = "何日"
+hiragana = "なんにち"
+romaji = "nannichi"
+english = "what day"
+
+[[activities]]
+id = "n5-12-birthday-vocab"
+type = "multiple_choice"
+prompt = 'Which word means "birthday"?'
+
+  [[activities.options]]
+  id = "tanjoubi-correct"
+  isCorrect = true
+  feedback = "Correct! 誕生日 (tanjoubi) means birthday."
+
+    [activities.options.choice]
+    kanji = "誕生日"
+    hiragana = "たんじょうび"
+    romaji = "tanjoubi"
+    english = "birthday"
+
+  [[activities.options]]
+  id = "sai-distractor"
+  isCorrect = false
+  feedback = "Not quite. 歳 (sai) is the counter for years old."
+
+    [activities.options.choice]
+    kanji = "歳"
+    hiragana = "さい"
+    romaji = "toshi"
+    english = "years old"
+
+[[activities]]
+id = "n5-12-age-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I am 20 years old."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = 'Correct! 20 years old is uniquely pronounced as "hatachi".'
+
+  [activities.target]
+  kanji = "二十歳です。"
+  hiragana = "はたちです。"
+  romaji = "hatachi desu."
+  english = "I am 20 years old."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "私は"
+    hiragana = "わたしは"
+    romaji = "watashi ha"
+    english = "I"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "二十歳"
+    hiragana = "はたち"
+    romaji = "hatachi"
+    english = "20 years old"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "です"
+    hiragana = "です"
+    romaji = "desu"
+    english = "is/am"
+
+[[activities]]
+id = "n5-12-month-choice"
+type = "multiple_choice"
+prompt = 'Which month is "January"?'
+
+  [[activities.options]]
+  id = "ichigatsu-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "一月"
+    hiragana = "いちがつ"
+    romaji = "ichigatsu"
+    english = "January"
+
+  [[activities.options]]
+  id = "nigatsu-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That's February."
+
+    [activities.options.choice]
+    kanji = "二月"
+    hiragana = "にがつ"
+    romaji = "nigatsu"
+    english = "February"
+
+  [[activities.options]]
+  id = "sangatsu-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That's March."
+
+    [activities.options.choice]
+    kanji = "三月"
+    hiragana = "さんがつ"
+    romaji = "sangatsu"
+    english = "March"
+
+[[activities]]
+id = "n5-12-day-choice"
+type = "multiple_choice"
+prompt = 'Which day is "10th"?'
+
+  [[activities.options]]
+  id = "tooka-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "十日"
+    hiragana = "とおか"
+    romaji = "touka"
+    english = "10th"
+
+  [[activities.options]]
+  id = "hatsuka-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That's 20th."
+
+    [activities.options.choice]
+    kanji = "二十日"
+    hiragana = "はつか"
+    romaji = "hatsuka"
+    english = "20th"
+
+  [[activities.options]]
+  id = "tsuitachi-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That's 1st."
+
+    [activities.options.choice]
+    kanji = "一日"
+    hiragana = "ついたち"
+    romaji = "tsuitachi"
+    english = "1st"
+
+[[activities]]
+id = "n5-12-birthday-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "My birthday is June 5th."'
+solutionTokenIds = [ "t1", "t2", "t3", "t4" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "誕生日は六月五日です。"
+  hiragana = "たんじょうびはろくがついつかです。"
+  romaji = "tanjoubi ha rokugatsu itsuka desu."
+  english = "My birthday is June 5th."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "誕生日は"
+    hiragana = "たんじょうびは"
+    romaji = "tanjoubi ha"
+    english = "birthday is"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "六月"
+    hiragana = "ろくがつ"
+    romaji = "rokugatsu"
+    english = "June"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "五日"
+    hiragana = "いつか"
+    romaji = "itsuka"
+    english = "5th"
+
+  [[activities.tokens]]
+  id = "t4"
+
+    [activities.tokens.line]
+    kanji = "です。"
+    hiragana = "です。"
+    romaji = "desu."
+    english = "is."
+
+[[activities]]
+id = "n5-12-what-month-choice"
+type = "multiple_choice"
+prompt = 'Choose "What month?".'
+
+  [[activities.options]]
+  id = "nangatsu-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "何月"
+    hiragana = "なんがつ"
+    romaji = "nangatsu"
+    english = "what month"
+
+  [[activities.options]]
+  id = "nannichi-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That's \"what day\"."
+
+    [activities.options.choice]
+    kanji = "何日"
+    hiragana = "なんにち"
+    romaji = "nannichi"
+    english = "what day"
+
+  [[activities.options]]
+  id = "nan-sai-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That's \"how old\"."
+
+    [activities.options.choice]
+    kanji = "何歳"
+    hiragana = "なんさい"
+    romaji = "nansai"
+    english = "how old"
+
+[[activities]]
+id = "n5-12-question-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle."
+
+  [activities.target]
+  kanji = "誕生日は六月五日です。"
+  hiragana = "たんじょうびはろくがついつかです。"
+  romaji = "tanjoubi ha rokugatsu itsuka desu."
+  english = "My birthday is June 5th."
+
+  [activities.beforeGap]
+  kanji = "誕生日は"
+  hiragana = "たんじょうびは"
+  romaji = "tanjoubi ha"
+  english = "birthday is"
+
+  [activities.afterGap]
+  kanji = "六月五日です。"
+  hiragana = "ろくがついつかです。"
+  romaji = "rokugatsu itsuka desu."
+  english = "June 5th."
+
+  [[activities.choices]]
+  id = "wa-correct"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は is the topic particle."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "ga-distractor"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "While が can be used, は is the standard topic particle here."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "wo-distractor"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is an object particle."
+  feedback = "Try again."
+
+[[activities]]
+id = "n5-12-age-question-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "How old are you?".'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "何歳ですか。"
+  hiragana = "なんさいですか。"
+  romaji = "nansai desuka."
+  english = "How old are you?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "何歳"
+    hiragana = "なんさい"
+    romaji = "nansai"
+    english = "how old"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "ですか。"
+    hiragana = "ですか。"
+    romaji = "desuka."
+    english = "is it?"
+
+[[activities]]
+id = "n5-12-date-sentence-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "It is March 10th."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "三月十日です。"
+  hiragana = "さんがつとおかです。"
+  romaji = "sangatsu touka desu."
+  english = "It is March 10th."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "三月"
+    hiragana = "さんがつ"
+    romaji = "sangatsu"
+    english = "March"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "十日"
+    hiragana = "とおか"
+    romaji = "touka"
+    english = "10th"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "です。"
+    hiragana = "です。"
+    romaji = "desu."
+    english = "is."
+
+[[activities]]
+id = "n5-12-january-choice"
+type = "multiple_choice"
+prompt = 'Choose "January".'
+
+  [[activities.options]]
+  id = "ichigatsu-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "一月"
+    hiragana = "いちがつ"
+    romaji = "ichigatsu"
+    english = "January"
+
+  [[activities.options]]
+  id = "nigatsu-distractor"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "二月"
+    hiragana = "にがつ"
+    romaji = "nigatsu"
+    english = "February"
+
+  [[activities.options]]
+  id = "sangatsu-distractor"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "三月"
+    hiragana = "さんがつ"
+    romaji = "sangatsu"
+    english = "March"
+
+[[grammarDetails]]
+pattern = "～歳です"
+meaning = "States age."
+
+  [grammarDetails.example]
+  kanji = "二十歳です。"
+  hiragana = "はたちです。"
+  romaji = "hatachi desu."
+  english = "I am 20 years old."
+
+[[grammarDetails]]
+pattern = "～月～日"
+meaning = "Month and day."
+
+  [grammarDetails.example]
+  kanji = "六月五日です。"
+  hiragana = "ろくがついつかです。"
+  romaji = "rokugatsu itsuka desu."
+  english = "It is June 5th."
+
+[[practiceLines]]
+kanji = "二十歳です。"
+hiragana = "はたちです。"
+romaji = "hatachi desu."
+english = "I am 20 years old."
+
+[[practiceLines]]
+kanji = "誕生日は六月五日です。"
+hiragana = "たんじょうびはろくがついつかです。"
+romaji = "tanjoubi ha rokugatsu itsuka desu."
+english = "My birthday is June 5th."
+
+[[practiceLines]]
+kanji = "今日は五月十日です。"
+hiragana = "きょうはごがつとおかです。"
+romaji = "konnichiha gogatsu touka desu."
+english = "Today is May 10th."
+
+[[practiceLines]]
+kanji = "一月一日です。"
+hiragana = "いちがつついたちです。"
+romaji = "ichigatsu tsuitachi desu."
+english = "It is January 1st."
+
+[[practiceLines]]
+kanji = "三月十日です。"
+hiragana = "さんがつとおかです。"
+romaji = "sangatsu touka desu."
+english = "It is March 10th."
+
+[[practiceLines]]
+kanji = "誕生日は何月ですか。"
+hiragana = "たんじょうびはなんがつですか。"
+romaji = "tanjoubi ha nangatsu desuka."
+english = "What month is your birthday?"
+
+[[practiceLines]]
+kanji = "今日は二月三日です。"
+hiragana = "きょうはにがつみっかです。"
+romaji = "konnichiha nigatsu mikka desu."
+english = "Today is February 3rd."
+
+[[practiceLines]]
+kanji = "明日は四月十日です。"
+hiragana = "あしたはしがつとおかです。"
+romaji = "ashita ha shigatsu touka desu."
+english = "Tomorrow is April 10th."
+
+[[practiceLines]]
+kanji = "七月二十日です。"
+hiragana = "しちがつはつかです。"
+romaji = "shichigatsu hatsuka desu."
+english = "It is July 20th."
+
+[[practiceLines]]
+kanji = "何歳ですか。"
+hiragana = "なんさいですか。"
+romaji = "nansai desuka."
+english = "How old are you?"

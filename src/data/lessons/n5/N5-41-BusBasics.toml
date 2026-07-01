@@ -1,0 +1,490 @@
+id = "N5-41"
+level = "N5"
+title = "Bus Basics (バスの基本)"
+scenario = "You are using the bus to get around town."
+canDoStatements = [
+  "Understand terms related to bus travel.",
+  "Use correct particles for boarding and exiting a bus."
+]
+culturalNotes = [
+  "In many Japanese cities, you enter through the rear door and exit through the front door after paying the fare."
+]
+grammarPoints = [ "～に乗ります", "～で降ります" ]
+
+[[vocabulary]]
+kanji = "バス"
+hiragana = "ばす"
+romaji = "basu"
+english = "bus"
+
+[[vocabulary]]
+kanji = "停留所"
+hiragana = "ていりゅうじょ"
+romaji = "teiryuusho"
+english = "bus stop"
+
+[[vocabulary]]
+kanji = "乗る"
+hiragana = "のる"
+romaji = "noru"
+english = "to ride / to board"
+
+[[vocabulary]]
+kanji = "降りる"
+hiragana = "おりる"
+romaji = "ori ru"
+english = "to get off"
+
+[[vocabulary]]
+kanji = "次"
+hiragana = "つぎ"
+romaji = "tsugi"
+english = "next"
+
+[[vocabulary]]
+kanji = "番号"
+hiragana = "ばんごう"
+romaji = "bangou"
+english = "number"
+
+[[activities]]
+id = "n5-41-bus-boarding-sniper"
+type = "particle_sniper"
+prompt = "Choose the correct particle for getting on a vehicle."
+
+  [activities.target]
+  kanji = "バスに乗ります。"
+  hiragana = "ばすにのります。"
+  romaji = "basu ni nori masu."
+  english = "I will get on the bus."
+
+  [activities.beforeGap]
+  kanji = "バス"
+  hiragana = "ばす"
+  romaji = "basu"
+  english = "bus"
+
+  [activities.afterGap]
+  kanji = "乗ります。"
+  hiragana = "のります。"
+  romaji = "nori masu."
+  english = "I will get on."
+
+  [[activities.choices]]
+  id = "n5-41-bus-boarding-sniper-choice-0"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! に is used to indicate the object/vehicle you are boarding."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-41-bus-boarding-sniper-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "Incorrect. While を is sometimes used colloquially or when exiting/moving through, に is the standard particle for boarding a vehicle."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-41-bus-boarding-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I will get on the bus."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "バスに乗ります。"
+  hiragana = "ばすにのります。"
+  romaji = "basu ni nori masu."
+  english = "I will get on the bus."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "バスに"
+    hiragana = "ばすに"
+    romaji = "basu ni"
+    english = "on the bus"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "乗ります"
+    hiragana = "のります"
+    romaji = "nori masu"
+    english = "will get on"
+
+[[activities]]
+id = "n5-41-bus-off-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I will get off at the stop."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "停留所で降ります。"
+  hiragana = "ていりゅうじょでおります。"
+  romaji = "teiryuusho de ori masu."
+  english = "I will get off at the stop."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "停留所で"
+    hiragana = "ていりゅうじょで"
+    romaji = "teiryuusho de"
+    english = "at the stop"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "降ります"
+    hiragana = "おります"
+    romaji = "ori masu"
+    english = "will get off"
+
+[[activities]]
+id = "n5-41-next-stop-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "Where is the next stop?"'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "次の停留所はどこですか。"
+    hiragana = "つぎのていりゅうじょはどこですか。"
+    romaji = "tsugino teiryuusho hadokodesuka."
+    english = "Where is the next stop?"
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "次のバスはどこですか。"
+    hiragana = "つぎのばすはどこですか。"
+    romaji = "tsugino basu hadokodesuka."
+    english = "Where is the next bus?"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "停留所はどこですか。"
+    hiragana = "ていりゅうじょはどこですか。"
+    romaji = "teiryuusho hadokodesuka."
+    english = "Where is the stop?"
+
+[[activities]]
+id = "n5-41-bus-stop-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "The bus stop."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "停留所"
+    hiragana = "ていりゅうじょ"
+    romaji = "teiryuusho"
+    english = "bus stop"
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "バス"
+    hiragana = "ばす"
+    romaji = "basu"
+    english = "bus"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "次"
+    hiragana = "つぎ"
+    romaji = "tsugi"
+    english = "next"
+
+[[activities]]
+id = "n5-41-boarding-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "Please get on the bus."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "バスに乗ってください。"
+    hiragana = "ばすにのってください。"
+    romaji = "basu ni notte kudasai."
+    english = "Please get on the bus."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "バスを降ってください。"
+    hiragana = "ばすをおりてください。"
+    romaji = "basu wo futsu tekudasai."
+    english = "Please get off the bus."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "バスをください。"
+    hiragana = "ばすをください。"
+    romaji = "basu wokudasai."
+    english = "Please give me a bus."
+
+[[activities]]
+id = "n5-41-getting-off-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "I will get off."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "降ります。"
+    hiragana = "おります。"
+    romaji = "ori masu."
+    english = "I will get off."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "乗ります。"
+    hiragana = "のります。"
+    romaji = "nori masu."
+    english = "I will get on."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "行きます。"
+    hiragana = "いきます。"
+    romaji = "iki masu."
+    english = "I will go."
+
+[[activities]]
+id = "n5-41-next-bus-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I will get on the next bus."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "次のバスに乗ります。"
+  hiragana = "つぎのばすにのります。"
+  romaji = "tsugino basu ni nori masu."
+  english = "I will get on the next bus."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "次の"
+    hiragana = "つぎの"
+    romaji = "tsugino"
+    english = "the next"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "バスに"
+    hiragana = "ばすに"
+    romaji = "basu ni"
+    english = "on the bus"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "乗ります"
+    hiragana = "のります"
+    romaji = "nori masu"
+    english = "will get on"
+
+[[activities]]
+id = "n5-41-bus-stop-sniper"
+type = "particle_sniper"
+prompt = "Choose the correct particle for the location of getting off."
+
+  [activities.target]
+  kanji = "停留所で降ります。"
+  hiragana = "ていりゅうじょでおります。"
+  romaji = "teiryuusho de ori masu."
+  english = "I will get off at the stop."
+
+  [activities.beforeGap]
+  kanji = "停留所"
+  hiragana = "ていりゅうじょ"
+  romaji = "teiryuusho"
+  english = "bus stop"
+
+  [activities.afterGap]
+  kanji = "降ります。"
+  hiragana = "おります。"
+  romaji = "ori masu."
+  english = "will get off."
+
+  [[activities.choices]]
+  id = "n5-41-bus-stop-sniper-choice-0"
+  particle = "で"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "で is used to indicate the location where an action (getting off) takes place."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-41-bus-stop-sniper-choice-1"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に is for destination or existence."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-41-bus-stop-sniper-choice-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is the object marker."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-41-getting-off-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I will get off."'
+solutionTokenIds = [ "t1" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "降ります。"
+  hiragana = "おります。"
+  romaji = "ori masu."
+  english = "I will get off."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "降ります"
+    hiragana = "おります"
+    romaji = "ori masu"
+    english = "will get off"
+
+[[grammarDetails]]
+pattern = "～に乗ります"
+meaning = 'Indicates boarding or getting on a vehicle using the particle "ni".'
+
+  [grammarDetails.example]
+  kanji = "バスに乗ります。"
+  hiragana = "ばすにのります。"
+  romaji = "basu ni nori masu."
+  english = "I will get on the bus."
+
+[[grammarDetails]]
+pattern = "～で降ります"
+meaning = 'Indicates exiting a vehicle at a certain place using "de" (or "ni depending on context, but "de" is common for "at the stop"). Actually, "ni oriru" is more common for the destination/stop.'
+
+  [grammarDetails.example]
+  kanji = "次の停留所で降ります。"
+  hiragana = "つぎのていりゅうじょでおります。"
+  romaji = "tsugino teiryuusho de ori masu."
+  english = "I will get off at the next stop."
+
+[[practiceLines]]
+kanji = "バスに乗ります。"
+hiragana = "ばすにのります。"
+romaji = "basu ni nori masu."
+english = "I will get on the bus."
+
+[[practiceLines]]
+kanji = "次の停留所で降ります。"
+hiragana = "つぎのていりゅうじょでおります。"
+romaji = "tsugino teiryuusho de ori masu."
+english = "I will get off at the next stop."
+
+[[practiceLines]]
+kanji = "バスに乗ってください。"
+hiragana = "ばすにのってください。"
+romaji = "basu ni notte kudasai."
+english = "Please get on the bus."
+
+[[practiceLines]]
+kanji = "停留所で降ります。"
+hiragana = "ていりゅうじょでおります。"
+romaji = "teiryuusho de ori masu."
+english = "I will get off at the bus stop."
+
+[[practiceLines]]
+kanji = "次のバスに乗ります。"
+hiragana = "つぎのばすにのります。"
+romaji = "tsugino basu ni nori masu."
+english = "I will get on the next bus."
+
+[[practiceLines]]
+kanji = "停留所にバスが来ます。"
+hiragana = "ていりゅうじょにばすがきます。"
+romaji = "teiryuusho ni basu ga kima su."
+english = "A bus comes to the stop."
+
+[[practiceLines]]
+kanji = "バスから降ります。"
+hiragana = "ばすからおります。"
+romaji = "basu kara ori masu."
+english = "I get off the bus."
+
+[[practiceLines]]
+kanji = "次の停留所はどこですか。"
+hiragana = "つぎのていりゅうじょはどこですか。"
+romaji = "tsugino teiryuusho hadokodesuka."
+english = "Where is the next stop?"
+
+[[practiceLines]]
+kanji = "バスに乗ります。"
+hiragana = "ばすにのります。"
+romaji = "basu ni nori masu."
+english = "I will get on the bus."
+
+[[practiceLines]]
+kanji = "降ります。"
+hiragana = "おります。"
+romaji = "ori masu."
+english = "I get off."

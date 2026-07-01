@@ -1,0 +1,531 @@
+id = "N5-98"
+level = "N5"
+title = "Town and Transport (町と交通)"
+scenario = "You are navigating through a town using various means of transportation."
+canDoStatements = [
+  "Use (ni norimasu) to say you ride/get on something.",
+  "Use (de orimasu) to say you get off something."
+]
+culturalNotes = [
+  "When using public transport in Japan, it is important to wait for the doors to open and follow etiquette."
+]
+grammarPoints = [ "～に乗ります", "～で降ります" ]
+
+[[vocabulary]]
+kanji = "バス"
+hiragana = "ばす"
+romaji = "basu"
+english = "bus"
+
+[[vocabulary]]
+kanji = "電車"
+hiragana = "でんしゃ"
+romaji = "densha"
+english = "train"
+
+[[vocabulary]]
+kanji = "タクシー"
+hiragana = "たくしー"
+romaji = "takushii"
+english = "taxi"
+
+[[vocabulary]]
+kanji = "自転車"
+hiragana = "じてんしゃ"
+romaji = "jitensha"
+english = "bicycle"
+
+[[vocabulary]]
+kanji = "駅"
+hiragana = "えき"
+romaji = "eki"
+english = "station"
+
+[[vocabulary]]
+kanji = "停留所"
+hiragana = "ていりゅうじょ"
+romaji = "teiryuusho"
+english = "bus stop"
+
+[[vocabulary]]
+kanji = "乗ります"
+hiragana = "のります"
+romaji = "nori masu"
+english = "to ride"
+
+[[vocabulary]]
+kanji = "降ります"
+hiragana = "おります"
+romaji = "ori masu"
+english = "to get off"
+
+[[vocabulary]]
+kanji = "町"
+hiragana = "まち"
+romaji = "machi"
+english = "town"
+
+[[vocabulary]]
+kanji = "交通"
+hiragana = "こうつう"
+romaji = "koutsuu"
+english = "transport"
+
+[[activities]]
+id = "n5-98-bus-builder"
+type = "sentence_builder"
+prompt = "Build the sentence (I ride the bus.)"
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "バスに乗ります。"
+  hiragana = "ばすにのります。"
+  romaji = "basu ni nori masu."
+  english = "I ride the bus."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "バスに"
+    hiragana = "ばすに"
+    romaji = "basu ni"
+    english = "bus (particle)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "乗ります。"
+    hiragana = "のります。"
+    romaji = "nori masu."
+    english = "ride."
+
+[[activities]]
+id = "n5-98-station-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for (駅 ( ) 降ります。)"
+
+  [activities.target]
+  kanji = "駅で降ります。"
+  hiragana = "えきでおります。"
+  romaji = "eki de ori masu."
+  english = "I get off at the station."
+
+  [activities.beforeGap]
+  kanji = "駅"
+  hiragana = "えき"
+  romaji = "eki"
+  english = "station"
+
+  [activities.afterGap]
+  kanji = "降ります。"
+  hiragana = "おります。"
+  romaji = "ori masu."
+  english = "get off."
+
+  [[activities.choices]]
+  id = "n5-98-station-sniper-choice-0"
+  particle = "で"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "で marks the location of an action."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-98-station-sniper-choice-1"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に marks direction or time."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-98-station-sniper-choice-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-98-train-choice"
+type = "multiple_choice"
+prompt = "Which sentence means (I ride the train)?"
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "電車に乗ります。"
+    hiragana = "でんしゃにのります。"
+    romaji = "densha ni nori masu."
+    english = "I ride the train."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "This means you get off the train."
+
+    [activities.options.choice]
+    kanji = "電車で降ります。"
+    hiragana = "でんしゃでおります。"
+    romaji = "densha de ori masu."
+    english = "I get off the train."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "This is incomplete."
+
+    [activities.options.choice]
+    kanji = "電車を。"
+    hiragana = "でんしゃを。"
+    romaji = "densha wo."
+    english = "Train (object)."
+
+[[activities]]
+id = "n5-98-taxi-builder"
+type = "sentence_builder"
+prompt = "Build the sentence (I ride the taxi.)"
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "タクシーに乗ります。"
+  hiragana = "たくしーにのります。"
+  romaji = "takushii ni nori masu."
+  english = "I ride the taxi."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "タクシーに"
+    hiragana = "たくしーに"
+    romaji = "takushii ni"
+    english = "taxi (particle)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "乗ります。"
+    hiragana = "のります。"
+    romaji = "nori masu."
+    english = "ride."
+
+[[activities]]
+id = "n5-98-bicycle-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for (自転車 ( ) 乗ります。)"
+
+  [activities.target]
+  kanji = "自転車に乗ります。"
+  hiragana = "じてんしゃにのります。"
+  romaji = "jitensha ni nori masu."
+  english = "I ride the bicycle."
+
+  [activities.beforeGap]
+  kanji = "自転車"
+  hiragana = "じてんしゃ"
+  romaji = "jitensha"
+  english = "bicycle"
+
+  [activities.afterGap]
+  kanji = "乗ります。"
+  hiragana = "のります。"
+  romaji = "nori masu."
+  english = "ride."
+
+  [[activities.choices]]
+  id = "n5-98-bicycle-sniper-choice-0"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "に marks the thing you ride."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-98-bicycle-sniper-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-98-bicycle-sniper-choice-2"
+  particle = "で"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "で marks the location."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-98-bus-stop-choice"
+type = "multiple_choice"
+prompt = "Which sentence means (I get off at the bus stop)?"
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "停留所で降ります。"
+    hiragana = "ていりゅうじょでおります。"
+    romaji = "teiryuusho de ori masu."
+    english = "I get off at the bus stop."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "で is better for the location of the action."
+
+    [activities.options.choice]
+    kanji = "停留所に降ります。"
+    hiragana = "ていりゅうじょにおります。"
+    romaji = "teiryuusho ni ori masu."
+    english = "I get off at the bus stop (incorrect particle)."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "You cannot ride a bus stop."
+
+    [activities.options.choice]
+    kanji = "停留所に乗ります。"
+    hiragana = "ていりゅうじょにのります。"
+    romaji = "teiryuusho ni nori masu."
+    english = "I ride the bus stop."
+
+[[activities]]
+id = "n5-98-taxi-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for (タクシー ( ) 降ります。)"
+
+  [activities.target]
+  kanji = "タクシーで降ります。"
+  hiragana = "たくしーでおります。"
+  romaji = "takushii de ori masu."
+  english = "I get off the taxi."
+
+  [activities.beforeGap]
+  kanji = "タクシー"
+  hiragana = "たくしー"
+  romaji = "takushii"
+  english = "taxi"
+
+  [activities.afterGap]
+  kanji = "降ります。"
+  hiragana = "おります。"
+  romaji = "ori masu."
+  english = "get off."
+
+  [[activities.choices]]
+  id = "n5-98-taxi-sniper-choice-0"
+  particle = "で"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "で marks the means/location."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-98-taxi-sniper-choice-1"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に marks direction."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-98-taxi-sniper-choice-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-98-town-builder"
+type = "sentence_builder"
+prompt = "Build the sentence (I go to the town.)"
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "町に行きます。"
+  hiragana = "まちにいきます。"
+  romaji = "machi ni iki masu."
+  english = "I go to the town."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "町に"
+    hiragana = "まちに"
+    romaji = "machi ni"
+    english = "town (direction)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "行きます。"
+    hiragana = "いきます。"
+    romaji = "iki masu."
+    english = "go."
+
+[[activities]]
+id = "n5-98-train-builder"
+type = "sentence_builder"
+prompt = "Build the sentence (I ride the train.)"
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "電車に乗ります。"
+  hiragana = "でんしゃにのります。"
+  romaji = "densha ni nori masu."
+  english = "I ride the train."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "電車に"
+    hiragana = "でんしゃに"
+    romaji = "densha ni"
+    english = "train (particle)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "乗ります。"
+    hiragana = "のります。"
+    romaji = "nori masu."
+    english = "ride."
+
+[[activities]]
+id = "n5-98-bicycle-choice"
+type = "multiple_choice"
+prompt = "Which sentence means (I ride the bicycle)?"
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "自転車に乗ります。"
+    hiragana = "じてんしゃにのります。"
+    romaji = "jitensha ni nori masu."
+    english = "I ride the bicycle."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "This means you are getting off."
+
+    [activities.options.choice]
+    kanji = "自転車で降ります。"
+    hiragana = "じてんしゃでおります。"
+    romaji = "jitensha de ori masu."
+    english = "I get off the bicycle."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "This is incomplete."
+
+    [activities.options.choice]
+    kanji = "自転車を。"
+    hiragana = "じてんしゃを。"
+    romaji = "jitensha wo."
+    english = "Bicycle (object)."
+
+[[grammarDetails]]
+pattern = "～に乗ります"
+meaning = "To ride or get on (something)."
+
+  [grammarDetails.example]
+  kanji = "バスに乗ります。"
+  hiragana = "ばすにのります。"
+  romaji = "basu ni nori masu."
+  english = "I ride the bus."
+
+[[grammarDetails]]
+pattern = "～で降ります"
+meaning = "To get off (something)."
+
+  [grammarDetails.example]
+  kanji = "駅で降ります。"
+  hiragana = "えきでおります。"
+  romaji = "eki de ori masu."
+  english = "I get off at the station."
+
+[[practiceLines]]
+kanji = "バスに乗ります。"
+hiragana = "ばすにのります。"
+romaji = "basu ni nori masu."
+english = "I ride the bus."
+
+[[practiceLines]]
+kanji = "電車に乗ります。"
+hiragana = "でんしゃにのります。"
+romaji = "densha ni nori masu."
+english = "I ride the train."
+
+[[practiceLines]]
+kanji = "タクシーに乗ります。"
+hiragana = "たくしーにのります。"
+romaji = "takushii ni nori masu."
+english = "I ride the taxi."
+
+[[practiceLines]]
+kanji = "自転車に乗ります。"
+hiragana = "じてんしゃにのります。"
+romaji = "jitensha ni nori masu."
+english = "I ride the bicycle."
+
+[[practiceLines]]
+kanji = "駅で降ります。"
+hiragana = "えきでおります。"
+romaji = "eki de ori masu."
+english = "I get off at the station."
+
+[[practiceLines]]
+kanji = "停留所で降ります。"
+hiragana = "ていりゅうじょでおります。"
+romaji = "teiryuusho de ori masu."
+english = "I get off at the bus stop."
+
+[[practiceLines]]
+kanji = "町に行きます。"
+hiragana = "まちにいきます。"
+romaji = "machi ni iki masu."
+english = "I go to the town."
+
+[[practiceLines]]
+kanji = "バスに乗ります。"
+hiragana = "ばすにのります。"
+romaji = "basu ni nori masu."
+english = "I ride the bus."
+
+[[practiceLines]]
+kanji = "電車で降ります。"
+hiragana = "でんしゃでおります。"
+romaji = "densha de ori masu."
+english = "I get off the train."
+
+[[practiceLines]]
+kanji = "タクシーで降ります。"
+hiragana = "たくしーでおります。"
+romaji = "takushii de ori masu."
+english = "I get off the taxi."

@@ -1,0 +1,549 @@
+id = "N5-71"
+level = "N5"
+title = "Making Plans (予定を作る)"
+scenario = "You are talking to a friend about your upcoming schedule and appointments."
+canDoStatements = [
+  "State that you have a plan or an appointment.",
+  "Use the verb (あります) to express having a schedule."
+]
+culturalNotes = [
+  "When making plans in Japan, it is polite to check the other person's availability first."
+]
+grammarPoints = [ "～があります" ]
+
+[[vocabulary]]
+kanji = "予定"
+hiragana = "よてい"
+romaji = "yotei"
+english = "plan/schedule"
+
+[[vocabulary]]
+kanji = "約束"
+hiragana = "やくそく"
+romaji = "yakusoku"
+english = "promise/appointment"
+
+[[vocabulary]]
+kanji = "あります"
+hiragana = "あります"
+romaji = "arimasu"
+english = "to be / to have"
+
+[[vocabulary]]
+kanji = "明日"
+hiragana = "あした"
+romaji = "ashita"
+english = "tomorrow"
+
+[[vocabulary]]
+kanji = "今日"
+hiragana = "きょう"
+romaji = "kyou"
+english = "today"
+
+[[vocabulary]]
+kanji = "休み"
+hiragana = "やすみ"
+romaji = "yasumi"
+english = "holiday/rest"
+
+[[vocabulary]]
+kanji = "会う"
+hiragana = "あう"
+romaji = "au"
+english = "to meet"
+
+[[vocabulary]]
+kanji = "友達"
+hiragana = "ともだち"
+romaji = "tomodachi"
+english = "friend"
+
+[[vocabulary]]
+kanji = "仕事"
+hiragana = "しごと"
+romaji = "shigoto"
+english = "work"
+
+[[vocabulary]]
+kanji = "旅行"
+hiragana = "りょこう"
+romaji = "ryokou"
+english = "travel"
+
+[[vocabulary]]
+kanji = "会議"
+hiragana = "かいぎ"
+romaji = "kaigi"
+english = "meeting"
+
+[[vocabulary]]
+kanji = "授業"
+hiragana = "じゅぎょう"
+romaji = "jugyou"
+english = "class"
+
+[[activities]]
+id = "n5-71-plan-choice"
+type = "multiple_choice"
+prompt = 'Which one means "I have a plan."?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "予定があります。"
+    hiragana = "よていがあります。"
+    romaji = "yotei gaarimasu."
+    english = "I have a plan."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. Use (arimasu) for things/plans."
+
+    [activities.options.choice]
+    kanji = "予定がいます。"
+    hiragana = "よていがいます。"
+    romaji = "yotei gaimasu."
+    english = "I have a plan. (incorrect verb)"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is a statement, not \"I have a plan\" in the sense of personal schedule, though it's grammatically okay."
+
+    [activities.options.choice]
+    kanji = "予定はあります。"
+    hiragana = "よていはあります。"
+    romaji = "yotei haarimasu."
+    english = "There is a plan."
+
+[[activities]]
+id = "n5-71-appointment-builder"
+type = "sentence_builder"
+prompt = 'Build "I have an appointment."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "約束があります。"
+  hiragana = "やくそくがあります。"
+  romaji = "yakusoku gaarimasu."
+  english = "I have an appointment."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "約束が"
+    hiragana = "やくそくが"
+    romaji = "yakusoku ga"
+    english = "appointment (subject)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "あります。"
+    hiragana = "あります。"
+    romaji = "arimasu."
+    english = "have/exists."
+
+[[activities]]
+id = "n5-71-tomorrow-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "Tomorrow, I have a plan."'
+
+  [activities.target]
+  kanji = "明日、予定があります。"
+  hiragana = "あした、よていがあります。"
+  romaji = "ashita , yotei gaarimasu."
+  english = "Tomorrow, I have a plan."
+
+  [activities.beforeGap]
+  kanji = "明日"
+  hiragana = "あした"
+  romaji = "ashita"
+  english = "tomorrow"
+
+  [activities.afterGap]
+  kanji = "予定があります。"
+  hiragana = "よていがあります。"
+  romaji = "yotei gaarimasu."
+  english = "I have a plan."
+
+  [[activities.choices]]
+  id = "n5-71-p1-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は (wa) marks the topic (tomorrow)."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-71-p1-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-71-p1-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-71-work-choice"
+type = "multiple_choice"
+prompt = 'Which one means "I have work."?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "仕事があります。"
+    hiragana = "しごとがあります。"
+    romaji = "shigoto gaarimasu."
+    english = "I have work."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. Use (arimasu) for work."
+
+    [activities.options.choice]
+    kanji = "仕事がいます。"
+    hiragana = "しごとがいます。"
+    romaji = "shigoto gaimasu."
+    english = "I have work. (incorrect verb)"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "仕事はあります。"
+    hiragana = "しごとはあります。"
+    romaji = "shigoto haarimasu."
+    english = "There is work."
+
+[[activities]]
+id = "n5-71-travel-builder"
+type = "sentence_builder"
+prompt = 'Build "I have a travel plan."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "旅行の予定があります。"
+  hiragana = "りょこうのよていがあります。"
+  romaji = "ryokou no yotei gaarimasu."
+  english = "I have a travel plan."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "旅行の"
+    hiragana = "りょこうの"
+    romaji = "ryokou no"
+    english = "travel (possessive)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "予定が"
+    hiragana = "よていが"
+    romaji = "yotei ga"
+    english = "plan (subject)"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "あります。"
+    hiragana = "あります。"
+    romaji = "arimasu."
+    english = "have/exists."
+
+[[activities]]
+id = "n5-71-meeting-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "I have a meeting."'
+
+  [activities.target]
+  kanji = "会議があります。"
+  hiragana = "かいぎがあります。"
+  romaji = "kaigi gaarimasu."
+  english = "I have a meeting."
+
+  [activities.beforeGap]
+  kanji = "会議"
+  hiragana = "かいぎ"
+  romaji = "kaigi"
+  english = "meeting"
+
+  [activities.afterGap]
+  kanji = "あります。"
+  hiragana = "あります。"
+  romaji = "arimasu."
+  english = "exists."
+
+  [[activities.choices]]
+  id = "n5-71-p2-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "が (ga) marks the subject (meeting)."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-71-p2-1"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-71-p2-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-71-class-choice"
+type = "multiple_choice"
+prompt = 'Which one means "I have a class."?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "授業があります。"
+    hiragana = "じゅぎょうがあります。"
+    romaji = "jugyou gaarimasu."
+    english = "I have a class."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is a question."
+
+    [activities.options.choice]
+    kanji = "授業がありますか。"
+    hiragana = "じゅぎょうがありますか。"
+    romaji = "jugyou gaarimasuka."
+    english = "Do you have a class?"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "授業がいます。"
+    hiragana = "じゅぎょうがいます。"
+    romaji = "jugyou gaimasu."
+    english = "I have a class. (incorrect verb)"
+
+[[activities]]
+id = "n5-71-plans-builder"
+type = "sentence_builder"
+prompt = 'Build "Do you have plans?"'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "予定はありますか。"
+  hiragana = "よていはありますか。"
+  romaji = "yotei haarimasuka."
+  english = "Do you have plans?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "予定は"
+    hiragana = "よていは"
+    romaji = "yotei ha"
+    english = "plans (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "ありますか。"
+    hiragana = "ありますか。"
+    romaji = "arimasuka."
+    english = "is there?"
+
+[[activities]]
+id = "n5-71-friend-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "I have a plan to meet a friend."'
+
+  [activities.target]
+  kanji = "友達と会う予定があります。"
+  hiragana = "ともだちとあうよていがあります。"
+  romaji = "tomodachi to au yotei gaarimasu."
+  english = "I have a plan to meet a friend."
+
+  [activities.beforeGap]
+  kanji = "友達"
+  hiragana = "ともだち"
+  romaji = "tomodachi"
+  english = "friend"
+
+  [activities.afterGap]
+  kanji = "会う予定があります。"
+  hiragana = "あうよていがあります。"
+  romaji = "au yotei gaarimasu."
+  english = "have a plan to meet."
+
+  [[activities.choices]]
+  id = "n5-71-p3-0"
+  particle = "と"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = 'と (to) means "with" in this context.'
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-71-p3-1"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = 'に (ni) can be used, but と (to) is very common for "with".'
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-71-p3-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-71-holiday-choice"
+type = "multiple_choice"
+prompt = 'Which one means "Today, I have a break."?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "今日は休みがあります。"
+    hiragana = "きょうはやすみがあります。"
+    romaji = "konnichiha yasumi gaarimasu."
+    english = "Today, I have a break."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "今日は休みがいます。"
+    hiragana = "きょうはやすみがいます。"
+    romaji = "konnichiha yasumi gaimasu."
+    english = "Today, I have a break. (incorrect verb)"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is a question."
+
+    [activities.options.choice]
+    kanji = "今日は休みがありますか。"
+    hiragana = "きょうはやすみがありますか。"
+    romaji = "konnichiha yasumi gaarimasuka."
+    english = "Do you have a break today?"
+
+[[grammarDetails]]
+pattern = "～があります"
+meaning = "There is ~ / I have ~."
+
+  [grammarDetails.example]
+  kanji = "予定があります。"
+  hiragana = "よていがあります。"
+  romaji = "yotei gaarimasu."
+  english = "I have a plan."
+
+[[practiceLines]]
+kanji = "予定があります。"
+hiragana = "よていがあります。"
+romaji = "yotei gaarimasu."
+english = "I have a plan."
+
+[[practiceLines]]
+kanji = "約束があります。"
+hiragana = "やくそくがあります。"
+romaji = "yakusoku gaarimasu."
+english = "I have an appointment."
+
+[[practiceLines]]
+kanji = "明日、予定があります。"
+hiragana = "あした、よていがあります。"
+romaji = "ashita , yotei gaarimasu."
+english = "I have a plan tomorrow."
+
+[[practiceLines]]
+kanji = "今日は休みがあります。"
+hiragana = "きょうはやすみがあります。"
+romaji = "konnichiha yasumi gaarimasu."
+english = "Today, I have a break."
+
+[[practiceLines]]
+kanji = "友達と会う予定があります。"
+hiragana = "ともだちとあうよていがあります。"
+romaji = "tomodachi to au yotei gaarimasu."
+english = "I have a plan to meet a friend."
+
+[[practiceLines]]
+kanji = "仕事があります。"
+hiragana = "しごとがあります。"
+romaji = "shigoto gaarimasu."
+english = "I have work."
+
+[[practiceLines]]
+kanji = "旅行の予定があります。"
+hiragana = "りょこうのよていがあります。"
+romaji = "ryokou no yotei gaarimasu."
+english = "I have a travel plan."
+
+[[practiceLines]]
+kanji = "会議があります。"
+hiragana = "かいぎがあります。"
+romaji = "kaigi gaarimasu."
+english = "I have a meeting."
+
+[[practiceLines]]
+kanji = "授業があります。"
+hiragana = "じゅぎょうがあります。"
+romaji = "jugyou gaarimasu."
+english = "I have a class."
+
+[[practiceLines]]
+kanji = "予定はありますか。"
+hiragana = "よていはありますか。"
+romaji = "yotei haarimasuka."
+english = "Do you have plans?"

@@ -1,0 +1,590 @@
+id = "N4-14"
+level = "N4"
+title = "Restaurant Preferences (飲食店での好み)"
+scenario = "Customizing food orders by requesting specific amounts of ingredients or levels of spice/sweetness."
+canDoStatements = [
+  "Request a specific amount/style using ～にしてください.",
+  "Express preferences like \"less of\" or \"more of\"."
+]
+culturalNotes = [
+  "In Japanese restaurants, it is very common to customize dishes (e.g., \"less spice\" or \"more vegetables\") using polite requests."
+]
+grammarPoints = [ "～にしてください" ]
+
+[[vocabulary]]
+kanji = "辛さ"
+hiragana = "からさ"
+romaji = "tbd"
+english = "spiciness"
+
+[[vocabulary]]
+kanji = "甘さ"
+hiragana = "あまさ"
+romaji = "tbd"
+english = "sweetness"
+
+[[vocabulary]]
+kanji = "少なめ"
+hiragana = "すくなめ"
+romaji = "tbd"
+english = "a little / less"
+
+[[vocabulary]]
+kanji = "多め"
+hiragana = "おおめ"
+romaji = "tbd"
+english = "a lot / more"
+
+[[vocabulary]]
+kanji = "苦手"
+hiragana = "にがて"
+romaji = "tbd"
+english = "not good with / dislike"
+
+[[vocabulary]]
+kanji = "おすすめ"
+hiragana = "おすすめ"
+romaji = "tbd"
+english = "recommendation"
+
+[[vocabulary]]
+kanji = "辛い"
+hiragana = "からい"
+romaji = "tbd"
+english = "spicy"
+
+[[vocabulary]]
+kanji = "甘い"
+hiragana = "あまい"
+romaji = "tbd"
+english = "sweet"
+
+[[vocabulary]]
+kanji = "野菜"
+hiragana = "やさい"
+romaji = "tbd"
+english = "vegetables"
+
+[[vocabulary]]
+kanji = "注文"
+hiragana = "ちゅうもん"
+romaji = "tbd"
+english = "order"
+
+[[activities]]
+id = "n4-14-spicy-builder"
+type = "sentence_builder"
+prompt = "Build_ Please make the spiciness less."
+solutionTokenIds = [ "n4-14-sp-1", "n4-14-sp-2", "n4-14-sp-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "辛さを少なめにしてください。"
+  hiragana = "からさをすくなめにしてください。"
+  romaji = "tbd"
+  english = "Please make the spiciness less."
+
+  [[activities.tokens]]
+  id = "n4-14-sp-1"
+
+    [activities.tokens.line]
+    kanji = "辛さを"
+    hiragana = "からさを"
+    romaji = "tbd"
+    english = "spiciness (object)"
+
+  [[activities.tokens]]
+  id = "n4-14-sp-2"
+
+    [activities.tokens.line]
+    kanji = "少なめに"
+    hiragana = "すくなめに"
+    romaji = "tbd"
+    english = "a little / less"
+
+  [[activities.tokens]]
+  id = "n4-14-sp-3"
+
+    [activities.tokens.line]
+    kanji = "してください。"
+    hiragana = "してください。"
+    romaji = "tbd"
+    english = "please do."
+
+  [[activities.tokens]]
+  id = "n4-14-sp-x"
+
+    [activities.tokens.line]
+    kanji = "してください。"
+    hiragana = "してください。"
+    romaji = "tbd"
+    english = "please do."
+
+[[activities]]
+id = "n4-14-veg-builder"
+type = "sentence_builder"
+prompt = "Build_ Please give me more vegetables."
+solutionTokenIds = [ "n4-14-vg-1", "n4-14-vg-2", "n4-14-vg-3" ]
+feedback = "Nice work!"
+
+  [activities.target]
+  kanji = "野菜を多めにしてください。"
+  hiragana = "やさいをおおめにしてください。"
+  romaji = "tbd"
+  english = "Please give me more vegetables."
+
+  [[activities.tokens]]
+  id = "n4-14-vg-1"
+
+    [activities.tokens.line]
+    kanji = "野菜を"
+    hiragana = "やさいを"
+    romaji = "tbd"
+    english = "vegetables (object)"
+
+  [[activities.tokens]]
+  id = "n4-14-vg-2"
+
+    [activities.tokens.line]
+    kanji = "多めに"
+    hiragana = "おおめに"
+    romaji = "tbd"
+    english = "a lot / more"
+
+  [[activities.tokens]]
+  id = "n4-14-vg-3"
+
+    [activities.tokens.line]
+    kanji = "してください。"
+    hiragana = "してください。"
+    romaji = "tbd"
+    english = "please do."
+
+  [[activities.tokens]]
+  id = "n4-14-vg-x"
+
+    [activities.tokens.line]
+    kanji = "ください。"
+    hiragana = "ください。"
+    romaji = "tbd"
+    english = "please."
+
+[[activities]]
+id = "n4-14-recommend-choice"
+type = "multiple_choice"
+prompt = "How do you ask for a recommendation in a restaurant?"
+
+  [[activities.options]]
+  id = "n4-14-rc-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "おすすめは何ですか。"
+    hiragana = "おすすめはなんですか。"
+    romaji = "tbd"
+    english = "What is your recommendation?"
+
+  [[activities.options]]
+  id = "n4-14-rc-c-1"
+  isCorrect = false
+  feedback = "While correct, it's not the exact phrase."
+
+    [activities.options.choice]
+    kanji = "何がおすすめですか。"
+    hiragana = "なにがおすすめですか。"
+    romaji = "tbd"
+    english = "What is recommended?"
+
+  [activities.listeningCue]
+  kanji = "おすすめは何ですか。"
+  hiragana = "おすすめはなんですか。"
+  romaji = "tbd"
+  english = "What is your recommendation?"
+
+[[activities]]
+id = "n4-14-spicy-choice"
+type = "multiple_choice"
+prompt = "If someone asks you 'Do you like spicy food?' and you want to say you are not good with it, which is most polite?"
+
+  [[activities.options]]
+  id = "n4-14-sp-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "辛いのは苦手です。"
+    hiragana = "からいのはにがてです。"
+    romaji = "tbd"
+    english = "I am not good with spicy things."
+
+  [[activities.options]]
+  id = "n4-14-sp-c-1"
+  isCorrect = false
+  feedback = "This is a bit too blunt."
+
+    [activities.options.choice]
+    kanji = "辛いのは嫌いです。"
+    hiragana = "からいのはきらいです。"
+    romaji = "tbd"
+    english = "I hate spicy things."
+
+  [[activities.options]]
+  id = "n4-14-sp-c-2"
+  isCorrect = false
+  feedback = "This is the opposite meaning."
+
+    [activities.options.choice]
+    kanji = "辛いのは好きです。"
+    hiragana = "からいのはすきです。"
+    romaji = "tbd"
+    english = "I like spicy things."
+
+  [activities.listeningCue]
+  kanji = "辛いのは苦手です。"
+  hiragana = "からいのはにがてです。"
+  romaji = "tbd"
+  english = "I am not good with spicy things."
+
+[[activities]]
+id = "n4-14-sweet-builder"
+type = "sentence_builder"
+prompt = "Build_ Please make it sweeter."
+solutionTokenIds = [ "n4-14-sw-1", "n4-14-sw-2", "n4-14-sw-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "甘さを多めにしてください。"
+  hiragana = "あまさをおおめにしてください。"
+  romaji = "tbd"
+  english = "Please make it sweeter."
+
+  [[activities.tokens]]
+  id = "n4-14-sw-1"
+
+    [activities.tokens.line]
+    kanji = "甘さを"
+    hiragana = "あまさを"
+    romaji = "tbd"
+    english = "sweetness (object)"
+
+  [[activities.tokens]]
+  id = "n4-14-sw-2"
+
+    [activities.tokens.line]
+    kanji = "多めに"
+    hiragana = "おおめに"
+    romaji = "tbd"
+    english = "a lot / more"
+
+  [[activities.tokens]]
+  id = "n4-14-sw-3"
+
+    [activities.tokens.line]
+    kanji = "してください。"
+    hiragana = "してください。"
+    romaji = "tbd"
+    english = "please do."
+
+  [[activities.tokens]]
+  id = "n4-14-sw-x"
+
+    [activities.tokens.line]
+    kanji = "してください。"
+    hiragana = "してください。"
+    romaji = "tbd"
+    english = "please do."
+
+[[activities]]
+id = "n4-14-order-particle"
+type = "particle_sniper"
+prompt = "Choose the particle: I'd like to order [ ] food."
+
+  [activities.target]
+  kanji = "注文をお願いします。"
+  hiragana = "ちゅうもんをおねがいします。"
+  romaji = "tbd"
+  english = "I'd like to order, please."
+
+  [activities.beforeGap]
+  kanji = "注文"
+  hiragana = "ちゅうもん"
+  romaji = "tbd"
+  english = "order"
+
+  [activities.afterGap]
+  kanji = "をお願いします。"
+  hiragana = "をおねがいします。"
+  romaji = "tbd"
+  english = "please (request)."
+
+  [[activities.choices]]
+  id = "n4-14-or-p-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-14-or-p-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-14-or-p-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に marks destination/time."
+  feedback = "N/A"
+
+[[activities]]
+id = "n4-14-rice-builder"
+type = "sentence_builder"
+prompt = "Build_ Please give me more rice."
+solutionTokenIds = [ "n4-14-rc-1", "n4-14-rc-2", "n4-14-rc-3" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "ご飯を多めにしてください。"
+  hiragana = "ごはんをおおめにしてください。"
+  romaji = "tbd"
+  english = "Please give me more rice."
+
+  [[activities.tokens]]
+  id = "n4-14-rc-1"
+
+    [activities.tokens.line]
+    kanji = "ご飯を"
+    hiragana = "ごはんを"
+    romaji = "tbd"
+    english = "rice (object)"
+
+  [[activities.tokens]]
+  id = "n4-14-rc-2"
+
+    [activities.tokens.line]
+    kanji = "多めに"
+    hiragana = "おおめに"
+    romaji = "tbd"
+    english = "a lot / more"
+
+  [[activities.tokens]]
+  id = "n4-14-rc-3"
+
+    [activities.tokens.line]
+    kanji = "してください。"
+    hiragana = "してください。"
+    romaji = "tbd"
+    english = "please do."
+
+  [[activities.tokens]]
+  id = "n4-14-rc-x"
+
+    [activities.tokens.line]
+    kanji = "ください。"
+    hiragana = "ください。"
+    romaji = "tbd"
+    english = "please."
+
+[[activities]]
+id = "n4-14-spicy-low-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'Please keep the spiciness low'?"
+
+  [[activities.options]]
+  id = "n4-14-sl-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "辛さを控えめにしてください。"
+    hiragana = "からさをひかえめにしてください。"
+    romaji = "tbd"
+    english = "Please keep the spiciness low."
+
+  [[activities.options]]
+  id = "n4-14-sl-c-1"
+  isCorrect = false
+  feedback = "This is the opposite meaning."
+
+    [activities.options.choice]
+    kanji = "辛さを多めにしてください。"
+    hiragana = "からさをおおめにしてください。"
+    romaji = "tbd"
+    english = "Please make it spicier."
+
+  [[activities.options]]
+  id = "n4-14-sl-c-2"
+  isCorrect = false
+  feedback = "This is a statement of preference, not a request."
+
+    [activities.options.choice]
+    kanji = "辛いのが好きです。"
+    hiragana = "からいのがすきです。"
+    romaji = "tbd"
+    english = "I like spicy food."
+
+  [activities.listeningCue]
+  kanji = "辛さを控えめにしてください。"
+  hiragana = "からさをひかえめにしてください。"
+  romaji = "tbd"
+  english = "Please keep the spiciness low."
+
+[[activities]]
+id = "n4-14-sweet-choice"
+type = "multiple_choice"
+prompt = "Which is the correct way to say 'This dish is sweet'?"
+
+  [[activities.options]]
+  id = "n4-14-sw-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "この料理は甘いです。"
+    hiragana = "このりょうりはあまいです。"
+    romaji = "tbd"
+    english = "This dish is sweet."
+
+  [[activities.options]]
+  id = "n4-14-sw-c-1"
+  isCorrect = false
+  feedback = "This is the opposite meaning."
+
+    [activities.options.choice]
+    kanji = "この料理は辛いです。"
+    hiragana = "このりょうりはからいです。"
+    romaji = "tbd"
+    english = "This dish is spicy."
+
+  [[activities.options]]
+  id = "n4-14-sw-c-2"
+  isCorrect = false
+  feedback = "This is a question."
+
+    [activities.options.choice]
+    kanji = "この料理は甘いですか。"
+    hiragana = "このりょうりはあまいですか。"
+    romaji = "tbd"
+    english = "Is this dish sweet?"
+
+  [activities.listeningCue]
+  kanji = "この料理は甘いです。"
+  hiragana = "このりょうりはあまいです。"
+  romaji = "tbd"
+  english = "This dish is sweet."
+
+[[activities]]
+id = "n4-14-order-builder"
+type = "sentence_builder"
+prompt = "Build_ I'd like to order, please."
+solutionTokenIds = [ "n4-14-or-1", "n4-14-or-2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "注文をお願いします。"
+  hiragana = "ちゅうもんをおねがいします。"
+  romaji = "tbd"
+  english = "I'd like to order, please."
+
+  [[activities.tokens]]
+  id = "n4-14-or-1"
+
+    [activities.tokens.line]
+    kanji = "注文を"
+    hiragana = "ちゅうもんを"
+    romaji = "tbd"
+    english = "order (object)"
+
+  [[activities.tokens]]
+  id = "n4-14-or-2"
+
+    [activities.tokens.line]
+    kanji = "お願いします。"
+    hiragana = "おねがいします。"
+    romaji = "tbd"
+    english = "please."
+
+  [[activities.tokens]]
+  id = "n4-14-or-x"
+
+    [activities.tokens.line]
+    kanji = "します。"
+    hiragana = "します。"
+    romaji = "tbd"
+    english = "do."
+
+[[grammarDetails]]
+pattern = "～にしてください"
+meaning = "Please make it [something] / Please go with [something]."
+
+  [grammarDetails.example]
+  kanji = "辛さを少なめにしてください。"
+  hiragana = "からさをすくなめにしてください。"
+  romaji = "tbd"
+  english = "Please make the spiciness less."
+
+[[practiceLines]]
+kanji = "辛さを少なめにしてください。"
+hiragana = "からさをすくなめにしてください。"
+romaji = "tbd"
+english = "Please make the spiciness less."
+
+[[practiceLines]]
+kanji = "甘さを多めにしてください。"
+hiragana = "あまさをおおめにしてください。"
+romaji = "tbd"
+english = "Please make it sweeter."
+
+[[practiceLines]]
+kanji = "野菜を多めにしてください。"
+hiragana = "やさいをおおめにしてください。"
+romaji = "tbd"
+english = "Please give me more vegetables."
+
+[[practiceLines]]
+kanji = "おすすめは何ですか。"
+hiragana = "おすすめはなんですか。"
+romaji = "tbd"
+english = "What is your recommendation?"
+
+[[practiceLines]]
+kanji = "辛いのは苦手です。"
+hiragana = "からいのはにがてです。"
+romaji = "tbd"
+english = "I am not good with spicy things."
+
+[[practiceLines]]
+kanji = "甘いものが好きです。"
+hiragana = "あまいものがすきです。"
+romaji = "tbd"
+english = "I like sweet things."
+
+[[practiceLines]]
+kanji = "注文をお願いします。"
+hiragana = "ちゅうもんをおねがいします。"
+romaji = "tbd"
+english = "I'd like to order, please."
+
+[[practiceLines]]
+kanji = "辛さを控えめにしてください。"
+hiragana = "からさをひかえめにしてください。"
+romaji = "tbd"
+english = "Please keep the spiciness low."
+
+[[practiceLines]]
+kanji = "ご飯を多めにしてください。"
+hiragana = "ごはんをおおめにしてください。"
+romaji = "tbd"
+english = "Please give me more rice."
+
+[[practiceLines]]
+kanji = "この料理は甘いです。"
+hiragana = "このりょうりはあまいです。"
+romaji = "tbd"
+english = "This dish is sweet."

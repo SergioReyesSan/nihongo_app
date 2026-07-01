@@ -1,0 +1,489 @@
+id = "N4-46"
+level = "N4"
+title = "Volitional Form (意向形 - いこうけい)"
+scenario = "Discussing plans, making suggestions, or expressing determination to do something."
+canDoStatements = [
+  "Express an intention or a casual suggestion using the volitional form (～おう/よう).",
+  "Talk about things you are thinking of doing using ～ようと思っています.",
+  "Make suggestions to others in a casual way."
+]
+culturalNotes = [
+  "The volitional form is used in casual conversations to suggest doing something together ('let's do this'). In more formal settings, you would use ～ましょう."
+]
+grammarPoints = [ "～おう/よう", "～ようと思っています" ]
+
+[[vocabulary]]
+kanji = "行こう"
+hiragana = "いこう"
+romaji = "tbd"
+english = "let's go"
+
+[[vocabulary]]
+kanji = "食べよう"
+hiragana = "たべよう"
+romaji = "tbd"
+english = "let's eat"
+
+[[vocabulary]]
+kanji = "しよう"
+hiragana = "しよう"
+romaji = "tbd"
+english = "let's do"
+
+[[vocabulary]]
+kanji = "勉強しよう"
+hiragana = "べんきょうしよう"
+romaji = "tbd"
+english = "let's study"
+
+[[vocabulary]]
+kanji = "遊ぼう"
+hiragana = "あそぼう"
+romaji = "tbd"
+english = "let's play"
+
+[[vocabulary]]
+kanji = "帰ろう"
+hiragana = "かえろう"
+romaji = "tbd"
+english = "let's go home"
+
+[[vocabulary]]
+kanji = "会おう"
+hiragana = "あおう"
+romaji = "tbd"
+english = "let's meet"
+
+[[vocabulary]]
+kanji = "飲もう"
+hiragana = "のもう"
+romaji = "tbd"
+english = "let's drink"
+
+[[vocabulary]]
+kanji = "週末"
+hiragana = "しゅうまつ"
+romaji = "tbd"
+english = "weekend"
+
+[[vocabulary]]
+kanji = "一緒に"
+hiragana = "いっしょに"
+romaji = "tbd"
+english = "together"
+
+[[vocabulary]]
+kanji = "来年"
+hiragana = "らいねん"
+romaji = "tbd"
+english = "next year"
+
+[[vocabulary]]
+kanji = "将来"
+hiragana = "しょうらい"
+romaji = "tbd"
+english = "future"
+
+[[activities]]
+id = "n4-46-let-eat-builder"
+type = "sentence_builder"
+prompt = "Build_ \"Let's eat together.\""
+solutionTokenIds = [ "issho-ni", "tabeyou" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "一緒に食べよう。"
+  hiragana = "いっしょにたべよう。"
+  romaji = "tbd"
+  english = "Let's eat together."
+
+  [[activities.tokens]]
+  id = "issho-ni"
+
+    [activities.tokens.line]
+    kanji = "一緒に"
+    hiragana = "いっしょに"
+    romaji = "tbd"
+    english = "together"
+
+  [[activities.tokens]]
+  id = "tabeyou"
+
+    [activities.tokens.line]
+    kanji = "食べよう。"
+    hiragana = "たべよう。"
+    romaji = "tbd"
+    english = "let's eat."
+
+[[activities]]
+id = "n4-46-study-builder"
+type = "sentence_builder"
+prompt = "Build_ \"Let's study tomorrow.\""
+solutionTokenIds = [ "ashita-benkyou", "shiyou" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "明日、勉強しよう。"
+  hiragana = "あした、べんきょうしよう。"
+  romaji = "tbd"
+  english = "Let's study tomorrow."
+
+  [[activities.tokens]]
+  id = "ashita-benkyou"
+
+    [activities.tokens.line]
+    kanji = "明日、勉強"
+    hiragana = "あした、べんきょう"
+    romaji = "tbd"
+    english = "tomorrow, study"
+
+  [[activities.tokens]]
+  id = "shiyou"
+
+    [activities.tokens.line]
+    kanji = "しよう。"
+    hiragana = "しよう。"
+    romaji = "tbd"
+    english = "let's do."
+
+[[activities]]
+id = "n4-46-play-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'Let's go play together'?"
+
+  [[activities.options]]
+  id = "n4-46-play-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "一緒に遊びに行こう。"
+    hiragana = "いっしょにあそびにいこう。"
+    romaji = "tbd"
+    english = "Let's go out to play together."
+
+  [[activities.options]]
+  id = "n4-46-play-distractor-1"
+  isCorrect = false
+  feedback = "This is a statement, not a suggestion."
+
+    [activities.options.choice]
+    kanji = "一緒に遊びます。"
+    hiragana = "いっしょにあそびます。"
+    romaji = "tbd"
+    english = "We play together."
+
+  [[activities.options]]
+  id = "n4-46-play-distractor-2"
+  isCorrect = false
+  feedback = "This is a desire, not a suggestion."
+
+    [activities.options.choice]
+    kanji = "一緒に遊びたいです。"
+    hiragana = "いっしょにあそびたいです。"
+    romaji = "tbd"
+    english = "I want to play together."
+
+[[activities]]
+id = "n4-46-go-home-builder"
+type = "sentence_builder"
+prompt = "Build_ \"Let's go home now.\""
+solutionTokenIds = [ "ima-kara", "kaerou" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "今から帰ろう。"
+  hiragana = "いまからかえろう。"
+  romaji = "tbd"
+  english = "Let's go home now."
+
+  [[activities.tokens]]
+  id = "ima-kara"
+
+    [activities.tokens.line]
+    kanji = "今から"
+    hiragana = "いまから"
+    romaji = "tbd"
+    english = "from now"
+
+  [[activities.tokens]]
+  id = "kaerou"
+
+    [activities.tokens.line]
+    kanji = "帰ろう。"
+    hiragana = "かえろう。"
+    romaji = "tbd"
+    english = "let's go home."
+
+[[activities]]
+id = "n4-46-think-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I am thinking of going to Japan next year."'
+solutionTokenIds = [ "rainen-nihon-ikou", "to-omotte-imasu" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "来年、日本へ行こうと思っています。"
+  hiragana = "らいねん、にほんへいこうとおもっています。"
+  romaji = "tbd"
+  english = "I am thinking of going to Japan next year."
+
+  [[activities.tokens]]
+  id = "rainen-nihon-ikou"
+
+    [activities.tokens.line]
+    kanji = "来年、日本へ行こう"
+    hiragana = "らいねん、にほんへいこう"
+    romaji = "tbd"
+    english = "next year, go to Japan"
+
+  [[activities.tokens]]
+  id = "to-omotte-imasu"
+
+    [activities.tokens.line]
+    kanji = "と思っています。"
+    hiragana = "とおもっています。"
+    romaji = "tbd"
+    english = "thinking of."
+
+[[activities]]
+id = "n4-46-car-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I am thinking of buying a new car."'
+solutionTokenIds = [ "atarashii-kuruma-kaou", "to-omotte-imasu" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "新しい車を買おうと思っています。"
+  hiragana = "あたらしいくるまをかおうとおもっています。"
+  romaji = "tbd"
+  english = "I am thinking of buying a new car."
+
+  [[activities.tokens]]
+  id = "atarashii-kuruma-kaou"
+
+    [activities.tokens.line]
+    kanji = "新しい車を買おう"
+    hiragana = "あたらしいくるまをかおう"
+    romaji = "tbd"
+    english = "buy a new car"
+
+  [[activities.tokens]]
+  id = "to-omotte-imasu"
+
+    [activities.tokens.line]
+    kanji = "と思っています。"
+    hiragana = "とおもっています。"
+    romaji = "tbd"
+    english = "thinking of."
+
+[[activities]]
+id = "n4-46-friend-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I am thinking of meeting my friend tomorrow."'
+solutionTokenIds = [ "ashita-tomodachi-aou", "to-omotte-imasu" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "明日、友達に会おうと思っています。"
+  hiragana = "あした、ともだちにあおうとおもっています。"
+  romaji = "tbd"
+  english = "I am thinking of meeting my friend tomorrow."
+
+  [[activities.tokens]]
+  id = "ashita-tomodachi-aou"
+
+    [activities.tokens.line]
+    kanji = "明日、友達に会おう"
+    hiragana = "あした、ともだちにあおう"
+    romaji = "tbd"
+    english = "tomorrow, meet friend"
+
+  [[activities.tokens]]
+  id = "to-omotte-imasu"
+
+    [activities.tokens.line]
+    kanji = "と思っています。"
+    hiragana = "とおもっています。"
+    romaji = "tbd"
+    english = "thinking of."
+
+[[activities]]
+id = "n4-46-study-more-builder"
+type = "sentence_builder"
+prompt = "Build_ \"Let's study Japanese more.\""
+solutionTokenIds = [ "motto-nihongo-benkyou", "shiyou" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "もっと日本語を勉強しよう。"
+  hiragana = "もっとにほんごをべんきょうしよう。"
+  romaji = "tbd"
+  english = "Let's study Japanese more."
+
+  [[activities.tokens]]
+  id = "motto-nihongo-benkyou"
+
+    [activities.tokens.line]
+    kanji = "もっと日本語を勉強"
+    hiragana = "もっとにほんごをべんきょう"
+    romaji = "tbd"
+    english = "study Japanese more"
+
+  [[activities.tokens]]
+  id = "shiyou"
+
+    [activities.tokens.line]
+    kanji = "しよう。"
+    hiragana = "しよう。"
+    romaji = "tbd"
+    english = "let's do."
+
+[[activities]]
+id = "n4-46-coffee-builder"
+type = "sentence_builder"
+prompt = "Build_ \"Let's drink coffee together.\""
+solutionTokenIds = [ "issho-ni-koohii", "nomou" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "一緒にコーヒーを飲もう。"
+  hiragana = "いっしょにこーひーをのもう。"
+  romaji = "tbd"
+  english = "Let's drink coffee together."
+
+  [[activities.tokens]]
+  id = "issho-ni-koohii"
+
+    [activities.tokens.line]
+    kanji = "一緒にコーヒーを"
+    hiragana = "いっしょにこーひーを"
+    romaji = "tbd"
+    english = "coffee together"
+
+  [[activities.tokens]]
+  id = "nomou"
+
+    [activities.tokens.line]
+    kanji = "飲もう。"
+    hiragana = "のもう。"
+    romaji = "tbd"
+    english = "let's drink."
+
+[[activities]]
+id = "n4-46-weekend-choice"
+type = "multiple_choice"
+prompt = "Which sentence is a casual suggestion to watch a movie this weekend?"
+
+  [[activities.options]]
+  id = "n4-46-weekend-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "週末、映画を見よう。"
+    hiragana = "しゅうまつ、えいがをみよう。"
+    romaji = "tbd"
+    english = "Let's watch a movie this weekend."
+
+  [[activities.options]]
+  id = "n4-46-weekend-distractor-1"
+  isCorrect = false
+  feedback = "This is a statement, not a suggestion."
+
+    [activities.options.choice]
+    kanji = "週末、映画を見ます。"
+    hiragana = "しゅうまつ、えいがをみます。"
+    romaji = "tbd"
+    english = "I will watch a movie this weekend."
+
+  [[activities.options]]
+  id = "n4-46-weekend-distractor-2"
+  isCorrect = false
+  feedback = "This is a desire, not a suggestion."
+
+    [activities.options.choice]
+    kanji = "週末、映画を見たいです。"
+    hiragana = "しゅうまつ、えいがをみたいです。"
+    romaji = "tbd"
+    english = "I want to watch a movie this weekend."
+
+[[grammarDetails]]
+pattern = "～おう/よう"
+meaning = "The volitional form, used for casual suggestions ('let's...') or expressing intention."
+
+  [grammarDetails.example]
+  kanji = "一緒に食べよう。"
+  hiragana = "いっしょにたべよう。"
+  romaji = "tbd"
+  english = "Let's eat together."
+
+[[grammarDetails]]
+pattern = "～ようと思っています"
+meaning = "Expresses a plan or intention that the speaker has been thinking about for a while."
+
+  [grammarDetails.example]
+  kanji = "来年、日本へ行こうと思っています。"
+  hiragana = "らいねん、にほんへいこうとおもっています。"
+  romaji = "tbd"
+  english = "I am thinking of going to Japan next year."
+
+[[practiceLines]]
+kanji = "一緒に食べよう。"
+hiragana = "いっしょにたべよう。"
+romaji = "tbd"
+english = "Let's eat together."
+
+[[practiceLines]]
+kanji = "明日、勉強しよう。"
+hiragana = "あした、べんきょうしよう。"
+romaji = "tbd"
+english = "Let's study tomorrow."
+
+[[practiceLines]]
+kanji = "一緒に遊びに行こう。"
+hiragana = "いっしょにあそびにいこう。"
+romaji = "tbd"
+english = "Let's go out to play together."
+
+[[practiceLines]]
+kanji = "今から帰ろう。"
+hiragana = "いまからかえろう。"
+romaji = "tbd"
+english = "Let's go home now."
+
+[[practiceLines]]
+kanji = "週末、映画を見よう。"
+hiragana = "しゅうまつ、えいがをみよう。"
+romaji = "tbd"
+english = "Let's watch a movie this weekend."
+
+[[practiceLines]]
+kanji = "来年、日本へ行こうと思っています。"
+hiragana = "らいねん、にほんへいこうとおもっています。"
+romaji = "tbd"
+english = "I am thinking of going to Japan next year."
+
+[[practiceLines]]
+kanji = "新しい車を買おうと思っています。"
+hiragana = "あたらしいくるまをかおうとおもっています。"
+romaji = "tbd"
+english = "I am thinking of buying a new car."
+
+[[practiceLines]]
+kanji = "明日、友達に会おうと思っています。"
+hiragana = "あした、ともだちにあおうとおもっています。"
+romaji = "tbd"
+english = "I am thinking of meeting my friend tomorrow."
+
+[[practiceLines]]
+kanji = "もっと日本語を勉強しよう。"
+hiragana = "もっとにほんごをべんきょうしよう。"
+romaji = "tbd"
+english = "Let's study Japanese more."
+
+[[practiceLines]]
+kanji = "一緒にコーヒーを飲もう。"
+hiragana = "いっしょにこーひーをのもう。"
+romaji = "tbd"
+english = "Let's drink coffee together."

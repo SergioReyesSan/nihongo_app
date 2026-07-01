@@ -1,0 +1,539 @@
+id = "N5-61"
+level = "N5"
+title = "Body Parts (体の部分)"
+scenario = "Expressing physical pain or discomfort in various parts of the body."
+canDoStatements = [
+  "Express that a specific body part is hurting using (~ga itai desu)."
+]
+culturalNotes = [
+  "When expressing pain to a doctor, using the (~ga itai desu) pattern is the standard polite way."
+]
+grammarPoints = [ "～が痛いです" ]
+
+[[vocabulary]]
+kanji = "頭"
+hiragana = "あたま"
+romaji = "atama"
+english = "head"
+
+[[vocabulary]]
+kanji = "目"
+hiragana = "め"
+romaji = "me"
+english = "eye"
+
+[[vocabulary]]
+kanji = "耳"
+hiragana = "みみ"
+romaji = "mimi"
+english = "ear"
+
+[[vocabulary]]
+kanji = "口"
+hiragana = "くち"
+romaji = "kuchi"
+english = "mouth"
+
+[[vocabulary]]
+kanji = "鼻"
+hiragana = "はな"
+romaji = "hana"
+english = "nose"
+
+[[vocabulary]]
+kanji = "肩"
+hiragana = "かた"
+romaji = "kata"
+english = "shoulder"
+
+[[vocabulary]]
+kanji = "手"
+hiragana = "て"
+romaji = "te"
+english = "hand"
+
+[[vocabulary]]
+kanji = "足"
+hiragana = "あし"
+romaji = "ashi"
+english = "leg/foot"
+
+[[vocabulary]]
+kanji = "お腹"
+hiragana = "おなか"
+romaji = "o hara"
+english = "stomach"
+
+[[vocabulary]]
+kanji = "背中"
+hiragana = "せなか"
+romaji = "senaka"
+english = "back"
+
+[[vocabulary]]
+kanji = "痛い"
+hiragana = "いたい"
+romaji = "itai"
+english = "painful/hurting"
+
+[[vocabulary]]
+kanji = "が"
+hiragana = "が"
+romaji = "ga"
+english = "(subject marker)"
+
+[[activities]]
+id = "n5-61-head-choice"
+type = "multiple_choice"
+prompt = 'How do you say "My head hurts?"'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "頭が痛いです。"
+    hiragana = "あたまがいたいです。"
+    romaji = "atama ga itai desu."
+    english = "My head hurts."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. Use が (ga) to indicate the part that is hurting."
+
+    [activities.options.choice]
+    kanji = "頭を痛いです。"
+    hiragana = "あたまをいたいです。"
+    romaji = "atama wo itai desu."
+    english = "I hurt my head."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. While grammatically possible in some contexts, が (ga) is more natural for describing physical symptoms."
+
+    [activities.options.choice]
+    kanji = "頭は痛いです。"
+    hiragana = "あたまはいたいです。"
+    romaji = "atama ha itai desu."
+    english = "As for the head, it is painful."
+
+[[activities]]
+id = "n5-61-stomach-builder"
+type = "sentence_builder"
+prompt = 'Build "My stomach hurts."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "お腹が痛いです。"
+  hiragana = "おなかがいたいです。"
+  romaji = "o hara ga itai desu."
+  english = "My stomach hurts."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "お腹が"
+    hiragana = "おなかが"
+    romaji = "o hara ga"
+    english = "stomach (subject)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "痛いです。"
+    hiragana = "いたいです。"
+    romaji = "itai desu."
+    english = "hurts."
+
+[[activities]]
+id = "n5-61-hand-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "My hand hurts."'
+
+  [activities.target]
+  kanji = "手が痛いです。"
+  hiragana = "てがいたいです。"
+  romaji = "tega itai desu."
+  english = "My hand hurts."
+
+  [activities.beforeGap]
+  kanji = "手"
+  hiragana = "て"
+  romaji = "te"
+  english = "hand"
+
+  [activities.afterGap]
+  kanji = "痛いです。"
+  hiragana = "いたいです。"
+  romaji = "itai desu."
+  english = "hurts."
+
+  [[activities.choices]]
+  id = "n5-61-p1-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "が (ga) marks the subject of the sentence (the body part)."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-61-p1-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-61-p1-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-61-eye-choice"
+type = "multiple_choice"
+prompt = 'Which one means "My eyes hurt?"'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "目が痛いです。"
+    hiragana = "めがいたいです。"
+    romaji = "me ga itai desu."
+    english = "My eyes hurt."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. Use が (ga) for symptoms."
+
+    [activities.options.choice]
+    kanji = "目を痛いです。"
+    hiragana = "めをいたいです。"
+    romaji = "me wo itai desu."
+    english = "I hurt my eyes."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. This is too informal for most polite situations."
+
+    [activities.options.choice]
+    kanji = "目が痛い。"
+    hiragana = "めがいたい。"
+    romaji = "me ga itai."
+    english = "My eyes hurt (informal)."
+
+[[activities]]
+id = "n5-61-shoulder-builder"
+type = "sentence_builder"
+prompt = 'Build "My shoulder hurts."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "肩が痛いです。"
+  hiragana = "かたがいたいです。"
+  romaji = "kata ga itai desu."
+  english = "My shoulder hurts."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "肩が"
+    hiragana = "かたが"
+    romaji = "kata ga"
+    english = "shoulder (subject)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "痛いです。"
+    hiragana = "いたいです。"
+    romaji = "itai desu."
+    english = "hurts."
+
+[[activities]]
+id = "n5-61-leg-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "My leg hurts."'
+
+  [activities.target]
+  kanji = "足が痛いです。"
+  hiragana = "あしがいたいです。"
+  romaji = "ashi ga itai desu."
+  english = "My leg hurts."
+
+  [activities.beforeGap]
+  kanji = "足"
+  hiragana = "あし"
+  romaji = "ashi"
+  english = "leg/foot"
+
+  [activities.afterGap]
+  kanji = "痛いです。"
+  hiragana = "いたいです。"
+  romaji = "itai desu."
+  english = "hurts."
+
+  [[activities.choices]]
+  id = "n5-61-p2-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-61-p2-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-61-p2-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に (ni) marks a location or time."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-61-ear-choice"
+type = "multiple_choice"
+prompt = 'Which sentence means "My ears hurt?"'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "耳が痛いです。"
+    hiragana = "みみがいたいです。"
+    romaji = "mimi ga itai desu."
+    english = "My ears hurt."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. が (ga) is more natural here."
+
+    [activities.options.choice]
+    kanji = "耳は痛いです。"
+    hiragana = "みみはいたいです。"
+    romaji = "mimi ha itai desu."
+    english = "As for the ears, they are painful."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. This is past tense and informal."
+
+    [activities.options.choice]
+    kanji = "耳が痛かった。"
+    hiragana = "みみがいたかった。"
+    romaji = "mimi ga itaka tta."
+    english = "My ears hurt (past, informal)."
+
+[[activities]]
+id = "n5-61-back-builder"
+type = "sentence_builder"
+prompt = 'Build "My back hurts."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "背中が痛いです。"
+  hiragana = "せなかがいたいです。"
+  romaji = "senaka ga itai desu."
+  english = "My back hurts."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "背中が"
+    hiragana = "せなかが"
+    romaji = "senaka ga"
+    english = "back (subject)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "痛いです。"
+    hiragana = "いたいです。"
+    romaji = "itai desu."
+    english = "hurts."
+
+[[activities]]
+id = "n5-61-nose-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "My nose hurts."'
+
+  [activities.target]
+  kanji = "鼻が痛いです。"
+  hiragana = "はながいたいです。"
+  romaji = "hana ga itai desu."
+  english = "My nose hurts."
+
+  [activities.beforeGap]
+  kanji = "鼻"
+  hiragana = "はな"
+  romaji = "hana"
+  english = "nose"
+
+  [activities.afterGap]
+  kanji = "痛いです。"
+  hiragana = "いたいです。"
+  romaji = "itai desu."
+  english = "hurts."
+
+  [[activities.choices]]
+  id = "n5-61-p3-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-61-p3-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-61-p3-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に (ni) marks a location or time."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-61-mouth-choice"
+type = "multiple_choice"
+prompt = 'Which one means "My mouth hurts?"'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "口が痛いです。"
+    hiragana = "くちがいたいです。"
+    romaji = "kuchi ga itai desu."
+    english = "My mouth hurts."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. Use が (ga) for symptoms."
+
+    [activities.options.choice]
+    kanji = "口は痛いです。"
+    hiragana = "くちはいたいです。"
+    romaji = "kuchi ha itai desu."
+    english = "As for the mouth, it is painful."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. This is too informal."
+
+    [activities.options.choice]
+    kanji = "口が痛い。"
+    hiragana = "くちがいたい。"
+    romaji = "kuchi ga itai."
+    english = "My mouth hurts (informal)."
+
+[[grammarDetails]]
+pattern = "～が痛いです"
+meaning = "(Something) hurts / is painful"
+
+  [grammarDetails.example]
+  kanji = "頭が痛いです。"
+  hiragana = "あたまがいたいです。"
+  romaji = "atama ga itai desu."
+  english = "My head hurts."
+
+[[practiceLines]]
+kanji = "頭が痛いです。"
+hiragana = "あたまがいたいです。"
+romaji = "atama ga itai desu."
+english = "My head hurts."
+
+[[practiceLines]]
+kanji = "目が痛いです。"
+hiragana = "めがいたいです。"
+romaji = "me ga itai desu."
+english = "My eyes hurt."
+
+[[practiceLines]]
+kanji = "耳が痛いです。"
+hiragana = "みみがいたいです。"
+romaji = "mimi ga itai desu."
+english = "My ears hurt."
+
+[[practiceLines]]
+kanji = "口が痛いです。"
+hiragana = "くちがいたいです。"
+romaji = "kuchi ga itai desu."
+english = "My mouth hurts."
+
+[[practiceLines]]
+kanji = "鼻が痛いです。"
+hiragana = "はながいたいです。"
+romaji = "hana ga itai desu."
+english = "My nose hurts."
+
+[[practiceLines]]
+kanji = "肩が痛いです。"
+hiragana = "かたがいたいです。"
+romaji = "kata ga itai desu."
+english = "My shoulder hurts."
+
+[[practiceLines]]
+kanji = "手が痛いです。"
+hiragana = "てがいたいです。"
+romaji = "tega itai desu."
+english = "My hand hurts."
+
+[[practiceLines]]
+kanji = "足が痛いです。"
+hiragana = "あしがいたいです。"
+romaji = "ashi ga itai desu."
+english = "My leg/foot hurts."
+
+[[practiceLines]]
+kanji = "お腹が痛いです。"
+hiragana = "おなかがいたいです。"
+romaji = "o hara ga itai desu."
+english = "My stomach hurts."
+
+[[practiceLines]]
+kanji = "背中が痛いです。"
+hiragana = "せなかがいたいです。"
+romaji = "senaka ga itai desu."
+english = "My back hurts."

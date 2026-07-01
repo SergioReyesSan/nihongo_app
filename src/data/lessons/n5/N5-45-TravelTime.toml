@@ -1,0 +1,485 @@
+id = "N5-45"
+level = "N5"
+title = "Travel Time (移動時間)"
+scenario = "Discussing how long it takes to get to a destination."
+canDoStatements = [
+  "State the duration of travel.",
+  "Use \"minutes\" and \"hours\" correctly."
+]
+culturalNotes = [
+  "Japanese people are very punctual, so understanding travel time is crucial."
+]
+grammarPoints = [ "～かかります" ]
+
+[[vocabulary]]
+kanji = "分"
+hiragana = "ふん/ぷん"
+romaji = "fun"
+english = "minute"
+
+[[vocabulary]]
+kanji = "時間"
+hiragana = "じかん"
+romaji = "jikan"
+english = "hour; time"
+
+[[vocabulary]]
+kanji = "かかる"
+hiragana = "かかる"
+romaji = "kakaru"
+english = "to take (time/money)"
+
+[[vocabulary]]
+kanji = "近い"
+hiragana = "ちかい"
+romaji = "chikai"
+english = "near; close"
+
+[[vocabulary]]
+kanji = "遠い"
+hiragana = "とおい"
+romaji = "tooi"
+english = "far"
+
+[[vocabulary]]
+kanji = "歩く"
+hiragana = "あるく"
+romaji = "aruku"
+english = "to walk"
+
+[[vocabulary]]
+kanji = "行く"
+hiragana = "いく"
+romaji = "iku"
+english = "to go"
+
+[[vocabulary]]
+kanji = "駅から"
+hiragana = "えきから"
+romaji = "eki kara"
+english = "from the station"
+
+[[vocabulary]]
+kanji = "まで"
+hiragana = "まで"
+romaji = "made"
+english = "until; to"
+
+[[vocabulary]]
+kanji = "どのくらい"
+hiragana = "どのくらい"
+romaji = "donokurai"
+english = "how long; how much"
+
+[[activities]]
+id = "n5-45-duration-choice"
+type = "multiple_choice"
+prompt = 'Choose the correct word for "minute".'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct! 分 (fun) is minute."
+
+    [activities.options.choice]
+    kanji = "分"
+    hiragana = "ふん"
+    romaji = "fun"
+    english = "minute"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. 時間 (jikan) is hour."
+
+    [activities.options.choice]
+    kanji = "時間"
+    hiragana = "じかん"
+    romaji = "jikan"
+    english = "hour"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. 歩く (aruku) is to walk."
+
+    [activities.options.choice]
+    kanji = "歩く"
+    hiragana = "あるく"
+    romaji = "aruku"
+    english = "to walk"
+
+[[activities]]
+id = "n5-45-near-far-choice"
+type = "multiple_choice"
+prompt = 'Which one means "far"?'
+
+  [[activities.options]]
+  id = "opt-far-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "遠い"
+    hiragana = "とおい"
+    romaji = "tooi"
+    english = "far"
+
+  [[activities.options]]
+  id = "opt-far-distractor-1"
+  isCorrect = false
+  feedback = "That means near."
+
+    [activities.options.choice]
+    kanji = "近い"
+    hiragana = "ちかい"
+    romaji = "chikai"
+    english = "near"
+
+  [[activities.options]]
+  id = "opt-far-distractor-2"
+  isCorrect = false
+  feedback = "That means wide."
+
+    [activities.options.choice]
+    kanji = "広い"
+    hiragana = "ひろい"
+    romaji = "hiroi"
+    english = "wide"
+
+[[activities]]
+id = "n5-45-walk-builder"
+type = "sentence_builder"
+prompt = "Build_  I walk."
+solutionTokenIds = [ "t1" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "歩きます。"
+  hiragana = "あるきます。"
+  romaji = "aruki masu."
+  english = "I walk."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "歩きます。"
+    hiragana = "あるきます。"
+    romaji = "aruki masu."
+    english = "walk."
+
+[[activities]]
+id = "n5-45-how-long-choice"
+type = "multiple_choice"
+prompt = 'How do you ask "How long does it take?"'
+
+  [[activities.options]]
+  id = "n5-45-howlong-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "どのくらいかかりますか。"
+    hiragana = "どのくらいかかりますか。"
+    romaji = "donokuraikakarimasuka."
+    english = "How long does it take?"
+
+  [[activities.options]]
+  id = "n5-45-howlong-distractor-1"
+  isCorrect = false
+  feedback = "That asks for the time."
+
+    [activities.options.choice]
+    kanji = "何時ですか。"
+    hiragana = "なんじですか。"
+    romaji = "nanji desuka."
+    english = "What time is it?"
+
+  [[activities.options]]
+  id = "n5-45-howlong-distractor-2"
+  isCorrect = false
+  feedback = "That asks for the price."
+
+    [activities.options.choice]
+    kanji = "いくらですか。"
+    hiragana = "いくらですか。"
+    romaji = "ikuradesuka."
+    english = "How much is it?"
+
+[[activities]]
+id = "n5-45-ten-minutes-builder"
+type = "sentence_builder"
+prompt = "Build_  It takes ten minutes."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "十分かかります。"
+  hiragana = "じゅっぷんかかります。"
+  romaji = "juubun kakarimasu."
+  english = "It takes ten minutes."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "十分"
+    hiragana = "じゅっぷん"
+    romaji = "juubun"
+    english = "ten minutes"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "かかります。"
+    hiragana = "かかります。"
+    romaji = "kakarimasu."
+    english = "takes."
+
+[[activities]]
+id = "n5-45-station-near-choice"
+type = "multiple_choice"
+prompt = 'Choose "It is near from the station."'
+
+  [[activities.options]]
+  id = "n5-45-station-near-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "駅から近いです。"
+    hiragana = "えきからちかいです。"
+    romaji = "eki kara chikai desu."
+    english = "It is near from the station."
+
+  [[activities.options]]
+  id = "n5-45-station-near-distractor-1"
+  isCorrect = false
+  feedback = 'This says "far".'
+
+    [activities.options.choice]
+    kanji = "駅から遠いです。"
+    hiragana = "えきからとおいです。"
+    romaji = "eki kara tooi desu."
+    english = "It is far from the station."
+
+  [[activities.options]]
+  id = "n5-45-station-near-distractor-2"
+  isCorrect = false
+  feedback = "This describes the action of walking."
+
+    [activities.options.choice]
+    kanji = "駅から歩きます。"
+    hiragana = "えきからあるきます。"
+    romaji = "eki kara aruki masu."
+    english = "I walk from the station."
+
+[[activities]]
+id = "n5-45-one-hour-builder"
+type = "sentence_builder"
+prompt = "Build_  It takes one hour."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "一時間かかります。"
+  hiragana = "いちじかんかかります。"
+  romaji = "ichijikan kakarimasu."
+  english = "It takes one hour."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "一時間"
+    hiragana = "いちじかん"
+    romaji = "ichijikan"
+    english = "one hour"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "かかります。"
+    hiragana = "かかります。"
+    romaji = "kakarimasu."
+    english = "takes."
+
+[[activities]]
+id = "n5-45-walk-to-house-choice"
+type = "multiple_choice"
+prompt = 'Choose "I walk to my house."'
+
+  [[activities.options]]
+  id = "n5-45-walk-house-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "家まで歩きます。"
+    hiragana = "いえまであるきます。"
+    romaji = "ie made aruki masu."
+    english = "I walk to my house."
+
+  [[activities.options]]
+  id = "n5-45-walk-house-distractor-1"
+  isCorrect = false
+  feedback = 'This says "go", not "walk".'
+
+    [activities.options.choice]
+    kanji = "家にいきます。"
+    hiragana = "いえにいきます。"
+    romaji = "ie niikimasu."
+    english = "I go to my house."
+
+  [[activities.options]]
+  id = "n5-45-walk-house-distractor-2"
+  isCorrect = false
+  feedback = 'This says "from", not "to".'
+
+    [activities.options.choice]
+    kanji = "家から歩きます。"
+    hiragana = "いえからあるきます。"
+    romaji = "ie kara aruki masu."
+    english = "I walk from my house."
+
+[[activities]]
+id = "n5-45-twenty-mins-builder"
+type = "sentence_builder"
+prompt = "Build_  It takes twenty minutes."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "二十分かかります。"
+  hiragana = "にじゅっぷんかかります。"
+  romaji = "nijuu waka karimasu."
+  english = "It takes twenty minutes."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "二十分"
+    hiragana = "にじゅっぷん"
+    romaji = "nijuu fun"
+    english = "twenty minutes"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "かかります。"
+    hiragana = "かかります。"
+    romaji = "kakarimasu."
+    english = "takes."
+
+[[activities]]
+id = "n5-45-walking-choice"
+type = "multiple_choice"
+prompt = 'How do you say "I go on foot"?'
+
+  [[activities.options]]
+  id = "n5-45-walking-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "歩いて行きます。"
+    hiragana = "あるいていきます。"
+    romaji = "arui te iki masu."
+    english = "I go on foot."
+
+  [[activities.options]]
+  id = "n5-45-walking-distractor-1"
+  isCorrect = false
+  feedback = 'This just means "I walk".'
+
+    [activities.options.choice]
+    kanji = "歩きます。"
+    hiragana = "あるきます。"
+    romaji = "aruki masu."
+    english = "I walk."
+
+  [[activities.options]]
+  id = "n5-45-walking-distractor-2"
+  isCorrect = false
+  feedback = "This doesn't say \"on foot\"."
+
+    [activities.options.choice]
+    kanji = "駅から行きます。"
+    hiragana = "えきからいきます。"
+    romaji = "eki kara iki masu."
+    english = "I go from the station."
+
+[[grammarDetails]]
+pattern = "～分かかります"
+meaning = "It takes ~ minutes."
+
+  [grammarDetails.example]
+  kanji = "十分かかります。"
+  hiragana = "じゅっぷんかかります。"
+  romaji = "juubun kakarimasu."
+  english = "It takes ten minutes."
+
+[[practiceLines]]
+kanji = "十分かかります。"
+hiragana = "じゅっぷんかかります。"
+romaji = "juubun kakarimasu."
+english = "It takes ten minutes."
+
+[[practiceLines]]
+kanji = "一時間かかります。"
+hiragana = "いちじかんかかります。"
+romaji = "ichijikan kakarimasu."
+english = "It takes one hour."
+
+[[practiceLines]]
+kanji = "駅から近いです。"
+hiragana = "えきからちかいです。"
+romaji = "eki kara chikai desu."
+english = "It is near from the station."
+
+[[practiceLines]]
+kanji = "駅から遠いです。"
+hiragana = "えきからとおいです。"
+romaji = "eki kara tooi desu."
+english = "It is far from the station."
+
+[[practiceLines]]
+kanji = "歩いて行きます。"
+hiragana = "あるいていきます。"
+romaji = "arui te iki masu."
+english = "I go on foot."
+
+[[practiceLines]]
+kanji = "どのくらいかかりますか。"
+hiragana = "どのくらいかかりますか。"
+romaji = "donokuraikakarimasuka."
+english = "How long does it take?"
+
+[[practiceLines]]
+kanji = "五分かかります。"
+hiragana = "ごふんかかります。"
+romaji = "gobu kakarimasu."
+english = "It takes five minutes."
+
+[[practiceLines]]
+kanji = "二十分かかります。"
+hiragana = "にじゅっぷんかかります。"
+romaji = "nijuu waka karimasu."
+english = "It takes twenty minutes."
+
+[[practiceLines]]
+kanji = "家まで歩きます。"
+hiragana = "いえまであるきます。"
+romaji = "ie made aruki masu."
+english = "I walk to my house."
+
+[[practiceLines]]
+kanji = "駅から歩いて行きます。"
+hiragana = "えきからあるいていきます。"
+romaji = "eki kara arui te iki masu."
+english = "I go from the station on foot."

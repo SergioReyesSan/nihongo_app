@@ -1,0 +1,538 @@
+id = "N5-95"
+level = "N5"
+title = "Emergency Review (緊急時の復習)"
+scenario = "You are in an emergency situation and need to ask for help or find a location."
+canDoStatements = [
+  "Use polite requests to ask for help.",
+  "Ask for the location of important places."
+]
+culturalNotes = [
+  "In an emergency, being clear and polite with (Sumimasen) can help you get attention quickly."
+]
+grammarPoints = [ "～をください", "～はどこですか" ]
+
+[[vocabulary]]
+kanji = "助けて"
+hiragana = "たすけて"
+romaji = "tasuke te"
+english = "help"
+
+[[vocabulary]]
+kanji = "水"
+hiragana = "みず"
+romaji = "mizu"
+english = "water"
+
+[[vocabulary]]
+kanji = "病院"
+hiragana = "びょういん"
+romaji = "byouin"
+english = "hospital"
+
+[[vocabulary]]
+kanji = "警察"
+hiragana = "けいさつ"
+romaji = "keisatsu"
+english = "police"
+
+[[vocabulary]]
+kanji = "ここ"
+hiragana = "ここ"
+romaji = "koko"
+english = "here"
+
+[[vocabulary]]
+kanji = "どこ"
+hiragana = "どこ"
+romaji = "doko"
+english = "where"
+
+[[vocabulary]]
+kanji = "ください"
+hiragana = "ください"
+romaji = "kudasai"
+english = "please"
+
+[[vocabulary]]
+kanji = "助けてください"
+hiragana = "たすけてください"
+romaji = "tasuke tekudasai"
+english = "Please help me"
+
+[[vocabulary]]
+kanji = "薬"
+hiragana = "くすり"
+romaji = "kusuri"
+english = "medicine"
+
+[[vocabulary]]
+kanji = "電話"
+hiragana = "でんわ"
+romaji = "denwa"
+english = "telephone"
+
+[[activities]]
+id = "n5-95-help-choice"
+type = "multiple_choice"
+prompt = "Which phrase means (Please help me)?"
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "助けてください。"
+    hiragana = "たすけてください。"
+    romaji = "tasuke tekudasai."
+    english = "Please help me."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "This means please give me water."
+
+    [activities.options.choice]
+    kanji = "水をください。"
+    hiragana = "みずをください。"
+    romaji = "mizu wokudasai."
+    english = "Please give me water."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "This asks for a location."
+
+    [activities.options.choice]
+    kanji = "病院はどこですか。"
+    hiragana = "びょういんはどこですか。"
+    romaji = "byouin hadokodesuka."
+    english = "Where is the hospital?"
+
+[[activities]]
+id = "n5-95-water-builder"
+type = "sentence_builder"
+prompt = "Build the sentence (Please give me water.)"
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "水をください。"
+  hiragana = "みずをください。"
+  romaji = "mizu wokudasai."
+  english = "Please give me water."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "水を"
+    hiragana = "みずを"
+    romaji = "mizu wo"
+    english = "water (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "ください。"
+    hiragana = "ください。"
+    romaji = "kudasai."
+    english = "please."
+
+[[activities]]
+id = "n5-95-hospital-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for (病院 ( ) どこですか。)"
+
+  [activities.target]
+  kanji = "病院はどこですか。"
+  hiragana = "びょういんはどこですか。"
+  romaji = "byouin hadokodesuka."
+  english = "Where is the hospital?"
+
+  [activities.beforeGap]
+  kanji = "病院"
+  hiragana = "びょういん"
+  romaji = "byouin"
+  english = "hospital"
+
+  [activities.afterGap]
+  kanji = "どこですか。"
+  hiragana = "どこですか。"
+  romaji = "dokodesuka."
+  english = "where is it?"
+
+  [[activities.choices]]
+  id = "n5-95-hospital-sniper-choice-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-95-hospital-sniper-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-95-hospital-sniper-choice-2"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-95-medicine-builder"
+type = "sentence_builder"
+prompt = "Build the sentence (Please give me medicine.)"
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "薬をください。"
+  hiragana = "くすりをください。"
+  romaji = "kusuri wokudasai."
+  english = "Please give me medicine."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "薬を"
+    hiragana = "くすりを"
+    romaji = "kusuri wo"
+    english = "medicine (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "ください。"
+    hiragana = "ください。"
+    romaji = "kudasai."
+    english = "please."
+
+[[activities]]
+id = "n5-95-police-choice"
+type = "multiple_choice"
+prompt = "Which sentence means (Where is the police station)?"
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "警察はどこですか。"
+    hiragana = "けいさつはどこですか。"
+    romaji = "keisatsu hadokodesuka."
+    english = "Where is the police station?"
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "This means there is a policeman."
+
+    [activities.options.choice]
+    kanji = "警察がいます。"
+    hiragana = "けいさつがいます。"
+    romaji = "keisatsu gaimasu."
+    english = "There is a policeman."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "This is grammatically correct but makes no sense in this context."
+
+    [activities.options.choice]
+    kanji = "警察をください。"
+    hiragana = "けいさつをください。"
+    romaji = "keisatsu wokudasai."
+    english = "Please give me a policeman."
+
+[[activities]]
+id = "n5-95-telephone-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for (電話 ( ) ください。)"
+
+  [activities.target]
+  kanji = "電話をください。"
+  hiragana = "でんわをください。"
+  romaji = "denwa wokudasai."
+  english = "Please give me a telephone."
+
+  [activities.beforeGap]
+  kanji = "電話"
+  hiragana = "でんわ"
+  romaji = "denwa"
+  english = "telephone"
+
+  [activities.afterGap]
+  kanji = "ください。"
+  hiragana = "ください。"
+  romaji = "kudasai."
+  english = "please."
+
+  [[activities.choices]]
+  id = "n5-95-telephone-sniper-choice-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-95-telephone-sniper-choice-1"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-95-telephone-sniper-choice-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に is for time or direction."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-95-where-is-choice"
+type = "multiple_choice"
+prompt = "Which word means (Where)?"
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "どこ"
+    hiragana = "どこ"
+    romaji = "doko"
+    english = "where"
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "This means here."
+
+    [activities.options.choice]
+    kanji = "ここ"
+    hiragana = "ここ"
+    romaji = "koko"
+    english = "here"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "This means who."
+
+    [activities.options.choice]
+    kanji = "だれ"
+    hiragana = "だれ"
+    romaji = "dare"
+    english = "who"
+
+[[activities]]
+id = "n5-95-emergency-builder"
+type = "sentence_builder"
+prompt = "Build the sentence (Excuse me, please help me.)"
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "すみません、助けてください。"
+  hiragana = "すみません、たすけてください。"
+  romaji = "sumimasen , tasuke tekudasai."
+  english = "Excuse me, please help me."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "すみません、"
+    hiragana = "すみません、"
+    romaji = "sumimasen ,"
+    english = "excuse me,"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "助けてください。"
+    hiragana = "たすけてください。"
+    romaji = "tasuke tekudasai."
+    english = "please help me."
+
+[[activities]]
+id = "n5-95-water-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for (水 ( ) ください。)"
+
+  [activities.target]
+  kanji = "水をください。"
+  hiragana = "みずをください。"
+  romaji = "mizu wokudasai."
+  english = "Please give me water."
+
+  [activities.beforeGap]
+  kanji = "水"
+  hiragana = "みず"
+  romaji = "mizu"
+  english = "water"
+
+  [activities.afterGap]
+  kanji = "ください。"
+  hiragana = "ください。"
+  romaji = "kudasai."
+  english = "please."
+
+  [[activities.choices]]
+  id = "n5-95-water-sniper-choice-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-95-water-sniper-choice-1"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-95-water-sniper-choice-2"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-95-medicine-choice"
+type = "multiple_choice"
+prompt = "Which sentence means (Please give me medicine)?"
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "薬をください。"
+    hiragana = "くすりをください。"
+    romaji = "kusuri wokudasai."
+    english = "Please give me medicine."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "This asks for the location."
+
+    [activities.options.choice]
+    kanji = "薬はどこですか。"
+    hiragana = "くすりはどこですか。"
+    romaji = "kusuri hadokodesuka."
+    english = "Where is the medicine?"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "います is for living things."
+
+    [activities.options.choice]
+    kanji = "薬がいます。"
+    hiragana = "くすりがいます。"
+    romaji = "kusuri gaimasu."
+    english = "There is medicine (living)."
+
+[[grammarDetails]]
+pattern = "～をください"
+meaning = "Please give me (something)."
+
+  [grammarDetails.example]
+  kanji = "水をください。"
+  hiragana = "みずをください。"
+  romaji = "mizu wokudasai."
+  english = "Please give me water."
+
+[[grammarDetails]]
+pattern = "～はどこですか"
+meaning = "Where is (something)?"
+
+  [grammarDetails.example]
+  kanji = "病院はどこですか。"
+  hiragana = "びょういんはどこですか。"
+  romaji = "byouin hadokodesuka."
+  english = "Where is the hospital?"
+
+[[practiceLines]]
+kanji = "助けてください。"
+hiragana = "たすけてください。"
+romaji = "tasuke tekudasai."
+english = "Please help me."
+
+[[practiceLines]]
+kanji = "水をください。"
+hiragana = "みずをください。"
+romaji = "mizu wokudasai."
+english = "Please give me water."
+
+[[practiceLines]]
+kanji = "病院はどこですか。"
+hiragana = "びょういんはどこですか。"
+romaji = "byouin hadokodesuka."
+english = "Where is the hospital?"
+
+[[practiceLines]]
+kanji = "警察はどこですか。"
+hiragana = "けいさつはどこですか。"
+romaji = "keisatsu hadokodesuka."
+english = "Where is the police station?"
+
+[[practiceLines]]
+kanji = "薬をください。"
+hiragana = "くすりをください。"
+romaji = "kusuri wokudasai."
+english = "Please give me medicine."
+
+[[practiceLines]]
+kanji = "電話をください。"
+hiragana = "でんわをください。"
+romaji = "denwa wokudasai."
+english = "Please give me a telephone."
+
+[[practiceLines]]
+kanji = "ここはどこですか。"
+hiragana = "ここはどこですか。"
+romaji = "kokohadokodesuka."
+english = "Where is this place?"
+
+[[practiceLines]]
+kanji = "すみません、助けてください。"
+hiragana = "すみません、たすけてください。"
+romaji = "sumimasen , tasuke tekudasai."
+english = "Excuse me, please help me."
+
+[[practiceLines]]
+kanji = "トイレはどこですか。"
+hiragana = "トイレはどこですか。"
+romaji = "toire hadokodesuka."
+english = "Where is the toilet?"
+
+[[practiceLines]]
+kanji = "水はどこですか。"
+hiragana = "みずはどこですか。"
+romaji = "mizu hadokodesuka."
+english = "Where is the water?"

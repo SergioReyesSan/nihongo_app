@@ -1,0 +1,545 @@
+id = "N5-64"
+level = "N5"
+title = "Doctor Appointment Basics (病院の予約)"
+scenario = "Checking availability for a doctor's appointment or a specific time slot."
+canDoStatements = [
+  "Check if a time, day, or place is available/free using (~wa aite imasu ka)."
+]
+culturalNotes = [
+  "When making an appointment, it's common to ask about specific availability for a preferred time."
+]
+grammarPoints = [ "～は空いていますか" ]
+
+[[vocabulary]]
+kanji = "予約"
+hiragana = "よやく"
+romaji = "yoyaku"
+english = "appointment/reservation"
+
+[[vocabulary]]
+kanji = "病院"
+hiragana = "びょういん"
+romaji = "byouin"
+english = "hospital"
+
+[[vocabulary]]
+kanji = "今日"
+hiragana = "きょう"
+romaji = "kyou"
+english = "today"
+
+[[vocabulary]]
+kanji = "明日"
+hiragana = "あした"
+romaji = "ashita"
+english = "tomorrow"
+
+[[vocabulary]]
+kanji = "午前"
+hiragana = "ごぜん"
+romaji = "gozen"
+english = "morning (AM)"
+
+[[vocabulary]]
+kanji = "午後"
+hiragana = "ごご"
+romaji = "gogo"
+english = "afternoon (PM)"
+
+[[vocabulary]]
+kanji = "一時"
+hiragana = "いちじ"
+romaji = "ichiji"
+english = "1 o'clock"
+
+[[vocabulary]]
+kanji = "時間"
+hiragana = "じかん"
+romaji = "jikan"
+english = "time"
+
+[[vocabulary]]
+kanji = "土曜日"
+hiragana = "どようび"
+romaji = "doyoubi"
+english = "Saturday"
+
+[[vocabulary]]
+kanji = "日曜日"
+hiragana = "にちようび"
+romaji = "nichiyoubi"
+english = "Sunday"
+
+[[vocabulary]]
+kanji = "空く"
+hiragana = "あく"
+romaji = "aku"
+english = "to become free/vacant"
+
+[[vocabulary]]
+kanji = "は"
+hiragana = "は"
+romaji = "ha"
+english = "(topic marker)"
+
+[[vocabulary]]
+kanji = "か"
+hiragana = "か"
+romaji = "ka"
+english = "(question marker)"
+
+[[activities]]
+id = "n5-64-yoyaku-choice"
+type = "multiple_choice"
+prompt = 'How do you say "Is the appointment available?"'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "予約は空いていますか。"
+    hiragana = "よやくはあいていますか。"
+    romaji = "yoyaku ha ai teimasuka."
+    english = "Is the appointment available?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. Use は (wa) to mark the topic."
+
+    [activities.options.choice]
+    kanji = "予約を空いていますか。"
+    hiragana = "よやくをあいていますか。"
+    romaji = "yoyaku wo ai teimasuka."
+    english = "Is the appointment available? (incorrect particle)"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. While が (ga) can be used, は (wa) is the standard way to ask about the topic."
+
+    [activities.options.choice]
+    kanji = "予約が空いていますか。"
+    hiragana = "よやくがあいていますか。"
+    romaji = "yoyaku ga ai teimasuka."
+    english = "Is the appointment available? (grammatically okay, but は is more common for topic)"
+
+[[activities]]
+id = "n5-64-byouin-builder"
+type = "sentence_builder"
+prompt = 'Build "Is the hospital available?"'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "病院は空いていますか。"
+  hiragana = "びょういんはあいていますか。"
+  romaji = "byouin ha ai teimasuka."
+  english = "Is the hospital available?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "病院は"
+    hiragana = "びょういんは"
+    romaji = "byouin ha"
+    english = "hospital (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "空いていますか。"
+    hiragana = "あいていますか。"
+    romaji = "ai teimasuka."
+    english = "is it available?"
+
+[[activities]]
+id = "n5-64-today-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "Is today available?"'
+
+  [activities.target]
+  kanji = "今日は空いていますか。"
+  hiragana = "きょうはあいていますか。"
+  romaji = "konnichiha ai teimasuka."
+  english = "Is today available?"
+
+  [activities.beforeGap]
+  kanji = "今日"
+  hiragana = "きょう"
+  romaji = "kyou"
+  english = "today"
+
+  [activities.afterGap]
+  kanji = "空いていますか。"
+  hiragana = "あいていますか。"
+  romaji = "ai teimasuka."
+  english = "is it available?"
+
+  [[activities.choices]]
+  id = "n5-64-p1-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-64-p1-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-64-p1-2"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-64-tomorrow-choice"
+type = "multiple_choice"
+prompt = 'Which one means "Is tomorrow available?"'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "明日は空いていますか。"
+    hiragana = "あしたはあいていますか。"
+    romaji = "ashita ha ai teimasuka."
+    english = "Is tomorrow available?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. Use は (wa) to mark the topic."
+
+    [activities.options.choice]
+    kanji = "明日を空いていますか。"
+    hiragana = "あしたをあいていますか。"
+    romaji = "ashita wo ai teimasuka."
+    english = "Is tomorrow available? (incorrect particle)"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. While often said in casual speech, は (wa) is necessary for proper grammar."
+
+    [activities.options.choice]
+    kanji = "明日あいていますか。"
+    hiragana = "あしたあいていますか。"
+    romaji = "ashita aiteimasuka."
+    english = "Is tomorrow available? (missing particle)"
+
+[[activities]]
+id = "n5-64-afternoon-builder"
+type = "sentence_builder"
+prompt = 'Build "Is the afternoon available?"'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "午後は空いていますか。"
+  hiragana = "ごごはあいていますか。"
+  romaji = "gogo ha ai teimasuka."
+  english = "Is the afternoon available?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "午後は"
+    hiragana = "ごごは"
+    romaji = "gogo ha"
+    english = "afternoon (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "空いていますか。"
+    hiragana = "あいていますか。"
+    romaji = "ai teimasuka."
+    english = "is it available?"
+
+[[activities]]
+id = "n5-64-morning-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "Is the morning available?"'
+
+  [activities.target]
+  kanji = "午前は空いていますか。"
+  hiragana = "ごぜんはあいていますか。"
+  romaji = "gozen ha ai teimasuka."
+  english = "Is the morning available?"
+
+  [activities.beforeGap]
+  kanji = "午前"
+  hiragana = "ごぜん"
+  romaji = "gozen"
+  english = "morning (AM)"
+
+  [activities.afterGap]
+  kanji = "空いていますか。"
+  hiragana = "あいていますか。"
+  romaji = "ai teimasuka."
+  english = "is it available?"
+
+  [[activities.choices]]
+  id = "n5-64-p2-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-64-p2-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-64-p2-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-64-one-pm-choice"
+type = "multiple_choice"
+prompt = 'Which one means "Is 1 PM available?"'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "午後一時は空いていますか。"
+    hiragana = "ごごいちじはあいていますか。"
+    romaji = "gogo ichiji ha ai teimasuka."
+    english = "Is 1 PM available?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. This asks if something is available AT 1 PM, whereas the target asks if the 1 PM slot ITSELF is available."
+
+    [activities.options.choice]
+    kanji = "午後一時に空いていますか。"
+    hiragana = "ごごいちじにあいていますか。"
+    romaji = "gogo ichiji ni ai teimasuka."
+    english = "Is it available at 1 PM? (slightly different meaning)"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. This is a statement, not a question."
+
+    [activities.options.choice]
+    kanji = "午後一時はあいています。"
+    hiragana = "ごごいちじはあいています。"
+    romaji = "gogo ichiji haaiteimasu."
+    english = "1 PM is available."
+
+[[activities]]
+id = "n5-64-time-builder"
+type = "sentence_builder"
+prompt = 'Build "Is this time available?"'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "この時間は空いていますか。"
+  hiragana = "このじかんはあいていますか。"
+  romaji = "kono jikan ha ai teimasuka."
+  english = "Is this time available?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "この時間は"
+    hiragana = "このじかんは"
+    romaji = "kono jikan ha"
+    english = "this time (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "空いていますか。"
+    hiragana = "あいていますか。"
+    romaji = "ai teimasuka."
+    english = "is it available?"
+
+[[activities]]
+id = "n5-64-saturday-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "Is Saturday available?"'
+
+  [activities.target]
+  kanji = "土曜日は空いていますか。"
+  hiragana = "どようびはあいていますか。"
+  romaji = "doyoubi ha ai teimasuka."
+  english = "Is Saturday available?"
+
+  [activities.beforeGap]
+  kanji = "土曜日"
+  hiragana = "どようび"
+  romaji = "doyoubi"
+  english = "Saturday"
+
+  [activities.afterGap]
+  kanji = "空いていますか。"
+  hiragana = "あいていますか。"
+  romaji = "ai teimasuka."
+  english = "is it available?"
+
+  [[activities.choices]]
+  id = "n5-64-p3-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-64-p3-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-64-p3-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-64-sunday-choice"
+type = "multiple_choice"
+prompt = 'Which one means "Is Sunday available?"'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "日曜日は空いていますか。"
+    hiragana = "にちようびはあいていますか。"
+    romaji = "nichiyoubi ha ai teimasuka."
+    english = "Is Sunday available?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. While grammatically possible, は (wa) is more common when asking about a specific day."
+
+    [activities.options.choice]
+    kanji = "日曜日が空いていますか。"
+    hiragana = "にちようびがあいていますか。"
+    romaji = "nichiyoubi ga ai teimasuka."
+    english = "Is Sunday available? (using が instead of は)"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. This is a statement of fact."
+
+    [activities.options.choice]
+    kanji = "日曜日でした。"
+    hiragana = "にちようびでした。"
+    romaji = "nichiyoubi deshita."
+    english = "It was Sunday."
+
+[[grammarDetails]]
+pattern = "～は空いていますか"
+meaning = "Is (something) available / free / open?"
+
+  [grammarDetails.example]
+  kanji = "予約は空いていますか。"
+  hiragana = "よやくはあいていますか。"
+  romaji = "yoyaku ha ai teimasuka."
+  english = "Is the appointment available?"
+
+[[practiceLines]]
+kanji = "予約は空いていますか。"
+hiragana = "よやくはあいていますか。"
+romaji = "yoyaku ha ai teimasuka."
+english = "Is the appointment available?"
+
+[[practiceLines]]
+kanji = "病院は空いていますか。"
+hiragana = "びょういんはあいていますか。"
+romaji = "byouin ha ai teimasuka."
+english = "Is the hospital available?"
+
+[[practiceLines]]
+kanji = "今日は空いていますか。"
+hiragana = "きょうはあいていますか。"
+romaji = "konnichiha ai teimasuka."
+english = "Is today available?"
+
+[[practiceLines]]
+kanji = "明日は空いていますか。"
+hiragana = "あしたはあいていますか。"
+romaji = "ashita ha ai teimasuka."
+english = "Is tomorrow available?"
+
+[[practiceLines]]
+kanji = "午後は空いていますか。"
+hiragana = "ごごはあいていますか。"
+romaji = "gogo ha ai teimasuka."
+english = "Is the afternoon available?"
+
+[[practiceLines]]
+kanji = "午前は空いていますか。"
+hiragana = "ごぜんはあいていますか。"
+romaji = "gozen ha ai teimasuka."
+english = "Is the morning available?"
+
+[[practiceLines]]
+kanji = "午後一時は空いていますか。"
+hiragana = "ごごいちじはあいていますか。"
+romaji = "gogo ichiji ha ai teimasuka."
+english = "Is 1 PM available?"
+
+[[practiceLines]]
+kanji = "この時間は空いていますか。"
+hiragana = "このじかんはあいていますか。"
+romaji = "kono jikan ha ai teimasuka."
+english = "Is this time available?"
+
+[[practiceLines]]
+kanji = "土曜日は空いていますか。"
+hiragana = "どようびはあいていますか。"
+romaji = "doyoubi ha ai teimasuka."
+english = "Is Saturday available?"
+
+[[practiceLines]]
+kanji = "日曜日は空いていますか。"
+hiragana = "にちようびはあいていますか。"
+romaji = "nichiyoubi ha ai teimasuka."
+english = "Is Sunday available?"

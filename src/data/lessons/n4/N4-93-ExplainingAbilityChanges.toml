@@ -1,0 +1,562 @@
+id = "N4-93"
+level = "N4"
+title = "Explaining Ability Changes (できるようになったこと)"
+scenario = "A review of N4 grammar used when discussing improvements in skills and new abilities, such as becoming able to speak a language or read a book."
+canDoStatements = [
+  "Use '～ようになる' to describe a change in ability or habit.",
+  "Use '～ことができる' to express current ability.",
+  "Use '～てみる' to express trying something to see the result.",
+  "Discuss progress and improvements in skills."
+]
+culturalNotes = [
+  "In Japan, acknowledging the process of \"practice\" (renshuu) and \"improvement\" (joutatsu) is highly respected when discussing learning a new skill."
+]
+grammarPoints = [ "ability change, ability, trying" ]
+
+[[vocabulary]]
+kanji = "練習"
+hiragana = "れんしゅう"
+romaji = "tbd"
+english = "practice"
+
+[[vocabulary]]
+kanji = "上達"
+hiragana = "じょうたつ"
+romaji = "tbd"
+english = "improvement/progress"
+
+[[vocabulary]]
+kanji = "少し"
+hiragana = "すこし"
+romaji = "tbd"
+english = "a little"
+
+[[vocabulary]]
+kanji = "できる"
+hiragana = "できる"
+romaji = "tbd"
+english = "to be able to"
+
+[[vocabulary]]
+kanji = "読める"
+hiragana = "よめる"
+romaji = "tbd"
+english = "to be able to read"
+
+[[vocabulary]]
+kanji = "話せる"
+hiragana = "はなせる"
+romaji = "tbd"
+english = "to be able to speak"
+
+[[vocabulary]]
+kanji = "練習する"
+hiragana = "れんしゅうする"
+romaji = "tbd"
+english = "to practice"
+
+[[vocabulary]]
+kanji = "上手"
+hiragana = "じょうず"
+romaji = "tbd"
+english = "skillful/good at"
+
+[[vocabulary]]
+kanji = "下手"
+hiragana = "へた"
+romaji = "tbd"
+english = "unskillful/bad at"
+
+[[vocabulary]]
+kanji = "練習を続ける"
+hiragana = "れんしゅうをつづける"
+romaji = "tbd"
+english = "to continue practicing"
+
+[[activities]]
+id = "n4-93-ability-choice"
+type = "multiple_choice"
+prompt = "Which sentence expresses a change in ability?"
+
+  [[activities.options]]
+  id = "change-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "漢字が読めるようになりました。"
+    hiragana = "かんじがよめるようになりました。"
+    romaji = "tbd"
+    english = "I have become able to read kanji."
+
+  [[activities.options]]
+  id = "change-distractor-1"
+  isCorrect = false
+  feedback = "This is a simple present/future action."
+
+    [activities.options.choice]
+    kanji = "漢字を読みます。"
+    hiragana = "かんじをよみます。"
+    romaji = "tbd"
+    english = "I read kanji."
+
+  [[activities.options]]
+  id = "change-distractor-2"
+  isCorrect = false
+  feedback = "This is a past action."
+
+    [activities.options.choice]
+    kanji = "漢字を読みました。"
+    hiragana = "かんじをよみました。"
+    romaji = "tbd"
+    english = "I read kanji."
+
+[[activities]]
+id = "n4-93-try-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I will try speaking in Japanese."'
+solutionTokenIds = [ "nihongo-de", "hanashite-miru", "masu" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "日本語で話してみます。"
+  hiragana = "にほんごではなしてみます。"
+  romaji = "tbd"
+  english = "I will try speaking in Japanese."
+
+  [[activities.tokens]]
+  id = "nihongo-de"
+
+    [activities.tokens.line]
+    kanji = "日本語で"
+    hiragana = "にほんごで"
+    romaji = "tbd"
+    english = "in Japanese"
+
+  [[activities.tokens]]
+  id = "hanashite-miru"
+
+    [activities.tokens.line]
+    kanji = "話してみ"
+    hiragana = "はなしてみ"
+    romaji = "tbd"
+    english = "trying to speak"
+
+  [[activities.tokens]]
+  id = "masu"
+
+    [activities.tokens.line]
+    kanji = "ます。"
+    hiragana = "ます。"
+    romaji = "tbd"
+    english = "(polite)"
+
+[[activities]]
+id = "n4-93-progress-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle: 'I am improving [in] skill.'"
+
+  [activities.target]
+  kanji = "上達しています。"
+  hiragana = "じょうたつしています。"
+  romaji = "tbd"
+  english = "I am improving."
+
+  [activities.beforeGap]
+  kanji = "上達"
+  hiragana = "じょうたつ"
+  romaji = "tbd"
+  english = "improvement"
+
+  [activities.afterGap]
+  kanji = "しています。"
+  hiragana = "しています。"
+  romaji = "tbd"
+  english = "am doing."
+
+  [[activities.choices]]
+  id = "n4-93-sniper-0"
+  particle = "(none)"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! No particle is needed here for 'Joutatsu shite imasu'."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-93-sniper-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks an object."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-93-ability-dialogue"
+type = "dialogue_branch"
+prompt = "Discussing skill progress."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "A"
+
+    [activities.nodes.line]
+    kanji = "日本語が上手になりましたね。"
+    hiragana = "にほんごがじょうずになりましたね。"
+    romaji = "nihongo ga jouzu ninarimashitane."
+    english = "Your Japanese has become skillful, hasn't it?"
+
+    [[activities.nodes.choices]]
+    id = "choice-humble"
+    feedback = "Very natural humble response."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "いいえ、まだ下手です。"
+      hiragana = "いいえ、まだへたです。"
+      romaji = "iie , mada heta desu."
+      english = "No, I'm still bad at it."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+    [[activities.nodes.choices]]
+    id = "choice-thanks"
+    feedback = "Polite!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "ありがとうございます。"
+      hiragana = "ありがとうございます。"
+      romaji = "arigatougozaimasu."
+      english = "Thank you very much."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "B"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "毎日、練習していますから。"
+    hiragana = "まいにち、れんしゅうしていますから。"
+    romaji = "mainichi , renshuu shiteimasukara."
+    english = "Because I'm practicing every day."
+
+[[activities]]
+id = "n4-93-improvement-reading"
+type = "reading_matrix"
+prompt = "Read the progress report and answer."
+
+  [[activities.passage]]
+  kanji = "毎日練習しています。"
+  hiragana = "まいにちれんしゅうしています。"
+  romaji = "tbd"
+  english = "I am practicing every day."
+
+  [[activities.passage]]
+  kanji = "少しずつ上手になりました。"
+  hiragana = "すこしずつじょうずになりました。"
+  romaji = "tbd"
+  english = "I have become skillful little by little."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "How is the person improving?"
+
+    [activities.questions.line]
+    kanji = "どうやって上手になりましたか。"
+    hiragana = "どうやってじょうずになりましたか。"
+    romaji = "tbd"
+    english = "How did they become skillful?"
+
+    [[activities.questions.options]]
+    id = "opt-practice"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "毎日練習する"
+      hiragana = "まいにちれんしゅうする"
+      romaji = "tbd"
+      english = "By practicing every day"
+
+    [[activities.questions.options]]
+    id = "opt-nothing"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "何もしない"
+      hiragana = "なにもしない"
+      romaji = "tbd"
+      english = "By doing nothing"
+
+[[activities]]
+id = "n4-93-ability-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I can read a little kanji."'
+solutionTokenIds = [ "sukoshi-kanji", "yomeru-you-ni", "narimashita" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "少し、漢字が読めるようになりました。"
+  hiragana = "すこし、かんじがよめるようになりました。"
+  romaji = "tbd"
+  english = "I have become able to read a little kanji."
+
+  [[activities.tokens]]
+  id = "sukoshi-kanji"
+
+    [activities.tokens.line]
+    kanji = "少し、漢字が"
+    hiragana = "すこし、かんじが"
+    romaji = "tbd"
+    english = "a little, kanji (subject)"
+
+  [[activities.tokens]]
+  id = "yomeru-you-ni"
+
+    [activities.tokens.line]
+    kanji = "読めるように"
+    hiragana = "よめるように"
+    romaji = "tbd"
+    english = "becoming able to read"
+
+  [[activities.tokens]]
+  id = "narimashita"
+
+    [activities.tokens.line]
+    kanji = "なりました。"
+    hiragana = "なりました。"
+    romaji = "tbd"
+    english = "became."
+
+[[activities]]
+id = "n4-93-try-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I will try running'?"
+
+  [[activities.options]]
+  id = "try-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "走ってみます。"
+    hiragana = "はしってみます。"
+    romaji = "tbd"
+    english = "I will try running."
+
+  [[activities.options]]
+  id = "try-distractor-1"
+  isCorrect = false
+  feedback = "This is a statement of intent, not an attempt/experiment."
+
+    [activities.options.choice]
+    kanji = "走ります。"
+    hiragana = "はしります。"
+    romaji = "tbd"
+    english = "I will run."
+
+  [[activities.options]]
+  id = "try-distractor-2"
+  isCorrect = false
+  feedback = "This is a request."
+
+    [activities.options.choice]
+    kanji = "走ってください。"
+    hiragana = "はしってください。"
+    romaji = "tbd"
+    english = "Please run."
+
+[[activities]]
+id = "n4-93-ability-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle: 'I can speak [Japanese]!'"
+
+  [activities.target]
+  kanji = "日本語が話せます。"
+  hiragana = "にほんごがはなせます。"
+  romaji = "tbd"
+  english = "I can speak Japanese."
+
+  [activities.beforeGap]
+  kanji = "日本語"
+  hiragana = "にほんご"
+  romaji = "tbd"
+  english = "Japanese"
+
+  [activities.afterGap]
+  kanji = "が話せます。"
+  hiragana = "がはなせます。"
+  romaji = "tbd"
+  english = "can speak."
+
+  [[activities.choices]]
+  id = "n4-93-sniper-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! が marks the object in the potential form."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-93-sniper-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is used for the direct object of an active verb, but potential form often uses が."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-93-practice-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I am practicing every day."'
+solutionTokenIds = [ "mainichi", "renshuu-o-shite", "imasu" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "毎日、練習をしています。"
+  hiragana = "まいにち、れんしゅうをしています。"
+  romaji = "tbd"
+  english = "I am practicing every day."
+
+  [[activities.tokens]]
+  id = "mainichi"
+
+    [activities.tokens.line]
+    kanji = "毎日"
+    hiragana = "まいにち"
+    romaji = "tbd"
+    english = "every day"
+
+  [[activities.tokens]]
+  id = "renshuu-o-shite"
+
+    [activities.tokens.line]
+    kanji = "練習をしてい"
+    hiragana = "れんしゅうをしてい"
+    romaji = "tbd"
+    english = "doing practice (continuous)"
+
+  [[activities.tokens]]
+  id = "imasu"
+
+    [activities.tokens.line]
+    kanji = "ます。"
+    hiragana = "ます。"
+    romaji = "tbd"
+    english = "(polite)"
+
+[[activities]]
+id = "n4-93-improvement-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I am improving little by little'?"
+
+  [[activities.options]]
+  id = "improve-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "少しずつ、上達しています。"
+    hiragana = "すこしずつ、じょうたつしています。"
+    romaji = "tbd"
+    english = "I am improving little by little."
+
+  [[activities.options]]
+  id = "improve-distractor-1"
+  isCorrect = false
+  feedback = "This is a description of state, not progress."
+
+    [activities.options.choice]
+    kanji = "少しずつ、上手です。"
+    hiragana = "すこしずつ、じょうずです。"
+    romaji = "tbd"
+    english = "I am a little skillful."
+
+  [[activities.options]]
+  id = "improve-distractor-2"
+  isCorrect = false
+  feedback = "This is future tense."
+
+    [activities.options.choice]
+    kanji = "上達します。"
+    hiragana = "じょうたつします。"
+    romaji = "tbd"
+    english = "I will improve."
+
+[[grammarDetails]]
+pattern = "～ようになる (change in ability/habit), ～ことができる (ability), ～てみる (try doing)"
+meaning = "to become able to..., can do..., try doing..."
+
+  [grammarDetails.example]
+  kanji = "日本語が話せるようになりました。"
+  hiragana = "にほんごがはなせるようになりました。"
+  romaji = "tbd"
+  english = "I have become able to speak Japanese."
+
+[[practiceLines]]
+kanji = "日本語が話せるようになりました。"
+hiragana = "にほんごがはなせるようになりました。"
+romaji = "tbd"
+english = "I have become able to speak Japanese."
+
+[[practiceLines]]
+kanji = "少し、漢字が読めるようになりました。"
+hiragana = "すこし、かんじがよめるようになりました。"
+romaji = "tbd"
+english = "I have become able to read a little kanji."
+
+[[practiceLines]]
+kanji = "練習すれば、上手になります。"
+hiragana = "れんしゅうすれば、じょうずになります。"
+romaji = "tbd"
+english = "If you practice, you will become skillful."
+
+[[practiceLines]]
+kanji = "料理を作ってみます。"
+hiragana = "りょうりをつくってみます。"
+romaji = "tbd"
+english = "I will try making food."
+
+[[practiceLines]]
+kanji = "毎日、練習をしています。"
+hiragana = "まいにち、れんしゅうをしています。"
+romaji = "tbd"
+english = "I am practicing every day."
+
+[[practiceLines]]
+kanji = "ピアノが弾けるようになりました。"
+hiragana = "ぴあのがひけるようになりました。"
+romaji = "tbd"
+english = "I have become able to play the piano."
+
+[[practiceLines]]
+kanji = "泳げるようになりました。"
+hiragana = "およげるようになりました。"
+romaji = "tbd"
+english = "I have become able to swim."
+
+[[practiceLines]]
+kanji = "少しずつ、上達しています。"
+hiragana = "すこしずつ、じょうたつしています。"
+romaji = "tbd"
+english = "I am improving little by little."
+
+[[practiceLines]]
+kanji = "日本語で話してみます。"
+hiragana = "にほんごではなしてみます。"
+romaji = "tbd"
+english = "I will try speaking in Japanese."
+
+[[practiceLines]]
+kanji = "練習を続けます。"
+hiragana = "れんしゅうをつづけます。"
+romaji = "tbd"
+english = "I will continue practicing."

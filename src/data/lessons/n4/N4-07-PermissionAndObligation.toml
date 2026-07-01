@@ -1,0 +1,632 @@
+id = "N4-07"
+level = "N4"
+title = "Permission & Obligation (許可と義務)"
+scenario = "Asking for permission, following rules, or expressing obligations in settings like hotels, airports, or public places."
+canDoStatements = [
+  "Ask for permission using ～てもいいですか.",
+  "Express prohibition using ～てはいけません.",
+  "Express obligation using ～なければなりません."
+]
+culturalNotes = [
+  "In Japan, following rules (rules, signs, etc.) is very important for social harmony."
+]
+grammarPoints = [ "～てもいいですか", "～てはいけません", "～なければなりません" ]
+
+[[vocabulary]]
+kanji = "許可"
+hiragana = "きょか"
+romaji = "tbd"
+english = "permission"
+
+[[vocabulary]]
+kanji = "禁止"
+hiragana = "きんし"
+romaji = "tbd"
+english = "prohibition"
+
+[[vocabulary]]
+kanji = "必要"
+hiragana = "ひつよう"
+romaji = "tbd"
+english = "necessary"
+
+[[vocabulary]]
+kanji = "規則"
+hiragana = "きそく"
+romaji = "tbd"
+english = "rule"
+
+[[vocabulary]]
+kanji = "受付"
+hiragana = "うけつけ"
+romaji = "tbd"
+english = "reception"
+
+[[vocabulary]]
+kanji = "荷物"
+hiragana = "にもつ"
+romaji = "tbd"
+english = "luggage"
+
+[[vocabulary]]
+kanji = "預ける"
+hiragana = "あずける"
+romaji = "tbd"
+english = "to leave (something) with someone"
+
+[[vocabulary]]
+kanji = "守る"
+hiragana = "まもる"
+romaji = "tbd"
+english = "to follow / to protect"
+
+[[vocabulary]]
+kanji = "写真"
+hiragana = "しゃしん"
+romaji = "tbd"
+english = "photo"
+
+[[vocabulary]]
+kanji = "止める"
+hiragana = "とめる"
+romaji = "tbd"
+english = "to stop / to park"
+
+[[activities]]
+id = "n4-07-luggage-builder"
+type = "sentence_builder"
+prompt = "Build_ May I leave my luggage at the reception?"
+solutionTokenIds = [ "n4-07-lug-1", "n4-07-lug-2", "n4-07-lug-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "荷物を受付に預けてもいいですか。"
+  hiragana = "にもつをうけつけにあずけてもいいですか。"
+  romaji = "tbd"
+  english = "May I leave my luggage at the reception?"
+
+  [[activities.tokens]]
+  id = "n4-07-lug-1"
+
+    [activities.tokens.line]
+    kanji = "荷物を"
+    hiragana = "にもつを"
+    romaji = "tbd"
+    english = "luggage (object)"
+
+  [[activities.tokens]]
+  id = "n4-07-lug-2"
+
+    [activities.tokens.line]
+    kanji = "受付に"
+    hiragana = "うけつけに"
+    romaji = "tbd"
+    english = "at the reception"
+
+  [[activities.tokens]]
+  id = "n4-07-lug-3"
+
+    [activities.tokens.line]
+    kanji = "預けても"
+    hiragana = "あずけても"
+    romaji = "tbd"
+    english = "even if I leave"
+
+  [[activities.tokens]]
+  id = "n4-07-lug-x"
+
+    [activities.tokens.line]
+    kanji = "預けます。"
+    hiragana = "あずけます。"
+    romaji = "tbd"
+    english = "I will leave."
+
+[[activities]]
+id = "n4-07-rule-builder"
+type = "sentence_builder"
+prompt = "Build_ You must follow the rules."
+solutionTokenIds = [ "n4-07-rule-1", "n4-07-rule-2", "n4-07-rule-3" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "規則を守らなければなりません。"
+  hiragana = "きそくをまもらなければなりません。"
+  romaji = "tbd"
+  english = "You must follow the rules."
+
+  [[activities.tokens]]
+  id = "n4-07-rule-1"
+
+    [activities.tokens.line]
+    kanji = "規則を"
+    hiragana = "きそくを"
+    romaji = "tbd"
+    english = "rules (object)"
+
+  [[activities.tokens]]
+  id = "n4-07-rule-2"
+
+    [activities.tokens.line]
+    kanji = "守ら"
+    hiragana = "まもら"
+    romaji = "tbd"
+    english = "follow"
+
+  [[activities.tokens]]
+  id = "n4-07-rule-3"
+
+    [activities.tokens.line]
+    kanji = "なければなりません。"
+    hiragana = "なければなりません。"
+    romaji = "tbd"
+    english = "must."
+
+  [[activities.tokens]]
+  id = "n4-07-rule-x"
+
+    [activities.tokens.line]
+    kanji = "まもります。"
+    hiragana = "まもります。"
+    romaji = "tbd"
+    english = "follow."
+
+[[activities]]
+id = "n4-07-photo-particle"
+type = "particle_sniper"
+prompt = "Choose the particle: You must not [ ] photos here."
+
+  [activities.target]
+  kanji = "ここで写真を撮ってはいけません。"
+  hiragana = "ここでしゃしんをとってはいけません。"
+  romaji = "tbd"
+  english = "You must not take photos here."
+
+  [activities.beforeGap]
+  kanji = "写真を"
+  hiragana = "しゃしんを"
+  romaji = "tbd"
+  english = "photos (object)"
+
+  [activities.afterGap]
+  kanji = "撮ってはいけません。"
+  hiragana = "とってはいけません。"
+  romaji = "tbd"
+  english = "must not take."
+
+  [[activities.choices]]
+  id = "n4-07-ph-p-0"
+  particle = "て"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "て is used with はいけません to form prohibition."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-07-ph-p-1"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に is a particle for destination or time."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-07-ph-p-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is an object marker."
+  feedback = "N/A"
+
+[[activities]]
+id = "n4-07-park-choice"
+type = "multiple_choice"
+prompt = "Which is the correct way to ask permission to park?"
+
+  [[activities.options]]
+  id = "n4-07-pk-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "ここに車を止めてもいいですか。"
+    hiragana = "ここにくるまをとめてもいいですか。"
+    romaji = "tbd"
+    english = "May I park my car here?"
+
+  [[activities.options]]
+  id = "n4-07-pk-c-1"
+  isCorrect = false
+  feedback = "This is prohibition, not a question."
+
+    [activities.options.choice]
+    kanji = "ここに車を止めてはいけません。"
+    hiragana = "ここにくるまをとめてはいけません。"
+    romaji = "tbd"
+    english = "You must not park your car here."
+
+  [[activities.options]]
+  id = "n4-07-pk-c-2"
+  isCorrect = false
+  feedback = "The grammar is incorrect."
+
+    [activities.options.choice]
+    kanji = "ここに車を止めるなければなりません。"
+    hiragana = "ここにくるまをとめるなければなりません。"
+    romaji = "tbd"
+    english = "You must park your car here (incorrect grammar)."
+
+  [activities.listeningCue]
+  kanji = "ここに車を止めてもいいですか。"
+  hiragana = "ここにくるまをとめてもいいですか。"
+  romaji = "tbd"
+  english = "May I park my car here?"
+
+[[activities]]
+id = "n4-07-passport-builder"
+type = "sentence_builder"
+prompt = "Build_ You must show your passport."
+solutionTokenIds = [ "n4-07-ps-1", "n4-07-ps-2", "n4-07-ps-3" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "パスポートを見せなければなりません。"
+  hiragana = "ぱすぽーとをみせなければなりません。"
+  romaji = "tbd"
+  english = "You must show your passport."
+
+  [[activities.tokens]]
+  id = "n4-07-ps-1"
+
+    [activities.tokens.line]
+    kanji = "パスポートを"
+    hiragana = "ぱすぽーとを"
+    romaji = "tbd"
+    english = "passport (object)"
+
+  [[activities.tokens]]
+  id = "n4-07-ps-2"
+
+    [activities.tokens.line]
+    kanji = "見せ"
+    hiragana = "みせ"
+    romaji = "tbd"
+    english = "show"
+
+  [[activities.tokens]]
+  id = "n4-07-ps-3"
+
+    [activities.tokens.line]
+    kanji = "なければなりません。"
+    hiragana = "なければなりません。"
+    romaji = "tbd"
+    english = "must."
+
+  [[activities.tokens]]
+  id = "n4-07-ps-x"
+
+    [activities.tokens.line]
+    kanji = "見せます。"
+    hiragana = "みせます。"
+    romaji = "tbd"
+    english = "will show."
+
+[[activities]]
+id = "n4-07-smoke-particle"
+type = "particle_sniper"
+prompt = "Choose the particle: You must not [ ] smoke here."
+
+  [activities.target]
+  kanji = "ここでタバコを吸ってはいけません。"
+  hiragana = "ここでたばこをすってはいけません。"
+  romaji = "tbd"
+  english = "You must not smoke here."
+
+  [activities.beforeGap]
+  kanji = "タバコを"
+  hiragana = "たばこを"
+  romaji = "tbd"
+  english = "cigarette (object)"
+
+  [activities.afterGap]
+  kanji = "吸ってはいけません。"
+  hiragana = "すってはいけません。"
+  romaji = "tbd"
+  english = "must not smoke."
+
+  [[activities.choices]]
+  id = "n4-07-sm-p-0"
+  particle = "て"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "て is used with はいけません to form prohibition."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-07-sm-p-1"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に is a particle for destination or time."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-07-sm-p-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is an object marker."
+  feedback = "N/A"
+
+[[activities]]
+id = "n4-07-prohibit-choice"
+type = "multiple_choice"
+prompt = "Which phrase expresses prohibition?"
+
+  [[activities.options]]
+  id = "n4-07-pr-c-0"
+  isCorrect = false
+  feedback = "This is asking for permission."
+
+    [activities.options.choice]
+    kanji = "写真を撮ってもいいですか。"
+    hiragana = "しゃしんをとってもいいですか。"
+    romaji = "tbd"
+    english = "May I take a photo?"
+
+  [[activities.options]]
+  id = "n4-07-pr-c-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "写真を撮ってはいけません。"
+    hiragana = "しゃしんをとってはいけません。"
+    romaji = "tbd"
+    english = "You must not take photos."
+
+  [[activities.options]]
+  id = "n4-07-pr-c-2"
+  isCorrect = false
+  feedback = "This is obligation."
+
+    [activities.options.choice]
+    kanji = "写真を撮らなければなりません。"
+    hiragana = "しゃしんをとらなければなりません。"
+    romaji = "tbd"
+    english = "You must take a photo."
+
+  [activities.listeningCue]
+  kanji = "ここで写真を撮ってはいけません。"
+  hiragana = "ここでしゃしんをとってはいけません。"
+  romaji = "tbd"
+  english = "You must not take photos here."
+
+[[activities]]
+id = "n4-07-reserve-builder"
+type = "sentence_builder"
+prompt = "Build_ I must make a reservation."
+solutionTokenIds = [ "n4-07-rv-1", "n4-07-rv-2", "n4-07-rv-3" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "予約をしなければなりません。"
+  hiragana = "よやくをしなければなりません。"
+  romaji = "tbd"
+  english = "I must make a reservation."
+
+  [[activities.tokens]]
+  id = "n4-07-rv-1"
+
+    [activities.tokens.line]
+    kanji = "予約を"
+    hiragana = "よやくを"
+    romaji = "tbd"
+    english = "reservation (object)"
+
+  [[activities.tokens]]
+  id = "n4-07-rv-2"
+
+    [activities.tokens.line]
+    kanji = "し"
+    hiragana = "し"
+    romaji = "tbd"
+    english = "do"
+
+  [[activities.tokens]]
+  id = "n4-07-rv-3"
+
+    [activities.tokens.line]
+    kanji = "なければなりません。"
+    hiragana = "なければなりません。"
+    romaji = "tbd"
+    english = "must."
+
+  [[activities.tokens]]
+  id = "n4-07-rv-x"
+
+    [activities.tokens.line]
+    kanji = "します。"
+    hiragana = "します。"
+    romaji = "tbd"
+    english = "do."
+
+[[activities]]
+id = "n4-07-permission-particle"
+type = "particle_sniper"
+prompt = "Choose the particle: Permission [ ] necessary."
+
+  [activities.target]
+  kanji = "許可が必要です。"
+  hiragana = "きょかがひつようです。"
+  romaji = "tbd"
+  english = "Permission is necessary."
+
+  [activities.beforeGap]
+  kanji = "許可"
+  hiragana = "きょか"
+  romaji = "tbd"
+  english = "permission"
+
+  [activities.afterGap]
+  kanji = "必要です。"
+  hiragana = "ひつようです。"
+  romaji = "tbd"
+  english = "is necessary."
+
+  [[activities.choices]]
+  id = "n4-07-pe-p-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-07-pe-p-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is an object marker."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-07-pe-p-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は is a topic marker."
+  feedback = "N/A"
+
+[[activities]]
+id = "n4-07-must-choice"
+type = "multiple_choice"
+prompt = "Which is the correct way to say 'must'?"
+
+  [[activities.options]]
+  id = "n4-07-mu-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "～なければなりません"
+    hiragana = "～なければなりません"
+    romaji = "tbd"
+    english = "must"
+
+  [[activities.options]]
+  id = "n4-07-mu-c-1"
+  isCorrect = false
+  feedback = "This is permission."
+
+    [activities.options.choice]
+    kanji = "～てもいいですか"
+    hiragana = "～てもいいですか"
+    romaji = "tbd"
+    english = "may I...?"
+
+  [[activities.options]]
+  id = "n4-07-mu-c-2"
+  isCorrect = false
+  feedback = "This is prohibition."
+
+    [activities.options.choice]
+    kanji = "～てはいけません"
+    hiragana = "～てはいけません"
+    romaji = "tbd"
+    english = "must not"
+
+  [activities.listeningCue]
+  kanji = "規則を守らなければなりません。"
+  hiragana = "きそくをまもらなければなりません。"
+  romaji = "tbd"
+  english = "You must follow the rules."
+
+[[grammarDetails]]
+pattern = "～てもいいですか"
+meaning = "May I...? (Asking for permission)"
+
+  [grammarDetails.example]
+  kanji = "荷物を預けてもいいですか。"
+  hiragana = "にもつをあずけてもいいですか。"
+  romaji = "tbd"
+  english = "May I leave my luggage?"
+
+[[grammarDetails]]
+pattern = "～てはいけません"
+meaning = "You must not... (Prohibition)"
+
+  [grammarDetails.example]
+  kanji = "ここで写真を撮ってはいけません。"
+  hiragana = "ここでしゃしんをとってはいけません。"
+  romaji = "tbd"
+  english = "You must not take photos here."
+
+[[grammarDetails]]
+pattern = "～なければなりません"
+meaning = "Must do... (Obligation)"
+
+  [grammarDetails.example]
+  kanji = "規則を守らなければなりません。"
+  hiragana = "きそくをまもらなければなりません。"
+  romaji = "tbd"
+  english = "You must follow the rules."
+
+[[practiceLines]]
+kanji = "荷物を受付に預けてもいいですか。"
+hiragana = "にもつをうけつけにあずけてもいいですか。"
+romaji = "tbd"
+english = "May I leave my luggage at the reception?"
+
+[[practiceLines]]
+kanji = "ここで写真を撮ってはいけません。"
+hiragana = "ここでしゃしんをとってはいけません。"
+romaji = "tbd"
+english = "You must not take photos here."
+
+[[practiceLines]]
+kanji = "規則を守らなければなりません。"
+hiragana = "きそくをまもらなければなりません。"
+romaji = "tbd"
+english = "You must follow the rules."
+
+[[practiceLines]]
+kanji = "パスポートを見せなければなりません。"
+hiragana = "ぱすぽーとをみせなければなりません。"
+romaji = "tbd"
+english = "You must show your passport."
+
+[[practiceLines]]
+kanji = "ここに車を止めてもいいですか。"
+hiragana = "ここにくるまをとめてもいいですか。"
+romaji = "tbd"
+english = "May I park my car here?"
+
+[[practiceLines]]
+kanji = "ここでタバコを吸ってはいけません。"
+hiragana = "ここでたばこをすってはいけません。"
+romaji = "tbd"
+english = "You must not smoke here."
+
+[[practiceLines]]
+kanji = "毎日、練習しなければなりません。"
+hiragana = "まいにち、れんしゅうしなければなりません。"
+romaji = "tbd"
+english = "I must practice every day."
+
+[[practiceLines]]
+kanji = "許可が必要です。"
+hiragana = "きょかがひつようです。"
+romaji = "tbd"
+english = "Permission is necessary."
+
+[[practiceLines]]
+kanji = "予約をしなければなりません。"
+hiragana = "よやくをしなければなりません。"
+romaji = "tbd"
+english = "I must make a reservation."
+
+[[practiceLines]]
+kanji = "ここは立ち入り禁止です。"
+hiragana = "ここはたちいりきんしです。"
+romaji = "tbd"
+english = "Entry is prohibited here."

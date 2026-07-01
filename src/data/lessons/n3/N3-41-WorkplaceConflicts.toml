@@ -1,0 +1,496 @@
+id = "N3-41"
+level = "N3"
+title = "Dealing with Workplace Conflicts (職場の紛争)"
+scenario = "A learner is discussing workplace conflicts with a supervisor or colleague, addressing issues, proposing solutions, and seeking resolution."
+canDoStatements = [
+  "Address workplace conflicts with a supervisor or colleague.",
+  "Propose solutions to workplace problems.",
+  "Seek resolution through communication and negotiation.",
+  "Express concerns and opinions in a professional manner."
+]
+culturalNotes = [
+  "In Japan, workplace conflicts are often resolved through indirect communication and group consensus.",
+  "It's important to maintain harmony (wa) when discussing workplace issues.",
+  "The concept of 'sensei' (teacher/senior) is respected in conflict resolution.",
+  "Direct confrontation is generally avoided in favor of more diplomatic approaches."
+]
+grammarPoints = [ "～てはいけない", "～てはならない", "～てはいけません" ]
+
+[[vocabulary]]
+kanji = "紛争"
+hiragana = "ふんそう"
+romaji = "tbd"
+english = "conflict"
+
+[[vocabulary]]
+kanji = "会議"
+hiragana = "かいぎ"
+romaji = "tbd"
+english = "meeting"
+
+[[vocabulary]]
+kanji = "部署"
+hiragana = "ぶしょ"
+romaji = "tbd"
+english = "department"
+
+[[vocabulary]]
+kanji = "職場"
+hiragana = "しょくば"
+romaji = "tbd"
+english = "workplace"
+
+[[vocabulary]]
+kanji = "同僚"
+hiragana = "どうりょう"
+romaji = "tbd"
+english = "colleague"
+
+[[vocabulary]]
+kanji = "監督"
+hiragana = "かんとく"
+romaji = "tbd"
+english = "supervision"
+
+[[vocabulary]]
+kanji = "矛盾"
+hiragana = "きゅうとん"
+romaji = "tbd"
+english = "contradiction"
+
+[[vocabulary]]
+kanji = "問題"
+hiragana = "もんだい"
+romaji = "tbd"
+english = "problem"
+
+[[vocabulary]]
+kanji = "解決"
+hiragana = "かいけつ"
+romaji = "tbd"
+english = "resolution"
+
+[[vocabulary]]
+kanji = "議論"
+hiragana = "ぎろん"
+romaji = "tbd"
+english = "discussion"
+
+[[vocabulary]]
+kanji = "準備"
+hiragana = "じゅんび"
+romaji = "tbd"
+english = "preparation"
+
+[[vocabulary]]
+kanji = "対応"
+hiragana = "たいおう"
+romaji = "tbd"
+english = "response"
+
+[[vocabulary]]
+kanji = "意見"
+hiragana = "やいけん"
+romaji = "tbd"
+english = "opinion"
+
+[[vocabulary]]
+kanji = "合意"
+hiragana = "がい"
+romaji = "tbd"
+english = "agreement"
+
+[[vocabulary]]
+kanji = "心配"
+hiragana = "しんぱい"
+romaji = "tbd"
+english = "concern"
+
+[[activities]]
+id = "n3-workplace-conflict-builder-1"
+type = "sentence_builder"
+prompt = "Build_  You must not break the department's rules."
+solutionTokenIds = [ "n3-workplace-conflict-1-1" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "部署のルールを破ってはいけない。"
+  hiragana = "ぶしょのるーるをやっってはいけない。"
+  romaji = "tbd"
+  english = "You must not break the department's rules."
+
+  [[activities.tokens]]
+  id = "n3-workplace-conflict-1-1"
+
+    [activities.tokens.line]
+    kanji = "部署のルールを破ってはいけない。"
+    hiragana = "ぶしょのるーるをやっってはいけない。"
+    romaji = "tbd"
+    english = "You must not break the department's rules"
+
+  [[activities.tokens]]
+  id = "n3-workplace-conflict-1-2"
+
+    [activities.tokens.line]
+    kanji = "部署のルールを破る。"
+    hiragana = "ぶしょのるーるをやる。"
+    romaji = "tbd"
+    english = "to break the department's rules"
+
+  [[activities.tokens]]
+  id = "n3-workplace-conflict-1-3"
+
+    [activities.tokens.line]
+    kanji = "部署のルールを破ります。"
+    hiragana = "ぶしょのるーるをやります。"
+    romaji = "tbd"
+    english = "to break the department's rules"
+
+  [[activities.tokens]]
+  id = "n3-workplace-conflict-1-x"
+
+    [activities.tokens.line]
+    kanji = "部署のルールを守る"
+    hiragana = "ぶしょのるーるをまもる"
+    romaji = "tbd"
+    english = "to follow the department's rules"
+
+[[activities]]
+id = "n3-workplace-conflict-builder-2"
+type = "sentence_builder"
+prompt = "Build_  It is not permitted to shorten working hours."
+solutionTokenIds = [ "n3-workplace-conflict-2-1" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "仕事の時間を短くしてはならない。"
+  hiragana = "しごとのじかんをたんくしてはならない。"
+  romaji = "tbd"
+  english = "It is not permitted to shorten working hours."
+
+  [[activities.tokens]]
+  id = "n3-workplace-conflict-2-1"
+
+    [activities.tokens.line]
+    kanji = "仕事の時間を短くしてはならない。"
+    hiragana = "しごとのじかんをたんくしてはならない。"
+    romaji = "tbd"
+    english = "It is not permitted to shorten working hours"
+
+  [[activities.tokens]]
+  id = "n3-workplace-conflict-2-2"
+
+    [activities.tokens.line]
+    kanji = "仕事の時間を短くする。"
+    hiragana = "しごとのじかんをたんくする。"
+    romaji = "tbd"
+    english = "to shorten working hours"
+
+  [[activities.tokens]]
+  id = "n3-workplace-conflict-2-3"
+
+    [activities.tokens.line]
+    kanji = "仕事の時間を短くします。"
+    hiragana = "しごとのじかんをたんくします。"
+    romaji = "tbd"
+    english = "to shorten working hours"
+
+  [[activities.tokens]]
+  id = "n3-workplace-conflict-2-x"
+
+    [activities.tokens.line]
+    kanji = "仕事の時間を長くする"
+    hiragana = "しごとのじかんをながくする"
+    romaji = "tbd"
+    english = "to lengthen working hours"
+
+[[activities]]
+id = "n3-workplace-conflict-particle-1"
+type = "particle_sniper"
+prompt = 'Choose the particle for the object of "to break".'
+
+  [activities.target]
+  kanji = "部署のルールを破ってはいけない。"
+  hiragana = "ぶしょのるーるをやっってはいけない。"
+  romaji = "tbd"
+  english = "You must not break the department's rules."
+
+  [activities.beforeGap]
+  kanji = "部署のルール"
+  hiragana = "ぶしょのるーる"
+  romaji = "tbd"
+  english = "department's rules"
+
+  [activities.afterGap]
+  kanji = "を破ってはいけない。"
+  hiragana = "をやっってはいけない。"
+  romaji = "tbd"
+  english = "to break the department's rules"
+
+  [[activities.choices]]
+  id = "n3-workplace-conflict-particle-1-choice-0"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = 'を marks the direct object of the verb "to break".'
+  feedback = "Correct. を marks the direct object (rules)."
+
+  [[activities.choices]]
+  id = "n3-workplace-conflict-particle-1-choice-1"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が would mark the subject."
+  feedback = "This marks the subject, not the object."
+
+  [[activities.choices]]
+  id = "n3-workplace-conflict-particle-1-choice-2"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に would mark the location or direction."
+  feedback = "This marks location or direction, not the object."
+
+[[activities]]
+id = "n3-workplace-conflict-particle-2"
+type = "particle_sniper"
+prompt = "Choose the particle for the time."
+
+  [activities.target]
+  kanji = "会議の時間に遅れてもいけません。"
+  hiragana = "かいぎのじかんにおくれてもいけません。"
+  romaji = "tbd"
+  english = "You must not be late for the meeting."
+
+  [activities.beforeGap]
+  kanji = "会議の時間"
+  hiragana = "かいぎのじかん"
+  romaji = "tbd"
+  english = "meeting time"
+
+  [activities.afterGap]
+  kanji = "に遅れてもいけません。"
+  hiragana = "におくれてもいけません。"
+  romaji = "tbd"
+  english = "to be late for the meeting"
+
+  [[activities.choices]]
+  id = "n3-workplace-conflict-particle-2-choice-0"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = true
+  explanation = "に marks the time when the prohibition occurs."
+  feedback = "Correct. に marks the time (meeting time)."
+
+  [[activities.choices]]
+  id = "n3-workplace-conflict-particle-2-choice-1"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = false
+  explanation = "を would mark the direct object."
+  feedback = "This marks the direct object, not the time."
+
+  [[activities.choices]]
+  id = "n3-workplace-conflict-particle-2-choice-2"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が would mark the subject."
+  feedback = "This marks the subject, not the time."
+
+[[activities]]
+id = "n3-workplace-conflict-choice-1"
+type = "multiple_choice"
+prompt = "Choose the natural way to say \"You must not break the department's rules.\""
+
+  [[activities.options]]
+  id = "n3-workplace-conflict-choice-1-correct"
+  isCorrect = true
+  feedback = "Correct. This expresses a strong prohibition."
+
+    [activities.options.choice]
+    kanji = "部署のルールを破ってはいけない。"
+    hiragana = "ぶしょのるーるをやっってはいけない。"
+    romaji = "tbd"
+    english = "You must not break the department's rules."
+
+  [[activities.options]]
+  id = "n3-workplace-conflict-choice-1-distractor-1"
+  isCorrect = false
+  feedback = "This expresses a general action, not prohibition."
+
+    [activities.options.choice]
+    kanji = "部署のルールを破る。"
+    hiragana = "ぶしょのるーるをやる。"
+    romaji = "tbd"
+    english = "to break the department's rules."
+
+  [[activities.options]]
+  id = "n3-workplace-conflict-choice-1-distractor-2"
+  isCorrect = false
+  feedback = "This expresses a completed action, not prohibition."
+
+    [activities.options.choice]
+    kanji = "部署のルールを破ります。"
+    hiragana = "ぶしょのるーるをやります。"
+    romaji = "tbd"
+    english = "to break the department's rules."
+
+  [activities.listeningCue]
+  kanji = "部署のルールを破ってはいけない。"
+  hiragana = "ぶしょのるーるをやっってはいけない。"
+  romaji = "tbd"
+  english = "You must not break the department's rules."
+
+[[activities]]
+id = "n3-workplace-conflict-choice-2"
+type = "multiple_choice"
+prompt = 'Choose the natural way to say "It is not permitted to shorten working hours."'
+
+  [[activities.options]]
+  id = "n3-workplace-conflict-choice-2-correct"
+  isCorrect = true
+  feedback = "Correct. This expresses a strong prohibition."
+
+    [activities.options.choice]
+    kanji = "仕事の時間を短くしてはならない。"
+    hiragana = "しごとのじかんをたんくしてはならない。"
+    romaji = "tbd"
+    english = "It is not permitted to shorten working hours."
+
+  [[activities.options]]
+  id = "n3-workplace-conflict-choice-2-distractor-1"
+  isCorrect = false
+  feedback = "This expresses a general action, not prohibition."
+
+    [activities.options.choice]
+    kanji = "仕事の時間を短くする。"
+    hiragana = "しごとのじかんをたんくする。"
+    romaji = "tbd"
+    english = "to shorten working hours."
+
+  [[activities.options]]
+  id = "n3-workplace-conflict-choice-2-distractor-2"
+  isCorrect = false
+  feedback = "This expresses a completed action, not prohibition."
+
+    [activities.options.choice]
+    kanji = "仕事の時間を短くします。"
+    hiragana = "しごとのじかんをたんくします。"
+    romaji = "tbd"
+    english = "to shorten working hours."
+
+  [activities.listeningCue]
+  kanji = "仕事の時間を短くしてはならない。"
+  hiragana = "しごとのじかんをたんくしてはならない。"
+  romaji = "tbd"
+  english = "It is not permitted to shorten working hours."
+
+[[activities]]
+id = "n3-workplace-conflict-dialogue"
+type = "dialogue_branch"
+prompt = "Discussing workplace conflict with a supervisor"
+openingNodeId = ""
+nodes = [ ]
+
+[[grammarDetails]]
+pattern = "～てはいけない"
+meaning = "Must not do something; prohibition"
+
+  [grammarDetails.example]
+  kanji = "部署のルールを破ってはいけない。"
+  hiragana = "ぶしょのるーるをやっってはいけない。"
+  romaji = "tbd"
+  english = "You must not break the department's rules."
+
+[[grammarDetails]]
+pattern = "～てはならない"
+meaning = "It is not permitted to do something; strong prohibition"
+
+  [grammarDetails.example]
+  kanji = "仕事の時間を短くしてはならない。"
+  hiragana = "しごとのじかんをたんくしてはならない。"
+  romaji = "tbd"
+  english = "It is not permitted to shorten working hours."
+
+[[grammarDetails]]
+pattern = "～てはいけません"
+meaning = "Must not do something; prohibition"
+
+  [grammarDetails.example]
+  kanji = "会議の時間に遅れてもいけません。"
+  hiragana = "かいぎのじかんにおくれてもいけません。"
+  romaji = "tbd"
+  english = "You must not be late for the meeting."
+
+[[practiceLines]]
+kanji = "部署のルールを破ってはいけない。"
+hiragana = "ぶしょのるーるをやっってはいけない。"
+romaji = "tbd"
+english = "You must not break the department's rules."
+
+[[practiceLines]]
+kanji = "仕事の時間を短くしてはならない。"
+hiragana = "しごとのじかんをたんくしてはならない。"
+romaji = "tbd"
+english = "It is not permitted to shorten working hours."
+
+[[practiceLines]]
+kanji = "会議の時間に遅れてもいけません。"
+hiragana = "かいぎのじかんにおくれてもいけません。"
+romaji = "tbd"
+english = "You must not be late for the meeting."
+
+[[practiceLines]]
+kanji = "職場の問題を議論します。"
+hiragana = "しょくばのもんだいをぎろんします。"
+romaji = "tbd"
+english = "I will discuss workplace problems."
+
+[[practiceLines]]
+kanji = "同僚と意見を共有します。"
+hiragana = "どうりょうとのいげんをきょうゆうします。"
+romaji = "tbd"
+english = "I will share opinions with colleagues."
+
+[[practiceLines]]
+kanji = "紛争の解決を図ります。"
+hiragana = "ふんそうのかいけつをはかります。"
+romaji = "tbd"
+english = "I will seek to resolve the conflict."
+
+[[practiceLines]]
+kanji = "会議に出席する必要があります。"
+hiragana = "かいぎにしゅっせきするひつようがあります。"
+romaji = "tbd"
+english = "Attendance at the meeting is required."
+
+[[practiceLines]]
+kanji = "問題を解決するために協力します。"
+hiragana = "もんだいをかいけつのためにきょうりょくします。"
+romaji = "tbd"
+english = "I will cooperate to resolve the problem."
+
+[[practiceLines]]
+kanji = "矛盾を避けるために注意します。"
+hiragana = "きゅうとんをさけるためにちゅういします。"
+romaji = "tbd"
+english = "I will be careful to avoid contradictions."
+
+[[practiceLines]]
+kanji = "合意に達成するために話し合います。"
+hiragana = "がいにたっせいするためにはなしあいます。"
+romaji = "tbd"
+english = "We will discuss to reach an agreement."
+
+[[practiceLines]]
+kanji = "心配を伝える必要があります。"
+hiragana = "しんぱいをつたえるひつようがあります。"
+romaji = "tbd"
+english = "It is necessary to communicate concerns."
+
+[[practiceLines]]
+kanji = "意見を述べます。"
+hiragana = "いげんをのべます。"
+romaji = "tbd"
+english = "I will state my opinion."

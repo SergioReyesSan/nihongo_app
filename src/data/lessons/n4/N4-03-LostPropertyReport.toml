@@ -1,0 +1,214 @@
+id = "N4-03"
+level = "N4"
+title = "Reporting Lost Property at Stations (駅の忘れ物センター)"
+scenario = "A lost-property counter where the learner describes a wallet, bag, color, train line, and state of loss."
+canDoStatements = [
+  "Report an unfortunate completed action.",
+  "Describe the state and location of a lost item."
+]
+culturalNotes = [
+  "Detailed color, shape, and route information helps station staff search efficiently."
+]
+grammarPoints = [ "～てしまいました", "～ています" ]
+
+[[vocabulary]]
+kanji = "忘れ物"
+hiragana = "わすれもの"
+romaji = "tbd"
+english = "lost item"
+
+[[vocabulary]]
+kanji = "財布"
+hiragana = "さいふ"
+romaji = "tbd"
+english = "wallet"
+
+[[vocabulary]]
+kanji = "色"
+hiragana = "いろ"
+romaji = "tbd"
+english = "color"
+
+[[vocabulary]]
+kanji = "形"
+hiragana = "かたち"
+romaji = "tbd"
+english = "shape"
+
+[[vocabulary]]
+kanji = "置き忘れる"
+hiragana = "おきわすれる"
+romaji = "tbd"
+english = "leave behind"
+
+[[vocabulary]]
+kanji = "路線"
+hiragana = "ろせん"
+romaji = "tbd"
+english = "train line"
+
+[[activities]]
+id = "n4-lost-bag-description-builder"
+type = "sentence_builder"
+prompt = "Build_  I left my black bag on the train."
+solutionTokenIds = [ "n4-lost-bag-1", "n4-lost-bag-2", "n4-lost-bag-3" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "黒いバッグを電車に置き忘れました。"
+  hiragana = "くろいばっぐをでんしゃにおきわすれました。"
+  romaji = "tbd"
+  english = "I left my black bag on the train."
+
+  [[activities.tokens]]
+  id = "n4-lost-bag-1"
+
+    [activities.tokens.line]
+    kanji = "黒いバッグを"
+    hiragana = "くろいばっぐを"
+    romaji = "tbd"
+    english = "black bag"
+
+  [[activities.tokens]]
+  id = "n4-lost-bag-2"
+
+    [activities.tokens.line]
+    kanji = "電車に"
+    hiragana = "でんしゃに"
+    romaji = "tbd"
+    english = "on the train"
+
+  [[activities.tokens]]
+  id = "n4-lost-bag-3"
+
+    [activities.tokens.line]
+    kanji = "置き忘れました。"
+    hiragana = "おきわすれました。"
+    romaji = "tbd"
+    english = "left behind"
+
+  [[activities.tokens]]
+  id = "n4-lost-bag-x"
+
+    [activities.tokens.line]
+    kanji = "電車を"
+    hiragana = "でんしゃを"
+    romaji = "tbd"
+    english = "the train as object"
+
+[[activities]]
+id = "n4-wallet-ni-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for where something was left."
+
+  [activities.target]
+  kanji = "財布を電車に置き忘れました。"
+  hiragana = "さいふをでんしゃにおきわすれました。"
+  romaji = "tbd"
+  english = "I left my wallet on the train."
+
+  [activities.beforeGap]
+  kanji = "電車"
+  hiragana = "でんしゃ"
+  romaji = "tbd"
+  english = "train"
+
+  [activities.afterGap]
+  kanji = "置き忘れました。"
+  hiragana = "おきわすれました。"
+  romaji = "tbd"
+  english = "left behind"
+
+  [[activities.choices]]
+  id = "n4-wallet-ni-particle-choice-0"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "に marks where the wallet ended up being left."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-wallet-ni-particle-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "財布 already takes を as the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-wallet-ni-particle-choice-2"
+  particle = "から"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "から marks a source, not the place where it remains."
+  feedback = "N/A"
+
+[[activities]]
+id = "n4-lost-property-choice"
+type = "multiple_choice"
+prompt = "Choose the line that reports a regrettable lost item."
+
+  [[activities.options]]
+  id = "n4-lost-property-choice-correct"
+  isCorrect = true
+  feedback = "Correct. ～てしまいました expresses the regrettable completion."
+
+    [activities.options.choice]
+    kanji = "財布を置き忘れてしまいました。"
+    hiragana = "さいふをおきわすれてしまいました。"
+    romaji = "tbd"
+    english = "I unfortunately left my wallet behind."
+
+  [[activities.options]]
+  id = "n4-lost-property-choice-distractor-1"
+  isCorrect = false
+  feedback = "たいです makes it sound intentional."
+
+    [activities.options.choice]
+    kanji = "財布を置き忘れたいです。"
+    hiragana = "さいふをおきわすれたいです。"
+    romaji = "tbd"
+    english = "I want to leave my wallet behind."
+
+  [[activities.options]]
+  id = "n4-lost-property-choice-distractor-2"
+  isCorrect = false
+  feedback = "This misses the lost-property nuance."
+
+    [activities.options.choice]
+    kanji = "財布を置いています。"
+    hiragana = "さいふをおいています。"
+    romaji = "tbd"
+    english = "I am putting the wallet down."
+
+  [activities.listeningCue]
+  kanji = "どうしましたか。"
+  hiragana = "どうしましたか。"
+  romaji = "tbd"
+  english = "What happened?"
+
+[[grammarDetails]]
+pattern = "～てしまいました"
+meaning = "Expresses regrettable completion."
+
+  [grammarDetails.example]
+  kanji = "黒い財布を電車に置き忘れてしまいました。"
+  hiragana = "くろいさいふをでんしゃにおきわすれてしまいました。"
+  romaji = "tbd"
+  english = "I unfortunately left my black wallet on the train."
+
+[[grammarDetails]]
+pattern = "～ています"
+meaning = "Describes an ongoing state."
+
+  [grammarDetails.example]
+  kanji = "財布は黒い袋に入っています。"
+  hiragana = "さいふはくろいふくろにはいっています。"
+  romaji = "tbd"
+  english = "The wallet is inside a black bag."
+
+[[practiceLines]]
+kanji = "黒い財布を電車に置き忘れてしまいました。"
+hiragana = "くろいさいふをでんしゃにおきわすれてしまいました。"
+romaji = "tbd"
+english = "I unfortunately left my black wallet on the train."

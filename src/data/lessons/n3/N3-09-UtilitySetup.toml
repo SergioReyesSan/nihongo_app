@@ -1,0 +1,413 @@
+id = "N3-09"
+level = "N3"
+title = "Utility Setup (水電ガスの準備)"
+scenario = "You are moving into a new apartment and need to set up utilities like water, electricity, and gas. You will be communicating with utility companies and your landlord about the necessary arrangements."
+canDoStatements = [
+  "Explain the process of setting up utilities when moving into a new apartment",
+  "Request specific utility services and their associated costs",
+  "Ask about deadlines for utility setup and connection dates",
+  "Discuss the required documents and information for utility registration",
+  "Compare different utility providers and their offerings"
+]
+
+[[vocabulary]]
+kanji = "水道"
+hiragana = "すいどう"
+romaji = "tbd"
+english = "water supply"
+
+[[vocabulary]]
+kanji = "電気"
+hiragana = "でんき"
+romaji = "tbd"
+english = "electricity"
+
+[[vocabulary]]
+kanji = "ガス"
+hiragana = "がす"
+romaji = "tbd"
+english = "gas"
+
+[[vocabulary]]
+kanji = "住民票"
+hiragana = "じゅうみんひょう"
+romaji = "tbd"
+english = "resident registration"
+
+[[vocabulary]]
+kanji = "設置"
+hiragana = "せつち"
+romaji = "tbd"
+english = "installation"
+
+[[vocabulary]]
+kanji = "申し込み"
+hiragana = "むしんこ"
+romaji = "tbd"
+english = "application"
+
+[[vocabulary]]
+kanji = "住所"
+hiragana = "じゅうしょ"
+romaji = "tbd"
+english = "address"
+
+[[vocabulary]]
+kanji = "番号"
+hiragana = "ばんごう"
+romaji = "tbd"
+english = "number (of house/apartment)"
+
+[[vocabulary]]
+kanji = "登録"
+hiragana = "とうろく"
+romaji = "tbd"
+english = "registration"
+
+[[vocabulary]]
+kanji = "契約"
+hiragana = "けいやく"
+romaji = "tbd"
+english = "contract"
+
+[[vocabulary]]
+kanji = "請求書"
+hiragana = "せいきしょ"
+romaji = "tbd"
+english = "bill"
+
+[[vocabulary]]
+kanji = "月額"
+hiragana = "げつがく"
+romaji = "tbd"
+english = "monthly fee"
+
+[[vocabulary]]
+kanji = "送付"
+hiragana = "そうふ"
+romaji = "tbd"
+english = "sending/forwarding"
+
+[[vocabulary]]
+kanji = "予約"
+hiragana = "よやく"
+romaji = "tbd"
+english = "reservation"
+
+[[activities]]
+id = "n3-09-utility-setup-dialogue"
+type = "dialogue_branch"
+prompt = "You are moving into a new apartment and need to set up utilities. What would you say to the utility company representative?"
+openingNodeId = ""
+nodes = [ ]
+
+[[activities]]
+id = "n3-09-utility-cost-mc"
+type = "multiple_choice"
+prompt = "What is the best way to ask about monthly utility fees?"
+
+  [[activities.options]]
+  id = "option-1"
+  isCorrect = true
+  feedback = "Correct. This directly asks about the monthly fee."
+
+    [activities.options.choice]
+    kanji = "月額の料金はどれくらいですか。"
+    hiragana = "げつがくのりょうきんはどれくらいですか。"
+    romaji = "tbd"
+    english = "How much is the monthly fee?"
+
+  [[activities.options]]
+  id = "option-2"
+  isCorrect = false
+  feedback = "This only asks about water fee, not the total monthly fee."
+
+    [activities.options.choice]
+    kanji = "水道の料金はどれくらいですか。"
+    hiragana = "すいどうのりょうきんはどれくらいですか。"
+    romaji = "tbd"
+    english = "How much is the water fee?"
+
+  [[activities.options]]
+  id = "option-3"
+  isCorrect = false
+  feedback = "This only asks about electricity fee, not the total monthly fee."
+
+    [activities.options.choice]
+    kanji = "電気の料金はどれくらいですか。"
+    hiragana = "でんきのりょうきんはどれくらいですか。"
+    romaji = "tbd"
+    english = "How much is the electricity fee?"
+
+[[activities]]
+id = "n3-09-utility-documents-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (Please tell me the necessary documents for registration)."
+solutionTokenIds = [
+  "touroku-no-tame-no",
+  "hitsuyou-na",
+  "shorui-wo",
+  "oshiete-kudasai"
+]
+feedback = "Correct. This is the proper way to ask for required documents."
+
+  [activities.target]
+  kanji = "登録のための必要な書類を教えてください。"
+  hiragana = "とうろくのためのひつようなしょるいをおしえてください。"
+  romaji = "tbd"
+  english = "Please tell me the necessary documents for registration."
+
+  [[activities.tokens]]
+  id = "touroku-no-tame-no"
+
+    [activities.tokens.line]
+    kanji = "登録のための"
+    hiragana = "とうろくのための"
+    romaji = "tbd"
+    english = "for registration"
+
+  [[activities.tokens]]
+  id = "hitsuyou-na"
+
+    [activities.tokens.line]
+    kanji = "必要な"
+    hiragana = "ひつような"
+    romaji = "tbd"
+    english = "necessary"
+
+  [[activities.tokens]]
+  id = "shorui-wo"
+
+    [activities.tokens.line]
+    kanji = "書類を"
+    hiragana = "しょるいを"
+    romaji = "tbd"
+    english = "documents"
+
+  [[activities.tokens]]
+  id = "oshiete-kudasai"
+
+    [activities.tokens.line]
+    kanji = "教えてください"
+    hiragana = "おしえてください"
+    romaji = "tbd"
+    english = "please tell me"
+
+[[activities]]
+id = "n3-09-utility-provider-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for the sentence (The utility provider [gap] 連絡します)."
+
+  [activities.target]
+  kanji = "utility providerは連絡します。"
+  hiragana = "utility provider ha renraku shimasu."
+  romaji = "tbd"
+  english = "The utility provider will contact you."
+
+  [activities.beforeGap]
+  kanji = "utility provider"
+  hiragana = "utility provider"
+  romaji = "tbd"
+  english = "utility provider"
+
+  [activities.afterGap]
+  kanji = "連絡します"
+  hiragana = "れんらくします"
+  romaji = "tbd"
+  english = "will contact you"
+
+  [[activities.choices]]
+  id = "opt-wa"
+  particle = "は"
+  romaji = "ha"
+  isCorrect = true
+  explanation = "は marks the topic."
+  feedback = "Correct. は is used to indicate the topic of the sentence."
+
+  [[activities.choices]]
+  id = "opt-ni"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に indicates direction or target."
+  feedback = "Incorrect. に would indicate direction."
+
+  [[activities.choices]]
+  id = "opt-wo"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "Incorrect.  を would mark the object."
+
+[[activities]]
+id = "n3-09-utility-connection-mc"
+type = "multiple_choice"
+prompt = "What does '設置' mean in the context of utilities?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = false
+  feedback = "This refers to usage, not installation."
+
+    [activities.options.choice]
+    kanji = "電気の使用"
+    hiragana = "でんきのしよう"
+    romaji = "tbd"
+    english = "electricity use"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This refers to supply, not installation."
+
+    [activities.options.choice]
+    kanji = "水道の供給"
+    hiragana = "すいどうのきょうきゅう"
+    romaji = "tbd"
+    english = "water supply"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = true
+  feedback = "Correct. '設置' means installation or setup."
+
+    [activities.options.choice]
+    kanji = "作業の準備"
+    hiragana = "さぎょうのじゅんび"
+    romaji = "tbd"
+    english = "preparation for work"
+
+[[activities]]
+id = "n3-09-utility-fee-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (The monthly fee changes according to the size of the house)."
+solutionTokenIds = [
+  "ie-no-hirosa-ni-ooto-te",
+  "denki-no-shiyouryou-ga",
+  "kawarimasu"
+]
+feedback = 'Correct. The pattern ～に応じて means "according to/depending on".'
+
+  [activities.target]
+  kanji = "家の広さに応じて、電気の使用量が変わります。"
+  hiragana = "いえのひろさに応じて、でんきのしようりょうがかわります。"
+  romaji = "tbd"
+  english = "The electricity usage changes according to the size of the house."
+
+  [[activities.tokens]]
+  id = "ie-no-hirosa-ni-ooto-te"
+
+    [activities.tokens.line]
+    kanji = "家の広さに応じて"
+    hiragana = "いえのひろさに応じて"
+    romaji = "tbd"
+    english = "according to the size of the house"
+
+  [[activities.tokens]]
+  id = "denki-no-shiyouryou-ga"
+
+    [activities.tokens.line]
+    kanji = "電気の使用量が"
+    hiragana = "でんきのしようりょうが"
+    romaji = "tbd"
+    english = "the electricity usage"
+
+  [[activities.tokens]]
+  id = "kawarimasu"
+
+    [activities.tokens.line]
+    kanji = "変わります"
+    hiragana = "かわります"
+    romaji = "tbd"
+    english = "changes"
+
+[[grammarDetails]]
+pattern = "～に合わせて"
+meaning = "To adjust or match according to something."
+
+  [grammarDetails.example]
+  kanji = "住む前に、家電製品を準備しておいた方がいいです。"
+  hiragana = "すむまえに、けいでんせいひんをじゅんびしておいたほうがいいです。"
+  romaji = "tbd"
+  english = "It's better to prepare electronic appliances before moving in."
+
+[[grammarDetails]]
+pattern = "～によって"
+meaning = "According to or depending on something."
+
+  [grammarDetails.example]
+  kanji = "住民票によって、料金が変わってきます。"
+  hiragana = "じゅうみんひょうによって、りょうきんがかわってきます。"
+  romaji = "tbd"
+  english = "The fee changes depending on the resident registration."
+
+[[grammarDetails]]
+pattern = "～に応じて"
+meaning = "In accordance with or depending on something."
+
+  [grammarDetails.example]
+  kanji = "家の広さに応じて、電気の使用量が変わります。"
+  hiragana = "いえのひろさに応じて、でんきのしようりょうがかわります。"
+  romaji = "tbd"
+  english = "The electricity usage changes according to the size of the house."
+
+[[practiceLines]]
+kanji = "水道の設置は、家に住む前に準備しておいた方がいいです。"
+hiragana = "すいどうのせつちは、いえにすむまえにじゅんびしておいたほうがいいです。"
+romaji = "tbd"
+english = "It's better to prepare water supply installation before moving into the house."
+
+[[practiceLines]]
+kanji = "電気の申し込みは、家に住む前に手続きを済ませておく必要があります。"
+hiragana = "でんきのむしんこは、いえにすむまえにてつづきをすませておくひつようがあります。"
+romaji = "tbd"
+english = "You need to complete the electricity application procedure before moving into the house."
+
+[[practiceLines]]
+kanji = "ガスの契約は、住民票によって料金が変わってきます。"
+hiragana = "がすのけいやくは、じゅうみんひょうによってりょうきんがかわってきます。"
+romaji = "tbd"
+english = "Gas contract fees change depending on the resident registration."
+
+[[practiceLines]]
+kanji = "住所と番号を教えてください。"
+hiragana = "じゅうしょとばんごうをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the address and the number."
+
+[[practiceLines]]
+kanji = "登録のための必要な書類を教えてください。"
+hiragana = "とうろくのためのひつようなしょるいをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the necessary documents for registration."
+
+[[practiceLines]]
+kanji = "申し込みの手続きは、どのくらいかかりますか。"
+hiragana = "むしんこのてつづきは、どのくらいかかりますか。"
+romaji = "tbd"
+english = "How long does the application procedure take?"
+
+[[practiceLines]]
+kanji = "契約の開始日はいつですか。"
+hiragana = "けいやくのかいしにちはいつですか。"
+romaji = "tbd"
+english = "When is the contract start date?"
+
+[[practiceLines]]
+kanji = "月額の料金はどれくらいですか。"
+hiragana = "げつがくのりょうきんはどれくらいですか。"
+romaji = "tbd"
+english = "How much is the monthly fee?"
+
+[[practiceLines]]
+kanji = "請求書を送付してください。"
+hiragana = "せいきしょをそうふしてください。"
+romaji = "tbd"
+english = "Please send the bill."
+
+[[practiceLines]]
+kanji = "予約が必要な場合は、いつまでに予約してください。"
+hiragana = "よやくがひつようなばあいは、いつまでによやくしてください。"
+romaji = "tbd"
+english = "If a reservation is required, please make the reservation by a certain date."

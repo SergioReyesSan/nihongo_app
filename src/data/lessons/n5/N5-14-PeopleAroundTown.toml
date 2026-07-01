@@ -1,0 +1,557 @@
+id = "N5-14"
+level = "N5"
+title = "People Around Town (町の人)"
+scenario = "Identifying different people you encounter in your daily life."
+canDoStatements = [
+  "Identify common roles like teacher, clerk, or friend.",
+  "Use demonstratives to point out people."
+]
+culturalNotes = [
+  "In Japan, it is common to refer to someone by their role (e.g., \"Sensei\" for teacher) rather than just their name."
+]
+grammarPoints = [ "この人は～です" ]
+
+[[vocabulary]]
+kanji = "先生"
+hiragana = "せんせい"
+romaji = "sensei"
+english = "teacher"
+
+[[vocabulary]]
+kanji = "店員"
+hiragana = "てんいん"
+romaji = "ten'in"
+english = "shop clerk"
+
+[[vocabulary]]
+kanji = "友達"
+hiragana = "ともだち"
+romaji = "tomodachi"
+english = "friend"
+
+[[vocabulary]]
+kanji = "子ども"
+hiragana = "こども"
+romaji = "kodomo"
+english = "child"
+
+[[vocabulary]]
+kanji = "男の人"
+hiragana = "おとこのひと"
+romaji = "otoko no nin"
+english = "man"
+
+[[vocabulary]]
+kanji = "女の人"
+hiragana = "おんなのひと"
+romaji = "onnanohito"
+english = "woman"
+
+[[vocabulary]]
+kanji = "学生"
+hiragana = "がくせい"
+romaji = "gakusei"
+english = "student"
+
+[[vocabulary]]
+kanji = "医者"
+hiragana = "いしゃ"
+romaji = "isha"
+english = "doctor"
+
+[[vocabulary]]
+kanji = "警察官"
+hiragana = "けいさつかん"
+romaji = "keisatsukan"
+english = "police officer"
+
+[[vocabulary]]
+kanji = "おじいさん"
+hiragana = "おじいさん"
+romaji = "ojiisan"
+english = "elderly man"
+
+[[vocabulary]]
+kanji = "おばあさん"
+hiragana = "おばあさん"
+romaji = "obaasan"
+english = "elderly woman"
+
+[[vocabulary]]
+kanji = "この人"
+hiragana = "このひと"
+romaji = "kono nin"
+english = "this person"
+
+[[vocabulary]]
+kanji = "あの人"
+hiragana = "あのひと"
+romaji = "ano nin"
+english = "that person"
+
+[[vocabulary]]
+kanji = "誰"
+hiragana = "だれ"
+romaji = "dare"
+english = "who"
+
+[[activities]]
+id = "n5-14-person-mc"
+type = "multiple_choice"
+prompt = 'Which word means "clerk"?'
+
+  [[activities.options]]
+  id = "tenin-correct"
+  isCorrect = true
+  feedback = "Correct! 店員 (tenin) is a shop clerk."
+
+    [activities.options.choice]
+    kanji = "店員"
+    hiragana = "てんいん"
+    romaji = "ten'in"
+    english = "clerk"
+
+  [[activities.options]]
+  id = "sensei-distractor"
+  isCorrect = false
+  feedback = "Not quite. 先生 (sensei) means teacher."
+
+    [activities.options.choice]
+    kanji = "先生"
+    hiragana = "せんせい"
+    romaji = "sensei"
+    english = "teacher"
+
+[[activities]]
+id = "n5-14-role-mc"
+type = "multiple_choice"
+prompt = 'Which word means "student"?'
+
+  [[activities.options]]
+  id = "gakusei-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "学生"
+    hiragana = "がくせい"
+    romaji = "gakusei"
+    english = "student"
+
+  [[activities.options]]
+  id = "isha-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is doctor."
+
+    [activities.options.choice]
+    kanji = "医者"
+    hiragana = "いしゃ"
+    romaji = "isha"
+    english = "doctor"
+
+  [[activities.options]]
+  id = "sensei-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is teacher."
+
+    [activities.options.choice]
+    kanji = "先生"
+    hiragana = "せんせい"
+    romaji = "sensei"
+    english = "teacher"
+
+[[activities]]
+id = "n5-14-demonstrative-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "This person is a friend."'
+solutionTokenIds = [ "t1", "t2", "t3", "t4" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "この人は友達です。"
+  hiragana = "このひとはともだちです。"
+  romaji = "kono nin ha tomodachi desu."
+  english = "This person is a friend."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "この"
+    hiragana = "この"
+    romaji = "kono"
+    english = "this"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "人は"
+    hiragana = "ひとは"
+    romaji = "nin ha"
+    english = "person is"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "友達"
+    hiragana = "ともだち"
+    romaji = "tomodachi"
+    english = "friend"
+
+  [[activities.tokens]]
+  id = "t4"
+
+    [activities.tokens.line]
+    kanji = "です。"
+    hiragana = "です。"
+    romaji = "desu."
+    english = "is."
+
+[[activities]]
+id = "n5-14-who-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "Who is this person?".'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "この人は誰ですか。"
+  hiragana = "このひとはだれですか。"
+  romaji = "kono nin ha dare desuka."
+  english = "Who is this person?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "この人は"
+    hiragana = "このひとは"
+    romaji = "kono nin ha"
+    english = "this person is"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "誰"
+    hiragana = "だれ"
+    romaji = "dare"
+    english = "who"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "ですか。"
+    hiragana = "ですか。"
+    romaji = "desuka."
+    english = "is it?"
+
+[[activities]]
+id = "n5-14-gender-mc"
+type = "multiple_choice"
+prompt = 'Which word means "woman"?'
+
+  [[activities.options]]
+  id = "onna-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "女の人"
+    hiragana = "おんなのひと"
+    romaji = "onnanohito"
+    english = "woman"
+
+  [[activities.options]]
+  id = "otoko-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is man."
+
+    [activities.options.choice]
+    kanji = "男の人"
+    hiragana = "おとこのひと"
+    romaji = "otoko no nin"
+    english = "man"
+
+  [[activities.options]]
+  id = "kodomo-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is child."
+
+    [activities.options.choice]
+    kanji = "子ども"
+    hiragana = "こども"
+    romaji = "kodomo"
+    english = "child"
+
+[[activities]]
+id = "n5-14-student-choice"
+type = "multiple_choice"
+prompt = 'Choose "student".'
+
+  [[activities.options]]
+  id = "gakusei-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "学生"
+    hiragana = "がくせい"
+    romaji = "gakusei"
+    english = "student"
+
+  [[activities.options]]
+  id = "sensei-distractor"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "先生"
+    hiragana = "せんせい"
+    romaji = "sensei"
+    english = "teacher"
+
+  [[activities.options]]
+  id = "tenin-distractor"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "店員"
+    hiragana = "てんいん"
+    romaji = "ten'in"
+    english = "clerk"
+
+[[activities]]
+id = "n5-14-doctor-choice"
+type = "multiple_choice"
+prompt = 'Choose "doctor".'
+
+  [[activities.options]]
+  id = "isha-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "医者"
+    hiragana = "いしゃ"
+    romaji = "isha"
+    english = "doctor"
+
+  [[activities.options]]
+  id = "gakusei-distractor"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "学生"
+    hiragana = "がくせい"
+    romaji = "gakusei"
+    english = "student"
+
+  [[activities.options]]
+  id = "keisatsukan-distractor"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "警察官"
+    hiragana = "けいさつかん"
+    romaji = "keisatsukan"
+    english = "police officer"
+
+[[activities]]
+id = "n5-14-police-choice"
+type = "multiple_choice"
+prompt = 'Choose "police officer".'
+
+  [[activities.options]]
+  id = "keisatsukan-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "警察官"
+    hiragana = "けいさつかん"
+    romaji = "keisatsukan"
+    english = "police officer"
+
+  [[activities.options]]
+  id = "isha-distractor"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "医者"
+    hiragana = "いしゃ"
+    romaji = "isha"
+    english = "doctor"
+
+  [[activities.options]]
+  id = "tenin-distractor"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "店員"
+    hiragana = "てんいん"
+    romaji = "ten'in"
+    english = "clerk"
+
+[[activities]]
+id = "n5-14-elderly-mc"
+type = "multiple_choice"
+prompt = 'Which word means "elderly man"?'
+
+  [[activities.options]]
+  id = "ojiisan-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "おじいさん"
+    hiragana = "おじいさん"
+    romaji = "ojiisan"
+    english = "elderly man"
+
+  [[activities.options]]
+  id = "obaasan-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is elderly woman."
+
+    [activities.options.choice]
+    kanji = "おばあさん"
+    hiragana = "おばあさん"
+    romaji = "obaasan"
+    english = "elderly woman"
+
+  [[activities.options]]
+  id = "otoko-distractor"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "男の人"
+    hiragana = "おとこのひと"
+    romaji = "otoko no nin"
+    english = "man"
+
+[[activities]]
+id = "n5-14-who-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle."
+
+  [activities.target]
+  kanji = "この人は誰ですか。"
+  hiragana = "このひとはだれですか。"
+  romaji = "kono nin ha dare desuka."
+  english = "Who is this person?"
+
+  [activities.beforeGap]
+  kanji = "この人は"
+  hiragana = "このひとは"
+  romaji = "kono nin ha"
+  english = "this person is"
+
+  [activities.afterGap]
+  kanji = "誰ですか。"
+  hiragana = "だれですか。"
+  romaji = "dare desuka."
+  english = "who is it?"
+
+  [[activities.choices]]
+  id = "wa-correct"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は is the topic particle."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "ga-distractor"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は is the standard topic particle here."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "wo-distractor"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is an object particle."
+  feedback = "Try again."
+
+[[grammarDetails]]
+pattern = "この人は～です"
+meaning = "This person is..."
+
+  [grammarDetails.example]
+  kanji = "この人は先生です。"
+  hiragana = "このひとはせんせいです。"
+  romaji = "kono nin ha sensei desu."
+  english = "This person is a teacher."
+
+[[practiceLines]]
+kanji = "この人は友達です。"
+hiragana = "このひとはともだちです。"
+romaji = "kono nin ha tomodachi desu."
+english = "This person is a friend."
+
+[[practiceLines]]
+kanji = "あの人は店員です。"
+hiragana = "あのひとはてんいんです。"
+romaji = "ano nin ha ten'in desu."
+english = "That person is a clerk."
+
+[[practiceLines]]
+kanji = "この人は学生です。"
+hiragana = "このひとはがくせいです。"
+romaji = "kono nin ha gakusei desu."
+english = "This person is a student."
+
+[[practiceLines]]
+kanji = "あの人は医者です。"
+hiragana = "あのひとはいしゃです。"
+romaji = "ano nin ha isha desu."
+english = "That person is a doctor."
+
+[[practiceLines]]
+kanji = "あの人は警察官です。"
+hiragana = "あのひとはけいさつかんです。"
+romaji = "ano nin ha keisatsukan desu."
+english = "That person is a police officer."
+
+[[practiceLines]]
+kanji = "この人はおじいさんです。"
+hiragana = "このひはおじいさんです。"
+romaji = "kono nin haojiisandesu."
+english = "This person is an elderly man."
+
+[[practiceLines]]
+kanji = "あの人はおばあさんです。"
+hiragana = "あのひはおばあさんです。"
+romaji = "ano nin haobaasandesu."
+english = "That person is an elderly woman."
+
+[[practiceLines]]
+kanji = "誰ですか。"
+hiragana = "だれですか。"
+romaji = "dare desuka."
+english = "Who is it?"
+
+[[practiceLines]]
+kanji = "この人は誰ですか。"
+hiragana = "このひとはだれですか。"
+romaji = "kono nin ha dare desuka."
+english = "Who is this person?"
+
+[[practiceLines]]
+kanji = "あの人は先生です。"
+hiragana = "あのひとはせんせいです。"
+romaji = "ano nin ha sensei desu."
+english = "That person is a teacher."

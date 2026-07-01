@@ -1,0 +1,519 @@
+id = "N5-73"
+level = "N5"
+title = "Declining Simply (簡単に断る)"
+scenario = "You are asked to do something or go somewhere, but you need to decline politely and simply."
+canDoStatements = [
+  "Decline an offer or invitation using the (～ません) form.",
+  "Use common phrases for declining politely."
+]
+culturalNotes = [
+  "In Japan, directly saying \"no\" can sometimes feel too strong. Using (ちょっと...) or expressing that you are busy is a more common and polite way to decline."
+]
+grammarPoints = [ "～ません" ]
+
+[[vocabulary]]
+kanji = "行く"
+hiragana = "いく"
+romaji = "iku"
+english = "to go"
+
+[[vocabulary]]
+kanji = "食べる"
+hiragana = "たべる"
+romaji = "tabe ru"
+english = "to eat"
+
+[[vocabulary]]
+kanji = "飲む"
+hiragana = "のむ"
+romaji = "nomu"
+english = "to drink"
+
+[[vocabulary]]
+kanji = "する"
+hiragana = "する"
+romaji = "suru"
+english = "to do"
+
+[[vocabulary]]
+kanji = "分かる"
+hiragana = "わかる"
+romaji = "waka ru"
+english = "to understand"
+
+[[vocabulary]]
+kanji = "忙しい"
+hiragana = "いそがしい"
+romaji = "isogashii"
+english = "busy"
+
+[[vocabulary]]
+kanji = "ちょっと"
+hiragana = "ちょっと"
+romaji = "chotto"
+english = "a bit (used to decline)"
+
+[[vocabulary]]
+kanji = "お酒"
+hiragana = "おさけ"
+romaji = "o sake"
+english = "alcohol"
+
+[[vocabulary]]
+kanji = "肉"
+hiragana = "にく"
+romaji = "niku"
+english = "meat"
+
+[[vocabulary]]
+kanji = "仕事"
+hiragana = "しごと"
+romaji = "shigoto"
+english = "work"
+
+[[activities]]
+id = "n5-73-go-choice"
+type = "multiple_choice"
+prompt = "Which one means \"I won't go.\"?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "行きません。"
+    hiragana = "いきません。"
+    romaji = "iki masen."
+    english = "I won't go."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is affirmative."
+
+    [activities.options.choice]
+    kanji = "行きます。"
+    hiragana = "いきます。"
+    romaji = "iki masu."
+    english = "I will go."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is past tense."
+
+    [activities.options.choice]
+    kanji = "行きました。"
+    hiragana = "いきました。"
+    romaji = "iki mashita."
+    english = "I went."
+
+[[activities]]
+id = "n5-73-meat-builder"
+type = "sentence_builder"
+prompt = "Build \"I don't eat meat.\""
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "肉は食べません。"
+  hiragana = "にくはたべません。"
+  romaji = "niku ha tabe masen."
+  english = "I don't eat meat."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "肉は"
+    hiragana = "にくは"
+    romaji = "niku ha"
+    english = "meat (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "食べません。"
+    hiragana = "たべません。"
+    romaji = "tabe masen."
+    english = "don't eat."
+
+[[activities]]
+id = "n5-73-alcohol-particle"
+type = "particle_sniper"
+prompt = "Choose the correct particle for \"I don't drink alcohol.\""
+
+  [activities.target]
+  kanji = "お酒は飲みません。"
+  hiragana = "おさけはのみません。"
+  romaji = "o sake ha nomi masen."
+  english = "I don't drink alcohol."
+
+  [activities.beforeGap]
+  kanji = "お酒"
+  hiragana = "おさけ"
+  romaji = "o sake"
+  english = "alcohol"
+
+  [activities.afterGap]
+  kanji = "飲みません。"
+  hiragana = "のみません。"
+  romaji = "nomi masen."
+  english = "don't drink."
+
+  [[activities.choices]]
+  id = "n5-73-p1-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-73-p1-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks the object, but は (wa) is common here to contrast."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-73-p1-2"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-73-understand-choice"
+type = "multiple_choice"
+prompt = "Which one means \"I don't understand.\"?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "分かりません。"
+    hiragana = "わかりません。"
+    romaji = "waka rimasen."
+    english = "I don't understand."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is affirmative."
+
+    [activities.options.choice]
+    kanji = "分かります。"
+    hiragana = "わかります。"
+    romaji = "waka rimasu."
+    english = "I understand."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is past tense."
+
+    [activities.options.choice]
+    kanji = "分かりました。"
+    hiragana = "わかりました。"
+    romaji = "waka rimashita."
+    english = "I understood."
+
+[[activities]]
+id = "n5-73-work-builder"
+type = "sentence_builder"
+prompt = "Build \"I don't do work.\""
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "仕事はしません。"
+  hiragana = "しごとはしません。"
+  romaji = "shigoto hashimasen."
+  english = "I don't do work."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "仕事は"
+    hiragana = "しごとは"
+    romaji = "shigoto ha"
+    english = "work (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "しません。"
+    hiragana = "しません。"
+    romaji = "shimasen."
+    english = "don't do."
+
+[[activities]]
+id = "n5-73-busy-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "I am busy today."'
+
+  [activities.target]
+  kanji = "今日は忙しいです。"
+  hiragana = "きょうはいそがしいです。"
+  romaji = "konnichiha isogashii desu."
+  english = "I am busy today."
+
+  [activities.beforeGap]
+  kanji = "今日"
+  hiragana = "きょう"
+  romaji = "kyou"
+  english = "today"
+
+  [activities.afterGap]
+  kanji = "忙しいです。"
+  hiragana = "いそがしいです。"
+  romaji = "isogashii desu."
+  english = "am busy."
+
+  [[activities.choices]]
+  id = "n5-73-p2-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-73-p2-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-73-p2-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に (ni) marks time/direction."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-73-drink-choice"
+type = "multiple_choice"
+prompt = "Which one means \"I won't drink.\"?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "飲みません。"
+    hiragana = "のみません。"
+    romaji = "nomi masen."
+    english = "I won't drink."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is affirmative."
+
+    [activities.options.choice]
+    kanji = "飲みます。"
+    hiragana = "のみます。"
+    romaji = "nomi masu."
+    english = "I will drink."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is past tense."
+
+    [activities.options.choice]
+    kanji = "飲みました。"
+    hiragana = "のみました。"
+    romaji = "nomi mashita."
+    english = "I drank."
+
+[[activities]]
+id = "n5-73-eat-builder"
+type = "sentence_builder"
+prompt = "Build \"I won't eat.\""
+solutionTokenIds = [ "t1" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "食べません。"
+  hiragana = "たべません。"
+  romaji = "tabe masen."
+  english = "I won't eat."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "食べません。"
+    hiragana = "たべません。"
+    romaji = "tabe masen."
+    english = "won't eat."
+
+[[activities]]
+id = "n5-73-do-particle"
+type = "particle_sniper"
+prompt = "Choose the correct particle for \"I don't do work.\""
+
+  [activities.target]
+  kanji = "仕事はしません。"
+  hiragana = "しごとはしません。"
+  romaji = "shigoto hashimasen."
+  english = "I don't do work."
+
+  [activities.beforeGap]
+  kanji = "仕事"
+  hiragana = "しごと"
+  romaji = "shigoto"
+  english = "work"
+
+  [activities.afterGap]
+  kanji = "しません。"
+  hiragana = "しません。"
+  romaji = "shimasen."
+  english = "don't do."
+
+  [[activities.choices]]
+  id = "n5-73-p3-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-73-p3-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-73-p3-2"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-73-meat-choice"
+type = "multiple_choice"
+prompt = "Which one means \"I don't eat meat.\"?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "肉は食べません。"
+    hiragana = "にくはたべません。"
+    romaji = "niku ha tabe masen."
+    english = "I don't eat meat."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is affirmative."
+
+    [activities.options.choice]
+    kanji = "肉を食べます。"
+    hiragana = "にくをたべます。"
+    romaji = "niku wo tabe masu."
+    english = "I eat meat."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is past tense."
+
+    [activities.options.choice]
+    kanji = "肉を食べました。"
+    hiragana = "にくをたべました。"
+    romaji = "niku wo tabe mashita."
+    english = "I ate meat."
+
+[[grammarDetails]]
+pattern = "～ません"
+meaning = "Do not ~ / Will not ~."
+
+  [grammarDetails.example]
+  kanji = "行きません。"
+  hiragana = "いきません。"
+  romaji = "iki masen."
+  english = "I won't go."
+
+[[practiceLines]]
+kanji = "行きません。"
+hiragana = "いきません。"
+romaji = "iki masen."
+english = "I won't go."
+
+[[practiceLines]]
+kanji = "食べません。"
+hiragana = "たべません。"
+romaji = "tabe masen."
+english = "I won't eat."
+
+[[practiceLines]]
+kanji = "飲みません。"
+hiragana = "のみません。"
+romaji = "nomi masen."
+english = "I won't drink."
+
+[[practiceLines]]
+kanji = "しません。"
+hiragana = "しません。"
+romaji = "shimasen."
+english = "I won't do (it)."
+
+[[practiceLines]]
+kanji = "分かりません。"
+hiragana = "わかりません。"
+romaji = "waka rimasen."
+english = "I don't understand."
+
+[[practiceLines]]
+kanji = "今日は忙しいです。"
+hiragana = "きょうはいそがしいです。"
+romaji = "konnichiha isogashii desu."
+english = "I am busy today."
+
+[[practiceLines]]
+kanji = "ちょっと..."
+hiragana = "ちょっと..."
+romaji = "chotto..."
+english = "It's a bit... (polite decline)"
+
+[[practiceLines]]
+kanji = "お酒は飲みません。"
+hiragana = "おさけはのみません。"
+romaji = "o sake ha nomi masen."
+english = "I don't drink alcohol."
+
+[[practiceLines]]
+kanji = "肉は食べません。"
+hiragana = "にくはたべません。"
+romaji = "niku ha tabe masen."
+english = "I don't eat meat."
+
+[[practiceLines]]
+kanji = "仕事はしません。"
+hiragana = "しごとはしません。"
+romaji = "shigoto hashimasen."
+english = "I don't do work."

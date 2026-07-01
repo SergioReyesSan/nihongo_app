@@ -1,0 +1,593 @@
+id = "N5-13"
+level = "N5"
+title = "Nationalities & Languages (国と言語)"
+scenario = "Talking about where you are from and what languages you speak."
+canDoStatements = [
+  "Identify nationalities using the \"～人\" pattern.",
+  "State the language you speak using \"～語を話します\"."
+]
+culturalNotes = [
+  "When stating nationality, you add \"人\" (jin) to the country name, e.g., \"日本\" (Japan) becomes \"日本人\" (Japanese person)."
+]
+grammarPoints = [ "～人です", "～語を話します" ]
+
+[[vocabulary]]
+kanji = "日本"
+hiragana = "にほん"
+romaji = "nippon"
+english = "Japan"
+
+[[vocabulary]]
+kanji = "アメリカ"
+hiragana = "あめりか"
+romaji = "amerika"
+english = "USA"
+
+[[vocabulary]]
+kanji = "韓国"
+hiragana = "かんこく"
+romaji = "kankoku"
+english = "South Korea"
+
+[[vocabulary]]
+kanji = "中国"
+hiragana = "ちゅうごく"
+romaji = "chuugoku"
+english = "China"
+
+[[vocabulary]]
+kanji = "ブラジル"
+hiragana = "ぶらじる"
+romaji = "burajiru"
+english = "Brazil"
+
+[[vocabulary]]
+kanji = "フランス"
+hiragana = "ふらんす"
+romaji = "furansu"
+english = "France"
+
+[[vocabulary]]
+kanji = "スペイン"
+hiragana = "すぺいん"
+romaji = "supein"
+english = "Spain"
+
+[[vocabulary]]
+kanji = "英語"
+hiragana = "えいご"
+romaji = "eigo"
+english = "English"
+
+[[vocabulary]]
+kanji = "日本語"
+hiragana = "にほんご"
+romaji = "nihongo"
+english = "Japanese"
+
+[[vocabulary]]
+kanji = "中国語"
+hiragana = "ちゅうごくご"
+romaji = "chuugokugo"
+english = "Chinese"
+
+[[vocabulary]]
+kanji = "韓国語"
+hiragana = "かんこくご"
+romaji = "kankokugo"
+english = "Korean"
+
+[[vocabulary]]
+kanji = "スペイン語"
+hiragana = "すぺいんご"
+romaji = "supein go"
+english = "Spanish"
+
+[[vocabulary]]
+kanji = "フランス語"
+hiragana = "ふらんすご"
+romaji = "furansu go"
+english = "French"
+
+[[vocabulary]]
+kanji = "どこ"
+hiragana = "どこ"
+romaji = "doko"
+english = "where"
+
+[[vocabulary]]
+kanji = "来る"
+hiragana = "くる"
+romaji = "kuru"
+english = "to come"
+
+[[activities]]
+id = "n5-13-nationality-mc"
+type = "multiple_choice"
+prompt = 'Which word means "English language"?'
+
+  [[activities.options]]
+  id = "eigo-correct"
+  isCorrect = true
+  feedback = "Correct! 英語 (eigo) is English."
+
+    [activities.options.choice]
+    kanji = "英語"
+    hiragana = "えいご"
+    romaji = "eigo"
+    english = "English"
+
+  [[activities.options]]
+  id = "nihongo-distractor"
+  isCorrect = false
+  feedback = "Close, but that is Japanese."
+
+    [activities.options.choice]
+    kanji = "日本語"
+    hiragana = "にほんご"
+    romaji = "nihongo"
+    english = "Japanese"
+
+[[activities]]
+id = "n5-13-language-mc"
+type = "multiple_choice"
+prompt = 'Choose "Chinese language".'
+
+  [[activities.options]]
+  id = "chuugokugo-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "中国語"
+    hiragana = "ちゅうごくご"
+    romaji = "chuugokugo"
+    english = "Chinese"
+
+  [[activities.options]]
+  id = "kankokugo-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is Korean."
+
+    [activities.options.choice]
+    kanji = "韓国語"
+    hiragana = "かんこくご"
+    romaji = "kankokugo"
+    english = "Korean"
+
+  [[activities.options]]
+  id = "supeingo-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is Spanish."
+
+    [activities.options.choice]
+    kanji = "スペイン語"
+    hiragana = "すぺいんご"
+    romaji = "supein go"
+    english = "Spanish"
+
+[[activities]]
+id = "n5-13-where-from-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "Where are you from?".'
+solutionTokenIds = [ "t1", "t2", "t3", "t4" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "どこから来ましたか。"
+  hiragana = "どこからきましたか。"
+  romaji = "dokokara kima shitaka."
+  english = "Where are you from?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "どこ"
+    hiragana = "どこ"
+    romaji = "doko"
+    english = "where"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "から"
+    hiragana = "から"
+    romaji = "kara"
+    english = "from"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "来ました"
+    hiragana = "きました"
+    romaji = "kima shita"
+    english = "came"
+
+  [[activities.tokens]]
+  id = "t4"
+
+    [activities.tokens.line]
+    kanji = "か。"
+    hiragana = "か。"
+    romaji = "ka."
+    english = "(question particle)"
+
+[[activities]]
+id = "n5-13-nationality-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I am American."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "アメリカ人です。"
+  hiragana = "あめりかじんです。"
+  romaji = "amerika nin desu."
+  english = "I am American."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "アメリカ"
+    hiragana = "あめりか"
+    romaji = "amerika"
+    english = "USA"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "人"
+    hiragana = "じん"
+    romaji = "nin"
+    english = "person"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "です。"
+    hiragana = "です。"
+    romaji = "desu."
+    english = "am."
+
+[[activities]]
+id = "n5-13-language-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle."
+
+  [activities.target]
+  kanji = "日本語を話します。"
+  hiragana = "にほんごをはなします。"
+  romaji = "nihongo wo hanashi masu."
+  english = "I speak Japanese."
+
+  [activities.beforeGap]
+  kanji = "日本語"
+  hiragana = "にほんご"
+  romaji = "nihongo"
+  english = "Japanese"
+
+  [activities.afterGap]
+  kanji = "話します。"
+  hiragana = "はなします。"
+  romaji = "hanashi masu."
+  english = "speak."
+
+  [[activities.choices]]
+  id = "wo-correct"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を is the object particle."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "ga-distractor"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "While が can sometimes be used, を is the standard object particle here."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "wa-distractor"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は is the topic particle."
+  feedback = "Try again."
+
+[[activities]]
+id = "n5-13-country-mc"
+type = "multiple_choice"
+prompt = 'Which word means "Brazil"?'
+
+  [[activities.options]]
+  id = "burajiru-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "ブラジル"
+    hiragana = "ぶらじる"
+    romaji = "burajiru"
+    english = "Brazil"
+
+  [[activities.options]]
+  id = "amerika-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is USA."
+
+    [activities.options.choice]
+    kanji = "アメリカ"
+    hiragana = "あめりか"
+    romaji = "amerika"
+    english = "USA"
+
+  [[activities.options]]
+  id = "chuugoku-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is China."
+
+    [activities.options.choice]
+    kanji = "中国"
+    hiragana = "ちゅうごく"
+    romaji = "chuugoku"
+    english = "China"
+
+[[activities]]
+id = "n5-13-language-mc-2"
+type = "multiple_choice"
+prompt = 'Choose "Spanish language".'
+
+  [[activities.options]]
+  id = "supeingo-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "スペイン語"
+    hiragana = "すぺいんご"
+    romaji = "supein go"
+    english = "Spanish"
+
+  [[activities.options]]
+  id = "furansugo-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is French."
+
+    [activities.options.choice]
+    kanji = "フランス語"
+    hiragana = "ふらんすご"
+    romaji = "furansu go"
+    english = "French"
+
+  [[activities.options]]
+  id = "eigo-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is English."
+
+    [activities.options.choice]
+    kanji = "英語"
+    hiragana = "えいご"
+    romaji = "eigo"
+    english = "English"
+
+[[activities]]
+id = "n5-13-dual-language-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I speak Japanese and English."'
+solutionTokenIds = [ "t1", "t2", "t3", "t4", "t5" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "日本語と英語を話します。"
+  hiragana = "にほんごとえいごをはなします。"
+  romaji = "nihongo to eigo wo hanashi masu."
+  english = "I speak Japanese and English."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "日本語"
+    hiragana = "にほんご"
+    romaji = "nihongo"
+    english = "Japanese"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "と"
+    hiragana = "と"
+    romaji = "to"
+    english = "and"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "英語"
+    hiragana = "えいご"
+    romaji = "eigo"
+    english = "English"
+
+  [[activities.tokens]]
+  id = "t4"
+
+    [activities.tokens.line]
+    kanji = "を"
+    hiragana = "を"
+    romaji = "wo"
+    english = "particle"
+
+  [[activities.tokens]]
+  id = "t5"
+
+    [activities.tokens.line]
+    kanji = "話します。"
+    hiragana = "はなします。"
+    romaji = "hanashi masu."
+    english = "speak."
+
+[[activities]]
+id = "n5-13-where-from-mc"
+type = "multiple_choice"
+prompt = 'Choose "From where?".'
+
+  [[activities.options]]
+  id = "doko-kara-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "どこから"
+    hiragana = "どこから"
+    romaji = "dokokara"
+    english = "from where"
+
+  [[activities.options]]
+  id = "doko-distractor"
+  isCorrect = false
+  feedback = 'Incorrect. That is just "where".'
+
+    [activities.options.choice]
+    kanji = "どこ"
+    hiragana = "どこ"
+    romaji = "doko"
+    english = "where"
+
+  [[activities.options]]
+  id = "doko-made-distractor"
+  isCorrect = false
+  feedback = 'Incorrect. That is "to where".'
+
+    [activities.options.choice]
+    kanji = "どこまで"
+    hiragana = "どこまで"
+    romaji = "dokomade"
+    english = "to where"
+
+[[activities]]
+id = "n5-13-nationality-mc-2"
+type = "multiple_choice"
+prompt = 'Choose "Spanish person".'
+
+  [[activities.options]]
+  id = "supeinjin-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "スペイン人"
+    hiragana = "すぺいんじん"
+    romaji = "supein nin"
+    english = "Spanish person"
+
+  [[activities.options]]
+  id = "amerika-distractor"
+  isCorrect = false
+  feedback = 'Incorrect. That is "American".'
+
+    [activities.options.choice]
+    kanji = "アメリカ人"
+    hiragana = "あめりかじん"
+    romaji = "amerika nin"
+    english = "American person"
+
+  [[activities.options]]
+  id = "kankokujin-distractor"
+  isCorrect = false
+  feedback = 'Incorrect. That is "Korean".'
+
+    [activities.options.choice]
+    kanji = "韓国人"
+    hiragana = "かんこくじん"
+    romaji = "kankokujin"
+    english = "Korean person"
+
+[[grammarDetails]]
+pattern = "～人です"
+meaning = "States nationality."
+
+  [grammarDetails.example]
+  kanji = "アメリカ人です。"
+  hiragana = "あめりかじんです。"
+  romaji = "amerika nin desu."
+  english = "I am American."
+
+[[grammarDetails]]
+pattern = "～語を話します"
+meaning = "States that you speak a language."
+
+  [grammarDetails.example]
+  kanji = "日本語を話します。"
+  hiragana = "にほんごをはなします。"
+  romaji = "nihongo wo hanashi masu."
+  english = "I speak Japanese."
+
+[[practiceLines]]
+kanji = "日本人です。"
+hiragana = "にほんじんです。"
+romaji = "nihonjin desu."
+english = "I am Japanese."
+
+[[practiceLines]]
+kanji = "英語を話します。"
+hiragana = "えいごをはなします。"
+romaji = "eigo wo hanashi masu."
+english = "I speak English."
+
+[[practiceLines]]
+kanji = "アメリカ人です。"
+hiragana = "あめりかじんです。"
+romaji = "amerika nin desu."
+english = "I am American."
+
+[[practiceLines]]
+kanji = "中国語を話します。"
+hiragana = "ちゅうごくごをはなします。"
+romaji = "chuugokugo wo hanashi masu."
+english = "I speak Chinese."
+
+[[practiceLines]]
+kanji = "韓国語を話します。"
+hiragana = "かんこくごをはなします。"
+romaji = "kankokugo wo hanashi masu."
+english = "I speak Korean."
+
+[[practiceLines]]
+kanji = "日本語と英語を話します。"
+hiragana = "にほんごとえいごをはなします。"
+romaji = "nihongo to eigo wo hanashi masu."
+english = "I speak Japanese and English."
+
+[[practiceLines]]
+kanji = "どこから来ましたか。"
+hiragana = "どこからきましたか。"
+romaji = "dokokara kima shitaka."
+english = "Where are you from?"
+
+[[practiceLines]]
+kanji = "ブラジルから来ました。"
+hiragana = "ぶらじるからきました。"
+romaji = "burajiru kara kima shita."
+english = "I came from Brazil."
+
+[[practiceLines]]
+kanji = "スペイン人です。"
+hiragana = "すぺいんじんです。"
+romaji = "supein nin desu."
+english = "I am Spanish."
+
+[[practiceLines]]
+kanji = "フランス語を話します。"
+hiragana = "ふらんすごをはなします。"
+romaji = "furansu go wo hanashi masu."
+english = "I speak French."

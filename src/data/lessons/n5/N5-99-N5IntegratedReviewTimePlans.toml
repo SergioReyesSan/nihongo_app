@@ -1,0 +1,532 @@
+id = "N5-99"
+level = "N5"
+title = "Time and Plans (時間と予定)"
+scenario = "You are making plans with friends and talking about when things happen."
+canDoStatements = [
+  "Use (ni) to specify a specific time.",
+  "Use (to) to say \"with someone\".",
+  "Use (e/ni) to indicate direction of movement."
+]
+culturalNotes = [
+  "When making plans, being specific about the time helps avoid confusion."
+]
+grammarPoints = [ "～に (time)", "～と (person)", "～へ (direction)" ]
+
+[[vocabulary]]
+kanji = "七時"
+hiragana = "しちじ"
+romaji = "shichiji"
+english = "seven o'clock"
+
+[[vocabulary]]
+kanji = "友達"
+hiragana = "ともだち"
+romaji = "tomodachi"
+english = "friend"
+
+[[vocabulary]]
+kanji = "会います"
+hiragana = "あいます"
+romaji = "ai masu"
+english = "to meet"
+
+[[vocabulary]]
+kanji = "行きます"
+hiragana = "いきます"
+romaji = "iki masu"
+english = "to go"
+
+[[vocabulary]]
+kanji = "明日"
+hiragana = "あした"
+romaji = "ashita"
+english = "tomorrow"
+
+[[vocabulary]]
+kanji = "今"
+hiragana = "いま"
+romaji = "ima"
+english = "now"
+
+[[vocabulary]]
+kanji = "何時"
+hiragana = "なんじ"
+romaji = "nanji"
+english = "what time"
+
+[[vocabulary]]
+kanji = "計画"
+hiragana = "けいかく"
+romaji = "keikaku"
+english = "plan"
+
+[[vocabulary]]
+kanji = "遊びます"
+hiragana = "あそびます"
+romaji = "asobi masu"
+english = "to play/hang out"
+
+[[vocabulary]]
+kanji = "学校"
+hiragana = "がっこう"
+romaji = "gakkou"
+english = "school"
+
+[[activities]]
+id = "n5-99-time-builder"
+type = "sentence_builder"
+prompt = "Build the sentence (I will go at seven o'clock.)"
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "七時に行きます。"
+  hiragana = "しちじにいきます。"
+  romaji = "shichiji ni iki masu."
+  english = "I will go at seven o'clock."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "七時に"
+    hiragana = "しちじに"
+    romaji = "shichiji ni"
+    english = "seven o'clock (time)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "行きます。"
+    hiragana = "いきます。"
+    romaji = "iki masu."
+    english = "go."
+
+[[activities]]
+id = "n5-99-friend-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for (友達 ( ) 会います。)"
+
+  [activities.target]
+  kanji = "友達と会います。"
+  hiragana = "ともだちとあいます。"
+  romaji = "tomodachi to ai masu."
+  english = "I will meet a friend."
+
+  [activities.beforeGap]
+  kanji = "友達"
+  hiragana = "ともだち"
+  romaji = "tomodachi"
+  english = "friend"
+
+  [activities.afterGap]
+  kanji = "会います。"
+  hiragana = "あいます。"
+  romaji = "ai masu."
+  english = "meet."
+
+  [[activities.choices]]
+  id = "n5-99-friend-sniper-choice-0"
+  particle = "と"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "と marks the person you are with."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-99-friend-sniper-choice-1"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に marks time or direction."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-99-friend-sniper-choice-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-99-direction-choice"
+type = "multiple_choice"
+prompt = "Which sentence means (I go to school)?"
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "学校へ行きます。"
+    hiragana = "がっこうへいきます。"
+    romaji = "gakkou he iki masu."
+    english = "I go to school."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "This means you are going with the school."
+
+    [activities.options.choice]
+    kanji = "学校と行きます。"
+    hiragana = "がっこうといきます。"
+    romaji = "gakkou to iki masu."
+    english = "I go with the school."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "This is incomplete."
+
+    [activities.options.choice]
+    kanji = "学校に。"
+    hiragana = "がっこうに。"
+    romaji = "gakkou ni."
+    english = "To school."
+
+[[activities]]
+id = "n5-99-three-o-clock-builder"
+type = "sentence_builder"
+prompt = "Build the sentence (I will hang out at three o'clock.)"
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "三時に遊びます。"
+  hiragana = "さんじにあそびます。"
+  romaji = "sanji ni asobi masu."
+  english = "I will hang out at three o'clock."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "三時に"
+    hiragana = "さんじに"
+    romaji = "sanji ni"
+    english = "three o'clock (time)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "遊びます。"
+    hiragana = "あそびます。"
+    romaji = "asobi masu."
+    english = "hang out."
+
+[[activities]]
+id = "n5-99-meet-friend-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for (友達 ( ) 遊びます。)"
+
+  [activities.target]
+  kanji = "友達と遊びます。"
+  hiragana = "ともだちとあそびます。"
+  romaji = "tomodachi to asobi masu."
+  english = "I will hang out with a friend."
+
+  [activities.beforeGap]
+  kanji = "友達"
+  hiragana = "ともだち"
+  romaji = "tomodachi"
+  english = "friend"
+
+  [activities.afterGap]
+  kanji = "遊びます。"
+  hiragana = "あそびます。"
+  romaji = "asobi masu."
+  english = "hang out."
+
+  [[activities.choices]]
+  id = "n5-99-friend-sniper-choice-0"
+  particle = "と"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "と marks the person you are with."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-99-friend-sniper-choice-1"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に marks time or direction."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-99-friend-sniper-choice-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-99-time-choice"
+type = "multiple_choice"
+prompt = "Which word means (What time)?"
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "何時"
+    hiragana = "なんじ"
+    romaji = "nanji"
+    english = "what time"
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "This means now."
+
+    [activities.options.choice]
+    kanji = "今"
+    hiragana = "いま"
+    romaji = "ima"
+    english = "now"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "This means tomorrow."
+
+    [activities.options.choice]
+    kanji = "明日"
+    hiragana = "あした"
+    romaji = "ashita"
+    english = "tomorrow"
+
+[[activities]]
+id = "n5-99-tomorrow-builder"
+type = "sentence_builder"
+prompt = "Build the sentence (I will go to school tomorrow.)"
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "明日、学校へ行きます。"
+  hiragana = "あした、がっこうへいきます。"
+  romaji = "ashita , gakkou he iki masu."
+  english = "I will go to school tomorrow."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "明日、"
+    hiragana = "あした、"
+    romaji = "ashita ,"
+    english = "tomorrow,"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "学校へ行きます。"
+    hiragana = "がっこうへいきます。"
+    romaji = "gakkou he iki masu."
+    english = "go to school."
+
+[[activities]]
+id = "n5-99-eight-o-clock-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for (八時 ( ) 帰ります。)"
+
+  [activities.target]
+  kanji = "八時に帰ります。"
+  hiragana = "はちじにかえります。"
+  romaji = "hachi tokini kaeri masu."
+  english = "I will return at eight o'clock."
+
+  [activities.beforeGap]
+  kanji = "八時"
+  hiragana = "はちじ"
+  romaji = "hachi toki"
+  english = "eight o'clock"
+
+  [activities.afterGap]
+  kanji = "帰ります。"
+  hiragana = "かえります。"
+  romaji = "kaeri masu."
+  english = "return."
+
+  [[activities.choices]]
+  id = "n5-99-eight-o-clock-sniper-choice-0"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "に marks the specific time."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-99-eight-o-clock-sniper-choice-1"
+  particle = "と"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "と marks the person you are with."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-99-eight-o-clock-sniper-choice-2"
+  particle = "へ"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "へ marks direction."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-99-eat-with-friend-builder"
+type = "sentence_builder"
+prompt = "Build the sentence (I will eat with a friend.)"
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "友達と食べます。"
+  hiragana = "ともだちとたべます。"
+  romaji = "tomodachi to tabe masu."
+  english = "I will eat with a friend."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "友達と"
+    hiragana = "ともだちと"
+    romaji = "tomodachi to"
+    english = "friend (with)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "食べます。"
+    hiragana = "たべます。"
+    romaji = "tabe masu."
+    english = "eat."
+
+[[activities]]
+id = "n5-99-seven-o-clock-choice"
+type = "multiple_choice"
+prompt = "Which sentence means (I will meet at seven o'clock)?"
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "七時に会います。"
+    hiragana = "しちじにあいます。"
+    romaji = "shichiji ni ai masu."
+    english = "I will meet at seven o'clock."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "This is incomplete."
+
+    [activities.options.choice]
+    kanji = "七時に友達。"
+    hiragana = "しちじにともだち。"
+    romaji = "shichiji ni tomodachi."
+    english = "Seven o'clock friend."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "This just says it is seven o'clock."
+
+    [activities.options.choice]
+    kanji = "七時です。"
+    hiragana = "しちじです。"
+    romaji = "shichiji desu."
+    english = "It is seven o'clock."
+
+[[grammarDetails]]
+pattern = "～に (time)"
+meaning = "Marks a specific time."
+
+  [grammarDetails.example]
+  kanji = "七時に行きます。"
+  hiragana = "しちじにいきます。"
+  romaji = "shichiji ni iki masu."
+  english = "I will go at seven o'clock."
+
+[[grammarDetails]]
+pattern = "～と (person)"
+meaning = "Marks the person you do something with."
+
+  [grammarDetails.example]
+  kanji = "友達と会います。"
+  hiragana = "ともだちとあいます。"
+  romaji = "tomodachi to ai masu."
+  english = "I will meet a friend."
+
+[[practiceLines]]
+kanji = "七時に行きます。"
+hiragana = "しちじにいきます。"
+romaji = "shichiji ni iki masu."
+english = "I will go at seven o'clock."
+
+[[practiceLines]]
+kanji = "友達と会います。"
+hiragana = "ともだちとあいます。"
+romaji = "tomodachi to ai masu."
+english = "I will meet a friend."
+
+[[practiceLines]]
+kanji = "明日、学校へ行きます。"
+hiragana = "あした、がっこうへいきます。"
+romaji = "ashita , gakkou he iki masu."
+english = "I will go to school tomorrow."
+
+[[practiceLines]]
+kanji = "三時に遊びます。"
+hiragana = "さんじにあそびます。"
+romaji = "sanji ni asobi masu."
+english = "I will hang out at three o'clock."
+
+[[practiceLines]]
+kanji = "友達と遊びます。"
+hiragana = "ともだちとあそびます。"
+romaji = "tomodachi to asobi masu."
+english = "I will hang out with a friend."
+
+[[practiceLines]]
+kanji = "今、何時ですか。"
+hiragana = "いま、なんじですか。"
+romaji = "ima , nanji desuka."
+english = "What time is it now?"
+
+[[practiceLines]]
+kanji = "八時に帰ります。"
+hiragana = "はちじにかえります。"
+romaji = "hachi tokini kaeri masu."
+english = "I will return at eight o'clock."
+
+[[practiceLines]]
+kanji = "友達と食べます。"
+hiragana = "ともだちとたべます。"
+romaji = "tomodachi to tabe masu."
+english = "I will eat with a friend."
+
+[[practiceLines]]
+kanji = "学校へ行きます。"
+hiragana = "がっこうへいきます。"
+romaji = "gakkou he iki masu."
+english = "I go to school."
+
+[[practiceLines]]
+kanji = "七時に会います。"
+hiragana = "しちじにあいます。"
+romaji = "shichiji ni ai masu."
+english = "I will meet at seven o'clock."

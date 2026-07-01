@@ -1,0 +1,501 @@
+id = "N5-76"
+level = "N5"
+title = "Feelings (気持ち)"
+scenario = "You are expressing how you feel in different situations."
+canDoStatements = [
+  "Express basic feelings using adjectives.",
+  "Use (～です) to state a feeling or state."
+]
+culturalNotes = [
+  "In Japan, people often use polite forms even when expressing personal feelings to maintain a comfortable social distance."
+]
+grammarPoints = [ "形容詞 (Adjectives) + です" ]
+
+[[vocabulary]]
+kanji = "嬉しい"
+hiragana = "うれしい"
+romaji = "ureshii"
+english = "happy"
+
+[[vocabulary]]
+kanji = "楽しい"
+hiragana = "たのしい"
+romaji = "tanoshii"
+english = "fun"
+
+[[vocabulary]]
+kanji = "悲しい"
+hiragana = "かなしい"
+romaji = "kanashii"
+english = "sad"
+
+[[vocabulary]]
+kanji = "忙しい"
+hiragana = "いそがしい"
+romaji = "isogashii"
+english = "busy"
+
+[[vocabulary]]
+kanji = "元気"
+hiragana = "げんき"
+romaji = "genki"
+english = "energetic/healthy"
+
+[[vocabulary]]
+kanji = "眠い"
+hiragana = "ねむい"
+romaji = "nemui"
+english = "sleepy"
+
+[[vocabulary]]
+kanji = "暑い"
+hiragana = "あつい"
+romaji = "atsui"
+english = "hot"
+
+[[vocabulary]]
+kanji = "寒い"
+hiragana = "さむい"
+romaji = "samui"
+english = "cold"
+
+[[vocabulary]]
+kanji = "美味しい"
+hiragana = "おいしい"
+romaji = "oishii"
+english = "delicious"
+
+[[vocabulary]]
+kanji = "面白い"
+hiragana = "おもしろい"
+romaji = "omoshiroi"
+english = "interesting"
+
+[[activities]]
+id = "n5-76-happy-choice"
+type = "multiple_choice"
+prompt = 'Which one means "I am happy"?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "嬉しいです。"
+    hiragana = "うれしいです。"
+    romaji = "ureshii desu."
+    english = "I am happy."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = 'This means "I am sad."'
+
+    [activities.options.choice]
+    kanji = "悲しいです。"
+    hiragana = "かなしいです。"
+    romaji = "kanashii desu."
+    english = "I am sad."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = 'This means "I am sleepy."'
+
+    [activities.options.choice]
+    kanji = "眠いです。"
+    hiragana = "ねむいです。"
+    romaji = "nemui desu."
+    english = "I am sleepy."
+
+[[activities]]
+id = "n5-76-hot-builder"
+type = "sentence_builder"
+prompt = 'Build "It is hot."'
+solutionTokenIds = [ "t1" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "暑いです。"
+  hiragana = "あついです。"
+  romaji = "atsui desu."
+  english = "It is hot."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "暑いです。"
+    hiragana = "あついです。"
+    romaji = "atsui desu."
+    english = "It is hot."
+
+[[activities]]
+id = "n5-76-topic-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "Today is hot."'
+
+  [activities.target]
+  kanji = "今日は暑いです。"
+  hiragana = "きょうはあついです。"
+  romaji = "konnichiha atsui desu."
+  english = "Today is hot."
+
+  [activities.beforeGap]
+  kanji = "今日"
+  hiragana = "きょう"
+  romaji = "kyou"
+  english = "today"
+
+  [activities.afterGap]
+  kanji = "暑いです。"
+  hiragana = "あついです。"
+  romaji = "atsui desu."
+  english = "is hot."
+
+  [[activities.choices]]
+  id = "n5-76-p1-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-76-p1-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) is the subject marker, but は is more natural for a general statement about weather."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-76-p1-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks an object."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-76-delicious-choice"
+type = "multiple_choice"
+prompt = 'Which sentence means "It is delicious"?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "美味しいです。"
+    hiragana = "おいしいです。"
+    romaji = "oishii desu."
+    english = "It is delicious."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = 'This means "I am busy."'
+
+    [activities.options.choice]
+    kanji = "忙しいです。"
+    hiragana = "いそがしいです。"
+    romaji = "isogashii desu."
+    english = "I am busy."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = 'This means "It is fun."'
+
+    [activities.options.choice]
+    kanji = "楽しいです。"
+    hiragana = "たのしいです。"
+    romaji = "tanoshii desu."
+    english = "It is fun."
+
+[[activities]]
+id = "n5-76-busy-builder"
+type = "sentence_builder"
+prompt = 'Build "I am busy."'
+solutionTokenIds = [ "t1" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "忙しいです。"
+  hiragana = "いそがしいです。"
+  romaji = "isogashii desu."
+  english = "I am busy."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "忙しいです。"
+    hiragana = "いそがしいです。"
+    romaji = "isogashii desu."
+    english = "I am busy."
+
+[[activities]]
+id = "n5-76-fun-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "The movie is fun."'
+
+  [activities.target]
+  kanji = "映画は楽しいです。"
+  hiragana = "えいがはたのしいです。"
+  romaji = "eiga ha tanoshii desu."
+  english = "The movie is fun."
+
+  [activities.beforeGap]
+  kanji = "映画"
+  hiragana = "えいが"
+  romaji = "eiga"
+  english = "movie"
+
+  [activities.afterGap]
+  kanji = "楽しいです。"
+  hiragana = "たのしいです。"
+  romaji = "tanoshii desu."
+  english = "is fun."
+
+  [[activities.choices]]
+  id = "n5-76-p2-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-76-p2-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks an object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-76-p2-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に (ni) marks a destination."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-76-interesting-choice"
+type = "multiple_choice"
+prompt = 'Choose the translation for "It is interesting."'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "面白いです。"
+    hiragana = "おもしろいです。"
+    romaji = "omoshiroi desu."
+    english = "It is interesting."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = 'This means "It is sad."'
+
+    [activities.options.choice]
+    kanji = "悲しいです。"
+    hiragana = "かなしいです。"
+    romaji = "kanashii desu."
+    english = "It is sad."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = 'This means "I am sleepy."'
+
+    [activities.options.choice]
+    kanji = "眠いです。"
+    hiragana = "ねむいです。"
+    romaji = "nemui desu."
+    english = "I am sleepy."
+
+[[activities]]
+id = "n5-76-sad-builder"
+type = "sentence_builder"
+prompt = 'Build "I am sad."'
+solutionTokenIds = [ "t1" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "悲しいです。"
+  hiragana = "かなしいです。"
+  romaji = "kanashii desu."
+  english = "I am sad."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "悲しいです。"
+    hiragana = "かなしいです。"
+    romaji = "kanashii desu."
+    english = "I am sad."
+
+[[activities]]
+id = "n5-76-cold-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "The water is cold."'
+
+  [activities.target]
+  kanji = "水は寒いです。"
+  hiragana = "みずはさむいです。"
+  romaji = "mizu ha samui desu."
+  english = "The water is cold."
+
+  [activities.beforeGap]
+  kanji = "水"
+  hiragana = "みず"
+  romaji = "mizu"
+  english = "water"
+
+  [activities.afterGap]
+  kanji = "寒いです。"
+  hiragana = "さむいです。"
+  romaji = "samui desu."
+  english = "is cold."
+
+  [[activities.choices]]
+  id = "n5-76-p3-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-76-p3-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-76-p3-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks an object."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-76-sleepy-choice"
+type = "multiple_choice"
+prompt = 'Which one means "I am sleepy"?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "眠いです。"
+    hiragana = "ねむいです。"
+    romaji = "nemui desu."
+    english = "I am sleepy."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = 'This means "I am well."'
+
+    [activities.options.choice]
+    kanji = "元気です。"
+    hiragana = "げんきです。"
+    romaji = "genki desu."
+    english = "I am well."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = 'This means "It is hot."'
+
+    [activities.options.choice]
+    kanji = "暑いです。"
+    hiragana = "あついです。"
+    romaji = "atsui desu."
+    english = "It is hot."
+
+[[grammarDetails]]
+pattern = "(Adjective) + です"
+meaning = "It is [adjective]."
+
+  [grammarDetails.example]
+  kanji = "嬉しいです。"
+  hiragana = "うれしいです。"
+  romaji = "ureshii desu."
+  english = "I am happy."
+
+[[practiceLines]]
+kanji = "嬉しいです。"
+hiragana = "うれしいです。"
+romaji = "ureshii desu."
+english = "I am happy."
+
+[[practiceLines]]
+kanji = "楽しいです。"
+hiragana = "たのしいです。"
+romaji = "tanoshii desu."
+english = "It is fun."
+
+[[practiceLines]]
+kanji = "悲しいです。"
+hiragana = "かなしいです。"
+romaji = "kanashii desu."
+english = "I am sad."
+
+[[practiceLines]]
+kanji = "忙しいです。"
+hiragana = "いそがしいです。"
+romaji = "isogashii desu."
+english = "I am busy."
+
+[[practiceLines]]
+kanji = "元気です。"
+hiragana = "げんきです。"
+romaji = "genki desu."
+english = "I am well."
+
+[[practiceLines]]
+kanji = "眠いです。"
+hiragana = "ねむいです。"
+romaji = "nemui desu."
+english = "I am sleepy."
+
+[[practiceLines]]
+kanji = "暑いです。"
+hiragana = "あついです。"
+romaji = "atsui desu."
+english = "It is hot."
+
+[[practiceLines]]
+kanji = "寒いです。"
+hiragana = "さむいです。"
+romaji = "samui desu."
+english = "It is cold."
+
+[[practiceLines]]
+kanji = "美味しいです。"
+hiragana = "おいしいです。"
+romaji = "oishii desu."
+english = "It is delicious."
+
+[[practiceLines]]
+kanji = "面白いです。"
+hiragana = "おもしろいです。"
+romaji = "omoshiroi desu."
+english = "It is interesting."

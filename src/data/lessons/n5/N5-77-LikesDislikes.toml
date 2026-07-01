@@ -1,0 +1,538 @@
+id = "N5-77"
+level = "N5"
+title = "Likes & Dislikes (好き嫌い)"
+scenario = "You are talking about your preferences, such as food, hobbies, or animals."
+canDoStatements = [
+  "Express likes using (～が好きです).",
+  "Express dislikes or things you are not good at using (～が苦手です)."
+]
+culturalNotes = [
+  "When saying you dislike something, using (苦手 - nigate) is often more polite and softer than saying (嫌い - kirai), which can sound quite strong."
+]
+grammarPoints = [ "好き (like)", "苦手 (not good at / dislike)" ]
+
+[[vocabulary]]
+kanji = "好き"
+hiragana = "すき"
+romaji = "suki"
+english = "like"
+
+[[vocabulary]]
+kanji = "嫌い"
+hiragana = "きらい"
+romaji = "kirai"
+english = "dislike/hate"
+
+[[vocabulary]]
+kanji = "苦手"
+hiragana = "にがて"
+romaji = "nigate"
+english = "not good at/dislike"
+
+[[vocabulary]]
+kanji = "食べ物"
+hiragana = "たべもの"
+romaji = "tabemono"
+english = "food"
+
+[[vocabulary]]
+kanji = "音楽"
+hiragana = "おんがく"
+romaji = "ongaku"
+english = "music"
+
+[[vocabulary]]
+kanji = "スポーツ"
+hiragana = "すぽーつ"
+romaji = "supootsu"
+english = "sports"
+
+[[vocabulary]]
+kanji = "日本料理"
+hiragana = "にほんりょうり"
+romaji = "nihonryouri"
+english = "Japanese food"
+
+[[vocabulary]]
+kanji = "犬"
+hiragana = "いぬ"
+romaji = "inu"
+english = "dog"
+
+[[vocabulary]]
+kanji = "猫"
+hiragana = "ねこ"
+romaji = "neko"
+english = "cat"
+
+[[vocabulary]]
+kanji = "野菜"
+hiragana = "やさい"
+romaji = "yasai"
+english = "vegetables"
+
+[[activities]]
+id = "n5-77-sushi-choice"
+type = "multiple_choice"
+prompt = 'Which one means "I like sushi"?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct! (が) marks the object of liking."
+
+    [activities.options.choice]
+    kanji = "寿司が好きです。"
+    hiragana = "すしがすきです。"
+    romaji = "sushi ga suki desu."
+    english = "I like sushi."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. (が) is used with (好き)."
+
+    [activities.options.choice]
+    kanji = "寿司を好きです。"
+    hiragana = "すしをすきです。"
+    romaji = "sushi wo suki desu."
+    english = "I like sushi."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "While possible in specific contexts, (が) is the standard for expressing preference."
+
+    [activities.options.choice]
+    kanji = "寿司は好きです。"
+    hiragana = "すしはすきです。"
+    romaji = "sushi ha suki desu."
+    english = "I like sushi (as for sushi)."
+
+[[activities]]
+id = "n5-77-vegetable-builder"
+type = "sentence_builder"
+prompt = 'Build "I am not good with vegetables."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "野菜が苦手です。"
+  hiragana = "やさいがにがてです。"
+  romaji = "yasai ga nigate desu."
+  english = "I am not good with vegetables."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "野菜が"
+    hiragana = "やさいが"
+    romaji = "yasai ga"
+    english = "vegetables (subject marker)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "苦手です。"
+    hiragana = "にがてです。"
+    romaji = "nigate desu."
+    english = "am not good at."
+
+[[activities]]
+id = "n5-77-music-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "I like music."'
+
+  [activities.target]
+  kanji = "音楽が好きです。"
+  hiragana = "おんがくがすきです。"
+  romaji = "ongaku ga suki desu."
+  english = "I like music."
+
+  [activities.beforeGap]
+  kanji = "音楽"
+  hiragana = "おんがく"
+  romaji = "ongaku"
+  english = "music"
+
+  [activities.afterGap]
+  kanji = "好きです。"
+  hiragana = "すきです。"
+  romaji = "suki desu."
+  english = "like."
+
+  [[activities.choices]]
+  id = "n5-77-p1-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "が (ga) marks the object of preference with (好き)."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-77-p1-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks a direct object of a verb."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-77-p1-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に (ni) marks a destination or time."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-77-sports-choice"
+type = "multiple_choice"
+prompt = 'Which one means "I am not good at sports"?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "スポーツが苦手です。"
+    hiragana = "すぽーつがにがてです。"
+    romaji = "supootsu ga nigate desu."
+    english = "I am not good at sports."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This means you like them."
+
+    [activities.options.choice]
+    kanji = "スポーツが好きです。"
+    hiragana = "すぽーつがすきです。"
+    romaji = "supootsu ga suki desu."
+    english = "I like sports."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "While grammatically possible, (が) is more standard for basic expression."
+
+    [activities.options.choice]
+    kanji = "スポーツは苦手です。"
+    hiragana = "すぽーつはにがてです。"
+    romaji = "supootsu ha nigate desu."
+    english = "As for sports, I am not good at them."
+
+[[activities]]
+id = "n5-77-cat-builder"
+type = "sentence_builder"
+prompt = 'Build "I like cats."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "猫が好きです。"
+  hiragana = "ねこがすきです。"
+  romaji = "neko ga suki desu."
+  english = "I like cats."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "猫が"
+    hiragana = "ねこが"
+    romaji = "neko ga"
+    english = "cats (subject marker)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "好きです。"
+    hiragana = "すきです。"
+    romaji = "suki desu."
+    english = "like."
+
+[[activities]]
+id = "n5-77-dog-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "I am not good with dogs."'
+
+  [activities.target]
+  kanji = "犬が苦手です。"
+  hiragana = "いぬがにがてです。"
+  romaji = "inu ga nigate desu."
+  english = "I am not good with dogs."
+
+  [activities.beforeGap]
+  kanji = "犬"
+  hiragana = "いぬ"
+  romaji = "inu"
+  english = "dog"
+
+  [activities.afterGap]
+  kanji = "苦手です。"
+  hiragana = "にがてです。"
+  romaji = "nigate desu."
+  english = "am not good at."
+
+  [[activities.choices]]
+  id = "n5-77-p2-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "が (ga) marks the object of dislike/inability."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-77-p2-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks a direct object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-77-p2-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-77-japanese-food-choice"
+type = "multiple_choice"
+prompt = 'Choose the translation for "I like Japanese food."'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "日本料理が好きです。"
+    hiragana = "にほんりょうりがすきです。"
+    romaji = "nihonryouri ga suki desu."
+    english = "I like Japanese food."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect particle."
+
+    [activities.options.choice]
+    kanji = "日本料理を好きです。"
+    hiragana = "にほんりょうりをすきです。"
+    romaji = "nihonryouri wo suki desu."
+    english = "I like Japanese food."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is past tense."
+
+    [activities.options.choice]
+    kanji = "日本料理が好きでした。"
+    hiragana = "にほんりょうりがすきでした。"
+    romaji = "nihonryouri ga suki deshita."
+    english = "I liked Japanese food."
+
+[[activities]]
+id = "n5-77-food-builder"
+type = "sentence_builder"
+prompt = 'Build "I like food."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "食べ物が好きです。"
+  hiragana = "たべものがすきです。"
+  romaji = "tabemono ga suki desu."
+  english = "I like food."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "食べ物が"
+    hiragana = "たべものが"
+    romaji = "tabemono ga"
+    english = "food (subject marker)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "好きです。"
+    hiragana = "すきです。"
+    romaji = "suki desu."
+    english = "like."
+
+[[activities]]
+id = "n5-77-music-sniper"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "I am not good with music."'
+
+  [activities.target]
+  kanji = "音楽が苦手です。"
+  hiragana = "おんがくがにがてです。"
+  romaji = "ongaku ga nigate desu."
+  english = "I am not good with music."
+
+  [activities.beforeGap]
+  kanji = "音楽"
+  hiragana = "おんがく"
+  romaji = "ongaku"
+  english = "music"
+
+  [activities.afterGap]
+  kanji = "苦手です。"
+  hiragana = "にがてです。"
+  romaji = "nigate desu."
+  english = "am not good at."
+
+  [[activities.choices]]
+  id = "n5-77-p3-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "が (ga) marks the object of dislike/inability."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-77-p3-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks an object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-77-p3-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に (ni) marks a destination."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-77-cat-choice"
+type = "multiple_choice"
+prompt = 'Which one means "I am not good with cats"?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "猫が苦手です。"
+    hiragana = "ねこがにがてです。"
+    romaji = "neko ga nigate desu."
+    english = "I am not good with cats."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This means you like them."
+
+    [activities.options.choice]
+    kanji = "猫が好きです。"
+    hiragana = "ねこがすきです。"
+    romaji = "neko ga suki desu."
+    english = "I like cats."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect particle."
+
+    [activities.options.choice]
+    kanji = "猫を苦手です。"
+    hiragana = "ねこをにがてです。"
+    romaji = "neko wo nigate desu."
+    english = "I am not good with cats."
+
+[[grammarDetails]]
+pattern = "～が好きです"
+meaning = "I like ~."
+
+  [grammarDetails.example]
+  kanji = "寿司が好きです。"
+  hiragana = "すしがすきです。"
+  romaji = "sushi ga suki desu."
+  english = "I like sushi."
+
+[[grammarDetails]]
+pattern = "～が苦手です"
+meaning = "I am not good at ~ / I dislike ~."
+
+  [grammarDetails.example]
+  kanji = "野菜が苦手です。"
+  hiragana = "やさいがにがてです。"
+  romaji = "yasai ga nigate desu."
+  english = "I am not good with vegetables."
+
+[[practiceLines]]
+kanji = "寿司が好きです。"
+hiragana = "すしがすきです。"
+romaji = "sushi ga suki desu."
+english = "I like sushi."
+
+[[practiceLines]]
+kanji = "野菜が苦手です。"
+hiragana = "やさいがにがてです。"
+romaji = "yasai ga nigate desu."
+english = "I am not good with vegetables."
+
+[[practiceLines]]
+kanji = "音楽が好きです。"
+hiragana = "おんがくがすきです。"
+romaji = "ongaku ga suki desu."
+english = "I like music."
+
+[[practiceLines]]
+kanji = "スポーツが苦手です。"
+hiragana = "すぽーつがにがてです。"
+romaji = "supootsu ga nigate desu."
+english = "I am not good at sports."
+
+[[practiceLines]]
+kanji = "猫が好きです。"
+hiragana = "ねこがすきです。"
+romaji = "neko ga suki desu."
+english = "I like cats."
+
+[[practiceLines]]
+kanji = "犬が苦手です。"
+hiragana = "いぬがにがてです。"
+romaji = "inu ga nigate desu."
+english = "I am not good with dogs."
+
+[[practiceLines]]
+kanji = "日本料理が好きです。"
+hiragana = "にほんりょうりがすきです。"
+romaji = "nihonryouri ga suki desu."
+english = "I like Japanese food."
+
+[[practiceLines]]
+kanji = "食べ物が好きです。"
+hiragana = "たべものがすきです。"
+romaji = "tabemono ga suki desu."
+english = "I like food."
+
+[[practiceLines]]
+kanji = "音楽が苦手です。"
+hiragana = "おんがくがにがてです。"
+romaji = "ongaku ga nigate desu."
+english = "I am not good with music."
+
+[[practiceLines]]
+kanji = "猫が苦手です。"
+hiragana = "ねこがにがてです。"
+romaji = "neko ga nigate desu."
+english = "I am not good with cats."

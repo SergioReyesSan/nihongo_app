@@ -1,0 +1,469 @@
+id = "N5-30"
+level = "N5"
+title = "Transportation (交通手段)"
+scenario = "Talking about how you get from one place to another."
+canDoStatements = [
+  "Identify common modes of transportation.",
+  "Use \"～で行きます\" to describe traveling by a specific means."
+]
+culturalNotes = [
+  "Trains and buses are the primary modes of public transportation in Japan, known for being very punctual."
+]
+grammarPoints = [ "～で行きます" ]
+
+[[vocabulary]]
+kanji = "電車"
+hiragana = "でんしゃ"
+romaji = "densha"
+english = "train"
+
+[[vocabulary]]
+kanji = "バス"
+hiragana = "ばす"
+romaji = "basu"
+english = "bus"
+
+[[vocabulary]]
+kanji = "タクシー"
+hiragana = "たくしー"
+romaji = "takushii"
+english = "taxi"
+
+[[vocabulary]]
+kanji = "自転車"
+hiragana = "じてんしゃ"
+romaji = "jitensha"
+english = "bicycle"
+
+[[vocabulary]]
+kanji = "歩く"
+hiragana = "あるく"
+romaji = "aruku"
+english = "to walk"
+
+[[vocabulary]]
+kanji = "行く"
+hiragana = "いく"
+romaji = "iku"
+english = "to go"
+
+[[vocabulary]]
+kanji = "来る"
+hiragana = "くる"
+romaji = "kuru"
+english = "to come"
+
+[[activities]]
+id = "n5-30-transport-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "I go by train."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = 'Correct! "で" is the particle used for means/method.'
+
+    [activities.options.choice]
+    kanji = "電車で行きます。"
+    hiragana = "でんしゃでいきます。"
+    romaji = "densha de iki masu."
+    english = "I go by train."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = 'Incorrect. Use "で" to indicate the means of transportation.'
+
+    [activities.options.choice]
+    kanji = "電車をいきます。"
+    hiragana = "でんしゃをいきます。"
+    romaji = "densha woikimasu."
+    english = "I go the train. (Incorrect particle)"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = 'Incorrect. "に" usually indicates destination or time, not means.'
+
+    [activities.options.choice]
+    kanji = "電車にいきます。"
+    hiragana = "でんしゃにいきます。"
+    romaji = "densha niikimasu."
+    english = "I go to the train. (Incorrect particle)"
+
+[[activities]]
+id = "n5-30-bus-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I go by bus."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct! You successfully built the sentence for traveling by bus."
+
+  [activities.target]
+  kanji = "バスで行きます。"
+  hiragana = "ばすでいきます。"
+  romaji = "basu de iki masu."
+  english = "I go by bus."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "バスで"
+    hiragana = "ばすで"
+    romaji = "basu de"
+    english = "by bus"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "行きます"
+    hiragana = "いきます"
+    romaji = "iki masu"
+    english = "go"
+
+[[activities]]
+id = "n5-30-taxi-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "I go by taxi."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = 'Correct! "で" is the particle for means.'
+
+    [activities.options.choice]
+    kanji = "タクシーで行きます。"
+    hiragana = "たくしーでいきます。"
+    romaji = "takushii de iki masu."
+    english = "I go by taxi."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = 'Incorrect. "に" indicates destination.'
+
+    [activities.options.choice]
+    kanji = "タクシーにいきます。"
+    hiragana = "たくしーにいきます。"
+    romaji = "takushii niikimasu."
+    english = "I go to the taxi."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = 'Incorrect. Use "で" for means.'
+
+    [activities.options.choice]
+    kanji = "タクシーをいきます。"
+    hiragana = "たくしーをいきます。"
+    romaji = "takushii woikimasu."
+    english = "I go the taxi."
+
+[[activities]]
+id = "n5-30-bicycle-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I go by bicycle."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "自転車で行きます。"
+  hiragana = "じてんしゃでいきます。"
+  romaji = "jitensha de iki masu."
+  english = "I go by bicycle."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "自転車で"
+    hiragana = "じてんしゃで"
+    romaji = "jitensha de"
+    english = "by bicycle"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "行きます"
+    hiragana = "いきます"
+    romaji = "iki masu"
+    english = "go"
+
+[[activities]]
+id = "n5-30-train-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "I come by train."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "電車で来ます。"
+    hiragana = "でんしゃできます。"
+    romaji = "densha de kima su."
+    english = "I come by train."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = 'Incorrect. The prompt asks for "come".'
+
+    [activities.options.choice]
+    kanji = "電車で行きます。"
+    hiragana = "でんしゃでいきます。"
+    romaji = "densha de iki masu."
+    english = "I go by train."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = 'Incorrect. Use "で" for means.'
+
+    [activities.options.choice]
+    kanji = "電車にきます。"
+    hiragana = "でんしゃにきます。"
+    romaji = "densha nikimasu."
+    english = "I come to the train."
+
+[[activities]]
+id = "n5-30-walk-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I go on foot."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "歩いて行きます。"
+  hiragana = "あるいていきます。"
+  romaji = "arui te iki masu."
+  english = "I go on foot."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "歩いて"
+    hiragana = "あるいて"
+    romaji = "arui te"
+    english = "on foot"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "行きます"
+    hiragana = "いきます"
+    romaji = "iki masu"
+    english = "go"
+
+[[activities]]
+id = "n5-30-come-train-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "I come by train."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "電車で来ます。"
+    hiragana = "でんしゃできます。"
+    romaji = "densha de kima su."
+    english = "I come by train."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = 'Incorrect. The prompt asks for "come".'
+
+    [activities.options.choice]
+    kanji = "電車でいきます。"
+    hiragana = "でんしゃでいきます。"
+    romaji = "densha deikimasu."
+    english = "I go by train."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = 'Incorrect. Use "で" for means.'
+
+    [activities.options.choice]
+    kanji = "電車にきます。"
+    hiragana = "でんしゃにきます。"
+    romaji = "densha nikimasu."
+    english = "I come to the train."
+
+[[activities]]
+id = "n5-30-come-bus-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I come by bus."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "バスで来ます。"
+  hiragana = "ばすできます。"
+  romaji = "basu de kima su."
+  english = "I come by bus."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "バスで"
+    hiragana = "ばすで"
+    romaji = "basu de"
+    english = "by bus"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "来ます"
+    hiragana = "きます"
+    romaji = "kima su"
+    english = "come"
+
+[[activities]]
+id = "n5-30-taxi-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I go by taxi."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "タクシーで行きます。"
+  hiragana = "たくしーでいきます。"
+  romaji = "takushii de iki masu."
+  english = "I go by taxi."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "タクシーで"
+    hiragana = "たくしーで"
+    romaji = "takushii de"
+    english = "by taxi"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "行きます"
+    hiragana = "いきます"
+    romaji = "iki masu"
+    english = "go"
+
+[[activities]]
+id = "n5-30-bicycle-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "I go by bicycle."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "自転車で行きます。"
+    hiragana = "じてんしゃでいきます。"
+    romaji = "jitensha de iki masu."
+    english = "I go by bicycle."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = 'Incorrect. Use "で" for means.'
+
+    [activities.options.choice]
+    kanji = "自転車をいきます。"
+    hiragana = "じてんしゃをいきます。"
+    romaji = "jitensha woikimasu."
+    english = "I go the bicycle."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = 'Incorrect. Use "で" for means.'
+
+    [activities.options.choice]
+    kanji = "自転車にいきます。"
+    hiragana = "じてんしゃにいきます。"
+    romaji = "jitensha niikimasu."
+    english = "I go to the bicycle."
+
+[[grammarDetails]]
+pattern = "～で行きます"
+meaning = "To go by [means of transport]."
+
+  [grammarDetails.example]
+  kanji = "電車で行きます。"
+  hiragana = "でんしゃでいきます。"
+  romaji = "densha de iki masu."
+  english = "I go by train."
+
+[[practiceLines]]
+kanji = "バスで行きます。"
+hiragana = "ばすでいきます。"
+romaji = "basu de iki masu."
+english = "I go by bus."
+
+[[practiceLines]]
+kanji = "電車で行きます。"
+hiragana = "でんしゃでいきます。"
+romaji = "densha de iki masu."
+english = "I go by train."
+
+[[practiceLines]]
+kanji = "タクシーで行きます。"
+hiragana = "たくしーでいきます。"
+romaji = "takushii de iki masu."
+english = "I go by taxi."
+
+[[practiceLines]]
+kanji = "自転車で行きます。"
+hiragana = "じてんしゃでいきます。"
+romaji = "jitensha de iki masu."
+english = "I go by bicycle."
+
+[[practiceLines]]
+kanji = "電車で来ます。"
+hiragana = "でんしゃできます。"
+romaji = "densha de kima su."
+english = "I come by train."
+
+[[practiceLines]]
+kanji = "バスで来ます。"
+hiragana = "ばすできます。"
+romaji = "basu de kima su."
+english = "I come by bus."
+
+[[practiceLines]]
+kanji = "タクシーで来ます。"
+hiragana = "たくしーできます。"
+romaji = "takushii de kima su."
+english = "I come by taxi."
+
+[[practiceLines]]
+kanji = "自転車で来ます。"
+hiragana = "じてんしゃできます。"
+romaji = "jitensha de kima su."
+english = "I come by bicycle."
+
+[[practiceLines]]
+kanji = "歩いて行きます。"
+hiragana = "あるいていきます。"
+romaji = "arui te iki masu."
+english = "I go on foot."
+
+[[practiceLines]]
+kanji = "タクシーで行きます。"
+hiragana = "たくしーでいきます。"
+romaji = "takushii de iki masu."
+english = "I go by taxi."

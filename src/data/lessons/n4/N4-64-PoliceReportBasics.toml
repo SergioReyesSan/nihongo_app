@@ -1,0 +1,609 @@
+id = "n4-64-police-report-basics"
+level = "N4"
+title = "[object Object]"
+scenario = "[object Object]"
+
+[[vocabulary]]
+kanji = "届出"
+hiragana = "とどけで"
+romaji = "tbd"
+english = "report/notification"
+
+[[vocabulary]]
+kanji = "盗難"
+hiragana = "とうなん"
+romaji = "tbd"
+english = "theft"
+
+[[vocabulary]]
+kanji = "紛失"
+hiragana = "ふんしつ"
+romaji = "tbd"
+english = "loss"
+
+[[vocabulary]]
+kanji = "場所"
+hiragana = "ばしょ"
+romaji = "tbd"
+english = "place"
+
+[[vocabulary]]
+kanji = "時間"
+hiragana = "じかん"
+romaji = "tbd"
+english = "time"
+
+[[vocabulary]]
+kanji = "特徴"
+hiragana = "とくちょう"
+romaji = "tbd"
+english = "characteristic"
+
+[[activities]]
+id = "n4-64-police-report-basics-act-0"
+type = "dialogue_branch"
+prompt = "Report a lost item at the police box."
+openingNodeId = "n4-64-act-0-node-1"
+
+  [[activities.nodes]]
+  id = "n4-64-act-0-node-1"
+  speaker = "User"
+
+    [activities.nodes.line]
+    kanji = "交番で落とし物を報告してください。"
+    hiragana = "こうばんでおとしものをほうこくしてください。"
+    romaji = "kouban de otoshimono wo houkoku shitekudasai."
+    english = "Report a lost item at the police box."
+
+    [[activities.nodes.choices]]
+    id = "n4-64-act-0-choice-1"
+    feedback = "Good report."
+    nextNodeId = "n4-64-act-0-node-2"
+
+      [activities.nodes.choices.response]
+      kanji = "財布をなくしてしまいました。"
+      hiragana = "さいふをなくしてしまいました。"
+      romaji = "saifu wonakushiteshimaimashita."
+      english = "I lost my wallet."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+    [[activities.nodes.choices]]
+    id = "n4-64-act-0-choice-2"
+    feedback = "Good report."
+    nextNodeId = "n4-64-act-0-node-3"
+
+      [activities.nodes.choices.response]
+      kanji = "携帯を紛失してしまいました。"
+      hiragana = "けいたいをふんしつしてしまいました。"
+      romaji = "keitai wo funshitsu shiteshimaimashita."
+      english = "I lost my mobile phone."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+  [[activities.nodes]]
+  id = "n4-64-act-0-node-2"
+  speaker = "User"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "(End of conversation)"
+    hiragana = "(End of conversation)"
+    romaji = "(End of conversation)"
+    english = "(End of conversation)"
+
+  [[activities.nodes]]
+  id = "n4-64-act-0-node-3"
+  speaker = "User"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "(End of conversation)"
+    hiragana = "(End of conversation)"
+    romaji = "(End of conversation)"
+    english = "(End of conversation)"
+
+[[activities]]
+id = "n4-64-police-report-basics-act-1"
+type = "sentence_builder"
+prompt = "Please complete the activity."
+solutionTokenIds = [ "token-0", "token-1", "token-2", "token-3" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "財布をなくしてしまいました。"
+  hiragana = "さいふをなくしてしまいました。"
+  romaji = "tbd"
+  english = "I lost my wallet."
+
+  [[activities.tokens]]
+  id = "token-0"
+
+    [activities.tokens.line]
+    kanji = "財布を"
+    hiragana = "さいふを"
+    romaji = "tbd"
+    english = "wallet (object)"
+
+  [[activities.tokens]]
+  id = "token-1"
+
+    [activities.tokens.line]
+    kanji = "なくして"
+    hiragana = "なくして"
+    romaji = "tbd"
+    english = "lose"
+
+  [[activities.tokens]]
+  id = "token-2"
+
+    [activities.tokens.line]
+    kanji = "しまいました。"
+    hiragana = "しまいました。"
+    romaji = "tbd"
+    english = "did (regretfully)."
+
+  [[activities.tokens]]
+  id = "token-3"
+
+    [activities.tokens.line]
+    kanji = "はい。"
+    hiragana = "はい。"
+    romaji = "tbd"
+    english = "Yes."
+
+[[activities]]
+id = "n4-64-police-report-basics-act-2"
+type = "sentence_builder"
+prompt = "Please complete the activity."
+solutionTokenIds = [ "token-0", "token-1", "token-2", "token-3" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "鍵を落としてしまいました。"
+  hiragana = "かぎをおとしてしまいました。"
+  romaji = "tbd"
+  english = "I dropped my keys."
+
+  [[activities.tokens]]
+  id = "token-0"
+
+    [activities.tokens.line]
+    kanji = "鍵を"
+    hiragana = "かぎを"
+    romaji = "tbd"
+    english = "keys (object)"
+
+  [[activities.tokens]]
+  id = "token-1"
+
+    [activities.tokens.line]
+    kanji = "落として"
+    hiragana = "おとして"
+    romaji = "tbd"
+    english = "drop"
+
+  [[activities.tokens]]
+  id = "token-2"
+
+    [activities.tokens.line]
+    kanji = "しまいました。"
+    hiragana = "しまいました。"
+    romaji = "tbd"
+    english = "did (regretfully)."
+
+  [[activities.tokens]]
+  id = "token-3"
+
+    [activities.tokens.line]
+    kanji = "はい。"
+    hiragana = "はい。"
+    romaji = "tbd"
+    english = "Yes."
+
+[[activities]]
+id = "n4-64-police-report-basics-act-3"
+type = "sentence_builder"
+prompt = "Please complete the activity."
+solutionTokenIds = [ "token-0", "token-1", "token-2", "token-3" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "傘を忘れてしまいました。"
+  hiragana = "かさをわすれてしまいました。"
+  romaji = "tbd"
+  english = "I forgot my umbrella."
+
+  [[activities.tokens]]
+  id = "token-0"
+
+    [activities.tokens.line]
+    kanji = "傘を"
+    hiragana = "かさを"
+    romaji = "tbd"
+    english = "umbrella (object)"
+
+  [[activities.tokens]]
+  id = "token-1"
+
+    [activities.tokens.line]
+    kanji = "忘れて"
+    hiragana = "わすれて"
+    romaji = "tbd"
+    english = "forget"
+
+  [[activities.tokens]]
+  id = "token-2"
+
+    [activities.tokens.line]
+    kanji = "しまいました。"
+    hiragana = "しまいました。"
+    romaji = "tbd"
+    english = "did (regretfully)."
+
+  [[activities.tokens]]
+  id = "token-3"
+
+    [activities.tokens.line]
+    kanji = "はい。"
+    hiragana = "はい。"
+    romaji = "tbd"
+    english = "Yes."
+
+[[activities]]
+id = "n4-64-police-report-basics-act-4"
+type = "sentence_builder"
+prompt = "Please complete the activity."
+solutionTokenIds = [ "token-0", "token-1", "token-2", "token-3" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "場所を間違えてしまいました。"
+  hiragana = "ばしょをまちがえてしまいました。"
+  romaji = "tbd"
+  english = "I made a mistake with the place."
+
+  [[activities.tokens]]
+  id = "token-0"
+
+    [activities.tokens.line]
+    kanji = "場所を"
+    hiragana = "ばしょを"
+    romaji = "tbd"
+    english = "place (object)"
+
+  [[activities.tokens]]
+  id = "token-1"
+
+    [activities.tokens.line]
+    kanji = "間違えて"
+    hiragana = "まちがえて"
+    romaji = "tbd"
+    english = "mistake"
+
+  [[activities.tokens]]
+  id = "token-2"
+
+    [activities.tokens.line]
+    kanji = "しまいました。"
+    hiragana = "しまいました。"
+    romaji = "tbd"
+    english = "did (regretfully)."
+
+  [[activities.tokens]]
+  id = "token-3"
+
+    [activities.tokens.line]
+    kanji = "はい。"
+    hiragana = "はい。"
+    romaji = "tbd"
+    english = "Yes."
+
+[[activities]]
+id = "n4-64-police-report-basics-act-5"
+type = "sentence_builder"
+prompt = "Please complete the activity."
+solutionTokenIds = [ "token-0", "token-1", "token-2", "token-3" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "時間を間違えてしまいました。"
+  hiragana = "じかんをまちがえてしまいました。"
+  romaji = "tbd"
+  english = "I made a mistake with the time."
+
+  [[activities.tokens]]
+  id = "token-0"
+
+    [activities.tokens.line]
+    kanji = "時間を"
+    hiragana = "じかんを"
+    romaji = "tbd"
+    english = "time (object)"
+
+  [[activities.tokens]]
+  id = "token-1"
+
+    [activities.tokens.line]
+    kanji = "間違えて"
+    hiragana = "まちがえて"
+    romaji = "tbd"
+    english = "mistake"
+
+  [[activities.tokens]]
+  id = "token-2"
+
+    [activities.tokens.line]
+    kanji = "しまいました。"
+    hiragana = "しまいました。"
+    romaji = "tbd"
+    english = "did (regretfully)."
+
+  [[activities.tokens]]
+  id = "token-3"
+
+    [activities.tokens.line]
+    kanji = "はい。"
+    hiragana = "はい。"
+    romaji = "tbd"
+    english = "Yes."
+
+[[activities]]
+id = "n4-64-police-report-basics-act-6"
+type = "sentence_builder"
+prompt = "Please complete the activity."
+solutionTokenIds = [ "token-0", "token-1", "token-2", "token-3" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "特徴を忘れてしまいました。"
+  hiragana = "とくちょうをわすれてしまいました。"
+  romaji = "tbd"
+  english = "I forgot the characteristics."
+
+  [[activities.tokens]]
+  id = "token-0"
+
+    [activities.tokens.line]
+    kanji = "特徴を"
+    hiragana = "とくちょうを"
+    romaji = "tbd"
+    english = "characteristic (object)"
+
+  [[activities.tokens]]
+  id = "token-1"
+
+    [activities.tokens.line]
+    kanji = "忘れて"
+    hiragana = "わすれて"
+    romaji = "tbd"
+    english = "forget"
+
+  [[activities.tokens]]
+  id = "token-2"
+
+    [activities.tokens.line]
+    kanji = "しまいました。"
+    hiragana = "しまいました。"
+    romaji = "tbd"
+    english = "did (regretfully)."
+
+  [[activities.tokens]]
+  id = "token-3"
+
+    [activities.tokens.line]
+    kanji = "はい。"
+    hiragana = "はい。"
+    romaji = "tbd"
+    english = "Yes."
+
+[[activities]]
+id = "n4-64-police-report-basics-act-7"
+type = "sentence_builder"
+prompt = "Please complete the activity."
+solutionTokenIds = [ "token-0", "token-1", "token-2", "token-3" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "盗難に遭ってしまいました。"
+  hiragana = "とうなんにあってしまいました。"
+  romaji = "tbd"
+  english = "I was a victim of theft."
+
+  [[activities.tokens]]
+  id = "token-0"
+
+    [activities.tokens.line]
+    kanji = "盗難に"
+    hiragana = "とうなんに"
+    romaji = "tbd"
+    english = "theft (target)"
+
+  [[activities.tokens]]
+  id = "token-1"
+
+    [activities.tokens.line]
+    kanji = "遭って"
+    hiragana = "あって"
+    romaji = "tbd"
+    english = "encountered"
+
+  [[activities.tokens]]
+  id = "token-2"
+
+    [activities.tokens.line]
+    kanji = "しまいました。"
+    hiragana = "しまいました。"
+    romaji = "tbd"
+    english = "did (regretfully)."
+
+  [[activities.tokens]]
+  id = "token-3"
+
+    [activities.tokens.line]
+    kanji = "はい。"
+    hiragana = "はい。"
+    romaji = "tbd"
+    english = "Yes."
+
+[[activities]]
+id = "n4-64-police-report-basics-act-8"
+type = "sentence_builder"
+prompt = "Please complete the activity."
+solutionTokenIds = [ "token-0", "token-1", "token-2", "token-3" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "届出を忘れてしまいました。"
+  hiragana = "とどけでをわすれてしまいました。"
+  romaji = "tbd"
+  english = "I forgot to report it."
+
+  [[activities.tokens]]
+  id = "token-0"
+
+    [activities.tokens.line]
+    kanji = "届出を"
+    hiragana = "とどけでを"
+    romaji = "tbd"
+    english = "report (object)"
+
+  [[activities.tokens]]
+  id = "token-1"
+
+    [activities.tokens.line]
+    kanji = "忘れて"
+    hiragana = "わすれて"
+    romaji = "tbd"
+    english = "forget"
+
+  [[activities.tokens]]
+  id = "token-2"
+
+    [activities.tokens.line]
+    kanji = "しまいました。"
+    hiragana = "しまいました。"
+    romaji = "tbd"
+    english = "did (regretfully)."
+
+  [[activities.tokens]]
+  id = "token-3"
+
+    [activities.tokens.line]
+    kanji = "はい。"
+    hiragana = "はい。"
+    romaji = "tbd"
+    english = "Yes."
+
+[[activities]]
+id = "n4-64-police-report-basics-act-9"
+type = "sentence_builder"
+prompt = "Please complete the activity."
+solutionTokenIds = [ "token-0", "token-1", "token-2", "token-3" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "書類をなくしてしまいました。"
+  hiragana = "しょるいをなくしてしまいました。"
+  romaji = "tbd"
+  english = "I lost my documents."
+
+  [[activities.tokens]]
+  id = "token-0"
+
+    [activities.tokens.line]
+    kanji = "書類を"
+    hiragana = "しょるいを"
+    romaji = "tbd"
+    english = "documents (object)"
+
+  [[activities.tokens]]
+  id = "token-1"
+
+    [activities.tokens.line]
+    kanji = "なくして"
+    hiragana = "なくして"
+    romaji = "tbd"
+    english = "lose"
+
+  [[activities.tokens]]
+  id = "token-2"
+
+    [activities.tokens.line]
+    kanji = "しまいました。"
+    hiragana = "しまいました。"
+    romaji = "tbd"
+    english = "did (regretfully)."
+
+  [[activities.tokens]]
+  id = "token-3"
+
+    [activities.tokens.line]
+    kanji = "はい。"
+    hiragana = "はい。"
+    romaji = "tbd"
+    english = "Yes."
+
+[[practiceLines]]
+kanji = "財布をなくしてしまいました。"
+hiragana = "さいふをなくしてしまいました。"
+romaji = "tbd"
+english = "I lost my wallet."
+
+[[practiceLines]]
+kanji = "鍵を落としてしまいました。"
+hiragana = "かぎをおとしてしまいました。"
+romaji = "tbd"
+english = "I dropped my keys."
+
+[[practiceLines]]
+kanji = "携帯を紛失してしまいました。"
+hiragana = "けいたいをふんしつしてしまいました。"
+romaji = "tbd"
+english = "I lost my mobile phone."
+
+[[practiceLines]]
+kanji = "傘を忘れてしまいました。"
+hiragana = "かさをわすれてしまいました。"
+romaji = "tbd"
+english = "I forgot my umbrella."
+
+[[practiceLines]]
+kanji = "場所を間違えてしまいました。"
+hiragana = "ばしょをまちがえてしまいました。"
+romaji = "tbd"
+english = "I made a mistake with the place."
+
+[[practiceLines]]
+kanji = "時間を間違えてしまいました。"
+hiragana = "じかんをまちがえてしまいました。"
+romaji = "tbd"
+english = "I made a mistake with the time."
+
+[[practiceLines]]
+kanji = "特徴を忘れてしまいました。"
+hiragana = "とくちょうをわすれてしまいました。"
+romaji = "tbd"
+english = "I forgot the characteristics."
+
+[[practiceLines]]
+kanji = "盗難に遭ってしまいました。"
+hiragana = "とうなんにあってしまいました。"
+romaji = "tbd"
+english = "I was a victim of theft."
+
+[[practiceLines]]
+kanji = "届出を忘れてしまいました。"
+hiragana = "とどけでをわすれてしまいました。"
+romaji = "tbd"
+english = "I forgot to report it."
+
+[[practiceLines]]
+kanji = "書類をなくしてしまいました。"
+hiragana = "しょるいをなくしてしまいました。"
+romaji = "tbd"
+english = "I lost my documents."

@@ -1,0 +1,521 @@
+id = "N5-85"
+level = "N5"
+title = "Tourist Information (観光案内)"
+scenario = "You are asking for recommendations while sightseeing."
+canDoStatements = [
+  "Ask for recommendations in a tourist spot.",
+  "Understand basic sightseeing questions."
+]
+culturalNotes = [
+  "When asking for recommendations, using (おすすめは何ですか) is a polite and natural way to start a conversation."
+]
+grammarPoints = [ "～は何ですか" ]
+
+[[vocabulary]]
+kanji = "おすすめ"
+hiragana = "おすすめ"
+romaji = "osusume"
+english = "recommendation"
+
+[[vocabulary]]
+kanji = "観光"
+hiragana = "かんこう"
+romaji = "kankou"
+english = "sightseeing"
+
+[[vocabulary]]
+kanji = "場所"
+hiragana = "ばしょ"
+romaji = "basho"
+english = "place"
+
+[[vocabulary]]
+kanji = "有名"
+hiragana = "ゆうめい"
+romaji = "yuumei"
+english = "famous"
+
+[[vocabulary]]
+kanji = "地図"
+hiragana = "ちず"
+romaji = "chizu"
+english = "map"
+
+[[vocabulary]]
+kanji = "案内所"
+hiragana = "あんないじょ"
+romaji = "annaijo"
+english = "information center"
+
+[[vocabulary]]
+kanji = "どこ"
+hiragana = "どこ"
+romaji = "doko"
+english = "where"
+
+[[vocabulary]]
+kanji = "ここ"
+hiragana = "ここ"
+romaji = "koko"
+english = "here"
+
+[[vocabulary]]
+kanji = "あそこ"
+hiragana = "あそこ"
+romaji = "asoko"
+english = "over there"
+
+[[vocabulary]]
+kanji = "食べ物"
+hiragana = "たべもの"
+romaji = "tabemono"
+english = "food"
+
+[[activities]]
+id = "n5-85-recommend-choice"
+type = "multiple_choice"
+prompt = "Which one means (What is your recommendation)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "おすすめは何ですか。"
+    hiragana = "おすすめはなんですか。"
+    romaji = "osusumeha nande suka."
+    english = "What is your recommendation?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This means (There is a recommendation)."
+
+    [activities.options.choice]
+    kanji = "おすすめがあります。"
+    hiragana = "おすすめがあります。"
+    romaji = "osusumegaarimasu."
+    english = "There is a recommendation."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is a verb phrase."
+
+    [activities.options.choice]
+    kanji = "おすすめをします。"
+    hiragana = "おすすめをします。"
+    romaji = "osusumewoshimasu."
+    english = "I will recommend."
+
+[[activities]]
+id = "n5-85-tourist-builder"
+type = "sentence_builder"
+prompt = "Build (Where is the tourist information center?)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "観光案内所はどこですか。"
+  hiragana = "かんこうあんないじょはどこですか。"
+  romaji = "kankouannaijo hadokodesuka."
+  english = "Where is the tourist information center?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "観光案内所は"
+    hiragana = "かんこうあんないじょは"
+    romaji = "kankouannaijo ha"
+    english = "tourist information center (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "どこですか。"
+    hiragana = "どこですか。"
+    romaji = "dokodesuka."
+    english = "where is it?"
+
+[[activities]]
+id = "n5-85-famous-particle"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Is this place famous?)."
+
+  [activities.target]
+  kanji = "ここは有名ですか。"
+  hiragana = "ここはゆうめいですか。"
+  romaji = "kokoha yuumei desuka."
+  english = "Is this place famous?"
+
+  [activities.beforeGap]
+  kanji = "ここ"
+  hiragana = "ここ"
+  romaji = "koko"
+  english = "here"
+
+  [activities.afterGap]
+  kanji = "有名ですか。"
+  hiragana = "ゆうめいですか。"
+  romaji = "yuumei desuka."
+  english = "is it famous?"
+
+  [[activities.choices]]
+  id = "n5-85-p1-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は (wa) marks the topic (here)."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-85-p1-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-85-p1-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-85-food-choice"
+type = "multiple_choice"
+prompt = "Which one means (What is the recommended food)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "おすすめの食べ物は何ですか。"
+    hiragana = "おすすめのたべものはなんですか。"
+    romaji = "osusumeno tabemono ha nande suka."
+    english = "What is the recommended food?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is (What is the food?)."
+
+    [activities.options.choice]
+    kanji = "食べ物は何ですか。"
+    hiragana = "たべものはなんですか。"
+    romaji = "tabemono ha nande suka."
+    english = "What is the food?"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is incorrect."
+
+    [activities.options.choice]
+    kanji = "食べ物をします。"
+    hiragana = "たべものをします。"
+    romaji = "tabemono woshimasu."
+    english = "I will eat food."
+
+[[activities]]
+id = "n5-85-map-builder"
+type = "sentence_builder"
+prompt = "Build (Do you have a map?)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "地図はありますか。"
+  hiragana = "ちずはありますか。"
+  romaji = "chizu haarimasuka."
+  english = "Do you have a map?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "地図は"
+    hiragana = "ちずは"
+    romaji = "chizu ha"
+    english = "map (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "ありますか。"
+    hiragana = "ありますか。"
+    romaji = "arimasuka."
+    english = "is there?"
+
+[[activities]]
+id = "n5-85-place-particle"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Where is a recommended place?)."
+
+  [activities.target]
+  kanji = "おすすめの場所はどこですか。"
+  hiragana = "おすすめのばしょはどこですか。"
+  romaji = "osusumeno basho hadokodesuka."
+  english = "Where is a recommended place?"
+
+  [activities.beforeGap]
+  kanji = "おすすめの場所"
+  hiragana = "おすすめのばしょ"
+  romaji = "osusumeno basho"
+  english = "recommended place"
+
+  [activities.afterGap]
+  kanji = "どこですか。"
+  hiragana = "どこですか。"
+  romaji = "dokodesuka."
+  english = "where is it?"
+
+  [[activities.choices]]
+  id = "n5-85-p2-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-85-p2-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-85-p2-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に (ni) marks destination."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-85-famous-choice"
+type = "multiple_choice"
+prompt = "Which one means (Is that place a sightseeing spot?)"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "あそこは観光地ですか。"
+    hiragana = "あそこはかんこうちですか。"
+    romaji = "asokoha kankouchi desuka."
+    english = "Is that place a sightseeing spot?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is a statement, not a question."
+
+    [activities.options.choice]
+    kanji = "あそこは観光地です。"
+    hiragana = "あそこはかんこうちです。"
+    romaji = "asokoha kankouchi desu."
+    english = "That is a sightseeing spot."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is a statement of existence."
+
+    [activities.options.choice]
+    kanji = "あそこに観光地があります。"
+    hiragana = "あそこにかんこうちがあります。"
+    romaji = "asokoni kankouchi gaarimasu."
+    english = "There is a sightseeing spot there."
+
+[[activities]]
+id = "n5-85-info-builder"
+type = "sentence_builder"
+prompt = "Build (Where is the information center located?)."
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "案内所はどこにありますか。"
+  hiragana = "あんないじょはどこにありますか。"
+  romaji = "annaijo hadokoniarimasuka."
+  english = "Where is the information center located?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "案内所は"
+    hiragana = "あんないじょは"
+    romaji = "annaijo ha"
+    english = "information center (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "どこに"
+    hiragana = "どこに"
+    romaji = "dokoni"
+    english = "where (location)"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "ありますか。"
+    hiragana = "ありますか。"
+    romaji = "arimasuka."
+    english = "is there?"
+
+[[activities]]
+id = "n5-85-here-choice"
+type = "multiple_choice"
+prompt = "Which one means (Is this place famous?)"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "ここは有名ですか。"
+    hiragana = "ここはゆうめいですか。"
+    romaji = "kokoha yuumei desuka."
+    english = "Is this place famous?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is a statement."
+
+    [activities.options.choice]
+    kanji = "ここが有名です。"
+    hiragana = "ここがゆうめいです。"
+    romaji = "kokoga yuumei desu."
+    english = "This place is famous."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is grammatically incorrect."
+
+    [activities.options.choice]
+    kanji = "ここを有名です。"
+    hiragana = "ここをゆうめいです。"
+    romaji = "kokowo yuumei desu."
+    english = "(Incorrect grammar)"
+
+[[activities]]
+id = "n5-85-recommendation-builder"
+type = "sentence_builder"
+prompt = "Build (What is your recommendation?)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "おすすめは何ですか。"
+  hiragana = "おすすめはなんですか。"
+  romaji = "osusumeha nande suka."
+  english = "What is your recommendation?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "おすすめは"
+    hiragana = "おすすめは"
+    romaji = "osusumeha"
+    english = "recommendation (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "何ですか。"
+    hiragana = "なんですか。"
+    romaji = "nande suka."
+    english = "what is it?"
+
+[[grammarDetails]]
+pattern = "(Noun) + は + 何ですか"
+meaning = "What is (Noun)?"
+
+  [grammarDetails.example]
+  kanji = "おすすめは何ですか。"
+  hiragana = "おすすめはなんですか。"
+  romaji = "osusumeha nande suka."
+  english = "What is your recommendation?"
+
+[[practiceLines]]
+kanji = "おすすめは何ですか。"
+hiragana = "おすすめはなんですか。"
+romaji = "osusumeha nande suka."
+english = "What is your recommendation?"
+
+[[practiceLines]]
+kanji = "観光案内所はどこですか。"
+hiragana = "かんこうあんないじょはどこですか。"
+romaji = "kankouannaijo hadokodesuka."
+english = "Where is the tourist information center?"
+
+[[practiceLines]]
+kanji = "ここは有名ですか。"
+hiragana = "ここはゆうめいですか。"
+romaji = "kokoha yuumei desuka."
+english = "Is this place famous?"
+
+[[practiceLines]]
+kanji = "おすすめの場所はどこですか。"
+hiragana = "おすすめのばしょはどこですか。"
+romaji = "osusumeno basho hadokodesuka."
+english = "Where is a recommended place?"
+
+[[practiceLines]]
+kanji = "地図はありますか。"
+hiragana = "ちずはありますか。"
+romaji = "chizu haarimasuka."
+english = "Do you have a map?"
+
+[[practiceLines]]
+kanji = "食べ物はどこですか。"
+hiragana = "たべものはどこですか。"
+romaji = "tabemono hadokodesuka."
+english = "Where is the food?"
+
+[[practiceLines]]
+kanji = "あそこは観光地ですか。"
+hiragana = "あそこはかんこうちですか。"
+romaji = "asokoha kankouchi desuka."
+english = "Is that place a sightseeing spot?"
+
+[[practiceLines]]
+kanji = "有名な場所はどこですか。"
+hiragana = "ゆうめいなばしょはどこですか。"
+romaji = "yuumei na basho hadokodesuka."
+english = "Where is a famous place?"
+
+[[practiceLines]]
+kanji = "おすすめの食べ物は何ですか。"
+hiragana = "おすすめのたべものはなんですか。"
+romaji = "osusumeno tabemono ha nande suka."
+english = "What is the recommended food?"
+
+[[practiceLines]]
+kanji = "案内所はどこにありますか。"
+hiragana = "あんないじょはどこにありますか。"
+romaji = "annaijo hadokoniarimasuka."
+english = "Where is the information center located?"

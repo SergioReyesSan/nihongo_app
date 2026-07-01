@@ -1,0 +1,512 @@
+id = "N5-80"
+level = "N5"
+title = "Wanting To Do (したいこと)"
+scenario = "You are expressing things you want to do in your free time."
+canDoStatements = [
+  "Express desire to perform an action using (～たいです).",
+  "Use common verbs in the (～たい) form."
+]
+culturalNotes = [
+  "When you want to do something, you use a different grammar pattern (～たい - tai)."
+]
+grammarPoints = [ "～たいです" ]
+
+[[vocabulary]]
+kanji = "食べる"
+hiragana = "たべる"
+romaji = "tabe ru"
+english = "to eat"
+
+[[vocabulary]]
+kanji = "飲む"
+hiragana = "のむ"
+romaji = "nomu"
+english = "to drink"
+
+[[vocabulary]]
+kanji = "見る"
+hiragana = "みる"
+romaji = "miru"
+english = "to see/watch"
+
+[[vocabulary]]
+kanji = "行く"
+hiragana = "いく"
+romaji = "iku"
+english = "to go"
+
+[[vocabulary]]
+kanji = "する"
+hiragana = "する"
+romaji = "suru"
+english = "to do"
+
+[[vocabulary]]
+kanji = "買う"
+hiragana = "かう"
+romaji = "kau"
+english = "to buy"
+
+[[vocabulary]]
+kanji = "寝る"
+hiragana = "ねる"
+romaji = "neru"
+english = "to sleep"
+
+[[vocabulary]]
+kanji = "読む"
+hiragana = "よむ"
+romaji = "yomu"
+english = "to read"
+
+[[vocabulary]]
+kanji = "聞く"
+hiragana = "きく"
+romaji = "kiku"
+english = "to listen/ask"
+
+[[vocabulary]]
+kanji = "会う"
+hiragana = "あう"
+romaji = "au"
+english = "to meet"
+
+[[activities]]
+id = "n5-80-eat-choice"
+type = "multiple_choice"
+prompt = "Which one means (I want to eat)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct! (食べ) is the stem of (食べる)."
+
+    [activities.options.choice]
+    kanji = "食べたいです。"
+    hiragana = "たべたいです。"
+    romaji = "tabeta idesu."
+    english = "I want to eat."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is the polite present form, not (want to)."
+
+    [activities.options.choice]
+    kanji = "食べます。"
+    hiragana = "たべます。"
+    romaji = "tabe masu."
+    english = "I eat."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is incorrect grammar for past tense."
+
+    [activities.options.choice]
+    kanji = "食べたです。"
+    hiragana = "たべたです。"
+    romaji = "tabeta desu."
+    english = "I ate."
+
+[[activities]]
+id = "n5-80-go-builder"
+type = "sentence_builder"
+prompt = "Build (I want to go)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "行きたいです。"
+  hiragana = "いきたいです。"
+  romaji = "iki taidesu."
+  english = "I want to go."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "行き"
+    hiragana = "いき"
+    romaji = "iki"
+    english = "go (stem)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "たいです。"
+    hiragana = "たいです。"
+    romaji = "taidesu."
+    english = "want to."
+
+[[activities]]
+id = "n5-80-drink-particle"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (I want to drink water)."
+
+  [activities.target]
+  kanji = "水を飲みたいです。"
+  hiragana = "みずをのみたいです。"
+  romaji = "mizu wo nomi taidesu."
+  english = "I want to drink water."
+
+  [activities.beforeGap]
+  kanji = "水"
+  hiragana = "みず"
+  romaji = "mizu"
+  english = "water"
+
+  [activities.afterGap]
+  kanji = "飲みたいです。"
+  hiragana = "のみたいです。"
+  romaji = "nomi taidesu."
+  english = "want to drink."
+
+  [[activities.choices]]
+  id = "n5-80-p1-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を (o) marks the object of the action."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-80-p1-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) is usually for subjects or states."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-80-p1-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に (ni) marks destination or time."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-80-read-choice"
+type = "multiple_choice"
+prompt = "Which one means (I want to read)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = false
+  feedback = "This is (I read)."
+
+    [activities.options.choice]
+    kanji = "読みます。"
+    hiragana = "よみます。"
+    romaji = "yomi masu."
+    english = "I read."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "読みたいです。"
+    hiragana = "よみたいです。"
+    romaji = "yomi taidesu."
+    english = "I want to read."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is incorrect grammar."
+
+    [activities.options.choice]
+    kanji = "読んだです。"
+    hiragana = "よんだです。"
+    romaji = "yonda desu."
+    english = "I read (incorrect)."
+
+[[activities]]
+id = "n5-80-buy-builder"
+type = "sentence_builder"
+prompt = "Build (I want to buy a book)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "本を買いたいです。"
+  hiragana = "ほんをかいたいです。"
+  romaji = "hon wo kai taidesu."
+  english = "I want to buy a book."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "本を"
+    hiragana = "ほんを"
+    romaji = "hon wo"
+    english = "book (object marker)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "買いたいです。"
+    hiragana = "かいたいです。"
+    romaji = "kai taidesu."
+    english = "want to buy."
+
+[[activities]]
+id = "n5-80-meet-choice"
+type = "multiple_choice"
+prompt = "Which one means (I want to meet a friend)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct! 会う uses に (ni) for the person met."
+
+    [activities.options.choice]
+    kanji = "友達に会いたいです。"
+    hiragana = "ともだちにあいたいです。"
+    romaji = "tomodachi ni ai taidesu."
+    english = "I want to meet a friend."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect particle. 会う typically uses に (ni)."
+
+    [activities.options.choice]
+    kanji = "友達を会いたいです。"
+    hiragana = "ともだちをあいたいです。"
+    romaji = "tomodachi wo ai taidesu."
+    english = "I want to meet a friend."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This changes the subject."
+
+    [activities.options.choice]
+    kanji = "友達が会いたいです。"
+    hiragana = "ともだちがあいたいです。"
+    romaji = "tomodachi ga ai taidesu."
+    english = "A friend wants to meet."
+
+[[activities]]
+id = "n5-80-watch-builder"
+type = "sentence_builder"
+prompt = "Build (I want to watch a movie)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "映画を見たいです。"
+  hiragana = "えいがをみたいです。"
+  romaji = "eiga wo mita idesu."
+  english = "I want to watch a movie."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "映画を"
+    hiragana = "えいがを"
+    romaji = "eiga wo"
+    english = "movie (object marker)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "見たいです。"
+    hiragana = "みたいです。"
+    romaji = "mita idesu."
+    english = "want to watch."
+
+[[activities]]
+id = "n5-80-sleep-particle"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (I want to sleep)."
+
+  [activities.target]
+  kanji = "寝たいです。"
+  hiragana = "ねたいです。"
+  romaji = "neta idesu."
+  english = "I want to sleep."
+
+  [activities.beforeGap]
+  kanji = "​"
+  hiragana = "​"
+  romaji = "​"
+  english = "​"
+
+  [activities.afterGap]
+  kanji = "寝たいです。"
+  hiragana = "ねたいです。"
+  romaji = "neta idesu."
+  english = "want to sleep."
+
+  [[activities.choices]]
+  id = "n5-80-p4-0"
+  particle = "​"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "No particle needed here."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-80-p4-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "No object is specified."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-80-p4-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "No destination is specified."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-80-listen-choice"
+type = "multiple_choice"
+prompt = "Which one means (I want to listen to music)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "音楽を聴きたいです。"
+    hiragana = "おんがくをききたいです。"
+    romaji = "ongaku wo kiki taidesu."
+    english = "I want to listen to music."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "While (が) is possible, (を) is more common in this context."
+
+    [activities.options.choice]
+    kanji = "音楽が聴きたいです。"
+    hiragana = "おんがくがききたいです。"
+    romaji = "ongaku ga kiki taidesu."
+    english = "I want to listen to music."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is (I listen), not (I want to listen)."
+
+    [activities.options.choice]
+    kanji = "音楽を聴きます。"
+    hiragana = "おんがくをききます。"
+    romaji = "ongaku wo kiki masu."
+    english = "I listen to music."
+
+[[activities]]
+id = "n5-80-do-builder"
+type = "sentence_builder"
+prompt = "Build (I want to do homework)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "宿題をしたいです。"
+  hiragana = "しゅくだいをしたいです。"
+  romaji = "shukudai woshitaidesu."
+  english = "I want to do homework."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "宿題を"
+    hiragana = "しゅくだいを"
+    romaji = "shukudai wo"
+    english = "homework (object marker)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "したいです。"
+    hiragana = "したいです。"
+    romaji = "shitaidesu."
+    english = "want to do."
+
+[[grammarDetails]]
+pattern = "(Verb Stem) + たいです"
+meaning = "I want to (verb)."
+
+  [grammarDetails.example]
+  kanji = "食べたいです。"
+  hiragana = "たべたいです。"
+  romaji = "tabeta idesu."
+  english = "I want to eat."
+
+[[practiceLines]]
+kanji = "食べたいです。"
+hiragana = "たべたいです。"
+romaji = "tabeta idesu."
+english = "I want to eat."
+
+[[practiceLines]]
+kanji = "飲みたいです。"
+hiragana = "のみたいです。"
+romaji = "nomi taidesu."
+english = "I want to drink."
+
+[[practiceLines]]
+kanji = "見たいです。"
+hiragana = "みたいです。"
+romaji = "mita idesu."
+english = "I want to see."
+
+[[practiceLines]]
+kanji = "行きたいです。"
+hiragana = "いきたいです。"
+romaji = "iki taidesu."
+english = "I want to go."
+
+[[practiceLines]]
+kanji = "したいです。"
+hiragana = "したいです。"
+romaji = "shitaidesu."
+english = "I want to do."
+
+[[practiceLines]]
+kanji = "買いたいです。"
+hiragana = "かいたいです。"
+romaji = "kai taidesu."
+english = "I want to buy."
+
+[[practiceLines]]
+kanji = "寝たいです。"
+hiragana = "ねたいです。"
+romaji = "neta idesu."
+english = "I want to sleep."
+
+[[practiceLines]]
+kanji = "読みたいです。"
+hiragana = "よみたいです。"
+romaji = "yomi taidesu."
+english = "I want to read."
+
+[[practiceLines]]
+kanji = "聞きたいです。"
+hiragana = "ききたいです。"
+romaji = "kiki taidesu."
+english = "I want to listen."
+
+[[practiceLines]]
+kanji = "会いたいです。"
+hiragana = "あいたいです。"
+romaji = "ai taidesu."
+english = "I want to meet."

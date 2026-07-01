@@ -1,0 +1,812 @@
+id = "N5-03"
+level = "N5"
+title = "Ordering at a Coffee Shop (喫茶店)"
+scenario = "A learner orders a drink, chooses hot or iced, answers size questions, and says whether the order is for here or to go."
+canDoStatements = [
+  "Order a drink with item, temperature, and size words.",
+  "Use で to mark dine-in, takeout, or order style."
+]
+culturalNotes = [
+  "店内 means staying inside the shop; 持ち帰り means taking the item away."
+]
+grammarPoints = [ "～で", "～でお願いします" ]
+
+[[vocabulary]]
+kanji = "ホット"
+hiragana = "ほっと"
+romaji = "hotto"
+english = "hot"
+
+[[vocabulary]]
+kanji = "アイス"
+hiragana = "あいす"
+romaji = "aisu"
+english = "iced"
+
+[[vocabulary]]
+kanji = "サイズ"
+hiragana = "さいず"
+romaji = "saizu"
+english = "size"
+
+[[vocabulary]]
+kanji = "店内"
+hiragana = "てんない"
+romaji = "tennai"
+english = "inside the shop"
+
+[[vocabulary]]
+kanji = "持ち帰り"
+hiragana = "もちかえり"
+romaji = "mochikaeri"
+english = "takeout"
+
+[[vocabulary]]
+kanji = "喫茶店"
+hiragana = "きっさてん"
+romaji = "kissaten"
+english = "coffee shop"
+
+[[vocabulary]]
+kanji = "コーヒー"
+hiragana = "こーひー"
+romaji = "koohii"
+english = "coffee"
+
+[[vocabulary]]
+kanji = "お茶"
+hiragana = "おちゃ"
+romaji = "o cha"
+english = "tea"
+
+[[vocabulary]]
+kanji = "大きい"
+hiragana = "おおきい"
+romaji = "ookii"
+english = "large"
+
+[[vocabulary]]
+kanji = "小さい"
+hiragana = "ちいさい"
+romaji = "chiisai"
+english = "small"
+
+[[vocabulary]]
+kanji = "どこ"
+hiragana = "どこ"
+romaji = "doko"
+english = "where"
+
+[[vocabulary]]
+kanji = "何"
+hiragana = "なん"
+romaji = "nani"
+english = "what"
+
+[[activities]]
+id = "n5-03-dine-in-takeout-reading"
+type = "multiple_choice"
+prompt = "Choose the response that matches eating inside the coffee shop."
+
+  [[activities.options]]
+  id = "dine-in"
+  isCorrect = true
+  feedback = "Correct. 店内で uses で to mark the place or mode for having the drink."
+
+    [activities.options.choice]
+    kanji = "店内でお願いします。"
+    hiragana = "てんないでおねがいします。"
+    romaji = "tennai deo negai shimasu."
+    english = "For here, please."
+
+  [[activities.options]]
+  id = "takeout"
+  isCorrect = false
+  feedback = "This is natural, but it means takeout. Listen for 店内 when the customer stays inside."
+
+    [activities.options.choice]
+    kanji = "持ち帰りでお願いします。"
+    hiragana = "もちかえりでおねがいします。"
+    romaji = "mochikaeri deo negai shimasu."
+    english = "To go, please."
+
+  [[activities.options]]
+  id = "wrong-particle"
+  isCorrect = false
+  feedback = "に is a common mix-up here. Use で for the setting or manner of the order."
+
+    [activities.options.choice]
+    kanji = "店内にお願いします。"
+    hiragana = "てんないにおねがいします。"
+    romaji = "tennai nio negai shimasu."
+    english = "Inside the shop to please."
+
+  [activities.listeningCue]
+  kanji = "店内でお願いします。"
+  hiragana = "てんないでおねがいします。"
+  romaji = "tennai deo negai shimasu."
+  english = "For here, please."
+
+[[activities]]
+id = "n5-03-hot-size-choice"
+type = "multiple_choice"
+prompt = "Choose the order for a hot small coffee."
+
+  [[activities.options]]
+  id = "n5-03-hot-size-choice-correct"
+  isCorrect = true
+  feedback = "Correct. The order combines temperature, size, and でお願いします."
+
+    [activities.options.choice]
+    kanji = "ホットの小さいサイズでお願いします。"
+    hiragana = "ほっとのちいさいさいずでおねがいします。"
+    romaji = "hotto no chiisai saizu deo negai shimasu."
+    english = "A hot small size, please."
+
+  [[activities.options]]
+  id = "n5-03-hot-size-choice-distractor-1"
+  isCorrect = false
+  feedback = "This changes both temperature and size."
+
+    [activities.options.choice]
+    kanji = "アイスの大きいサイズでお願いします。"
+    hiragana = "あいすのおおきいさいずでおねがいします。"
+    romaji = "aisu no ookii saizu deo negai shimasu."
+    english = "An iced large size, please."
+
+  [[activities.options]]
+  id = "n5-03-hot-size-choice-distractor-2"
+  isCorrect = false
+  feedback = "This says where the drink is consumed, not the order details."
+
+    [activities.options.choice]
+    kanji = "店内で飲みます。"
+    hiragana = "てんないでのみます。"
+    romaji = "tennai de nomi masu."
+    english = "I drink inside the shop."
+
+  [activities.listeningCue]
+  kanji = "ホットの小さいサイズでお願いします。"
+  hiragana = "ほっとのちいさいさいずでおねがいします。"
+  romaji = "hotto no chiisai saizu deo negai shimasu."
+  english = "A hot small size, please."
+
+[[activities]]
+id = "n5-03-takeout-choice"
+type = "multiple_choice"
+prompt = "Choose the response that means “to go.”"
+
+  [[activities.options]]
+  id = "n5-03-takeout-choice-correct"
+  isCorrect = true
+  feedback = "Correct. 持ち帰り means takeout."
+
+    [activities.options.choice]
+    kanji = "持ち帰りでお願いします。"
+    hiragana = "もちかえりでおねがいします。"
+    romaji = "mochikaeri deo negai shimasu."
+    english = "To go, please."
+
+  [[activities.options]]
+  id = "n5-03-takeout-choice-distractor-1"
+  isCorrect = false
+  feedback = "店内 is the opposite service choice: staying inside."
+
+    [activities.options.choice]
+    kanji = "店内でお願いします。"
+    hiragana = "てんないでおねがいします。"
+    romaji = "tennai deo negai shimasu."
+    english = "For here, please."
+
+  [[activities.options]]
+  id = "n5-03-takeout-choice-distractor-2"
+  isCorrect = false
+  feedback = "This answers a size question, not a dine-in/takeout question."
+
+    [activities.options.choice]
+    kanji = "サイズは小さいです。"
+    hiragana = "さいずはちいさいです。"
+    romaji = "saizu ha chiisai desu."
+    english = "The size is small."
+
+  [activities.listeningCue]
+  kanji = "持ち帰りでお願いします。"
+  hiragana = "もちかえりでおねがいします。"
+  romaji = "mochikaeri deo negai shimasu."
+  english = "To go, please."
+
+[[activities]]
+id = "n5-03-iced-coffee-builder"
+type = "sentence_builder"
+prompt = "Build_ “Iced coffee, please.”"
+solutionTokenIds = [ "n5-03-iced-coffee-object", "n5-03-please" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "アイスコーヒーをお願いします。"
+  hiragana = "あいすこーひーをおねがいします。"
+  romaji = "aisukoohii woo negai shimasu."
+  english = "Iced coffee, please."
+
+  [[activities.tokens]]
+  id = "n5-03-iced-coffee-object"
+
+    [activities.tokens.line]
+    kanji = "アイスコーヒーを"
+    hiragana = "あいすこーひーを"
+    romaji = "aisukoohii wo"
+    english = "iced coffee"
+
+  [[activities.tokens]]
+  id = "n5-03-please"
+
+    [activities.tokens.line]
+    kanji = "お願いします。"
+    hiragana = "おねがいします。"
+    romaji = "o negai shimasu."
+    english = "please"
+
+  [[activities.tokens]]
+  id = "n5-03-hot-distractor"
+
+    [activities.tokens.line]
+    kanji = "ホットを"
+    hiragana = "ほっとを"
+    romaji = "hotto wo"
+    english = "hot"
+
+[[activities]]
+id = "n5-03-hot-please-builder"
+type = "sentence_builder"
+prompt = 'Build_  "Hot, please."'
+solutionTokenIds = [ "hotto-o", "onegai-shimasu" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "ホットをお願いします。"
+  hiragana = "ほっとをおねがいします。"
+  romaji = "hotto woo negai shimasu."
+  english = "Hot, please."
+
+  [[activities.tokens]]
+  id = "hotto-o"
+
+    [activities.tokens.line]
+    kanji = "ホットを"
+    hiragana = "ほっとを"
+    romaji = "hotto wo"
+    english = "hot"
+
+  [[activities.tokens]]
+  id = "onegai-shimasu"
+
+    [activities.tokens.line]
+    kanji = "お願いします。"
+    hiragana = "おねがいします。"
+    romaji = "o negai shimasu."
+    english = "please"
+
+[[activities]]
+id = "n5-03-size-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence for "Large size, please."'
+
+  [[activities.options]]
+  id = "n5-03-size-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "大きいサイズをお願いします。"
+    hiragana = "おおきいさいずをおねがいします。"
+    romaji = "ookii saizu woo negai shimasu."
+    english = "Large size, please."
+
+  [[activities.options]]
+  id = "n5-03-size-distractor-1"
+  isCorrect = false
+  feedback = "This is the opposite size."
+
+    [activities.options.choice]
+    kanji = "小さいサイズをお願いします。"
+    hiragana = "ちいさいさいずをおねがいします。"
+    romaji = "chiisai saizu woo negai shimasu."
+    english = "Small size, please."
+
+  [[activities.options]]
+  id = "n5-03-size-distractor-2"
+  isCorrect = false
+  feedback = "This is a description, not a request."
+
+    [activities.options.choice]
+    kanji = "サイズは大きいです。"
+    hiragana = "さいずはおおきいです。"
+    romaji = "saizu ha ookii desu."
+    english = "The size is large."
+
+[[activities]]
+id = "n5-03-dine-in-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle."
+
+  [activities.target]
+  kanji = "店内でお願いします。"
+  hiragana = "てんないでおねがいします。"
+  romaji = "tennai deo negai shimasu."
+  english = "For here, please."
+
+  [activities.beforeGap]
+  kanji = "店内"
+  hiragana = "てんない"
+  romaji = "tennai"
+  english = "inside the shop"
+
+  [activities.afterGap]
+  kanji = "お願いします。"
+  hiragana = "おねがいします。"
+  romaji = "o negai shimasu."
+  english = "please"
+
+  [[activities.choices]]
+  id = "n5-03-dine-in-sniper-0"
+  particle = "で"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "で marks the setting or mode."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n5-03-dine-in-sniper-1"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に is often used for destination."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n5-03-dine-in-sniper-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the direct object."
+  feedback = "Try again."
+
+[[activities]]
+id = "n5-03-takeout-builder"
+type = "sentence_builder"
+prompt = 'Build_  "Takeout, please."'
+solutionTokenIds = [ "mochikaeri-de", "onegai-shimasu" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "持ち帰りでお願いします。"
+  hiragana = "もちかえりでおねがいします。"
+  romaji = "mochikaeri deo negai shimasu."
+  english = "Takeout, please."
+
+  [[activities.tokens]]
+  id = "mochikaeri-de"
+
+    [activities.tokens.line]
+    kanji = "持ち帰りで"
+    hiragana = "もちかえりで"
+    romaji = "mochikaeri de"
+    english = "takeout"
+
+  [[activities.tokens]]
+  id = "onegai-shimasu"
+
+    [activities.tokens.line]
+    kanji = "お願いします。"
+    hiragana = "おねがいします。"
+    romaji = "o negai shimasu."
+    english = "please"
+
+[[activities]]
+id = "n5-03-iced-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence for "Iced, please."'
+
+  [[activities.options]]
+  id = "n5-03-iced-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "アイスをお願いします。"
+    hiragana = "あいすをおねがいします。"
+    romaji = "aisu woo negai shimasu."
+    english = "Iced, please."
+
+  [[activities.options]]
+  id = "n5-03-iced-distractor-1"
+  isCorrect = false
+  feedback = "This is the opposite."
+
+    [activities.options.choice]
+    kanji = "ホットをお願いします。"
+    hiragana = "ほっとをおねがいします。"
+    romaji = "hotto woo negai shimasu."
+    english = "Hot, please."
+
+  [[activities.options]]
+  id = "n5-03-iced-distractor-2"
+  isCorrect = false
+  feedback = "This is a declaration, not a request."
+
+    [activities.options.choice]
+    kanji = "アイスは大丈夫です。"
+    hiragana = "あいすはだいじょうぶです。"
+    romaji = "aisu ha daijoubu desu."
+    english = "Iced is fine."
+
+[[activities]]
+id = "n5-03-coffee-order-builder"
+type = "sentence_builder"
+prompt = 'Build_  "Coffee, please."'
+solutionTokenIds = [ "kohi-o", "onegai-shimasu" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "コーヒーをお願いします。"
+  hiragana = "こーひーをおねがいします。"
+  romaji = "koohii woo negai shimasu."
+  english = "Coffee, please."
+
+  [[activities.tokens]]
+  id = "kohi-o"
+
+    [activities.tokens.line]
+    kanji = "コーヒーを"
+    hiragana = "こーひーを"
+    romaji = "koohii wo"
+    english = "coffee"
+
+  [[activities.tokens]]
+  id = "onegai-shimasu"
+
+    [activities.tokens.line]
+    kanji = "お願いします。"
+    hiragana = "おねがいします。"
+    romaji = "o negai shimasu."
+    english = "please"
+
+[[activities]]
+id = "n5-03-order-method-sniper"
+type = "particle_sniper"
+prompt = "Select the particle for the order mode."
+
+  [activities.target]
+  kanji = "持ち帰りでお願いします。"
+  hiragana = "もちかえりでお願いします。"
+  romaji = "mochikaeri deo negai shimasu."
+  english = "Takeout, please."
+
+  [activities.beforeGap]
+  kanji = "持ち帰り"
+  hiragana = "もちかえり"
+  romaji = "mochikaeri"
+  english = "takeout"
+
+  [activities.afterGap]
+  kanji = "でお願いします。"
+  hiragana = "でおねがいします。"
+  romaji = "deo negai shimasu."
+  english = "please"
+
+  [[activities.choices]]
+  id = "n5-03-order-method-sniper-0"
+  particle = "で"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "で marks the mode or style."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n5-03-order-method-sniper-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the direct object."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n5-03-order-method-sniper-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に is for destination or time."
+  feedback = "Try again."
+
+[[activities]]
+id = "n5-03-dialogue-order"
+type = "dialogue_branch"
+prompt = "Order a drink."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "Clerk"
+
+    [activities.nodes.line]
+    kanji = "ご注文は何ですか。"
+    hiragana = "ごちゅうもんわなんですか。"
+    romaji = "go chuumon ha nande suka."
+    english = "What is your order?"
+
+    [[activities.nodes.choices]]
+    id = "choice-iced-coffee"
+    feedback = "Good!"
+    nextNodeId = "node-dine-takeout"
+
+      [activities.nodes.choices.response]
+      kanji = "アイスコーヒーをお願いします。"
+      hiragana = "あいすこーひーをおねがいします。"
+      romaji = "aisukoohii woo negai shimasu."
+      english = "Iced coffee, please."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+    [[activities.nodes.choices]]
+    id = "choice-hot-tea"
+    feedback = "Good!"
+    nextNodeId = "node-dine-takeout"
+
+      [activities.nodes.choices.response]
+      kanji = "ホットのお茶をお願いします。"
+      hiragana = "ほっとのおちゃをおねがいします。"
+      romaji = "hotto noo cha woo negai shimasu."
+      english = "Hot tea, please."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-dine-takeout"
+  speaker = "Clerk"
+
+    [activities.nodes.line]
+    kanji = "店内ですか、持ち帰りですか。"
+    hiragana = "てんないですか、もちかえりですか。"
+    romaji = "tennai desuka , mochikaeri desuka."
+    english = "For here or to go?"
+
+    [[activities.nodes.choices]]
+    id = "choice-dine-in"
+    feedback = "Correct."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "店内で。"
+      hiragana = "てんないで。"
+      romaji = "tennai de."
+      english = "For here."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+    [[activities.nodes.choices]]
+    id = "choice-takeout"
+    feedback = "Correct."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "持ち帰りで。"
+      hiragana = "もちかえりで。"
+      romaji = "mochikaeri de."
+      english = "To go."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Clerk"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "かしこまりました。"
+    hiragana = "かしこまりました。"
+    romaji = "kashikomarimashita."
+    english = "Certainly."
+
+[[activities]]
+id = "n5-03-reading-menu"
+type = "reading_matrix"
+prompt = "Read the menu and answer the question."
+
+  [[activities.passage]]
+  kanji = "コーヒー 300円"
+  hiragana = "こーひー 300えん"
+  romaji = "koohii  300 en"
+  english = "Coffee 300 yen"
+
+  [[activities.passage]]
+  kanji = "紅茶 350円"
+  hiragana = "こうちゃ 350えん"
+  romaji = "koucha  350 en"
+  english = "Tea 350 yen"
+
+  [[activities.passage]]
+  kanji = "ケーキ 500円"
+  hiragana = "けーき 500えん"
+  romaji = "keeki  500 en"
+  english = "Cake 500 yen"
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "How much is the tea?"
+
+    [activities.questions.line]
+    kanji = "紅茶はいくらですか。"
+    hiragana = "こうちゃはいくらですか。"
+    romaji = "koucha haikuradesuka."
+    english = "How much is the tea?"
+
+    [[activities.questions.options]]
+    id = "opt-350"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "350円"
+      hiragana = "350えん"
+      romaji = "350 en"
+      english = "350 yen"
+
+    [[activities.questions.options]]
+    id = "opt-300"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "300円"
+      hiragana = "300えん"
+      romaji = "300 en"
+      english = "300 yen"
+
+    [[activities.questions.options]]
+    id = "opt-500"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "500円"
+      hiragana = "500えん"
+      romaji = "500 en"
+      english = "500 yen"
+
+[[activities]]
+id = "n5-03-hot-iced-choice"
+type = "multiple_choice"
+prompt = "Choose the sentence that says \"I'll have hot, not iced.\""
+
+  [[activities.options]]
+  id = "n5-03-hot-iced-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "ホットをお願いします。"
+    hiragana = "ほっとをおねがいします。"
+    romaji = "hotto woo negai shimasu."
+    english = "Hot, please."
+
+  [[activities.options]]
+  id = "n5-03-hot-iced-distractor-1"
+  isCorrect = false
+  feedback = "This is iced."
+
+    [activities.options.choice]
+    kanji = "アイスをお願いします。"
+    hiragana = "あいすをおねがいします。"
+    romaji = "aisu woo negai shimasu."
+    english = "Iced, please."
+
+  [[activities.options]]
+  id = "n5-03-hot-iced-distractor-2"
+  isCorrect = false
+  feedback = "This means iced is fine, not that you want hot."
+
+    [activities.options.choice]
+    kanji = "アイスは大丈夫です。"
+    hiragana = "あいすはだいじょうぶです。"
+    romaji = "aisu ha daijoubu desu."
+    english = "Iced is fine."
+
+[[grammarDetails]]
+pattern = "～で"
+meaning = "Marks the location, means, or style of an action."
+
+  [grammarDetails.example]
+  kanji = "店内で飲みます。"
+  hiragana = "てんないでのみます。"
+  romaji = "tennai de nomi masu."
+  english = "I drink inside the shop."
+
+[[grammarDetails]]
+pattern = "～でお願いします"
+meaning = "Politely selects an option, format, or method."
+
+  [grammarDetails.example]
+  kanji = "ホットでお願いします。"
+  hiragana = "ほっとでおねがいします。"
+  romaji = "hotto deo negai shimasu."
+  english = "Hot, please."
+
+[[practiceLines]]
+kanji = "アイスコーヒーをお願いします。"
+hiragana = "あいすこーひーをおねがいします。"
+romaji = "aisukoohii woo negai shimasu."
+english = "Iced coffee, please."
+
+[[practiceLines]]
+kanji = "持ち帰りでお願いします。"
+hiragana = "もちかえりでおねがいします。"
+romaji = "mochikaeri deo negai shimasu."
+english = "To go, please."
+
+[[practiceLines]]
+kanji = "ホットをお願いします。"
+hiragana = "ほっとをおねがいします。"
+romaji = "hotto woo negai shimasu."
+english = "Hot, please."
+
+[[practiceLines]]
+kanji = "アイスをお願いします。"
+hiragana = "あいすをおねがいします。"
+romaji = "aisu woo negai shimasu."
+english = "Iced, please."
+
+[[practiceLines]]
+kanji = "大きいサイズをお願いします。"
+hiragana = "おおきいさいずをおねがいします。"
+romaji = "ookii saizu woo negai shimasu."
+english = "Large size, please."
+
+[[practiceLines]]
+kanji = "小さいサイズをお願いします。"
+hiragana = "ちいさいさいずをおねがいします。"
+romaji = "chiisai saizu woo negai shimasu."
+english = "Small size, please."
+
+[[practiceLines]]
+kanji = "店内でお願いします。"
+hiragana = "てんないでおねがいします。"
+romaji = "tennai deo negai shimasu."
+english = "For here, please."
+
+[[practiceLines]]
+kanji = "持ち帰りでお願いします。"
+hiragana = "もちかえりでおねがいします。"
+romaji = "mochikaeri deo negai shimasu."
+english = "To go, please."
+
+[[practiceLines]]
+kanji = "コーヒーをください。"
+hiragana = "こーひーをください。"
+romaji = "koohii wokudasai."
+english = "Coffee, please."
+
+[[practiceLines]]
+kanji = "喫茶店はどこですか。"
+hiragana = "きっさてんはどこですか。"
+romaji = "kissaten hadokodesuka."
+english = "Where is the coffee shop?"
+
+[[practiceLines]]
+kanji = "サイズは何ですか。"
+hiragana = "さいずはなんですか。"
+romaji = "saizu ha nande suka."
+english = "What is the size?"
+
+[[practiceLines]]
+kanji = "お茶をください。"
+hiragana = "おちゃをください。"
+romaji = "o cha wokudasai."
+english = "Tea, please."

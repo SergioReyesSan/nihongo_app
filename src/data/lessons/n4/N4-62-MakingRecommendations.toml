@@ -1,0 +1,609 @@
+id = "n4-62-making-recommendations"
+level = "N4"
+title = "[object Object]"
+scenario = "[object Object]"
+
+[[vocabulary]]
+kanji = "おすすめ"
+hiragana = "おすすめ"
+romaji = "tbd"
+english = "recommendation"
+
+[[vocabulary]]
+kanji = "人気"
+hiragana = "にんき"
+romaji = "tbd"
+english = "popular"
+
+[[vocabulary]]
+kanji = "混む"
+hiragana = "こむ"
+romaji = "tbd"
+english = "to be crowded"
+
+[[vocabulary]]
+kanji = "予約"
+hiragana = "よやく"
+romaji = "tbd"
+english = "reservation"
+
+[[vocabulary]]
+kanji = "早め"
+hiragana = "はやめ"
+romaji = "tbd"
+english = "early"
+
+[[vocabulary]]
+kanji = "試す"
+hiragana = "ためす"
+romaji = "tbd"
+english = "to try"
+
+[[activities]]
+id = "n4-62-making-recommendations-act-0"
+type = "dialogue_branch"
+prompt = "Please recommend a restaurant."
+openingNodeId = "n4-62-act-0-node-1"
+
+  [[activities.nodes]]
+  id = "n4-62-act-0-node-1"
+  speaker = "User"
+
+    [activities.nodes.line]
+    kanji = "レストランをおすすめしてください。"
+    hiragana = "レストランをおすすめしてください。"
+    romaji = "resutoran woosusumeshitekudasai."
+    english = "Please recommend a restaurant."
+
+    [[activities.nodes.choices]]
+    id = "n4-62-act-0-choice-1"
+    feedback = "Good recommendation!"
+    nextNodeId = "n4-62-act-0-node-2"
+
+      [activities.nodes.choices.response]
+      kanji = "この店は人気があるので、行ってみてください。"
+      hiragana = "このみせはにんきがあるので、いってみてください。"
+      romaji = "kono mise ha ninki gaarunode , itte mitekudasai."
+      english = "This shop is popular, so please try going."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+    [[activities.nodes.choices]]
+    id = "n4-62-act-0-choice-2"
+    feedback = "That's a good idea too."
+    nextNodeId = "n4-62-act-0-node-3"
+
+      [activities.nodes.choices.response]
+      kanji = "混むので、予約をしてみてください。"
+      hiragana = "こむので、よやくをしてみてください。"
+      romaji = "komu node , yoyaku woshitemitekudasai."
+      english = "It gets crowded, so please try making a reservation."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+  [[activities.nodes]]
+  id = "n4-62-act-0-node-2"
+  speaker = "User"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "(End of conversation)"
+    hiragana = "(End of conversation)"
+    romaji = "(End of conversation)"
+    english = "(End of conversation)"
+
+  [[activities.nodes]]
+  id = "n4-62-act-0-node-3"
+  speaker = "User"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "(End of conversation)"
+    hiragana = "(End of conversation)"
+    romaji = "(End of conversation)"
+    english = "(End of conversation)"
+
+[[activities]]
+id = "n4-62-making-recommendations-act-1"
+type = "sentence_builder"
+prompt = "Please complete the activity."
+solutionTokenIds = [ "token-0", "token-1", "token-2", "token-3" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "公園をおすすめしてください。"
+  hiragana = "こうえんをおすすめしてください。"
+  romaji = "tbd"
+  english = "Please recommend a park."
+
+  [[activities.tokens]]
+  id = "token-0"
+
+    [activities.tokens.line]
+    kanji = "あの"
+    hiragana = "あの"
+    romaji = "tbd"
+    english = "that"
+
+  [[activities.tokens]]
+  id = "token-1"
+
+    [activities.tokens.line]
+    kanji = "公園に"
+    hiragana = "こうえんに"
+    romaji = "tbd"
+    english = "to the park"
+
+  [[activities.tokens]]
+  id = "token-2"
+
+    [activities.tokens.line]
+    kanji = "行ってみてください。"
+    hiragana = "いってみてください。"
+    romaji = "tbd"
+    english = "please try going."
+
+  [[activities.tokens]]
+  id = "token-3"
+
+    [activities.tokens.line]
+    kanji = "はい。"
+    hiragana = "はい。"
+    romaji = "tbd"
+    english = "Yes."
+
+[[activities]]
+id = "n4-62-making-recommendations-act-2"
+type = "sentence_builder"
+prompt = "Please complete the activity."
+solutionTokenIds = [ "token-0", "token-1", "token-2", "token-3" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "映画をおすすめしてください。"
+  hiragana = "えいがをおすすめしてください。"
+  romaji = "tbd"
+  english = "Please recommend a movie."
+
+  [[activities.tokens]]
+  id = "token-0"
+
+    [activities.tokens.line]
+    kanji = "この"
+    hiragana = "この"
+    romaji = "tbd"
+    english = "this"
+
+  [[activities.tokens]]
+  id = "token-1"
+
+    [activities.tokens.line]
+    kanji = "映画を"
+    hiragana = "えいがを"
+    romaji = "tbd"
+    english = "movie (object)"
+
+  [[activities.tokens]]
+  id = "token-2"
+
+    [activities.tokens.line]
+    kanji = "見てみてください。"
+    hiragana = "みてみてください。"
+    romaji = "tbd"
+    english = "please try watching."
+
+  [[activities.tokens]]
+  id = "token-3"
+
+    [activities.tokens.line]
+    kanji = "はい。"
+    hiragana = "はい。"
+    romaji = "tbd"
+    english = "Yes."
+
+[[activities]]
+id = "n4-62-making-recommendations-act-3"
+type = "sentence_builder"
+prompt = "Please complete the activity."
+solutionTokenIds = [ "token-0", "token-1", "token-2", "token-3" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "本をおすすめしてください。"
+  hiragana = "ほんをおすすめしてください。"
+  romaji = "tbd"
+  english = "Please recommend a book."
+
+  [[activities.tokens]]
+  id = "token-0"
+
+    [activities.tokens.line]
+    kanji = "この"
+    hiragana = "この"
+    romaji = "tbd"
+    english = "this"
+
+  [[activities.tokens]]
+  id = "token-1"
+
+    [activities.tokens.line]
+    kanji = "本を"
+    hiragana = "ほんを"
+    romaji = "tbd"
+    english = "book (object)"
+
+  [[activities.tokens]]
+  id = "token-2"
+
+    [activities.tokens.line]
+    kanji = "読んでみてください。"
+    hiragana = "よんでみてください。"
+    romaji = "tbd"
+    english = "please try reading."
+
+  [[activities.tokens]]
+  id = "token-3"
+
+    [activities.tokens.line]
+    kanji = "はい。"
+    hiragana = "はい。"
+    romaji = "tbd"
+    english = "Yes."
+
+[[activities]]
+id = "n4-62-making-recommendations-act-4"
+type = "sentence_builder"
+prompt = "Please complete the activity."
+solutionTokenIds = [ "token-0", "token-1", "token-2", "token-3" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "カフェをおすすめしてください。"
+  hiragana = "カフェをおすすめしてください。"
+  romaji = "tbd"
+  english = "Please recommend a cafe."
+
+  [[activities.tokens]]
+  id = "token-0"
+
+    [activities.tokens.line]
+    kanji = "あの"
+    hiragana = "あの"
+    romaji = "tbd"
+    english = "that"
+
+  [[activities.tokens]]
+  id = "token-1"
+
+    [activities.tokens.line]
+    kanji = "カフェに"
+    hiragana = "カフェに"
+    romaji = "tbd"
+    english = "to the cafe"
+
+  [[activities.tokens]]
+  id = "token-2"
+
+    [activities.tokens.line]
+    kanji = "行ってみてください。"
+    hiragana = "いってみてください。"
+    romaji = "tbd"
+    english = "please try going."
+
+  [[activities.tokens]]
+  id = "token-3"
+
+    [activities.tokens.line]
+    kanji = "はい。"
+    hiragana = "はい。"
+    romaji = "tbd"
+    english = "Yes."
+
+[[activities]]
+id = "n4-62-making-recommendations-act-5"
+type = "sentence_builder"
+prompt = "Please complete the activity."
+solutionTokenIds = [ "token-0", "token-1", "token-2", "token-3" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "店をおすすめしてください。"
+  hiragana = "みせをおすすめしてください。"
+  romaji = "tbd"
+  english = "Please recommend a shop."
+
+  [[activities.tokens]]
+  id = "token-0"
+
+    [activities.tokens.line]
+    kanji = "この"
+    hiragana = "この"
+    romaji = "tbd"
+    english = "this"
+
+  [[activities.tokens]]
+  id = "token-1"
+
+    [activities.tokens.line]
+    kanji = "店を"
+    hiragana = "みせを"
+    romaji = "tbd"
+    english = "shop (object)"
+
+  [[activities.tokens]]
+  id = "token-2"
+
+    [activities.tokens.line]
+    kanji = "見てみてください。"
+    hiragana = "みてみてください。"
+    romaji = "tbd"
+    english = "please try looking at."
+
+  [[activities.tokens]]
+  id = "token-3"
+
+    [activities.tokens.line]
+    kanji = "はい。"
+    hiragana = "はい。"
+    romaji = "tbd"
+    english = "Yes."
+
+[[activities]]
+id = "n4-62-making-recommendations-act-6"
+type = "sentence_builder"
+prompt = "Please complete the activity."
+solutionTokenIds = [ "token-0", "token-1", "token-2", "token-3" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "歌をおすすめしてください。"
+  hiragana = "うたをおすすめしてください。"
+  romaji = "tbd"
+  english = "Please recommend a song."
+
+  [[activities.tokens]]
+  id = "token-0"
+
+    [activities.tokens.line]
+    kanji = "この"
+    hiragana = "この"
+    romaji = "tbd"
+    english = "this"
+
+  [[activities.tokens]]
+  id = "token-1"
+
+    [activities.tokens.line]
+    kanji = "歌を"
+    hiragana = "うたを"
+    romaji = "tbd"
+    english = "song (object)"
+
+  [[activities.tokens]]
+  id = "token-2"
+
+    [activities.tokens.line]
+    kanji = "聞いてみてください。"
+    hiragana = "きいてみてください。"
+    romaji = "tbd"
+    english = "please try listening to."
+
+  [[activities.tokens]]
+  id = "token-3"
+
+    [activities.tokens.line]
+    kanji = "はい。"
+    hiragana = "はい。"
+    romaji = "tbd"
+    english = "Yes."
+
+[[activities]]
+id = "n4-62-making-recommendations-act-7"
+type = "sentence_builder"
+prompt = "Please complete the activity."
+solutionTokenIds = [ "token-0", "token-1", "token-2", "token-3" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "街をおすすめしてください。"
+  hiragana = "まちをおすすめしてください。"
+  romaji = "tbd"
+  english = "Please recommend a city."
+
+  [[activities.tokens]]
+  id = "token-0"
+
+    [activities.tokens.line]
+    kanji = "あの"
+    hiragana = "あの"
+    romaji = "tbd"
+    english = "that"
+
+  [[activities.tokens]]
+  id = "token-1"
+
+    [activities.tokens.line]
+    kanji = "街に"
+    hiragana = "まちに"
+    romaji = "tbd"
+    english = "to the city"
+
+  [[activities.tokens]]
+  id = "token-2"
+
+    [activities.tokens.line]
+    kanji = "行ってみてください。"
+    hiragana = "いってみてください。"
+    romaji = "tbd"
+    english = "please try going."
+
+  [[activities.tokens]]
+  id = "token-3"
+
+    [activities.tokens.line]
+    kanji = "はい。"
+    hiragana = "はい。"
+    romaji = "tbd"
+    english = "Yes."
+
+[[activities]]
+id = "n4-62-making-recommendations-act-8"
+type = "sentence_builder"
+prompt = "Please complete the activity."
+solutionTokenIds = [ "token-0", "token-1", "token-2", "token-3" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "美術館をおすすめしてください。"
+  hiragana = "びじゅつかんをおすすめしてください。"
+  romaji = "tbd"
+  english = "Please recommend a museum."
+
+  [[activities.tokens]]
+  id = "token-0"
+
+    [activities.tokens.line]
+    kanji = "この"
+    hiragana = "この"
+    romaji = "tbd"
+    english = "this"
+
+  [[activities.tokens]]
+  id = "token-1"
+
+    [activities.tokens.line]
+    kanji = "美術館に"
+    hiragana = "びじゅつかんに"
+    romaji = "tbd"
+    english = "to the museum"
+
+  [[activities.tokens]]
+  id = "token-2"
+
+    [activities.tokens.line]
+    kanji = "行ってみてください。"
+    hiragana = "いってみてください。"
+    romaji = "tbd"
+    english = "please try going."
+
+  [[activities.tokens]]
+  id = "token-3"
+
+    [activities.tokens.line]
+    kanji = "はい。"
+    hiragana = "はい。"
+    romaji = "tbd"
+    english = "Yes."
+
+[[activities]]
+id = "n4-62-making-recommendations-act-9"
+type = "sentence_builder"
+prompt = "Please complete the activity."
+solutionTokenIds = [ "token-0", "token-1", "token-2", "token-3" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "ホテルをおすすめしてください。"
+  hiragana = "ホテルをおすすめしてください。"
+  romaji = "tbd"
+  english = "Please recommend a hotel."
+
+  [[activities.tokens]]
+  id = "token-0"
+
+    [activities.tokens.line]
+    kanji = "この"
+    hiragana = "この"
+    romaji = "tbd"
+    english = "this"
+
+  [[activities.tokens]]
+  id = "token-1"
+
+    [activities.tokens.line]
+    kanji = "ホテルに"
+    hiragana = "ホテルに"
+    romaji = "tbd"
+    english = "to the hotel"
+
+  [[activities.tokens]]
+  id = "token-2"
+
+    [activities.tokens.line]
+    kanji = "泊まってみてください。"
+    hiragana = "とまってみてください。"
+    romaji = "tbd"
+    english = "please try staying."
+
+  [[activities.tokens]]
+  id = "token-3"
+
+    [activities.tokens.line]
+    kanji = "はい。"
+    hiragana = "はい。"
+    romaji = "tbd"
+    english = "Yes."
+
+[[practiceLines]]
+kanji = "おすすめのレストランに行ってみてください。"
+hiragana = "おすすめのレストランにいってみてください。"
+romaji = "tbd"
+english = "Please try going to the recommended restaurant."
+
+[[practiceLines]]
+kanji = "人気の店を予約してください。"
+hiragana = "にんきのみせをよやくしてください。"
+romaji = "tbd"
+english = "Please make a reservation for the popular shop."
+
+[[practiceLines]]
+kanji = "早めに予約してみてください。"
+hiragana = "はやめによやくしてみてください。"
+romaji = "tbd"
+english = "Please try to make a reservation early."
+
+[[practiceLines]]
+kanji = "混むので早めに行ってください。"
+hiragana = "こむのではやめにいってください。"
+romaji = "tbd"
+english = "Please go early because it gets crowded."
+
+[[practiceLines]]
+kanji = "これを試してみてください。"
+hiragana = "これをためしてみてください。"
+romaji = "tbd"
+english = "Please try this."
+
+[[practiceLines]]
+kanji = "人気があるのでおすすめです。"
+hiragana = "にんきがあるのでおすすめです。"
+romaji = "tbd"
+english = "It is recommended because it is popular."
+
+[[practiceLines]]
+kanji = "予約をしてみてください。"
+hiragana = "よやくをしてみてください。"
+romaji = "tbd"
+english = "Please try to make a reservation."
+
+[[practiceLines]]
+kanji = "早めに試してみてください。"
+hiragana = "はやめにためしてみてください。"
+romaji = "tbd"
+english = "Please try it early."
+
+[[practiceLines]]
+kanji = "混む前に予約してください。"
+hiragana = "こむまえによやくしてください。"
+romaji = "tbd"
+english = "Please make a reservation before it gets crowded."
+
+[[practiceLines]]
+kanji = "おすすめを試してみてください。"
+hiragana = "おすすめをためしてみてください。"
+romaji = "tbd"
+english = "Please try the recommendation."

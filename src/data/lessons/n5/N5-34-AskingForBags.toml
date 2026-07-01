@@ -1,0 +1,500 @@
+id = "N5-34"
+level = "N5"
+title = "Asking for Bags (袋の確認)"
+scenario = "The shop assistant asks if you need a bag for your purchase."
+canDoStatements = [ "Request a shopping bag.", "Politely decline a bag." ]
+culturalNotes = [
+  "Most convenience stores and supermarkets in Japan charge a small fee for plastic or paper bags, so they will often ask if you need one."
+]
+grammarPoints = [ "～をください", "～は大丈夫です" ]
+
+[[vocabulary]]
+kanji = "袋"
+hiragana = "ふくろ"
+romaji = "fukuro"
+english = "bag"
+
+[[vocabulary]]
+kanji = "必要"
+hiragana = "ひつよう"
+romaji = "hitsuyou"
+english = "necessary"
+
+[[vocabulary]]
+kanji = "大丈夫"
+hiragana = "だいじょうぶ"
+romaji = "daijoubu"
+english = "okay / fine"
+
+[[vocabulary]]
+kanji = "小さい"
+hiragana = "ちいさい"
+romaji = "chiisai"
+english = "small"
+
+[[vocabulary]]
+kanji = "大きい"
+hiragana = "おおきい"
+romaji = "ookii"
+english = "big"
+
+[[vocabulary]]
+kanji = "一枚"
+hiragana = "いちまい"
+romaji = "ichimai"
+english = "one (flat object)"
+
+[[activities]]
+id = "n5-34-bag-request-dialogue"
+type = "multiple_choice"
+prompt = 'The clerk asks: "Fukuro wa hitsuyou desu ka?" (Do you need a bag?). How do you respond if you want one?'
+
+  [[activities.options]]
+  id = "request-bag"
+  isCorrect = true
+  feedback = 'Correct! You used "hai" to agree and "kudasai" to request the bag.'
+
+    [activities.options.choice]
+    kanji = "はい、袋をください。"
+    hiragana = "はい、ふくろをください。"
+    romaji = "hai , fukuro wokudasai."
+    english = "Yes, please give me a bag."
+
+  [[activities.options]]
+  id = "decline-bag"
+  isCorrect = false
+  feedback = "While polite, this answer declines the bag rather than requesting it."
+
+    [activities.options.choice]
+    kanji = "いいえ、大丈夫です。"
+    hiragana = "いいえ、だいじょうぶです。"
+    romaji = "iie , daijoubu desu."
+    english = "No, I am fine."
+
+[[activities]]
+id = "n5-34-request-bag-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "Please give me a bag."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "袋をください。"
+  hiragana = "ふくろをください。"
+  romaji = "fukuro wokudasai."
+  english = "Please give me a bag."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "袋を"
+    hiragana = "ふくろを"
+    romaji = "fukuro wo"
+    english = "bag"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "ください"
+    hiragana = "ください"
+    romaji = "kudasai"
+    english = "please"
+
+[[activities]]
+id = "n5-34-decline-bag-choice"
+type = "multiple_choice"
+prompt = 'Choose the response that means "No, I am fine."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "いいえ、大丈夫です。"
+    hiragana = "いいえ、だいじょうぶです。"
+    romaji = "iie , daijoubu desu."
+    english = "No, I am fine."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = 'Incorrect. Use "iie" for "no".'
+
+    [activities.options.choice]
+    kanji = "はい、大丈夫です。"
+    hiragana = "はい、だいじょうぶです。"
+    romaji = "hai , daijoubu desu."
+    english = "Yes, I am fine. (A bit weird in context)"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect. This is a request."
+
+    [activities.options.choice]
+    kanji = "袋をください。"
+    hiragana = "ふくろをください。"
+    romaji = "fukuro wokudasai."
+    english = "Please give me a bag."
+
+[[activities]]
+id = "n5-34-big-bag-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "Please give me a big bag."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "大きい袋をください。"
+  hiragana = "おおきいふくろをください。"
+  romaji = "ookii fukuro wokudasai."
+  english = "Please give me a big bag."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "大きい"
+    hiragana = "おおきい"
+    romaji = "ookii"
+    english = "big"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "袋を"
+    hiragana = "ふくろを"
+    romaji = "fukuro wo"
+    english = "bag"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "ください"
+    hiragana = "ください"
+    romaji = "kudasai"
+    english = "please"
+
+[[activities]]
+id = "n5-34-small-bag-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "Please give me a small bag."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "小さい袋をください。"
+  hiragana = "ちいさいふくろをください。"
+  romaji = "chiisai fukuro wokudasai."
+  english = "Please give me a small bag."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "小さい"
+    hiragana = "ちいさい"
+    romaji = "chiisai"
+    english = "small"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "袋を"
+    hiragana = "ふくろを"
+    romaji = "fukuro wo"
+    english = "bag"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "ください"
+    hiragana = "ください"
+    romaji = "kudasai"
+    english = "please"
+
+[[activities]]
+id = "n5-34-one-bag-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "Please give me one bag."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "袋を一枚ください。"
+    hiragana = "ふくろをいちまいください。"
+    romaji = "fukuro wo ichimai kudasai."
+    english = "Please give me one bag."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = 'Incorrect. Use "kudasai" to request.'
+
+    [activities.options.choice]
+    kanji = "袋を一枚です。"
+    hiragana = "ふくろをいちまいです。"
+    romaji = "fukuro wo ichimai desu."
+    english = "One bag. (Not a request)"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "袋を一枚あります。"
+    hiragana = "ふくろをいちまいあります。"
+    romaji = "fukuro wo ichimai arimasu."
+    english = "There is one bag. (Not a request)"
+
+[[activities]]
+id = "n5-34-necessity-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "Do you need a bag?"'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "袋は必要ですか？"
+    hiragana = "ふくろはひつようですか？"
+    romaji = "fukuro ha hitsuyou desuka ？"
+    english = "Do you need a bag?"
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = 'Incorrect. Use "wa" for the subject and "ka" for the question.'
+
+    [activities.options.choice]
+    kanji = "袋を必要です。"
+    hiragana = "ふくろをひつようです。"
+    romaji = "fukuro wo hitsuyou desu."
+    english = "A bag is necessary. (Not a question)"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "袋は必要。"
+    hiragana = "ふくろはひつよう。"
+    romaji = "fukuro ha hitsuyou."
+    english = "A bag is necessary. (Not a question)"
+
+[[activities]]
+id = "n5-34-necessity-response-choice"
+type = "multiple_choice"
+prompt = 'Choose the response that means "Yes, it is necessary."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "はい、必要です。"
+    hiragana = "はい、ひつようです。"
+    romaji = "hai , hitsuyou desu."
+    english = "Yes, it is necessary."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "いいえ、必要です。"
+    hiragana = "いいえ、ひつようです。"
+    romaji = "iie , hitsuyou desu."
+    english = "No, it is necessary. (Contradictory)"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "はい、大丈夫です。"
+    hiragana = "はい、だいじょうぶです。"
+    romaji = "hai , daijoubu desu."
+    english = "Yes, I am fine. (Contradictory)"
+
+[[activities]]
+id = "n5-34-bag-sniper"
+type = "particle_sniper"
+prompt = "Choose the correct particle for the object being requested."
+
+  [activities.target]
+  kanji = "袋をください。"
+  hiragana = "ふくろをください。"
+  romaji = "fukuro wokudasai."
+  english = "Please give me a bag."
+
+  [activities.beforeGap]
+  kanji = "袋"
+  hiragana = "ふくろ"
+  romaji = "fukuro"
+  english = "bag"
+
+  [activities.afterGap]
+  kanji = "ください。"
+  hiragana = "ください。"
+  romaji = "kudasai."
+  english = "please."
+
+  [[activities.choices]]
+  id = "n5-34-bag-sniper-choice-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! を is the direct object marker."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-34-bag-sniper-choice-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "Incorrect."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-34-bag-sniper-choice-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "Incorrect."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-34-decline-choice"
+type = "multiple_choice"
+prompt = 'Choose the response that means "I am fine."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "大丈夫です。"
+    hiragana = "だいじょうぶです。"
+    romaji = "daijoubu desu."
+    english = "I am fine."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "必要です。"
+    hiragana = "ひつようです。"
+    romaji = "hitsuyou desu."
+    english = "It is necessary."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "ください。"
+    hiragana = "ください。"
+    romaji = "kudasai."
+    english = "Please."
+
+[[grammarDetails]]
+pattern = "～をください"
+meaning = "Used to request an object politely."
+
+  [grammarDetails.example]
+  kanji = "袋をください。"
+  hiragana = "ふくろをください。"
+  romaji = "fukuro wokudasai."
+  english = "Please give me a bag."
+
+[[grammarDetails]]
+pattern = "～は大丈夫です"
+meaning = 'Used to politely say "I am fine" or "No thank you".'
+
+  [grammarDetails.example]
+  kanji = "大丈夫です。"
+  hiragana = "だいじょうぶです。"
+  romaji = "daijoubu desu."
+  english = "I am fine / It is okay."
+
+[[practiceLines]]
+kanji = "袋をください。"
+hiragana = "ふくろをください。"
+romaji = "fukuro wokudasai."
+english = "Please give me a bag."
+
+[[practiceLines]]
+kanji = "袋を一枚ください。"
+hiragana = "ふくろをいちまいください。"
+romaji = "fukuro wo ichimai kudasai."
+english = "Please give me one bag."
+
+[[practiceLines]]
+kanji = "大丈夫です。"
+hiragana = "だいじょうぶです。"
+romaji = "daijoubu desu."
+english = "I am okay / No thank you."
+
+[[practiceLines]]
+kanji = "はい、お願いします。"
+hiragana = "はい、おねがいします。"
+romaji = "hai , o negai shimasu."
+english = "Yes, please."
+
+[[practiceLines]]
+kanji = "いいえ、大丈夫です。"
+hiragana = "いいえ、だいじょうぶです。"
+romaji = "iie , daijoubu desu."
+english = "No, I am fine."
+
+[[practiceLines]]
+kanji = "大きい袋をください。"
+hiragana = "おおきいふくろをください。"
+romaji = "ookii fukuro wokudasai."
+english = "Please give me a big bag."
+
+[[practiceLines]]
+kanji = "小さい袋をください。"
+hiragana = "ちいさいふくろをください。"
+romaji = "chiisai fukuro wokudasai."
+english = "Please give me a small bag."
+
+[[practiceLines]]
+kanji = "一枚ください。"
+hiragana = "いちまいください。"
+romaji = "ichimai kudasai."
+english = "One, please."
+
+[[practiceLines]]
+kanji = "袋は必要ですか？"
+hiragana = "ふくろはひつようですか？"
+romaji = "fukuro ha hitsuyou desuka ？"
+english = "Do you need a bag?"
+
+[[practiceLines]]
+kanji = "はい、必要です。"
+hiragana = "はい、ひつようです。"
+romaji = "hai , hitsuyou desu."
+english = "Yes, it is necessary."

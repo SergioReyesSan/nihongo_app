@@ -1,0 +1,1249 @@
+id = "N3-12"
+level = "N3"
+title = "[object Object]"
+scenario = "A tenant conducts a move-out inspection with a landlord or property manager to ensure no damages and receive a full refund of the security deposit."
+canDoStatements = [
+  "Conduct a thorough move-out inspection with a landlord or property manager.",
+  "Report damages or issues in a polite and clear manner.",
+  "Negotiate or discuss repair costs for damages found during inspection.",
+  "Explain the process of receiving a security deposit refund."
+]
+culturalNotes = [
+  "In Japan, move-out inspections are formal procedures where tenants and landlords inspect the property to document any damages.",
+  "It's customary to schedule the inspection in advance, often with a 24-hour notice.",
+  "Tenants are expected to leave the property in good condition to receive a full refund of their security deposit.",
+  "If damages are found, tenants may be required to pay for repairs, though this should be discussed politely."
+]
+grammarPoints = [ "～てはいけません", "～てもいいですか", "～ほうがいいです" ]
+
+[[vocabulary]]
+kanji = "引っ越し"
+hiragana = "ひっこし"
+romaji = "tbd"
+english = "moving-out"
+
+[[vocabulary]]
+kanji = "検査"
+hiragana = "けんさ"
+romaji = "tbd"
+english = "inspection"
+
+[[vocabulary]]
+kanji = "壁"
+hiragana = "かべ"
+romaji = "tbd"
+english = "wall"
+
+[[vocabulary]]
+kanji = "穴"
+hiragana = "あな"
+romaji = "tbd"
+english = "hole"
+
+[[vocabulary]]
+kanji = "安全"
+hiragana = "あんぜん"
+romaji = "tbd"
+english = "safety"
+
+[[vocabulary]]
+kanji = "管理人"
+hiragana = "かんりじん"
+romaji = "tbd"
+english = "property manager"
+
+[[vocabulary]]
+kanji = "修理"
+hiragana = "しゅうり"
+romaji = "tbd"
+english = "repair"
+
+[[vocabulary]]
+kanji = "検査日"
+hiragana = "けんさび"
+romaji = "tbd"
+english = "inspection date"
+
+[[vocabulary]]
+kanji = "保证金"
+hiragana = "きんえんきん"
+romaji = "tbd"
+english = "security deposit"
+
+[[vocabulary]]
+kanji = "備品"
+hiragana = "びひん"
+romaji = "tbd"
+english = "fixtures"
+
+[[vocabulary]]
+kanji = "損壊"
+hiragana = "そんかい"
+romaji = "tbd"
+english = "damage"
+
+[[vocabulary]]
+kanji = "検査票"
+hiragana = "けんさひょう"
+romaji = "tbd"
+english = "inspection form"
+
+[[vocabulary]]
+kanji = "一括"
+hiragana = "いっかつ"
+romaji = "tbd"
+english = "lump sum"
+
+[[vocabulary]]
+kanji = "通知"
+hiragana = "つうち"
+romaji = "tbd"
+english = "notification"
+
+[[vocabulary]]
+kanji = "終了"
+hiragana = "しゅうりょう"
+romaji = "tbd"
+english = "end/finish"
+
+[[activities]]
+id = "n3-12-move-out-dialogue-1"
+type = "dialogue_branch"
+prompt = "Conduct a move-out inspection with a property manager."
+openingNodeId = "start"
+
+  [[activities.nodes]]
+  id = "start"
+  speaker = "tenant"
+
+    [activities.nodes.line]
+    kanji = "はじめまして。引っ越しの検査についてお話しします。"
+    hiragana = "はじめまして。ひっこしのけんさについておはなしします。"
+    romaji = "hajimemashite. hikkoshi no kensha ni tsuite ohanashi shimasu."
+    english = "Nice to meet you. I'd like to discuss the moving-out inspection."
+
+    [[activities.nodes.choices]]
+    id = "choice-1"
+    feedback = ""
+    nextNodeId = "next-1"
+
+      [activities.nodes.choices.response]
+      kanji = "了解です。準備ができていますか？"
+      hiragana = "りょうかいです。じゅんびができていますか？"
+      romaji = "ryoukai desu. junbi ga dekite imasu ka?"
+      english = "Understood. Are the preparations ready?"
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-2"
+    feedback = ""
+    nextNodeId = "next-2"
+
+      [activities.nodes.choices.response]
+      kanji = "ちょっと待ってください。検査日を変更したいです。"
+      hiragana = "ちょっとまってください。けんさびをへんこうしたいです。"
+      romaji = "chotto matte kudasai. kensabi wo henkou shitai desu."
+      english = "Please wait a moment. I want to change the inspection date."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+    [[activities.nodes.choices]]
+    id = "choice-3"
+    feedback = ""
+    nextNodeId = "next-3"
+
+      [activities.nodes.choices.response]
+      kanji = "すみません、検査票を記入してください。"
+      hiragana = "すみません、けんさひょうをきにゅうしてください。"
+      romaji = "sumimasen, kensahyou wo kinnyuu shite kudasai."
+      english = "Excuse me, please fill out the inspection form."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+  [[activities.nodes]]
+  id = "next-1"
+  speaker = "manager"
+
+    [activities.nodes.line]
+    kanji = "はい、準備ができています。"
+    hiragana = "はい、じゅんびができています。"
+    romaji = "hai, junbi ga dekite imasu."
+    english = "Yes, the preparations are ready."
+
+    [[activities.nodes.choices]]
+    id = "choice-1-1"
+    feedback = ""
+    nextNodeId = "end"
+
+      [activities.nodes.choices.response]
+      kanji = "ありがとうございます。検査を始めますか？"
+      hiragana = "ありがとうございます。けんさをはじめますか？"
+      romaji = "arigatou gozaimasu. kensha wo hajimemasu ka?"
+      english = "Thank you very much. Shall we begin the inspection?"
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-1-2"
+    feedback = ""
+    nextNodeId = "end"
+
+      [activities.nodes.choices.response]
+      kanji = "お願いします。検査票を渡してください。"
+      hiragana = "おねがいします。けんさひょうをわたしてください。"
+      romaji = "onegai shimasu. kensahyou wo watashite kudasai."
+      english = "Please. Please hand me the inspection form."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-1-3"
+    feedback = ""
+    nextNodeId = "end"
+
+      [activities.nodes.choices.response]
+      kanji = "ちょっと待ってください。もう少し時間をください。"
+      hiragana = "ちょっとまってください。もうすこしじかんをください。"
+      romaji = "chotto matte kudasai. mou sukoshi jikan wo kudasai."
+      english = "Please wait a moment. Give me a little more time."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+  [[activities.nodes]]
+  id = "next-2"
+  speaker = "manager"
+
+    [activities.nodes.line]
+    kanji = "いつに変更したいのですか？"
+    hiragana = "いつにへんこうしたいのですか？"
+    romaji = "itsu ni henkou shitai no desu ka?"
+    english = "When would you like to change it to?"
+
+    [[activities.nodes.choices]]
+    id = "choice-2-1"
+    feedback = ""
+    nextNodeId = "end"
+
+      [activities.nodes.choices.response]
+      kanji = "今週の木曜日に変更できますか？"
+      hiragana = "こんしゅうのもくようびにへんこうできますか？"
+      romaji = "konsyuu no mokuyoubi ni henkou dekimasu ka?"
+      english = "Can we change it to this Thursday?"
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-2-2"
+    feedback = ""
+    nextNodeId = "end"
+
+      [activities.nodes.choices.response]
+      kanji = "明日でもいいですか？"
+      hiragana = "あしたでもいいですか？"
+      romaji = "ashita demo ii desu ka?"
+      english = "Is tomorrow okay?"
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-2-3"
+    feedback = ""
+    nextNodeId = "end"
+
+      [activities.nodes.choices.response]
+      kanji = "今週末に変更したいです。"
+      hiragana = "こんしゅうまつにへんこうしたいです。"
+      romaji = "konsyuu matsu ni henkou shitai desu."
+      english = "I want to change it to the end of this week."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+  [[activities.nodes]]
+  id = "next-3"
+  speaker = "manager"
+
+    [activities.nodes.line]
+    kanji = "はい、もちろんです。"
+    hiragana = "はい、もちろんです。"
+    romaji = "hai, kimochiron desu."
+    english = "Yes, of course."
+
+    [[activities.nodes.choices]]
+    id = "choice-3-1"
+    feedback = ""
+    nextNodeId = "end"
+
+      [activities.nodes.choices.response]
+      kanji = "ありがとうございます。検査を始めます。"
+      hiragana = "ありがとうございます。けんさをはじめます。"
+      romaji = "arigatou gozaimasu. kensha wo hajimemasu."
+      english = "Thank you very much. Let's begin the inspection."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-3-2"
+    feedback = ""
+    nextNodeId = "end"
+
+      [activities.nodes.choices.response]
+      kanji = "検査票を記入してください。"
+      hiragana = "けんさひょうをきにゅうしてください。"
+      romaji = "kensahyou wo kinnyuu shite kudasai."
+      english = "Please fill out the inspection form."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-3-3"
+    feedback = ""
+    nextNodeId = "end"
+
+      [activities.nodes.choices.response]
+      kanji = "すみません、少し時間がかかります。"
+      hiragana = "すみません、すこしじかんがかかります。"
+      romaji = "sumimasen, sukoshi jikan ga kakarimasu."
+      english = "Excuse me, it will take a little time."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+[[activities]]
+id = "n3-12-move-out-dialogue-2"
+type = "dialogue_branch"
+prompt = "Discuss repair costs with the property manager after the inspection."
+openingNodeId = "start-2"
+
+  [[activities.nodes]]
+  id = "start-2"
+  speaker = "tenant"
+
+    [activities.nodes.line]
+    kanji = "検査の結果、いくつかの損壊が見つかりました。"
+    hiragana = "けんさのけっか、いくつかもんかいがみつかりました。"
+    romaji = "kensha no kekka, ikutsu mo nukai ga mitsukarimashita."
+    english = "The inspection results showed several damages."
+
+    [[activities.nodes.choices]]
+    id = "choice-2-1"
+    feedback = ""
+    nextNodeId = "next-2-1"
+
+      [activities.nodes.choices.response]
+      kanji = "それは残念です。修理費用はどれくらいですか？"
+      hiragana = "それはざんねんです。しゅうりひようはどれくらいですか？"
+      romaji = "sore wazan nai desu. shuuri hiyou wa dore kurai desu ka?"
+      english = "That's unfortunate. How much will the repair cost?"
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-2-2"
+    feedback = ""
+    nextNodeId = "next-2-2"
+
+      [activities.nodes.choices.response]
+      kanji = "いくつかの備品が壊れています。"
+      hiragana = "いくつかのびひんがこわれています。"
+      romaji = "ikutsu ka no bihin ga kowarete imasu."
+      english = "Some fixtures are broken."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-2-3"
+    feedback = ""
+    nextNodeId = "next-2-3"
+
+      [activities.nodes.choices.response]
+      kanji = "修理をしたほうがいいです。"
+      hiragana = "しゅうりをしたほうがいいです。"
+      romaji = "shuuri wo shita hou ga ii desu."
+      english = "It would be better to have repairs done."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+  [[activities.nodes]]
+  id = "next-2-1"
+  speaker = "manager"
+
+    [activities.nodes.line]
+    kanji = "修理費用は2万円です。"
+    hiragana = "しゅうりひようはにまんえんです。"
+    romaji = "shuuri hiyou ha niman en desu."
+    english = "The repair cost is 20,000 yen."
+
+    [[activities.nodes.choices]]
+    id = "choice-2-1-1"
+    feedback = ""
+    nextNodeId = "end"
+
+      [activities.nodes.choices.response]
+      kanji = "それは高いです。一括で修理することを提案します。"
+      hiragana = "それはたかいです。いっかつでしゅうりすることをていあんします。"
+      romaji = "sore wa takai desu. ikkatsu de shuuri suru koto wo teian shimasu."
+      english = "That's expensive. I suggest doing repairs in a lump sum."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-2-1-2"
+    feedback = ""
+    nextNodeId = "end"
+
+      [activities.nodes.choices.response]
+      kanji = "修理が必要です。"
+      hiragana = "しゅうりがひつようです。"
+      romaji = "shuuri ga hitsuyou desu."
+      english = "Repair is necessary."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-2-1-3"
+    feedback = ""
+    nextNodeId = "end"
+
+      [activities.nodes.choices.response]
+      kanji = "これでよければ、報告します。"
+      hiragana = "これでよければ、ほうこくします。"
+      romaji = "kore de yokereba, houkoku shimasu."
+      english = "If this is okay, I will report it."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+  [[activities.nodes]]
+  id = "next-2-2"
+  speaker = "manager"
+
+    [activities.nodes.line]
+    kanji = "その通りです。修理が必要です。"
+    hiragana = "そのとおりです。しゅうりがひつようです。"
+    romaji = "sono toori desu. shuuri ga hitsuyou desu."
+    english = "That's right. Repair is necessary."
+
+    [[activities.nodes.choices]]
+    id = "choice-2-2-1"
+    feedback = ""
+    nextNodeId = "end"
+
+      [activities.nodes.choices.response]
+      kanji = "修理が必要です。"
+      hiragana = "しゅうりがひつようです。"
+      romaji = "shuuri ga hitsuyou desu."
+      english = "Repair is necessary."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-2-2-2"
+    feedback = ""
+    nextNodeId = "end"
+
+      [activities.nodes.choices.response]
+      kanji = "修理をしたほうがいいです。"
+      hiragana = "しゅうりをしたほうがいいです。"
+      romaji = "shuuri wo shita hou ga ii desu."
+      english = "It would be better to have repairs done."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-2-2-3"
+    feedback = ""
+    nextNodeId = "end"
+
+      [activities.nodes.choices.response]
+      kanji = "これでよければ、報告します。"
+      hiragana = "これでよければ、ほうこくします。"
+      romaji = "kore de yokereba, houkoku shimasu."
+      english = "If this is okay, I will report it."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+  [[activities.nodes]]
+  id = "next-2-3"
+  speaker = "manager"
+
+    [activities.nodes.line]
+    kanji = "それは良い考えです。"
+    hiragana = "それはいいかんがえです。"
+    romaji = "sore wa ii kangae desu."
+    english = "That's a good idea."
+
+    [[activities.nodes.choices]]
+    id = "choice-2-3-1"
+    feedback = ""
+    nextNodeId = "end"
+
+      [activities.nodes.choices.response]
+      kanji = "ありがとうございます。"
+      hiragana = "ありがとうございます。"
+      romaji = "arigatou gozaimasu."
+      english = "Thank you very much."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-2-3-2"
+    feedback = ""
+    nextNodeId = "end"
+
+      [activities.nodes.choices.response]
+      kanji = "修理をしたほうがいいです。"
+      hiragana = "しゅうりをしたほうがいいです。"
+      romaji = "shuuri wo shita hou ga ii desu."
+      english = "It would be better to have repairs done."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-2-3-3"
+    feedback = ""
+    nextNodeId = "end"
+
+      [activities.nodes.choices.response]
+      kanji = "修理が必要です。"
+      hiragana = "しゅうりがひつようです。"
+      romaji = "shuuri ga hitsuyou desu."
+      english = "Repair is necessary."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+[[activities]]
+id = "n3-12-move-out-inspection-form"
+type = "sentence_builder"
+prompt = 'Build the sentence "The inspection is from 4 PM today."'
+solutionTokenIds = [
+  "n3-12-kensha-wa",
+  "n3-12-kyou-no-gogo-4-ji-kara",
+  "n3-12-desu"
+]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "検査は今日の午後4時からです。"
+  hiragana = "けんさはきょうのごご4じからです。"
+  romaji = "tbd"
+  english = "The inspection is from 4 PM today."
+
+  [[activities.tokens]]
+  id = "n3-12-kensha-wa"
+
+    [activities.tokens.line]
+    kanji = "検査は"
+    hiragana = "けんさは"
+    romaji = "tbd"
+    english = "inspection is"
+
+  [[activities.tokens]]
+  id = "n3-12-kyou-no-gogo-4-ji-kara"
+
+    [activities.tokens.line]
+    kanji = "今日の午後4時から"
+    hiragana = "きょうのごご4じから"
+    romaji = "tbd"
+    english = "from 4 PM today"
+
+  [[activities.tokens]]
+  id = "n3-12-desu"
+
+    [activities.tokens.line]
+    kanji = "です"
+    hiragana = "です"
+    romaji = "tbd"
+    english = "is"
+
+[[activities]]
+id = "n3-12-security-deposit-refund"
+type = "sentence_builder"
+prompt = 'Build the sentence "The security deposit refund will be processed after the inspection."'
+solutionTokenIds = [ "n3-12-kensha-shuryou-go-ni" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "保证金の返還は、検査終了後に行われます。"
+  hiragana = "きんえんきんのへんかんは、けんさしゅうりょうごにこわれます。"
+  romaji = "tbd"
+  english = "The security deposit refund will be processed after the inspection."
+
+  [[activities.tokens]]
+  id = "n3-12-kin'enkin-no-henkan-wa"
+
+    [activities.tokens.line]
+    kanji = "保证金の返還は"
+    hiragana = "きんえんきんのへんかんは"
+    romaji = "tbd"
+    english = "The security deposit refund is"
+
+  [[activities.tokens]]
+  id = "n3-12-kensha-shuryou-go-ni"
+
+    [activities.tokens.line]
+    kanji = "検査終了後に行われます"
+    hiragana = "けんさしゅうりょうごにこわれます"
+    romaji = "tbd"
+    english = "will be processed after the inspection"
+
+[[activities]]
+id = "n3-12-wall-hole-prohibition"
+type = "sentence_builder"
+prompt = 'Build the sentence "You must not make holes in the room walls."'
+solutionTokenIds = [ "n3-12-ana-wo-akeshite-wa-ikemasen" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "部屋の壁に穴をあけしてはいけません。"
+  hiragana = "へやのかべにあなをあけしてはいけません。"
+  romaji = "tbd"
+  english = "You must not make holes in the room walls."
+
+  [[activities.tokens]]
+  id = "n3-12-heya-no-kabe-ni"
+
+    [activities.tokens.line]
+    kanji = "部屋の壁に"
+    hiragana = "へやのかべに"
+    romaji = "tbd"
+    english = "in the room wall"
+
+  [[activities.tokens]]
+  id = "n3-12-ana-wo-akeshite-wa-ikemasen"
+
+    [activities.tokens.line]
+    kanji = "穴をあけしてはいけません"
+    hiragana = "あなをあけしてはいけません"
+    romaji = "tbd"
+    english = "you must not make holes"
+
+[[activities]]
+id = "n3-12-damage-reporting"
+type = "sentence_builder"
+prompt = 'Build the sentence "There are scratches on the wall."'
+solutionTokenIds = [ "n3-12-kizu-ga-tsuite-imasu" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "壁に傷がついています。"
+  hiragana = "かべにきずがついています。"
+  romaji = "tbd"
+  english = "There are scratches on the wall."
+
+  [[activities.tokens]]
+  id = "n3-12-kabe-ni"
+
+    [activities.tokens.line]
+    kanji = "壁に"
+    hiragana = "かべに"
+    romaji = "tbd"
+    english = "on the wall"
+
+  [[activities.tokens]]
+  id = "n3-12-kizu-ga-tsuite-imasu"
+
+    [activities.tokens.line]
+    kanji = "傷がついています"
+    hiragana = "きずがついています"
+    romaji = "tbd"
+    english = "there are scratches"
+
+[[activities]]
+id = "n3-12-repair-costs"
+type = "sentence_builder"
+prompt = 'Build the sentence "The repair cost is 20,000 yen."'
+solutionTokenIds = [ "n3-12-niman-en-desu" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "修理費用は、2万円です。"
+  hiragana = "しゅうりひようは、にまんえんです。"
+  romaji = "tbd"
+  english = "The repair cost is 20,000 yen."
+
+  [[activities.tokens]]
+  id = "n3-12-shuuri-hiyou-wa"
+
+    [activities.tokens.line]
+    kanji = "修理費用は"
+    hiragana = "しゅうりひようは"
+    romaji = "tbd"
+    english = "The repair cost is"
+
+  [[activities.tokens]]
+  id = "n3-12-niman-en-desu"
+
+    [activities.tokens.line]
+    kanji = "2万円です"
+    hiragana = "にまんえんです"
+    romaji = "tbd"
+    english = "20,000 yen"
+
+[[activities]]
+id = "n3-12-grammar-structure-1"
+type = "multiple_choice"
+prompt = 'Choose the correct structure that means "It would be better to have repairs done."'
+
+  [[activities.options]]
+  id = "n3-12-grammar-structure-1-correct"
+  isCorrect = true
+  feedback = 'Correct! ～ほうがいいです means "it would be better to do something."'
+
+    [activities.options.choice]
+    kanji = "修理をしたほうがいいです。"
+    hiragana = "しゅうりをしたほうがいいです。"
+    romaji = "tbd"
+    english = "It would be better to have repairs done."
+
+  [[activities.options]]
+  id = "n3-12-grammar-structure-1-distractor-1"
+  isCorrect = false
+  feedback = 'This means "you must not have repairs done" which is the opposite.'
+
+    [activities.options.choice]
+    kanji = "修理をしたてはいけません。"
+    hiragana = "しゅうりをしたてはいけません。"
+    romaji = "tbd"
+    english = "You must not have repairs done."
+
+  [[activities.options]]
+  id = "n3-12-grammar-structure-1-distractor-2"
+  isCorrect = false
+  feedback = "This means \"it's okay to have repairs done\" which is different from \"it would be better.\""
+
+    [activities.options.choice]
+    kanji = "修理をしてもいいです。"
+    hiragana = "しゅうりをしてもいいです。"
+    romaji = "tbd"
+    english = "It's okay to have repairs done."
+
+  [activities.listeningCue]
+  kanji = "修理をしたほうがいいです。"
+  hiragana = "しゅうりをしたほうがいいです。"
+  romaji = "tbd"
+  english = "It would be better to have repairs done."
+
+[[activities]]
+id = "n3-12-grammar-structure-2"
+type = "multiple_choice"
+prompt = "Choose the correct structure that means \"It's okay if I...\""
+
+  [[activities.options]]
+  id = "n3-12-grammar-structure-2-correct"
+  isCorrect = true
+  feedback = 'Correct! ～てもいいですか means "is it okay if I...?"'
+
+    [activities.options.choice]
+    kanji = "これでよければ、報告します。"
+    hiragana = "これでよければ、ほうこくします。"
+    romaji = "tbd"
+    english = "If this is okay, I will report it."
+
+  [[activities.options]]
+  id = "n3-12-grammar-structure-2-distractor-1"
+  isCorrect = false
+  feedback = "This is the correct sentence but it's not the ～てもいいですか structure."
+
+    [activities.options.choice]
+    kanji = "これでよければ、報告します。"
+    hiragana = "これでよければ、ほうこくします。"
+    romaji = "tbd"
+    english = "If this is okay, I will report it."
+
+  [[activities.options]]
+  id = "n3-12-grammar-structure-2-distractor-2"
+  isCorrect = false
+  feedback = "This is the correct sentence but it's not the ～てもいいですか structure."
+
+    [activities.options.choice]
+    kanji = "これでよければ、報告します。"
+    hiragana = "これでよければ、ほうこくします。"
+    romaji = "tbd"
+    english = "If this is okay, I will report it."
+
+  [activities.listeningCue]
+  kanji = "これでよければ、報告します。"
+  hiragana = "これでよければ、ほうこくします。"
+  romaji = "tbd"
+  english = "If this is okay, I will report it."
+
+[[activities]]
+id = "n3-12-grammar-structure-3"
+type = "multiple_choice"
+prompt = 'Choose the correct structure that means "You must not make holes in the room walls."'
+
+  [[activities.options]]
+  id = "n3-12-grammar-structure-3-correct"
+  isCorrect = true
+  feedback = "Correct! ～てはいけません indicates prohibition or must not be done."
+
+    [activities.options.choice]
+    kanji = "部屋の壁に穴をあけしてはいけません。"
+    hiragana = "へやのかべにあなをあけしてはいけません。"
+    romaji = "tbd"
+    english = "You must not make holes in the room walls."
+
+  [[activities.options]]
+  id = "n3-12-grammar-structure-3-distractor-1"
+  isCorrect = false
+  feedback = "This means \"it's okay to make holes\" which is the opposite."
+
+    [activities.options.choice]
+    kanji = "部屋の壁に穴をあけてもいいです。"
+    hiragana = "へやのかべにあなをあけてもいいです。"
+    romaji = "tbd"
+    english = "It's okay to make holes in the room walls."
+
+  [[activities.options]]
+  id = "n3-12-grammar-structure-3-distractor-2"
+  isCorrect = false
+  feedback = "This suggests it would be better to make holes which is not the meaning."
+
+    [activities.options.choice]
+    kanji = "部屋の壁に穴をあけるほうがいいです。"
+    hiragana = "へやのかべにあなをあけるほうがいいです。"
+    romaji = "tbd"
+    english = "It would be better to make holes in the room walls."
+
+  [activities.listeningCue]
+  kanji = "部屋の壁に穴をあけしてはいけません。"
+  hiragana = "へやのかべにあなをあけしてはいけません。"
+  romaji = "tbd"
+  english = "You must not make holes in the room walls."
+
+[[grammarDetails]]
+pattern = "～てはいけません"
+meaning = "Indicates that an action must not be done (prohibition)"
+
+  [grammarDetails.example]
+  kanji = "部屋の壁に穴をあけしてはいけません。"
+  hiragana = "へやのかべにあなをあけしてはいけません。"
+  romaji = "tbd"
+  english = "You must not make holes in the room walls."
+
+[[grammarDetails]]
+pattern = "～てもいいですか"
+meaning = "Is it okay if I...? (polite request)"
+
+  [grammarDetails.example]
+  kanji = "これでよければ、報告します。"
+  hiragana = "これでよければ、ほうこくします。"
+  romaji = "tbd"
+  english = "If this is okay, I will report it."
+
+[[grammarDetails]]
+pattern = "～ほうがいいです"
+meaning = "It would be better to do X (suggestion)"
+
+  [grammarDetails.example]
+  kanji = "修理をしたほうがいいです。"
+  hiragana = "しゅうりをしたほうがいいです。"
+  romaji = "tbd"
+  english = "It would be better to have repairs done."
+
+[[practiceLines]]
+kanji = "部屋の壁に穴をあけしてはいけません。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "へやのかべにあなをあけしてはいけません。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "You must not make holes in the room walls."
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = "これでよければ、報告します。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "これでよければ、ほうこくします。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "If this is okay, I will report it."
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = "修理をしたほうがいいです。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "しゅうりをしたほうがいいです。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "It would be better to have repairs done."
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = "検査は今日の午後4時からです。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "けんさはきょうのごご4じからです。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "The inspection is from 4 PM today."
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = "保证金の返還は、検査終了後に行われます。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "きんえんきんのへんかんは、けんさしゅうりょうごにこわれます。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "The security deposit refund will be processed after the inspection."
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = "壁に傷がついています。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "かべにきずがついています。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "There are scratches on the wall."
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = "備品が壊れています。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "びひんがこわれています。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Fixtures are broken."
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = "通知が必要です。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "つうちがひつようです。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "A notification is required."
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = "検査票を記入してください。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "けんさひょうをきにゅうしてください。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Please fill out the inspection form."
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = "一括で修理することを提案します。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "いっかつでしゅうりすることをていあんします。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I suggest doing repairs in a lump sum."
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = "検査日を変更したいです。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "けんさびをへんこうしたいです。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I want to change the inspection date."
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = "この部屋は、安全で、清潔です。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "このへやは、あんぜんで、せいけつです。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "This room is safe and clean."
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = "検査の準備ができています。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "けんさのじゅんびができています。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "The inspection preparations are ready."
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = "修理費用は、2万円です。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "しゅうりひようは、にまんえんです。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "The repair cost is 20,000 yen."
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = "検査終了後、返還します。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "けんさしゅうりょうご、へんかんします。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "After the inspection, it will be refunded."
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""

@@ -1,0 +1,735 @@
+id = "N3-36"
+level = "N3"
+title = "At a Bank (銀行で)"
+scenario = "A learner is at a bank, opening an account, making deposits and withdrawals, and asking about banking services."
+canDoStatements = [
+  "Open a bank account at a bank.",
+  "Make deposits and withdrawals from an account.",
+  "Ask questions about banking services and procedures.",
+  "Request information about interest rates and fees.",
+  "Communicate with bank staff during banking transactions."
+]
+culturalNotes = [
+  "In Japan, banking procedures are often formal and polite.",
+  "It's common to be asked for identification documents when opening an account.",
+  "Bank staff usually greet customers upon entering the bank.",
+  "Banking transactions are usually done in a quiet, formal manner.",
+  "People may be asked to wait in line for services."
+]
+
+[[vocabulary]]
+kanji = "銀行"
+hiragana = "ぎんこう"
+romaji = "tbd"
+english = "bank"
+
+[[vocabulary]]
+kanji = "申請"
+hiragana = "しんせい"
+romaji = "tbd"
+english = "application"
+
+[[vocabulary]]
+kanji = "account"
+hiragana = "あかうんと"
+romaji = "tbd"
+english = "account"
+
+[[vocabulary]]
+kanji = "預金"
+hiragana = "ちょきん"
+romaji = "tbd"
+english = "deposit"
+
+[[vocabulary]]
+kanji = "引き出し"
+hiragana = "ひきだし"
+romaji = "tbd"
+english = "withdrawal"
+
+[[vocabulary]]
+kanji = "金"
+hiragana = "きん"
+romaji = "tbd"
+english = "money"
+
+[[vocabulary]]
+kanji = "お金"
+hiragana = "おかね"
+romaji = "tbd"
+english = "money"
+
+[[vocabulary]]
+kanji = "通帳"
+hiragana = "つうちょう"
+romaji = "tbd"
+english = "bank book"
+
+[[vocabulary]]
+kanji = "金融"
+hiragana = "きんゆう"
+romaji = "tbd"
+english = "finance"
+
+[[vocabulary]]
+kanji = "金融機関"
+hiragana = "きんゆうきかん"
+romaji = "tbd"
+english = "financial institution"
+
+[[vocabulary]]
+kanji = "利子"
+hiragana = "りし"
+romaji = "tbd"
+english = "interest"
+
+[[vocabulary]]
+kanji = "手数料"
+hiragana = "てすうりょう"
+romaji = "tbd"
+english = "fee"
+
+[[vocabulary]]
+kanji = "送金"
+hiragana = "そうきん"
+romaji = "tbd"
+english = "money transfer"
+
+[[vocabulary]]
+kanji = "口座"
+hiragana = "こうざ"
+romaji = "tbd"
+english = "account"
+
+[[vocabulary]]
+kanji = "お支払い"
+hiragana = "おしはらい"
+romaji = "tbd"
+english = "payment"
+
+[[activities]]
+id = "n3-36-bank-mc"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "After applying, I confirm."'
+
+  [[activities.options]]
+  id = "opt-correct"
+  isCorrect = true
+  feedback = "Correct. ～てから indicates sequence of actions."
+
+    [activities.options.choice]
+    kanji = "申請してから、確認します。"
+    hiragana = "しんせいしてから、かくにんします。"
+    romaji = "tbd"
+    english = "After applying, I confirm."
+
+  [[activities.options]]
+  id = "opt-distractor-1"
+  isCorrect = false
+  feedback = "This is just a simple statement without showing the sequence."
+
+    [activities.options.choice]
+    kanji = "申請します。"
+    hiragana = "しんせいします。"
+    romaji = "tbd"
+    english = "I apply."
+
+  [[activities.options]]
+  id = "opt-distractor-2"
+  isCorrect = false
+  feedback = "This doesn't use the correct ～てから pattern."
+
+    [activities.options.choice]
+    kanji = "申請して確認します。"
+    hiragana = "しんせいしてかくにんします。"
+    romaji = "tbd"
+    english = "Applying and confirming."
+
+[[activities]]
+id = "n3-36-bank-application-sb"
+type = "sentence_builder"
+prompt = 'Build a sentence meaning "I apply."'
+solutionTokenIds = [ "shinsei-wo", "shimasu" ]
+feedback = "Perfect! This uses the proper request pattern."
+
+  [activities.target]
+  kanji = "申請をします。"
+  hiragana = "しんせいをします。"
+  romaji = "tbd"
+  english = "I apply."
+
+  [[activities.tokens]]
+  id = "shinsei-wo"
+
+    [activities.tokens.line]
+    kanji = "申請を"
+    hiragana = "しんせいを"
+    romaji = "tbd"
+    english = "application (object)"
+
+  [[activities.tokens]]
+  id = "shimasu"
+
+    [activities.tokens.line]
+    kanji = "します"
+    hiragana = "します"
+    romaji = "tbd"
+    english = "I do"
+
+[[activities]]
+id = "n3-36-bank-prohibition-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Eat [gap] not to eat)."
+
+  [activities.target]
+  kanji = "食べてはいけません。"
+  hiragana = "たべてはいけません。"
+  romaji = "tbd"
+  english = "You must not eat."
+
+  [activities.beforeGap]
+  kanji = "食べ"
+  hiragana = "たべ"
+  romaji = "tbd"
+  english = "eat"
+
+  [activities.afterGap]
+  kanji = "てはいけません。"
+  hiragana = "てはいけません。"
+  romaji = "tbd"
+  english = "must not do"
+
+  [[activities.choices]]
+  id = "n3-36-bank-prohibition-ps-choice-0"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object of the action."
+  feedback = "Correct! ～を is used for the object being eaten."
+
+  [[activities.choices]]
+  id = "n3-36-bank-prohibition-ps-choice-1"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is eating, not what is eaten."
+
+  [[activities.choices]]
+  id = "n3-36-bank-prohibition-ps-choice-2"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に marks direction or target."
+  feedback = "Incorrect. に would indicate direction or target of the action."
+
+[[activities]]
+id = "n3-36-open-account-dialogue"
+type = "dialogue_branch"
+prompt = "You are opening a bank account. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "申請してから、確認します。"
+    hiragana = "しんせいしてから、かくにんします。"
+    romaji = "shinsei shite kara, kakunin shimasu."
+    english = "After applying, I confirm."
+
+    [[activities.nodes.choices]]
+    id = "choice-apply"
+    feedback = "Good! You're making an application."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "申請します。"
+      hiragana = "しんせいします。"
+      romaji = "shinsei shimasu."
+      english = "I apply."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+    [[activities.nodes.choices]]
+    id = "choice-please"
+    feedback = "Good! You're being polite."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "お願いします。"
+      hiragana = "おねがいします。"
+      romaji = "onegai shimasu."
+      english = "Please."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Bank staff"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "申請をしましたか？"
+    hiragana = "しんせいをしましたか？"
+    romaji = "shinsei wo shimashita ka?"
+    english = "Have you submitted an application?"
+
+[[activities]]
+id = "n3-36-apply-sequence-mc"
+type = "multiple_choice"
+prompt = "Which sentence correctly uses ～てから?"
+
+  [[activities.options]]
+  id = "opt-correct"
+  isCorrect = true
+  feedback = "Correct! ～てから indicates sequence of actions."
+
+    [activities.options.choice]
+    kanji = "申請してから、確認します。"
+    hiragana = "しんせいしてから、かくにんします。"
+    romaji = "tbd"
+    english = "After applying, I confirm."
+
+  [[activities.options]]
+  id = "opt-distractor-1"
+  isCorrect = false
+  feedback = "This is just a simple statement without showing the sequence."
+
+    [activities.options.choice]
+    kanji = "申請します。"
+    hiragana = "しんせいします。"
+    romaji = "tbd"
+    english = "I apply."
+
+  [[activities.options]]
+  id = "opt-distractor-2"
+  isCorrect = false
+  feedback = "This doesn't use the correct ～てから pattern."
+
+    [activities.options.choice]
+    kanji = "申請して確認します。"
+    hiragana = "しんせいしてかくにんします。"
+    romaji = "tbd"
+    english = "Applying and confirming."
+
+[[activities]]
+id = "n3-36-ask-bank-dialogue"
+type = "dialogue_branch"
+prompt = "You are asking about bank information. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "銀行に来ました。"
+    hiragana = "ぎんこうにきました。"
+    romaji = "ginkou ni kimashita."
+    english = "I came to the bank."
+
+    [[activities.nodes.choices]]
+    id = "choice-bank"
+    feedback = "Good! You're asking about applying."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "申請をします。"
+      hiragana = "しんせいをします。"
+      romaji = "shinsei wo shimasu."
+      english = "I apply."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-money"
+    feedback = "Good! You're asking about money types."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "お金の種類を教えてください。"
+      hiragana = "おかねのしゅるいをおしえてください。"
+      romaji = "okane no shurui wo oshiete kudasai."
+      english = "Please tell me the types of money."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Bank staff"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "申請の手続きはこのようなものです。"
+    hiragana = "しんせいのつうろくはこのようなものです。"
+    romaji = "shinsei no tsuuroku wa kono you na mono desu."
+    english = "The application process is something like this."
+
+[[activities]]
+id = "n3-36-bank-sb"
+type = "sentence_builder"
+prompt = 'Build a sentence meaning "I deposit."'
+solutionTokenIds = [ "chokin-wo", "shimasu" ]
+feedback = "Perfect! This is the basic form for depositing."
+
+  [activities.target]
+  kanji = "預金をします。"
+  hiragana = "ちょきんをします。"
+  romaji = "tbd"
+  english = "I deposit."
+
+  [[activities.tokens]]
+  id = "chokin-wo"
+
+    [activities.tokens.line]
+    kanji = "預金を"
+    hiragana = "ちょきんを"
+    romaji = "tbd"
+    english = "deposit (object)"
+
+  [[activities.tokens]]
+  id = "shimasu"
+
+    [activities.tokens.line]
+    kanji = "します"
+    hiragana = "します"
+    romaji = "tbd"
+    english = "I do"
+
+[[activities]]
+id = "n3-36-bank-reading-rm"
+type = "reading_matrix"
+prompt = "Match the terms with their descriptions."
+
+  [[activities.passage]]
+  kanji = "申請してから、確認します。"
+  hiragana = "しんせいしてから、かくにんします。"
+  romaji = "tbd"
+  english = "After applying, I confirm."
+
+  [[activities.passage]]
+  kanji = "これも食べてもいいです。"
+  hiragana = "これもたべてもいいです。"
+  romaji = "tbd"
+  english = "It is okay to eat this too."
+
+  [[activities.passage]]
+  kanji = "食べてはいけません。"
+  hiragana = "たべてはいけません。"
+  romaji = "tbd"
+  english = "You must not eat."
+
+  [[activities.passage]]
+  kanji = "銀行に来ました。"
+  hiragana = "ぎんこうにきました。"
+  romaji = "tbd"
+  english = "I came to the bank."
+
+  [[activities.questions]]
+  id = "q-apply"
+  prompt = "Which term refers to applying?"
+
+    [activities.questions.line]
+    kanji = "申請してから、確認します。"
+    hiragana = "しんせいしてから、かくにんします。"
+    romaji = "tbd"
+    english = "After applying, I confirm."
+
+    [[activities.questions.options]]
+    id = "opt-apply"
+    isCorrect = true
+    feedback = "Correct! This refers to the process of applying."
+
+      [activities.questions.options.choice]
+      kanji = "申請してから、確認します。"
+      hiragana = "しんせいしてから、かくにんします。"
+      romaji = "tbd"
+      english = "After applying, I confirm."
+
+    [[activities.questions.options]]
+    id = "opt-permission"
+    isCorrect = false
+    feedback = "This refers to permission, not applying."
+
+      [activities.questions.options.choice]
+      kanji = "これも食べてもいいです。"
+      hiragana = "これもたべてもいいです。"
+      romaji = "tbd"
+      english = "It is okay to eat this too."
+
+  [[activities.questions]]
+  id = "q-bank"
+  prompt = "Which term expresses coming to the bank?"
+
+    [activities.questions.line]
+    kanji = "銀行に来ました。"
+    hiragana = "ぎんこうにきました。"
+    romaji = "tbd"
+    english = "I came to the bank."
+
+    [[activities.questions.options]]
+    id = "opt-bank"
+    isCorrect = true
+    feedback = "Correct! This expresses coming to the bank."
+
+      [activities.questions.options.choice]
+      kanji = "銀行に来ました。"
+      hiragana = "ぎんこうにきました。"
+      romaji = "tbd"
+      english = "I came to the bank."
+
+    [[activities.questions.options]]
+    id = "opt-deposit"
+    isCorrect = false
+    feedback = "This expresses depositing, not coming to the bank."
+
+      [activities.questions.options.choice]
+      kanji = "預金をします。"
+      hiragana = "ちょきんをします。"
+      romaji = "tbd"
+      english = "I deposit."
+
+[[activities]]
+id = "n3-36-ask-bank-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Bank [gap] to come)."
+
+  [activities.target]
+  kanji = "銀行に来ました。"
+  hiragana = "ぎんこうにきました。"
+  romaji = "tbd"
+  english = "I came to the bank."
+
+  [activities.beforeGap]
+  kanji = "銀行"
+  hiragana = "ぎんこう"
+  romaji = "tbd"
+  english = "bank"
+
+  [activities.afterGap]
+  kanji = "に来ました。"
+  hiragana = "にきました。"
+  romaji = "tbd"
+  english = "came to (polite)"
+
+  [[activities.choices]]
+  id = "n3-36-ask-bank-ps-choice-0"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = true
+  explanation = "に marks the direction or target of the action."
+  feedback = "Correct! ～に is used for the location where you came."
+
+  [[activities.choices]]
+  id = "n3-36-ask-bank-ps-choice-1"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = false
+  explanation = "を marks the direct object of the action."
+  feedback = "Incorrect.  を would indicate what you came to, not where you came."
+
+  [[activities.choices]]
+  id = "n3-36-ask-bank-ps-choice-2"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is coming, not where it came."
+
+[[activities]]
+id = "n3-36-ask-deposit-mc"
+type = "multiple_choice"
+prompt = "What does 銀行に来ました mean?"
+
+  [[activities.options]]
+  id = "opt-bank"
+  isCorrect = true
+  feedback = "Correct! This expresses coming to the bank."
+
+    [activities.options.choice]
+    kanji = "銀行に来ました"
+    hiragana = "ぎんこうにきました"
+    romaji = "tbd"
+    english = "I came to the bank"
+
+  [[activities.options]]
+  id = "opt-apply"
+  isCorrect = false
+  feedback = "This expresses applying, not coming to the bank."
+
+    [activities.options.choice]
+    kanji = "申請します"
+    hiragana = "しんせいします"
+    romaji = "tbd"
+    english = "I apply"
+
+  [[activities.options]]
+  id = "opt-deposit"
+  isCorrect = false
+  feedback = "This expresses depositing, not coming to the bank."
+
+    [activities.options.choice]
+    kanji = "預金をします"
+    hiragana = "ちょきんをします"
+    romaji = "tbd"
+    english = "I deposit"
+
+[[grammarDetails]]
+pattern = "～てはいけません"
+meaning = "Used to express that an action is not allowed or forbidden."
+
+  [grammarDetails.example]
+  kanji = "食べてはいけません。"
+  hiragana = "たべてはいけません。"
+  romaji = "tbd"
+  english = "You must not eat."
+
+[[grammarDetails]]
+pattern = "～てもいいです"
+meaning = "Indicates permission to do something."
+
+  [grammarDetails.example]
+  kanji = "これも食べてもいいです。"
+  hiragana = "これもたべてもいいです。"
+  romaji = "tbd"
+  english = "It is okay to eat this too."
+
+[[grammarDetails]]
+pattern = "～てから"
+meaning = "Indicates that one action happens after another action."
+
+  [grammarDetails.example]
+  kanji = "申請してから、確認します。"
+  hiragana = "しんせいしてから、かくにんします。"
+  romaji = "tbd"
+  english = "After applying, I confirm."
+
+[[practiceLines]]
+kanji = "申請してから、確認します。"
+hiragana = "しんせいしてから、かくにんします。"
+romaji = "tbd"
+english = "After applying, I confirm."
+
+[[practiceLines]]
+kanji = "これも食べてもいいです。"
+hiragana = "これもたべてもいいです。"
+romaji = "tbd"
+english = "It is okay to eat this too."
+
+[[practiceLines]]
+kanji = "食べてはいけません。"
+hiragana = "たべてはいけません。"
+romaji = "tbd"
+english = "You must not eat."
+
+[[practiceLines]]
+kanji = "銀行に来ました。"
+hiragana = "ぎんこうにきました。"
+romaji = "tbd"
+english = "I came to the bank."
+
+[[practiceLines]]
+kanji = "申請をします。"
+hiragana = "しんせいをします。"
+romaji = "tbd"
+english = "I apply."
+
+[[practiceLines]]
+kanji = "預金をします。"
+hiragana = "ちょきんをします。"
+romaji = "tbd"
+english = "I deposit."
+
+[[practiceLines]]
+kanji = "引き出しをします。"
+hiragana = "ひきだしをします。"
+romaji = "tbd"
+english = "I withdraw."
+
+[[practiceLines]]
+kanji = "通帳を確認します。"
+hiragana = "つうちょうをかくにんします。"
+romaji = "tbd"
+english = "I confirm the bank book."
+
+[[practiceLines]]
+kanji = "お金の種類を教えてください。"
+hiragana = "おかねのしゅるいをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the types of money."
+
+[[practiceLines]]
+kanji = "銀行のサービスを教えてください。"
+hiragana = "ぎんこうのさーびすを教えてください。"
+romaji = "tbd"
+english = "Please tell me the bank services."
+
+[[practiceLines]]
+kanji = "金の利子を教えてください。"
+hiragana = "きんのりしを教えてください。"
+romaji = "tbd"
+english = "Please tell me the interest on money."
+
+[[practiceLines]]
+kanji = "手数料を教えてください。"
+hiragana = "てすうりょうをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the fee."
+
+[[practiceLines]]
+kanji = "送金をします。"
+hiragana = "そうきんをします。"
+romaji = "tbd"
+english = "I make a money transfer."
+
+[[practiceLines]]
+kanji = "口座を開きます。"
+hiragana = "こうざをひらきます。"
+romaji = "tbd"
+english = "I open an account."
+
+[[practiceLines]]
+kanji = "預金の金額を教えてください。"
+hiragana = "ちょきんのきんがくをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the deposit amount."
+
+[[practiceLines]]
+kanji = "引き出しの金額を教えてください。"
+hiragana = "ひきだしのきんがくをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the withdrawal amount."
+
+[[practiceLines]]
+kanji = "銀行の業務時間を教えてください。"
+hiragana = "ぎんこうのぎょうむじかんをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the bank's working hours."
+
+[[practiceLines]]
+kanji = "銀行の住所を教えてください。"
+hiragana = "ぎんこうのじゅうしょをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the bank's address."
+
+[[practiceLines]]
+kanji = "銀行の電話番号を教えてください。"
+hiragana = "ぎんこうのでんわばんごうをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the bank's phone number."
+
+[[practiceLines]]
+kanji = "銀行の名前を教えてください。"
+hiragana = "ぎんこうのなまえをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the bank's name."

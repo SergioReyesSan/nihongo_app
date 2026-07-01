@@ -1,0 +1,783 @@
+id = "N3-19"
+level = "N3"
+title = "Meeting Preparation (会議準備)"
+scenario = "You are preparing for an important work meeting with colleagues, discussing agenda items, scheduling, and ensuring all necessary materials are ready."
+canDoStatements = [
+  "Explain the purpose and agenda of a work meeting.",
+  "Ask for and provide information about meeting scheduling and materials.",
+  "Express concerns about preparation and make suggestions for improvement.",
+  "Use appropriate language for professional communication in a Japanese workplace."
+]
+culturalNotes = [
+  "In Japan, it's common to have a meeting agenda distributed in advance for proper preparation.",
+  "Meeting preparation often involves discussing the meeting's outcome and responsibilities.",
+  "It's polite to confirm meeting details with colleagues before the actual meeting.",
+  "The meeting leader usually sets the tone and manages the flow of discussion."
+]
+
+[[vocabulary]]
+kanji = "会議"
+hiragana = "かいぎ"
+romaji = "tbd"
+english = "meeting"
+
+[[vocabulary]]
+kanji = "準備"
+hiragana = "じゅんび"
+romaji = "tbd"
+english = "preparation"
+
+[[vocabulary]]
+kanji = "アジェンダ"
+hiragana = "あじぇんだ"
+romaji = "tbd"
+english = "agenda"
+
+[[vocabulary]]
+kanji = "資料"
+hiragana = "しりょう"
+romaji = "tbd"
+english = "materials"
+
+[[vocabulary]]
+kanji = "スケジュール"
+hiragana = "すけじゅーる"
+romaji = "tbd"
+english = "schedule"
+
+[[vocabulary]]
+kanji = "説明"
+hiragana = "せつめい"
+romaji = "tbd"
+english = "explanation"
+
+[[vocabulary]]
+kanji = "提出"
+hiragana = "ていしゅつ"
+romaji = "tbd"
+english = "submission"
+
+[[vocabulary]]
+kanji = "質問"
+hiragana = "しつもん"
+romaji = "tbd"
+english = "question"
+
+[[vocabulary]]
+kanji = "時間"
+hiragana = "じかん"
+romaji = "tbd"
+english = "time"
+
+[[vocabulary]]
+kanji = "参加"
+hiragana = "さんか"
+romaji = "tbd"
+english = "participation"
+
+[[vocabulary]]
+kanji = "事前"
+hiragana = "じぜん"
+romaji = "tbd"
+english = "in advance"
+
+[[vocabulary]]
+kanji = "確認"
+hiragana = "かくにん"
+romaji = "tbd"
+english = "confirmation"
+
+[[vocabulary]]
+kanji = "責任"
+hiragana = "せきにん"
+romaji = "tbd"
+english = "responsibility"
+
+[[vocabulary]]
+kanji = "分配"
+hiragana = "ぶんぱい"
+romaji = "tbd"
+english = "distribution"
+
+[[vocabulary]]
+kanji = "報告"
+hiragana = "ほうこく"
+romaji = "tbd"
+english = "report"
+
+[[vocabulary]]
+kanji = "指示"
+hiragana = "しじ"
+romaji = "tbd"
+english = "instruction"
+
+[[vocabulary]]
+kanji = "議題"
+hiragana = "ぎだい"
+romaji = "tbd"
+english = "agenda item"
+
+[[vocabulary]]
+kanji = "通知"
+hiragana = "つうち"
+romaji = "tbd"
+english = "notification"
+
+[[vocabulary]]
+kanji = "レポート"
+hiragana = "れぽーと"
+romaji = "tbd"
+english = "report"
+
+[[vocabulary]]
+kanji = "要件"
+hiragana = "ようけん"
+romaji = "tbd"
+english = "requirement"
+
+[[activities]]
+id = "n3-19-meeting-prep-mc"
+type = "multiple_choice"
+prompt = "Choose the correct way to say (I am preparing for the meeting while working on other tasks)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. The ～ながら pattern expresses concurrent actions."
+
+    [activities.options.choice]
+    kanji = "会議の準備をしているながら、他のタスクも進めています。"
+    hiragana = "かいぎのじゅんびをしていたながら、ほかのたすくもすすめています。"
+    romaji = "tbd"
+    english = "While preparing for the meeting, I am also progressing with other tasks."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This uses ～あとで which indicates sequential timing, not simultaneous actions."
+
+    [activities.options.choice]
+    kanji = "会議の準備をしたあとで、他のタスクも進めています。"
+    hiragana = "かいぎのじゅんびをしたあとで、ほかのたすくもすすめています。"
+    romaji = "tbd"
+    english = "After preparing for the meeting, I am also progressing with other tasks."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This uses ～ので which indicates cause-effect, not simultaneous actions."
+
+    [activities.options.choice]
+    kanji = "会議の準備をしましたので、他のタスクも進めています。"
+    hiragana = "かいぎのじゅんびをしましたので、ほかのたすくもすすめています。"
+    romaji = "tbd"
+    english = "Since I prepared for the meeting, I am also progressing with other tasks."
+
+[[activities]]
+id = "n3-19-meeting-agenda-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (Please confirm the agenda)."
+solutionTokenIds = [ "ajenda-wo", "kakunin-shite-kudasai" ]
+feedback = "Correct. This is a polite request using ～てください."
+
+  [activities.target]
+  kanji = "アジェンダを確認してください。"
+  hiragana = "あじぇんだをかくにんしてください。"
+  romaji = "tbd"
+  english = "Please confirm the agenda."
+
+  [[activities.tokens]]
+  id = "ajenda-wo"
+
+    [activities.tokens.line]
+    kanji = "アジェンダを"
+    hiragana = "あじぇんだを"
+    romaji = "tbd"
+    english = "agenda (object)"
+
+  [[activities.tokens]]
+  id = "kakunin-shite-kudasai"
+
+    [activities.tokens.line]
+    kanji = "確認してください"
+    hiragana = "かくにんしてください"
+    romaji = "tbd"
+    english = "please confirm"
+
+[[activities]]
+id = "n3-19-meeting-particle-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Meeting materials [gap] must be submitted)."
+choices = [ ]
+
+  [activities.target]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [activities.beforeGap]
+  kanji = "会議の資料"
+  hiragana = "かいぎのしりょう"
+  romaji = "tbd"
+  english = "meeting materials"
+
+  [activities.afterGap]
+  kanji = "提出してください。"
+  hiragana = "ていしゅつしてください。"
+  romaji = "tbd"
+  english = "must be submitted"
+
+[[activities]]
+id = "n3-19-meeting-dialogue"
+type = "dialogue_branch"
+prompt = "You are preparing for a meeting. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "会議の準備をしています。"
+    hiragana = "かいぎのじゅんびをしています。"
+    romaji = "kaigi no junbi wo shiteimasu."
+    english = "I am preparing for the meeting."
+
+    [[activities.nodes.choices]]
+    id = "choice-correct"
+    feedback = "Good example of using ～てから to express sequence."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "会議の資料を提出してから、質問の時間を与えます。"
+      hiragana = "かいぎのしりょうをていしゅつしてから、しつもんのじかんをあたえます。"
+      romaji = "kaigi no shiryou wo teishutsu shite kara , shitsumon no jikan wo ataemasu."
+      english = "After submitting the meeting materials, we give time for questions."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-wrong"
+    feedback = "This is missing the temporal relationship. ～てから expresses a clear sequence."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "会議の資料を提出して、質問の時間を与えます。"
+      hiragana = "かいぎのしりょうをていしゅつして、しつもんのじかんをあたえます。"
+      romaji = "kaigi no shiryou wo teishutsu shite , shitsumon no jikan wo ataemasu."
+      english = "After submitting the meeting materials, we give time for questions."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Colleague"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "了解しました。資料を事前に提出してください。"
+    hiragana = "りょうかいしました。しりょうをじぜんにていしゅつしてください。"
+    romaji = "ryoukai shimashita. shiryou wo jizen ni teishutsu shite kudasai."
+    english = "Understood. Please submit the materials in advance."
+
+[[activities]]
+id = "n3-19-meeting-matrix"
+type = "reading_matrix"
+prompt = "Match the term to its definition."
+
+  [[activities.passage]]
+  kanji = "会議の準備をしているながら、他のタスクも進めています。"
+  hiragana = "かいぎのじゅんびをしていたながら、ほかのたすくもすすめています。"
+  romaji = "tbd"
+  english = "While preparing for the meeting, I am also progressing with other tasks."
+
+  [[activities.passage]]
+  kanji = "資料を提出してください。"
+  hiragana = "しりょうをていしゅつしてください。"
+  romaji = "tbd"
+  english = "Please submit the materials."
+
+  [[activities.questions]]
+  id = "q-preparation"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "準備"
+    hiragana = "じゅんび"
+    romaji = "tbd"
+    english = "preparation"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = true
+    feedback = "Correct. Preparation refers to the process of getting ready for the meeting."
+
+      [activities.questions.options.choice]
+      kanji = "会議の準備をしているながら、他のタスクも進めています。"
+      hiragana = "かいぎのじゅんびをしていたながら、ほかのたすくもすすめています。"
+      romaji = "tbd"
+      english = "While preparing for the meeting, I am also progressing with other tasks."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = false
+    feedback = "This refers to the action of submitting materials, not preparation itself."
+
+      [activities.questions.options.choice]
+      kanji = "資料を提出してください。"
+      hiragana = "しりょうをていしゅつしてください。"
+      romaji = "tbd"
+      english = "Please submit the materials."
+
+  [[activities.questions]]
+  id = "q-submission"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "提出"
+    hiragana = "ていしゅつ"
+    romaji = "tbd"
+    english = "submission"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = false
+    feedback = "This describes preparation, not submission."
+
+      [activities.questions.options.choice]
+      kanji = "会議の準備をしているながら、他のタスクも進めています。"
+      hiragana = "かいぎのじゅんびをしていたながら、ほかのたすくもすすめています。"
+      romaji = "tbd"
+      english = "While preparing for the meeting, I am also progressing with other tasks."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = true
+    feedback = "Correct. Submission refers to the act of presenting materials."
+
+      [activities.questions.options.choice]
+      kanji = "資料を提出してください。"
+      hiragana = "しりょうをていしゅつしてください。"
+      romaji = "tbd"
+      english = "Please submit the materials."
+
+[[activities]]
+id = "n3-19-meeting-schedule-mc"
+type = "multiple_choice"
+prompt = "Choose the best way to say (I will prepare the meeting materials in advance)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This uses ～ておきます to express preparation in advance."
+
+    [activities.options.choice]
+    kanji = "会議の資料を事前に準備しておきます。"
+    hiragana = "かいぎのしりょうをじぜんにじゅんびしておきます。"
+    romaji = "tbd"
+    english = "I will prepare the meeting materials in advance."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "While grammatically correct, ～ておきます expresses a more specific sense of preparing in advance."
+
+    [activities.options.choice]
+    kanji = "会議の資料を事前に準備します。"
+    hiragana = "かいぎのしりょうをじぜんにじゅんびします。"
+    romaji = "tbd"
+    english = "I will prepare the meeting materials in advance."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This just says the action is happening but doesn't emphasize that it's in advance."
+
+    [activities.options.choice]
+    kanji = "会議の資料を準備しています。"
+    hiragana = "かいぎのしりょうをじゅんびしています。"
+    romaji = "tbd"
+    english = "I am preparing the meeting materials."
+
+[[activities]]
+id = "n3-19-meeting-concurrent-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (While preparing for the meeting, I am also progressing with other tasks)."
+solutionTokenIds = [
+  "kaigi-no-junbi-wo-shite-ita-nagara",
+  "hoka-no-tasuku-mo-susume-teimasu",
+  "",
+  ""
+]
+feedback = "Correct. The ～ながら pattern shows concurrent actions."
+
+  [activities.target]
+  kanji = "会議の準備をしているながら、他のタスクも進めています。"
+  hiragana = "かいぎのじゅんびをしていたながら、ほかのたすくもすすめています。"
+  romaji = "tbd"
+  english = "While preparing for the meeting, I am also progressing with other tasks."
+
+  [[activities.tokens]]
+  id = "kaigi-no-junbi-wo-shite-ita-nagara"
+
+    [activities.tokens.line]
+    kanji = "会議の準備をしているながら"
+    hiragana = "かいぎのじゅんびをしていたながら"
+    romaji = "tbd"
+    english = "While preparing for the meeting"
+
+  [[activities.tokens]]
+  id = "hoka-no-tasuku-mo-susume-teimasu"
+
+    [activities.tokens.line]
+    kanji = "他のタスクも進めています"
+    hiragana = "ほかのたすくもすすめています"
+    romaji = "tbd"
+    english = "I am also progressing with other tasks"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[activities]]
+id = "n3-19-meeting-confirmation-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Meeting time [gap] confirmed)."
+choices = [ ]
+
+  [activities.target]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [activities.beforeGap]
+  kanji = "会議の時間"
+  hiragana = "かいぎのじかん"
+  romaji = "tbd"
+  english = "meeting time"
+
+  [activities.afterGap]
+  kanji = "確認しました。"
+  hiragana = "かくにんしました。"
+  romaji = "tbd"
+  english = "confirmed"
+
+[[activities]]
+id = "n3-19-meeting-sequence-mc"
+type = "multiple_choice"
+prompt = "Which sentence uses ～てから correctly?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. ～てから indicates a clear sequence of actions."
+
+    [activities.options.choice]
+    kanji = "会議の資料を提出してから、質問の時間を与えます。"
+    hiragana = "かいぎのしりょうをていしゅつしてから、しつもんのじかんをあたえます。"
+    romaji = "tbd"
+    english = "After submitting the meeting materials, we give time for questions."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is missing the temporal relationship with ～てから."
+
+    [activities.options.choice]
+    kanji = "会議の資料を提出して、質問の時間を与えます。"
+    hiragana = "かいぎのしりょうをていしゅつして、しつもんのじかんをあたえます。"
+    romaji = "tbd"
+    english = "After submitting the meeting materials, we give time for questions."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is just the simple action without a sequence."
+
+    [activities.options.choice]
+    kanji = "会議の資料を提出します。"
+    hiragana = "かいぎのしりょうをていしゅつします。"
+    romaji = "tbd"
+    english = "I will submit the meeting materials."
+
+[[activities]]
+id = "n3-19-meeting-purpose-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (Please prepare in advance so you can participate in the meeting)."
+solutionTokenIds = [
+  "kaigi-ni-sanka-suru-you-ni",
+  "jizen-ni-junbi-wo-shite-kudasai",
+  "",
+  ""
+]
+feedback = "Correct. ～ように expresses purpose/intention."
+
+  [activities.target]
+  kanji = "会議に参加するように、事前に準備をしてください。"
+  hiragana = "かいぎにさんかするように、じぜんにじゅんびをしてください。"
+  romaji = "tbd"
+  english = "Please prepare in advance so you can participate in the meeting."
+
+  [[activities.tokens]]
+  id = "kaigi-ni-sanka-suru-you-ni"
+
+    [activities.tokens.line]
+    kanji = "会議に参加するように"
+    hiragana = "かいぎにさんかするように"
+    romaji = "tbd"
+    english = "so you can participate in the meeting"
+
+  [[activities.tokens]]
+  id = "jizen-ni-junbi-wo-shite-kudasai"
+
+    [activities.tokens.line]
+    kanji = "事前に準備をしてください"
+    hiragana = "じぜんにじゅんびをしてください"
+    romaji = "tbd"
+    english = "please prepare in advance"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[activities]]
+id = "n3-19-meeting-prepare-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I will prepare the meeting materials in advance)."
+solutionTokenIds = [ "kaigi-no-shiryou-wo-jizen-ni-junbi-shite-okimasu" ]
+feedback = "Correct. The ～ておきます pattern expresses preparation done in advance."
+
+  [activities.target]
+  kanji = "会議の資料を事前に準備しておきます。"
+  hiragana = "かいぎのしりょうをじぜんにじゅんびしておきます。"
+  romaji = "tbd"
+  english = "I will prepare the meeting materials in advance."
+
+  [[activities.tokens]]
+  id = "kaigi-no-shiryou-wo-jizen-ni-junbi-shite-okimasu"
+
+    [activities.tokens.line]
+    kanji = "会議の資料を事前に準備しておきます"
+    hiragana = "かいぎのしりょうをじぜんにじゅんびしておきます"
+    romaji = "tbd"
+    english = "I will prepare the meeting materials in advance"
+
+[[grammarDetails]]
+pattern = "～ながら"
+meaning = "Indicates doing two things at the same time or that one action happens while another continues."
+
+  [grammarDetails.example]
+  kanji = "会議の準備をしているながら、資料を作成しています。"
+  hiragana = "かいぎのじゅんびをしていたながら、しりょうをさくせいしています。"
+  romaji = "tbd"
+  english = "While preparing for the meeting, I am creating materials."
+
+[[grammarDetails]]
+pattern = "～てから"
+meaning = "Indicates an action that happens after another action is completed."
+
+  [grammarDetails.example]
+  kanji = "会議の資料を提出してから、質問の時間を与えます。"
+  hiragana = "かいぎのしりょうをていしゅつしてから、しつもんのじかんをあたえます。"
+  romaji = "tbd"
+  english = "After submitting the meeting materials, we give time for questions."
+
+[[grammarDetails]]
+pattern = "～ように"
+meaning = "Indicates intention, purpose, or a way to do something."
+
+  [grammarDetails.example]
+  kanji = "会議に参加するように、事前に準備をしてください。"
+  hiragana = "かいぎにさんかするように、じぜんにじゅんびをしてください。"
+  romaji = "tbd"
+  english = "Please prepare in advance so you can participate in the meeting."
+
+[[practiceLines]]
+kanji = "会議の準備をしています。"
+hiragana = "かいぎのじゅんびをしています。"
+romaji = "tbd"
+english = "I am preparing for the meeting."
+
+[[practiceLines]]
+kanji = "アジェンダを確認してください。"
+hiragana = "あじぇんだをかくにんしてください。"
+romaji = "tbd"
+english = "Please confirm the agenda."
+
+[[practiceLines]]
+kanji = "資料を提出してください。"
+hiragana = "しりょうをていしゅつしてください。"
+romaji = "tbd"
+english = "Please submit the materials."
+
+[[practiceLines]]
+kanji = "会議の時間を確認しました。"
+hiragana = "かいぎのじかんをかくにんしました。"
+romaji = "tbd"
+english = "I confirmed the meeting time."
+
+[[practiceLines]]
+kanji = "会議に参加する準備ができています。"
+hiragana = "かいぎにさんかするじゅんびができています。"
+romaji = "tbd"
+english = "I am ready to participate in the meeting."
+
+[[practiceLines]]
+kanji = "事前に資料を作成しました。"
+hiragana = "じぜんにしりょうをさくせいしました。"
+romaji = "tbd"
+english = "I created the materials in advance."
+
+[[practiceLines]]
+kanji = "アジェンダに記載された内容について質問があります。"
+hiragana = "あじぇんだにきざいされたようについてしつもんがあります。"
+romaji = "tbd"
+english = "I have a question about the content listed in the agenda."
+
+[[practiceLines]]
+kanji = "会議のスケジュールを確認しました。"
+hiragana = "かいぎのすけじゅーるをかくにんしました。"
+romaji = "tbd"
+english = "I confirmed the meeting schedule."
+
+[[practiceLines]]
+kanji = "会議の準備をしているながら、他のタスクも進めています。"
+hiragana = "かいぎのじゅんびをしていたながら、ほかのたすくもすすめています。"
+romaji = "tbd"
+english = "While preparing for the meeting, I am also progressing with other tasks."
+
+[[practiceLines]]
+kanji = "資料を提出してから、質問の時間を与えます。"
+hiragana = "しりょうをていしゅつしてから、しつもんのじかんをあたえます。"
+romaji = "tbd"
+english = "After submitting the materials, we give time for questions."
+
+[[practiceLines]]
+kanji = "会議の資料を事前に準備しておきます。"
+hiragana = "かいぎのしりょうをじぜんにじゅんびしておきます。"
+romaji = "tbd"
+english = "I will prepare the meeting materials in advance."
+
+[[practiceLines]]
+kanji = "会議の目的を説明します。"
+hiragana = "かいぎのもくてきをせつめいします。"
+romaji = "tbd"
+english = "I will explain the purpose of the meeting."
+
+[[practiceLines]]
+kanji = "会議の時間に間に合うように、早めに出発します。"
+hiragana = "かいぎのじかんにまにあうように、はやめに出はつします。"
+romaji = "tbd"
+english = "I will leave early so I can arrive on time for the meeting."
+
+[[practiceLines]]
+kanji = "会議の資料はすべて提出してあります。"
+hiragana = "かいぎのしりょうはすべてていしゅつしてあります。"
+romaji = "tbd"
+english = "All meeting materials have been submitted."
+
+[[practiceLines]]
+kanji = "会議の議題について議論しました。"
+hiragana = "かいぎのぎだいについてぎろんしました。"
+romaji = "tbd"
+english = "We discussed the agenda items."
+
+[[practiceLines]]
+kanji = "会議の準備が整いました。"
+hiragana = "かいぎのじゅんびがととのいました。"
+romaji = "tbd"
+english = "The meeting preparation is complete."
+
+[[practiceLines]]
+kanji = "次回の会議の議題を設定してください。"
+hiragana = "じかいのかいぎのぎだいをせっていしてください。"
+romaji = "tbd"
+english = "Please set the agenda items for the next meeting."
+
+[[practiceLines]]
+kanji = "会議の開催日時を確認しました。"
+hiragana = "かいぎのかいさいにちじをかくにんしました。"
+romaji = "tbd"
+english = "I confirmed the meeting date and time."
+
+[[practiceLines]]
+kanji = "会議の結果を報告します。"
+hiragana = "かいぎのけっかをほうこくします。"
+romaji = "tbd"
+english = "I will report the meeting results."
+
+[[practiceLines]]
+kanji = "会議の指示に従って行動します。"
+hiragana = "かいぎのしじにしたがってこうどうします。"
+romaji = "tbd"
+english = "I will act according to the meeting instructions."
+
+[[practiceLines]]
+kanji = "会議の開催場所を変更しました。"
+hiragana = "かいぎのかいさいばしょをへんこうしました。"
+romaji = "tbd"
+english = "I changed the meeting location."
+
+[[practiceLines]]
+kanji = "会議のスケジュールに合わせて作業を進めます。"
+hiragana = "かいぎのすけじゅーるにあわせてさぎょうをすすめます。"
+romaji = "tbd"
+english = "I will progress work according to the meeting schedule."
+
+[[practiceLines]]
+kanji = "会議の準備をしながら、他の担当を確認しました。"
+hiragana = "かいぎのじゅんびをしながら、ほかのたんとうをかくにんしました。"
+romaji = "tbd"
+english = "While preparing for the meeting, I also confirmed other responsibilities."
+
+[[practiceLines]]
+kanji = "会議の資料を確認して、必要であれば追加の準備をします。"
+hiragana = "かいぎのしりょうをかくにんして、ひつようなればついかのじゅんびをします。"
+romaji = "tbd"
+english = "I will check the meeting materials and make additional preparations if needed."
+
+[[practiceLines]]
+kanji = "会議の結果を確認し、次のアクションを決定します。"
+hiragana = "かいぎのけっかをかくにんし、つぎのあくしょんをけっていします。"
+romaji = "tbd"
+english = "I will confirm the meeting results and decide on the next action."
+
+[[practiceLines]]
+kanji = "会議の参加者に資料を事前に配布します。"
+hiragana = "かいぎのさんかしゃにしりょうをじぜんにはいふします。"
+romaji = "tbd"
+english = "I will distribute materials to participants in advance."

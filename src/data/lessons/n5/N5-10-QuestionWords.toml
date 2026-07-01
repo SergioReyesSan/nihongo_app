@@ -1,0 +1,796 @@
+id = "N5-10"
+level = "N5"
+title = "Question Words (質問の基本)"
+scenario = "Learning how to ask basic questions using common question words."
+canDoStatements = [
+  "Ask \"what\", \"who\", \"where\", \"when\", \"how\", and \"how much\" in Japanese.",
+  "Form simple questions using the \"desu ka\" pattern."
+]
+culturalNotes = [
+  "In Japanese, questions are often formed by adding the particle \"ka\" to the end of a sentence."
+]
+grammarPoints = [ "question particles" ]
+
+[[vocabulary]]
+kanji = "何"
+hiragana = "なに"
+romaji = "nani"
+english = "what"
+
+[[vocabulary]]
+kanji = "誰"
+hiragana = "だれ"
+romaji = "dare"
+english = "who"
+
+[[vocabulary]]
+kanji = "どこ"
+hiragana = "どこ"
+romaji = "doko"
+english = "where"
+
+[[vocabulary]]
+kanji = "いつ"
+hiragana = "いつ"
+romaji = "itsu"
+english = "when"
+
+[[vocabulary]]
+kanji = "どう"
+hiragana = "どう"
+romaji = "dou"
+english = "how"
+
+[[vocabulary]]
+kanji = "いくら"
+hiragana = "いくら"
+romaji = "ikura"
+english = "how much"
+
+[[vocabulary]]
+kanji = "会議"
+hiragana = "かいぎ"
+romaji = "kaigi"
+english = "meeting"
+
+[[vocabulary]]
+kanji = "パーティー"
+hiragana = "ぱーてぃー"
+romaji = "paateii"
+english = "party"
+
+[[vocabulary]]
+kanji = "学校"
+hiragana = "がっこう"
+romaji = "gakkou"
+english = "school"
+
+[[vocabulary]]
+kanji = "来ます"
+hiragana = "きます"
+romaji = "kima su"
+english = "to come"
+
+[[vocabulary]]
+kanji = "誰ですか"
+hiragana = "だれですか"
+romaji = "dare desuka"
+english = "Who is it?"
+
+[[vocabulary]]
+kanji = "いつですか"
+hiragana = "いつですか"
+romaji = "itsudesuka"
+english = "When is it?"
+
+[[activities]]
+id = "n5-10-where-builder"
+type = "sentence_builder"
+prompt = "Build_  Where is the station?"
+solutionTokenIds = [ "t1", "t2", "t3", "t4", "t5" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "駅はどこですか。"
+  hiragana = "えきはどこですか。"
+  romaji = "eki hadokodesuka."
+  english = "Where is the station?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "駅"
+    hiragana = "えき"
+    romaji = "eki"
+    english = "station"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "は"
+    hiragana = "は"
+    romaji = "ha"
+    english = "particle"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "どこ"
+    hiragana = "どこ"
+    romaji = "doko"
+    english = "where"
+
+  [[activities.tokens]]
+  id = "t4"
+
+    [activities.tokens.line]
+    kanji = "ですか"
+    hiragana = "ですか"
+    romaji = "desuka"
+    english = "is it?"
+
+  [[activities.tokens]]
+  id = "t5"
+
+    [activities.tokens.line]
+    kanji = "。"
+    hiragana = "。"
+    romaji = "."
+    english = "."
+
+[[activities]]
+id = "n5-10-how-much-builder"
+type = "sentence_builder"
+prompt = "Build_  How much is this?"
+solutionTokenIds = [ "t1", "t2", "t3", "t4", "t5" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "これはいくらですか。"
+  hiragana = "これはいくらですか。"
+  romaji = "korehaikuradesuka."
+  english = "How much is this?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "これ"
+    hiragana = "これ"
+    romaji = "kore"
+    english = "this"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "は"
+    hiragana = "は"
+    romaji = "ha"
+    english = "particle"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "いくら"
+    hiragana = "いくら"
+    romaji = "ikura"
+    english = "how much"
+
+  [[activities.tokens]]
+  id = "t4"
+
+    [activities.tokens.line]
+    kanji = "ですか"
+    hiragana = "ですか"
+    romaji = "desuka"
+    english = "is it?"
+
+  [[activities.tokens]]
+  id = "t5"
+
+    [activities.tokens.line]
+    kanji = "。"
+    hiragana = "。"
+    romaji = "."
+    english = "."
+
+[[activities]]
+id = "n5-10-who-choice"
+type = "multiple_choice"
+prompt = 'Choose the question for "Who is that person?"'
+
+  [[activities.options]]
+  id = "n5-10-who-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "あの人は誰ですか。"
+    hiragana = "あのひとはだれですか。"
+    romaji = "ano nin ha dare desuka."
+    english = "Who is that person?"
+
+  [[activities.options]]
+  id = "n5-10-who-distractor-1"
+  isCorrect = false
+  feedback = "This asks 'what'."
+
+    [activities.options.choice]
+    kanji = "あの人は何ですか。"
+    hiragana = "あのひとはなんですか。"
+    romaji = "ano nin ha nande suka."
+    english = "What is that person?"
+
+  [[activities.options]]
+  id = "n5-10-who-distractor-2"
+  isCorrect = false
+  feedback = "This asks 'where'."
+
+    [activities.options.choice]
+    kanji = "あの人はどこですか。"
+    hiragana = "あのひとはどこですか。"
+    romaji = "ano nin hadokodesuka."
+    english = "Where is that person?"
+
+[[activities]]
+id = "n5-10-when-builder"
+type = "sentence_builder"
+prompt = 'Build_  "When is the meeting?"'
+solutionTokenIds = [ "kaigi-wa", "itsu", "desu-ka" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "会議はいつですか。"
+  hiragana = "かいぎはいつですか。"
+  romaji = "kaigi haitsudesuka."
+  english = "When is the meeting?"
+
+  [[activities.tokens]]
+  id = "kaigi-wa"
+
+    [activities.tokens.line]
+    kanji = "会議は"
+    hiragana = "かいぎは"
+    romaji = "kaigi ha"
+    english = "the meeting"
+
+  [[activities.tokens]]
+  id = "itsu"
+
+    [activities.tokens.line]
+    kanji = "いつ"
+    hiragana = "いつ"
+    romaji = "itsu"
+    english = "when"
+
+  [[activities.tokens]]
+  id = "desu-ka"
+
+    [activities.tokens.line]
+    kanji = "ですか。"
+    hiragana = "ですか。"
+    romaji = "desuka."
+    english = "is it?"
+
+[[activities]]
+id = "n5-10-what-builder"
+type = "sentence_builder"
+prompt = 'Build_  "What is this?"'
+solutionTokenIds = [ "kore-wa", "nan", "desu-ka" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "これは何ですか。"
+  hiragana = "これは何ですか。"
+  romaji = "koreha nande suka."
+  english = "What is this?"
+
+  [[activities.tokens]]
+  id = "kore-wa"
+
+    [activities.tokens.line]
+    kanji = "これは"
+    hiragana = "これは"
+    romaji = "koreha"
+    english = "this is"
+
+  [[activities.tokens]]
+  id = "nan"
+
+    [activities.tokens.line]
+    kanji = "何"
+    hiragana = "なん"
+    romaji = "nani"
+    english = "what"
+
+  [[activities.tokens]]
+  id = "desu-ka"
+
+    [activities.tokens.line]
+    kanji = "ですか。"
+    hiragana = "ですか。"
+    romaji = "desuka."
+    english = "is it?"
+
+[[activities]]
+id = "n5-10-how-much-sniper"
+type = "particle_sniper"
+prompt = "Select the particle."
+
+  [activities.target]
+  kanji = "これはいくらですか。"
+  hiragana = "これはいくらですか。"
+  romaji = "korehaikuradesuka."
+  english = "How much is this?"
+
+  [activities.beforeGap]
+  kanji = "これ"
+  hiragana = "これ"
+  romaji = "kore"
+  english = "this"
+
+  [activities.afterGap]
+  kanji = "いくらですか。"
+  hiragana = "いくらですか。"
+  romaji = "ikuradesuka."
+  english = "how much is it?"
+
+  [[activities.choices]]
+  id = "n5-10-how-much-sniper-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は marks the topic."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n5-10-how-much-sniper-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n5-10-how-much-sniper-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the direct object."
+  feedback = "Try again."
+
+[[activities]]
+id = "n5-10-who-sniper"
+type = "particle_sniper"
+prompt = "Select the particle."
+
+  [activities.target]
+  kanji = "あの人は誰ですか。"
+  hiragana = "あのひとはだれですか。"
+  romaji = "ano nin ha dare desuka."
+  english = "Who is that person?"
+
+  [activities.beforeGap]
+  kanji = "あの人"
+  hiragana = "あのひと"
+  romaji = "ano nin"
+  english = "that person"
+
+  [activities.afterGap]
+  kanji = "誰ですか。"
+  hiragana = "だれですか。"
+  romaji = "dare desuka."
+  english = "who is it?"
+
+  [[activities.choices]]
+  id = "n5-10-who-sniper-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は marks the topic."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n5-10-who-sniper-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n5-10-who-sniper-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the direct object."
+  feedback = "Try again."
+
+[[activities]]
+id = "n5-10-dialogue-question"
+type = "dialogue_branch"
+prompt = "Ask questions in a conversation."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "Person A"
+
+    [activities.nodes.line]
+    kanji = "すみません、これは何ですか。"
+    hiragana = "すみません、これはなんですか。"
+    romaji = "sumimasen , koreha nande suka."
+    english = "Excuse me, what is this?"
+
+    [[activities.nodes.choices]]
+    id = "choice-book"
+    feedback = "Good!"
+    nextNodeId = "node-where"
+
+      [activities.nodes.choices.response]
+      kanji = "本です。"
+      hiragana = "ほんです。"
+      romaji = "hon desu."
+      english = "It is a book."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+    [[activities.nodes.choices]]
+    id = "choice-pen"
+    feedback = "Good!"
+    nextNodeId = "node-where"
+
+      [activities.nodes.choices.response]
+      kanji = "ペンです。"
+      hiragana = "ぺんです。"
+      romaji = "pen desu."
+      english = "It is a pen."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-where"
+  speaker = "Person A"
+
+    [activities.nodes.line]
+    kanji = "どこにありますか。"
+    hiragana = "どこにありますか。"
+    romaji = "dokoniarimasuka."
+    english = "Where is it?"
+
+    [[activities.nodes.choices]]
+    id = "choice-there"
+    feedback = "Correct."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "あそこです。"
+      hiragana = "あそこです。"
+      romaji = "asokodesu."
+      english = "It's over there."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+    [[activities.nodes.choices]]
+    id = "choice-here"
+    feedback = "Correct."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "ここです。"
+      hiragana = "ここです。"
+      romaji = "kokodesu."
+      english = "It's here."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Person A"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "ありがとうございます。"
+    hiragana = "ありがとうございます。"
+    romaji = "arigatougozaimasu."
+    english = "Thank you."
+
+[[activities]]
+id = "n5-10-reading-question"
+type = "reading_matrix"
+prompt = "Read the question and answer."
+
+  [[activities.passage]]
+  kanji = "これはいくらですか。"
+  hiragana = "これはいくらですか。"
+  romaji = "korehaikuradesuka."
+  english = "How much is this?"
+
+  [[activities.passage]]
+  kanji = "100円です。"
+  hiragana = "100えんです。"
+  romaji = "100 en desu."
+  english = "It is 100 yen."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "How much is this?"
+
+    [activities.questions.line]
+    kanji = "いくらですか。"
+    hiragana = "いくらですか。"
+    romaji = "ikuradesuka."
+    english = "How much is it?"
+
+    [[activities.questions.options]]
+    id = "opt-100"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "100円"
+      hiragana = "100えん"
+      romaji = "100 en"
+      english = "100 yen"
+
+    [[activities.questions.options]]
+    id = "opt-200"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "200円"
+      hiragana = "200えん"
+      romaji = "200 en"
+      english = "200 yen"
+
+    [[activities.questions.options]]
+    id = "opt-500"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "500円"
+      hiragana = "500えん"
+      romaji = "500 en"
+      english = "500 yen"
+
+[[activities]]
+id = "n5-10-when-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence for "When is the party?"'
+
+  [[activities.options]]
+  id = "n5-10-when-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "パーティーはいつですか。"
+    hiragana = "ぱーてぃーはいつですか。"
+    romaji = "paateii haitsudesuka."
+    english = "When is the party?"
+
+  [[activities.options]]
+  id = "n5-10-when-distractor-1"
+  isCorrect = false
+  feedback = "This asks 'where'."
+
+    [activities.options.choice]
+    kanji = "パーティーはどこですか。"
+    hiragana = "ぱーてぃーはどこですか。"
+    romaji = "paateii hadokodesuka."
+    english = "Where is the party?"
+
+  [[activities.options]]
+  id = "n5-10-when-distractor-2"
+  isCorrect = false
+  feedback = "This asks 'what'."
+
+    [activities.options.choice]
+    kanji = "パーティーは何ですか。"
+    hiragana = "ぱーてぃーはなんですか。"
+    romaji = "paateii ha nande suka."
+    english = "What is the party?"
+
+[[activities]]
+id = "n5-10-where-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence for "Where is the school?"'
+
+  [[activities.options]]
+  id = "n5-10-where-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "学校はどこですか。"
+    hiragana = "がっこうはどこですか。"
+    romaji = "gakkou hadokodesuka."
+    english = "Where is the school?"
+
+  [[activities.options]]
+  id = "n5-10-where-distractor-1"
+  isCorrect = false
+  feedback = "This asks 'when'."
+
+    [activities.options.choice]
+    kanji = "学校はいつですか。"
+    hiragana = "がっこうはいつですか。"
+    romaji = "gakkou haitsudesuka."
+    english = "When is school?"
+
+  [[activities.options]]
+  id = "n5-10-where-distractor-2"
+  isCorrect = false
+  feedback = "This asks 'who'."
+
+    [activities.options.choice]
+    kanji = "学校は誰ですか。"
+    hiragana = "がっこうはだれですか。"
+    romaji = "gakkou ha dare desuka."
+    english = "Who is the school?"
+
+[[activities]]
+id = "n5-10-what-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence for "What is that?"'
+
+  [[activities.options]]
+  id = "n5-10-what-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "あれは何ですか。"
+    hiragana = "あれはなんですか。"
+    romaji = "areha nande suka."
+    english = "What is that?"
+
+  [[activities.options]]
+  id = "n5-10-what-distractor-1"
+  isCorrect = false
+  feedback = "This asks 'who'."
+
+    [activities.options.choice]
+    kanji = "あれは誰ですか。"
+    hiragana = "あれはだれですか。"
+    romaji = "areha dare desuka."
+    english = "Who is that?"
+
+  [[activities.options]]
+  id = "n5-10-what-distractor-2"
+  isCorrect = false
+  feedback = "This asks 'where'."
+
+    [activities.options.choice]
+    kanji = "あれはどこですか。"
+    hiragana = "あれはどこですか。"
+    romaji = "arehadokodesuka."
+    english = "Where is that?"
+
+[[activities]]
+id = "n5-10-small-apple-builder"
+type = "sentence_builder"
+prompt = 'Build_  "The apple is small."'
+solutionTokenIds = [ "ringo-wa", "chiisai-desu" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "りんごは小さいです。"
+  hiragana = "りんごはちいさいです。"
+  romaji = "ringoha chiisai desu."
+  english = "The apple is small."
+
+  [[activities.tokens]]
+  id = "ringo-wa"
+
+    [activities.tokens.line]
+    kanji = "りんごは"
+    hiragana = "りんごは"
+    romaji = "ringoha"
+    english = "the apple"
+
+  [[activities.tokens]]
+  id = "chiisai-desu"
+
+    [activities.tokens.line]
+    kanji = "小さいです。"
+    hiragana = "ちいさいです。"
+    romaji = "chiisai desu."
+    english = "is small"
+
+[[grammarDetails]]
+pattern = "～ですか"
+meaning = "Forms a question in a polite manner."
+
+  [grammarDetails.example]
+  kanji = "これは何ですか。"
+  hiragana = "これはなんですか。"
+  romaji = "koreha nande suka."
+  english = "What is this?"
+
+[[practiceLines]]
+kanji = "駅はどこですか。"
+hiragana = "えきはどこですか。"
+romaji = "eki hadokodesuka."
+english = "Where is the station?"
+
+[[practiceLines]]
+kanji = "これはいくらですか。"
+hiragana = "これはいくらですか。"
+romaji = "korehaikuradesuka."
+english = "How much is this?"
+
+[[practiceLines]]
+kanji = "誰ですか。"
+hiragana = "だれですか。"
+romaji = "dare desuka."
+english = "Who is it?"
+
+[[practiceLines]]
+kanji = "いつですか。"
+hiragana = "いつですか。"
+romaji = "itsudesuka."
+english = "When is it?"
+
+[[practiceLines]]
+kanji = "どうですか。"
+hiragana = "どうですか。"
+romaji = "doudesuka."
+english = "How is it?"
+
+[[practiceLines]]
+kanji = "何ですか。"
+hiragana = "なんですか。"
+romaji = "nande suka."
+english = "What is it?"
+
+[[practiceLines]]
+kanji = "会議はいつですか。"
+hiragana = "かいぎはいつですか。"
+romaji = "kaigi haitsudesuka."
+english = "When is the meeting?"
+
+[[practiceLines]]
+kanji = "学校はいつですか。"
+hiragana = "がっこうはいつですか。"
+romaji = "gakkou haitsudesuka."
+english = "When is school?"
+
+[[practiceLines]]
+kanji = "誰が来ますか。"
+hiragana = "だれがきますか。"
+romaji = "darega kima suka."
+english = "Who is coming?"
+
+[[practiceLines]]
+kanji = "これは何ですか。"
+hiragana = "これは何ですか。"
+romaji = "koreha nande suka."
+english = "What is this?"
+
+[[practiceLines]]
+kanji = "それはどこですか。"
+hiragana = "それはどこですか。"
+romaji = "sorehadokodesuka."
+english = "Where is that?"
+
+[[practiceLines]]
+kanji = "何時ですか。"
+hiragana = "なんじですか。"
+romaji = "nanji desuka."
+english = "What time is it?"

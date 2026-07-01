@@ -1,0 +1,530 @@
+id = "N5-92"
+level = "N5"
+title = "Reporting Pain (痛みを伝える)"
+scenario = "You are at a clinic or hospital and need to describe your physical pain to a doctor or nurse."
+canDoStatements = [
+  "State where it hurts using \"～が 痛いです\".",
+  "Report symptoms like having a fever.",
+  "Ask \"Where does it hurt?\" in a medical context."
+]
+culturalNotes = [
+  "In Japan, when explaining pain, it is common to point to the area and say (Koko ga itai desu) meaning (It hurts here)."
+]
+grammarPoints = [ "～が 痛いです", "～が あります" ]
+
+[[vocabulary]]
+kanji = "頭"
+hiragana = "あたま"
+romaji = "atama"
+english = "head"
+
+[[vocabulary]]
+kanji = "お腹"
+hiragana = "おなか"
+romaji = "o hara"
+english = "stomach"
+
+[[vocabulary]]
+kanji = "背中"
+hiragana = "せなか"
+romaji = "senaka"
+english = "back"
+
+[[vocabulary]]
+kanji = "痛い"
+hiragana = "いたい"
+romaji = "itai"
+english = "painful/hurts"
+
+[[vocabulary]]
+kanji = "熱"
+hiragana = "ねつ"
+romaji = "netsu"
+english = "fever"
+
+[[vocabulary]]
+kanji = "病院"
+hiragana = "びょういん"
+romaji = "byouin"
+english = "hospital"
+
+[[vocabulary]]
+kanji = "薬"
+hiragana = "くすり"
+romaji = "kusuri"
+english = "medicine"
+
+[[vocabulary]]
+kanji = "喉"
+hiragana = "のど"
+romaji = "nodo"
+english = "throat"
+
+[[vocabulary]]
+kanji = "どこ"
+hiragana = "どこ"
+romaji = "doko"
+english = "where"
+
+[[vocabulary]]
+kanji = "ここ"
+hiragana = "ここ"
+romaji = "koko"
+english = "here"
+
+[[activities]]
+id = "n5-92-head-choice"
+type = "multiple_choice"
+prompt = "Which sentence means (My head hurts)?"
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct! が marks the subject (head) and 痛いです means it hurts."
+
+    [activities.options.choice]
+    kanji = "頭が痛いです。"
+    hiragana = "あたまがいたいです。"
+    romaji = "atama ga itai desu."
+    english = "My head hurts."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "This means a head exists."
+
+    [activities.options.choice]
+    kanji = "頭があります。"
+    hiragana = "あたまがあります。"
+    romaji = "atama gaarimasu."
+    english = "There is a head."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "This is a question."
+
+    [activities.options.choice]
+    kanji = "痛いですか。"
+    hiragana = "いたいですか。"
+    romaji = "itai desuka."
+    english = "Does it hurt?"
+
+[[activities]]
+id = "n5-92-fever-choice"
+type = "multiple_choice"
+prompt = "Which sentence means (I have a fever)?"
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "熱があります。"
+    hiragana = "ねつがあります。"
+    romaji = "netsu gaarimasu."
+    english = "I have a fever."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "We use あります for symptoms like fever."
+
+    [activities.options.choice]
+    kanji = "熱が痛いです。"
+    hiragana = "ねつがいたいです。"
+    romaji = "netsu ga itai desu."
+    english = "The fever is painful."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "You drink medicine, not fever."
+
+    [activities.options.choice]
+    kanji = "熱を飲みます。"
+    hiragana = "ねつをのみます。"
+    romaji = "netsu wo nomi masu."
+    english = "I will drink fever."
+
+[[activities]]
+id = "n5-92-stomach-builder"
+type = "sentence_builder"
+prompt = "Build the sentence (My stomach hurts.)"
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "お腹が痛いです。"
+  hiragana = "おなかがいたいです。"
+  romaji = "o hara ga itai desu."
+  english = "My stomach hurts."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "お腹が"
+    hiragana = "おなかが"
+    romaji = "o hara ga"
+    english = "stomach (subject)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "痛いです。"
+    hiragana = "いたいです。"
+    romaji = "itai desu."
+    english = "hurts."
+
+[[activities]]
+id = "n5-92-head-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for (頭 ( ) 痛いです。)"
+
+  [activities.target]
+  kanji = "頭が痛いです。"
+  hiragana = "あたまがいたいです。"
+  romaji = "atama ga itai desu."
+  english = "My head hurts."
+
+  [activities.beforeGap]
+  kanji = "頭"
+  hiragana = "あたま"
+  romaji = "atama"
+  english = "head"
+
+  [activities.afterGap]
+  kanji = "痛いです。"
+  hiragana = "いたいです。"
+  romaji = "itai desu."
+  english = "hurts."
+
+  [[activities.choices]]
+  id = "n5-92-head-sniper-choice-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "が marks the subject of the adjective."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-92-head-sniper-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-92-head-sniper-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-92-fever-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for (熱 ( ) あります。)"
+
+  [activities.target]
+  kanji = "熱があります。"
+  hiragana = "ねつがあります。"
+  romaji = "netsu gaarimasu."
+  english = "I have a fever."
+
+  [activities.beforeGap]
+  kanji = "熱"
+  hiragana = "ねつ"
+  romaji = "netsu"
+  english = "fever"
+
+  [activities.afterGap]
+  kanji = "あります。"
+  hiragana = "あります。"
+  romaji = "arimasu."
+  english = "exists."
+
+  [[activities.choices]]
+  id = "n5-92-fever-sniper-choice-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "が marks the subject of existence."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-92-fever-sniper-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-92-fever-sniper-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-92-medicine-builder"
+type = "sentence_builder"
+prompt = "Build the sentence (I will take medicine.)"
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "薬を飲みます。"
+  hiragana = "くすりをのみます。"
+  romaji = "kusuri wo nomi masu."
+  english = "I will take medicine."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "薬を"
+    hiragana = "くすりを"
+    romaji = "kusuri wo"
+    english = "medicine (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "飲みます。"
+    hiragana = "のみます。"
+    romaji = "nomi masu."
+    english = "drink/take."
+
+[[activities]]
+id = "n5-92-hospital-choice"
+type = "multiple_choice"
+prompt = "Which sentence means (Where is the hospital)?"
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "病院はどこですか。"
+    hiragana = "びょういんはどこですか。"
+    romaji = "byouin hadokodesuka."
+    english = "Where is the hospital?"
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "います is for living things."
+
+    [activities.options.choice]
+    kanji = "病院がいます。"
+    hiragana = "びょういんがいます。"
+    romaji = "byouin gaimasu."
+    english = "There is a hospital (living)."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "は is used for the topic."
+
+    [activities.options.choice]
+    kanji = "病院をどこですか。"
+    hiragana = "びょういんをどこですか。"
+    romaji = "byouin wodokodesuka."
+    english = "Hospital (object) where is it?"
+
+[[activities]]
+id = "n5-92-here-builder"
+type = "sentence_builder"
+prompt = "Build the sentence (It hurts here.)"
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "ここが痛いです。"
+  hiragana = "ここがいたいです。"
+  romaji = "kokoga itai desu."
+  english = "It hurts here."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "ここが"
+    hiragana = "ここが"
+    romaji = "kokoga"
+    english = "here (subject)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "痛いです。"
+    hiragana = "いたいです。"
+    romaji = "itai desu."
+    english = "hurts."
+
+[[activities]]
+id = "n5-92-doctor-choice"
+type = "multiple_choice"
+prompt = "Which sentence is a question asking (Where does it hurt)?"
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "どこが痛いですか。"
+    hiragana = "どこがいたいですか。"
+    romaji = "dokoga itai desuka."
+    english = "Where does it hurt?"
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "This is a statement, not a question."
+
+    [activities.options.choice]
+    kanji = "どこが痛いです。"
+    hiragana = "どこがいたいです。"
+    romaji = "dokoga itai desu."
+    english = "It hurts somewhere."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "に is not used here."
+
+    [activities.options.choice]
+    kanji = "どこに痛いですか。"
+    hiragana = "どこにいたいですか。"
+    romaji = "dokoni itai desuka."
+    english = "Where to is it painful?"
+
+[[activities]]
+id = "n5-92-throat-choice"
+type = "multiple_choice"
+prompt = "Which sentence means (My throat hurts)?"
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "喉が痛いです。"
+    hiragana = "のどがいたいです。"
+    romaji = "nodo ga itai desu."
+    english = "My throat hurts."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "This means a throat exists."
+
+    [activities.options.choice]
+    kanji = "喉があります。"
+    hiragana = "のどがあります。"
+    romaji = "nodo gaarimasu."
+    english = "There is a throat."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "が is used for the subject of the adjective."
+
+    [activities.options.choice]
+    kanji = "喉を痛いです。"
+    hiragana = "のどをいたいです。"
+    romaji = "nodo wo itai desu."
+    english = "Throat (object) is painful."
+
+[[grammarDetails]]
+pattern = "～が 痛いです"
+meaning = "(Body part) hurts."
+
+  [grammarDetails.example]
+  kanji = "頭が痛いです。"
+  hiragana = "あたまがいたいです。"
+  romaji = "atama ga itai desu."
+  english = "My head hurts."
+
+[[grammarDetails]]
+pattern = "～が あります"
+meaning = "To have (a symptom/condition)."
+
+  [grammarDetails.example]
+  kanji = "熱があります。"
+  hiragana = "ねつがあります。"
+  romaji = "netsu gaarimasu."
+  english = "I have a fever."
+
+[[practiceLines]]
+kanji = "頭が痛いです。"
+hiragana = "あたまがいたいです。"
+romaji = "atama ga itai desu."
+english = "My head hurts."
+
+[[practiceLines]]
+kanji = "お腹が痛いです。"
+hiragana = "おなかがいたいです。"
+romaji = "o hara ga itai desu."
+english = "My stomach hurts."
+
+[[practiceLines]]
+kanji = "背中が痛いです。"
+hiragana = "せなかがいたいです。"
+romaji = "senaka ga itai desu."
+english = "My back hurts."
+
+[[practiceLines]]
+kanji = "熱があります。"
+hiragana = "ねつがあります。"
+romaji = "netsu gaarimasu."
+english = "I have a fever."
+
+[[practiceLines]]
+kanji = "病院はどこですか。"
+hiragana = "びょういんはどこですか。"
+romaji = "byouin hadokodesuka."
+english = "Where is the hospital?"
+
+[[practiceLines]]
+kanji = "薬を飲みます。"
+hiragana = "くすりをのみます。"
+romaji = "kusuri wo nomi masu."
+english = "I will take medicine."
+
+[[practiceLines]]
+kanji = "ここが痛いです。"
+hiragana = "ここがいたいです。"
+romaji = "kokoga itai desu."
+english = "It hurts here."
+
+[[practiceLines]]
+kanji = "どこが痛いですか。"
+hiragana = "どこがいたいですか。"
+romaji = "dokoga itai desuka."
+english = "Where does it hurt?"
+
+[[practiceLines]]
+kanji = "喉が痛いです。"
+hiragana = "のどがいたいです。"
+romaji = "nodo ga itai desu."
+english = "My throat hurts."
+
+[[practiceLines]]
+kanji = "熱がありますか。"
+hiragana = "ねつがありますか。"
+romaji = "netsu gaarimasuka."
+english = "Do you have a fever?"

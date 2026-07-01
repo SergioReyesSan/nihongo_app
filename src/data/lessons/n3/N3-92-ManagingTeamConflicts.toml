@@ -1,0 +1,1295 @@
+id = "N3-92"
+level = "N3"
+title = "Managing Team Conflicts (チーム内の対立の解決)"
+scenario = "You are working in a team and need to address conflicts or disagreements that arise between team members, seeking to resolve issues constructively and maintain team harmony."
+canDoStatements = [
+  "Identify the root causes of team conflicts.",
+  "Communicate effectively with team members to address disagreements.",
+  "Mediate between conflicting parties in a team.",
+  "Express concerns about team dynamics without being confrontational.",
+  "Propose solutions to resolve team conflicts."
+]
+culturalNotes = [
+  "In Japanese workplace culture, conflict resolution often involves indirect communication and group consensus rather than direct confrontation.",
+  "It's important to maintain harmony (和) in team settings, but addressing issues constructively is also valued.",
+  "Team members often prefer to resolve issues through discussion and compromise rather than formal conflict resolution procedures."
+]
+
+[[vocabulary]]
+kanji = "対立"
+hiragana = "たいりつ"
+romaji = "tbd"
+english = "conflict/disagreement"
+
+[[vocabulary]]
+kanji = "和"
+hiragana = "わ"
+romaji = "tbd"
+english = "harmony"
+
+[[vocabulary]]
+kanji = "矛盾"
+hiragana = "こうとう"
+romaji = "tbd"
+english = "contradiction/disagreement"
+
+[[vocabulary]]
+kanji = "準備"
+hiragana = "じゅんび"
+romaji = "tbd"
+english = "preparation"
+
+[[vocabulary]]
+kanji = "関係"
+hiragana = "かんけい"
+romaji = "tbd"
+english = "relationship"
+
+[[vocabulary]]
+kanji = "合意"
+hiragana = "ごうい"
+romaji = "tbd"
+english = "agreement"
+
+[[vocabulary]]
+kanji = "説明"
+hiragana = "せつめい"
+romaji = "tbd"
+english = "explanation"
+
+[[vocabulary]]
+kanji = "課題"
+hiragana = "かだい"
+romaji = "tbd"
+english = "task/issue"
+
+[[vocabulary]]
+kanji = "経験"
+hiragana = "けいけん"
+romaji = "tbd"
+english = "experience"
+
+[[vocabulary]]
+kanji = "言い合い"
+hiragana = "いいあい"
+romaji = "tbd"
+english = "argument/fight"
+
+[[vocabulary]]
+kanji = "認める"
+hiragana = "みとめる"
+romaji = "tbd"
+english = "to acknowledge/accept"
+
+[[vocabulary]]
+kanji = "話し合って"
+hiragana = "はなしあって"
+romaji = "tbd"
+english = "by talking together"
+
+[[vocabulary]]
+kanji = "意見"
+hiragana = "いけん"
+romaji = "tbd"
+english = "opinion"
+
+[[vocabulary]]
+kanji = "合わせる"
+hiragana = "あわせる"
+romaji = "tbd"
+english = "to coordinate/combine"
+
+[[vocabulary]]
+kanji = "お願い"
+hiragana = "おねがい"
+romaji = "tbd"
+english = "request/favor"
+
+[[vocabulary]]
+kanji = "感情"
+hiragana = "かんじょう"
+romaji = "tbd"
+english = "emotion"
+
+[[activities]]
+id = "n3-92-conflict-mc"
+type = "multiple_choice"
+prompt = "Choose the correct way to say (You must not hurt your colleagues)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This uses the ～てはいけません pattern for prohibition."
+
+    [activities.options.choice]
+    kanji = "仲間を傷つけてはいけません。"
+    hiragana = "なかまをやけどけてはいけません。"
+    romaji = "tbd"
+    english = "You must not hurt your colleagues."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This would mean it's okay to hurt others, which is contrary to the meaning."
+
+    [activities.options.choice]
+    kanji = "仲間を傷つけてもいいです。"
+    hiragana = "なかまをやけどけてもいいです。"
+    romaji = "tbd"
+    english = "It's okay to hurt your colleagues."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This indicates it's acceptable to hurt others, which is not correct."
+
+    [activities.options.choice]
+    kanji = "仲間を傷つけてもかまいません。"
+    hiragana = "なかまをやけどけてもかまいません。"
+    romaji = "tbd"
+    english = "It's okay to hurt your colleagues."
+
+[[activities]]
+id = "n3-92-resolution-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (Let's solve problems by talking about them)."
+solutionTokenIds = [ "mondai-wo-hanasi-atte", "kaiketsu-shimashou", "", "" ]
+feedback = "Correct. This uses the ～てはいけません pattern for suggestion."
+
+  [activities.target]
+  kanji = "問題を話し合って解決しましょう。"
+  hiragana = "もんだいをはなしあってかいけつしましょう。"
+  romaji = "tbd"
+  english = "Let's solve problems by talking about them."
+
+  [[activities.tokens]]
+  id = "mondai-wo-hanasi-atte"
+
+    [activities.tokens.line]
+    kanji = "問題を話し合って"
+    hiragana = "もんだいをはなしあって"
+    romaji = "tbd"
+    english = "problems by talking about them"
+
+  [[activities.tokens]]
+  id = "kaiketsu-shimashou"
+
+    [activities.tokens.line]
+    kanji = "解決しましょう"
+    hiragana = "かいけつしましょう"
+    romaji = "tbd"
+    english = "let's solve"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[activities]]
+id = "n3-92-particle-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Colleagues [gap] should not be hurt)."
+
+  [activities.target]
+  kanji = "仲間を傷つけてはいけません。"
+  hiragana = "なかまをやけどけてはいけません。"
+  romaji = "tbd"
+  english = "Colleagues should not be hurt."
+
+  [activities.beforeGap]
+  kanji = "仲間"
+  hiragana = "なかま"
+  romaji = "tbd"
+  english = "colleagues"
+
+  [activities.afterGap]
+  kanji = "傷つけてはいけません。"
+  hiragana = "やどけてはいけません。"
+  romaji = "tbd"
+  english = "should not be hurt"
+
+  [[activities.choices]]
+  id = "opt-wo"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object of the action."
+  feedback = "Correct. 仲間を傷つけてはいけません - the colleagues are the object being hurt."
+
+  [[activities.choices]]
+  id = "opt-ga"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is being hurt, not what should not be hurt."
+
+  [[activities.choices]]
+  id = "opt-wa"
+  particle = "は"
+  romaji = "wa"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Incorrect. は is not used to indicate the object of the hurt action."
+
+[[activities]]
+id = "n3-92-dialogue-branch"
+type = "dialogue_branch"
+prompt = "You are a team member who wants to address a conflict. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "一緒にやったらどうですか。"
+    hiragana = "いっしょにやったらどうですか。"
+    romaji = "issho ni yattara dou desu ka."
+    english = "What if we do it together?"
+
+    [[activities.nodes.choices]]
+    id = "choice-correct"
+    feedback = "Good suggestion using ～たらどうですか and ～てはいけません pattern."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "一緒にやったらどうですか。一緒に協力して問題を解決しましょう。"
+      hiragana = "いっしょにやったらどうですか。いっしょにきょうりょくしてもんだいをかいけつしましょう。"
+      romaji = "issho ni yattara dou desu ka. issho ni kyouryoku shite mondai wo kaiketsu shimashou."
+      english = "What if we do it together? Let's solve problems by working together."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-wrong"
+    feedback = "This is about attendance, not conflict resolution."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "あなたが来なくてもかまいません。"
+      hiragana = "あなたがこなくてもかまいません。"
+      romaji = "anata ga konakute mo kamai masen."
+      english = "It's okay if you don't come."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Team Member"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "いい考えですね。一緒にやろう。"
+    hiragana = "いいかんがえですね。いっしょにやろう。"
+    romaji = "ii kanga e desu ne. issho ni yarou."
+    english = "That's a good idea. Let's do it together."
+
+[[activities]]
+id = "n3-92-reading-matrix"
+type = "reading_matrix"
+prompt = "Match the term to its definition."
+
+  [[activities.passage]]
+  kanji = "チームの関係を改善する必要があります。"
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = "ちーむのかんけいをかいぜんするひつようがあります。"
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = "It is necessary to improve team relationships."
+
+  [[activities.passage]]
+  kanji = "重要な課題を話し合って解決しましょう。"
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = "じゅうようなかだいをはなしあってかいけつしましょう。"
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = "Let's resolve important issues by talking about them."
+
+  [[activities.questions]]
+  id = "q-conflict"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "対立"
+    hiragana = "たいりつ"
+    romaji = "tbd"
+    english = "conflict/disagreement"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = false
+    feedback = "This is about improving relationships, not about conflict."
+
+      [activities.questions.options.choice]
+      kanji = "チームの関係を改善する必要があります。"
+      hiragana = "ちーむのかんけいをかいぜんするひつようがあります。"
+      romaji = "tbd"
+      english = "It is necessary to improve team relationships."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = true
+    feedback = "Correct. Conflict involves disagreements that need to be resolved."
+
+      [activities.questions.options.choice]
+      kanji = "重要な課題を話し合って解決しましょう。"
+      hiragana = "じゅうようなかだいをはなしあってかいけつしましょう。"
+      romaji = "tbd"
+      english = "Let's resolve important issues by talking about them."
+
+  [[activities.questions]]
+  id = "q-harmony"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "和"
+    hiragana = "わ"
+    romaji = "tbd"
+    english = "harmony"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = true
+    feedback = "Correct. Harmony is about maintaining good relationships."
+
+      [activities.questions.options.choice]
+      kanji = "チームの関係を改善する必要があります。"
+      hiragana = "ちーむのかんけいをかいぜんするひつようがあります。"
+      romaji = "tbd"
+      english = "It is necessary to improve team relationships."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = false
+    feedback = "This is about resolving issues, not about harmony."
+
+      [activities.questions.options.choice]
+      kanji = "重要な課題を話し合って解決しましょう。"
+      hiragana = "じゅうようなかだいをはなしあってかいけつしましょう。"
+      romaji = "tbd"
+      english = "Let's resolve important issues by talking about them."
+
+[[activities]]
+id = "n3-92-suggestion-mc"
+type = "multiple_choice"
+prompt = "Choose the best way to say (What if we do it together?)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This uses the ～たらどうですか pattern for suggestion."
+
+    [activities.options.choice]
+    kanji = "一緒にやったらどうですか。"
+    hiragana = "いっしょにやったらどうですか。"
+    romaji = "tbd"
+    english = "What if we do it together?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is a definite statement, not a suggestion."
+
+    [activities.options.choice]
+    kanji = "一緒にやります。"
+    hiragana = "いっしょにやります。"
+    romaji = "tbd"
+    english = "I will do it together."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is an obligation, not a suggestion."
+
+    [activities.options.choice]
+    kanji = "一緒にやらないといけません。"
+    hiragana = "いっしょにやらないといけません。"
+    romaji = "tbd"
+    english = "We must do it together."
+
+[[activities]]
+id = "n3-92-respect-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (Please respect each other's opinions)."
+solutionTokenIds = [ "otagai-no-iken-wo", "sonchou-shite-kudasai", "", "" ]
+feedback = "Correct. This uses polite request form."
+
+  [activities.target]
+  kanji = "お互いの意見を尊重してください。"
+  hiragana = "おたがいのいけんをそんちょうしてください。"
+  romaji = "tbd"
+  english = "Please respect each other's opinions."
+
+  [[activities.tokens]]
+  id = "otagai-no-iken-wo"
+
+    [activities.tokens.line]
+    kanji = "お互いの意見を"
+    hiragana = "おたがいのいけんを"
+    romaji = "tbd"
+    english = "each other's opinions (object)"
+
+  [[activities.tokens]]
+  id = "sonchou-shite-kudasai"
+
+    [activities.tokens.line]
+    kanji = "尊重してください"
+    hiragana = "そんちょうしてください"
+    romaji = "tbd"
+    english = "please respect"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[activities]]
+id = "n3-92-particle2-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Important issues [gap] should be resolved)."
+
+  [activities.target]
+  kanji = "重要な課題を話し合って解決しましょう。"
+  hiragana = "じゅうようなかだいをはなしあってかいけつしましょう。"
+  romaji = "tbd"
+  english = "Important issues should be resolved by talking about them."
+
+  [activities.beforeGap]
+  kanji = "重要な課題"
+  hiragana = "じゅうようなかだい"
+  romaji = "tbd"
+  english = "important issues"
+
+  [activities.afterGap]
+  kanji = "話し合って解決しましょう。"
+  hiragana = "はなしあってかいけつしましょう。"
+  romaji = "tbd"
+  english = "by talking about them and solving"
+
+  [[activities.choices]]
+  id = "opt-wo"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object of the action."
+  feedback = "Correct. 重要な課題を話し合って解決しましょう - the issues are the object being resolved."
+
+  [[activities.choices]]
+  id = "opt-ga"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is being resolved, not what is being discussed."
+
+  [[activities.choices]]
+  id = "opt-wa"
+  particle = "は"
+  romaji = "wa"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Incorrect. は is not used to indicate the object of discussion."
+
+[[activities]]
+id = "n3-92-conversation-mc"
+type = "multiple_choice"
+prompt = "Which sentence uses ～てはいけません correctly?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This uses ～てはいけません for prohibition."
+
+    [activities.options.choice]
+    kanji = "仲間を傷つけてはいけません。"
+    hiragana = "なかまをやどけてはいけません。"
+    romaji = "tbd"
+    english = "You must not hurt your colleagues."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This indicates it's acceptable to hurt others, which is not correct."
+
+    [activities.options.choice]
+    kanji = "仲間を傷つけてもかまいません。"
+    hiragana = "なかまをやどけてもかまいません。"
+    romaji = "tbd"
+    english = "It's okay to hurt your colleagues."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This indicates it's acceptable to hurt others, which is not correct."
+
+    [activities.options.choice]
+    kanji = "仲間を傷つけてもいいです。"
+    hiragana = "なかまをやどけてもいいです。"
+    romaji = "tbd"
+    english = "It's okay to hurt your colleagues."
+
+[[activities]]
+id = "n3-92-agreement-mc"
+type = "multiple_choice"
+prompt = "Choose the correct way to say (Let's reach agreement by discussing issues)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This uses ～てはいけません structure for suggestion."
+
+    [activities.options.choice]
+    kanji = "課題を話し合って合意に達しましょう。"
+    hiragana = "かだいをはなしあってごういにたっしましょう。"
+    romaji = "tbd"
+    english = "Let's reach agreement by discussing issues."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This focuses on solving problems, not specifically on reaching agreement."
+
+    [activities.options.choice]
+    kanji = "課題を話し合って解決しましょう。"
+    hiragana = "かだいをはなしあってかいけつしましょう。"
+    romaji = "tbd"
+    english = "Let's solve problems by discussing."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is a statement of fact, not a suggestion or proposal."
+
+    [activities.options.choice]
+    kanji = "課題を話し合って解決します。"
+    hiragana = "かだいをはなしあってかいけつします。"
+    romaji = "tbd"
+    english = "We will solve problems by discussing."
+
+[[activities]]
+id = "n3-92-consultation-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (Let's resolve problems by working together)."
+solutionTokenIds = [
+  "issho-ni-kyouryoku-shite",
+  "mondai-wo-kaiketsu-shimashou",
+  "",
+  ""
+]
+feedback = "Correct. This combines ～てはいけません structure with a suggestion."
+
+  [activities.target]
+  kanji = "一緒に協力して問題を解決しましょう。"
+  hiragana = "いっしょにきょうりょくしてもんだいをかいけつしましょう。"
+  romaji = "tbd"
+  english = "Let's resolve problems by working together."
+
+  [[activities.tokens]]
+  id = "issho-ni-kyouryoku-shite"
+
+    [activities.tokens.line]
+    kanji = "一緒に協力して"
+    hiragana = "いっしょにきょうりょくして"
+    romaji = "tbd"
+    english = "by working together"
+
+  [[activities.tokens]]
+  id = "mondai-wo-kaiketsu-shimashou"
+
+    [activities.tokens.line]
+    kanji = "問題を解決しましょう"
+    hiragana = "もんだいをかいけつしましょう"
+    romaji = "tbd"
+    english = "let's solve problems"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[activities]]
+id = "n3-92-no-need-mc"
+type = "multiple_choice"
+prompt = "Choose the correct way to say (It's okay if you don't come)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This uses ～なくてもかまわない for indicating leniency."
+
+    [activities.options.choice]
+    kanji = "あなたが来なくてもかまいません。"
+    hiragana = "あなたがこなくてもかまいません。"
+    romaji = "tbd"
+    english = "It's okay if you don't come."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is correct but uses ～なくてもいいです instead of ～なくてもかまわない."
+
+    [activities.options.choice]
+    kanji = "あなたが来なくてもいいです。"
+    hiragana = "あなたがこなくてもいいです。"
+    romaji = "tbd"
+    english = "You don't have to come."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This indicates necessity, which contradicts the meaning."
+
+    [activities.options.choice]
+    kanji = "あなたが来なくてもなりません。"
+    hiragana = "あなたがこなくてもなりません。"
+    romaji = "tbd"
+    english = "You must come."
+
+[[activities]]
+id = "n3-92-harmony-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I will value my relationship with colleagues)."
+solutionTokenIds = [ "nakama-to-no-kankei-wo", "taisetsu-ni-shimasu", "", "" ]
+feedback = "Correct. This uses polite form for expressing commitment."
+
+  [activities.target]
+  kanji = "仲間との関係を大切にします。"
+  hiragana = "なかまとのかんけいをたいせつにします。"
+  romaji = "tbd"
+  english = "I will value my relationship with colleagues."
+
+  [[activities.tokens]]
+  id = "nakama-to-no-kankei-wo"
+
+    [activities.tokens.line]
+    kanji = "仲間との関係を"
+    hiragana = "なかまとのかんけいを"
+    romaji = "tbd"
+    english = "relationship with colleagues (object)"
+
+  [[activities.tokens]]
+  id = "taisetsu-ni-shimasu"
+
+    [activities.tokens.line]
+    kanji = "大切にします"
+    hiragana = "たいせつにします"
+    romaji = "tbd"
+    english = "I will value"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[activities]]
+id = "n3-92-emotion-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Emotions [gap] should be controlled)."
+
+  [activities.target]
+  kanji = "感情を抑えながら話し合ってください。"
+  hiragana = "かんじょうをおさえながらはなしあってください。"
+  romaji = "tbd"
+  english = "Emotions should be controlled while talking."
+
+  [activities.beforeGap]
+  kanji = "感情"
+  hiragana = "かんじょう"
+  romaji = "tbd"
+  english = "emotions"
+
+  [activities.afterGap]
+  kanji = "抑えながら話し合ってください。"
+  hiragana = "おさえながらはなしあってください。"
+  romaji = "tbd"
+  english = "controlled while talking"
+
+  [[activities.choices]]
+  id = "opt-wo"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object of the action."
+  feedback = "Correct. 感情を抑えながら - emotions are the object being controlled."
+
+  [[activities.choices]]
+  id = "opt-ga"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is being controlled."
+
+  [[activities.choices]]
+  id = "opt-wa"
+  particle = "は"
+  romaji = "wa"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Incorrect. は is not used for the object being controlled."
+
+[[activities]]
+id = "n3-92-resolution-method-mc"
+type = "multiple_choice"
+prompt = "Which sentence best expresses \"Let's solve problems by talking about them\"?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This directly expresses the resolution method."
+
+    [activities.options.choice]
+    kanji = "問題を話し合って解決しましょう。"
+    hiragana = "もんだいをはなしあってかいけつしましょう。"
+    romaji = "tbd"
+    english = "Let's solve problems by talking about them."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is a statement of fact, not a suggestion or proposal."
+
+    [activities.options.choice]
+    kanji = "問題を話し合って解決します。"
+    hiragana = "もんだいをはなしあってかいけつします。"
+    romaji = "tbd"
+    english = "We will solve problems by talking about them."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is incomplete, just a gerund."
+
+    [activities.options.choice]
+    kanji = "問題を話し合って。"
+    hiragana = "もんだいをはなしあって。"
+    romaji = "tbd"
+    english = "Talking about problems."
+
+[[activities]]
+id = "n3-92-approach-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (Let's reach agreement by exchanging opinions)."
+solutionTokenIds = [ "iken-wo-koukan-shite", "goiu-ni-tashimashou", "", "" ]
+feedback = "Correct. This uses ～てはいけません structure for suggestion."
+
+  [activities.target]
+  kanji = "意見を交換して合意に達しましょう。"
+  hiragana = "いけんをこうかんしてごういにたっしましょう。"
+  romaji = "tbd"
+  english = "Let's reach agreement by exchanging opinions."
+
+  [[activities.tokens]]
+  id = "iken-wo-koukan-shite"
+
+    [activities.tokens.line]
+    kanji = "意見を交換して"
+    hiragana = "いけんをこうかんして"
+    romaji = "tbd"
+    english = "by exchanging opinions"
+
+  [[activities.tokens]]
+  id = "goiu-ni-tashimashou"
+
+    [activities.tokens.line]
+    kanji = "合意に達しましょう"
+    hiragana = "ごういにたっしましょう"
+    romaji = "tbd"
+    english = "let's reach agreement"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[grammarDetails]]
+pattern = "～なくてもかまわない"
+meaning = "Indicates that it's acceptable to not do something, showing leniency."
+
+  [grammarDetails.example]
+  kanji = "あなたが来なくてもかまいません。"
+  hiragana = "あなたがこなくてもかまいません。"
+  romaji = "tbd"
+  english = "It's okay if you don't come."
+
+[[grammarDetails]]
+pattern = "～てはいけない"
+meaning = "Indicates a prohibition or what should not be done."
+
+  [grammarDetails.example]
+  kanji = "仲間を傷つけてはいけません。"
+  hiragana = "なかまをやけどけてはいけません。"
+  romaji = "tbd"
+  english = "You must not hurt your colleagues."
+
+[[grammarDetails]]
+pattern = "～たらどうですか"
+meaning = 'Suggests an idea or proposal using "what if we...?"'
+
+  [grammarDetails.example]
+  kanji = "一緒にやったらどうですか。"
+  hiragana = "いっしょにやったらどうですか。"
+  romaji = "tbd"
+  english = "What if we do it together?"
+
+[[practiceLines]]
+kanji = "仲間を傷つけてはいけません。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "なかまをやけどけてはいけません。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "You must not hurt your colleagues."
+
+[[practiceLines]]
+kanji = "一緒にやったらどうですか。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "いっしょにやったらどうですか。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "What if we do it together?"
+
+[[practiceLines]]
+kanji = "あなたが来なくてもかまいません。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "あなたがこなくてもかまいません。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "It's okay if you don't come."
+
+[[practiceLines]]
+kanji = "チームの関係を改善する必要があります。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "ちーむのかんけいをかいぜんするひつようがあります。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "It is necessary to improve team relationships."
+
+[[practiceLines]]
+kanji = "重要な課題を話し合って解決しましょう。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "じゅうようなかだいをはなしあってかいけつしましょう。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Let's resolve important issues by talking about them."
+
+[[practiceLines]]
+kanji = "仲間との関係を大切にします。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "なかまとのかんけいをたいせつにします。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I will value my relationship with colleagues."
+
+[[practiceLines]]
+kanji = "感情を抑えながら話し合ってください。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "かんじょうをおさえながらはなしあってください。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Please talk about it while controlling your emotions."
+
+[[practiceLines]]
+kanji = "課題を話し合って合意に達しましょう。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "かだいをはなしあってごういにたっしましょう。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Let's reach agreement by discussing the issues."
+
+[[practiceLines]]
+kanji = "会話の中で意見を交換しましょう。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "かいわのなかでいけんをこうかんしましょう。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Let's exchange opinions during the conversation."
+
+[[practiceLines]]
+kanji = "同僚と話し合って問題を解決します。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "どうりょうとはなしあってもんだいをかいけつします。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I will solve problems by talking with colleagues."
+
+[[practiceLines]]
+kanji = "意見を交換して合意に達しました。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "いけんをこうかんしてごういにたっしました。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "We reached agreement by exchanging opinions."
+
+[[practiceLines]]
+kanji = "感情を表さずに話し合ってください。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "かんじょうをあらわさずにはなしあってください。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Please talk about it without showing your emotions."
+
+[[practiceLines]]
+kanji = "一緒に協力して問題を解決しましょう。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "いっしょにきょうりょくしてもんだいをかいけつしましょう。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Let's solve problems by working together."
+
+[[practiceLines]]
+kanji = "お互いの意見を尊重してください。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "おたがいのいけんをそんちょうしてください。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Please respect each other's opinions."
+
+[[practiceLines]]
+kanji = "感情が入り混じった会話です。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "かんじょうがいりまじったかいわです。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "This is a conversation mixed with emotions."

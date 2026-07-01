@@ -1,0 +1,852 @@
+id = "N3-28"
+level = "N3"
+title = "Tax Document Questions (税務書類の質問)"
+scenario = "A learner is asking questions about tax documents at a tax office or financial advisor, discussing tax returns, deductions, and tax-related procedures."
+canDoStatements = [
+  "Ask questions about tax returns, deductions, and tax documents at a tax office or financial advisor.",
+  "Explain their tax situation and document requirements to a tax professional.",
+  "Request clarification on tax-related procedures and forms.",
+  "Discuss tax obligations and responsibilities with a financial advisor.",
+  "Understand and respond to questions about tax filing processes and documentation."
+]
+culturalNotes = [
+  "In Japan, tax documents are very important and detailed, with specific forms for different situations.",
+  "It's polite to be clear and specific when asking tax-related questions to avoid misunderstanding.",
+  "Tax professionals often expect detailed information about income sources, deductions, and family circumstances.",
+  "Tax filing periods are strict, and there may be penalties for late submissions or incorrect information."
+]
+
+[[vocabulary]]
+kanji = "税務書類"
+hiragana = "ぜいむしょるい"
+romaji = "tbd"
+english = "tax documents"
+
+[[vocabulary]]
+kanji = "税金"
+hiragana = "ぜいきん"
+romaji = "tbd"
+english = "tax"
+
+[[vocabulary]]
+kanji = "税務署"
+hiragana = "ぜいむしょ"
+romaji = "tbd"
+english = "tax office"
+
+[[vocabulary]]
+kanji = "税額"
+hiragana = "ぜいがく"
+romaji = "tbd"
+english = "tax amount"
+
+[[vocabulary]]
+kanji = "税率"
+hiragana = "ぜいりつ"
+romaji = "tbd"
+english = "tax rate"
+
+[[vocabulary]]
+kanji = "所得"
+hiragana = "しょとく"
+romaji = "tbd"
+english = "income"
+
+[[vocabulary]]
+kanji = "給与"
+hiragana = "きゅうよ"
+romaji = "tbd"
+english = "salary"
+
+[[vocabulary]]
+kanji = "控除"
+hiragana = "こくじょ"
+romaji = "tbd"
+english = "deduction"
+
+[[vocabulary]]
+kanji = "申告"
+hiragana = "しんこく"
+romaji = "tbd"
+english = "filing"
+
+[[vocabulary]]
+kanji = "申請"
+hiragana = "しんせい"
+romaji = "tbd"
+english = "application"
+
+[[vocabulary]]
+kanji = "課税"
+hiragana = "かけい"
+romaji = "tbd"
+english = "taxation"
+
+[[vocabulary]]
+kanji = "期限"
+hiragana = "きげん"
+romaji = "tbd"
+english = "deadline"
+
+[[vocabulary]]
+kanji = "課税期間"
+hiragana = "かけいきかん"
+romaji = "tbd"
+english = "tax period"
+
+[[vocabulary]]
+kanji = "事業"
+hiragana = "じぎょう"
+romaji = "tbd"
+english = "business"
+
+[[vocabulary]]
+kanji = "雇用"
+hiragana = "どよう"
+romaji = "tbd"
+english = "employment"
+
+[[activities]]
+id = "n3-28-tax-documents-mc"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "You must not forge tax documents."'
+
+  [[activities.options]]
+  id = "opt-correct"
+  isCorrect = true
+  feedback = "Correct. ～てはいけません expresses prohibition."
+
+    [activities.options.choice]
+    kanji = "税務書類を偽造してはいけません。"
+    hiragana = "ぜいむしょるいをにがそうしてはいけません。"
+    romaji = "tbd"
+    english = "You must not forge tax documents."
+
+  [[activities.options]]
+  id = "opt-distractor-1"
+  isCorrect = false
+  feedback = "This would be wrong in the tax context."
+
+    [activities.options.choice]
+    kanji = "税務書類を偽造してもいいです。"
+    hiragana = "ぜいむしょるいをにがそうしてもいいです。"
+    romaji = "tbd"
+    english = "It is okay to forge tax documents."
+
+  [[activities.options]]
+  id = "opt-distractor-2"
+  isCorrect = false
+  feedback = "This expresses necessity, not prohibition."
+
+    [activities.options.choice]
+    kanji = "税務書類を偽造する必要があります。"
+    hiragana = "ぜいむしょるいをにがそうするひつようがあります。"
+    romaji = "tbd"
+    english = "Tax documents must be forged."
+
+[[activities]]
+id = "n3-28-tax-submission-sb"
+type = "sentence_builder"
+prompt = 'Build a sentence meaning "After submitting tax documents, I will confirm."'
+solutionTokenIds = [
+  "tax-documents-wo",
+  "teisan-shita-ato-kara",
+  "kakunin-shimasu"
+]
+feedback = "Excellent! This uses the ～てから pattern correctly."
+
+  [activities.target]
+  kanji = "税務書類を提出した後から、確認します。"
+  hiragana = "ぜいむしょるいをていさんしたあとから、かくにんします。"
+  romaji = "tbd"
+  english = "After submitting tax documents, I will confirm."
+
+  [[activities.tokens]]
+  id = "tax-documents-wo"
+
+    [activities.tokens.line]
+    kanji = "税務書類を"
+    hiragana = "ぜいむしょるいを"
+    romaji = "tbd"
+    english = "tax documents (object)"
+
+  [[activities.tokens]]
+  id = "teisan-shita-ato-kara"
+
+    [activities.tokens.line]
+    kanji = "提出した後から"
+    hiragana = "ていさんしたあとから"
+    romaji = "tbd"
+    english = "after submitting"
+
+  [[activities.tokens]]
+  id = "kakunin-shimasu"
+
+    [activities.tokens.line]
+    kanji = "確認します"
+    hiragana = "かくにんします"
+    romaji = "tbd"
+    english = "I will confirm"
+
+[[activities]]
+id = "n3-28-tax-attachment-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Tax documents [gap] to attach)."
+
+  [activities.target]
+  kanji = "税務書類を添付してもいいです。"
+  hiragana = "ぜいむしょるいをてんぷしてもいいです。"
+  romaji = "tbd"
+  english = "It is okay to attach tax documents."
+
+  [activities.beforeGap]
+  kanji = "税務書類"
+  hiragana = "ぜいむしょるい"
+  romaji = "tbd"
+  english = "tax documents"
+
+  [activities.afterGap]
+  kanji = "を添付してもいいです。"
+  hiragana = "をてんぷしてもいいです。"
+  romaji = "tbd"
+  english = "attach (permission)"
+
+  [[activities.choices]]
+  id = "n3-28-tax-attachment-ps-choice-0"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object of the action."
+  feedback = "Correct! ～を is used for the object being attached."
+
+  [[activities.choices]]
+  id = "n3-28-tax-attachment-ps-choice-1"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is attaching, not what is attached."
+
+  [[activities.choices]]
+  id = "n3-28-tax-attachment-ps-choice-2"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に marks direction or target."
+  feedback = "Incorrect. に would indicate direction or target of the attachment."
+
+[[activities]]
+id = "n3-28-tax-question-dialogue"
+type = "dialogue_branch"
+prompt = "You are asking a tax professional about documents. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "税務書類を偽造してはいけません。"
+    hiragana = "ぜいむしょるいをにがそうしてはいけません。"
+    romaji = "zeimusyorui wo nigasou shite wa ikemasu."
+    english = "You must not forge tax documents."
+
+    [[activities.nodes.choices]]
+    id = "choice-1"
+    feedback = "Good! You're showing understanding of the process."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "税務書類を提出した後から、確認します。"
+      hiragana = "ぜいむしょるいをていさんしたあとから、かくにんします。"
+      romaji = "zeimusyorui wo teisan shita ato kara, kakunin shimasu."
+      english = "After submitting tax documents, I will confirm."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-2"
+    feedback = "Good! You're asking about permissions."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "税務書類を添付してもいいです。"
+      hiragana = "ぜいむしょるいをてんぷしてもいいです。"
+      romaji = "zeimusyorui wo tenpu shite mo ii desu."
+      english = "It is okay to attach tax documents."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Tax professional"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "了解しました。税務書類を提出してください。"
+    hiragana = "りょうかいしました。ぜいむしょるいをていさんしてください。"
+    romaji = "ryoukai shimashita. zeimusyorui wo teisan shite kudasai."
+    english = "Understood. Please submit the tax documents."
+
+[[activities]]
+id = "n3-28-tax-rate-mc"
+type = "multiple_choice"
+prompt = "Which sentence correctly uses ～てから?"
+
+  [[activities.options]]
+  id = "opt-correct"
+  isCorrect = true
+  feedback = "Correct! ～てから indicates sequence of actions."
+
+    [activities.options.choice]
+    kanji = "税務書類を提出した後から、確認します。"
+    hiragana = "ぜいむしょるいをていさんしたあとから、かくにんします。"
+    romaji = "tbd"
+    english = "After submitting tax documents, I will confirm."
+
+  [[activities.options]]
+  id = "opt-distractor-1"
+  isCorrect = false
+  feedback = "This is almost correct but uses ～てから which is less natural than ～したあとから."
+
+    [activities.options.choice]
+    kanji = "税務書類を提出してから確認します。"
+    hiragana = "ぜいむしょるいをていさんしてからかくにんします。"
+    romaji = "tbd"
+    english = "After submitting tax documents, I will confirm."
+
+  [[activities.options]]
+  id = "opt-distractor-2"
+  isCorrect = false
+  feedback = "This is just a simple statement without showing the sequence."
+
+    [activities.options.choice]
+    kanji = "税務書類を提出します。"
+    hiragana = "ぜいむしょるいをていさんします。"
+    romaji = "tbd"
+    english = "I will submit tax documents."
+
+[[activities]]
+id = "n3-28-tax-deadline-dialogue"
+type = "dialogue_branch"
+prompt = "You are asking about tax document deadlines. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "税務書類の提出期限はいつですか。"
+    hiragana = "ぜいむしょるいのていさんきげんはいつですか。"
+    romaji = "zeimusyorui no teisan kigen wa itsu desu ka."
+    english = "When is the deadline for submitting tax documents?"
+
+    [[activities.nodes.choices]]
+    id = "choice-deadline"
+    feedback = "Excellent! You're asking about both deadline and processing time."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "税務書類の提出期限はいつですか。時間がかかりますか。"
+      hiragana = "ぜいむしょるいのていさんきげんはいつですか。じかんがかかりますか。"
+      romaji = "zeimusyorui no teisan kigen wa itsu desu ka. jikan ga kakarimasu ka."
+      english = "When is the deadline for submitting tax documents? Does it take time?"
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 20
+
+    [[activities.nodes.choices]]
+    id = "choice-fee"
+    feedback = "Good! You're asking about permissions."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "税務書類を添付してもいいです。"
+      hiragana = "ぜいむしょるいをてんぷしてもいいです。"
+      romaji = "zeimusyorui wo tenpu shite mo ii desu."
+      english = "It is okay to attach tax documents."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Tax professional"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "税務書類の提出期限は3月15日です。処理に時間がかかります。"
+    hiragana = "ぜいむしょるいのていさんきげんはさんがつじゅうごにちです。しょりにじかんがかかります。"
+    romaji = "zeimusyorui no teisan kigen wa sangatsu jūgo nichi desu. shori ni jikan ga kakarimasu."
+    english = "The deadline for submitting tax documents is March 15th. It takes time to process."
+
+[[activities]]
+id = "n3-28-tax-process-sb"
+type = "sentence_builder"
+prompt = 'Build a sentence meaning "Tax documents must be submitted."'
+solutionTokenIds = [ "tax-documents-wo", "teisan-suru-hitsuyou-ga-arimasu" ]
+feedback = "Perfect! This uses the ～する必要があります pattern correctly."
+
+  [activities.target]
+  kanji = "税務書類を提出する必要があります。"
+  hiragana = "ぜいむしょるいをていさんするひつようがあります。"
+  romaji = "tbd"
+  english = "Tax documents must be submitted."
+
+  [[activities.tokens]]
+  id = "tax-documents-wo"
+
+    [activities.tokens.line]
+    kanji = "税務書類を"
+    hiragana = "ぜいむしょるいを"
+    romaji = "tbd"
+    english = "tax documents (object)"
+
+  [[activities.tokens]]
+  id = "teisan-suru-hitsuyou-ga-arimasu"
+
+    [activities.tokens.line]
+    kanji = "提出する必要があります。"
+    hiragana = "ていさんするひつようがあります。"
+    romaji = "tbd"
+    english = "must be submitted"
+
+[[activities]]
+id = "n3-28-tax-document-rm"
+type = "reading_matrix"
+prompt = "Match the terms with their descriptions."
+
+  [[activities.passage]]
+  kanji = "税務書類を偽造してはいけません。"
+  hiragana = "ぜいむしょるいをにがそうしてはいけません。"
+  romaji = "tbd"
+  english = "You must not forge tax documents."
+
+  [[activities.passage]]
+  kanji = "税務書類を提出する必要があります。"
+  hiragana = "ぜいむしょるいをていさんするひつようがあります。"
+  romaji = "tbd"
+  english = "Tax documents must be submitted."
+
+  [[activities.passage]]
+  kanji = "税務書類を提出した後から、確認します。"
+  hiragana = "ぜいむしょるいをていさんしたあとから、かくにんします。"
+  romaji = "tbd"
+  english = "After submitting tax documents, I will confirm."
+
+  [[activities.passage]]
+  kanji = "税務書類を添付してもいいです。"
+  hiragana = "ぜいむしょるいをてんぷしてもいいです。"
+  romaji = "tbd"
+  english = "It is okay to attach tax documents."
+
+  [[activities.questions]]
+  id = "q-prohibition"
+  prompt = "Which term refers to prohibition?"
+
+    [activities.questions.line]
+    kanji = "税務書類を偽造してはいけません。"
+    hiragana = "ぜいむしょるいをにがそうしてはいけません。"
+    romaji = "tbd"
+    english = "You must not forge tax documents."
+
+    [[activities.questions.options]]
+    id = "opt-prohibition"
+    isCorrect = true
+    feedback = "Correct! This expresses prohibition."
+
+      [activities.questions.options.choice]
+      kanji = "税務書類を偽造してはいけません。"
+      hiragana = "ぜいむしょるいをにがそうしてはいけません。"
+      romaji = "tbd"
+      english = "You must not forge tax documents."
+
+    [[activities.questions.options]]
+    id = "opt-permission"
+    isCorrect = false
+    feedback = "This expresses permission, not prohibition."
+
+      [activities.questions.options.choice]
+      kanji = "税務書類を添付してもいいです。"
+      hiragana = "ぜいむしょるいをてんぷしてもいいです。"
+      romaji = "tbd"
+      english = "It is okay to attach tax documents."
+
+  [[activities.questions]]
+  id = "q-submission"
+  prompt = "Which term refers to submission?"
+
+    [activities.questions.line]
+    kanji = "税務書類を提出する必要があります。"
+    hiragana = "ぜいむしょるいをていさんするひつようがあります。"
+    romaji = "tbd"
+    english = "Tax documents must be submitted."
+
+    [[activities.questions.options]]
+    id = "opt-submission"
+    isCorrect = true
+    feedback = "Correct! This refers to the act of submitting."
+
+      [activities.questions.options.choice]
+      kanji = "税務書類を提出する必要があります。"
+      hiragana = "ぜいむしょるいをていさんするひつようがあります。"
+      romaji = "tbd"
+      english = "Tax documents must be submitted."
+
+    [[activities.questions.options]]
+    id = "opt-confirmation"
+    isCorrect = false
+    feedback = "This refers to confirmation after submission, not the submission itself."
+
+      [activities.questions.options.choice]
+      kanji = "税務書類を提出した後から、確認します。"
+      hiragana = "ぜいむしょるいをていさんしたあとから、かくにんします。"
+      romaji = "tbd"
+      english = "After submitting tax documents, I will confirm."
+
+[[activities]]
+id = "n3-28-tax-document-request-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Tax documents [gap] to submit)."
+
+  [activities.target]
+  kanji = "税務書類を提出する必要があります。"
+  hiragana = "ぜいむしょるいをていさんするひつようがあります。"
+  romaji = "tbd"
+  english = "Tax documents must be submitted."
+
+  [activities.beforeGap]
+  kanji = "税務書類"
+  hiragana = "ぜいむしょるい"
+  romaji = "tbd"
+  english = "tax documents"
+
+  [activities.afterGap]
+  kanji = "を提出する必要があります。"
+  hiragana = "をていさんするひつようがあります。"
+  romaji = "tbd"
+  english = "submit (requirement)"
+
+  [[activities.choices]]
+  id = "n3-28-tax-document-request-ps-choice-0"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object of submission."
+  feedback = "Correct! The tax documents are the object being submitted."
+
+  [[activities.choices]]
+  id = "n3-28-tax-document-request-ps-choice-1"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is submitting, not what is being submitted."
+
+  [[activities.choices]]
+  id = "n3-28-tax-document-request-ps-choice-2"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に marks direction or target."
+  feedback = "Incorrect. に would indicate direction or target of submission."
+
+[[activities]]
+id = "n3-28-tax-requirement-mc"
+type = "multiple_choice"
+prompt = "What does ～てはいけません indicate?"
+
+  [[activities.options]]
+  id = "opt-prohibition"
+  isCorrect = true
+  feedback = "Correct! ～てはいけません indicates something that must not be done."
+
+    [activities.options.choice]
+    kanji = "禁止"
+    hiragana = "禁止"
+    romaji = "tbd"
+    english = "prohibition"
+
+  [[activities.options]]
+  id = "opt-permission"
+  isCorrect = false
+  feedback = "This indicates permission, not prohibition."
+
+    [activities.options.choice]
+    kanji = "許可"
+    hiragana = "許可"
+    romaji = "tbd"
+    english = "permission"
+
+  [[activities.options]]
+  id = "opt-obligation"
+  isCorrect = false
+  feedback = "This would be ～なければなりません, not ～てはいけません."
+
+    [activities.options.choice]
+    kanji = "义务"
+    hiragana = "ぎむ"
+    romaji = "tbd"
+    english = "obligation"
+
+[[activities]]
+id = "n3-28-tax-confirmation-dialogue"
+type = "dialogue_branch"
+prompt = "You're confirming tax document details with a professional. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "税務書類の内容を確認してください。"
+    hiragana = "ぜいむしょるいのないようをかくにんしてください。"
+    romaji = "zeimusyorui no naiyou wo kakunin shite kudasai."
+    english = "Please confirm the content of the tax documents."
+
+    [[activities.nodes.choices]]
+    id = "choice-check-content"
+    feedback = "Excellent! You're checking multiple aspects of the documents."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "税務書類の内容を確認してください。手数料を確認してください。"
+      hiragana = "ぜいむしょるいのないようをかくにんしてください。てすうりょうをかくにんしてください。"
+      romaji = "zeimusyorui no naiyou wo kakunin shite kudasai. tesuryō wo kakunin shite kudasai."
+      english = "Please confirm the content of the tax documents. Please confirm the fee."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 20
+
+    [[activities.nodes.choices]]
+    id = "choice-check-deadline"
+    feedback = "Good! You're checking the deadline."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "税務書類の提出期限はいつですか。"
+      hiragana = "ぜいむしょるいのていさんきげんはいつですか。"
+      romaji = "zeimusyorui no teisan kigen wa itsu desu ka."
+      english = "When is the deadline for submitting tax documents?"
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Tax professional"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "内容は問題ありません。期限は3月15日です。"
+    hiragana = "ないようはもんだいありません。きげんはさんがつじゅうごにちです。"
+    romaji = "naiyou wa mondai arimasen. kigen wa sangatsu jūgo nichi desu."
+    english = "The content is fine. The deadline is March 15th."
+
+[[grammarDetails]]
+pattern = "～てはいけません"
+meaning = "Used to express that an action is not allowed or forbidden."
+
+  [grammarDetails.example]
+  kanji = "税務書類を偽造してはいけません。"
+  hiragana = "ぜいむしょるいをにがそうしてはいけません。"
+  romaji = "tbd"
+  english = "You must not forge tax documents."
+
+[[grammarDetails]]
+pattern = "～てから"
+meaning = "Indicates that one action happens after another action."
+
+  [grammarDetails.example]
+  kanji = "税務書類を提出した後から、確認します。"
+  hiragana = "ぜいむしょるいをていさんしたあとから、かくにんします。"
+  romaji = "tbd"
+  english = "After submitting tax documents, I will confirm."
+
+[[grammarDetails]]
+pattern = "～てもいいです"
+meaning = "Indicates permission to do something."
+
+  [grammarDetails.example]
+  kanji = "税務書類を添付してもいいです。"
+  hiragana = "ぜいむしょるいをてんぷしてもいいです。"
+  romaji = "tbd"
+  english = "It is okay to attach tax documents."
+
+[[practiceLines]]
+kanji = "税務書類を偽造してはいけません。"
+hiragana = "ぜいむしょるいをにがそうしてはいけません。"
+romaji = "tbd"
+english = "You must not forge tax documents."
+
+[[practiceLines]]
+kanji = "税務書類を提出した後から、確認します。"
+hiragana = "ぜいむしょるいをていさんしたあとから、かくにんします。"
+romaji = "tbd"
+english = "After submitting tax documents, I will confirm."
+
+[[practiceLines]]
+kanji = "税務書類を添付してもいいです。"
+hiragana = "ぜいむしょるいをてんぷしてもいいです。"
+romaji = "tbd"
+english = "It is okay to attach tax documents."
+
+[[practiceLines]]
+kanji = "税務署に相談してください。"
+hiragana = "ぜいむしょにそうだんしてください。"
+romaji = "tbd"
+english = "Please consult with the tax office."
+
+[[practiceLines]]
+kanji = "税金の計算方法を教えてください。"
+hiragana = "ぜいきんのけいさんにほうほうをおしえてください。"
+romaji = "tbd"
+english = "Please teach me the method of tax calculation."
+
+[[practiceLines]]
+kanji = "税率はどのくらいですか。"
+hiragana = "ぜいりつはどのくらいですか。"
+romaji = "tbd"
+english = "What is the tax rate?"
+
+[[practiceLines]]
+kanji = "税務書類の提出期限はいつですか。"
+hiragana = "ぜいむしょるいのていさんきげんはいつですか。"
+romaji = "tbd"
+english = "When is the deadline for submitting tax documents?"
+
+[[practiceLines]]
+kanji = "税務書類の内容を確認してください。"
+hiragana = "ぜいむしょるいのないようをかくにんしてください。"
+romaji = "tbd"
+english = "Please confirm the content of the tax documents."
+
+[[practiceLines]]
+kanji = "税務書類の形式を教えてください。"
+hiragana = "ぜいむしょるいのけいしきをおしえてください。"
+romaji = "tbd"
+english = "Please teach me the format of tax documents."
+
+[[practiceLines]]
+kanji = "税務書類の種類を教えてください。"
+hiragana = "ぜいむしょるいのしゅるいをおしえてください。"
+romaji = "tbd"
+english = "Please teach me the types of tax documents."
+
+[[practiceLines]]
+kanji = "税務署の業務時間を教えてください。"
+hiragana = "ぜいむしょのぎょうむじかんを教えてください。"
+romaji = "tbd"
+english = "Please teach me the working hours of the tax office."
+
+[[practiceLines]]
+kanji = "税務書類の申請手続きを教えてください。"
+hiragana = "ぜいむしょるいのしんせいてつづきを教えてください。"
+romaji = "tbd"
+english = "Please teach me the application procedures for tax documents."
+
+[[practiceLines]]
+kanji = "税務書類を提出する必要があります。"
+hiragana = "ぜいむしょるいをていさんするひつようがあります。"
+romaji = "tbd"
+english = "Tax documents must be submitted."
+
+[[practiceLines]]
+kanji = "税務書類を準備する必要があります。"
+hiragana = "ぜいむしょるいをじゅんびするひつようがあります。"
+romaji = "tbd"
+english = "Tax documents must be prepared."
+
+[[practiceLines]]
+kanji = "税務書類の必要性について確認してください。"
+hiragana = "ぜいむしょるいのひつようせいについてかくにんしてください。"
+romaji = "tbd"
+english = "Please confirm the necessity of tax documents."
+
+[[practiceLines]]
+kanji = "税務書類の記載内容について確認してください。"
+hiragana = "ぜいむしょるいのきさいないようについてかくにんしてください。"
+romaji = "tbd"
+english = "Please confirm the content recorded in the tax documents."
+
+[[practiceLines]]
+kanji = "税務書類の添付について確認してください。"
+hiragana = "ぜいむしょるいのてんぷについてかくにんしてください。"
+romaji = "tbd"
+english = "Please confirm about the attachment of tax documents."
+
+[[practiceLines]]
+kanji = "税務書類の提出を延期してもいいです。"
+hiragana = "ぜいむしょるいのていさんをえんきしてもいいです。"
+romaji = "tbd"
+english = "It is okay to postpone the submission of tax documents."
+
+[[practiceLines]]
+kanji = "税務書類の提出を遅らせてもいいです。"
+hiragana = "ぜいむしょるいのていさんをおくれてもいいです。"
+romaji = "tbd"
+english = "It is okay to submit tax documents late."
+
+[[practiceLines]]
+kanji = "税務書類を提出した後、確認します。"
+hiragana = "ぜいむしょるいをていさんしたあと、かくにんします。"
+romaji = "tbd"
+english = "After submitting tax documents, I will confirm."
+
+[[practiceLines]]
+kanji = "税務書類を提出した後から、確認します。"
+hiragana = "ぜいむしょるいをていさんしたあとから、かくにんします。"
+romaji = "tbd"
+english = "After submitting tax documents, I will confirm."
+
+[[practiceLines]]
+kanji = "税務書類を提出してから確認します。"
+hiragana = "ぜいむしょるいをていさんしてからかくにんします。"
+romaji = "tbd"
+english = "After submitting tax documents, I will confirm."
+
+[[practiceLines]]
+kanji = "税務書類の提出の際に確認してください。"
+hiragana = "ぜいむしょるいのていさんのさいにかくにんしてください。"
+romaji = "tbd"
+english = "Please confirm when submitting tax documents."
+
+[[practiceLines]]
+kanji = "税務書類の提出の際には確認してください。"
+hiragana = "ぜいむしょるいのていさんのさいにはかくにんしてください。"
+romaji = "tbd"
+english = "Please confirm when submitting tax documents."
+
+[[practiceLines]]
+kanji = "税務書類の提出に際して確認してください。"
+hiragana = "ぜいむしょるいのていさんにさいしてかくにんしてください。"
+romaji = "tbd"
+english = "Please confirm upon submission of tax documents."
+
+[[practiceLines]]
+kanji = "税務書類の提出に際しては確認してください。"
+hiragana = "ぜいむしょるいのていさんにさいしてはかくにんしてください。"
+romaji = "tbd"
+english = "Please confirm upon submission of tax documents."
+
+[[practiceLines]]
+kanji = "税務書類の提出に際して、確認してください。"
+hiragana = "ぜいむしょるいのていさんにさいして、かくにんしてください。"
+romaji = "tbd"
+english = "Please confirm upon submission of tax documents."
+
+[[practiceLines]]
+kanji = "税務書類の提出に際しては、確認してください。"
+hiragana = "ぜいむしょるいのていさんにさいしては、かくにんしてください。"
+romaji = "tbd"
+english = "Please confirm upon submission of tax documents."

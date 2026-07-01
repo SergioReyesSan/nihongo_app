@@ -1,0 +1,600 @@
+id = "N5-43"
+level = "N5"
+title = "Train Transfers (乗り換え)"
+scenario = "You are navigating a complex train network and need to change lines."
+canDoStatements = [
+  "Understand terms related to transferring trains.",
+  "Identify which line to transfer to."
+]
+culturalNotes = [
+  "Train transfer information is often displayed on digital screens at every platform, showing the next arriving train and its destination."
+]
+grammarPoints = [ "～で乗り換えます", "～に乗り換えます" ]
+
+[[vocabulary]]
+kanji = "乗り換え"
+hiragana = "のりかえ"
+romaji = "norikae"
+english = "transfer"
+
+[[vocabulary]]
+kanji = "線"
+hiragana = "せん"
+romaji = "sen"
+english = "line"
+
+[[vocabulary]]
+kanji = "次"
+hiragana = "つぎ"
+romaji = "tsugi"
+english = "next"
+
+[[vocabulary]]
+kanji = "駅"
+hiragana = "えき"
+romaji = "eki"
+english = "station"
+
+[[vocabulary]]
+kanji = "早い"
+hiragana = "はやい"
+romaji = "hayai"
+english = "fast / early"
+
+[[vocabulary]]
+kanji = "遅い"
+hiragana = "おそい"
+romaji = "osoi"
+english = "slow / late"
+
+[[vocabulary]]
+kanji = "山手線"
+hiragana = "やまのてせん"
+romaji = "yamanotesen"
+english = "Yamanote Line"
+
+[[vocabulary]]
+kanji = "地下鉄"
+hiragana = "ちかてつ"
+romaji = "chikatetsu"
+english = "subway"
+
+[[vocabulary]]
+kanji = "窓口"
+hiragana = "まどぐち"
+romaji = "madoguchi"
+english = "ticket window"
+
+[[vocabulary]]
+kanji = "切符"
+hiragana = "きっぷ"
+romaji = "kippu"
+english = "ticket"
+
+[[vocabulary]]
+kanji = "階段"
+hiragana = "かいだん"
+romaji = "kaidan"
+english = "stairs"
+
+[[vocabulary]]
+kanji = "エスカレーター"
+hiragana = "えすかれーたー"
+romaji = "esukareetaa"
+english = "escalator"
+
+[[vocabulary]]
+kanji = "改札"
+hiragana = "かいさつ"
+romaji = "kaisatsu"
+english = "ticket gate"
+
+[[vocabulary]]
+kanji = "プラットホーム"
+hiragana = "プラットホーム"
+romaji = "purattohoomu"
+english = "platform"
+
+[[vocabulary]]
+kanji = "どこ"
+hiragana = "どこ"
+romaji = "doko"
+english = "where"
+
+[[vocabulary]]
+kanji = "いつ"
+hiragana = "いつ"
+romaji = "itsu"
+english = "when"
+
+[[vocabulary]]
+kanji = "何時"
+hiragana = "なんじ"
+romaji = "nanji"
+english = "what time"
+
+[[vocabulary]]
+kanji = "電車"
+hiragana = "でんしゃ"
+romaji = "densha"
+english = "train"
+
+[[activities]]
+id = "n5-43-transfer-choice"
+type = "multiple_choice"
+prompt = 'Which sentence correctly says "I will transfer at the station"?'
+
+  [[activities.options]]
+  id = "correct-de"
+  isCorrect = true
+  feedback = 'Correct! "de" is the particle for the location of an action.'
+
+    [activities.options.choice]
+    kanji = "駅で乗り換えます。"
+    hiragana = "えきでのりかえます。"
+    romaji = "eki de norikae masu."
+    english = "I will transfer at the station."
+
+  [[activities.options]]
+  id = "wrong-ni"
+  isCorrect = false
+  feedback = 'Incorrect. "ni" would mean you are transferring "to" the station, but you are transferring "at" the station.'
+
+    [activities.options.choice]
+    kanji = "駅に乗り換えます。"
+    hiragana = "えきにのりかえます。"
+    romaji = "eki ni norikae masu."
+    english = "I will transfer to the station."
+
+[[activities]]
+id = "n5-43-subway-builder"
+type = "sentence_builder"
+prompt = 'Build_ the sentence "I will transfer via the subway."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "地下鉄で乗り換えます。"
+  hiragana = "ちかてつでのりかえます。"
+  romaji = "chikatetsu de norikae masu."
+  english = "I will transfer via the subway."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "地下鉄で"
+    hiragana = "ちかてつで"
+    romaji = "chikatetsu de"
+    english = "via the subway"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "乗り換えます"
+    hiragana = "のりかえます"
+    romaji = "norikae masu"
+    english = "transfer"
+
+[[activities]]
+id = "n5-43-ticket-gate-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that says "Where is the ticket gate?"'
+
+  [[activities.options]]
+  id = "n5-43-gate-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "改札はどこですか。"
+    hiragana = "かいさつはどこですか。"
+    romaji = "kaisatsu hadokodesuka."
+    english = "Where is the ticket gate?"
+
+  [[activities.options]]
+  id = "n5-43-gate-distractor-1"
+  isCorrect = false
+  feedback = "This is a statement, not a question."
+
+    [activities.options.choice]
+    kanji = "改札があります。"
+    hiragana = "かいさつがあります。"
+    romaji = "kaisatsu gaarimasu."
+    english = "There is a ticket gate."
+
+  [[activities.options]]
+  id = "n5-43-gate-distractor-2"
+  isCorrect = false
+  feedback = "Incorrect particle."
+
+    [activities.options.choice]
+    kanji = "改札をどこですか。"
+    hiragana = "かいさつをどこですか。"
+    romaji = "kaisatsu wodokodesuka."
+    english = "Where is the ticket gate (object)?"
+
+[[activities]]
+id = "n5-43-next-train-builder"
+type = "sentence_builder"
+prompt = 'Build_ the sentence "When is the next train?"'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "次の電車はいつですか。"
+  hiragana = "つぎのでんしゃはいつですか。"
+  romaji = "tsugino densha haitsudesuka."
+  english = "When is the next train?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "次の電車は"
+    hiragana = "つぎのでんしゃは"
+    romaji = "tsugino densha ha"
+    english = "the next train is"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "いつですか。"
+    hiragana = "いつですか。"
+    romaji = "itsudesuka."
+    english = "when?"
+
+[[activities]]
+id = "n5-43-ticket-choice"
+type = "multiple_choice"
+prompt = 'Choose "I buy a ticket."'
+
+  [[activities.options]]
+  id = "n5-43-ticket-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "切符を買います。"
+    hiragana = "きっぷをかいます。"
+    romaji = "kippu wo kai masu."
+    english = "I buy a ticket."
+
+  [[activities.options]]
+  id = "n5-43-ticket-distractor-1"
+  isCorrect = false
+  feedback = "This asks for the location."
+
+    [activities.options.choice]
+    kanji = "切符はどこですか。"
+    hiragana = "きっぷはどこですか。"
+    romaji = "kippu hadokodesuka."
+    english = "Where is the ticket?"
+
+  [[activities.options]]
+  id = "n5-43-ticket-distractor-2"
+  isCorrect = false
+  feedback = "Incorrect particle."
+
+    [activities.options.choice]
+    kanji = "切符をあります。"
+    hiragana = "きっぷをあります。"
+    romaji = "kippu woarimasu."
+    english = "There is a ticket (incorrect particle)."
+
+[[activities]]
+id = "n5-43-stairs-builder"
+type = "sentence_builder"
+prompt = 'Build_ the sentence "I go by stairs."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "階段で行きます。"
+  hiragana = "かいだんでいきます。"
+  romaji = "kaidan de iki masu."
+  english = "I go by stairs."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "階段で"
+    hiragana = "かいだんで"
+    romaji = "kaidan de"
+    english = "by stairs"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "行きます。"
+    hiragana = "いきます。"
+    romaji = "iki masu."
+    english = "go."
+
+[[activities]]
+id = "n5-43-escalator-choice"
+type = "multiple_choice"
+prompt = 'Which one says "Where is the escalator?"'
+
+  [[activities.options]]
+  id = "n5-43-esc-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "エスカレーターはどこですか。"
+    hiragana = "えすかれーたーはどこですか。"
+    romaji = "esukareetaa hadokodesuka."
+    english = "Where is the escalator?"
+
+  [[activities.options]]
+  id = "n5-43-esc-distractor-1"
+  isCorrect = false
+  feedback = "This is a statement."
+
+    [activities.options.choice]
+    kanji = "エスカレーターがあります。"
+    hiragana = "えすかれーたーがあります。"
+    romaji = "esukareetaa gaarimasu."
+    english = "There is an escalator."
+
+  [[activities.options]]
+  id = "n5-43-esc-distractor-2"
+  isCorrect = false
+  feedback = "That is unlikely!"
+
+    [activities.options.choice]
+    kanji = "エスカレーターを買います。"
+    hiragana = "えすかれーたーをかいます。"
+    romaji = "esukareetaa wo kai masu."
+    english = "I buy an escalator."
+
+[[activities]]
+id = "n5-43-yamanote-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle."
+
+  [activities.target]
+  kanji = "山手線に乗り換えます。"
+  hiragana = "やまのてせんにのりかえます。"
+  romaji = "yamanotesen ni norikae masu."
+  english = "I will transfer to the Yamanote Line."
+
+  [activities.beforeGap]
+  kanji = "山手線"
+  hiragana = "やまのてせん"
+  romaji = "yamanotesen"
+  english = "Yamanote Line"
+
+  [activities.afterGap]
+  kanji = "乗り換えます。"
+  hiragana = "のりかえます。"
+  romaji = "norikae masu."
+  english = "transfer."
+
+  [[activities.choices]]
+  id = "n5-43-sniper-ni"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "に marks the destination/line."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n5-43-sniper-de"
+  particle = "で"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "で marks the location of action."
+  feedback = "Not quite."
+
+  [[activities.choices]]
+  id = "n5-43-sniper-o"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the direct object."
+  feedback = "Try again."
+
+[[activities]]
+id = "n5-43-window-choice"
+type = "multiple_choice"
+prompt = 'Choose "Where is the ticket window?"'
+
+  [[activities.options]]
+  id = "n5-43-window-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "窓口はどこですか。"
+    hiragana = "まどぐちはどこですか。"
+    romaji = "madoguchi hadokodesuka."
+    english = "Where is the ticket window?"
+
+  [[activities.options]]
+  id = "n5-43-window-distractor-1"
+  isCorrect = false
+  feedback = "This is a statement."
+
+    [activities.options.choice]
+    kanji = "窓口があります。"
+    hiragana = "まどぐちがあります。"
+    romaji = "madoguchi gaarimasu."
+    english = "There is a ticket window."
+
+  [[activities.options]]
+  id = "n5-43-window-distractor-2"
+  isCorrect = false
+  feedback = "That is strange!"
+
+    [activities.options.choice]
+    kanji = "窓口を買います。"
+    hiragana = "まどぐちをかいます。"
+    romaji = "madoguchi wo kai masu."
+    english = "I buy a ticket window."
+
+[[activities]]
+id = "n5-43-arrival-time-builder"
+type = "sentence_builder"
+prompt = 'Build_ the sentence "What time do you arrive?"'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "何時に着きますか。"
+  hiragana = "なんじにつきますか。"
+  romaji = "nanji ni tsuki masuka."
+  english = "What time do you arrive?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "何時に"
+    hiragana = "なんじに"
+    romaji = "nanji ni"
+    english = "what time"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "着きますか。"
+    hiragana = "つきますか。"
+    romaji = "tsuki masuka."
+    english = "arrive?"
+
+[[activities]]
+id = "n5-43-platform-choice"
+type = "multiple_choice"
+prompt = 'Choose "Where is the platform?"'
+
+  [[activities.options]]
+  id = "n5-43-platform-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "プラットホームはどこですか。"
+    hiragana = "プラットホームはどこですか。"
+    romaji = "purattohoomu hadokodesuka."
+    english = "Where is the platform?"
+
+  [[activities.options]]
+  id = "n5-43-platform-distractor-1"
+  isCorrect = false
+  feedback = "This is a statement."
+
+    [activities.options.choice]
+    kanji = "プラットホームがあります。"
+    hiragana = "プラットホームがあります。"
+    romaji = "purattohoomu gaarimasu."
+    english = "There is a platform."
+
+  [[activities.options]]
+  id = "n5-43-platform-distractor-2"
+  isCorrect = false
+  feedback = "That is not possible!"
+
+    [activities.options.choice]
+    kanji = "プラットホームを買います。"
+    hiragana = "プラットホームをかいます。"
+    romaji = "purattohoomu wo kai masu."
+    english = "I buy a platform."
+
+[[grammarDetails]]
+pattern = "～で乗り換えます"
+meaning = 'Specifies the location where the transfer happens using the particle "de".'
+
+  [grammarDetails.example]
+  kanji = "新宿駅で乗り換えます。"
+  hiragana = "しんじゅくえきでのりかえます。"
+  romaji = "shinjukueki de norikae masu."
+  english = "I will transfer at Shinjuku Station."
+
+[[grammarDetails]]
+pattern = "～に乗り換えます"
+meaning = "Specifies the line you are transferring to."
+
+  [grammarDetails.example]
+  kanji = "山手線に乗り換えます。"
+  hiragana = "やまのてせんにのりかえます。"
+  romaji = "yamanotesen ni norikae masu."
+  english = "I will transfer to the Yamanote Line."
+
+[[practiceLines]]
+kanji = "次の駅で乗り換えます。"
+hiragana = "つぎのえきでのりかえます。"
+romaji = "tsugino eki de norikae masu."
+english = "I will transfer at the next station."
+
+[[practiceLines]]
+kanji = "山手線に乗り換えます。"
+hiragana = "やまのてせんにのりかえます。"
+romaji = "yamanotesen ni norikae masu."
+english = "I will transfer to the Yamanote Line."
+
+[[practiceLines]]
+kanji = "地下鉄で乗り換えます。"
+hiragana = "ちかてつでのりかえます。"
+romaji = "chikatetsu de norikae masu."
+english = "I will transfer via the subway."
+
+[[practiceLines]]
+kanji = "改札はどこですか。"
+hiragana = "かいさつはどこですか。"
+romaji = "kaisatsu hadokodesuka."
+english = "Where is the ticket gate?"
+
+[[practiceLines]]
+kanji = "次の電車はいつですか。"
+hiragana = "つぎのでんしゃはいつですか。"
+romaji = "tsugino densha haitsudesuka."
+english = "When is the next train?"
+
+[[practiceLines]]
+kanji = "切符を買います。"
+hiragana = "きっぷをかいます。"
+romaji = "kippu wo kai masu."
+english = "I buy a ticket."
+
+[[practiceLines]]
+kanji = "階段で行きます。"
+hiragana = "かいだんでいきます。"
+romaji = "kaidan de iki masu."
+english = "I go by stairs."
+
+[[practiceLines]]
+kanji = "エスカレーターはどこですか。"
+hiragana = "えすかれーたーはどこですか。"
+romaji = "esukareetaa hadokodesuka."
+english = "Where is the escalator?"
+
+[[practiceLines]]
+kanji = "山手線はどこですか。"
+hiragana = "やまのてせんはどこですか。"
+romaji = "yamanotesen hadokodesuka."
+english = "Where is the Yamanote Line?"
+
+[[practiceLines]]
+kanji = "窓口はどこですか。"
+hiragana = "まどぐちはどこですか。"
+romaji = "madoguchi hadokodesuka."
+english = "Where is the ticket window?"
+
+[[practiceLines]]
+kanji = "何時に着きますか。"
+hiragana = "なんじにつきますか。"
+romaji = "nanji ni tsuki masuka."
+english = "What time do you arrive?"
+
+[[practiceLines]]
+kanji = "プラットホームはどこですか。"
+hiragana = "プラットホームはどこですか。"
+romaji = "purattohoomu hadokodesuka."
+english = "Where is the platform?"

@@ -1,0 +1,549 @@
+id = "N4-57"
+level = "N4"
+title = "Conditional Advice (条件付きの助言)"
+scenario = "Providing advice or suggestions that depend on a specific condition, typically using the 'もし～たら' (if...) pattern."
+canDoStatements = [
+  "Use 'もし～たら' to suggest actions based on a hypothetical condition.",
+  "Give advice regarding health, weather, or time-sensitive situations.",
+  "Use '場合' (baai) for more formal conditional situations."
+]
+culturalNotes = [
+  "When giving advice in Japanese, it's important to use polite forms like '～てください' to avoid sounding too commanding, especially when using conditional 'if' statements."
+]
+grammarPoints = [ "もし～たら" ]
+
+[[vocabulary]]
+kanji = "もし"
+hiragana = "もし"
+romaji = "tbd"
+english = "if"
+
+[[vocabulary]]
+kanji = "雨"
+hiragana = "あめ"
+romaji = "tbd"
+english = "rain"
+
+[[vocabulary]]
+kanji = "傘"
+hiragana = "かさ"
+romaji = "tbd"
+english = "umbrella"
+
+[[vocabulary]]
+kanji = "風邪"
+hiragana = "かぜ"
+romaji = "tbd"
+english = "cold"
+
+[[vocabulary]]
+kanji = "病院"
+hiragana = "びょういん"
+romaji = "tbd"
+english = "hospital"
+
+[[vocabulary]]
+kanji = "時間"
+hiragana = "じかん"
+romaji = "tbd"
+english = "time"
+
+[[vocabulary]]
+kanji = "困る"
+hiragana = "こまる"
+romaji = "tbd"
+english = "to be troubled/in trouble"
+
+[[vocabulary]]
+kanji = "連絡"
+hiragana = "れんらく"
+romaji = "tbd"
+english = "contact"
+
+[[vocabulary]]
+kanji = "具合"
+hiragana = "ぐあい"
+romaji = "tbd"
+english = "condition/health"
+
+[[vocabulary]]
+kanji = "休む"
+hiragana = "やすむ"
+romaji = "tbd"
+english = "to rest"
+
+[[vocabulary]]
+kanji = "場合"
+hiragana = "ばあい"
+romaji = "tbd"
+english = "case/situation"
+
+[[vocabulary]]
+kanji = "遅れる"
+hiragana = "おくれる"
+romaji = "tbd"
+english = "to be late"
+
+[[activities]]
+id = "n4-57-rain-builder"
+type = "sentence_builder"
+prompt = 'Build_ "If it rains, please take an umbrella."'
+solutionTokenIds = [ "moshi-ame-ga", "futtara-kasa-o", "motte-itte-kudasai" ]
+feedback = "Correct! Using 'もし～たら' for conditional advice."
+
+  [activities.target]
+  kanji = "もし雨が降ったら、傘を持っていってください。"
+  hiragana = "もしあめがふったら、かさをもっていってください。"
+  romaji = "tbd"
+  english = "If it rains, please take an umbrella."
+
+  [[activities.tokens]]
+  id = "moshi-ame-ga"
+
+    [activities.tokens.line]
+    kanji = "もし雨が"
+    hiragana = "もしあめが"
+    romaji = "tbd"
+    english = "if rain"
+
+  [[activities.tokens]]
+  id = "futtara-kasa-o"
+
+    [activities.tokens.line]
+    kanji = "降ったら、傘を"
+    hiragana = "ふったら、かさを"
+    romaji = "tbd"
+    english = "if it rains, (and) umbrella (object)"
+
+  [[activities.tokens]]
+  id = "motte-itte-kudasai"
+
+    [activities.tokens.line]
+    kanji = "持っていってください。"
+    hiragana = "もっていってください。"
+    romaji = "tbd"
+    english = "please take (with you)."
+
+[[activities]]
+id = "n4-57-cold-builder"
+type = "sentence_builder"
+prompt = 'Build_ "If you catch a cold, please go to the hospital."'
+solutionTokenIds = [ "kaze-o-hiitara", "byouin-e-itte", "kudasai" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "風邪をひいたら、病院へ行ってください。"
+  hiragana = "かぜをひいたら、びょういんへいってください。"
+  romaji = "tbd"
+  english = "If you catch a cold, please go to the hospital."
+
+  [[activities.tokens]]
+  id = "kaze-o-hiitara"
+
+    [activities.tokens.line]
+    kanji = "風邪をひいたら、"
+    hiragana = "かぜをひいたら、"
+    romaji = "tbd"
+    english = "if you catch a cold,"
+
+  [[activities.tokens]]
+  id = "byouin-e-itte"
+
+    [activities.tokens.line]
+    kanji = "病院へ行って"
+    hiragana = "びょういんへいって"
+    romaji = "tbd"
+    english = "to the hospital go"
+
+  [[activities.tokens]]
+  id = "kudasai"
+
+    [activities.tokens.line]
+    kanji = "ください。"
+    hiragana = "ください。"
+    romaji = "tbd"
+    english = "please."
+
+[[activities]]
+id = "n4-57-conditional-choice"
+type = "multiple_choice"
+prompt = "Which particle/form completes the conditional 'If it rains...'?"
+
+  [[activities.options]]
+  id = "n4-57-conditional-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "雨が降ったら"
+    hiragana = "あめがふったら"
+    romaji = "tbd"
+    english = "if it rains"
+
+  [[activities.options]]
+  id = "n4-57-conditional-distractor-1"
+  isCorrect = false
+  feedback = "This is a simple statement, not a conditional."
+
+    [activities.options.choice]
+    kanji = "雨が降ります"
+    hiragana = "あめがふります"
+    romaji = "tbd"
+    english = "it rains"
+
+  [[activities.options]]
+  id = "n4-57-conditional-distractor-2"
+  isCorrect = false
+  feedback = "This is the te-form, not the conditional 'tara' form."
+
+    [activities.options.choice]
+    kanji = "雨が降って"
+    hiragana = "あめがふって"
+    romaji = "tbd"
+    english = "raining"
+
+[[activities]]
+id = "n4-57-trouble-sniper"
+type = "particle_sniper"
+prompt = "Complete the sentence: 'If you are in trouble, please contact me'."
+
+  [activities.target]
+  kanji = "もし困ったら、連絡してください。"
+  hiragana = "もしこまったら、れんらくしてください。"
+  romaji = "tbd"
+  english = "If you are in trouble, please contact me."
+
+  [activities.beforeGap]
+  kanji = "もし困"
+  hiragana = "もしこま"
+  romaji = "tbd"
+  english = "If troubled"
+
+  [activities.afterGap]
+  kanji = "ったら、連絡してください。"
+  hiragana = "ったら、れんらくしてください。"
+  romaji = "tbd"
+  english = "tara, please contact."
+
+  [[activities.choices]]
+  id = "n4-57-sniper-0"
+  particle = "ったら"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! 'ttara' is the conditional form of 'komaru' (to be troubled)."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-57-sniper-1"
+  particle = "ます"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "Masu is the polite verb ending, not a conditional."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-57-time-builder"
+type = "sentence_builder"
+prompt = 'Build_ "If you have time, please help me."'
+solutionTokenIds = [ "jikan-ga-areba", "tetsudatte-kudasai" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "時間があれば、手伝ってください。"
+  hiragana = "じかんがあれば、てつだってください。"
+  romaji = "tbd"
+  english = "If you have time, please help me."
+
+  [[activities.tokens]]
+  id = "jikan-ga-areba"
+
+    [activities.tokens.line]
+    kanji = "時間があれば、"
+    hiragana = "じかんがあれば、"
+    romaji = "tbd"
+    english = "if there is time,"
+
+  [[activities.tokens]]
+  id = "tetsudatte-kudasai"
+
+    [activities.tokens.line]
+    kanji = "手伝ってください。"
+    hiragana = "てつだってください。"
+    romaji = "tbd"
+    english = "please help."
+
+[[activities]]
+id = "n4-57-health-dialogue"
+type = "dialogue_branch"
+prompt = "Give advice to a sick friend."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "A"
+
+    [activities.nodes.line]
+    kanji = "頭が痛いです。"
+    hiragana = "あたまがいたいです。"
+    romaji = "atama ga itai desu."
+    english = "My head hurts."
+
+    [[activities.nodes.choices]]
+    id = "choice-advice"
+    feedback = "Very kind advice!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "無理をしないで、休んでください。"
+      hiragana = "むりをしないで、やすんでください。"
+      romaji = "muri woshinaide , yasun dekudasai."
+      english = "Don't overdo it, please rest."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-blunt"
+    feedback = "A bit direct, but okay."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "病院へ行きますか。"
+      hiragana = "びょういんへいきますか。"
+      romaji = "byouin he iki masuka."
+      english = "Will you go to the hospital?"
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "B"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "はい、そうします。"
+    hiragana = "はい、そうします。"
+    romaji = "hai , soushimasu."
+    english = "Yes, I will do that."
+
+[[activities]]
+id = "n4-57-weather-reading"
+type = "reading_matrix"
+prompt = "Read the weather warning and answer."
+
+  [[activities.passage]]
+  kanji = "明日は雨が降るかもしれません。"
+  hiragana = "あしたはあめがふるかもしれません。"
+  romaji = "tbd"
+  english = "It might rain tomorrow."
+
+  [[activities.passage]]
+  kanji = "もし雨が降ったら、試合は中止です。"
+  hiragana = "もしあめがふったら、しあいはちゅうしです。"
+  romaji = "tbd"
+  english = "If it rains, the match is cancelled."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "What happens if it rains?"
+
+    [activities.questions.line]
+    kanji = "雨が降ったら、どうなりますか。"
+    hiragana = "あめがふったら、どうなりますか。"
+    romaji = "tbd"
+    english = "What happens if it rains?"
+
+    [[activities.questions.options]]
+    id = "opt-cancelled"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "中止になります"
+      hiragana = "ちゅうしになります"
+      romaji = "tbd"
+      english = "It will be cancelled"
+
+    [[activities.questions.options]]
+    id = "opt-played"
+    isCorrect = false
+    feedback = "Incorrect. The text says it will be cancelled."
+
+      [activities.questions.options.choice]
+      kanji = "行われます"
+      hiragana = "おこなわれます"
+      romaji = "tbd"
+      english = "It will be held"
+
+[[activities]]
+id = "n4-57-late-choice"
+type = "multiple_choice"
+prompt = "Which sentence is a correct way to say 'If you are late, please call'?"
+
+  [[activities.options]]
+  id = "n4-57-late-correct"
+  isCorrect = true
+  feedback = "Correct! Using 'baai' for a formal condition."
+
+    [activities.options.choice]
+    kanji = "もし遅れる場合は、電話してください。"
+    hiragana = "もしおくれるばあいは、でんわしてください。"
+    romaji = "tbd"
+    english = "If you are going to be late, please call."
+
+  [[activities.options]]
+  id = "n4-57-late-distractor-1"
+  isCorrect = false
+  feedback = "While grammatically correct, 'baai' is more common for formal/official instructions."
+
+    [activities.options.choice]
+    kanji = "遅れるなら、電話してください。"
+    hiragana = "おくれるなら、でんわしてください。"
+    romaji = "tbd"
+    english = "If you are going to be late, please call."
+
+  [[activities.options]]
+  id = "n4-57-late-distractor-2"
+  isCorrect = false
+  feedback = "This means 'When you are late', not 'If you are late'."
+
+    [activities.options.choice]
+    kanji = "遅れるとき、電話してください。"
+    hiragana = "おくれるとき、でんわしてください。"
+    romaji = "tbd"
+    english = "When you are late, please call."
+
+[[activities]]
+id = "n4-57-unwell-builder"
+type = "sentence_builder"
+prompt = 'Build_ "If you feel unwell, please rest."'
+solutionTokenIds = [ "guai-ga-warukattara", "yasunde-kudasai" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "具合が悪かったら、休んでください。"
+  hiragana = "ぐあいがわるかったら、やすんでください。"
+  romaji = "tbd"
+  english = "If you feel unwell, please rest."
+
+  [[activities.tokens]]
+  id = "guai-ga-warukattara"
+
+    [activities.tokens.line]
+    kanji = "具合が悪かったら、"
+    hiragana = "ぐあいがわるかったら、"
+    romaji = "tbd"
+    english = "if your condition is bad,"
+
+  [[activities.tokens]]
+  id = "yasunde-kudasai"
+
+    [activities.tokens.line]
+    kanji = "休んでください。"
+    hiragana = "やすんでください。"
+    romaji = "tbd"
+    english = "please rest."
+
+[[activities]]
+id = "n4-57-need-builder"
+type = "sentence_builder"
+prompt = 'Build_ "If it is necessary, please say so."'
+solutionTokenIds = [ "moshi-hitsuyou-nara", "itte-kudasai" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "もし必要なら、言ってください。"
+  hiragana = "もしひつようなら、いってください。"
+  romaji = "tbd"
+  english = "If it is necessary, please say so."
+
+  [[activities.tokens]]
+  id = "moshi-hitsuyou-nara"
+
+    [activities.tokens.line]
+    kanji = "もし必要なら、"
+    hiragana = "もしひつようなら、"
+    romaji = "tbd"
+    english = "if it is necessary,"
+
+  [[activities.tokens]]
+  id = "itte-kudasai"
+
+    [activities.tokens.line]
+    kanji = "言ってください。"
+    hiragana = "いってください。"
+    romaji = "tbd"
+    english = "please say so."
+
+[[grammarDetails]]
+pattern = "もし～たら"
+meaning = "If [condition] happens..."
+
+  [grammarDetails.example]
+  kanji = "もし雨が降ったら、傘を持っていってください。"
+  hiragana = "もしあめがふったら、かさをもっていってください。"
+  romaji = "tbd"
+  english = "If it rains, please take an umbrella."
+
+[[practiceLines]]
+kanji = "もし雨が降ったら、傘を持っていってください。"
+hiragana = "もしあめがふったら、かさをもっていってください。"
+romaji = "tbd"
+english = "If it rains, please take an umbrella."
+
+[[practiceLines]]
+kanji = "風邪をひいたら、病院へ行ってください。"
+hiragana = "かぜをひいたら、びょういんへいってください。"
+romaji = "tbd"
+english = "If you catch a cold, please go to the hospital."
+
+[[practiceLines]]
+kanji = "時間があれば、手伝ってください。"
+hiragana = "じかんがあれば、てつだってください。"
+romaji = "tbd"
+english = "If you have time, please help me."
+
+[[practiceLines]]
+kanji = "もし困ったら、連絡してください。"
+hiragana = "もしこまったら、れんらくしてください。"
+romaji = "tbd"
+english = "If you are in trouble, please contact me."
+
+[[practiceLines]]
+kanji = "体の具合が悪かったら、休んでください。"
+hiragana = "からだのぐあいがわるかったら、やすんでください。"
+romaji = "tbd"
+english = "If you feel unwell, please rest."
+
+[[practiceLines]]
+kanji = "もし遅れる場合は、電話してください。"
+hiragana = "もしおくれるばあいは、でんわしてください。"
+romaji = "tbd"
+english = "If you are going to be late, please call."
+
+[[practiceLines]]
+kanji = "雨が降ったら、試合は中止です。"
+hiragana = "あめがふったら、しあいはちゅうしです。"
+romaji = "tbd"
+english = "If it rains, the match is cancelled."
+
+[[practiceLines]]
+kanji = "もし必要なら、言ってください。"
+hiragana = "もしひつようなら、いってください。"
+romaji = "tbd"
+english = "If it is necessary, please say so."
+
+[[practiceLines]]
+kanji = "時間がなかったら、食べなくてもいいです。"
+hiragana = "じかんがなかったら、たべなくてもいいです。"
+romaji = "tbd"
+english = "If you don't have time, you don't have to eat."
+
+[[practiceLines]]
+kanji = "具合が悪かったら、無理をしないでください。"
+hiragana = "ぐあいがわるかったら、むりをしないでください。"
+romaji = "tbd"
+english = "If you feel unwell, please don't overdo it."

@@ -1,0 +1,1006 @@
+id = "N3-98"
+level = "N3"
+title = "Dealing with Language Learning Challenges (言語学習の課題への対処)"
+scenario = "You are facing difficulties with language learning and need to understand how to overcome these challenges, communicate with teachers or fellow learners, and develop effective study strategies."
+canDoStatements = [
+  "Identify common language learning challenges.",
+  "Communicate effectively with language teachers or peers.",
+  "Develop effective study strategies for language learning.",
+  "Overcome difficulties with pronunciation or grammar.",
+  "Seek help from classmates or teachers when needed."
+]
+culturalNotes = [
+  "Language learning in Japan often involves group study and peer support.",
+  "Students are encouraged to ask questions and seek help when facing difficulties.",
+  "The concept of \"学習\" (gakusei) emphasizes continuous learning and improvement.",
+  "It's important to maintain motivation and persistence in language learning."
+]
+
+[[vocabulary]]
+kanji = "課題"
+hiragana = "かだい"
+romaji = "tbd"
+english = "task/issue"
+
+[[vocabulary]]
+kanji = "学習"
+hiragana = "がくしゅう"
+romaji = "tbd"
+english = "study/learning"
+
+[[vocabulary]]
+kanji = "語彙"
+hiragana = "ごい"
+romaji = "tbd"
+english = "vocabulary"
+
+[[vocabulary]]
+kanji = "文法"
+hiragana = "ぶんぽう"
+romaji = "tbd"
+english = "grammar"
+
+[[vocabulary]]
+kanji = "発音"
+hiragana = "はつおん"
+romaji = "tbd"
+english = "pronunciation"
+
+[[vocabulary]]
+kanji = "努力"
+hiragana = "どりょく"
+romaji = "tbd"
+english = "effort"
+
+[[vocabulary]]
+kanji = "試験"
+hiragana = "しけん"
+romaji = "tbd"
+english = "exam"
+
+[[vocabulary]]
+kanji = "説明"
+hiragana = "せつめい"
+romaji = "tbd"
+english = "explanation"
+
+[[vocabulary]]
+kanji = ""
+hiragana = "さんか"
+romaji = ""
+english = "participation"
+
+[[vocabulary]]
+kanji = "協力"
+hiragana = "きょうりょく"
+romaji = "tbd"
+english = "cooperation"
+
+[[vocabulary]]
+kanji = "伝え"
+hiragana = "つたえ"
+romaji = "tbd"
+english = "convey"
+
+[[vocabulary]]
+kanji = "理解"
+hiragana = "りかい"
+romaji = "tbd"
+english = "understanding"
+
+[[vocabulary]]
+kanji = "練習"
+hiragana = "れんしゅう"
+romaji = "tbd"
+english = "practice"
+
+[[vocabulary]]
+kanji = "学校"
+hiragana = "がっこう"
+romaji = "tbd"
+english = "school"
+
+[[vocabulary]]
+kanji = "教師"
+hiragana = "きょうし"
+romaji = "tbd"
+english = "teacher"
+
+[[vocabulary]]
+kanji = "同伴"
+hiragana = "どうはん"
+romaji = "tbd"
+english = "companion"
+
+[[activities]]
+id = "n3-98-language-challenges-mc"
+type = "multiple_choice"
+prompt = "Choose the correct way to say (You must not hurt your colleagues)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This uses the ～てはいけません pattern for prohibition."
+
+    [activities.options.choice]
+    kanji = "仲間を傷つけてはいけません。"
+    hiragana = "なかまをやどけてはいけません。"
+    romaji = "tbd"
+    english = "You must not hurt your colleagues."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This would mean it's okay to hurt others, which is contrary to the meaning."
+
+    [activities.options.choice]
+    kanji = "仲間を傷つけてもいいです。"
+    hiragana = "なかまをやどけてもいいです。"
+    romaji = "tbd"
+    english = "It's okay to hurt your colleagues."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This indicates it's acceptable to hurt others, which is not correct."
+
+    [activities.options.choice]
+    kanji = "仲間を傷つけてもかまいません。"
+    hiragana = "なかまをやどけてもかまいません。"
+    romaji = "tbd"
+    english = "It's okay to hurt your colleagues."
+
+[[activities]]
+id = "n3-98-vocabulary-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I will increase vocabulary)."
+solutionTokenIds = [ "goi-wo-fuyashimasu", "goi-wo", "" ]
+feedback = "Correct. This uses the standard form for expressing an action."
+
+  [activities.target]
+  kanji = "語彙を増やします。"
+  hiragana = "ごいをふやします。"
+  romaji = "tbd"
+  english = "I will increase vocabulary."
+
+  [[activities.tokens]]
+  id = "goi-wo-fuyashimasu"
+
+    [activities.tokens.line]
+    kanji = "語彙を増やします"
+    hiragana = "ごいをふやします"
+    romaji = "tbd"
+    english = "increase vocabulary"
+
+  [[activities.tokens]]
+  id = "goi-wo"
+
+    [activities.tokens.line]
+    kanji = "語彙を"
+    hiragana = "ごいを"
+    romaji = "tbd"
+    english = "vocabulary (object)"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[activities]]
+id = "n3-98-particle-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Colleagues [gap] should not be hurt)."
+
+  [activities.target]
+  kanji = "仲間を傷つけてはいけません。"
+  hiragana = "なかまをやどけてはいけません。"
+  romaji = "tbd"
+  english = "Colleagues should not be hurt."
+
+  [activities.beforeGap]
+  kanji = "仲間"
+  hiragana = "なかま"
+  romaji = "tbd"
+  english = "colleagues"
+
+  [activities.afterGap]
+  kanji = "傷つけてはいけません。"
+  hiragana = "やどけてはいけません。"
+  romaji = "tbd"
+  english = "should not be hurt"
+
+  [[activities.choices]]
+  id = "opt-wo"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object of the action."
+  feedback = "Correct. 仲間を傷つけてはいけません - the colleagues are the object being hurt."
+
+  [[activities.choices]]
+  id = "opt-ga"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is being hurt, not what should not be hurt."
+
+  [[activities.choices]]
+  id = "opt-wa"
+  particle = "は"
+  romaji = "wa"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Incorrect. は is not used to indicate the object of the hurt action."
+
+[[activities]]
+id = "n3-98-dialogue-branch"
+type = "dialogue_branch"
+prompt = "You are discussing language learning challenges with a classmate. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "一緒にやったらどうですか。"
+    hiragana = "いっしょにやったらどうですか。"
+    romaji = "issho ni yattara dou desu ka."
+    english = "What if we do it together?"
+
+    [[activities.nodes.choices]]
+    id = "choice-correct"
+    feedback = "Good suggestion using ～たらどうですか and ～てはいけません pattern."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "一緒にやったらどうですか。語彙を増やしましょう。"
+      hiragana = "いっしょにやったらどうですか。ごいをふやしましょう。"
+      romaji = "issho ni yattara dou desu ka. goi wo fuyashimashou."
+      english = "What if we do it together? Let's increase vocabulary."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-wrong"
+    feedback = "This is about attendance, not language learning."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "あなたが来なくてもかまいません。"
+      hiragana = "あなたがこなくてもかまいません。"
+      romaji = "anata ga konakute mo kamai masen."
+      english = "It's okay if you don't come."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Classmate"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "いい考えですね。一緒にやろう。"
+    hiragana = "いいかんがえですね。いっしょにやろう。"
+    romaji = "ii kanga e desu ne. issho ni yarou."
+    english = "That's a good idea. Let's do it together."
+
+[[activities]]
+id = "n3-98-reading-matrix"
+type = "reading_matrix"
+prompt = "Match the term to its definition."
+
+  [[activities.passage]]
+  kanji = "語彙を増やします。"
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = "ごいをふやします。"
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = "I will increase vocabulary."
+
+  [[activities.passage]]
+  kanji = "発音を練習します。"
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = "はつおんをれんしゅうします。"
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = "I will practice pronunciation."
+
+  [[activities.questions]]
+  id = "q-vocabulary"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "語彙"
+    hiragana = "ごい"
+    romaji = "tbd"
+    english = "vocabulary"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = true
+    feedback = "Correct. Vocabulary refers to words and expressions."
+
+      [activities.questions.options.choice]
+      kanji = "語彙を増やします。"
+      hiragana = "ごいをふやします。"
+      romaji = "tbd"
+      english = "I will increase vocabulary."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = false
+    feedback = "This is about practicing pronunciation, not defining vocabulary."
+
+      [activities.questions.options.choice]
+      kanji = "発音を練習します。"
+      hiragana = "はつおんをれんしゅうします。"
+      romaji = "tbd"
+      english = "I will practice pronunciation."
+
+  [[activities.questions]]
+  id = "q-pronunciation"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "発音"
+    hiragana = "はつおん"
+    romaji = "tbd"
+    english = "pronunciation"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = false
+    feedback = "This is about increasing vocabulary, not defining pronunciation."
+
+      [activities.questions.options.choice]
+      kanji = "語彙を増やします。"
+      hiragana = "ごいをふやします。"
+      romaji = "tbd"
+      english = "I will increase vocabulary."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = true
+    feedback = "Correct. Pronunciation refers to how words are spoken."
+
+      [activities.questions.options.choice]
+      kanji = "発音を練習します。"
+      hiragana = "はつおんをれんしゅうします。"
+      romaji = "tbd"
+      english = "I will practice pronunciation."
+
+[[activities]]
+id = "n3-98-suggestion-mc"
+type = "multiple_choice"
+prompt = "Choose the best way to say (What if we do it together?)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This uses the ～たらどうですか pattern for suggestion."
+
+    [activities.options.choice]
+    kanji = "一緒にやったらどうですか。"
+    hiragana = "いっしょにやったらどうですか。"
+    romaji = "tbd"
+    english = "What if we do it together?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is a definite statement, not a suggestion."
+
+    [activities.options.choice]
+    kanji = "一緒にやります。"
+    hiragana = "いっしょにやります。"
+    romaji = "tbd"
+    english = "I will do it together."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is an obligation, not a suggestion."
+
+    [activities.options.choice]
+    kanji = "一緒にやらないといけません。"
+    hiragana = "いっしょにやらないといけません。"
+    romaji = "tbd"
+    english = "We must do it together."
+
+[[activities]]
+id = "n3-98-practice-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I will practice pronunciation)."
+solutionTokenIds = [ "hatsuon-wo-renshuu-shimasu", "hatsuon-wo", "" ]
+feedback = "Correct. This uses the standard form for expressing an action."
+
+  [activities.target]
+  kanji = "発音を練習します。"
+  hiragana = "はつおんをれんしゅうします。"
+  romaji = "tbd"
+  english = "I will practice pronunciation."
+
+  [[activities.tokens]]
+  id = "hatsuon-wo-renshuu-shimasu"
+
+    [activities.tokens.line]
+    kanji = "発音を練習します"
+    hiragana = "はつおんをれんしゅうします"
+    romaji = "tbd"
+    english = "practice pronunciation"
+
+  [[activities.tokens]]
+  id = "hatsuon-wo"
+
+    [activities.tokens.line]
+    kanji = "発音を"
+    hiragana = "はつおんを"
+    romaji = "tbd"
+    english = "pronunciation (object)"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[activities]]
+id = "n3-98-particle2-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Important issues [gap] should be resolved)."
+
+  [activities.target]
+  kanji = "重要な課題を話し合って解決しましょう。"
+  hiragana = "じゅうようなかだいをはなしあってかいけつしましょう。"
+  romaji = "tbd"
+  english = "Important issues should be resolved by talking about them."
+
+  [activities.beforeGap]
+  kanji = "重要な課題"
+  hiragana = "じゅうようなかだい"
+  romaji = "tbd"
+  english = "important issues"
+
+  [activities.afterGap]
+  kanji = "話し合って解決しましょう。"
+  hiragana = "はなしあってかいけつしましょう。"
+  romaji = "tbd"
+  english = "by talking about them and solving"
+
+  [[activities.choices]]
+  id = "opt-wo"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object of the action."
+  feedback = "Correct. 重要な課題を話し合って解決しましょう - the issues are the object being resolved."
+
+  [[activities.choices]]
+  id = "opt-ga"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is being resolved, not what is being discussed."
+
+  [[activities.choices]]
+  id = "opt-wa"
+  particle = "は"
+  romaji = "wa"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Incorrect. は is not used to indicate the object of discussion."
+
+[[activities]]
+id = "n3-98-language-conflict-mc"
+type = "multiple_choice"
+prompt = "Which sentence uses ～てはいけません correctly?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This uses ～てはいけません for prohibition."
+
+    [activities.options.choice]
+    kanji = "仲間を傷つけてはいけません。"
+    hiragana = "なかまをやどけてはいけません。"
+    romaji = "tbd"
+    english = "You must not hurt your colleagues."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This indicates it's acceptable to hurt others, which is not correct."
+
+    [activities.options.choice]
+    kanji = "仲間を傷つけてもかまいません。"
+    hiragana = "なかまをやどけてもかまいません。"
+    romaji = "tbd"
+    english = "It's okay to hurt your colleagues."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This indicates it's acceptable to hurt others, which is not correct."
+
+    [activities.options.choice]
+    kanji = "仲間を傷つけてもいいです。"
+    hiragana = "なかまをやどけてもいいです。"
+    romaji = "tbd"
+    english = "It's okay to hurt your colleagues."
+
+[[activities]]
+id = "n3-98-language-approach-mc"
+type = "multiple_choice"
+prompt = "Choose the correct way to say (Let's increase vocabulary)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This directly expresses the idea of increasing vocabulary."
+
+    [activities.options.choice]
+    kanji = "語彙を増やしましょう。"
+    hiragana = "ごいをふやしましょう。"
+    romaji = "tbd"
+    english = "Let's increase vocabulary."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is a statement of personal action, not a suggestion or proposal."
+
+    [activities.options.choice]
+    kanji = "語彙を増やします。"
+    hiragana = "ごいをふやします。"
+    romaji = "tbd"
+    english = "I will increase vocabulary."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This focuses on resolving grammar issues, not specifically on vocabulary."
+
+    [activities.options.choice]
+    kanji = "文法の課題を話し合って解決しましょう。"
+    hiragana = "ぶんぽうのかだいをはなしあってかいけつしましょう。"
+    romaji = "tbd"
+    english = "Let's resolve grammar issues by talking about them."
+
+[[activities]]
+id = "n3-98-language-communication-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I will explain to the teacher)."
+solutionTokenIds = [ "kyoushi-ni-setsumei-shimasu", "kyoushi-ni", "" ]
+feedback = "Correct. This uses the standard form for expressing an action."
+
+  [activities.target]
+  kanji = "教師に説明します。"
+  hiragana = "きょうしにせつめいします。"
+  romaji = "tbd"
+  english = "I will explain to the teacher."
+
+  [[activities.tokens]]
+  id = "kyoushi-ni-setsumei-shimasu"
+
+    [activities.tokens.line]
+    kanji = "教師に説明します"
+    hiragana = "きょうしにせつめいします"
+    romaji = "tbd"
+    english = "explain to the teacher"
+
+  [[activities.tokens]]
+  id = "kyoushi-ni"
+
+    [activities.tokens.line]
+    kanji = "教師に"
+    hiragana = "きょうしに"
+    romaji = "tbd"
+    english = "to the teacher (particle に)"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[activities]]
+id = "n3-98-no-need-mc"
+type = "multiple_choice"
+prompt = "Choose the correct way to say (It's okay if you don't come)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This uses ～なくてもかまわない for indicating leniency."
+
+    [activities.options.choice]
+    kanji = "あなたが来なくてもかまいません。"
+    hiragana = "あなたがこなくてもかまいません。"
+    romaji = "tbd"
+    english = "It's okay if you don't come."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is correct but uses ～なくてもいいです instead of ～なくてもかまわない."
+
+    [activities.options.choice]
+    kanji = "あなたが来なくてもいいです。"
+    hiragana = "あなたがこなくてもいいです。"
+    romaji = "tbd"
+    english = "You don't have to come."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This indicates necessity, which contradicts the meaning."
+
+    [activities.options.choice]
+    kanji = "あなたが来なくてもなりません。"
+    hiragana = "あなたがこなくてもなりません。"
+    romaji = "tbd"
+    english = "You must come."
+
+[[activities]]
+id = "n3-98-language-balance-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I will tackle learning)."
+solutionTokenIds = [ "gakushuu-ni-torikumimasu", "gakushuu-ni", "" ]
+feedback = "Correct. This uses the standard form for expressing an action."
+
+  [activities.target]
+  kanji = "学習に取り組みます。"
+  hiragana = "がくしゅうにとりくみます。"
+  romaji = "tbd"
+  english = "I will tackle learning."
+
+  [[activities.tokens]]
+  id = "gakushuu-ni-torikumimasu"
+
+    [activities.tokens.line]
+    kanji = "学習に取り組みます"
+    hiragana = "がくしゅうにとりくみます"
+    romaji = "tbd"
+    english = "tackle learning"
+
+  [[activities.tokens]]
+  id = "gakushuu-ni"
+
+    [activities.tokens.line]
+    kanji = "学習に"
+    hiragana = "がくしゅうに"
+    romaji = "tbd"
+    english = "to learning (particle に)"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[activities]]
+id = "n3-98-emotion-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Important information [gap] must not be misreported)."
+
+  [activities.target]
+  kanji = "重要な情報を誤ってはいけません。"
+  hiragana = "じゅうようなじょうほうをあやってはいけません。"
+  romaji = "tbd"
+  english = "Important information must not be misreported."
+
+  [activities.beforeGap]
+  kanji = "重要な情報"
+  hiragana = "じゅうようなじょうほう"
+  romaji = "tbd"
+  english = "important information"
+
+  [activities.afterGap]
+  kanji = "誤ってはいけません。"
+  hiragana = "あやってはいけません。"
+  romaji = "tbd"
+  english = "must not be misreported"
+
+  [[activities.choices]]
+  id = "opt-wo"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object of the action."
+  feedback = "Correct. 重要な情報を誤ってはいけません - important information is the object being misreported."
+
+  [[activities.choices]]
+  id = "opt-ga"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is misreported, not what must not be misreported."
+
+  [[activities.choices]]
+  id = "opt-wa"
+  particle = "は"
+  romaji = "wa"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Incorrect. は is not used to indicate the object of misreporting."
+
+[[activities]]
+id = "n3-98-language-resolution-mc"
+type = "multiple_choice"
+prompt = "Which sentence best expresses \"Let's resolve grammar issues by talking about them\"?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This directly expresses the resolution method."
+
+    [activities.options.choice]
+    kanji = "文法の課題を話し合って解決しましょう。"
+    hiragana = "ぶんぽうのかだいをはなしあってかいけつしましょう。"
+    romaji = "tbd"
+    english = "Let's resolve grammar issues by talking about them."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is a statement of fact, not a suggestion or proposal."
+
+    [activities.options.choice]
+    kanji = "文法の課題を話し合って解決します。"
+    hiragana = "ぶんぽうのかだいをはなしあってかいけつします。"
+    romaji = "tbd"
+    english = "We will resolve grammar issues by talking about them."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is incomplete, just a gerund."
+
+    [activities.options.choice]
+    kanji = "文法の課題を話し合って。"
+    hiragana = "ぶんぽうのかだいをはなしあって。"
+    romaji = "tbd"
+    english = "Talking about grammar issues."
+
+[[activities]]
+id = "n3-98-language-approach-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I will learn vocabulary)."
+solutionTokenIds = [ "goi-wo-manabimasu", "goi-wo", "" ]
+feedback = "Correct. This uses the standard form for expressing an action."
+
+  [activities.target]
+  kanji = "語彙を学びます。"
+  hiragana = "ごいをまなびます。"
+  romaji = "tbd"
+  english = "I will learn vocabulary."
+
+  [[activities.tokens]]
+  id = "goi-wo-manabimasu"
+
+    [activities.tokens.line]
+    kanji = "語彙を学びます"
+    hiragana = "ごいをまなびます"
+    romaji = "tbd"
+    english = "learn vocabulary"
+
+  [[activities.tokens]]
+  id = "goi-wo"
+
+    [activities.tokens.line]
+    kanji = "語彙を"
+    hiragana = "ごいを"
+    romaji = "tbd"
+    english = "vocabulary (object)"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[grammarDetails]]
+pattern = "～なくてもかまわない"
+meaning = "Indicates that it's acceptable to not do something, showing leniency."
+
+  [grammarDetails.example]
+  kanji = "あなたが来なくてもかまいません。"
+  hiragana = "あなたがこなくてもかまいません。"
+  romaji = "tbd"
+  english = "It's okay if you don't come."
+
+[[grammarDetails]]
+pattern = "～てはいけない"
+meaning = "Indicates a prohibition or what should not be done."
+
+  [grammarDetails.example]
+  kanji = "仲間を傷つけてはいけません。"
+  hiragana = "なかまをやどけてはいけません。"
+  romaji = "tbd"
+  english = "You must not hurt your colleagues."
+
+[[grammarDetails]]
+pattern = "～たらどうですか"
+meaning = 'Suggests an idea or proposal using "what if we...?"'
+
+  [grammarDetails.example]
+  kanji = "一緒にやったらどうですか。"
+  hiragana = "いっしょにやったらどうですか。"
+  romaji = "tbd"
+  english = "What if we do it together?"
+
+[[practiceLines]]
+kanji = "仲間を傷つけてはいけません。"
+hiragana = "なかまをやどけてはいけません。"
+romaji = "tbd"
+english = "You must not hurt your colleagues."
+
+[[practiceLines]]
+kanji = "一緒にやったらどうですか。"
+hiragana = "いっしょにやったらどうですか。"
+romaji = "tbd"
+english = "What if we do it together?"
+
+[[practiceLines]]
+kanji = "あなたが来なくてもかまいません。"
+hiragana = "あなたがこなくてもかまいません。"
+romaji = "tbd"
+english = "It's okay if you don't come."
+
+[[practiceLines]]
+kanji = "語彙を増やします。"
+hiragana = "ごいをふやします。"
+romaji = "tbd"
+english = "I will increase vocabulary."
+
+[[practiceLines]]
+kanji = "文法の課題を話し合って解決しましょう。"
+hiragana = "ぶんぽうのかだいをはなしあってかいけつしましょう。"
+romaji = "tbd"
+english = "Let's resolve grammar issues by talking about them."
+
+[[practiceLines]]
+kanji = "発音を練習します。"
+hiragana = "はつおんをれんしゅうします。"
+romaji = "tbd"
+english = "I will practice pronunciation."
+
+[[practiceLines]]
+kanji = "努力をします。"
+hiragana = "どりょくをします。"
+romaji = "tbd"
+english = "I will make effort."
+
+[[practiceLines]]
+kanji = "学習の課題を解決します。"
+hiragana = "がくしゅうのかだいをかいけつします。"
+romaji = "tbd"
+english = "I will solve learning issues."
+
+[[practiceLines]]
+kanji = "教師に説明します。"
+hiragana = "きょうしにせつめいします。"
+romaji = "tbd"
+english = "I will explain to the teacher."
+
+[[practiceLines]]
+kanji = "同伴者と話し合います。"
+hiragana = "どうはんしゃとはなしあいます。"
+romaji = "tbd"
+english = "I will talk with my companion."
+
+[[practiceLines]]
+kanji = "語彙を学びます。"
+hiragana = "ごいをまなびます。"
+romaji = "tbd"
+english = "I will learn vocabulary."
+
+[[practiceLines]]
+kanji = "参加者を募ります。"
+hiragana = "さんかしゃをぼうります。"
+romaji = "tbd"
+english = "I will recruit participants."
+
+[[practiceLines]]
+kanji = "重要な課題を話し合って解決しましょう。"
+hiragana = "じゅうようなかだいをはなしあってかいけつしましょう。"
+romaji = "tbd"
+english = "Let's resolve important issues by talking about them."
+
+[[practiceLines]]
+kanji = "学習の方法を調べます。"
+hiragana = "がくしゅうのほうほうをしらべます。"
+romaji = "tbd"
+english = "I will look up learning methods."
+
+[[practiceLines]]
+kanji = "語彙の練習をします。"
+hiragana = "ごいのれんしゅうをします。"
+romaji = "tbd"
+english = "I will practice vocabulary."
+
+[[practiceLines]]
+kanji = "努力と努力を重ねます。"
+hiragana = "どりょくとどりょくをかさねます。"
+romaji = "tbd"
+english = "I will layer efforts."
+
+[[practiceLines]]
+kanji = "重要な情報を誤ってはいけません。"
+hiragana = "じゅうようなじょうほうをあやってはいけません。"
+romaji = "tbd"
+english = "You must not misreport important information."
+
+[[practiceLines]]
+kanji = "語彙の理解を深めます。"
+hiragana = "ごいのりかいをふかめます。"
+romaji = "tbd"
+english = "I will deepen vocabulary understanding."
+
+[[practiceLines]]
+kanji = "学習に取り組みます。"
+hiragana = "がくしゅうにとりくみます。"
+romaji = "tbd"
+english = "I will tackle learning."
+
+[[practiceLines]]
+kanji = "学習の成果を評価します。"
+hiragana = "がくしゅうのせいかをひょうかします。"
+romaji = "tbd"
+english = "I will evaluate learning outcomes."

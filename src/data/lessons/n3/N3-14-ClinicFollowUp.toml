@@ -1,0 +1,771 @@
+id = "N3-14"
+level = "N3"
+title = "Clinic Follow-Up (受診後のフォローアップ)"
+scenario = "You are following up on medical appointments, test results, or treatment plans with a doctor or clinic staff to understand your condition and next steps."
+canDoStatements = [
+  "Describe your condition and symptoms after a medical examination.",
+  "Understand and ask questions about test results and medical instructions.",
+  "Discuss treatment plans and next steps with healthcare providers.",
+  "Communicate effectively during follow-up medical consultations.",
+  "Request additional tests or consultations if needed."
+]
+culturalNotes = [
+  "In Japanese clinics, follow-up appointments often involve more detailed discussion of test results and treatment plans.",
+  "Doctors may provide written explanations or prescriptions for patients to take home.",
+  "It's common to ask questions about medications, diet, and lifestyle changes after a medical visit.",
+  "Follow-up consultations are typically more formal than initial visits but still patient-centered."
+]
+grammarPoints = [ "～てから", "～ながら", "～なければなりません" ]
+
+[[vocabulary]]
+kanji = "フォローアップ"
+hiragana = "ふぉろーあっぷ"
+romaji = "tbd"
+english = "follow-up"
+
+[[vocabulary]]
+kanji = "結果"
+hiragana = "けっか"
+romaji = "tbd"
+english = "result"
+
+[[vocabulary]]
+kanji = "検査"
+hiragana = "けんさ"
+romaji = "tbd"
+english = "test/exam"
+
+[[vocabulary]]
+kanji = "薬"
+hiragana = "くすり"
+romaji = "tbd"
+english = "medicine"
+
+[[vocabulary]]
+kanji = "診察"
+hiragana = "しんさつ"
+romaji = "tbd"
+english = "medical examination"
+
+[[vocabulary]]
+kanji = "処方箋"
+hiragana = "しょほうせん"
+romaji = "tbd"
+english = "prescription"
+
+[[vocabulary]]
+kanji = "症状"
+hiragana = "しょうじょう"
+romaji = "tbd"
+english = "symptoms"
+
+[[vocabulary]]
+kanji = "副作用"
+hiragana = "ふくさよう"
+romaji = "tbd"
+english = "side effect"
+
+[[vocabulary]]
+kanji = "服用"
+hiragana = "ふくよう"
+romaji = "tbd"
+english = "taking medicine"
+
+[[vocabulary]]
+kanji = "病院"
+hiragana = "びょういん"
+romaji = "tbd"
+english = "hospital"
+
+[[vocabulary]]
+kanji = "医師"
+hiragana = "いし"
+romaji = "tbd"
+english = "doctor"
+
+[[vocabulary]]
+kanji = "スタッフ"
+hiragana = "すたっふ"
+romaji = "tbd"
+english = "staff"
+
+[[vocabulary]]
+kanji = "予約"
+hiragana = "よやく"
+romaji = "tbd"
+english = "reservation"
+
+[[vocabulary]]
+kanji = "体重"
+hiragana = "たいじゅう"
+romaji = "tbd"
+english = "weight"
+
+[[vocabulary]]
+kanji = "血圧"
+hiragana = "けつあつ"
+romaji = "tbd"
+english = "blood pressure"
+
+[[activities]]
+id = "n3-14-follow-up-dialogue"
+type = "dialogue_branch"
+prompt = "You are following up on a medical appointment with a doctor. Complete the conversation."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "お疲れ様です。検査の結果について、お話を聞かせていただけますか。"
+    hiragana = "おつかれさまです。けんさのけっかについて、おはなしかせていただけますか。"
+    romaji = "o tsukare sama desu. kensa no kekka ni tsuite, o hanashikasete itadakemasu ka."
+    english = "Thank you. Can you tell me about the test results?"
+
+    [[activities.nodes.choices]]
+    id = "choice-correct"
+    feedback = "Good response showing understanding of test results."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "はい、検査結果は正常です。少し症状が改善しましたが、今後も定期的に検査を受けます。"
+      hiragana = "はい、けんさけっかはせいじょうです。すこししょうじょうがかいぜんしましたが、こんごもていきていきにけんさをうけます。"
+      romaji = "hai, kensa kekka wa seijou desu. sukoshi shoujou ga kaizen shimashita ga, kongo mo tekiitei ni kensa wo ukemasu."
+      english = "Yes, the test results are normal. My symptoms have improved a little, but I will continue having regular tests."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 20
+
+    [[activities.nodes.choices]]
+    id = "choice-wrong"
+    feedback = "Not appropriate - you should be more polite and specific."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "お疲れ様です。検査の結果は悪いです。"
+      hiragana = "おつかれさまです。けんさのけっかはわるいです。"
+      romaji = "o tsukare sama desu. kensa no kekka wa warui desu."
+      english = "Thank you. The test results are bad."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Doctor"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "お疲れ様です。薬の服用について、いくつかの質問があります。"
+    hiragana = "おつかれさまです。くすりのふくようについて、いくつかのしつもんがあります。"
+    romaji = "o tsukare sama desu. kusuri no fukuyou ni tsuite, ikutaka no shitsumon ga arimasu."
+    english = "Thank you. I have a few questions about taking the medicine."
+
+[[activities]]
+id = "n3-14-test-result-mc"
+type = "multiple_choice"
+prompt = 'What does "検査をしたてから、結果が返ってきました" mean?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. ～てから indicates sequence of actions."
+
+    [activities.options.choice]
+    kanji = "After doing the test, the results came back."
+    hiragana = "けんさをしたてから、けっかがかえってきました。"
+    romaji = "tbd"
+    english = "After doing the test, the results came back."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is not what the sentence means."
+
+    [activities.options.choice]
+    kanji = "I did the test and the result was bad."
+    hiragana = "けんさをしましたが、けっかはわるいです。"
+    romaji = "tbd"
+    english = "I did the test and the result was bad."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This refers to future action, not result."
+
+    [activities.options.choice]
+    kanji = "I will do the test tomorrow."
+    hiragana = "きょうはけんさをします。"
+    romaji = "tbd"
+    english = "I will do the test tomorrow."
+
+[[activities]]
+id = "n3-14-medicine-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I must take medicine from now on)"
+solutionTokenIds = [ "", "", "", "" ]
+feedback = "Correct. This uses the ～なければなりません pattern for necessity."
+
+  [activities.target]
+  kanji = "今後、薬を飲まなければなりません。"
+  hiragana = "こんご、くすりを飲まなければなりません。"
+  romaji = "tbd"
+  english = "I must take medicine from now on."
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "今後"
+    hiragana = "こんご"
+    romaji = "tbd"
+    english = "from now on"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "薬を飲まなければなりません"
+    hiragana = "くすりを飲まなければなりません"
+    romaji = "tbd"
+    english = "must take medicine"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[activities]]
+id = "n3-14-follow-up-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle (Medicine [gap] take)"
+
+  [activities.target]
+  kanji = "薬を飲みます。"
+  hiragana = "くすりをのみます。"
+  romaji = "tbd"
+  english = "Take medicine."
+
+  [activities.beforeGap]
+  kanji = "薬"
+  hiragana = "くすり"
+  romaji = "tbd"
+  english = "medicine"
+
+  [activities.afterGap]
+  kanji = "飲みます。"
+  hiragana = "のみます。"
+  romaji = "tbd"
+  english = "take"
+
+  [[activities.choices]]
+  id = "opt-wo"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object."
+  feedback = "Correct."
+
+  [[activities.choices]]
+  id = "opt-ga"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect."
+
+  [[activities.choices]]
+  id = "opt-ni"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に marks a destination or time."
+  feedback = "Incorrect."
+
+[[activities]]
+id = "n3-14-side-effect-mc"
+type = "multiple_choice"
+prompt = 'What does "副作用がありますか" mean?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This is a direct translation of the sentence."
+
+    [activities.options.choice]
+    kanji = "Are there any side effects?"
+    hiragana = "ふくさようがありますか。"
+    romaji = "tbd"
+    english = "Are there any side effects?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is about the quality of medicine, not side effects."
+
+    [activities.options.choice]
+    kanji = "Is the medicine good?"
+    hiragana = "くすりはいいですか。"
+    romaji = "tbd"
+    english = "Is the medicine good?"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is about having a prescription, not side effects."
+
+    [activities.options.choice]
+    kanji = "Do you have a prescription?"
+    hiragana = "しょほうせんをもっていますか。"
+    romaji = "tbd"
+    english = "Do you have a prescription?"
+
+[[activities]]
+id = "n3-14-patient-info-matrix"
+type = "reading_matrix"
+prompt = "Match the term to its definition."
+
+  [[activities.passage]]
+  kanji = "症状の説明をします。"
+  hiragana = "しょうじょうのせつめいをします。"
+  romaji = "tbd"
+  english = "Explain the symptoms."
+
+  [[activities.passage]]
+  kanji = "医師の診察を受けて、処方箋をもらいました。"
+  hiragana = "いしのしんさつをうけて、しょほうせんをもらいました。"
+  romaji = "tbd"
+  english = "After the doctor's examination, I received a prescription."
+
+  [[activities.passage]]
+  kanji = "薬を飲んでから、少し改善しました。"
+  hiragana = "くすりをのんでから、すこしかいぜんしました。"
+  romaji = "tbd"
+  english = "After taking the medicine, I have improved a little."
+
+  [[activities.passage]]
+  kanji = "体重を測って、血圧を測りました。"
+  hiragana = "たいじゅうをはかって、けつあつをはかりました。"
+  romaji = "tbd"
+  english = "I measured weight and blood pressure."
+
+  [[activities.questions]]
+  id = "q-symptoms"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "症状"
+    hiragana = "しょうじょう"
+    romaji = "tbd"
+    english = "symptoms"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = true
+    feedback = "Correct."
+
+      [activities.questions.options.choice]
+      kanji = "症状の説明をします。"
+      hiragana = "しょうじょうのせつめいをします。"
+      romaji = "tbd"
+      english = "Explain the symptoms."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = false
+    feedback = "This refers to a medical procedure, not symptoms."
+
+      [activities.questions.options.choice]
+      kanji = "医師の診察を受けて、処方箋をもらいました。"
+      hiragana = "いしのしんさつをうけて、しょほうせんをもらいました。"
+      romaji = "tbd"
+      english = "After the doctor's examination, I received a prescription."
+
+  [[activities.questions]]
+  id = "q-prescription"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "処方箋"
+    hiragana = "しょほうせん"
+    romaji = "tbd"
+    english = "prescription"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = true
+    feedback = "Correct."
+
+      [activities.questions.options.choice]
+      kanji = "医師の診察を受けて、処方箋をもらいました。"
+      hiragana = "いしのしんさつをうけて、しょほうせんをもらいました。"
+      romaji = "tbd"
+      english = "After the doctor's examination, I received a prescription."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = false
+    feedback = "This describes improvement after taking medicine."
+
+      [activities.questions.options.choice]
+      kanji = "薬を飲んでから、少し改善しました。"
+      hiragana = "くすりをのんでから、すこしかいぜんしました。"
+      romaji = "tbd"
+      english = "After taking the medicine, I have improved a little."
+
+[[activities]]
+id = "n3-14-regular-checkup-mc"
+type = "multiple_choice"
+prompt = 'How would you say "I will have regular check-ups from now on"?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This uses ～てから for future actions."
+
+    [activities.options.choice]
+    kanji = "今後、定期的に検査を受けます。"
+    hiragana = "こんご、ていきていきにけんさをうけます。"
+    romaji = "tbd"
+    english = "I will have regular tests from now on."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is less natural - you don't do the test, you receive it."
+
+    [activities.options.choice]
+    kanji = "今後、定期的に検査をします。"
+    hiragana = "こんご、ていきていきにけんさをします。"
+    romaji = "tbd"
+    english = "I will regularly do tests from now on."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = true
+  feedback = "Correct."
+
+    [activities.options.choice]
+    kanji = "今後、定期的に検査を受けます。"
+    hiragana = "こんご、ていきていきにけんさをうけます。"
+    romaji = "tbd"
+    english = "I will have regular tests from now on."
+
+[[activities]]
+id = "n3-14-take-medicine-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle (Take [gap] medicine)"
+
+  [activities.target]
+  kanji = "薬を飲みます。"
+  hiragana = "くすりをのみます。"
+  romaji = "tbd"
+  english = "Take medicine."
+
+  [activities.beforeGap]
+  kanji = "薬"
+  hiragana = "くすり"
+  romaji = "tbd"
+  english = "medicine"
+
+  [activities.afterGap]
+  kanji = "飲みます。"
+  hiragana = "のみます。"
+  romaji = "tbd"
+  english = "take"
+
+  [[activities.choices]]
+  id = "opt-wo"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object."
+  feedback = "Correct."
+
+  [[activities.choices]]
+  id = "opt-ga"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect."
+
+  [[activities.choices]]
+  id = "opt-ni"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に marks a destination or time."
+  feedback = "Incorrect."
+
+[[activities]]
+id = "n3-14-improvement-dialogue"
+type = "dialogue_branch"
+prompt = "Respond to a doctor asking about your symptoms."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "Doctor"
+
+    [activities.nodes.line]
+    kanji = "お疲れ様です。症状は改善しましたか？"
+    hiragana = "おつかれさまです。しょうじょうはかいぜんしましたか？"
+    romaji = "o tsukare sama desu. shoujou wa kaizen shimashita ka?"
+    english = "Thank you. Have your symptoms improved?"
+
+    [[activities.nodes.choices]]
+    id = "choice-correct"
+    feedback = "Good response showing understanding of improvement."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "はい、少し改善しました。しかし、まだ痛みがあります。"
+      hiragana = "はい、すこしかいぜんしました。しかし、まだいたいがあります。"
+      romaji = "hai, sukoshi kaizen shimashita. shikashi, mada itai ga arimasu."
+      english = "Yes, they have improved a little. However, I still have pain."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 20
+
+    [[activities.nodes.choices]]
+    id = "choice-wrong"
+    feedback = "Not specific enough - you should mention symptoms."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "はい、大丈夫です。"
+      hiragana = "はい、だいじょうぶです。"
+      romaji = "hai, daijoubu desu."
+      english = "Yes, I'm fine."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Doctor"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "それでは、今後も定期的に検査を受けましょう。"
+    hiragana = "それでは、こんごもていきていきにけんさをうけましょう。"
+    romaji = "sore de wa, kongo mo tekiitei ni kensa wo ukemashou."
+    english = "Then, let's continue with regular tests."
+
+[[activities]]
+id = "n3-14-medicine-take-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I have to take medicine from now on)"
+solutionTokenIds = [ "", "", "", "" ]
+feedback = "Correct. This uses the ～なければなりません pattern for necessity."
+
+  [activities.target]
+  kanji = "今後、薬を飲まなければなりません。"
+  hiragana = "こんご、くすりを飲まなければなりません。"
+  romaji = "tbd"
+  english = "I have to take medicine from now on."
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "今後"
+    hiragana = "こんご"
+    romaji = "tbd"
+    english = "from now on"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "薬を飲まなければなりません"
+    hiragana = "くすりを飲まなければなりません"
+    romaji = "tbd"
+    english = "must take medicine"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[grammarDetails]]
+pattern = "～てから"
+meaning = "Indicates that an action happened after another action."
+
+  [grammarDetails.example]
+  kanji = "検査をしたてから、結果が返ってきました。"
+  hiragana = "けんさをしたてから、けっかがかえってきました。"
+  romaji = "tbd"
+  english = "After doing the test, the results came back."
+
+[[grammarDetails]]
+pattern = "～ながら"
+meaning = "Indicates that two actions happen simultaneously or one action continues while another occurs."
+
+  [grammarDetails.example]
+  kanji = "服を着ながら、病院へ行きました。"
+  hiragana = "ふくをつけてながら、びょういんへきました。"
+  romaji = "tbd"
+  english = "While putting on clothes, I went to the hospital."
+
+[[grammarDetails]]
+pattern = "～なければなりません"
+meaning = "Indicates necessity or obligation (negative form)."
+
+  [grammarDetails.example]
+  kanji = "今後、薬を飲まなければなりません。"
+  hiragana = "こんご、くすりを飲まなければなりません。"
+  romaji = "tbd"
+  english = "From now on, I must take medicine."
+
+[[practiceLines]]
+kanji = "検査の結果が出ました。"
+hiragana = "けんさのけっかがでました。"
+romaji = "tbd"
+english = "The test results are in."
+
+[[practiceLines]]
+kanji = "今後、薬を飲まなければなりません。"
+hiragana = "こんご、くすりを飲まなければなりません。"
+romaji = "tbd"
+english = "From now on, I must take medicine."
+
+[[practiceLines]]
+kanji = "服用方法を教えてください。"
+hiragana = "ふくようほうほうをおしえてください。"
+romaji = "tbd"
+english = "Please teach me how to take it."
+
+[[practiceLines]]
+kanji = "副作用がありますか。"
+hiragana = "ふくさようがありますか。"
+romaji = "tbd"
+english = "Are there any side effects?"
+
+[[practiceLines]]
+kanji = "体重が増加しています。"
+hiragana = "たいじゅうがぞうかしています。"
+romaji = "tbd"
+english = "My weight is increasing."
+
+[[practiceLines]]
+kanji = "血圧が高くなりました。"
+hiragana = "けつあつがたかくなりました。"
+romaji = "tbd"
+english = "My blood pressure has increased."
+
+[[practiceLines]]
+kanji = "服を着ながら、病院へ行きました。"
+hiragana = "ふくをつけてながら、びょういんへきました。"
+romaji = "tbd"
+english = "While putting on clothes, I went to the hospital."
+
+[[practiceLines]]
+kanji = "検査をしたてから、結果が返ってきました。"
+hiragana = "けんさをしたてから、けっかがかえってきました。"
+romaji = "tbd"
+english = "After doing the test, the results came back."
+
+[[practiceLines]]
+kanji = "今後、定期的に検査を受けます。"
+hiragana = "こんご、ていきていきにけんさをうけます。"
+romaji = "tbd"
+english = "From now on, I will have tests regularly."
+
+[[practiceLines]]
+kanji = "薬を飲んでから、少し改善しました。"
+hiragana = "くすりをのんでから、すこしかいぜんしました。"
+romaji = "tbd"
+english = "After taking the medicine, I have improved a little."
+
+[[practiceLines]]
+kanji = "症状が悪化しています。"
+hiragana = "しょうじょうがあっかしています。"
+romaji = "tbd"
+english = "My symptoms are getting worse."
+
+[[practiceLines]]
+kanji = "医師の診察を受けて、処方箋をもらいました。"
+hiragana = "いしのしんさつをうけて、しょほうせんをもらいました。"
+romaji = "tbd"
+english = "After the doctor's examination, I received a prescription."
+
+[[practiceLines]]
+kanji = "予約を取って、診察を受けました。"
+hiragana = "よやくをとって、しんさつをうけました。"
+romaji = "tbd"
+english = "I made a reservation and had an examination."
+
+[[practiceLines]]
+kanji = "体重を測って、血圧を測りました。"
+hiragana = "たいじゅうをはかって、けつあつをはかりました。"
+romaji = "tbd"
+english = "I measured weight and blood pressure."
+
+[[practiceLines]]
+kanji = "今後、生活習慣の見直しが必要です。"
+hiragana = "こんご、せいかつしゅうけんのみなおしがひつようです。"
+romaji = "tbd"
+english = "From now on, I need to review my lifestyle."
+
+[[practiceLines]]
+kanji = "処方箋を確認して、薬を買いました。"
+hiragana = "しょほうせんをかくにんして、くすりをかった。"
+romaji = "tbd"
+english = "I checked the prescription and bought the medicine."
+
+[[practiceLines]]
+kanji = "症状が改善しました。"
+hiragana = "しょうじょうがかいぜんしました。"
+romaji = "tbd"
+english = "My symptoms have improved."
+
+[[practiceLines]]
+kanji = "服用を継続します。"
+hiragana = "ふくようをけいぞくします。"
+romaji = "tbd"
+english = "I will continue taking it."
+
+[[practiceLines]]
+kanji = "フォローアップの予約をしました。"
+hiragana = "ふぉろーあっぷのよやくをしました。"
+romaji = "tbd"
+english = "I made a follow-up appointment."
+
+[[practiceLines]]
+kanji = "今後、注意が必要です。"
+hiragana = "こんご、ちゅういがひつようです。"
+romaji = "tbd"
+english = "From now on, I need to be careful."

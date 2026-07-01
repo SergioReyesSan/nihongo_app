@@ -1,0 +1,531 @@
+id = "N5-60"
+level = "N5"
+title = "Break Time (休憩時間)"
+scenario = "Suggesting activities or taking a break during work or study."
+canDoStatements = [ "Suggest taking a break or doing an action using (~mashou)." ]
+culturalNotes = [
+  "Using (~mashou) is a polite way to suggest doing something together."
+]
+grammarPoints = [ "～ましょう" ]
+
+[[vocabulary]]
+kanji = "休憩"
+hiragana = "きゅうけい"
+romaji = "kyuukei"
+english = "break/rest"
+
+[[vocabulary]]
+kanji = "休み"
+hiragana = "やすみ"
+romaji = "yasumi"
+english = "rest/holiday"
+
+[[vocabulary]]
+kanji = "飲み物"
+hiragana = "のみもの"
+romaji = "nomimono"
+english = "drink"
+
+[[vocabulary]]
+kanji = "食べ物"
+hiragana = "たべもの"
+romaji = "tabemono"
+english = "food"
+
+[[vocabulary]]
+kanji = "行く"
+hiragana = "いく"
+romaji = "iku"
+english = "to go"
+
+[[vocabulary]]
+kanji = "帰る"
+hiragana = "かえる"
+romaji = "kaeru"
+english = "to return/go home"
+
+[[vocabulary]]
+kanji = "座る"
+hiragana = "すわる"
+romaji = "suwaru"
+english = "to sit"
+
+[[vocabulary]]
+kanji = "話す"
+hiragana = "はなす"
+romaji = "hanasu"
+english = "to talk"
+
+[[vocabulary]]
+kanji = "見る"
+hiragana = "みる"
+romaji = "miru"
+english = "to see/watch"
+
+[[vocabulary]]
+kanji = "聞く"
+hiragana = "きく"
+romaji = "kiku"
+english = "to listen/hear"
+
+[[vocabulary]]
+kanji = "を"
+hiragana = "を"
+romaji = "wo"
+english = "(object marker)"
+
+[[activities]]
+id = "n5-60-break-choice"
+type = "multiple_choice"
+prompt = "How do you say \"Let's take a break?\""
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "休憩しましょう。"
+    hiragana = "きゅうけいしましょう。"
+    romaji = "kyuukei shimashou."
+    english = "Let's take a break."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. This is a statement of fact, not a suggestion."
+
+    [activities.options.choice]
+    kanji = "休憩します。"
+    hiragana = "きゅうけいします。"
+    romaji = "kyuukei shimasu."
+    english = "I take a break."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. This is past tense."
+
+    [activities.options.choice]
+    kanji = "休憩でした。"
+    hiragana = "きゅうけいでした。"
+    romaji = "kyuukei deshita."
+    english = "It was a break."
+
+[[activities]]
+id = "n5-60-drink-builder"
+type = "sentence_builder"
+prompt = "Build \"Let's drink.\""
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "飲みましょう。"
+  hiragana = "のみましょう。"
+  romaji = "nomi mashou."
+  english = "Let's drink."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "飲み"
+    hiragana = "のみ"
+    romaji = "nomi"
+    english = "drink"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "ましょう。"
+    hiragana = "ましょう。"
+    romaji = "mashou."
+    english = "let's."
+
+[[activities]]
+id = "n5-60-eat-particle"
+type = "particle_sniper"
+prompt = "Choose the correct particle for \"Let's eat food.\""
+
+  [activities.target]
+  kanji = "食べ物を食べましょう。"
+  hiragana = "たべものをたべましょう。"
+  romaji = "tabemono wo tabe mashou."
+  english = "Let's eat food."
+
+  [activities.beforeGap]
+  kanji = "食べ物"
+  hiragana = "たべもの"
+  romaji = "tabemono"
+  english = "food"
+
+  [activities.afterGap]
+  kanji = "食べましょう。"
+  hiragana = "たべましょう。"
+  romaji = "tabe mashou."
+  english = "let's eat."
+
+  [[activities.choices]]
+  id = "n5-60-p1-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-60-p1-1"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-60-p1-2"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-60-go-home-choice"
+type = "multiple_choice"
+prompt = "Which one means \"Let's go home?\""
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "帰りましょう。"
+    hiragana = "かえりましょう。"
+    romaji = "kaeri mashou."
+    english = "Let's go home."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. This means \"Let's go.\""
+
+    [activities.options.choice]
+    kanji = "行きましょう。"
+    hiragana = "いきましょう。"
+    romaji = "iki mashou."
+    english = "Let's go."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. This is a statement of intent."
+
+    [activities.options.choice]
+    kanji = "帰ります。"
+    hiragana = "かえります。"
+    romaji = "kaeri masu."
+    english = "I go home."
+
+[[activities]]
+id = "n5-60-talk-builder"
+type = "sentence_builder"
+prompt = "Build \"Let's talk.\""
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "話しましょう。"
+  hiragana = "はなしましょう。"
+  romaji = "hanashi mashou."
+  english = "Let's talk."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "話し"
+    hiragana = "はなし"
+    romaji = "hanashi"
+    english = "talk"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "ましょう。"
+    hiragana = "ましょう。"
+    romaji = "mashou."
+    english = "let's."
+
+[[activities]]
+id = "n5-60-look-particle"
+type = "particle_sniper"
+prompt = "Choose the correct particle for \"Let's look at the book.\""
+
+  [activities.target]
+  kanji = "本を見ましょう。"
+  hiragana = "ほんをみましょう。"
+  romaji = "hon wo mima shou."
+  english = "Let's look at the book."
+
+  [activities.beforeGap]
+  kanji = "本"
+  hiragana = "ほん"
+  romaji = "hon"
+  english = "book"
+
+  [activities.afterGap]
+  kanji = "見ましょう。"
+  hiragana = "みましょう。"
+  romaji = "mima shou."
+  english = "let's look."
+
+  [[activities.choices]]
+  id = "n5-60-p2-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-60-p2-1"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に (ni) marks a destination or time."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-60-p2-2"
+  particle = "へ"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "へ (e) marks direction."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-60-sit-choice"
+type = "multiple_choice"
+prompt = "Choose \"Let's sit down.\""
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "座りましょう。"
+    hiragana = "すわりましょう。"
+    romaji = "suwari mashou."
+    english = "Let's sit down."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. This is the continuous form."
+
+    [activities.options.choice]
+    kanji = "座っています。"
+    hiragana = "すわっています。"
+    romaji = "suwatsu teimasu."
+    english = "I am sitting."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. This is a request, not a suggestion."
+
+    [activities.options.choice]
+    kanji = "座ってください。"
+    hiragana = "すわってください。"
+    romaji = "suwatsu tekudasai."
+    english = "Please sit down."
+
+[[activities]]
+id = "n5-60-listen-builder"
+type = "sentence_builder"
+prompt = "Build \"Let's listen.\""
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "聞きましょう。"
+  hiragana = "ききましょう。"
+  romaji = "kiki mashou."
+  english = "Let's listen."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "聞き"
+    hiragana = "きき"
+    romaji = "kiki"
+    english = "listen"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "ましょう。"
+    hiragana = "ましょう。"
+    romaji = "mashou."
+    english = "let's."
+
+[[activities]]
+id = "n5-60-rest-particle"
+type = "particle_sniper"
+prompt = "Choose the correct particle for \"Let's take a break.\""
+
+  [activities.target]
+  kanji = "休憩をしましょう。"
+  hiragana = "きゅうけいをしましょう。"
+  romaji = "kyuukei woshimashou."
+  english = "Let's take a break."
+
+  [activities.beforeGap]
+  kanji = "休憩"
+  hiragana = "きゅうけい"
+  romaji = "kyuukei"
+  english = "break"
+
+  [activities.afterGap]
+  kanji = "しましょう。"
+  hiragana = "しましょう。"
+  romaji = "shimashou."
+  english = "let's do."
+
+  [[activities.choices]]
+  id = "n5-60-p3-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-60-p3-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-60-p3-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-60-go-choice"
+type = "multiple_choice"
+prompt = "Which one means \"Let's go?\""
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "行きましょう。"
+    hiragana = "いきましょう。"
+    romaji = "iki mashou."
+    english = "Let's go."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. This is a statement of fact."
+
+    [activities.options.choice]
+    kanji = "行きます。"
+    hiragana = "いきます。"
+    romaji = "iki masu."
+    english = "I go."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. This is past tense."
+
+    [activities.options.choice]
+    kanji = "行きました。"
+    hiragana = "いきました。"
+    romaji = "iki mashita."
+    english = "I went."
+
+[[grammarDetails]]
+pattern = "～ましょう"
+meaning = "Let's (do something)"
+
+  [grammarDetails.example]
+  kanji = "休憩しましょう。"
+  hiragana = "きゅうけいしましょう。"
+  romaji = "kyuukei shimashou."
+  english = "Let's take a break."
+
+[[practiceLines]]
+kanji = "休憩しましょう。"
+hiragana = "きゅうけいしましょう。"
+romaji = "kyuukei shimashou."
+english = "Let's take a break."
+
+[[practiceLines]]
+kanji = "休みましょう。"
+hiragana = "やすみましょう。"
+romaji = "yasumi mashou."
+english = "Let's rest."
+
+[[practiceLines]]
+kanji = "飲みましょう。"
+hiragana = "のみましょう。"
+romaji = "nomi mashou."
+english = "Let's drink."
+
+[[practiceLines]]
+kanji = "食べましょう。"
+hiragana = "たべましょう。"
+romaji = "tabe mashou."
+english = "Let's eat."
+
+[[practiceLines]]
+kanji = "行きましょう。"
+hiragana = "いきましょう。"
+romaji = "iki mashou."
+english = "Let's go."
+
+[[practiceLines]]
+kanji = "帰りましょう。"
+hiragana = "かえりましょう。"
+romaji = "kaeri mashou."
+english = "Let's go home."
+
+[[practiceLines]]
+kanji = "座りましょう。"
+hiragana = "すわりましょう。"
+romaji = "suwari mashou."
+english = "Let's sit down."
+
+[[practiceLines]]
+kanji = "話しましょう。"
+hiragana = "はなしましょう。"
+romaji = "hanashi mashou."
+english = "Let's talk."
+
+[[practiceLines]]
+kanji = "見ましょう。"
+hiragana = "みましょう。"
+romaji = "mima shou."
+english = "Let's look."
+
+[[practiceLines]]
+kanji = "聞きましょう。"
+hiragana = "ききましょう。"
+romaji = "kiki mashou."
+english = "Let's listen."

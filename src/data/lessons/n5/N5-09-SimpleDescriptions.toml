@@ -1,0 +1,780 @@
+id = "N5-09"
+level = "N5"
+title = "Simple Descriptions & Adjectives (簡単な説明)"
+scenario = "Describing objects using simple i-adjectives."
+canDoStatements = [
+  "Describe an object using a basic i-adjective.",
+  "Identify the correct adjective for a given object description."
+]
+culturalNotes = [
+  "Adjectives in Japanese can directly precede nouns or follow the particle \"wa\" with \"desu\"."
+]
+grammarPoints = [ "i-adjectives" ]
+
+[[vocabulary]]
+kanji = "大きい"
+hiragana = "おおきい"
+romaji = "ookii"
+english = "big"
+
+[[vocabulary]]
+kanji = "小さい"
+hiragana = "ちいさい"
+romaji = "chiisai"
+english = "small"
+
+[[vocabulary]]
+kanji = "新しい"
+hiragana = "あたらしい"
+romaji = "atarashii"
+english = "new"
+
+[[vocabulary]]
+kanji = "古い"
+hiragana = "ふるい"
+romaji = "furui"
+english = "old"
+
+[[vocabulary]]
+kanji = "赤い"
+hiragana = "あかい"
+romaji = "akai"
+english = "red"
+
+[[vocabulary]]
+kanji = "青い"
+hiragana = "あおい"
+romaji = "aoi"
+english = "blue"
+
+[[vocabulary]]
+kanji = "この"
+hiragana = "この"
+romaji = "kono"
+english = "this"
+
+[[vocabulary]]
+kanji = "その"
+hiragana = "その"
+romaji = "sono"
+english = "that"
+
+[[vocabulary]]
+kanji = "あの"
+hiragana = "あの"
+romaji = "ano"
+english = "that (over there)"
+
+[[vocabulary]]
+kanji = "車"
+hiragana = "くるま"
+romaji = "kuruma"
+english = "car"
+
+[[vocabulary]]
+kanji = "本"
+hiragana = "ほん"
+romaji = "hon"
+english = "book"
+
+[[vocabulary]]
+kanji = "ペン"
+hiragana = "ぺん"
+romaji = "pen"
+english = "pen"
+
+[[vocabulary]]
+kanji = "空"
+hiragana = "そら"
+romaji = "sora"
+english = "sky"
+
+[[vocabulary]]
+kanji = "りんご"
+hiragana = "りんご"
+romaji = "ringo"
+english = "apple"
+
+[[vocabulary]]
+kanji = "袋"
+hiragana = "ふくろ"
+romaji = "fukuro"
+english = "bag"
+
+[[activities]]
+id = "n5-09-adjective-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that says "This book is new."'
+
+  [[activities.options]]
+  id = "opt-correct"
+  isCorrect = true
+  feedback = "Correct! 新しい (atarashii) means new."
+
+    [activities.options.choice]
+    kanji = "この本は新しいです。"
+    hiragana = "このほんはあたらしいです。"
+    romaji = "kono hon ha atarashii desu."
+    english = "This book is new."
+
+  [[activities.options]]
+  id = "opt-distractor-1"
+  isCorrect = false
+  feedback = "Incorrect. 古い (furui) means old."
+
+    [activities.options.choice]
+    kanji = "この本は古いです。"
+    hiragana = "このほんはふるいです。"
+    romaji = "kono hon ha furui desu."
+    english = "This book is old."
+
+  [[activities.options]]
+  id = "opt-distractor-2"
+  isCorrect = false
+  feedback = "Incorrect. 赤い (akai) means red."
+
+    [activities.options.choice]
+    kanji = "この本は赤いです。"
+    hiragana = "このほんはあかいです。"
+    romaji = "kono hon ha akai desu."
+    english = "This book is red."
+
+[[activities]]
+id = "n5-09-old-car-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence for "That car is old."'
+
+  [[activities.options]]
+  id = "n5-09-old-car-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "その車は古いです。"
+    hiragana = "そのくるまはふるいです。"
+    romaji = "sono kuruma ha furui desu."
+    english = "That car is old."
+
+  [[activities.options]]
+  id = "n5-09-old-car-distractor-1"
+  isCorrect = false
+  feedback = "Ano is for things further away."
+
+    [activities.options.choice]
+    kanji = "あの車は古いです。"
+    hiragana = "あのくるまはふるいです。"
+    romaji = "ano kuruma ha furui desu."
+    english = "That car (over there) is old."
+
+  [[activities.options]]
+  id = "n5-09-old-car-distractor-2"
+  isCorrect = false
+  feedback = "Kono is for things close to the speaker."
+
+    [activities.options.choice]
+    kanji = "この車は古いです。"
+    hiragana = "このくるまはふるいです。"
+    romaji = "kono kuruma ha furui desu."
+    english = "This car is old."
+
+[[activities]]
+id = "n5-09-blue-book-builder"
+type = "sentence_builder"
+prompt = "Build The book is blue."
+solutionTokenIds = [ "kono-hon-wa", "aoi-desu" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "この本は青いです。"
+  hiragana = "このほんはあおいです。"
+  romaji = "kono hon ha aoi desu."
+  english = "This book is blue."
+
+  [[activities.tokens]]
+  id = "kono-hon-wa"
+
+    [activities.tokens.line]
+    kanji = "この本は"
+    hiragana = "このほんは"
+    romaji = "kono hon ha"
+    english = "this book"
+
+  [[activities.tokens]]
+  id = "aoi-desu"
+
+    [activities.tokens.line]
+    kanji = "青いです。"
+    hiragana = "あおいです。"
+    romaji = "aoi desu."
+    english = "is blue"
+
+[[activities]]
+id = "n5-09-big-car-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence for "That car is big."'
+
+  [[activities.options]]
+  id = "n5-09-big-car-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "あの車は大きいです。"
+    hiragana = "あのくるまはおおきいです。"
+    romaji = "ano kuruma ha ookii desu."
+    english = "That car is big."
+
+  [[activities.options]]
+  id = "n5-09-big-car-distractor-1"
+  isCorrect = false
+  feedback = "Kono is for things close to the speaker."
+
+    [activities.options.choice]
+    kanji = "この車は大きいです。"
+    hiragana = "このくるまはおおきいです。"
+    romaji = "kono kuruma ha ookii desu."
+    english = "This car is big."
+
+  [[activities.options]]
+  id = "n5-09-big-car-distractor-2"
+  isCorrect = false
+  feedback = "Sono is for things close to the listener."
+
+    [activities.options.choice]
+    kanji = "その車は大きいです。"
+    hiragana = "そのくるまはおおきいです。"
+    romaji = "sono kuruma ha ookii desu."
+    english = "That car is big."
+
+[[activities]]
+id = "n5-09-red-apple-builder"
+type = "sentence_builder"
+prompt = "Build The apple is red."
+solutionTokenIds = [ "ringo-wa", "akai-desu" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "りんごは赤いです。"
+  hiragana = "りんごはあかいです。"
+  romaji = "ringoha akai desu."
+  english = "The apple is red."
+
+  [[activities.tokens]]
+  id = "ringo-wa"
+
+    [activities.tokens.line]
+    kanji = "りんごは"
+    hiragana = "りんごは"
+    romaji = "ringoha"
+    english = "the apple"
+
+  [[activities.tokens]]
+  id = "akai-desu"
+
+    [activities.tokens.line]
+    kanji = "赤いです。"
+    hiragana = "あかいです。"
+    romaji = "akai desu."
+    english = "is red"
+
+[[activities]]
+id = "n5-09-small-bag-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence for "The bag is small."'
+
+  [[activities.options]]
+  id = "n5-09-small-bag-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "袋は小さいです。"
+    hiragana = "ふくろはちいさいです。"
+    romaji = "fukuro ha chiisai desu."
+    english = "The bag is small."
+
+  [[activities.options]]
+  id = "n5-09-small-bag-distractor-1"
+  isCorrect = false
+  feedback = "This is the opposite."
+
+    [activities.options.choice]
+    kanji = "袋は大きいです。"
+    hiragana = "ふくろはおおきいです。"
+    romaji = "fukuro ha ookii desu."
+    english = "The bag is big."
+
+  [[activities.options]]
+  id = "n5-09-small-bag-distractor-2"
+  isCorrect = false
+  feedback = "This is a different adjective."
+
+    [activities.options.choice]
+    kanji = "袋は新しいです。"
+    hiragana = "ふくろはあたらしいです。"
+    romaji = "fukuro ha atarashii desu."
+    english = "The bag is new."
+
+[[activities]]
+id = "n5-09-new-pen-builder"
+type = "sentence_builder"
+prompt = 'Build_  "The pen is new."'
+solutionTokenIds = [ "pen-wa", "atarashii-desu" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "ペンは新しいです。"
+  hiragana = "ぺんはあたらしいです。"
+  romaji = "pen ha atarashii desu."
+  english = "The pen is new."
+
+  [[activities.tokens]]
+  id = "pen-wa"
+
+    [activities.tokens.line]
+    kanji = "ペンは"
+    hiragana = "ぺんは"
+    romaji = "pen ha"
+    english = "the pen"
+
+  [[activities.tokens]]
+  id = "atarashii-desu"
+
+    [activities.tokens.line]
+    kanji = "新しいです。"
+    hiragana = "あたらしいです。"
+    romaji = "atarashii desu."
+    english = "is new"
+
+[[activities]]
+id = "n5-09-adjective-particle-sniper"
+type = "particle_sniper"
+prompt = "Select the particle."
+
+  [activities.target]
+  kanji = "この本は赤いです。"
+  hiragana = "このほんはあかいです。"
+  romaji = "kono hon ha akai desu."
+  english = "This book is red."
+
+  [activities.beforeGap]
+  kanji = "この本"
+  hiragana = "このほん"
+  romaji = "kono hon"
+  english = "this book"
+
+  [activities.afterGap]
+  kanji = "赤いです。"
+  hiragana = "あかいです。"
+  romaji = "akai desu."
+  english = "is red"
+
+  [[activities.choices]]
+  id = "n5-09-adjective-particle-sniper-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は marks the topic."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n5-09-adjective-particle-sniper-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n5-09-adjective-particle-sniper-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the direct object."
+  feedback = "Try again."
+
+[[activities]]
+id = "n5-09-describe-object-builder"
+type = "sentence_builder"
+prompt = 'Build_  "This is a big book."'
+solutionTokenIds = [ "kore-wa", "ookii-hon", "desu" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "これは大きい本です。"
+  hiragana = "これはおおきいほんです。"
+  romaji = "koreha ookii hon desu."
+  english = "This is a big book."
+
+  [[activities.tokens]]
+  id = "kore-wa"
+
+    [activities.tokens.line]
+    kanji = "これは"
+    hiragana = "これは"
+    romaji = "koreha"
+    english = "this is"
+
+  [[activities.tokens]]
+  id = "ookii-hon"
+
+    [activities.tokens.line]
+    kanji = "大きい本"
+    hiragana = "おおきいほん"
+    romaji = "ookii hon"
+    english = "big book"
+
+  [[activities.tokens]]
+  id = "desu"
+
+    [activities.tokens.line]
+    kanji = "です。"
+    hiragana = "です。"
+    romaji = "desu."
+    english = "is"
+
+[[activities]]
+id = "n5-09-dialogue-description"
+type = "dialogue_branch"
+prompt = "Describe an object."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "Person A"
+
+    [activities.nodes.line]
+    kanji = "それは何ですか。"
+    hiragana = "それはなんですか。"
+    romaji = "soreha nande suka."
+    english = "What is that?"
+
+    [[activities.nodes.choices]]
+    id = "choice-book"
+    feedback = "Good!"
+    nextNodeId = "node-description"
+
+      [activities.nodes.choices.response]
+      kanji = "本です。"
+      hiragana = "ほんです。"
+      romaji = "hon desu."
+      english = "It is a book."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+    [[activities.nodes.choices]]
+    id = "choice-car"
+    feedback = "Good!"
+    nextNodeId = "node-description"
+
+      [activities.nodes.choices.response]
+      kanji = "車です。"
+      hiragana = "くるまです。"
+      romaji = "kuruma desu."
+      english = "It is a car."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-description"
+  speaker = "Person A"
+
+    [activities.nodes.line]
+    kanji = "それは新しいですか。"
+    hiragana = "それはあたらしいですか。"
+    romaji = "soreha atarashii desuka."
+    english = "Is it new?"
+
+    [[activities.nodes.choices]]
+    id = "choice-yes"
+    feedback = "Correct!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "はい、新しいです。"
+      hiragana = "はい、あたらしいです。"
+      romaji = "hai , atarashii desu."
+      english = "Yes, it is new."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+    [[activities.nodes.choices]]
+    id = "choice-no"
+    feedback = "Correct!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "いいえ、古いです。"
+      hiragana = "いいえ、ふるいです。"
+      romaji = "iie , furui desu."
+      english = "No, it is old."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Person A"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "そうですか。"
+    hiragana = "そうですか。"
+    romaji = "soudesuka."
+    english = "I see."
+
+[[activities]]
+id = "n5-09-reading-description"
+type = "reading_matrix"
+prompt = "Read the description and answer."
+
+  [[activities.passage]]
+  kanji = "これは青い本です。"
+  hiragana = "これはあおいほんです。"
+  romaji = "koreha aoi hon desu."
+  english = "This is a blue book."
+
+  [[activities.passage]]
+  kanji = "そのペンは赤いです。"
+  hiragana = "そのぺんはあかいです。"
+  romaji = "sono pen ha akai desu."
+  english = "That pen is red."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "What color is the book?"
+
+    [activities.questions.line]
+    kanji = "本は何色ですか。"
+    hiragana = "ほんは何いろですか。"
+    romaji = "hon ha naniiro desuka."
+    english = "What color is the book?"
+
+    [[activities.questions.options]]
+    id = "opt-blue"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "青い"
+      hiragana = "あおい"
+      romaji = "aoi"
+      english = "Blue"
+
+    [[activities.questions.options]]
+    id = "opt-red"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "赤い"
+      hiragana = "あかい"
+      romaji = "akai"
+      english = "Red"
+
+    [[activities.questions.options]]
+    id = "opt-black"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "黒い"
+      hiragana = "くろい"
+      romaji = "kuroi"
+      english = "Black"
+
+[[activities]]
+id = "n5-09-blue-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence for "The sky is blue."'
+
+  [[activities.options]]
+  id = "n5-09-blue-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "空は青いです。"
+    hiragana = "そらはあおいです。"
+    romaji = "sora ha aoi desu."
+    english = "The sky is blue."
+
+  [[activities.options]]
+  id = "n5-09-blue-distractor-1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "空は赤いです。"
+    hiragana = "そらはあかいです。"
+    romaji = "sora ha akai desu."
+    english = "The sky is red."
+
+  [[activities.options]]
+  id = "n5-09-blue-distractor-2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "空は新しいです。"
+    hiragana = "そらはあたらしいです。"
+    romaji = "sora ha atarashii desu."
+    english = "The sky is new."
+
+[[activities]]
+id = "n5-09-old-choice-distractor"
+type = "multiple_choice"
+prompt = 'Choose the sentence for "The book is old."'
+
+  [[activities.options]]
+  id = "n5-09-old-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "本は古いです。"
+    hiragana = "ほんはふるいです。"
+    romaji = "hon ha furui desu."
+    english = "The book is old."
+
+  [[activities.options]]
+  id = "n5-09-old-distractor-1"
+  isCorrect = false
+  feedback = "This is the opposite."
+
+    [activities.options.choice]
+    kanji = "本は新しいです。"
+    hiragana = "ほんはあたらしいです。"
+    romaji = "hon ha atarashii desu."
+    english = "The book is new."
+
+  [[activities.options]]
+  id = "n5-09-old-distractor-2"
+  isCorrect = false
+  feedback = "This is a different adjective."
+
+    [activities.options.choice]
+    kanji = "本は小さいです。"
+    hiragana = "ほんはちいさいです。"
+    romaji = "hon ha chiisai desu."
+    english = "The book is small."
+
+[[activities]]
+id = "n5-09-small-apple-builder"
+type = "sentence_builder"
+prompt = 'Build_  "The apple is small."'
+solutionTokenIds = [ "ringo-wa", "chiisai-desu" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "りんごは小さいです。"
+  hiragana = "りんごはちいさいです。"
+  romaji = "ringoha chiisai desu."
+  english = "The apple is small."
+
+  [[activities.tokens]]
+  id = "ringo-wa"
+
+    [activities.tokens.line]
+    kanji = "りんごは"
+    hiragana = "りんごは"
+    romaji = "ringoha"
+    english = "the apple"
+
+  [[activities.tokens]]
+  id = "chiisai-desu"
+
+    [activities.tokens.line]
+    kanji = "小さいです。"
+    hiragana = "ちいさいです。"
+    romaji = "chiisai desu."
+    english = "is small"
+
+[[grammarDetails]]
+pattern = "～は～です"
+meaning = "Describes a state or characteristic of a topic."
+
+  [grammarDetails.example]
+  kanji = "この本は新しいです。"
+  hiragana = "このほんはあたらしいです。"
+  romaji = "kono hon ha atarashii desu."
+  english = "This book is new."
+
+[[practiceLines]]
+kanji = "この本は新しいです。"
+hiragana = "このほんはあたらしいです。"
+romaji = "kono hon ha atarashii desu."
+english = "This book is new."
+
+[[practiceLines]]
+kanji = "あの車は大きいです。"
+hiragana = "あのくるまはおおきいです。"
+romaji = "ano kuruma ha ookii desu."
+english = "That car is big."
+
+[[practiceLines]]
+kanji = "その車は古いです。"
+hiragana = "そのくるまはふるいです。"
+romaji = "sono kuruma ha furui desu."
+english = "That car is old."
+
+[[practiceLines]]
+kanji = "この本は青いです。"
+hiragana = "このほんはあおいです。"
+romaji = "kono hon ha aoi desu."
+english = "This book is blue."
+
+[[practiceLines]]
+kanji = "りんごは赤いです。"
+hiragana = "りんごはあかいです。"
+romaji = "ringoha akai desu."
+english = "The apple is red."
+
+[[practiceLines]]
+kanji = "袋は小さいです。"
+hiragana = "ふくろはちいさいです。"
+romaji = "fukuro ha chiisai desu."
+english = "The bag is small."
+
+[[practiceLines]]
+kanji = "ペンは新しいです。"
+hiragana = "ぺんはあたらしいです。"
+romaji = "pen ha atarashii desu."
+english = "The pen is new."
+
+[[practiceLines]]
+kanji = "空は青いです。"
+hiragana = "そらはあおいです。"
+romaji = "sora ha aoi desu."
+english = "The sky is blue."
+
+[[practiceLines]]
+kanji = "本は古いです。"
+hiragana = "ほんはふるいです。"
+romaji = "hon ha furui desu."
+english = "The book is old."
+
+[[practiceLines]]
+kanji = "りんごは小さいです。"
+hiragana = "りんごはちいさいです。"
+romaji = "ringoha chiisai desu."
+english = "The apple is small."
+
+[[practiceLines]]
+kanji = "車は新しいです。"
+hiragana = "くるまはあたらしいです。"
+romaji = "kuruma ha atarashii desu."
+english = "The car is new."
+
+[[practiceLines]]
+kanji = "このペンは赤いです。"
+hiragana = "このぺんはあかいです。"
+romaji = "kono pen ha akai desu."
+english = "This pen is red."

@@ -1,0 +1,667 @@
+id = "N4-26"
+level = "N4"
+title = "Giving Advice & Suggestions (助言と提案)"
+scenario = "Giving advice to a friend or suggesting something to do."
+canDoStatements = [
+  "Give advice using ～ほうがいいです.",
+  "Make suggestions using ～たらどうですか.",
+  "Use ～んです to provide explanation or emphasis."
+]
+culturalNotes = [
+  "When giving advice, using \"hou ga ii desu\" is common, but be careful not to sound too commanding if speaking to a superior."
+]
+grammarPoints = [
+  "Advice (Ta-form + hou ga ii)",
+  "Suggestion (Te-form + tara dou desu ka)"
+]
+
+[[vocabulary]]
+kanji = "良い"
+hiragana = "よい"
+romaji = "tbd"
+english = "good"
+
+[[vocabulary]]
+kanji = "悪い"
+hiragana = "わるい"
+romaji = "tbd"
+english = "bad"
+
+[[vocabulary]]
+kanji = "病院"
+hiragana = "びょういん"
+romaji = "tbd"
+english = "hospital"
+
+[[vocabulary]]
+kanji = "薬"
+hiragana = "くすり"
+romaji = "tbd"
+english = "medicine"
+
+[[vocabulary]]
+kanji = "休む"
+hiragana = "やすむ"
+romaji = "tbd"
+english = "to rest"
+
+[[vocabulary]]
+kanji = "相談"
+hiragana = "そうだん"
+romaji = "tbd"
+english = "consultation"
+
+[[vocabulary]]
+kanji = "医者"
+hiragana = "いしゃ"
+romaji = "tbd"
+english = "doctor"
+
+[[vocabulary]]
+kanji = "食べる"
+hiragana = "たべる"
+romaji = "tbd"
+english = "to eat"
+
+[[vocabulary]]
+kanji = "勉強"
+hiragana = "べんきょう"
+romaji = "tbd"
+english = "study"
+
+[[vocabulary]]
+kanji = "先生"
+hiragana = "せんせい"
+romaji = "tbd"
+english = "teacher"
+
+[[activities]]
+id = "n4-26-advice-builder"
+type = "sentence_builder"
+prompt = "Build_ It is better to go to the hospital."
+solutionTokenIds = [ "n4-26-ad-1", "n4-26-ad-2", "n4-26-ad-3", "n4-26-ad-4" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "病院へ行ったほうがいいです。"
+  hiragana = "びょういんへいったほうがいいです。"
+  romaji = "tbd"
+  english = "It is better to go to the hospital."
+
+  [[activities.tokens]]
+  id = "n4-26-ad-1"
+
+    [activities.tokens.line]
+    kanji = "病院へ"
+    hiragana = "びょういんへ"
+    romaji = "tbd"
+    english = "to the hospital"
+
+  [[activities.tokens]]
+  id = "n4-26-ad-2"
+
+    [activities.tokens.line]
+    kanji = "行った"
+    hiragana = "いった"
+    romaji = "tbd"
+    english = "went"
+
+  [[activities.tokens]]
+  id = "n4-26-ad-3"
+
+    [activities.tokens.line]
+    kanji = "ほうが"
+    hiragana = "ほうが"
+    romaji = "tbd"
+    english = "is more"
+
+  [[activities.tokens]]
+  id = "n4-26-ad-4"
+
+    [activities.tokens.line]
+    kanji = "いいです。"
+    hiragana = "いいです。"
+    romaji = "tbd"
+    english = "is good."
+
+  [[activities.tokens]]
+  id = "n4-26-ad-x"
+
+    [activities.tokens.line]
+    kanji = "わるいです。"
+    hiragana = "わるいです。"
+    romaji = "tbd"
+    english = "is bad."
+
+[[activities]]
+id = "n4-26-suggestion-builder"
+type = "sentence_builder"
+prompt = "Build_ How about taking some medicine?"
+solutionTokenIds = [ "n4-26-su-1", "n4-26-su-2", "n4-26-su-3" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "薬を飲んだらどうですか。"
+  hiragana = "くすりをのんだらどうですか。"
+  romaji = "tbd"
+  english = "How about taking some medicine?"
+
+  [[activities.tokens]]
+  id = "n4-26-su-1"
+
+    [activities.tokens.line]
+    kanji = "薬を"
+    hiragana = "くすりを"
+    romaji = "tbd"
+    english = "medicine (object)"
+
+  [[activities.tokens]]
+  id = "n4-26-su-2"
+
+    [activities.tokens.line]
+    kanji = "飲んだら"
+    hiragana = "のんだら"
+    romaji = "tbd"
+    english = "if you drink/take"
+
+  [[activities.tokens]]
+  id = "n4-26-su-3"
+
+    [activities.tokens.line]
+    kanji = "どうですか。"
+    hiragana = "どうですか。"
+    romaji = "tbd"
+    english = "how is it?"
+
+  [[activities.tokens]]
+  id = "n4-26-su-x"
+
+    [activities.tokens.line]
+    kanji = "飲みますか。"
+    hiragana = "のみますか。"
+    romaji = "tbd"
+    english = "do you drink?"
+
+[[activities]]
+id = "n4-26-advice-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'It is better to sleep early'?"
+
+  [[activities.options]]
+  id = "n4-26-ad-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "早く寝たほうがいいです。"
+    hiragana = "はやくねたほうがいいです。"
+    romaji = "tbd"
+    english = "It is better to go to bed early."
+
+  [[activities.options]]
+  id = "n4-26-ad-c-1"
+  isCorrect = false
+  feedback = "This is a simple statement, not advice."
+
+    [activities.options.choice]
+    kanji = "早く寝ます。"
+    hiragana = "はやくねます。"
+    romaji = "tbd"
+    english = "I will sleep early."
+
+  [[activities.options]]
+  id = "n4-26-ad-c-2"
+  isCorrect = false
+  feedback = "This is a desire, not advice."
+
+    [activities.options.choice]
+    kanji = "早く寝たいです。"
+    hiragana = "はやくねたいです。"
+    romaji = "tbd"
+    english = "I want to sleep early."
+
+  [activities.listeningCue]
+  kanji = "早く寝たほうがいいです。"
+  hiragana = "はやくねたほうがいいです。"
+  romaji = "tbd"
+  english = "It is better to go to bed early."
+
+[[activities]]
+id = "n4-26-consult-choice"
+type = "multiple_choice"
+prompt = "How would you suggest 'How about consulting with a teacher?'"
+
+  [[activities.options]]
+  id = "n4-26-cs-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "先生に相談したらどうですか。"
+    hiragana = "せんせいにそうだんしたらどうですか。"
+    romaji = "tbd"
+    english = "How about consulting with the teacher?"
+
+  [[activities.options]]
+  id = "n4-26-cs-c-1"
+  isCorrect = false
+  feedback = "This is a statement, not a suggestion."
+
+    [activities.options.choice]
+    kanji = "先生に相談します。"
+    hiragana = "せんせいにそうだんします。"
+    romaji = "tbd"
+    english = "I will consult with the teacher."
+
+  [[activities.options]]
+  id = "n4-26-cs-c-2"
+  isCorrect = false
+  feedback = "This is a desire, not a suggestion."
+
+    [activities.options.choice]
+    kanji = "先生に相談したいです。"
+    hiragana = "せんせいにそうだんしたいです。"
+    romaji = "tbd"
+    english = "I want to consult with the teacher."
+
+  [activities.listeningCue]
+  kanji = "先生に相談したらどうですか。"
+  hiragana = "せんせいにそうだんしたらどうですか。"
+  romaji = "tbd"
+  english = "How about consulting with the teacher?"
+
+[[activities]]
+id = "n4-26-study-builder"
+type = "sentence_builder"
+prompt = "Build_ It is better to study more."
+solutionTokenIds = [ "n4-26-st-1", "n4-26-st-2", "n4-26-st-3", "n4-26-st-4" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "もっと勉強したほうがいいです。"
+  hiragana = "もっとべんきょうしたほうがいいです。"
+  romaji = "tbd"
+  english = "It is better to study more."
+
+  [[activities.tokens]]
+  id = "n4-26-st-1"
+
+    [activities.tokens.line]
+    kanji = "もっと"
+    hiragana = "もっと"
+    romaji = "tbd"
+    english = "more"
+
+  [[activities.tokens]]
+  id = "n4-26-st-2"
+
+    [activities.tokens.line]
+    kanji = "勉強した"
+    hiragana = "べんきょうした"
+    romaji = "tbd"
+    english = "studied"
+
+  [[activities.tokens]]
+  id = "n4-26-st-3"
+
+    [activities.tokens.line]
+    kanji = "ほうが"
+    hiragana = "ほうが"
+    romaji = "tbd"
+    english = "is more"
+
+  [[activities.tokens]]
+  id = "n4-26-st-4"
+
+    [activities.tokens.line]
+    kanji = "いいです。"
+    hiragana = "いいです。"
+    romaji = "tbd"
+    english = "is good."
+
+  [[activities.tokens]]
+  id = "n4-26-st-x"
+
+    [activities.tokens.line]
+    kanji = "わるいです。"
+    hiragana = "わるいです。"
+    romaji = "tbd"
+    english = "is bad."
+
+[[activities]]
+id = "n4-26-rest-builder"
+type = "sentence_builder"
+prompt = "Build_ How about taking a rest?"
+solutionTokenIds = [ "n4-26-rs-1", "n4-26-rs-2" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "休んだらどうですか。"
+  hiragana = "やすんだらどうですか。"
+  romaji = "tbd"
+  english = "How about taking a rest?"
+
+  [[activities.tokens]]
+  id = "n4-26-rs-1"
+
+    [activities.tokens.line]
+    kanji = "休んだら"
+    hiragana = "やすんだら"
+    romaji = "tbd"
+    english = "if you rest"
+
+  [[activities.tokens]]
+  id = "n4-26-rs-2"
+
+    [activities.tokens.line]
+    kanji = "どうですか。"
+    hiragana = "どうですか。"
+    romaji = "tbd"
+    english = "how is it?"
+
+  [[activities.tokens]]
+  id = "n4-26-rs-x"
+
+    [activities.tokens.line]
+    kanji = "休んでください。"
+    hiragana = "やすんでください。"
+    romaji = "tbd"
+    english = "please rest."
+
+[[activities]]
+id = "n4-26-doctor-builder"
+type = "sentence_builder"
+prompt = "Build_ It is better to see a doctor."
+solutionTokenIds = [ "n4-26-dr-1", "n4-26-dr-2", "n4-26-dr-3", "n4-26-dr-4" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "医者に会ったほうがいいです。"
+  hiragana = "いしゃにあったほうがいいです。"
+  romaji = "tbd"
+  english = "It is better to see a doctor."
+
+  [[activities.tokens]]
+  id = "n4-26-dr-1"
+
+    [activities.tokens.line]
+    kanji = "医者に"
+    hiragana = "いしゃに"
+    romaji = "tbd"
+    english = "to the doctor"
+
+  [[activities.tokens]]
+  id = "n4-26-dr-2"
+
+    [activities.tokens.line]
+    kanji = "会った"
+    hiragana = "あった"
+    romaji = "tbd"
+    english = "met"
+
+  [[activities.tokens]]
+  id = "n4-26-dr-3"
+
+    [activities.tokens.line]
+    kanji = "ほうが"
+    hiragana = "ほうが"
+    romaji = "tbd"
+    english = "is more"
+
+  [[activities.tokens]]
+  id = "n4-26-dr-4"
+
+    [activities.tokens.line]
+    kanji = "いいです。"
+    hiragana = "いいです。"
+    romaji = "tbd"
+    english = "is good."
+
+  [[activities.tokens]]
+  id = "n4-26-dr-x"
+
+    [activities.tokens.line]
+    kanji = "わるいです。"
+    hiragana = "わるいです。"
+    romaji = "tbd"
+    english = "is bad."
+
+[[activities]]
+id = "n4-26-eat-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'You should eat'?"
+
+  [[activities.options]]
+  id = "n4-26-et-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "食べたほうがいいですよ。"
+    hiragana = "たべたほうがいいですよ。"
+    romaji = "tbd"
+    english = "You should eat (it is better to eat)."
+
+  [[activities.options]]
+  id = "n4-26-et-c-1"
+  isCorrect = false
+  feedback = "This is a desire."
+
+    [activities.options.choice]
+    kanji = "食べたいです。"
+    hiragana = "たべたいです。"
+    romaji = "tbd"
+    english = "I want to eat."
+
+  [[activities.options]]
+  id = "n4-26-et-c-2"
+  isCorrect = false
+  feedback = "This is a simple statement."
+
+    [activities.options.choice]
+    kanji = "食べます。"
+    hiragana = "たべます。"
+    romaji = "tbd"
+    english = "I will eat."
+
+  [activities.listeningCue]
+  kanji = "食べたほうがいいですよ。"
+  hiragana = "たべたほうがいいですよ。"
+  romaji = "tbd"
+  english = "You should eat (it is better to eat)."
+
+[[activities]]
+id = "n4-26-exercise-builder"
+type = "sentence_builder"
+prompt = "Build_ It is better to exercise every day."
+solutionTokenIds = [ "n4-26-ex-1", "n4-26-ex-2", "n4-26-ex-3", "n4-26-ex-4" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "毎日、運動したほうがいいです。"
+  hiragana = "まいにち、うんどうしたほうがいいです。"
+  romaji = "tbd"
+  english = "It is better to exercise every day."
+
+  [[activities.tokens]]
+  id = "n4-26-ex-1"
+
+    [activities.tokens.line]
+    kanji = "毎日、"
+    hiragana = "まいにち、"
+    romaji = "tbd"
+    english = "every day,"
+
+  [[activities.tokens]]
+  id = "n4-26-ex-2"
+
+    [activities.tokens.line]
+    kanji = "運動した"
+    hiragana = "うんどうした"
+    romaji = "tbd"
+    english = "exercised"
+
+  [[activities.tokens]]
+  id = "n4-26-ex-3"
+
+    [activities.tokens.line]
+    kanji = "ほうが"
+    hiragana = "ほうが"
+    romaji = "tbd"
+    english = "is more"
+
+  [[activities.tokens]]
+  id = "n4-26-ex-4"
+
+    [activities.tokens.line]
+    kanji = "いいです。"
+    hiragana = "いいです。"
+    romaji = "tbd"
+    english = "is good."
+
+  [[activities.tokens]]
+  id = "n4-26-ex-x"
+
+    [activities.tokens.line]
+    kanji = "わるいです。"
+    hiragana = "わるいです。"
+    romaji = "tbd"
+    english = "is bad."
+
+[[activities]]
+id = "n4-26-somewhere-builder"
+type = "sentence_builder"
+prompt = "Build_ It is better to go somewhere."
+solutionTokenIds = [ "n4-26-sm-1", "n4-26-sm-2", "n4-26-sm-3", "n4-26-sm-4" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "どこかへ行ったほうがいいです。"
+  hiragana = "どこかへいったほうがいいです。"
+  romaji = "tbd"
+  english = "It is better to go somewhere."
+
+  [[activities.tokens]]
+  id = "n4-26-sm-1"
+
+    [activities.tokens.line]
+    kanji = "どこかへ"
+    hiragana = "どこかへ"
+    romaji = "tbd"
+    english = "somewhere (direction)"
+
+  [[activities.tokens]]
+  id = "n4-26-sm-2"
+
+    [activities.tokens.line]
+    kanji = "行った"
+    hiragana = "いった"
+    romaji = "tbd"
+    english = "went"
+
+  [[activities.tokens]]
+  id = "n4-26-sm-3"
+
+    [activities.tokens.line]
+    kanji = "ほうが"
+    hiragana = "ほうが"
+    romaji = "tbd"
+    english = "is more"
+
+  [[activities.tokens]]
+  id = "n4-26-sm-4"
+
+    [activities.tokens.line]
+    kanji = "いいです。"
+    hiragana = "いいです。"
+    romaji = "tbd"
+    english = "is good."
+
+  [[activities.tokens]]
+  id = "n4-26-sm-x"
+
+    [activities.tokens.line]
+    kanji = "わるいです。"
+    hiragana = "わるいです。"
+    romaji = "tbd"
+    english = "is bad."
+
+[[grammarDetails]]
+pattern = "(Verb Ta-form) ほうがいいです"
+meaning = "It is better to (do something)."
+
+  [grammarDetails.example]
+  kanji = "病院へ行ったほうがいいです。"
+  hiragana = "びょういんへいったほうがいいです。"
+  romaji = "tbd"
+  english = "It is better to go to the hospital."
+
+[[grammarDetails]]
+pattern = "(Verb Te-form) たらどうですか"
+meaning = "How about (doing something)?"
+
+  [grammarDetails.example]
+  kanji = "薬を飲んだらどうですか。"
+  hiragana = "くすりをのんだらどうですか。"
+  romaji = "tbd"
+  english = "How about taking some medicine?"
+
+[[practiceLines]]
+kanji = "病院へ行ったほうがいいです。"
+hiragana = "びょういんへいったほうがいいです。"
+romaji = "tbd"
+english = "It is better to go to the hospital."
+
+[[practiceLines]]
+kanji = "薬を飲んだらどうですか。"
+hiragana = "くすりをのんだらどうですか。"
+romaji = "tbd"
+english = "How about taking some medicine?"
+
+[[practiceLines]]
+kanji = "早く寝たほうがいいです。"
+hiragana = "はやくねたほうがいいです。"
+romaji = "tbd"
+english = "It is better to go to bed early."
+
+[[practiceLines]]
+kanji = "先生に相談したらどうですか。"
+hiragana = "せんせいにそうだんしたらどうですか。"
+romaji = "tbd"
+english = "How about consulting with the teacher?"
+
+[[practiceLines]]
+kanji = "もっと勉強したほうがいいです。"
+hiragana = "もっとべんきょうしたほうがいいです。"
+romaji = "tbd"
+english = "It is better to study more."
+
+[[practiceLines]]
+kanji = "休んだらどうですか。"
+hiragana = "やすんだらどうですか。"
+romaji = "tbd"
+english = "How about taking a rest?"
+
+[[practiceLines]]
+kanji = "医者に会ったほうがいいです。"
+hiragana = "いしゃにあったほうがいいです。"
+romaji = "tbd"
+english = "It is better to see a doctor."
+
+[[practiceLines]]
+kanji = "食べたほうがいいですよ。"
+hiragana = "たべたほうがいいですよ。"
+romaji = "tbd"
+english = "You should eat (it is better to eat)."
+
+[[practiceLines]]
+kanji = "毎日、運動したほうがいいです。"
+hiragana = "まいにち、うんどうしたほうがいいです。"
+romaji = "tbd"
+english = "It is better to exercise every day."
+
+[[practiceLines]]
+kanji = "どこかへ行ったほうがいいです。"
+hiragana = "どこかへいったほうがいいです。"
+romaji = "tbd"
+english = "It is better to go somewhere."

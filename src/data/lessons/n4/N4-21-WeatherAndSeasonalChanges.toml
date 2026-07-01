@@ -1,0 +1,567 @@
+id = "N4-21"
+level = "N4"
+title = "Weather & Seasonal Changes (天気と季節の変化)"
+scenario = "Talking about the weather and the different seasons in Japan."
+canDoStatements = [
+  "Describe the current weather.",
+  "Mention the four seasons.",
+  "Talk about seasonal activities."
+]
+culturalNotes = [
+  "Japan has four distinct seasons, and each has its own unique food and festivals."
+]
+grammarPoints = [ "Weather descriptions", "The four seasons" ]
+
+[[vocabulary]]
+kanji = "春"
+hiragana = "はる"
+romaji = "tbd"
+english = "spring"
+
+[[vocabulary]]
+kanji = "夏"
+hiragana = "なつ"
+romaji = "tbd"
+english = "summer"
+
+[[vocabulary]]
+kanji = "秋"
+hiragana = "あき"
+romaji = "tbd"
+english = "autumn"
+
+[[vocabulary]]
+kanji = "冬"
+hiragana = "ふゆ"
+romaji = "tbd"
+english = "winter"
+
+[[vocabulary]]
+kanji = "晴れ"
+hiragana = "はれ"
+romaji = "tbd"
+english = "sunny weather"
+
+[[vocabulary]]
+kanji = "雨"
+hiragana = "あめ"
+romaji = "tbd"
+english = "rain"
+
+[[vocabulary]]
+kanji = "曇り"
+hiragana = "くもり"
+romaji = "tbd"
+english = "cloudy weather"
+
+[[vocabulary]]
+kanji = "雪"
+hiragana = "ゆき"
+romaji = "tbd"
+english = "snow"
+
+[[vocabulary]]
+kanji = "天気"
+hiragana = "てんき"
+romaji = "tbd"
+english = "weather"
+
+[[vocabulary]]
+kanji = "季節"
+hiragana = "きせつ"
+romaji = "tbd"
+english = "season"
+
+[[activities]]
+id = "n4-21-weather-builder"
+type = "sentence_builder"
+prompt = "Build_ It is sunny today."
+solutionTokenIds = [ "n4-21-we-1", "n4-21-we-2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "今日は晴れです。"
+  hiragana = "きょうははれです。"
+  romaji = "tbd"
+  english = "It is sunny today."
+
+  [[activities.tokens]]
+  id = "n4-21-we-1"
+
+    [activities.tokens.line]
+    kanji = "今日は"
+    hiragana = "きょうは"
+    romaji = "tbd"
+    english = "today (topic)"
+
+  [[activities.tokens]]
+  id = "n4-21-we-2"
+
+    [activities.tokens.line]
+    kanji = "晴れです。"
+    hiragana = "はれです。"
+    romaji = "tbd"
+    english = "is sunny."
+
+  [[activities.tokens]]
+  id = "n4-21-we-x"
+
+    [activities.tokens.line]
+    kanji = "雨です。"
+    hiragana = "あめです。"
+    romaji = "tbd"
+    english = "is rainy."
+
+[[activities]]
+id = "n4-21-rain-builder"
+type = "sentence_builder"
+prompt = "Build_ It will be rainy tomorrow."
+solutionTokenIds = [ "n4-21-ra-1", "n4-21-ra-2" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "明日は雨です。"
+  hiragana = "あしたはあめです。"
+  romaji = "tbd"
+  english = "It will be rainy tomorrow."
+
+  [[activities.tokens]]
+  id = "n4-21-ra-1"
+
+    [activities.tokens.line]
+    kanji = "明日は"
+    hiragana = "あしたは"
+    romaji = "tbd"
+    english = "tomorrow (topic)"
+
+  [[activities.tokens]]
+  id = "n4-21-ra-2"
+
+    [activities.tokens.line]
+    kanji = "雨です。"
+    hiragana = "あめです。"
+    romaji = "tbd"
+    english = "is rain."
+
+  [[activities.tokens]]
+  id = "n4-21-ra-x"
+
+    [activities.tokens.line]
+    kanji = "晴れです。"
+    hiragana = "はれです。"
+    romaji = "tbd"
+    english = "is sunny."
+
+[[activities]]
+id = "n4-21-season-choice"
+type = "multiple_choice"
+prompt = "Which season comes after Spring?"
+
+  [[activities.options]]
+  id = "n4-21-se-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "夏"
+    hiragana = "なつ"
+    romaji = "tbd"
+    english = "summer"
+
+  [[activities.options]]
+  id = "n4-21-se-c-1"
+  isCorrect = false
+  feedback = "Autumn comes after summer."
+
+    [activities.options.choice]
+    kanji = "秋"
+    hiragana = "あき"
+    romaji = "tbd"
+    english = "autumn"
+
+  [[activities.options]]
+  id = "n4-21-se-c-2"
+  isCorrect = false
+  feedback = "Winter comes after autumn."
+
+    [activities.options.choice]
+    kanji = "冬"
+    hiragana = "ふゆ"
+    romaji = "tbd"
+    english = "winter"
+
+  [activities.listeningCue]
+  kanji = "春の次は夏です。"
+  hiragana = "はるのつぎはなつです。"
+  romaji = "tbd"
+  english = "After spring is summer."
+
+[[activities]]
+id = "n4-21-snow-particle"
+type = "particle_sniper"
+prompt = "Choose the particle: Snow [ ] falls."
+
+  [activities.target]
+  kanji = "雪が降ります。"
+  hiragana = "ゆきがふります。"
+  romaji = "tbd"
+  english = "It snows."
+
+  [activities.beforeGap]
+  kanji = "雪"
+  hiragana = "ゆき"
+  romaji = "tbd"
+  english = "snow"
+
+  [activities.afterGap]
+  kanji = "降ります。"
+  hiragana = "ふります。"
+  romaji = "tbd"
+  english = "falls."
+
+  [[activities.choices]]
+  id = "n4-21-sn-p-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "が marks the subject (the thing that is doing the action)."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-21-sn-p-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-21-sn-p-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は is a topic marker."
+  feedback = "N/A"
+
+[[activities]]
+id = "n4-21-spring-builder"
+type = "sentence_builder"
+prompt = "Build_ It is spring now."
+solutionTokenIds = [ "n4-21-sp-1", "n4-21-sp-2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "今は春です。"
+  hiragana = "いまははるです。"
+  romaji = "tbd"
+  english = "It is spring now."
+
+  [[activities.tokens]]
+  id = "n4-21-sp-1"
+
+    [activities.tokens.line]
+    kanji = "今は"
+    hiragana = "いまは"
+    romaji = "tbd"
+    english = "now (topic)"
+
+  [[activities.tokens]]
+  id = "n4-21-sp-2"
+
+    [activities.tokens.line]
+    kanji = "春です。"
+    hiragana = "はるです。"
+    romaji = "tbd"
+    english = "is spring."
+
+  [[activities.tokens]]
+  id = "n4-21-sp-x"
+
+    [activities.tokens.line]
+    kanji = "夏です。"
+    hiragana = "なつです。"
+    romaji = "tbd"
+    english = "is summer."
+
+[[activities]]
+id = "n4-21-summer-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'Summer is hot'?"
+
+  [[activities.options]]
+  id = "n4-21-su-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "夏は暑いです。"
+    hiragana = "なつはあついです。"
+    romaji = "tbd"
+    english = "Summer is hot."
+
+  [[activities.options]]
+  id = "n4-21-su-c-1"
+  isCorrect = false
+  feedback = "Summer is usually hot."
+
+    [activities.options.choice]
+    kanji = "夏は寒いです。"
+    hiragana = "なつはさむいです。"
+    romaji = "tbd"
+    english = "Summer is cold."
+
+  [[activities.options]]
+  id = "n4-21-su-c-2"
+  isCorrect = false
+  feedback = "This is the opposite."
+
+    [activities.options.choice]
+    kanji = "夏は涼しいです。"
+    hiragana = "なつはすずしいです。"
+    romaji = "tbd"
+    english = "Summer is cool."
+
+  [activities.listeningCue]
+  kanji = "夏は暑いです。"
+  hiragana = "なつはあついです。"
+  romaji = "tbd"
+  english = "Summer is hot."
+
+[[activities]]
+id = "n4-21-autumn-builder"
+type = "sentence_builder"
+prompt = "Build_ Autumn is cool."
+solutionTokenIds = [ "n4-21-au-1", "n4-21-au-2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "秋は涼しいです。"
+  hiragana = "あきはすずしいです。"
+  romaji = "tbd"
+  english = "Autumn is cool."
+
+  [[activities.tokens]]
+  id = "n4-21-au-1"
+
+    [activities.tokens.line]
+    kanji = "秋は"
+    hiragana = "あきは"
+    romaji = "tbd"
+    english = "autumn (topic)"
+
+  [[activities.tokens]]
+  id = "n4-21-au-2"
+
+    [activities.tokens.line]
+    kanji = "涼しいです。"
+    hiragana = "すずしいです。"
+    romaji = "tbd"
+    english = "is cool."
+
+  [[activities.tokens]]
+  id = "n4-21-au-x"
+
+    [activities.tokens.line]
+    kanji = "暑いです。"
+    hiragana = "あついです。"
+    romaji = "tbd"
+    english = "is hot."
+
+[[activities]]
+id = "n4-21-winter-choice"
+type = "multiple_choice"
+prompt = "Which word means 'Winter'?"
+
+  [[activities.options]]
+  id = "n4-21-wi-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "冬"
+    hiragana = "ふゆ"
+    romaji = "tbd"
+    english = "winter"
+
+  [[activities.options]]
+  id = "n4-21-wi-c-1"
+  isCorrect = false
+  feedback = "This is spring."
+
+    [activities.options.choice]
+    kanji = "春"
+    hiragana = "はる"
+    romaji = "tbd"
+    english = "spring"
+
+  [[activities.options]]
+  id = "n4-21-wi-c-2"
+  isCorrect = false
+  feedback = "This is summer."
+
+    [activities.options.choice]
+    kanji = "夏"
+    hiragana = "なつ"
+    romaji = "tbd"
+    english = "summer"
+
+  [activities.listeningCue]
+  kanji = "冬が好きです。"
+  hiragana = "ふゆがすきです。"
+  romaji = "tbd"
+  english = "I like winter."
+
+[[activities]]
+id = "n4-21-cloudy-builder"
+type = "sentence_builder"
+prompt = "Build_ It is cloudy."
+solutionTokenIds = [ "n4-21-cl-1" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "曇りです。"
+  hiragana = "くもりです。"
+  romaji = "tbd"
+  english = "It is cloudy."
+
+  [[activities.tokens]]
+  id = "n4-21-cl-1"
+
+    [activities.tokens.line]
+    kanji = "曇りです。"
+    hiragana = "くもりです。"
+    romaji = "tbd"
+    english = "is cloudy."
+
+  [[activities.tokens]]
+  id = "n4-21-cl-x"
+
+    [activities.tokens.line]
+    kanji = "晴れです。"
+    hiragana = "はれです。"
+    romaji = "tbd"
+    english = "is sunny."
+
+[[activities]]
+id = "n4-21-season-choice-2"
+type = "multiple_choice"
+prompt = "Which season is usually the coldest?"
+
+  [[activities.options]]
+  id = "n4-21-co-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "冬"
+    hiragana = "ふゆ"
+    romaji = "tbd"
+    english = "winter"
+
+  [[activities.options]]
+  id = "n4-21-co-c-1"
+  isCorrect = false
+  feedback = "Summer is the hottest."
+
+    [activities.options.choice]
+    kanji = "夏"
+    hiragana = "なつ"
+    romaji = "tbd"
+    english = "summer"
+
+  [[activities.options]]
+  id = "n4-21-co-c-2"
+  isCorrect = false
+  feedback = "Spring is warm."
+
+    [activities.options.choice]
+    kanji = "春"
+    hiragana = "はる"
+    romaji = "tbd"
+    english = "spring"
+
+  [activities.listeningCue]
+  kanji = "冬は一番寒いです。"
+  hiragana = "ふゆはいちばんさむいです。"
+  romaji = "tbd"
+  english = "Winter is the coldest."
+
+[[grammarDetails]]
+pattern = "(Weather Noun) です"
+meaning = "It is [weather]."
+
+  [grammarDetails.example]
+  kanji = "今日は晴れです。"
+  hiragana = "きょうははれです。"
+  romaji = "tbd"
+  english = "It is sunny today."
+
+[[grammarDetails]]
+pattern = "(Season) です"
+meaning = "It is [season]."
+
+  [grammarDetails.example]
+  kanji = "春です。"
+  hiragana = "はるです。"
+  romaji = "tbd"
+  english = "It is spring."
+
+[[practiceLines]]
+kanji = "今日は晴れです。"
+hiragana = "きょうははれです。"
+romaji = "tbd"
+english = "It is sunny today."
+
+[[practiceLines]]
+kanji = "明日は雨です。"
+hiragana = "あしたはあめです。"
+romaji = "tbd"
+english = "It will be rainy tomorrow."
+
+[[practiceLines]]
+kanji = "今は冬です。"
+hiragana = "いまはふゆです。"
+romaji = "tbd"
+english = "It is winter now."
+
+[[practiceLines]]
+kanji = "季節が好きです。"
+hiragana = "きせつがすきです。"
+romaji = "tbd"
+english = "I like the seasons."
+
+[[practiceLines]]
+kanji = "秋は涼しいです。"
+hiragana = "あきはすずしいです。"
+romaji = "tbd"
+english = "Autumn is cool."
+
+[[practiceLines]]
+kanji = "夏は暑いです。"
+hiragana = "なつはあついです。"
+romaji = "tbd"
+english = "Summer is hot."
+
+[[practiceLines]]
+kanji = "春は暖かいです。"
+hiragana = "はるはあたたかいです。"
+romaji = "tbd"
+english = "Spring is warm."
+
+[[practiceLines]]
+kanji = "冬は寒いです。"
+hiragana = "ふゆはさむいです。"
+romaji = "tbd"
+english = "Winter is cold."
+
+[[practiceLines]]
+kanji = "雪が降ります。"
+hiragana = "ゆきがふります。"
+romaji = "tbd"
+english = "It snows."
+
+[[practiceLines]]
+kanji = "雨が降っています。"
+hiragana = "あめがふっています。"
+romaji = "tbd"
+english = "It is raining."

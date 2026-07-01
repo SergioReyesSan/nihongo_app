@@ -1,0 +1,585 @@
+id = "N5-57"
+level = "N5"
+title = "Asking Teachers (先生への質問)"
+scenario = "Asking a teacher for permission to do something in the classroom."
+canDoStatements = [
+  "Ask for permission to perform an action.",
+  "Use the (~te mo ii desu ka) pattern politely."
+]
+culturalNotes = [
+  "When asking a teacher for permission, it is important to use polite forms to show respect."
+]
+grammarPoints = [ "～てもいいですか" ]
+
+[[vocabulary]]
+kanji = "質問"
+hiragana = "しつもん"
+romaji = "shitsumon"
+english = "question"
+
+[[vocabulary]]
+kanji = "入る"
+hiragana = "はいる"
+romaji = "iru"
+english = "to enter"
+
+[[vocabulary]]
+kanji = "見る"
+hiragana = "みる"
+romaji = "miru"
+english = "to see/look"
+
+[[vocabulary]]
+kanji = "使う"
+hiragana = "つかう"
+romaji = "tsukau"
+english = "to use"
+
+[[vocabulary]]
+kanji = "読む"
+hiragana = "よむ"
+romaji = "yomu"
+english = "to read"
+
+[[vocabulary]]
+kanji = "書く"
+hiragana = "かく"
+romaji = "kaku"
+english = "to write"
+
+[[vocabulary]]
+kanji = "聞く"
+hiragana = "きく"
+romaji = "kiku"
+english = "to listen/ask"
+
+[[vocabulary]]
+kanji = "出す"
+hiragana = "だす"
+romaji = "dasu"
+english = "to hand in/take out"
+
+[[vocabulary]]
+kanji = "帰る"
+hiragana = "かえる"
+romaji = "kaeru"
+english = "to go home"
+
+[[vocabulary]]
+kanji = "教える"
+hiragana = "おしえる"
+romaji = "oshie ru"
+english = "to teach"
+
+[[vocabulary]]
+kanji = "先生"
+hiragana = "せんせい"
+romaji = "sensei"
+english = "teacher"
+
+[[vocabulary]]
+kanji = "教室"
+hiragana = "きょうしつ"
+romaji = "kyoushitsu"
+english = "classroom"
+
+[[vocabulary]]
+kanji = "ペン"
+hiragana = "ぺん"
+romaji = "pen"
+english = "pen"
+
+[[vocabulary]]
+kanji = "本"
+hiragana = "ほん"
+romaji = "hon"
+english = "book"
+
+[[vocabulary]]
+kanji = "～てもいいですか"
+hiragana = "～てもいいですか"
+romaji = "~ temoiidesuka"
+english = "may I...?"
+
+[[activities]]
+id = "n5-57-enter-choice"
+type = "multiple_choice"
+prompt = 'How do you say "May I enter?"'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "入ってもいいですか。"
+    hiragana = "はいってもいいですか。"
+    romaji = "itsutsu temoiidesuka."
+    english = "May I enter?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. This is a statement."
+
+    [activities.options.choice]
+    kanji = "入ります。"
+    hiragana = "はいります。"
+    romaji = "iri masu."
+    english = "I enter."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. This is past tense."
+
+    [activities.options.choice]
+    kanji = "入りました。"
+    hiragana = "はいりました。"
+    romaji = "iri mashita."
+    english = "I entered."
+
+[[activities]]
+id = "n5-57-use-builder"
+type = "sentence_builder"
+prompt = 'Build "May I use the pen?"'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "ペンを使ってもいいですか。"
+  hiragana = "ぺんをつかってもいいですか。"
+  romaji = "pen wo tsukatte moiidesuka."
+  english = "May I use the pen?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "ペンを"
+    hiragana = "ぺんを"
+    romaji = "pen wo"
+    english = "pen (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "使っても"
+    hiragana = "つかっても"
+    romaji = "tsukatte mo"
+    english = "use (te-form)"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "いいですか。"
+    hiragana = "いいですか。"
+    romaji = "iidesuka."
+    english = "is it okay?"
+
+[[activities]]
+id = "n5-57-read-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "May I read the book?"'
+
+  [activities.target]
+  kanji = "本を読んでもいいですか。"
+  hiragana = "ほんをよんでもいいですか。"
+  romaji = "hon wo yonde moiidesuka."
+  english = "May I read the book?"
+
+  [activities.beforeGap]
+  kanji = "本"
+  hiragana = "ほん"
+  romaji = "hon"
+  english = "book"
+
+  [activities.afterGap]
+  kanji = "読んでもいいですか。"
+  hiragana = "よんでもいいですか。"
+  romaji = "yonde moiidesuka."
+  english = "may I read?"
+
+  [[activities.choices]]
+  id = "n5-57-p1-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-57-p1-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks a subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-57-p1-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に (ni) is for time/place."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-57-question-choice"
+type = "multiple_choice"
+prompt = 'Which sentence means "May I ask a question?"'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "質問してもいいですか。"
+    hiragana = "しつもんしてもいいですか。"
+    romaji = "shitsumon shitemoiidesuka."
+    english = "May I ask a question?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. This is a statement."
+
+    [activities.options.choice]
+    kanji = "質問します。"
+    hiragana = "しつもんします。"
+    romaji = "shitsumon shimasu."
+    english = "I ask a question."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. This is past tense."
+
+    [activities.options.choice]
+    kanji = "質問しました。"
+    hiragana = "しつもんしました。"
+    romaji = "shitsumon shimashita."
+    english = "I asked a question."
+
+[[activities]]
+id = "n5-57-write-builder"
+type = "sentence_builder"
+prompt = 'Build "May I write?"'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "書いてもいいですか。"
+  hiragana = "かいてもいいですか。"
+  romaji = "kai temoiidesuka."
+  english = "May I write?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "書いて"
+    hiragana = "かいて"
+    romaji = "kai te"
+    english = "write (te-form)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "も"
+    hiragana = "も"
+    romaji = "mo"
+    english = "also/even"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "いいですか。"
+    hiragana = "いいですか。"
+    romaji = "iidesuka."
+    english = "is it okay?"
+
+[[activities]]
+id = "n5-57-go-home-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "May I go home?"'
+
+  [activities.target]
+  kanji = "帰ってもいいですか。"
+  hiragana = "かえってもいいですか。"
+  romaji = "kaetsu temoiidesuka."
+  english = "May I go home?"
+
+  [activities.beforeGap]
+  kanji = "帰って"
+  hiragana = "かえって"
+  romaji = "kaetsu te"
+  english = "go home (te-form)"
+
+  [activities.afterGap]
+  kanji = "もいいですか。"
+  hiragana = "もいいですか。"
+  romaji = "moiidesuka."
+  english = "is it okay?"
+
+  [[activities.choices]]
+  id = "n5-57-p2-0"
+  particle = "も"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "も (mo) is used with the te-form to ask permission."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-57-p2-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks an object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-57-p2-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に (ni) is for time/place."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-57-see-choice"
+type = "multiple_choice"
+prompt = 'How do you say "May I look?"'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "見てもいいですか。"
+    hiragana = "みてもいいですか。"
+    romaji = "mite moiidesuka."
+    english = "May I look?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. This is a statement."
+
+    [activities.options.choice]
+    kanji = "見ます。"
+    hiragana = "みます。"
+    romaji = "mima su."
+    english = "I look."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. This is past tense."
+
+    [activities.options.choice]
+    kanji = "見ました。"
+    hiragana = "みました。"
+    romaji = "mima shita."
+    english = "I looked."
+
+[[activities]]
+id = "n5-57-use-builder-2"
+type = "sentence_builder"
+prompt = 'Build "May I use this?"'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "これを使ってもいいですか。"
+  hiragana = "これをつかってもいいですか。"
+  romaji = "korewo tsukatte moiidesuka."
+  english = "May I use this?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "これを"
+    hiragana = "これを"
+    romaji = "korewo"
+    english = "this (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "使っても"
+    hiragana = "つかっても"
+    romaji = "tsukatte mo"
+    english = "use (te-form)"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "いいですか。"
+    hiragana = "いいですか。"
+    romaji = "iidesuka."
+    english = "is it okay?"
+
+[[activities]]
+id = "n5-57-hand-in-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "May I hand in the notebook?"'
+
+  [activities.target]
+  kanji = "ノートを出してもいいですか。"
+  hiragana = "のーとをだしてもいいですか。"
+  romaji = "nooto wo dashi temoiidesuka."
+  english = "May I hand in the notebook?"
+
+  [activities.beforeGap]
+  kanji = "ノート"
+  hiragana = "のーと"
+  romaji = "nooto"
+  english = "notebook"
+
+  [activities.afterGap]
+  kanji = "出してもいいですか。"
+  hiragana = "だしてもいいですか。"
+  romaji = "dashi temoiidesuka."
+  english = "may I hand in?"
+
+  [[activities.choices]]
+  id = "n5-57-p3-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-57-p3-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks a subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-57-p3-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に (ni) is for time/place."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-57-teach-choice"
+type = "multiple_choice"
+prompt = 'Which sentence means "May I teach?"'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "教えてもいいですか。"
+    hiragana = "おしえてもいいですか。"
+    romaji = "oshie temoiidesuka."
+    english = "May I teach?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. This is a statement."
+
+    [activities.options.choice]
+    kanji = "教えます。"
+    hiragana = "おしえます。"
+    romaji = "oshie masu."
+    english = "I teach."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. This is past tense."
+
+    [activities.options.choice]
+    kanji = "教えました。"
+    hiragana = "おしえました。"
+    romaji = "oshie mashita."
+    english = "I taught."
+
+[[grammarDetails]]
+pattern = "～てもいいですか"
+meaning = "May I...? / Is it okay if I...? (Asking permission)"
+
+  [grammarDetails.example]
+  kanji = "入ってもいいですか。"
+  hiragana = "はいってもいいですか。"
+  romaji = "itsutsu temoiidesuka."
+  english = "May I enter?"
+
+[[practiceLines]]
+kanji = "入ってもいいですか。"
+hiragana = "はいってもいいですか。"
+romaji = "itsutsu temoiidesuka."
+english = "May I enter?"
+
+[[practiceLines]]
+kanji = "見てもいいですか。"
+hiragana = "みてもいいですか。"
+romaji = "mite moiidesuka."
+english = "May I look?"
+
+[[practiceLines]]
+kanji = "使ってもいいですか。"
+hiragana = "つかってもいいですか。"
+romaji = "tsukatte moiidesuka."
+english = "May I use (it)?"
+
+[[practiceLines]]
+kanji = "読んでもいいですか。"
+hiragana = "よんでもいいですか。"
+romaji = "yonde moiidesuka."
+english = "May I read?"
+
+[[practiceLines]]
+kanji = "書いてもいいですか。"
+hiragana = "かいてもいいですか。"
+romaji = "kai temoiidesuka."
+english = "May I write?"
+
+[[practiceLines]]
+kanji = "聞いてもいいですか。"
+hiragana = "きいてもいいですか。"
+romaji = "kii temoiidesuka."
+english = "May I ask?"
+
+[[practiceLines]]
+kanji = "出してもいいですか。"
+hiragana = "だしてもいいですか。"
+romaji = "dashi temoiidesuka."
+english = "May I hand it in?"
+
+[[practiceLines]]
+kanji = "帰ってもいいですか。"
+hiragana = "かえってもいいですか。"
+romaji = "kaetsu temoiidesuka."
+english = "May I go home?"
+
+[[practiceLines]]
+kanji = "教えてもいいですか。"
+hiragana = "おしえてもいいですか。"
+romaji = "oshie temoiidesuka."
+english = "May I teach?"
+
+[[practiceLines]]
+kanji = "質問してもいいですか。"
+hiragana = "しつもんしてもいいですか。"
+romaji = "shitsumon shitemoiidesuka."
+english = "May I ask a question?"

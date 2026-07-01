@@ -1,0 +1,519 @@
+id = "N5-83"
+level = "N5"
+title = "Room Problems (部屋の問題)"
+scenario = "You are reporting problems in your hotel room."
+canDoStatements = [
+  "State that something is not present or does not work using the negative form (～ません).",
+  "Describe common room issues simply."
+]
+culturalNotes = [
+  "When reporting a problem to staff, being direct but polite is key. Use (～ません) for a simple negative statement."
+]
+grammarPoints = [ "～ません" ]
+
+[[vocabulary]]
+kanji = "ない"
+hiragana = "ない"
+romaji = "nai"
+english = "not (adjective)"
+
+[[vocabulary]]
+kanji = "動きません"
+hiragana = "うごきません。"
+romaji = "ugoki masen"
+english = "does not move."
+
+[[vocabulary]]
+kanji = "使えません"
+hiragana = "つかえません。"
+romaji = "tsukae masen"
+english = "cannot use."
+
+[[vocabulary]]
+kanji = "冷えません"
+hiragana = "ひえません。"
+romaji = "hie masen"
+english = "does not cool."
+
+[[vocabulary]]
+kanji = "暑い"
+hiragana = "あつい"
+romaji = "atsui"
+english = "hot"
+
+[[vocabulary]]
+kanji = "寒い"
+hiragana = "さむい"
+romaji = "samui"
+english = "cold"
+
+[[vocabulary]]
+kanji = "壊れていません"
+hiragana = "こわれていません。"
+romaji = "koware teimasen"
+english = "is not broken."
+
+[[vocabulary]]
+kanji = "ありません"
+hiragana = "ありません。"
+romaji = "arimasen"
+english = "there is not."
+
+[[vocabulary]]
+kanji = "できません"
+hiragana = "できません。"
+romaji = "dekimasen"
+english = "cannot do."
+
+[[vocabulary]]
+kanji = "わかりません"
+hiragana = "わかりません。"
+romaji = "wakarimasen"
+english = "I don't understand."
+
+[[activities]]
+id = "n5-83-not-exist-choice"
+type = "multiple_choice"
+prompt = "Which one means (There is not)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = false
+  feedback = "This is the positive form."
+
+    [activities.options.choice]
+    kanji = "あります。"
+    hiragana = "あります。"
+    romaji = "arimasu."
+    english = "There is."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "ありません。"
+    hiragana = "ありません。"
+    romaji = "arimasen."
+    english = "There is not."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is past tense."
+
+    [activities.options.choice]
+    kanji = "ありました。"
+    hiragana = "ありました。"
+    romaji = "arimashita."
+    english = "There was."
+
+[[activities]]
+id = "n5-83-cannot-do-builder"
+type = "sentence_builder"
+prompt = "Build (I cannot do it)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "できません。"
+  hiragana = "できません。"
+  romaji = "dekimasen."
+  english = "I cannot do it."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "でき"
+    hiragana = "でき"
+    romaji = "deki"
+    english = "can (stem)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "ません。"
+    hiragana = "ません。"
+    romaji = "masen."
+    english = "not."
+
+[[activities]]
+id = "n5-83-not-moving-particle"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (The machine does not move). (Simplified: (It does not move).)"
+
+  [activities.target]
+  kanji = "動きません。"
+  hiragana = "うごきません。"
+  romaji = "ugoki masen."
+  english = "It does not move."
+
+  [activities.beforeGap]
+  kanji = "​"
+  hiragana = "​"
+  romaji = "​"
+  english = "​"
+
+  [activities.afterGap]
+  kanji = "動きません。"
+  hiragana = "うごきません。"
+  romaji = "ugoki masen."
+  english = "does not move."
+
+  [[activities.choices]]
+  id = "n5-83-p1-0"
+  particle = "​"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "No particle needed."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-83-p1-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "No object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-83-p1-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "No destination."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-83-cannot-use-choice"
+type = "multiple_choice"
+prompt = "Which one means (I cannot use it)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = false
+  feedback = "This is the positive form."
+
+    [activities.options.choice]
+    kanji = "使います。"
+    hiragana = "つかいます。"
+    romaji = "tsukai masu."
+    english = "I use it."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "使えません。"
+    hiragana = "つかえません。"
+    romaji = "tsukae masen."
+    english = "I cannot use it."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is casual/different."
+
+    [activities.options.choice]
+    kanji = "使わないです。"
+    hiragana = "つかわないです。"
+    romaji = "tsukawa naidesu."
+    english = "I don't use it."
+
+[[activities]]
+id = "n5-83-not-working-builder"
+type = "sentence_builder"
+prompt = "Build (It does not move)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "動きません。"
+  hiragana = "うごきません。"
+  romaji = "ugoki masen."
+  english = "It does not move."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "動き"
+    hiragana = "うごき"
+    romaji = "ugoki"
+    english = "move (stem)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "ません。"
+    hiragana = "ません。"
+    romaji = "masen."
+    english = "not."
+
+[[activities]]
+id = "n5-83-not-cold-choice"
+type = "multiple_choice"
+prompt = "Which one means (It is not cold)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct, but we are learning (ません) for verbs/polite adjectives."
+
+    [activities.options.choice]
+    kanji = "寒くないです。"
+    hiragana = "さむくないです。"
+    romaji = "samuku naidesu."
+    english = "It is not cold."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is the polite form."
+
+    [activities.options.choice]
+    kanji = "寒くありません。"
+    hiragana = "さむくありません。"
+    romaji = "samuku arimasen."
+    english = "It is not cold."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is positive and casual."
+
+    [activities.options.choice]
+    kanji = "寒い。"
+    hiragana = "さむい。"
+    romaji = "samui."
+    english = "It is cold."
+
+[[activities]]
+id = "n5-83-not-understand-particle"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (I don't understand the meaning). (Simplified: (I don't understand).)"
+
+  [activities.target]
+  kanji = "わかりません。"
+  hiragana = "わかりません。"
+  romaji = "wakarimasen."
+  english = "I don't understand."
+
+  [activities.beforeGap]
+  kanji = "​"
+  hiragana = "​"
+  romaji = "​"
+  english = "​"
+
+  [activities.afterGap]
+  kanji = "わかりません。"
+  hiragana = "わかりません。"
+  romaji = "wakarimasen."
+  english = "don't understand."
+
+  [[activities.choices]]
+  id = "n5-83-p2-0"
+  particle = "​"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "No particle needed."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-83-p2-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "No object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-83-p2-2"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "No subject."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-83-not-broken-choice"
+type = "multiple_choice"
+prompt = "Which one means (It is not broken)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = false
+  feedback = "This is positive."
+
+    [activities.options.choice]
+    kanji = "壊れています。"
+    hiragana = "こわれています。"
+    romaji = "koware teimasu."
+    english = "It is broken."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "壊れていません。"
+    hiragana = "こわれていません。"
+    romaji = "koware teimasen."
+    english = "It is not broken."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is future/habitual negative."
+
+    [activities.options.choice]
+    kanji = "壊れません。"
+    hiragana = "こわれません。"
+    romaji = "koware masen."
+    english = "It will not break."
+
+[[activities]]
+id = "n5-83-not-see-builder"
+type = "sentence_builder"
+prompt = "Build (I cannot see)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "見えません。"
+  hiragana = "みえません。"
+  romaji = "mie masen."
+  english = "I cannot see."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "見え"
+    hiragana = "みえ"
+    romaji = "mie"
+    english = "see (stem)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "ません。"
+    hiragana = "ません。"
+    romaji = "masen."
+    english = "not."
+
+[[activities]]
+id = "n5-83-not-cold-choice-2"
+type = "multiple_choice"
+prompt = "Which one means (It is not hot)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = false
+  feedback = "This is positive."
+
+    [activities.options.choice]
+    kanji = "暑いです。"
+    hiragana = "あついです。"
+    romaji = "atsui desu."
+    english = "It is hot."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "暑くありません。"
+    hiragana = "あつくありません。"
+    romaji = "atsuku arimasen."
+    english = "It is not hot."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is the (～くないです) form, not the target."
+
+    [activities.options.choice]
+    kanji = "暑くないです。"
+    hiragana = "あたくないです。"
+    romaji = "atsuku naidesu."
+    english = "It is not hot."
+
+[[grammarDetails]]
+pattern = "(Verb Stem) + ません"
+meaning = "(verb) does not (do)."
+
+  [grammarDetails.example]
+  kanji = "動きません。"
+  hiragana = "うごきません。"
+  romaji = "ugoki masen."
+  english = "It does not move."
+
+[[practiceLines]]
+kanji = "ありません。"
+hiragana = "ありません。"
+romaji = "arimasen."
+english = "There is not."
+
+[[practiceLines]]
+kanji = "できません。"
+hiragana = "できません。"
+romaji = "dekimasen."
+english = "Cannot do."
+
+[[practiceLines]]
+kanji = "わかりません。"
+hiragana = "わかりません。"
+romaji = "wakarimasen."
+english = "I don't understand."
+
+[[practiceLines]]
+kanji = "動きません。"
+hiragana = "うごきません。"
+romaji = "ugoki masen."
+english = "It does not move."
+
+[[practiceLines]]
+kanji = "使えません。"
+hiragana = "つかえません。"
+romaji = "tsukae masen."
+english = "Cannot use."
+
+[[practiceLines]]
+kanji = "冷えません。"
+hiragana = "ひえません。"
+romaji = "hie masen."
+english = "It does not cool."
+
+[[practiceLines]]
+kanji = "寒くありません。"
+hiragana = "さむくありません。"
+romaji = "samuku arimasen."
+english = "It is not cold."
+
+[[practiceLines]]
+kanji = "暑くありません。"
+hiragana = "あつくありません。"
+romaji = "atsuku arimasen."
+english = "It is not hot."
+
+[[practiceLines]]
+kanji = "壊れていません。"
+hiragana = "こわれていません。"
+romaji = "koware teimasen."
+english = "It is not broken."
+
+[[practiceLines]]
+kanji = "見えません。"
+hiragana = "みえません。"
+romaji = "mie masen."
+english = "I cannot see."

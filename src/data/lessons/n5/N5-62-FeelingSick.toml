@@ -1,0 +1,539 @@
+id = "N5-62"
+level = "N5"
+title = "Feeling Sick (体調不良)"
+scenario = "Describing various symptoms or illnesses when you are not feeling well."
+canDoStatements = [
+  "Express that you have certain symptoms or illnesses using (~ga arimasu)."
+]
+culturalNotes = [
+  "When telling someone you are sick, it is common to list your symptoms clearly."
+]
+grammarPoints = [ "～があります" ]
+
+[[vocabulary]]
+kanji = "風邪"
+hiragana = "かぜ"
+romaji = "kaze"
+english = "cold"
+
+[[vocabulary]]
+kanji = "熱"
+hiragana = "ねつ"
+romaji = "netsu"
+english = "fever"
+
+[[vocabulary]]
+kanji = "頭痛"
+hiragana = "ずつう"
+romaji = "zutsuu"
+english = "headache"
+
+[[vocabulary]]
+kanji = "腹痛"
+hiragana = "ふくつう"
+romaji = "fukutsuu"
+english = "stomachache"
+
+[[vocabulary]]
+kanji = "咳"
+hiragana = "せき"
+romaji = "seki"
+english = "cough"
+
+[[vocabulary]]
+kanji = "喉"
+hiragana = "のど"
+romaji = "nodo"
+english = "throat"
+
+[[vocabulary]]
+kanji = "痛み"
+hiragana = "いたみ"
+romaji = "itami"
+english = "pain"
+
+[[vocabulary]]
+kanji = "吐き気"
+hiragana = "はきけ"
+romaji = "hakike"
+english = "nausea"
+
+[[vocabulary]]
+kanji = "鼻水"
+hiragana = "はなみず"
+romaji = "hanamizu"
+english = "runny nose"
+
+[[vocabulary]]
+kanji = "筋肉痛"
+hiragana = "きんにくつう"
+romaji = "kinnikutsuu"
+english = "muscle pain"
+
+[[vocabulary]]
+kanji = "倦怠感"
+hiragana = "けんたいかん"
+romaji = "kentaikan"
+english = "fatigue/malaise"
+
+[[vocabulary]]
+kanji = "が"
+hiragana = "が"
+romaji = "ga"
+english = "(subject marker)"
+
+[[activities]]
+id = "n5-62-fever-choice"
+type = "multiple_choice"
+prompt = 'How do you say "I have a fever?"'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "熱があります。"
+    hiragana = "ねつがあります。"
+    romaji = "netsu gaarimasu."
+    english = "I have a fever."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. Use が (ga) with あります (arimasu)."
+
+    [activities.options.choice]
+    kanji = "熱をします。"
+    hiragana = "ねつをします。"
+    romaji = "netsu woshimasu."
+    english = "I do fever."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = 'Incorrect. While understandable, "I have a fever" is more natural with あります.'
+
+    [activities.options.choice]
+    kanji = "熱です。"
+    hiragana = "ねつです。"
+    romaji = "netsu desu."
+    english = "It is a fever."
+
+[[activities]]
+id = "n5-62-cold-builder"
+type = "sentence_builder"
+prompt = 'Build "I have a cold."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "風邪があります。"
+  hiragana = "かぜがあります。"
+  romaji = "kaze gaarimasu."
+  english = "I have a cold."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "風邪が"
+    hiragana = "かぜが"
+    romaji = "kaze ga"
+    english = "cold (subject)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "あります。"
+    hiragana = "あります。"
+    romaji = "arimasu."
+    english = "have/there is."
+
+[[activities]]
+id = "n5-62-headache-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "I have a headache."'
+
+  [activities.target]
+  kanji = "頭痛があります。"
+  hiragana = "ずつうがあります。"
+  romaji = "zutsuu gaarimasu."
+  english = "I have a headache."
+
+  [activities.beforeGap]
+  kanji = "頭痛"
+  hiragana = "ずつう"
+  romaji = "zutsuu"
+  english = "headache"
+
+  [activities.afterGap]
+  kanji = "あります。"
+  hiragana = "あります。"
+  romaji = "arimasu."
+  english = "have/there is."
+
+  [[activities.choices]]
+  id = "n5-62-p1-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-62-p1-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-62-p1-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-62-stomach-choice"
+type = "multiple_choice"
+prompt = 'Which one means "I have a stomachache?"'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "腹痛があります。"
+    hiragana = "ふくつうがあります。"
+    romaji = "fukutsuu gaarimasu."
+    english = "I have a stomachache."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. Use が (ga) with あります (arimasu)."
+
+    [activities.options.choice]
+    kanji = "腹痛をします。"
+    hiragana = "ふくつうをします。"
+    romaji = "fukutsuu woshimasu."
+    english = "I do a stomachache."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. While understandable, あります is more common."
+
+    [activities.options.choice]
+    kanji = "腹痛です。"
+    hiragana = "ふくつうです。"
+    romaji = "fukutsuu desu."
+    english = "It is a stomachache."
+
+[[activities]]
+id = "n5-62-cough-builder"
+type = "sentence_builder"
+prompt = 'Build "I have a cough."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "咳があります。"
+  hiragana = "せきがあります。"
+  romaji = "seki gaarimasu."
+  english = "I have a cough."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "咳が"
+    hiragana = "せきが"
+    romaji = "seki ga"
+    english = "cough (subject)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "あります。"
+    hiragana = "あります。"
+    romaji = "arimasu."
+    english = "have/there is."
+
+[[activities]]
+id = "n5-62-nausea-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "I have nausea."'
+
+  [activities.target]
+  kanji = "吐き気があります。"
+  hiragana = "はきけがあります。"
+  romaji = "hakike gaarimasu."
+  english = "I have nausea."
+
+  [activities.beforeGap]
+  kanji = "吐き気"
+  hiragana = "はきけ"
+  romaji = "hakike"
+  english = "nausea"
+
+  [activities.afterGap]
+  kanji = "あります。"
+  hiragana = "あります。"
+  romaji = "arimasu."
+  english = "have/there is."
+
+  [[activities.choices]]
+  id = "n5-62-p2-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-62-p2-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-62-p2-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-62-runny-nose-choice"
+type = "multiple_choice"
+prompt = 'Which sentence means "I have a runny nose?"'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "鼻水があります。"
+    hiragana = "はなみずがあります。"
+    romaji = "hanamizu gaarimasu."
+    english = "I have a runny nose."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. います (imasu) is for living things."
+
+    [activities.options.choice]
+    kanji = "鼻水がいます。"
+    hiragana = "はなみずがいます。"
+    romaji = "hanamizu gaimasu."
+    english = "There is a runny nose (living)."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. This is not a common way to express it."
+
+    [activities.options.choice]
+    kanji = "鼻水がでした。"
+    hiragana = "はなみずがでした。"
+    romaji = "hanamizu gadeshita."
+    english = "There was a runny nose."
+
+[[activities]]
+id = "n5-62-muscle-builder"
+type = "sentence_builder"
+prompt = 'Build "I have muscle pain."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "筋肉痛があります。"
+  hiragana = "きんにくつうがあります。"
+  romaji = "kinnikutsuu gaarimasu."
+  english = "I have muscle pain."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "筋肉痛が"
+    hiragana = "きんにくつうが"
+    romaji = "kinnikutsuu ga"
+    english = "muscle pain (subject)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "あります。"
+    hiragana = "あります。"
+    romaji = "arimasu."
+    english = "have/there is."
+
+[[activities]]
+id = "n5-62-sore-throat-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "I have a sore throat."'
+
+  [activities.target]
+  kanji = "喉の痛みがあります。"
+  hiragana = "のどのいたみがあります。"
+  romaji = "nodo no itami gaarimasu."
+  english = "I have a sore throat."
+
+  [activities.beforeGap]
+  kanji = "喉の痛み"
+  hiragana = "のどのいたみ"
+  romaji = "nodo no itami"
+  english = "sore throat"
+
+  [activities.afterGap]
+  kanji = "あります。"
+  hiragana = "あります。"
+  romaji = "arimasu."
+  english = "have/there is."
+
+  [[activities.choices]]
+  id = "n5-62-p3-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-62-p3-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-62-p3-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に (ni) marks a location or time."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-62-fatigue-choice"
+type = "multiple_choice"
+prompt = 'Which one means "I have fatigue?"'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "倦怠感があります。"
+    hiragana = "けんたいかんがあります。"
+    romaji = "kentaikan gaarimasu."
+    english = "I have fatigue."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. Use が (ga) with あります (arimasu)."
+
+    [activities.options.choice]
+    kanji = "倦怠感をします。"
+    hiragana = "けんたいかんをします。"
+    romaji = "kentaikan woshimasu."
+    english = "I do fatigue."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. While understandable, あります is more common."
+
+    [activities.options.choice]
+    kanji = "倦怠感です。"
+    hiragana = "けんたいかんです。"
+    romaji = "kentaikan desu."
+    english = "It is fatigue."
+
+[[grammarDetails]]
+pattern = "～があります"
+meaning = "To have (a symptom/illness)"
+
+  [grammarDetails.example]
+  kanji = "熱があります。"
+  hiragana = "ねつがあります。"
+  romaji = "netsu gaarimasu."
+  english = "I have a fever."
+
+[[practiceLines]]
+kanji = "熱があります。"
+hiragana = "ねつがあります。"
+romaji = "netsu gaarimasu."
+english = "I have a fever."
+
+[[practiceLines]]
+kanji = "風邪があります。"
+hiragana = "かぜがあります。"
+romaji = "kaze gaarimasu."
+english = "I have a cold."
+
+[[practiceLines]]
+kanji = "頭痛があります。"
+hiragana = "ずつうがあります。"
+romaji = "zutsuu gaarimasu."
+english = "I have a headache."
+
+[[practiceLines]]
+kanji = "腹痛があります。"
+hiragana = "ふくつうがあります。"
+romaji = "fukutsuu gaarimasu."
+english = "I have a stomachache."
+
+[[practiceLines]]
+kanji = "咳があります。"
+hiragana = "せきがあります。"
+romaji = "seki gaarimasu."
+english = "I have a cough."
+
+[[practiceLines]]
+kanji = "喉の痛みがあります。"
+hiragana = "のどのいたみがあります。"
+romaji = "nodo no itami gaarimasu."
+english = "I have a sore throat."
+
+[[practiceLines]]
+kanji = "吐き気があります。"
+hiragana = "はきけがあります。"
+romaji = "hakike gaarimasu."
+english = "I have nausea."
+
+[[practiceLines]]
+kanji = "鼻水があります。"
+hiragana = "はなみずがあります。"
+romaji = "hanamizu gaarimasu."
+english = "I have a runny nose."
+
+[[practiceLines]]
+kanji = "筋肉痛があります。"
+hiragana = "きんにくつうがあります。"
+romaji = "kinnikutsuu gaarimasu."
+english = "I have muscle pain."
+
+[[practiceLines]]
+kanji = "倦怠感があります。"
+hiragana = "けんたいかんがあります。"
+romaji = "kentaikan gaarimasu."
+english = "I have fatigue."

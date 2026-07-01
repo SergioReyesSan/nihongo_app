@@ -1,0 +1,55 @@
+id = "TEST-01"
+level = "N5"
+title = "Test Lesson"
+scenario = "This is a test lesson to demonstrate the workflow."
+canDoStatements = [ "State that you can do something." ]
+culturalNotes = [ "This is a cultural note." ]
+
+[[vocabulary]]
+kanji = "テスト"
+hiragana = "てすと"
+romaji = "tbd"
+english = "test"
+
+[[activities]]
+id = "test-mc"
+type = "multiple_choice"
+prompt = "What does ～てはいけません mean?"
+
+  [[activities.options]]
+  id = "opt1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "禁止"
+    hiragana = "禁止"
+    romaji = "tbd"
+    english = "prohibition"
+
+  [[activities.options]]
+  id = "opt2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "許可"
+    hiragana = "許可"
+    romaji = "tbd"
+    english = "permission"
+
+[[grammarDetails]]
+pattern = "～てはいけません"
+meaning = "Indicates that something must not be done (prohibition)."
+
+  [grammarDetails.example]
+  kanji = "本人確認書類を提示してはいけません。"
+  hiragana = "ほんにんかくにんしょるいをていげんしてはいけません。"
+  romaji = "tbd"
+  english = "You must not present identification documents."
+
+[[practiceLines]]
+kanji = "テストです。"
+hiragana = "てすとです。"
+romaji = "tbd"
+english = "This is a test."

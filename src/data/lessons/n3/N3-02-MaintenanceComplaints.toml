@@ -1,0 +1,670 @@
+id = "N3-02"
+level = "N3"
+title = "Filing Maintenance Complaints to Landlords (管理会社への連絡)"
+scenario = "You need to contact your property management company to report a problem, such as a leaking faucet or a broken air conditioner."
+canDoStatements = [
+  "Report a household problem clearly (e.g., something is broken).",
+  "Describe the timing and nature of the issue.",
+  "Ask about the repair schedule or process."
+]
+grammarPoints = [ "～によると", "～たところ", "～はずです" ]
+
+[[vocabulary]]
+kanji = "水漏れ"
+hiragana = "みずもれ"
+romaji = "tbd"
+english = "water leak"
+
+[[vocabulary]]
+kanji = "修理"
+hiragana = "しゅうり"
+romaji = "tbd"
+english = "repair"
+
+[[vocabulary]]
+kanji = "故障"
+hiragana = "こしょう"
+romaji = "tbd"
+english = "breakdown"
+
+[[vocabulary]]
+kanji = "管理会社"
+hiragana = "かんりがいしゃ"
+romaji = "tbd"
+english = "management company"
+
+[[vocabulary]]
+kanji = "連絡"
+hiragana = "れんらく"
+romaji = "tbd"
+english = "contact"
+
+[[vocabulary]]
+kanji = "症状"
+hiragana = "しょうじょう"
+romaji = "tbd"
+english = "symptoms/condition"
+
+[[vocabulary]]
+kanji = "早急に"
+hiragana = "さっきゅうに"
+romaji = "tbd"
+english = "urgently"
+
+[[vocabulary]]
+kanji = "担当者"
+hiragana = "たんとうしゃ"
+romaji = "tbd"
+english = "person in charge"
+
+[[vocabulary]]
+kanji = "見積もり"
+hiragana = "みつもり"
+romaji = "tbd"
+english = "estimate"
+
+[[vocabulary]]
+kanji = "予約"
+hiragana = "よやく"
+romaji = "tbd"
+english = "appointment"
+
+[[activities]]
+id = "n3-02-repair-cost-mc"
+type = "multiple_choice"
+prompt = "Choose the correct way to ask about the repair cost."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. かかります is used for costs/time."
+
+    [activities.options.choice]
+    kanji = "修理はいくらかかりますか。"
+    hiragana = "しゅうりはいくらかかりますか。"
+    romaji = "tbd"
+    english = "How much will the repair cost?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "While understandable, かかります is more natural for costs."
+
+    [activities.options.choice]
+    kanji = "修理はいくらですか。"
+    hiragana = "しゅうりはいくらですか。"
+    romaji = "tbd"
+    english = "How much is the repair?"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect usage of arimasu."
+
+    [activities.options.choice]
+    kanji = "修理はいくらありますか。"
+    hiragana = "しゅうりはいくらありますか。"
+    romaji = "tbd"
+    english = "How much repair is there?"
+
+[[activities]]
+id = "n3-02-management-source-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (According to the management company, the repair is tomorrow)."
+solutionTokenIds = [ "0", "1", "2", "3", "4" ]
+feedback = 'Correct. (A によると B だそうです) means "According to A, B is said to be true."'
+
+  [activities.target]
+  kanji = "管理会社によると、修理は明日だそうです。"
+  hiragana = "かんりがいしゃによると、しゅうりはあしただそうです。"
+  romaji = "tbd"
+  english = "According to the management company, the repair is tomorrow."
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "管理会社"
+    hiragana = "かんりがいしゃ"
+    romaji = "tbd"
+    english = "management company"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "によると"
+    hiragana = "によると"
+    romaji = "tbd"
+    english = "according to"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "修理は"
+    hiragana = "しゅうりは"
+    romaji = "tbd"
+    english = "the repair"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "明日"
+    hiragana = "あした"
+    romaji = "tbd"
+    english = "tomorrow"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "だそうです。"
+    hiragana = "だそうです。"
+    romaji = "tbd"
+    english = "it is said to be."
+
+[[activities]]
+id = "n3-02-repair-particle-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Repair [gap] takes time)."
+
+  [activities.target]
+  kanji = "修理に時間がかかります。"
+  hiragana = "しゅうりにじかんがかかります。"
+  romaji = "tbd"
+  english = "Repair takes time."
+
+  [activities.beforeGap]
+  kanji = "修理"
+  hiragana = "しゅうり"
+  romaji = "tbd"
+  english = "repair"
+
+  [activities.afterGap]
+  kanji = "時間がかかります。"
+  hiragana = "じかんがかかります。"
+  romaji = "tbd"
+  english = "time takes"
+
+  [[activities.choices]]
+  id = "opt-ni"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = true
+  explanation = "に marks the object/purpose in this context."
+  feedback = "Correct. 修理に時間がかかる."
+
+  [[activities.choices]]
+  id = "opt-wo"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = false
+  explanation = "を is for direct objects."
+  feedback = "Incorrect."
+
+  [[activities.choices]]
+  id = "opt-ga"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect."
+
+[[activities]]
+id = "n3-02-leak-report-dialogue"
+type = "dialogue_branch"
+prompt = "Report a water leak to the manager."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "すみません、部屋の水道が水漏れしています。"
+    hiragana = "すみません、へやのすいどうがみずもれしています。"
+    romaji = "sumimasen , heya no suidou ga mizu more shiteimasu."
+    english = "Excuse me, the plumbing in the room is leaking."
+
+    [[activities.nodes.choices]]
+    id = "choice-correct"
+    feedback = "Clear and direct."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "今朝からずっと水漏れしています。"
+      hiragana = "けさからずっとみずもれしています。"
+      romaji = "kesa karazutto mizu more shiteimasu."
+      english = "It has been leaking since this morning."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-wrong"
+    feedback = "Unnatural."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "水漏れをです。"
+      hiragana = "みずもれをです。"
+      romaji = "mizu more wodesu."
+      english = "Water leak [object particle]."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Manager"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "それは大変ですね。いつからですか。"
+    hiragana = "それはたいへんですね。いつからですか。"
+    romaji = "soreha taihen desune. itsukaradesuka."
+    english = "That is terrible. Since when?"
+
+[[activities]]
+id = "n3-02-technician-matrix"
+type = "reading_matrix"
+prompt = "Match the term to its definition."
+
+  [[activities.passage]]
+  kanji = "故障したエアコンを修理するために、業者が来ます。"
+  hiragana = "こしょうしたえあこんをしゅうりするために、ぎょうしゃがきます。"
+  romaji = "tbd"
+  english = "A technician will come to repair the broken air conditioner."
+
+  [[activities.passage]]
+  kanji = "修理にかかる費用を事前に確認してください。"
+  hiragana = "しゅうりにかかるひようをじぜにかくにんしてください。"
+  romaji = "tbd"
+  english = "Please check the repair costs in advance."
+
+  [[activities.questions]]
+  id = "q-technician"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "業者"
+    hiragana = "ぎょうしゃ"
+    romaji = "tbd"
+    english = "technician/contractor"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = true
+    feedback = "Correct."
+
+      [activities.questions.options.choice]
+      kanji = "故障したエアコンを修理するために、業者が来ます。"
+      hiragana = "こしょうしたえあこんをしゅうりするために、ぎょうしゃがきます。"
+      romaji = "tbd"
+      english = "A technician will come to repair the broken air conditioner."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "修理にかかる費用を事前に確認してください。"
+      hiragana = "しゅうりにかかるひようをじぜにかくにんしてください。"
+      romaji = "tbd"
+      english = "Please check the repair costs in advance."
+
+  [[activities.questions]]
+  id = "q-cost"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "費用"
+    hiragana = "ひよう"
+    romaji = "tbd"
+    english = "cost/expense"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "故障したエアコンを修理するために、業者が来ます。"
+      hiragana = "こしょうしたえあこんをしゅうりするために、ぎょうしゃがきます。"
+      romaji = "tbd"
+      english = "A technician will come to repair the broken air conditioner."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = true
+    feedback = "Correct."
+
+      [activities.questions.options.choice]
+      kanji = "修理にかかる費用を事前に確認してください。"
+      hiragana = "しゅうりにかかるひようをじぜにかくにんしてください。"
+      romaji = "tbd"
+      english = "Please check the repair costs in advance."
+
+[[activities]]
+id = "n3-02-check-result-mc"
+type = "multiple_choice"
+prompt = "Choose the correct sentence for (When I checked, it was broken)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. ～たところ expresses finding out something after an action."
+
+    [activities.options.choice]
+    kanji = "チェックしたところ、故障していました。"
+    hiragana = "ちぇっくしたところ、こしょうしていました。"
+    romaji = "tbd"
+    english = "When I checked, it was broken."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect causality."
+
+    [activities.options.choice]
+    kanji = "チェックしたから、故障していました。"
+    hiragana = "ちぇっくしたから、こしょうしていました。"
+    romaji = "tbd"
+    english = "Because I checked, it was broken."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This implies expectation of it NOT being broken."
+
+    [activities.options.choice]
+    kanji = "チェックしたのに、故障していました。"
+    hiragana = "ちぇっくしたのに、こしょうしていました。"
+    romaji = "tbd"
+    english = "Even though I checked, it was broken."
+
+[[activities]]
+id = "n3-02-repair-appointment-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I want to make an appointment for repair)."
+solutionTokenIds = [ "0", "1", "2", "3" ]
+feedback = "Correct."
+
+  [activities.target]
+  kanji = "修理の予約をお願いしたいです。"
+  hiragana = "しゅうりのよやくをおねがいしたいです。"
+  romaji = "tbd"
+  english = "I want to make an appointment for repair."
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "修理の"
+    hiragana = "しゅうりの"
+    romaji = "tbd"
+    english = "repair's"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "予約を"
+    hiragana = "よやくを"
+    romaji = "tbd"
+    english = "appointment (object)"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "お願いしたい"
+    hiragana = "おねがいしたい"
+    romaji = "tbd"
+    english = "want to request"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "です。"
+    hiragana = "です。"
+    romaji = "tbd"
+    english = "is."
+
+[[activities]]
+id = "n3-02-person-in-charge-ps"
+type = "particle_sniper"
+prompt = "Choose the particle for (The person in charge [gap] is Tanaka)."
+
+  [activities.target]
+  kanji = "担当者は田中さんです。"
+  hiragana = "たんとうしゃはたなかさんです。"
+  romaji = "tbd"
+  english = "The person in charge is Tanaka."
+
+  [activities.beforeGap]
+  kanji = "担当者"
+  hiragana = "たんとうしゃ"
+  romaji = "tbd"
+  english = "person in charge"
+
+  [activities.afterGap]
+  kanji = "田中さんです。"
+  hiragana = "たなかさんです。"
+  romaji = "tbd"
+  english = "Tanaka-san is."
+
+  [[activities.choices]]
+  id = "opt-wa"
+  particle = "は"
+  romaji = "ha"
+  isCorrect = true
+  explanation = "は marks the topic."
+  feedback = "Correct."
+
+  [[activities.choices]]
+  id = "opt-ga"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Also grammatically possible, but は is more common for identifying."
+
+  [[activities.choices]]
+  id = "opt-wo"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "Incorrect."
+
+[[activities]]
+id = "n3-02-urgent-mc"
+type = "multiple_choice"
+prompt = 'How do you express "Please respond urgently"?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct."
+
+    [activities.options.choice]
+    kanji = "早急に対応をお願いします。"
+    hiragana = "さっきゅうにたいおうをおねがいします。"
+    romaji = "tbd"
+    english = "Please respond urgently."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Opposite meaning."
+
+    [activities.options.choice]
+    kanji = "ゆっくりに対応してください。"
+    hiragana = "ゆっくりにたいおうしてください。"
+    romaji = "tbd"
+    english = "Please respond slowly."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Not urgent."
+
+    [activities.options.choice]
+    kanji = "後で対応してください。"
+    hiragana = "あとでたいおうしてください。"
+    romaji = "tbd"
+    english = "Please respond later."
+
+[[activities]]
+id = "n3-02-expectation-dialogue"
+type = "dialogue_branch"
+prompt = "Confirm the expectation of a technician's arrival."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "業者はいつ来ますか。"
+    hiragana = "ぎょうしゃはいつきますか。"
+    romaji = "gyousha haitsu kima suka."
+    english = "When will the technician come?"
+
+    [[activities.nodes.choices]]
+    id = "choice-correct"
+    feedback = "Natural response."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "よかったです。待っています。"
+      hiragana = "よかったです。まってます。"
+      romaji = "yokattadesu. matsu teimasu."
+      english = "That's good. I'll be waiting."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-wrong"
+    feedback = "Contradicts the previous statement."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "業者は来ません。"
+      hiragana = "ぎょうしゃはきません。"
+      romaji = "gyousha ha kima sen."
+      english = "The technician won't come."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Manager"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "担当者によると、今日は来るはずです。"
+    hiragana = "たんとうしゃによると、きょうはくるはずです。"
+    romaji = "tantousha niyoruto , konnichiha kuru hazudesu."
+    english = "According to the person in charge, they should come today."
+
+[[grammarDetails]]
+pattern = "～によると"
+meaning = "Indicates the source of information."
+
+  [grammarDetails.example]
+  kanji = "管理会社によると、修理は明日だそうです。"
+  hiragana = "かんりがいしゃによると、しゅうりはあしただそうです。"
+  romaji = "tbd"
+  english = "According to the management company, the repair is tomorrow."
+
+[[grammarDetails]]
+pattern = "～たところ"
+meaning = "Indicates that after doing something, a certain result was found."
+
+  [grammarDetails.example]
+  kanji = "エアコンをチェックしたところ、故障していました。"
+  hiragana = "えあこんをちぇっくしたところ、こしょうしていました。"
+  romaji = "tbd"
+  english = "When I checked the air conditioner, it was broken."
+
+[[grammarDetails]]
+pattern = "～はずです"
+meaning = "Indicates a strong expectation or logical conclusion."
+
+  [grammarDetails.example]
+  kanji = "担当者は今日来るはずです。"
+  hiragana = "たんとうしゃはきょうくるはずです。"
+  romaji = "tbd"
+  english = "The person in charge should be coming today."
+
+[[practiceLines]]
+kanji = "水漏れがしています。"
+hiragana = "みずもれがしています。"
+romaji = "tbd"
+english = "There is a water leak."
+
+[[practiceLines]]
+kanji = "エアコンが故障しました。"
+hiragana = "えあこんがこしょうしました。"
+romaji = "tbd"
+english = "The air conditioner has broken down."
+
+[[practiceLines]]
+kanji = "管理会社に連絡してください。"
+hiragana = "かんりがいしゃにれんらくしてください。"
+romaji = "tbd"
+english = "Please contact the management company."
+
+[[practiceLines]]
+kanji = "修理をお願いできますか。"
+hiragana = "しゅうりをおねがいできますか。"
+romaji = "tbd"
+english = "Can I ask for a repair?"
+
+[[practiceLines]]
+kanji = "担当の方をお願いします。"
+hiragana = "たんとうのかたをおねがいします。"
+romaji = "tbd"
+english = "Please connect me with the person in charge."
+
+[[practiceLines]]
+kanji = "明日の午前中に来られますか。"
+hiragana = "あしたのごぜんちゅうにこられますか。"
+romaji = "tbd"
+english = "Can you come tomorrow morning?"
+
+[[practiceLines]]
+kanji = "見積もりを確認したいです。"
+hiragana = "みつもりをかくにんしたいです。"
+romaji = "tbd"
+english = "I want to confirm the estimate."
+
+[[practiceLines]]
+kanji = "症状を詳しく説明します。"
+hiragana = "しょうじょうをくわしくせつめいします。"
+romaji = "tbd"
+english = "I will explain the symptoms in detail."
+
+[[practiceLines]]
+kanji = "以前から困っていました。"
+hiragana = "いぜんからこまっていました。"
+romaji = "tbd"
+english = "I have been having trouble with it for a while."
+
+[[practiceLines]]
+kanji = "早急に対応をお願いします。"
+hiragana = "さっきゅうにたいおうをおねがいします。"
+romaji = "tbd"
+english = "Please respond urgently."

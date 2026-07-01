@@ -1,0 +1,555 @@
+id = "N5-59"
+level = "N5"
+title = "Simple Work Tasks (簡単な仕事)"
+scenario = "Describing common tasks performed in an office environment."
+canDoStatements = [
+  "Describe common office tasks.",
+  "Use the (~o shimasu) pattern to express doing an action."
+]
+culturalNotes = [
+  "In Japan, many office tasks are standardized, and using polite forms when discussing work is essential."
+]
+grammarPoints = [ "～をします" ]
+
+[[vocabulary]]
+kanji = "仕事"
+hiragana = "しごと"
+romaji = "shigoto"
+english = "work/job"
+
+[[vocabulary]]
+kanji = "メール"
+hiragana = "めーる"
+romaji = "meeru"
+english = "email"
+
+[[vocabulary]]
+kanji = "コピー"
+hiragana = "こぴー"
+romaji = "kopii"
+english = "copy"
+
+[[vocabulary]]
+kanji = "掃除"
+hiragana = "そうじ"
+romaji = "souji"
+english = "cleaning"
+
+[[vocabulary]]
+kanji = "整理"
+hiragana = "せいり"
+romaji = "seiri"
+english = "organizing"
+
+[[vocabulary]]
+kanji = "会議"
+hiragana = "かいぎ"
+romaji = "kaigi"
+english = "meeting"
+
+[[vocabulary]]
+kanji = "報告"
+hiragana = "ほうこく"
+romaji = "houkoku"
+english = "report"
+
+[[vocabulary]]
+kanji = "準備"
+hiragana = "じゅんび"
+romaji = "junbi"
+english = "preparation"
+
+[[vocabulary]]
+kanji = "確認"
+hiragana = "かくにん"
+romaji = "kakunin"
+english = "confirmation/to check"
+
+[[vocabulary]]
+kanji = "電話"
+hiragana = "でんわ"
+romaji = "denwa"
+english = "telephone/to call"
+
+[[vocabulary]]
+kanji = "書く"
+hiragana = "かく"
+romaji = "kaku"
+english = "to write"
+
+[[vocabulary]]
+kanji = "読む"
+hiragana = "よむ"
+romaji = "yomu"
+english = "to read"
+
+[[vocabulary]]
+kanji = "を"
+hiragana = "を"
+romaji = "wo"
+english = "(object marker)"
+
+[[activities]]
+id = "n5-59-work-choice"
+type = "multiple_choice"
+prompt = 'How do you say "I do work?"'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "仕事をします。"
+    hiragana = "しごとをします。"
+    romaji = "shigoto woshimasu."
+    english = "I do work."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. This is a statement of identity."
+
+    [activities.options.choice]
+    kanji = "仕事です。"
+    hiragana = "しごとです。"
+    romaji = "shigoto desu."
+    english = "It is work."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. This means there is work."
+
+    [activities.options.choice]
+    kanji = "仕事があります。"
+    hiragana = "しごとがあります。"
+    romaji = "shigoto gaarimasu."
+    english = "There is work."
+
+[[activities]]
+id = "n5-59-email-builder"
+type = "sentence_builder"
+prompt = 'Build "I send an email."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "メールをします。"
+  hiragana = "めーるをします。"
+  romaji = "meeru woshimasu."
+  english = "I send an email."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "メールを"
+    hiragana = "めーるを"
+    romaji = "meeru wo"
+    english = "email (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "します。"
+    hiragana = "します。"
+    romaji = "shimasu."
+    english = "do."
+
+[[activities]]
+id = "n5-59-copy-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "I make a copy."'
+
+  [activities.target]
+  kanji = "コピーをします。"
+  hiragana = "こぴーをします。"
+  romaji = "kopii woshimasu."
+  english = "I make a copy."
+
+  [activities.beforeGap]
+  kanji = "コピー"
+  hiragana = "こぴー"
+  romaji = "kopii"
+  english = "copy"
+
+  [activities.afterGap]
+  kanji = "します。"
+  hiragana = "します。"
+  romaji = "shimasu."
+  english = "do."
+
+  [[activities.choices]]
+  id = "n5-59-p1-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-59-p1-1"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-59-p1-2"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-59-cleaning-choice"
+type = "multiple_choice"
+prompt = 'Which sentence means "I do cleaning?"'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "掃除をします。"
+    hiragana = "そうじをします。"
+    romaji = "souji woshimasu."
+    english = "I do cleaning."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. This is a statement of identity."
+
+    [activities.options.choice]
+    kanji = "掃除です。"
+    hiragana = "そうじです。"
+    romaji = "souji desu."
+    english = "It is cleaning."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. This means there is cleaning."
+
+    [activities.options.choice]
+    kanji = "掃除があります。"
+    hiragana = "そうじがあります。"
+    romaji = "souji gaarimasu."
+    english = "There is cleaning."
+
+[[activities]]
+id = "n5-59-organizing-builder"
+type = "sentence_builder"
+prompt = 'Build "I do organizing."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "整理をします。"
+  hiragana = "せいりをします。"
+  romaji = "seiri woshimasu."
+  english = "I do organizing."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "整理を"
+    hiragana = "せいりを"
+    romaji = "seiri wo"
+    english = "organizing (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "します。"
+    hiragana = "します。"
+    romaji = "shimasu."
+    english = "do."
+
+[[activities]]
+id = "n5-59-meeting-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "I have a meeting."'
+
+  [activities.target]
+  kanji = "会議をします。"
+  hiragana = "かいぎをします。"
+  romaji = "kaigi woshimasu."
+  english = "I have a meeting."
+
+  [activities.beforeGap]
+  kanji = "会議"
+  hiragana = "かいぎ"
+  romaji = "kaigi"
+  english = "meeting"
+
+  [activities.afterGap]
+  kanji = "します。"
+  hiragana = "します。"
+  romaji = "shimasu."
+  english = "do."
+
+  [[activities.choices]]
+  id = "n5-59-p2-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-59-p2-1"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-59-p2-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に (ni) marks a location or time."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-59-report-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that says "I make a report."'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "報告をします。"
+    hiragana = "ほうこくをします。"
+    romaji = "houkoku woshimasu."
+    english = "I make a report."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. This is a statement of identity."
+
+    [activities.options.choice]
+    kanji = "報告です。"
+    hiragana = "ほうこくです。"
+    romaji = "houkoku desu."
+    english = "It is a report."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. This means there is a report."
+
+    [activities.options.choice]
+    kanji = "報告があります。"
+    hiragana = "ほうこくがあります。"
+    romaji = "houkoku gaarimasu."
+    english = "There is a report."
+
+[[activities]]
+id = "n5-59-prep-builder"
+type = "sentence_builder"
+prompt = 'Build "I do preparation."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "準備をします。"
+  hiragana = "じゅんびをします。"
+  romaji = "junbi woshimasu."
+  english = "I do preparation."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "準備を"
+    hiragana = "じゅんびを"
+    romaji = "junbi wo"
+    english = "preparation (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "します。"
+    hiragana = "します。"
+    romaji = "shimasu."
+    english = "do."
+
+[[activities]]
+id = "n5-59-check-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "I do confirmation."'
+
+  [activities.target]
+  kanji = "確認をします。"
+  hiragana = "かくにんをします。"
+  romaji = "kakunin woshimasu."
+  english = "I do confirmation."
+
+  [activities.beforeGap]
+  kanji = "確認"
+  hiragana = "かくにん"
+  romaji = "kakunin"
+  english = "confirmation"
+
+  [activities.afterGap]
+  kanji = "します。"
+  hiragana = "します。"
+  romaji = "shimasu."
+  english = "do."
+
+  [[activities.choices]]
+  id = "n5-59-p3-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-59-p3-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-59-p3-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に (ni) marks a location or time."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-59-phone-call-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "I make a phone call."'
+
+  [activities.target]
+  kanji = "電話をします。"
+  hiragana = "でんわをします。"
+  romaji = "denwa woshimasu."
+  english = "I make a phone call."
+
+  [activities.beforeGap]
+  kanji = "電話"
+  hiragana = "でんわ"
+  romaji = "denwa"
+  english = "telephone"
+
+  [activities.afterGap]
+  kanji = "します。"
+  hiragana = "します。"
+  romaji = "shimasu."
+  english = "do."
+
+  [[activities.choices]]
+  id = "n5-59-p4-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-59-p4-1"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-59-p4-2"
+  particle = "も"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "も (mo) means also."
+  feedback = "N/A"
+
+[[grammarDetails]]
+pattern = "～をします"
+meaning = "To do (something)"
+
+  [grammarDetails.example]
+  kanji = "仕事をします。"
+  hiragana = "しごとをします。"
+  romaji = "shigoto woshimasu."
+  english = "I do work."
+
+[[practiceLines]]
+kanji = "仕事をします。"
+hiragana = "しごとをします。"
+romaji = "shigoto woshimasu."
+english = "I do work."
+
+[[practiceLines]]
+kanji = "メールをします。"
+hiragana = "めーるをします。"
+romaji = "meeru woshimasu."
+english = "I send an email."
+
+[[practiceLines]]
+kanji = "コピーをします。"
+hiragana = "こぴーをします。"
+romaji = "kopii woshimasu."
+english = "I make a copy."
+
+[[practiceLines]]
+kanji = "掃除をします。"
+hiragana = "そうじをします。"
+romaji = "souji woshimasu."
+english = "I do cleaning."
+
+[[practiceLines]]
+kanji = "整理をします。"
+hiragana = "せいりをします。"
+romaji = "seiri woshimasu."
+english = "I do organizing."
+
+[[practiceLines]]
+kanji = "会議をします。"
+hiragana = "かいぎをします。"
+romaji = "kaigi woshimasu."
+english = "I have a meeting."
+
+[[practiceLines]]
+kanji = "報告をします。"
+hiragana = "ほうこくをします。"
+romaji = "houkoku woshimasu."
+english = "I make a report."
+
+[[practiceLines]]
+kanji = "準備をします。"
+hiragana = "じゅんびをします。"
+romaji = "junbi woshimasu."
+english = "I do preparation."
+
+[[practiceLines]]
+kanji = "確認をします。"
+hiragana = "かくにんをします。"
+romaji = "kakunin woshimasu."
+english = "I do confirmation."
+
+[[practiceLines]]
+kanji = "電話をします。"
+hiragana = "でんわをします。"
+romaji = "denwa woshimasu."
+english = "I make a phone call."

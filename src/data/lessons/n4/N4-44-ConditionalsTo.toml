@@ -1,0 +1,505 @@
+id = "N4-44"
+level = "N4"
+title = "Conditionals (～と) (条件形 - と)"
+scenario = "Discussing natural consequences or automatic results, such as 'if you turn this knob, the water gets hot' or 'when spring comes, flowers bloom'."
+canDoStatements = [
+  "Express a natural or inevitable consequence using ～と.",
+  "Talk about automatic results or things that always happen in a certain situation.",
+  "Describe instructions or how machines work."
+]
+culturalNotes = [
+  "The ～と form is used for things that happen naturally or automatically, like 'if you push this button, the light turns on.' It's not suitable for expressing personal intentions or requests."
+]
+grammarPoints = [ "～と" ]
+
+[[vocabulary]]
+kanji = "春になると"
+hiragana = "はるになると"
+romaji = "tbd"
+english = "when spring comes"
+
+[[vocabulary]]
+kanji = "暑くなると"
+hiragana = "あつくなると"
+romaji = "tbd"
+english = "if it becomes hot"
+
+[[vocabulary]]
+kanji = "寒くなると"
+hiragana = "さむくなると"
+romaji = "tbd"
+english = "if it becomes cold"
+
+[[vocabulary]]
+kanji = "押すと"
+hiragana = "おすと"
+romaji = "tbd"
+english = "if you press"
+
+[[vocabulary]]
+kanji = "回すと"
+hiragana = "まわすと"
+romaji = "tbd"
+english = "if you turn"
+
+[[vocabulary]]
+kanji = "水が出る"
+hiragana = "みずがでる"
+romaji = "tbd"
+english = "water comes out"
+
+[[vocabulary]]
+kanji = "花が咲く"
+hiragana = "はながさく"
+romaji = "tbd"
+english = "flowers bloom"
+
+[[vocabulary]]
+kanji = "困る"
+hiragana = "こまる"
+romaji = "tbd"
+english = "to be in trouble"
+
+[[vocabulary]]
+kanji = "止まる"
+hiragana = "とまる"
+romaji = "tbd"
+english = "to stop"
+
+[[vocabulary]]
+kanji = "壊れる"
+hiragana = "こわれる"
+romaji = "tbd"
+english = "to break"
+
+[[vocabulary]]
+kanji = "晴れる"
+hiragana = "はれる"
+romaji = "tbd"
+english = "to clear up"
+
+[[vocabulary]]
+kanji = "ボタン"
+hiragana = "ぼたん"
+romaji = "tbd"
+english = "button"
+
+[[activities]]
+id = "n4-44-spring-builder"
+type = "sentence_builder"
+prompt = 'Build_ "When spring comes, flowers bloom."'
+solutionTokenIds = [ "haru-ni-naru", "hana-ga-saku" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "春になると、花が咲きます。"
+  hiragana = "はるになると、はながさきます。"
+  romaji = "tbd"
+  english = "When spring comes, flowers bloom."
+
+  [[activities.tokens]]
+  id = "haru-ni-naru"
+
+    [activities.tokens.line]
+    kanji = "春になると"
+    hiragana = "はるになると"
+    romaji = "tbd"
+    english = "when spring comes"
+
+  [[activities.tokens]]
+  id = "hana-ga-saku"
+
+    [activities.tokens.line]
+    kanji = "花が咲きます。"
+    hiragana = "はながさきます。"
+    romaji = "tbd"
+    english = "flowers bloom."
+
+[[activities]]
+id = "n4-44-button-builder"
+type = "sentence_builder"
+prompt = 'Build_ "If you press this button, water comes out."'
+solutionTokenIds = [ "botan-o-osu", "mizu-ga-demasu" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "このボタンを押すと、水が出ます。"
+  hiragana = "このぼたんをおすと、みずがでます。"
+  romaji = "tbd"
+  english = "If you press this button, water comes out."
+
+  [[activities.tokens]]
+  id = "botan-o-osu"
+
+    [activities.tokens.line]
+    kanji = "このボタンを押すと"
+    hiragana = "このぼたんをおすと"
+    romaji = "tbd"
+    english = "if you press this button"
+
+  [[activities.tokens]]
+  id = "mizu-ga-demasu"
+
+    [activities.tokens.line]
+    kanji = "水が出ます。"
+    hiragana = "みずがでます。"
+    romaji = "tbd"
+    english = "water comes out."
+
+[[activities]]
+id = "n4-44-hot-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'When it becomes hot, I get tired easily'?"
+
+  [[activities.options]]
+  id = "n4-44-hot-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "暑くなると、疲れやすいです。"
+    hiragana = "あつくなると、つかれやすいです。"
+    romaji = "tbd"
+    english = "When it becomes hot, I get tired easily."
+
+  [[activities.options]]
+  id = "n4-44-hot-distractor-1"
+  isCorrect = false
+  feedback = "～たら is also possible, but ～と is more natural for a general rule."
+
+    [activities.options.choice]
+    kanji = "暑くなったら、疲れやすいです。"
+    hiragana = "あつくなったら、つかれやすいです。"
+    romaji = "tbd"
+    english = "If it becomes hot, I get tired easily."
+
+  [[activities.options]]
+  id = "n4-44-hot-distractor-2"
+  isCorrect = false
+  feedback = "This is less natural for a general rule."
+
+    [activities.options.choice]
+    kanji = "暑いなら、疲れやすいです。"
+    hiragana = "あついなら、つかれやすいです。"
+    romaji = "tbd"
+    english = "If it is hot, I get tired easily."
+
+[[activities]]
+id = "n4-44-machine-builder"
+type = "sentence_builder"
+prompt = 'Build_ "If you press this machine, it breaks."'
+solutionTokenIds = [ "kikai-osu-to", "kowaremasu" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "この機械は、押すと壊れます。"
+  hiragana = "このきかいは、おすとこわれます。"
+  romaji = "tbd"
+  english = "If you press this machine, it breaks."
+
+  [[activities.tokens]]
+  id = "kikai-osu-to"
+
+    [activities.tokens.line]
+    kanji = "この機械は、押すと"
+    hiragana = "このきかいは、おすと"
+    romaji = "tbd"
+    english = "If you press this machine"
+
+  [[activities.tokens]]
+  id = "kowaremasu"
+
+    [activities.tokens.line]
+    kanji = "壊れます。"
+    hiragana = "こわれます。"
+    romaji = "tbd"
+    english = "breaks."
+
+[[activities]]
+id = "n4-44-direction-builder"
+type = "sentence_builder"
+prompt = 'Build_ "If you turn right, there is a park."'
+solutionTokenIds = [ "migi-magaru-to", "kouen-ga-arimasu" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "右に曲がると、公園があります。"
+  hiragana = "みぎにまがると、こうえんがあります。"
+  romaji = "tbd"
+  english = "If you turn right, there is a park."
+
+  [[activities.tokens]]
+  id = "migi-magaru-to"
+
+    [activities.tokens.line]
+    kanji = "右に曲がると"
+    hiragana = "みぎにまがると"
+    romaji = "tbd"
+    english = "if you turn right"
+
+  [[activities.tokens]]
+  id = "kouen-ga-arimasu"
+
+    [activities.tokens.line]
+    kanji = "公園があります。"
+    hiragana = "こうえんがあります。"
+    romaji = "tbd"
+    english = "there is a park."
+
+[[activities]]
+id = "n4-44-rain-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'When it rains, the road gets wet'?"
+
+  [[activities.options]]
+  id = "n4-44-rain-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "雨が降ると、道がぬれます。"
+    hiragana = "あめがふると、みちがぬれます。"
+    romaji = "tbd"
+    english = "When it rains, the road gets wet."
+
+  [[activities.options]]
+  id = "n4-44-rain-distractor-1"
+  isCorrect = false
+  feedback = "This is more for a specific event, while ～と is better for a general rule."
+
+    [activities.options.choice]
+    kanji = "雨が降ったら、道がぬれます。"
+    hiragana = "あめがふったら、みちがぬれます。"
+    romaji = "tbd"
+    english = "If it rains, the road gets wet."
+
+  [[activities.options]]
+  id = "n4-44-rain-distractor-2"
+  isCorrect = false
+  feedback = "This is also a conditional, but ～と is more natural for a natural consequence."
+
+    [activities.options.choice]
+    kanji = "雨が降れば、道がぬれます。"
+    hiragana = "あめがふれば、みちがぬれます。"
+    romaji = "tbd"
+    english = "If it rains, the road gets wet."
+
+[[activities]]
+id = "n4-44-winter-builder"
+type = "sentence_builder"
+prompt = 'Build_ "When winter comes, it snows."'
+solutionTokenIds = [ "fuyu-ni-naru-to", "yuki-ga-furimasu" ]
+feedback = "Perfect!"
+
+  [activities.target]
+  kanji = "冬になると、雪が降ります。"
+  hiragana = "ふゆになると、ゆきがふります。"
+  romaji = "tbd"
+  english = "When winter comes, it snows."
+
+  [[activities.tokens]]
+  id = "fuyu-ni-naru-to"
+
+    [activities.tokens.line]
+    kanji = "冬になると"
+    hiragana = "ふゆになると"
+    romaji = "tbd"
+    english = "when winter comes"
+
+  [[activities.tokens]]
+  id = "yuki-ga-furimasu"
+
+    [activities.tokens.line]
+    kanji = "雪が降ります。"
+    hiragana = "ゆきがふります。"
+    romaji = "tbd"
+    english = "it snows."
+
+[[activities]]
+id = "n4-44-turn-builder"
+type = "sentence_builder"
+prompt = 'Build_ "If you turn this, the sound gets louder."'
+solutionTokenIds = [ "koko-mawasu-to", "oto-ga-ookiku-narimasu" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "ここを回すと、音が大きくなります。"
+  hiragana = "ここをまわすと、おとがおおきくなります。"
+  romaji = "tbd"
+  english = "If you turn this, the sound gets louder."
+
+  [[activities.tokens]]
+  id = "koko-mawasu-to"
+
+    [activities.tokens.line]
+    kanji = "ここを回すと"
+    hiragana = "ここをまわすと"
+    romaji = "tbd"
+    english = "if you turn this"
+
+  [[activities.tokens]]
+  id = "oto-ga-ookiku-narimasu"
+
+    [activities.tokens.line]
+    kanji = "音が大きくなります。"
+    hiragana = "おとがおおきくなります。"
+    romaji = "tbd"
+    english = "the sound gets louder."
+
+[[activities]]
+id = "n4-44-straight-builder"
+type = "sentence_builder"
+prompt = 'Build_ "If you go straight, there is a bank."'
+solutionTokenIds = [ "massugu-iku-to", "ginkou-ga-arimasu" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "まっすぐ行くと、銀行があります。"
+  hiragana = "まっすぐいくと、ぎんこうがあります。"
+  romaji = "tbd"
+  english = "If you go straight, there is a bank."
+
+  [[activities.tokens]]
+  id = "massugu-iku-to"
+
+    [activities.tokens.line]
+    kanji = "まっすぐ行くと"
+    hiragana = "まっすぐいくと"
+    romaji = "tbd"
+    english = "if you go straight"
+
+  [[activities.tokens]]
+  id = "ginkou-ga-arimasu"
+
+    [activities.tokens.line]
+    kanji = "銀行があります。"
+    hiragana = "ぎんこうがあります。"
+    romaji = "tbd"
+    english = "there is a bank."
+
+[[activities]]
+id = "n4-44-spring-dialogue"
+type = "dialogue_branch"
+prompt = "Discuss the seasons."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "A"
+
+    [activities.nodes.line]
+    kanji = "春になると、何が咲きますか。"
+    hiragana = "はるになると、なにがさきますか。"
+    romaji = "haru ninaruto , nani ga saki masuka."
+    english = "When spring comes, what blooms?"
+
+    [[activities.nodes.choices]]
+    id = "choice-flower"
+    feedback = "That's right!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "花が咲きます。"
+      hiragana = "はながさきます。"
+      romaji = "hana ga saki masu."
+      english = "Flowers bloom."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-snow"
+    feedback = "No, that's winter!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "雪が降ります。"
+      hiragana = "ゆきがふります。"
+      romaji = "yuki ga ori masu."
+      english = "It snows."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "B"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "そうですね。"
+    hiragana = "そうですね。"
+    romaji = "soudesune."
+    english = "I see."
+
+[[grammarDetails]]
+pattern = "～と"
+meaning = "Expresses 'if' or 'when' in the sense of a natural, inevitable, or automatic consequence."
+
+  [grammarDetails.example]
+  kanji = "春になると、花が咲きます。"
+  hiragana = "はるになると、はながさきます。"
+  romaji = "tbd"
+  english = "When spring comes, flowers bloom."
+
+[[practiceLines]]
+kanji = "春になると、花が咲きます。"
+hiragana = "はるになると、はながさきます。"
+romaji = "tbd"
+english = "When spring comes, flowers bloom."
+
+[[practiceLines]]
+kanji = "このボタンを押すと、水が出ます。"
+hiragana = "このぼたんをおすと、みずがでます。"
+romaji = "tbd"
+english = "If you press this button, water comes out."
+
+[[practiceLines]]
+kanji = "暑くなると、疲れやすいです。"
+hiragana = "あつくなると、つかれやすいです。"
+romaji = "tbd"
+english = "When it becomes hot, I get tired easily."
+
+[[practiceLines]]
+kanji = "寒くなると、風邪をひきやすいです。"
+hiragana = "さむくなると、かぜをひきやすいです。"
+romaji = "tbd"
+english = "When it becomes cold, I catch colds easily."
+
+[[practiceLines]]
+kanji = "ここを回すと、音が大きくなります。"
+hiragana = "ここをまわすと、おとがおおきくなります。"
+romaji = "tbd"
+english = "If you turn this, the sound gets louder."
+
+[[practiceLines]]
+kanji = "まっすぐ行くと、銀行があります。"
+hiragana = "まっすぐいくと、ぎんこうがあります。"
+romaji = "tbd"
+english = "If you go straight, there is a bank."
+
+[[practiceLines]]
+kanji = "右に曲がると、公園があります。"
+hiragana = "みぎにまがると、こうえんがあります。"
+romaji = "tbd"
+english = "If you turn right, there is a park."
+
+[[practiceLines]]
+kanji = "この機械は、押すと壊れます。"
+hiragana = "このきかいは、おすとこわれます。"
+romaji = "tbd"
+english = "If you press this machine, it breaks."
+
+[[practiceLines]]
+kanji = "雨が降ると、道がぬれます。"
+hiragana = "あめがふると、みちがぬれます。"
+romaji = "tbd"
+english = "When it rains, the road gets wet."
+
+[[practiceLines]]
+kanji = "冬になると、雪が降ります。"
+hiragana = "ふゆになると、ゆきがふります。"
+romaji = "tbd"
+english = "When winter comes, it snows."

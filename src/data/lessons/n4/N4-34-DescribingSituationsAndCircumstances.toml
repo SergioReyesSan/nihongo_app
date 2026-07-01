@@ -1,0 +1,595 @@
+id = "N4-34"
+level = "N4"
+title = "Describing Situations and Circumstances (状況の説明)"
+scenario = "Describing current states or ongoing situations, such as what is happening in a meeting or the status of an item."
+canDoStatements = [
+  "Describe ongoing actions or states using ～ている.",
+  "Describe a state resulting from an action using ～てある (introductory).",
+  "Explain the current status of an object (e.g., working, broken)."
+]
+culturalNotes = [
+  "When describing a situation, being concise and factual is preferred in professional settings."
+]
+grammarPoints = [ "～ている", "～てある" ]
+
+[[vocabulary]]
+kanji = "状況"
+hiragana = "じょうきょう"
+romaji = "tbd"
+english = "situation"
+
+[[vocabulary]]
+kanji = "状態"
+hiragana = "じょうたい"
+romaji = "tbd"
+english = "state; condition"
+
+[[vocabulary]]
+kanji = "会議"
+hiragana = "かいぎ"
+romaji = "tbd"
+english = "meeting"
+
+[[vocabulary]]
+kanji = "準備"
+hiragana = "じゅんび"
+romaji = "tbd"
+english = "preparation"
+
+[[vocabulary]]
+kanji = "整理"
+hiragana = "せいり"
+romaji = "tbd"
+english = "organization; arrangement"
+
+[[vocabulary]]
+kanji = "満席"
+hiragana = "まんせき"
+romaji = "tbd"
+english = "full (seats)"
+
+[[vocabulary]]
+kanji = "空席"
+hiragana = "くうせき"
+romaji = "tbd"
+english = "vacant seat"
+
+[[vocabulary]]
+kanji = "故障"
+hiragana = "こしょう"
+romaji = "tbd"
+english = "breakdown; malfunction"
+
+[[vocabulary]]
+kanji = "動く"
+hiragana = "うごく"
+romaji = "tbd"
+english = "to move; to work"
+
+[[vocabulary]]
+kanji = "止まる"
+hiragana = "とまる"
+romaji = "tbd"
+english = "to stop"
+
+[[vocabulary]]
+kanji = "開ける"
+hiragana = "あける"
+romaji = "tbd"
+english = "to open"
+
+[[vocabulary]]
+kanji = "閉める"
+hiragana = "しめる"
+romaji = "tbd"
+english = "to close"
+
+[[vocabulary]]
+kanji = "置く"
+hiragana = "おく"
+romaji = "tbd"
+english = "to put; to place"
+
+[[vocabulary]]
+kanji = "書く"
+hiragana = "かく"
+romaji = "tbd"
+english = "to write"
+
+[[activities]]
+id = "n4-34-meeting-builder"
+type = "sentence_builder"
+prompt = 'Build_ "The meeting is in progress."'
+solutionTokenIds = [ "ima-kaigi-o", "shite-imasu" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "今、会議をしています。"
+  hiragana = "いま、かいぎをしています。"
+  romaji = "tbd"
+  english = "The meeting is in progress now."
+
+  [[activities.tokens]]
+  id = "ima-kaigi-o"
+
+    [activities.tokens.line]
+    kanji = "今、会議を"
+    hiragana = "いま、かいぎを"
+    romaji = "tbd"
+    english = "now, the meeting"
+
+  [[activities.tokens]]
+  id = "shite-imasu"
+
+    [activities.tokens.line]
+    kanji = "しています。"
+    hiragana = "しています。"
+    romaji = "tbd"
+    english = "is doing."
+
+[[activities]]
+id = "n4-34-state-choice"
+type = "multiple_choice"
+prompt = 'Choose the correct way to say "The window is open (and stays open)."'
+
+  [[activities.options]]
+  id = "n4-34-state-correct"
+  isCorrect = true
+  feedback = "Correct! ～てあります describes a state resulting from an action."
+
+    [activities.options.choice]
+    kanji = "窓が開けてあります。"
+    hiragana = "まどがあけてあります。"
+    romaji = "tbd"
+    english = "The window has been opened."
+
+  [[activities.options]]
+  id = "n4-34-state-distractor-1"
+  isCorrect = false
+  feedback = "This implies the action is currently happening, not the state."
+
+    [activities.options.choice]
+    kanji = "窓を開けています。"
+    hiragana = "まどをあけています。"
+    romaji = "tbd"
+    english = "I am opening the window."
+
+  [[activities.options]]
+  id = "n4-34-state-distractor-2"
+  isCorrect = false
+  feedback = "While correct for a natural state, ～てあります emphasizes that someone opened it."
+
+    [activities.options.choice]
+    kanji = "窓が開いています。"
+    hiragana = "まどがあいています。"
+    romaji = "tbd"
+    english = "The window is open (automatic state)."
+
+  [activities.listeningCue]
+  kanji = "窓が開けてあります。"
+  hiragana = "まどがあけてあります。"
+  romaji = "tbd"
+  english = "The window has been opened."
+
+[[activities]]
+id = "n4-34-status-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for the subject of a state."
+
+  [activities.target]
+  kanji = "パソコンが動いています。"
+  hiragana = "ぱそこんがうごいています。"
+  romaji = "tbd"
+  english = "The computer is working."
+
+  [activities.beforeGap]
+  kanji = "パソコン"
+  hiragana = "ぱそこん"
+  romaji = "tbd"
+  english = "computer"
+
+  [activities.afterGap]
+  kanji = "動いています。"
+  hiragana = "うごいています。"
+  romaji = "tbd"
+  english = "is working."
+
+  [[activities.choices]]
+  id = "n4-34-status-sniper-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! が marks the subject in this state description."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-34-status-sniper-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is for direct objects."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n4-34-status-sniper-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に is for destination/time."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-34-restaurant-dialogue"
+type = "dialogue_branch"
+prompt = "Inquire about the status of a seat in a restaurant."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "すみません、席はありますか。"
+    hiragana = "すみません、せきはありますか。"
+    romaji = "sumimasen , seki haarimasuka."
+    english = "Excuse me, are there any seats?"
+
+    [[activities.nodes.choices]]
+    id = "choice-full"
+    feedback = "The restaurant is full."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "すみません、満席です。"
+      hiragana = "すみません、まんせきです。"
+      romaji = "sumimasen , manseki desu."
+      english = "Sorry, we are full."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 5
+
+    [[activities.nodes.choices]]
+    id = "choice-vacant"
+    feedback = "You can sit down!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "はい、空席があります。"
+      hiragana = "はい、くうせきがあります。"
+      romaji = "hai , kuuseki gaarimasu."
+      english = "Yes, there is a vacant seat."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Staff"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "こちらへどうぞ。"
+    hiragana = "こちらへどうぞ。"
+    romaji = "kochirahedouzo."
+    english = "Please come this way."
+
+[[activities]]
+id = "n4-34-status-reading"
+type = "reading_matrix"
+prompt = "Read the passage and answer the question."
+
+  [[activities.passage]]
+  kanji = "田中さんは会議室にいます。"
+  hiragana = "たなかさんはかいぎしつにいます。"
+  romaji = "tbd"
+  english = "Tanaka-san is in the meeting room."
+
+  [[activities.passage]]
+  kanji = "今、会議をしています。"
+  hiragana = "いま、かいぎをしています。"
+  romaji = "tbd"
+  english = "A meeting is in progress now."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "What is happening in the meeting room?"
+
+    [activities.questions.line]
+    kanji = "会議室で何をしていますか。"
+    hiragana = "かいぎしつでなにをしていますか。"
+    romaji = "tbd"
+    english = "What is happening in the meeting room?"
+
+    [[activities.questions.options]]
+    id = "opt-meeting"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "会議"
+      hiragana = "かいぎ"
+      romaji = "tbd"
+      english = "a meeting"
+
+    [[activities.questions.options]]
+    id = "opt-eating"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "食事"
+      hiragana = "しょくじ"
+      romaji = "tbd"
+      english = "a meal"
+
+    [[activities.questions.options]]
+    id = "opt-sleeping"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "寝る"
+      hiragana = "ねる"
+      romaji = "tbd"
+      english = "sleeping"
+
+[[activities]]
+id = "n4-34-preparation-builder"
+type = "sentence_builder"
+prompt = 'Build_ "The documents are prepared."'
+solutionTokenIds = [ "shiryou-ga", "junbi-shite-arimasu" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "資料が準備してあります。"
+  hiragana = "しりょうがじゅんびしてあります。"
+  romaji = "tbd"
+  english = "The documents have been prepared."
+
+  [[activities.tokens]]
+  id = "shiryou-ga"
+
+    [activities.tokens.line]
+    kanji = "資料が"
+    hiragana = "しりょうが"
+    romaji = "tbd"
+    english = "the documents"
+
+  [[activities.tokens]]
+  id = "junbi-shite-arimasu"
+
+    [activities.tokens.line]
+    kanji = "準備してあります。"
+    hiragana = "じゅんびしてあります。"
+    romaji = "tbd"
+    english = "have been prepared."
+
+[[activities]]
+id = "n4-34-broken-builder"
+type = "sentence_builder"
+prompt = 'Build_ "The computer is broken."'
+solutionTokenIds = [ "pasokon-ga", "koshou-shite-imasu" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "パソコンが故障しています。"
+  hiragana = "ぱそこんがこしょうしています。"
+  romaji = "tbd"
+  english = "The computer is broken."
+
+  [[activities.tokens]]
+  id = "pasokon-ga"
+
+    [activities.tokens.line]
+    kanji = "パソコンが"
+    hiragana = "ぱそこんが"
+    romaji = "tbd"
+    english = "the computer"
+
+  [[activities.tokens]]
+  id = "koshou-shite-imasu"
+
+    [activities.tokens.line]
+    kanji = "故障しています。"
+    hiragana = "こしょうしています。"
+    romaji = "tbd"
+    english = "is broken."
+
+[[activities]]
+id = "n4-34-status-choice-distractor"
+type = "multiple_choice"
+prompt = "Choose the sentence that describes a continuous state."
+
+  [[activities.options]]
+  id = "n4-34-status-correct"
+  isCorrect = true
+  feedback = "Correct! ～ています describes the current state of the train."
+
+    [activities.options.choice]
+    kanji = "電車が止まっています。"
+    hiragana = "でんしゃがとまっています。"
+    romaji = "tbd"
+    english = "The train is stopped."
+
+  [[activities.options]]
+  id = "n4-34-status-distractor-1"
+  isCorrect = false
+  feedback = "This is future/habitual, not the current state."
+
+    [activities.options.choice]
+    kanji = "電車が止まります。"
+    hiragana = "でんしゃがとまります。"
+    romaji = "tbd"
+    english = "The train will stop."
+
+  [[activities.options]]
+  id = "n4-34-status-distractor-2"
+  isCorrect = false
+  feedback = "This is past tense."
+
+    [activities.options.choice]
+    kanji = "電車が止まった。"
+    hiragana = "でんしゃがとまった。"
+    romaji = "tbd"
+    english = "The train stopped."
+
+[[activities]]
+id = "n4-34-status-builder-2"
+type = "sentence_builder"
+prompt = 'Build_ "The name is written."'
+solutionTokenIds = [ "namae-ga", "kaite-arimasu" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "名前が書いてあります。"
+  hiragana = "なまえがかいてあります。"
+  romaji = "tbd"
+  english = "The name is written."
+
+  [[activities.tokens]]
+  id = "namae-ga"
+
+    [activities.tokens.line]
+    kanji = "名前が"
+    hiragana = "なまえが"
+    romaji = "tbd"
+    english = "the name"
+
+  [[activities.tokens]]
+  id = "kaite-arimasu"
+
+    [activities.tokens.line]
+    kanji = "書いてあります。"
+    hiragana = "かいてあります。"
+    romaji = "tbd"
+    english = "is written."
+
+[[activities]]
+id = "n4-34-situation-choice-distractor"
+type = "multiple_choice"
+prompt = "Choose the correct way to say 'The shop is closed'."
+
+  [[activities.options]]
+  id = "n4-34-situation-correct"
+  isCorrect = true
+  feedback = "Correct! ～ています describes the state."
+
+    [activities.options.choice]
+    kanji = "店が閉まっています。"
+    hiragana = "みせがしまっています。"
+    romaji = "tbd"
+    english = "The shop is closed."
+
+  [[activities.options]]
+  id = "n4-34-situation-distractor-1"
+  isCorrect = false
+  feedback = "This is the active verb, not the state."
+
+    [activities.options.choice]
+    kanji = "店が閉めます。"
+    hiragana = "みせがしめます。"
+    romaji = "tbd"
+    english = "The shop closes."
+
+  [[activities.options]]
+  id = "n4-34-situation-distractor-2"
+  isCorrect = false
+  feedback = "This is past tense."
+
+    [activities.options.choice]
+    kanji = "店が閉まった。"
+    hiragana = "みせがしまった。"
+    romaji = "tbd"
+    english = "The shop closed."
+
+[[grammarDetails]]
+pattern = "～ている"
+meaning = "Indicates an ongoing action or a continuous state."
+
+  [grammarDetails.example]
+  kanji = "今、会議をしています。"
+  hiragana = "いま、かいぎをしています。"
+  romaji = "tbd"
+  english = "A meeting is in progress now."
+
+[[grammarDetails]]
+pattern = "～てある"
+meaning = "Indicates a state that exists as a result of an intentional action (e.g., something is prepared)."
+
+  [grammarDetails.example]
+  kanji = "窓が開けてあります。"
+  hiragana = "まどがあけてあります。"
+  romaji = "tbd"
+  english = "The window has been opened (and is open)."
+
+[[grammarDetails]]
+pattern = "～てある (state of being)"
+meaning = "Used to describe the condition of something (e.g., broken, working)."
+
+  [grammarDetails.example]
+  kanji = "パソコンが動いています。"
+  hiragana = "ぱそこんがうごいています。"
+  romaji = "tbd"
+  english = "The computer is working (moving)."
+
+[[practiceLines]]
+kanji = "今、会議をしています。"
+hiragana = "いま、かいぎをしています。"
+romaji = "tbd"
+english = "A meeting is in progress now."
+
+[[practiceLines]]
+kanji = "窓が開けてあります。"
+hiragana = "まどがあけてあります。"
+romaji = "tbd"
+english = "The window has been opened."
+
+[[practiceLines]]
+kanji = "パソコンが動いています。"
+hiragana = "ぱそこんがうごいています。"
+romaji = "tbd"
+english = "The computer is working."
+
+[[practiceLines]]
+kanji = "資料が準備されています。"
+hiragana = "しりょうがじゅんびされています。"
+romaji = "tbd"
+english = "The materials are prepared."
+
+[[practiceLines]]
+kanji = "電車が止まっています。"
+hiragana = "でんしゃがとまっています。"
+romaji = "tbd"
+english = "The train is stopped."
+
+[[practiceLines]]
+kanji = "名前が書いてあります。"
+hiragana = "なまえがかいてあります。"
+romaji = "tbd"
+english = "The name is written (on it)."
+
+[[practiceLines]]
+kanji = "店が閉まっています。"
+hiragana = "みせがしまっています。"
+romaji = "tbd"
+english = "The shop is closed."
+
+[[practiceLines]]
+kanji = "机の上に本が置いてあります。"
+hiragana = "つくえのうえにほんがおいてあります。"
+romaji = "tbd"
+english = "A book is placed on the desk."
+
+[[practiceLines]]
+kanji = "準備が終わっています。"
+hiragana = "じゅんびがおわっています。"
+romaji = "tbd"
+english = "Preparation is finished."
+
+[[practiceLines]]
+kanji = "今、料理を作っています。"
+hiragana = "いま、りょうりをつくっています。"
+romaji = "tbd"
+english = "I am cooking now."

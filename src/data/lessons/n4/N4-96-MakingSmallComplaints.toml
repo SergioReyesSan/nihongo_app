@@ -1,0 +1,552 @@
+id = "N4-96"
+level = "N4"
+title = "Making Small Complaints (小さな苦情)"
+scenario = "A review of N4 grammar used when expressing minor dissatisfaction or issues, such as noise, cleanliness, or delays, in a polite but clear manner."
+canDoStatements = [
+  "Use '～かもしれません' to suggest a possibility of a problem (e.g., \"It might be noisy\").",
+  "Use '～てほしい' to express a desire for something to change (e.g., \"I want you to fix it\").",
+  "Use '～ほうがいい' to give advice or suggest a solution to a problem."
+]
+culturalNotes = [
+  "In Japanese culture, it's important to be polite when making complaints, even about minor issues.",
+  "Use indirect expressions to avoid sounding too harsh or demanding.",
+  "It's common to make suggestions rather than direct complaints."
+]
+grammarPoints = [ "～かもしれません", "～てほしい", "～ほうがいい" ]
+
+[[vocabulary]]
+kanji = "意見"
+hiragana = "いけん"
+romaji = "tbd"
+english = "opinion"
+
+[[vocabulary]]
+kanji = "評価"
+hiragana = "ひょうか"
+romaji = "tbd"
+english = "evaluation"
+
+[[vocabulary]]
+kanji = "結構"
+hiragana = "けっこう"
+romaji = "tbd"
+english = "quite/pretty"
+
+[[vocabulary]]
+kanji = "通知"
+hiragana = "つうち"
+romaji = "tbd"
+english = "notification"
+
+[[vocabulary]]
+kanji = "設定"
+hiragana = "せってい"
+romaji = "tbd"
+english = "setting"
+
+[[activities]]
+id = "n4-complaint-possibility-builder"
+type = "sentence_builder"
+prompt = 'Build_ the sentence "It might be noisy."'
+solutionTokenIds = [
+  "n4-complaint-possibility-1",
+  "n4-complaint-possibility-2",
+  "n4-complaint-possibility-3",
+  "n4-complaint-possibility-4"
+]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "静かではありませんでした。"
+  hiragana = "しずかではありませんでした。"
+  romaji = "tbd"
+  english = "It was not quiet."
+
+  [[activities.tokens]]
+  id = "n4-complaint-possibility-1"
+
+    [activities.tokens.line]
+    kanji = "静か"
+    hiragana = "しずか"
+    romaji = "tbd"
+    english = "quiet"
+
+  [[activities.tokens]]
+  id = "n4-complaint-possibility-2"
+
+    [activities.tokens.line]
+    kanji = "では"
+    hiragana = "では"
+    romaji = "tbd"
+    english = "(particle)"
+
+  [[activities.tokens]]
+  id = "n4-complaint-possibility-3"
+
+    [activities.tokens.line]
+    kanji = "ありません"
+    hiragana = "ありません"
+    romaji = "tbd"
+    english = "not"
+
+  [[activities.tokens]]
+  id = "n4-complaint-possibility-4"
+
+    [activities.tokens.line]
+    kanji = "でした"
+    hiragana = "でした"
+    romaji = "tbd"
+    english = "was"
+
+  [[activities.tokens]]
+  id = "n4-complaint-possibility-x"
+
+    [activities.tokens.line]
+    kanji = "かもしれません"
+    hiragana = "かもしれません"
+    romaji = "tbd"
+    english = "might be"
+
+[[activities]]
+id = "n4-complaint-request-builder"
+type = "sentence_builder"
+prompt = 'Build_ the sentence "I would like you to be a little quieter."'
+solutionTokenIds = [
+  "n4-complaint-request-1",
+  "n4-complaint-request-2",
+  "n4-complaint-request-3",
+  "n4-complaint-request-4",
+  "n4-complaint-request-5"
+]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "ちょっと静かにしてほしいです。"
+  hiragana = "ちょっとしずかにしてほしいです。"
+  romaji = "tbd"
+  english = "I would like you to be a little quieter."
+
+  [[activities.tokens]]
+  id = "n4-complaint-request-1"
+
+    [activities.tokens.line]
+    kanji = "ちょっと"
+    hiragana = "ちょっと"
+    romaji = "tbd"
+    english = "a little"
+
+  [[activities.tokens]]
+  id = "n4-complaint-request-2"
+
+    [activities.tokens.line]
+    kanji = "静か"
+    hiragana = "しずか"
+    romaji = "tbd"
+    english = "quiet"
+
+  [[activities.tokens]]
+  id = "n4-complaint-request-3"
+
+    [activities.tokens.line]
+    kanji = "にして"
+    hiragana = "にして"
+    romaji = "tbd"
+    english = "make (be)"
+
+  [[activities.tokens]]
+  id = "n4-complaint-request-4"
+
+    [activities.tokens.line]
+    kanji = "ほしい"
+    hiragana = "ほしい"
+    romaji = "tbd"
+    english = "want"
+
+  [[activities.tokens]]
+  id = "n4-complaint-request-5"
+
+    [activities.tokens.line]
+    kanji = "です"
+    hiragana = "です"
+    romaji = "tbd"
+    english = "is"
+
+  [[activities.tokens]]
+  id = "n4-complaint-request-x"
+
+    [activities.tokens.line]
+    kanji = "です"
+    hiragana = "です"
+    romaji = "tbd"
+    english = "is"
+
+[[activities]]
+id = "n4-complaint-suggestion-builder"
+type = "sentence_builder"
+prompt = 'Build_ the sentence "This way is better."'
+solutionTokenIds = [
+  "n4-complaint-suggestion-1",
+  "n4-complaint-suggestion-2",
+  "n4-complaint-suggestion-3",
+  "n4-complaint-suggestion-4",
+  "n4-complaint-suggestion-5",
+  "n4-complaint-suggestion-6"
+]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "こっちの方がいいです。"
+  hiragana = "こっちのほうがいいです。"
+  romaji = "tbd"
+  english = "This way is better."
+
+  [[activities.tokens]]
+  id = "n4-complaint-suggestion-1"
+
+    [activities.tokens.line]
+    kanji = "こっち"
+    hiragana = "こっち"
+    romaji = "tbd"
+    english = "this way"
+
+  [[activities.tokens]]
+  id = "n4-complaint-suggestion-2"
+
+    [activities.tokens.line]
+    kanji = "の"
+    hiragana = "の"
+    romaji = "tbd"
+    english = "(particle)"
+
+  [[activities.tokens]]
+  id = "n4-complaint-suggestion-3"
+
+    [activities.tokens.line]
+    kanji = "ほう"
+    hiragana = "ほう"
+    romaji = "tbd"
+    english = "way"
+
+  [[activities.tokens]]
+  id = "n4-complaint-suggestion-4"
+
+    [activities.tokens.line]
+    kanji = "が"
+    hiragana = "が"
+    romaji = "tbd"
+    english = "(particle)"
+
+  [[activities.tokens]]
+  id = "n4-complaint-suggestion-5"
+
+    [activities.tokens.line]
+    kanji = "いい"
+    hiragana = "いい"
+    romaji = "tbd"
+    english = "good"
+
+  [[activities.tokens]]
+  id = "n4-complaint-suggestion-6"
+
+    [activities.tokens.line]
+    kanji = "です"
+    hiragana = "です"
+    romaji = "tbd"
+    english = "is"
+
+  [[activities.tokens]]
+  id = "n4-complaint-suggestion-x"
+
+    [activities.tokens.line]
+    kanji = "です"
+    hiragana = "です"
+    romaji = "tbd"
+    english = "is"
+
+[[activities]]
+id = "n4-complaint-possibility-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for expressing uncertainty."
+
+  [activities.target]
+  kanji = "ちょっと寒いかもしれません。"
+  hiragana = "ちょっとさむいかもしれません。"
+  romaji = "tbd"
+  english = "It might be a bit cold."
+
+  [activities.beforeGap]
+  kanji = "ちょっと寒い"
+  hiragana = "ちょっとさむい"
+  romaji = "tbd"
+  english = "a bit cold"
+
+  [activities.afterGap]
+  kanji = "です。"
+  hiragana = "です。"
+  romaji = "tbd"
+  english = "is"
+
+  [[activities.choices]]
+  id = "n4-complaint-possibility-particle-choice-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject of an action or state"
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-complaint-possibility-particle-choice-1"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は marks the topic of a sentence"
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-complaint-possibility-particle-choice-2"
+  particle = "です"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "です is a sentence-ending particle"
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-complaint-possibility-particle-choice-3"
+  particle = "かもしれません"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "かもしれません expresses possibility or uncertainty"
+  feedback = "Correct! かもしれません expresses possibility."
+
+[[activities]]
+id = "n4-complaint-request-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for expressing desire."
+
+  [activities.target]
+  kanji = "ちょっと静かにしてほしいです。"
+  hiragana = "ちょっとしずかにしてほしいです。"
+  romaji = "tbd"
+  english = "I would like you to be a little quieter."
+
+  [activities.beforeGap]
+  kanji = "ちょっと静かにして"
+  hiragana = "ちょっとしずかにして"
+  romaji = "tbd"
+  english = "be a little quiet"
+
+  [activities.afterGap]
+  kanji = "です。"
+  hiragana = "です。"
+  romaji = "tbd"
+  english = "is"
+
+  [[activities.choices]]
+  id = "n4-complaint-request-particle-choice-0"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "に marks the direction or target of an action"
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-complaint-request-particle-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the direct object"
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-complaint-request-particle-choice-2"
+  particle = "で"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "で marks the place or means"
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-complaint-request-particle-choice-3"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject"
+  feedback = "N/A"
+
+[[activities]]
+id = "n4-complaint-suggestion-choice"
+type = "multiple_choice"
+prompt = 'Choose the natural way to say "This way is better."'
+
+  [[activities.options]]
+  id = "n4-complaint-suggestion-choice-correct"
+  isCorrect = true
+  feedback = "Correct! This uses the ～ほうがいい structure."
+
+    [activities.options.choice]
+    kanji = "こっちの方がいいです。"
+    hiragana = "こっちのほうがいいです。"
+    romaji = "tbd"
+    english = "This way is better."
+
+  [[activities.options]]
+  id = "n4-complaint-suggestion-choice-distractor-1"
+  isCorrect = false
+  feedback = "This is grammatically correct but doesn't express a comparison."
+
+    [activities.options.choice]
+    kanji = "こっちがいいです。"
+    hiragana = "こっちがいいです。"
+    romaji = "tbd"
+    english = "This is good."
+
+  [[activities.options]]
+  id = "n4-complaint-suggestion-choice-distractor-2"
+  isCorrect = false
+  feedback = "This doesn't express a comparison between options."
+
+    [activities.options.choice]
+    kanji = "こっちではいいです。"
+    hiragana = "こっちではいいです。"
+    romaji = "tbd"
+    english = "This place is good."
+
+  [activities.listeningCue]
+  kanji = "こっちの方がいいです。"
+  hiragana = "こっちのほうがいいです。"
+  romaji = "tbd"
+  english = "This way is better."
+
+[[activities]]
+id = "n4-complaint-possibility-choice"
+type = "multiple_choice"
+prompt = 'Choose the natural way to say "It might be a bit cold."'
+
+  [[activities.options]]
+  id = "n4-complaint-possibility-choice-correct"
+  isCorrect = true
+  feedback = "Correct! This uses the ～かもしれません structure for expressing possibility."
+
+    [activities.options.choice]
+    kanji = "ちょっと寒いかもしれません。"
+    hiragana = "ちょっとさむいかもしれません。"
+    romaji = "tbd"
+    english = "It might be a bit cold."
+
+  [[activities.options]]
+  id = "n4-complaint-possibility-choice-distractor-1"
+  isCorrect = false
+  feedback = "This states a fact, not a possibility."
+
+    [activities.options.choice]
+    kanji = "ちょっと寒いです。"
+    hiragana = "ちょっとさむいです。"
+    romaji = "tbd"
+    english = "It is a bit cold."
+
+  [[activities.options]]
+  id = "n4-complaint-possibility-choice-distractor-2"
+  isCorrect = false
+  feedback = "This expresses a preference for a cold situation."
+
+    [activities.options.choice]
+    kanji = "ちょっと寒いほうがいいです。"
+    hiragana = "ちょっとさむいほうがいいです。"
+    romaji = "tbd"
+    english = "It would be better if it were a bit cold."
+
+  [activities.listeningCue]
+  kanji = "ちょっと寒いかもしれません。"
+  hiragana = "ちょっとさむいかもしれません。"
+  romaji = "tbd"
+  english = "It might be a bit cold."
+
+[[grammarDetails]]
+pattern = "～かもしれません"
+meaning = "Suggests possibility or uncertainty"
+
+  [grammarDetails.example]
+  kanji = "静かではありませんでした。"
+  hiragana = "しずかではありませんでした。"
+  romaji = "tbd"
+  english = "It was not quiet."
+
+[[grammarDetails]]
+pattern = "～てほしい"
+meaning = "Expresses desire for something to change"
+
+  [grammarDetails.example]
+  kanji = "ちょっと静かにしてほしいです。"
+  hiragana = "ちょっとしずかにしてほしいです。"
+  romaji = "tbd"
+  english = "I would like you to be a little quieter."
+
+[[grammarDetails]]
+pattern = "～ほうがいい"
+meaning = "Suggests a better alternative"
+
+  [grammarDetails.example]
+  kanji = "こっちの方がいいです。"
+  hiragana = "こっちのほうがいいです。"
+  romaji = "tbd"
+  english = "This way is better."
+
+[[practiceLines]]
+kanji = "ちょっと静かにしてほしいです。"
+hiragana = "ちょっとしずかにしてほしいです。"
+romaji = "tbd"
+english = "I would like you to be a little quieter."
+
+[[practiceLines]]
+kanji = "こっちの方がいいです。"
+hiragana = "こっちのほうがいいです。"
+romaji = "tbd"
+english = "This way is better."
+
+[[practiceLines]]
+kanji = "静かではありませんでした。"
+hiragana = "しずかではありませんでした。"
+romaji = "tbd"
+english = "It was not quiet."
+
+[[practiceLines]]
+kanji = "ちょっと音がします。"
+hiragana = "ちょっとおとがします。"
+romaji = "tbd"
+english = "There is some noise."
+
+[[practiceLines]]
+kanji = "すみません、少し静かにしていただけませんか。"
+hiragana = "すみません、すこししずかにしていただけませんか。"
+romaji = "tbd"
+english = "Excuse me, could you please be a bit quieter?"
+
+[[practiceLines]]
+kanji = "ちょっと寒いです。"
+hiragana = "ちょっとさむいです。"
+romaji = "tbd"
+english = "It's a bit cold."
+
+[[practiceLines]]
+kanji = "ちょっと暑いです。"
+hiragana = "ちょっとあついです。"
+romaji = "tbd"
+english = "It's a bit hot."
+
+[[practiceLines]]
+kanji = "ここの掃除が不十分です。"
+hiragana = "ここのそうじがふじゅうぶんです。"
+romaji = "tbd"
+english = "The cleaning here is insufficient."
+
+[[practiceLines]]
+kanji = "お世話になりました。"
+hiragana = "おせわになりました。"
+romaji = "tbd"
+english = "Thank you for your kindness."
+
+[[practiceLines]]
+kanji = "ごめんなさい。"
+hiragana = "ごめんなさい。"
+romaji = "tbd"
+english = "Sorry."

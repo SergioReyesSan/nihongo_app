@@ -1,0 +1,317 @@
+id = "N5-04"
+level = "N5"
+title = "Dining at a Restaurant (飲食店での注文)"
+scenario = "A casual restaurant flow where the learner asks for items, orders quantities, and requests the bill."
+canDoStatements = [
+  "Ask for common restaurant items using ～をください.",
+  "Use ひとつ and ふたつ for simple quantities."
+]
+culturalNotes = [ "お会計をお願いします is enough to signal that you are ready to pay." ]
+
+[[vocabulary]]
+kanji = "メニュー"
+hiragana = "めにゅー"
+romaji = "menyuu"
+english = "menu"
+
+[[vocabulary]]
+kanji = "水"
+hiragana = "みず"
+romaji = "mizu"
+english = "water"
+
+[[vocabulary]]
+kanji = "お会計"
+hiragana = "おかいけい"
+romaji = "o kaikei"
+english = "bill; checkout"
+
+[[vocabulary]]
+kanji = "これ"
+hiragana = "これ"
+romaji = "kore"
+english = "this"
+
+[[vocabulary]]
+kanji = "一つ"
+hiragana = "ひとつ"
+romaji = "hitotsu"
+english = "one item"
+
+[[vocabulary]]
+kanji = "二つ"
+hiragana = "ふたつ"
+romaji = "futatsu"
+english = "two items"
+
+[[vocabulary]]
+kanji = "ラーメン"
+hiragana = "らーめん"
+romaji = "raamen"
+english = "ramen"
+
+[[vocabulary]]
+kanji = "お茶"
+hiragana = "おちゃ"
+romaji = "o cha"
+english = "tea"
+
+[[vocabulary]]
+kanji = "何"
+hiragana = "なん"
+romaji = "nani"
+english = "what"
+
+[[vocabulary]]
+kanji = "ください"
+hiragana = "ください"
+romaji = "kudasai"
+english = "please"
+
+[[activities]]
+id = "n5-04-restaurant-bill-request"
+type = "multiple_choice"
+prompt = "Choose the polite phrase to ask the server for the bill."
+options = [ ]
+
+[[activities]]
+id = "n5-04-menu-request-choice"
+type = "multiple_choice"
+prompt = "Choose the phrase for asking for a menu."
+options = [ ]
+
+[[activities]]
+id = "n5-04-two-water-builder"
+type = "sentence_builder"
+prompt = 'Build_ "Two waters, please."'
+tokens = [ ]
+solutionTokenIds = [ ]
+feedback = ""
+
+  [activities.target]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+[[activities]]
+id = "n5-04-bill-builder"
+type = "sentence_builder"
+prompt = 'Build_ "The bill, please."'
+tokens = [ ]
+solutionTokenIds = [ ]
+feedback = ""
+
+  [activities.target]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+[[activities]]
+id = "n5-04-one-water-builder"
+type = "sentence_builder"
+prompt = 'Build_ "One water, please."'
+tokens = [ ]
+solutionTokenIds = [ ]
+feedback = ""
+
+  [activities.target]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+[[activities]]
+id = "n5-04-two-menu-builder"
+type = "sentence_builder"
+prompt = 'Build_ "Two menus, please."'
+tokens = [ ]
+solutionTokenIds = [ ]
+feedback = ""
+
+  [activities.target]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+[[activities]]
+id = "n5-04-water-object-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle."
+choices = [ ]
+
+  [activities.target]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [activities.beforeGap]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [activities.afterGap]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+[[activities]]
+id = "n5-04-bill-choice"
+type = "multiple_choice"
+prompt = 'Choose the phrase for "The bill, please."'
+options = [ ]
+
+[[activities]]
+id = "n5-04-one-item-builder"
+type = "sentence_builder"
+prompt = 'Build_ "One, please."'
+tokens = [ ]
+solutionTokenIds = [ ]
+feedback = ""
+
+  [activities.target]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+[[activities]]
+id = "n5-04-counter-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle."
+choices = [ ]
+
+  [activities.target]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [activities.beforeGap]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [activities.afterGap]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+[[activities]]
+id = "n5-04-dialogue-order"
+type = "dialogue_branch"
+prompt = "Order food at a restaurant."
+openingNodeId = "node-start"
+nodes = [ ]
+
+[[activities]]
+id = "n5-04-reading-order"
+type = "reading_matrix"
+prompt = "Read the order slip and answer the question."
+passage = [ ]
+questions = [ ]
+
+[[activities]]
+id = "n5-04-water-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that says "Please give me water."'
+options = [ ]
+
+[[grammarDetails]]
+pattern = "～をください"
+meaning = "Politely asks for an item."
+
+  [grammarDetails.example]
+  kanji = "メニューをください。"
+  hiragana = "めにゅーをください。"
+  romaji = "tbd"
+  english = "A menu, please."
+
+[[grammarDetails]]
+pattern = "～ひとつ / ～ふたつ"
+meaning = "General counters for one item and two items."
+
+  [grammarDetails.example]
+  kanji = "これを二つください。"
+  hiragana = "これをふたつください。"
+  romaji = ""
+  english = "Two of these, please."
+
+[[practiceLines]]
+kanji = "メニューをください。"
+hiragana = "めにゅーをください。"
+romaji = "menyuu wokudasai."
+english = "A menu, please."
+
+[[practiceLines]]
+kanji = "お会計をお願いします。"
+hiragana = "おかいけいをおねがいします。"
+romaji = "o kaikei woo negai shimasu."
+english = "The bill, please."
+
+[[practiceLines]]
+kanji = "水を一つください。"
+hiragana = "みずをひとつください。"
+romaji = "mizu wo hitotsu kudasai."
+english = "One water, please."
+
+[[practiceLines]]
+kanji = "メニューを二つください。"
+hiragana = "めにゅーをふたつください。"
+romaji = "menyuu wo futatsu kudasai."
+english = "Two menus, please."
+
+[[practiceLines]]
+kanji = "これを一つお願いします。"
+hiragana = "これをひとつおねがいします。"
+romaji = "korewo hitotsu o negai shimasu."
+english = "One of these, please."
+
+[[practiceLines]]
+kanji = "これを二つお願いします。"
+hiragana = "これをふたつおねがいします。"
+romaji = "korewo futatsu o negai shimasu."
+english = "Two of these, please."
+
+[[practiceLines]]
+kanji = "水をお願いします。"
+hiragana = "みずをおねがいします。"
+romaji = "mizu woo negai shimasu."
+english = "Water, please."
+
+[[practiceLines]]
+kanji = "お会計をお願いします。"
+hiragana = "おかいけいをおねがいします。"
+romaji = "o kaikei woo negai shimasu."
+english = "The bill, please."
+
+[[practiceLines]]
+kanji = "何をくださいか。"
+hiragana = "なにをくださいか。"
+romaji = "naniwo kudasaika."
+english = "What would you like?"
+
+[[practiceLines]]
+kanji = "ラーメンを一つください。"
+hiragana = "らーめんをひとつください。"
+romaji = "raamen wo hitotsu kudasai."
+english = "One ramen, please."
+
+[[practiceLines]]
+kanji = "お茶を二つください。"
+hiragana = "おちゃをふたつください。"
+romaji = "o cha wo futatsu kudasai."
+english = "Two teas, please."
+
+[[practiceLines]]
+kanji = "これをお願いします。"
+hiragana = "これをおねがいします。"
+romaji = "korewoo negai shimasu."
+english = "This one, please."

@@ -1,0 +1,569 @@
+id = "N4-51"
+level = "N4"
+title = "Giving Directions in Detail (詳しい道案内)"
+scenario = "Providing detailed directions to a destination using landmarks and the conditional '～と' to describe route steps."
+canDoStatements = [
+  "Give directions using '～と' to describe what happens after a certain action.",
+  "Use directional verbs like 'turn', 'cross', and 'go straight'.",
+  "Identify landmarks like 'corner', 'signal', and 'intersection' in Japanese."
+]
+culturalNotes = [
+  "When giving directions in Japan, it is common to use landmarks like convenience stores or specific buildings to make instructions clearer."
+]
+grammarPoints = [ "～と" ]
+
+[[vocabulary]]
+kanji = "角"
+hiragana = "かど"
+romaji = "tbd"
+english = "corner"
+
+[[vocabulary]]
+kanji = "信号"
+hiragana = "しんごう"
+romaji = "tbd"
+english = "traffic light"
+
+[[vocabulary]]
+kanji = "渡る"
+hiragana = "わたる"
+romaji = "tbd"
+english = "to cross"
+
+[[vocabulary]]
+kanji = "曲がる"
+hiragana = "まがる"
+romaji = "tbd"
+english = "to turn"
+
+[[vocabulary]]
+kanji = "まっすぐ"
+hiragana = "まっすぐ"
+romaji = "tbd"
+english = "straight"
+
+[[vocabulary]]
+kanji = "向かい"
+hiragana = "むかい"
+romaji = "tbd"
+english = "opposite side"
+
+[[vocabulary]]
+kanji = "交差点"
+hiragana = "こうさてん"
+romaji = "tbd"
+english = "intersection"
+
+[[vocabulary]]
+kanji = "橋"
+hiragana = "はし"
+romaji = "tbd"
+english = "bridge"
+
+[[vocabulary]]
+kanji = "地図"
+hiragana = "ちず"
+romaji = "tbd"
+english = "map"
+
+[[vocabulary]]
+kanji = "右"
+hiragana = "みぎ"
+romaji = "tbd"
+english = "right"
+
+[[vocabulary]]
+kanji = "左"
+hiragana = "ひだり"
+romaji = "tbd"
+english = "left"
+
+[[vocabulary]]
+kanji = "銀行"
+hiragana = "ぎんこう"
+romaji = "tbd"
+english = "bank"
+
+[[activities]]
+id = "n4-51-signal-builder"
+type = "sentence_builder"
+prompt = 'Build_ "Please turn right at the signal."'
+solutionTokenIds = [ "shingou-o", "migi-ni", "magatte-kudasai" ]
+feedback = "Correct! Using ～てください for a polite instruction."
+
+  [activities.target]
+  kanji = "信号を右に曲がってください。"
+  hiragana = "しんごうをみぎにまがってください。"
+  romaji = "tbd"
+  english = "Please turn right at the signal."
+
+  [[activities.tokens]]
+  id = "shingou-o"
+
+    [activities.tokens.line]
+    kanji = "信号を"
+    hiragana = "しんごうを"
+    romaji = "tbd"
+    english = "the signal (object)"
+
+  [[activities.tokens]]
+  id = "migi-ni"
+
+    [activities.tokens.line]
+    kanji = "右に"
+    hiragana = "みぎに"
+    romaji = "tbd"
+    english = "to the right"
+
+  [[activities.tokens]]
+  id = "magatte-kudasai"
+
+    [activities.tokens.line]
+    kanji = "曲がってください。"
+    hiragana = "まがってください。"
+    romaji = "tbd"
+    english = "please turn."
+
+[[activities]]
+id = "n4-51-bridge-conditional"
+type = "sentence_builder"
+prompt = 'Build_ "When you cross the bridge, there is a park."'
+solutionTokenIds = [ "hashi-o", "wataru-to", "kouen-ga-arimasu" ]
+feedback = "Great use of the '～と' conditional!"
+
+  [activities.target]
+  kanji = "橋を渡ると、公園があります。"
+  hiragana = "はしをわたると、こうえんがあります。"
+  romaji = "tbd"
+  english = "When you cross the bridge, there is a park."
+
+  [[activities.tokens]]
+  id = "hashi-o"
+
+    [activities.tokens.line]
+    kanji = "橋を"
+    hiragana = "はしを"
+    romaji = "tbd"
+    english = "the bridge (object)"
+
+  [[activities.tokens]]
+  id = "wataru-to"
+
+    [activities.tokens.line]
+    kanji = "渡ると、"
+    hiragana = "わたると、"
+    romaji = "tbd"
+    english = "when you cross,"
+
+  [[activities.tokens]]
+  id = "kouen-ga-arimasu"
+
+    [activities.tokens.line]
+    kanji = "公園があります。"
+    hiragana = "こうえんがあります。"
+    romaji = "tbd"
+    english = "there is a park."
+
+[[activities]]
+id = "n4-51-corner-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'Turn left at the corner'?"
+
+  [[activities.options]]
+  id = "n4-51-corner-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "角を左に曲がります。"
+    hiragana = "かどをひだりにまがります。"
+    romaji = "tbd"
+    english = "Turn left at the corner."
+
+  [[activities.options]]
+  id = "n4-51-corner-distractor-1"
+  isCorrect = false
+  feedback = "This is 'Please turn left', but the prompt was 'Turn left' (statement form)."
+
+    [activities.options.choice]
+    kanji = "角を左に曲がってください。"
+    hiragana = "かどをひだりにまがってください。"
+    romaji = "tbd"
+    english = "Please turn left at the corner."
+
+  [[activities.options]]
+  id = "n4-51-corner-distractor-2"
+  isCorrect = false
+  feedback = "This doesn't describe an action."
+
+    [activities.options.choice]
+    kanji = "角は左です。"
+    hiragana = "かどはひだりです。"
+    romaji = "tbd"
+    english = "The corner is left."
+
+[[activities]]
+id = "n4-51-signal-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for 'turn at the signal'."
+
+  [activities.target]
+  kanji = "信号を右に曲がります。"
+  hiragana = "しんごうをみぎにまがります。"
+  romaji = "tbd"
+  english = "Turn right at the signal."
+
+  [activities.beforeGap]
+  kanji = "信号"
+  hiragana = "しんごう"
+  romaji = "tbd"
+  english = "signal"
+
+  [activities.afterGap]
+  kanji = "右に曲がります。"
+  hiragana = "みぎにまがります。"
+  romaji = "tbd"
+  english = "turn right."
+
+  [[activities.choices]]
+  id = "n4-51-signal-sniper-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! を marks the object of the verb 'turn'."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-51-signal-sniper-1"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に is used for direction or time, but here the signal is the object being turned (at)."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-51-straight-builder"
+type = "sentence_builder"
+prompt = 'Build_ "Go straight."'
+solutionTokenIds = [ "massugu", "itte-kudasai" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "まっすぐ行ってください。"
+  hiragana = "まっすぐいってください。"
+  romaji = "tbd"
+  english = "Please go straight."
+
+  [[activities.tokens]]
+  id = "massugu"
+
+    [activities.tokens.line]
+    kanji = "まっすぐ"
+    hiragana = "まっすぐ"
+    romaji = "tbd"
+    english = "straight"
+
+  [[activities.tokens]]
+  id = "itte-kudasai"
+
+    [activities.tokens.line]
+    kanji = "行ってください。"
+    hiragana = "いってください。"
+    romaji = "tbd"
+    english = "please go."
+
+[[activities]]
+id = "n4-51-opposite-choice"
+type = "multiple_choice"
+prompt = "Which means 'The bank is in the building opposite'?"
+
+  [[activities.options]]
+  id = "n4-51-opposite-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "向かいの建物に銀行があります。"
+    hiragana = "むかいのたてものにぎんこうがあります。"
+    romaji = "tbd"
+    english = "There is a bank in the building opposite."
+
+  [[activities.options]]
+  id = "n4-51-opposite-distractor-1"
+  isCorrect = false
+  feedback = "This is a bit too simple/informal compared to the target."
+
+    [activities.options.choice]
+    kanji = "銀行は向かいです。"
+    hiragana = "ぎんこうはむかいです。"
+    romaji = "tbd"
+    english = "The bank is opposite."
+
+  [[activities.options]]
+  id = "n4-51-opposite-distractor-2"
+  isCorrect = false
+  feedback = "This says the building *is* the bank, not that the bank is *in* it."
+
+    [activities.options.choice]
+    kanji = "向かいの建物が銀行です。"
+    hiragana = "むかいのたてものがぎんこうです。"
+    romaji = "tbd"
+    english = "The opposite building is a bank."
+
+[[activities]]
+id = "n4-51-corner-conditional-builder"
+type = "sentence_builder"
+prompt = 'Build_ "When you turn right at that corner, it is the post office."'
+solutionTokenIds = [ "ano-kado-o", "migi-ni-magaru-to", "yuubinkyoku-desu" ]
+feedback = "Perfect!"
+
+  [activities.target]
+  kanji = "あの角を右に曲がると、郵便局です。"
+  hiragana = "あのかどをみぎにまがると、ゆうびんきょくです。"
+  romaji = "tbd"
+  english = "When you turn right at that corner, it is the post office."
+
+  [[activities.tokens]]
+  id = "ano-kado-o"
+
+    [activities.tokens.line]
+    kanji = "あの角を"
+    hiragana = "あのかどを"
+    romaji = "tbd"
+    english = "that corner (object)"
+
+  [[activities.tokens]]
+  id = "migi-ni-magaru-to"
+
+    [activities.tokens.line]
+    kanji = "右に曲がると、"
+    hiragana = "みぎにまがると、"
+    romaji = "tbd"
+    english = "when you turn right,"
+
+  [[activities.tokens]]
+  id = "yuubinkyoku-desu"
+
+    [activities.tokens.line]
+    kanji = "郵便局です。"
+    hiragana = "ゆうびんきょくです。"
+    romaji = "tbd"
+    english = "it is the post office."
+
+[[activities]]
+id = "n4-51-station-dialogue"
+type = "dialogue_branch"
+prompt = "Ask for directions to the station."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "すみません、駅はどこですか。"
+    hiragana = "すみません、えきはどこですか。"
+    romaji = "sumimasen , eki hadokodesuka."
+    english = "Excuse me, where is the station?"
+
+    [[activities.nodes.choices]]
+    id = "choice-ask-route"
+    feedback = "Good follow-up!"
+    nextNodeId = "node-clerk-directions"
+
+      [activities.nodes.choices.response]
+      kanji = "どうやって行きますか。"
+      hiragana = "どうやっていきますか。"
+      romaji = "douyatte iki masuka."
+      english = "How do I get there?"
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-just-station"
+    feedback = "A bit too blunt."
+    nextNodeId = "node-clerk-blunt"
+
+      [activities.nodes.choices.response]
+      kanji = "駅、どこですか。"
+      hiragana = "えき、どこですか。"
+      romaji = "eki , dokodesuka."
+      english = "Station, where?"
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-clerk-directions"
+  speaker = "Clerk"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "あの信号を右に曲がると、駅があります。"
+    hiragana = "あのしんごうをみぎにまがると、えきがあります。"
+    romaji = "ano shingou wo migi ni magaru to , eki gaarimasu."
+    english = "When you turn right at that signal, there is a station."
+
+  [[activities.nodes]]
+  id = "node-clerk-blunt"
+  speaker = "Clerk"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "あちらです。"
+    hiragana = "あちらです。"
+    romaji = "achiradesu."
+    english = "It is over there."
+
+[[activities]]
+id = "n4-51-reading-map"
+type = "reading_matrix"
+prompt = "Read the directions and answer."
+
+  [[activities.passage]]
+  kanji = "角を左に曲がってください。"
+  hiragana = "かどをひだりにまがってください。"
+  romaji = "tbd"
+  english = "Please turn left at the corner."
+
+  [[activities.passage]]
+  kanji = "まっすぐ行って、橋を渡ります。"
+  hiragana = "まっすぐいって、はしをわたります。"
+  romaji = "tbd"
+  english = "Go straight and cross the bridge."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "What should you do after the corner?"
+
+    [activities.questions.line]
+    kanji = "角のあと、どうしますか。"
+    hiragana = "かどのあと、どうしますか。"
+    romaji = "tbd"
+    english = "What do you do after the corner?"
+
+    [[activities.questions.options]]
+    id = "opt-left"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "左に曲がる"
+      hiragana = "ひだりにまがる"
+      romaji = "tbd"
+      english = "Turn left"
+
+    [[activities.questions.options]]
+    id = "opt-right"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "右に曲がる"
+      hiragana = "みぎにまがる"
+      romaji = "tbd"
+      english = "Turn right"
+
+[[activities]]
+id = "n4-51-intersection-builder"
+type = "sentence_builder"
+prompt = 'Build_ "Cross the intersection."'
+solutionTokenIds = [ "kousaten-o", "watatte-kudasai" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "交差点を渡ってください。"
+  hiragana = "こうさてんをわたってください。"
+  romaji = "tbd"
+  english = "Please cross the intersection."
+
+  [[activities.tokens]]
+  id = "kousaten-o"
+
+    [activities.tokens.line]
+    kanji = "交差点を"
+    hiragana = "こうさてんを"
+    romaji = "tbd"
+    english = "the intersection (object)"
+
+  [[activities.tokens]]
+  id = "watatte-kudasai"
+
+    [activities.tokens.line]
+    kanji = "渡ってください。"
+    hiragana = "わたってください。"
+    romaji = "tbd"
+    english = "please cross."
+
+[[grammarDetails]]
+pattern = "～と"
+meaning = "When/if you do [action], [result] happens (used for directions)."
+
+  [grammarDetails.example]
+  kanji = "信号を右に曲がると、銀行があります。"
+  hiragana = "しんごうをみぎにまがると、ぎんこうがあります。"
+  romaji = "tbd"
+  english = "When you turn right at the signal, there is a bank."
+
+[[practiceLines]]
+kanji = "信号を右に曲がってください。"
+hiragana = "しんごうをみぎにまがってください。"
+romaji = "tbd"
+english = "Please turn right at the signal."
+
+[[practiceLines]]
+kanji = "角を左に曲がります。"
+hiragana = "かどをひだりにまがります。"
+romaji = "tbd"
+english = "Turn left at the corner."
+
+[[practiceLines]]
+kanji = "まっすぐ行ってください。"
+hiragana = "まっすぐいってください。"
+romaji = "tbd"
+english = "Please go straight."
+
+[[practiceLines]]
+kanji = "橋を渡ると、公園があります。"
+hiragana = "はしをわたると、こうえんがあります。"
+romaji = "tbd"
+english = "When you cross the bridge, there is a park."
+
+[[practiceLines]]
+kanji = "信号を渡ると、コンビニがあります。"
+hiragana = "しんごうをわたると、コンビニがあります。"
+romaji = "tbd"
+english = "When you cross the signal, there is a convenience store."
+
+[[practiceLines]]
+kanji = "あの角を右に曲がると、郵便局です。"
+hiragana = "あのかどをみぎにまがると、ゆうびんきょくです。"
+romaji = "tbd"
+english = "When you turn right at that corner, it is the post office."
+
+[[practiceLines]]
+kanji = "交差点をまっすぐ行ってください。"
+hiragana = "こうさてんをまっすぐいってください。"
+romaji = "tbd"
+english = "Please go straight through the intersection."
+
+[[practiceLines]]
+kanji = "向かいの建物に銀行があります。"
+hiragana = "むかいのたてものにぎんこうがあります。"
+romaji = "tbd"
+english = "There is a bank in the building opposite."
+
+[[practiceLines]]
+kanji = "地図を見てください。"
+hiragana = "ちずをみてください。"
+romaji = "tbd"
+english = "Please look at the map."
+
+[[practiceLines]]
+kanji = "左に曲がると、学校があります。"
+hiragana = "ひだりにまがると、がっこうがあります。"
+romaji = "tbd"
+english = "When you turn left, there is a school."

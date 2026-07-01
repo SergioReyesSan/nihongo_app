@@ -1,0 +1,551 @@
+id = "N4-83"
+level = "N4"
+title = "N4 Review: Travel & Services (N4総復習：旅行とサービス)"
+scenario = "A review of key N4 grammar and vocabulary used in travel and service contexts (requests, obligations, and reported information)."
+canDoStatements = [
+  "Use requests (～てください), obligations (～なければなりません), and reported information (～そうです).",
+  "Navigate service scenarios like airports and hotels."
+]
+culturalNotes = [
+  "Following official instructions and using polite requests is essential in Japanese service environments."
+]
+grammarPoints = [ "requests, obligations, reported info" ]
+
+[[vocabulary]]
+kanji = "予約"
+hiragana = "よやく"
+romaji = "tbd"
+english = "reservation"
+
+[[vocabulary]]
+kanji = "変更"
+hiragana = "へんこう"
+romaji = "tbd"
+english = "change"
+
+[[vocabulary]]
+kanji = "荷物"
+hiragana = "にもつ"
+romaji = "tbd"
+english = "luggage"
+
+[[vocabulary]]
+kanji = "遅延"
+hiragana = "ちえん"
+romaji = "tbd"
+english = "delay"
+
+[[vocabulary]]
+kanji = "確認"
+hiragana = "かくにん"
+romaji = "tbd"
+english = "confirmation"
+
+[[vocabulary]]
+kanji = "受付"
+hiragana = "うけつけ"
+romaji = "tbd"
+english = "reception"
+
+[[vocabulary]]
+kanji = "案内"
+hiragana = "あんない"
+romaji = "tbd"
+english = "guidance"
+
+[[vocabulary]]
+kanji = "飛行機"
+hiragana = "ひこうき"
+romaji = "tbd"
+english = "airplane"
+
+[[vocabulary]]
+kanji = "切符"
+hiragana = "きっぷ"
+romaji = "tbd"
+english = "ticket"
+
+[[vocabulary]]
+kanji = "予定"
+hiragana = "よてい"
+romaji = "tbd"
+english = "schedule"
+
+[[activities]]
+id = "n4-83-review-choice"
+type = "multiple_choice"
+prompt = "Which sentence expresses an obligation?"
+
+  [[activities.options]]
+  id = "oblig-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "切符を買わなければなりません。"
+    hiragana = "きっぷをかわなければなりません。"
+    romaji = "tbd"
+    english = "I must buy a ticket."
+
+  [[activities.options]]
+  id = "oblig-distractor-1"
+  isCorrect = false
+  feedback = "This is a request, not an obligation."
+
+    [activities.options.choice]
+    kanji = "切符を買ってください。"
+    hiragana = "きっぷをかってください。"
+    romaji = "tbd"
+    english = "Please buy a ticket."
+
+  [[activities.options]]
+  id = "oblig-distractor-2"
+  isCorrect = false
+  feedback = "This is reported information."
+
+    [activities.options.choice]
+    kanji = "切符を買うそうです。"
+    hiragana = "きっぷをかうそうです。"
+    romaji = "tbd"
+    english = "It is said that I will buy a ticket."
+
+[[activities]]
+id = "n4-83-request-builder"
+type = "sentence_builder"
+prompt = 'Build_ "Please check the reservation."'
+solutionTokenIds = [ "yoyaku-o", "kakunin-shite", "kudasai" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "予約を確認してください。"
+  hiragana = "よやくをかくにんしてください。"
+  romaji = "tbd"
+  english = "Please confirm the reservation."
+
+  [[activities.tokens]]
+  id = "yoyaku-o"
+
+    [activities.tokens.line]
+    kanji = "予約を"
+    hiragana = "よやくを"
+    romaji = "tbd"
+    english = "the reservation (object)"
+
+  [[activities.tokens]]
+  id = "kakunin-shite"
+
+    [activities.tokens.line]
+    kanji = "確認して"
+    hiragana = "かくにんして"
+    romaji = "tbd"
+    english = "checking (request)"
+
+  [[activities.tokens]]
+  id = "kudasai"
+
+    [activities.tokens.line]
+    kanji = "ください。"
+    hiragana = "ください。"
+    romaji = "tbd"
+    english = "please."
+
+[[activities]]
+id = "n4-83-reported-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle: 'It is said [that] the plane will be late.'"
+
+  [activities.target]
+  kanji = "飛行機は遅れるそうです。"
+  hiragana = "ひこうきはおくれるそうです。"
+  romaji = "tbd"
+  english = "It is said that the plane will be late."
+
+  [activities.beforeGap]
+  kanji = "飛行機"
+  hiragana = "ひこうき"
+  romaji = "tbd"
+  english = "plane"
+
+  [activities.afterGap]
+  kanji = "遅れるそうです。"
+  hiragana = "おくれるそうです。"
+  romaji = "tbd"
+  english = "it is said to be late."
+
+  [[activities.choices]]
+  id = "n4-83-sniper-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! は marks the topic."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-83-sniper-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "While 'ga' can work, 'wa' is more natural here."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-83-dialogue-branch"
+type = "dialogue_branch"
+prompt = "At the hotel reception."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "Guest"
+
+    [activities.nodes.line]
+    kanji = "予約をお願いしたいんですが。"
+    hiragana = "よやくをおねがいしたいんですが。"
+    romaji = "yoyaku woo negai shitaindesuga."
+    english = "I'd like to make a reservation..."
+
+    [[activities.nodes.choices]]
+    id = "choice-ok"
+    feedback = "Great!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "はい、確認します。"
+      hiragana = "はい、かくにんします。"
+      romaji = "hai , kakuninshi masu."
+      english = "Yes, I will check."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-wait"
+    feedback = "Standard service phrase."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "少々お待ちください。"
+      hiragana = "しょうしょうおまちください。"
+      romaji = "shoushou o machi kudasai."
+      english = "Please wait a moment."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Clerk"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "予約はありますか。"
+    hiragana = "よやくはありますか。"
+    romaji = "yoyaku haarimasuka."
+    english = "Do you have a reservation?"
+
+[[activities]]
+id = "n4-83-reading-matrix"
+type = "reading_matrix"
+prompt = "Read the announcement and answer."
+
+  [[activities.passage]]
+  kanji = "飛行機が遅れるそうです。"
+  hiragana = "ひこうきがおれるそうです。"
+  romaji = "tbd"
+  english = "It is said the plane will be late."
+
+  [[activities.passage]]
+  kanji = "切符を準備しなければなりません。"
+  hiragana = "きっぷをじゅんびしなければなりません。"
+  romaji = "tbd"
+  english = "You must prepare a ticket."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "What must you do?"
+
+    [activities.questions.line]
+    kanji = "何をしなければなりませんか。"
+    hiragana = "なにをしなければなりませんか。"
+    romaji = "tbd"
+    english = "What must you do?"
+
+    [[activities.questions.options]]
+    id = "opt-ticket"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "切符を準備する"
+      hiragana = "きっぷをじゅんびする"
+      romaji = "tbd"
+      english = "Prepare a ticket"
+
+    [[activities.questions.options]]
+    id = "opt-plane"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "飛行機を待つ"
+      hiragana = "ひこうきをまつ"
+      romaji = "tbd"
+      english = "Wait for the plane"
+
+[[activities]]
+id = "n4-83-obligation-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I must carry the luggage."'
+solutionTokenIds = [ "nimotsu-o", "hakoba-nakereba", "narimasen" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "荷物を運ばなければなりません。"
+  hiragana = "にもつをはこばなければなりません。"
+  romaji = "tbd"
+  english = "I must carry the luggage."
+
+  [[activities.tokens]]
+  id = "nimotsu-o"
+
+    [activities.tokens.line]
+    kanji = "荷物を"
+    hiragana = "にもつを"
+    romaji = "tbd"
+    english = "the luggage (object)"
+
+  [[activities.tokens]]
+  id = "hakoba-nakereba"
+
+    [activities.tokens.line]
+    kanji = "運ばなければ"
+    hiragana = "はこばなければ"
+    romaji = "tbd"
+    english = "if not carry"
+
+  [[activities.tokens]]
+  id = "narimasen"
+
+    [activities.tokens.line]
+    kanji = "なりません。"
+    hiragana = "なりません。"
+    romaji = "tbd"
+    english = "it won't do."
+
+[[activities]]
+id = "n4-83-reported-choice"
+type = "multiple_choice"
+prompt = "Which sentence expresses reported information?"
+
+  [[activities.options]]
+  id = "rep-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "雨が降るそうです。"
+    hiragana = "あめがふるそうです。"
+    romaji = "tbd"
+    english = "It is said that it will rain."
+
+  [[activities.options]]
+  id = "rep-distractor-1"
+  isCorrect = false
+  feedback = "This is a statement, not reported info."
+
+    [activities.options.choice]
+    kanji = "雨が降ります。"
+    hiragana = "あめがふります。"
+    romaji = "tbd"
+    english = "It will rain."
+
+  [[activities.options]]
+  id = "rep-distractor-2"
+  isCorrect = false
+  feedback = "This is a request."
+
+    [activities.options.choice]
+    kanji = "雨が降ってください。"
+    hiragana = "あめがふってください。"
+    romaji = "tbd"
+    english = "Please let it rain."
+
+[[activities]]
+id = "n4-83-reception-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle: 'Ask [at] the reception.'"
+
+  [activities.target]
+  kanji = "受付で聞いてください。"
+  hiragana = "うけつけできいてください。"
+  romaji = "tbd"
+  english = "Please ask at the reception."
+
+  [activities.beforeGap]
+  kanji = "受付"
+  hiragana = "うけつけ"
+  romaji = "tbd"
+  english = "reception"
+
+  [activities.afterGap]
+  kanji = "聞いてください。"
+  hiragana = "きいてください。"
+  romaji = "tbd"
+  english = "please ask."
+
+  [[activities.choices]]
+  id = "n4-83-sniper-0"
+  particle = "で"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! で indicates the location of an action."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-83-sniper-1"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に is usually for destination or existence."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-83-luggage-builder"
+type = "sentence_builder"
+prompt = 'Build_ "Please hold the luggage."'
+solutionTokenIds = [ "nimotsu-o", "motte-kudasai" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "荷物を持ってください。"
+  hiragana = "にもつをもってください。"
+  romaji = "tbd"
+  english = "Please hold the luggage."
+
+  [[activities.tokens]]
+  id = "nimotsu-o"
+
+    [activities.tokens.line]
+    kanji = "荷物を"
+    hiragana = "にもつを"
+    romaji = "tbd"
+    english = "the luggage (object)"
+
+  [[activities.tokens]]
+  id = "motte-kudasai"
+
+    [activities.tokens.line]
+    kanji = "持ってください。"
+    hiragana = "もってください。"
+    romaji = "tbd"
+    english = "please hold."
+
+[[activities]]
+id = "n4-83-schedule-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'The schedule is decided'?"
+
+  [[activities.options]]
+  id = "sched-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "予定は決まっています。"
+    hiragana = "よていはきまっています。"
+    romaji = "tbd"
+    english = "The schedule is decided."
+
+  [[activities.options]]
+  id = "sched-distractor-1"
+  isCorrect = false
+  feedback = "This is a request."
+
+    [activities.options.choice]
+    kanji = "予定を決めてください。"
+    hiragana = "よていをきめてください。"
+    romaji = "tbd"
+    english = "Please decide the schedule."
+
+  [[activities.options]]
+  id = "sched-distractor-2"
+  isCorrect = false
+  feedback = "This is reported information."
+
+    [activities.options.choice]
+    kanji = "予定が決まるそうです。"
+    hiragana = "よていがきまるそうです。"
+    romaji = "tbd"
+    english = "It is said that the schedule will be decided."
+
+[[grammarDetails]]
+pattern = "～てください, ～なければなりません, ～そうです"
+meaning = "Please do..., Must do..., It is said that..."
+
+  [grammarDetails.example]
+  kanji = "予約を確認してください。"
+  hiragana = "よやくをかくにんしてください。"
+  romaji = "tbd"
+  english = "Please confirm the reservation."
+
+[[practiceLines]]
+kanji = "予約を確認してください。"
+hiragana = "よやくをかくにんしてください。"
+romaji = "tbd"
+english = "Please confirm the reservation."
+
+[[practiceLines]]
+kanji = "荷物を運ばなければなりません。"
+hiragana = "にもつをはこばなければなりません。"
+romaji = "tbd"
+english = "I must carry the luggage."
+
+[[practiceLines]]
+kanji = "雨が降るそうです。"
+hiragana = "あめがふるそうです。"
+romaji = "tbd"
+english = "It is said that it will rain."
+
+[[practiceLines]]
+kanji = "切符を買わなければなりません。"
+hiragana = "きっぷをかわなければなりません。"
+romaji = "tbd"
+english = "I must buy a ticket."
+
+[[practiceLines]]
+kanji = "受付で聞いてください。"
+hiragana = "うけつけできいてください。"
+romaji = "tbd"
+english = "Please ask at the reception."
+
+[[practiceLines]]
+kanji = "飛行機は遅れるそうです。"
+hiragana = "ひこうきはおくれるそうです。"
+romaji = "tbd"
+english = "It is said that the plane will be late."
+
+[[practiceLines]]
+kanji = "変更が必要です。"
+hiragana = "へんこうがひつようです。"
+romaji = "tbd"
+english = "A change is necessary."
+
+[[practiceLines]]
+kanji = "荷物を持ってください。"
+hiragana = "にもつをもってください。"
+romaji = "tbd"
+english = "Please hold the luggage."
+
+[[practiceLines]]
+kanji = "予定は決まっています。"
+hiragana = "よていはきまっています。"
+romaji = "tbd"
+english = "The schedule is decided."
+
+[[practiceLines]]
+kanji = "案内をお願いします。"
+hiragana = "あんないをおねがいします。"
+romaji = "tbd"
+english = "Guidance, please."

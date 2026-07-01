@@ -1,0 +1,501 @@
+id = "N5-48"
+level = "N5"
+title = "Temperature Feelings (暑さと寒さ)"
+scenario = "Describing how hot, cold, or pleasant the weather is."
+canDoStatements = [
+  "Use adverbs to modify adjectives.",
+  "Express different degrees of temperature."
+]
+culturalNotes = [
+  "Japanese weather is often discussed in terms of seasonal transitions."
+]
+grammarPoints = [ "adverb + adjective" ]
+
+[[vocabulary]]
+kanji = "暑い"
+hiragana = "あつい"
+romaji = "atsui"
+english = "hot"
+
+[[vocabulary]]
+kanji = "寒い"
+hiragana = "さむい"
+romaji = "samui"
+english = "cold"
+
+[[vocabulary]]
+kanji = "涼しい"
+hiragana = "すずしい"
+romaji = "suzushii"
+english = "cool"
+
+[[vocabulary]]
+kanji = "暖かい"
+hiragana = "あたたかい"
+romaji = "atatakai"
+english = "warm"
+
+[[vocabulary]]
+kanji = "とても"
+hiragana = "とても"
+romaji = "totemo"
+english = "very"
+
+[[vocabulary]]
+kanji = "少し"
+hiragana = "すこし"
+romaji = "sukoshi"
+english = "a little"
+
+[[vocabulary]]
+kanji = "暑い"
+hiragana = "あつい"
+romaji = "atsui"
+english = "hot"
+
+[[vocabulary]]
+kanji = "寒さ"
+hiragana = "さむさ"
+romaji = "samusa"
+english = "coldness"
+
+[[vocabulary]]
+kanji = "暑さ"
+hiragana = "あつさ"
+romaji = "atsusa"
+english = "heat"
+
+[[vocabulary]]
+kanji = "天気"
+hiragana = "てんき"
+romaji = "tenki"
+english = "weather"
+
+[[activities]]
+id = "n5-48-very-hot-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that says "It is very hot."'
+
+  [[activities.options]]
+  id = "opt-hot-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "とても暑いです。"
+    hiragana = "とてもあついです。"
+    romaji = "totemo atsui desu."
+    english = "It is very hot."
+
+  [[activities.options]]
+  id = "opt-hot-distractor-1"
+  isCorrect = false
+  feedback = 'That means "a little hot".'
+
+    [activities.options.choice]
+    kanji = "少し暑いです。"
+    hiragana = "すこしあついです。"
+    romaji = "sukoshi atsui desu."
+    english = "It is a little hot."
+
+  [[activities.options]]
+  id = "opt-hot-distractor-2"
+  isCorrect = false
+  feedback = 'That means "very cold".'
+
+    [activities.options.choice]
+    kanji = "とても寒いです。"
+    hiragana = "とてもさむいです。"
+    romaji = "totemo samui desu."
+    english = "It is very cold."
+
+[[activities]]
+id = "n5-48-little-cold-builder"
+type = "sentence_builder"
+prompt = "Build_  It is a little cold."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "少し寒いです。"
+  hiragana = "すこしさむいです。"
+  romaji = "sukoshi samui desu."
+  english = "It is a little cold."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "少し"
+    hiragana = "すこし"
+    romaji = "sukoshi"
+    english = "a little"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "寒いです。"
+    hiragana = "さむいです。"
+    romaji = "samui desu."
+    english = "cold."
+
+[[activities]]
+id = "n5-48-very-cold-choice"
+type = "multiple_choice"
+prompt = 'Which one means "It is very cold"?'
+
+  [[activities.options]]
+  id = "n5-48-very-cold-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "とても寒いです。"
+    hiragana = "とてもさむいです。"
+    romaji = "totemo samui desu."
+    english = "It is very cold."
+
+  [[activities.options]]
+  id = "n5-48-very-cold-distractor-1"
+  isCorrect = false
+  feedback = 'That is "a little cold".'
+
+    [activities.options.choice]
+    kanji = "少し寒いです。"
+    hiragana = "すこしさむいです。"
+    romaji = "sukoshi samui desu."
+    english = "It is a little cold."
+
+  [[activities.options]]
+  id = "n5-48-very-cold-distractor-2"
+  isCorrect = false
+  feedback = 'That is "very hot".'
+
+    [activities.options.choice]
+    kanji = "とても暑いです。"
+    hiragana = "とてもあついです。"
+    romaji = "totemo atsui desu."
+    english = "It is very hot."
+
+[[activities]]
+id = "n5-48-warm-choice"
+type = "multiple_choice"
+prompt = 'Choose "warm".'
+
+  [[activities.options]]
+  id = "n5-48-warm-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "暖かい"
+    hiragana = "あたたかい"
+    romaji = "atatakai"
+    english = "warm"
+
+  [[activities.options]]
+  id = "n5-48-warm-distractor-1"
+  isCorrect = false
+  feedback = 'That is "cool".'
+
+    [activities.options.choice]
+    kanji = "涼しい"
+    hiragana = "すずしい"
+    romaji = "suzushii"
+    english = "cool"
+
+  [[activities.options]]
+  id = "n5-48-warm-distractor-2"
+  isCorrect = false
+  feedback = 'That is "hot".'
+
+    [activities.options.choice]
+    kanji = "暑い"
+    hiragana = "あつい"
+    romaji = "atsui"
+    english = "hot"
+
+[[activities]]
+id = "n5-48-very-cool-builder"
+type = "sentence_builder"
+prompt = "Build_  It is very cool."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "とても涼しいです。"
+  hiragana = "とてもすずしいです。"
+  romaji = "totemo suzushii desu."
+  english = "It is very cool."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "とても"
+    hiragana = "とても"
+    romaji = "totemo"
+    english = "very"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "涼しいです。"
+    hiragana = "すずしいです。"
+    romaji = "suzushii desu."
+    english = "cool."
+
+[[activities]]
+id = "n5-48-a-little-hot-choice"
+type = "multiple_choice"
+prompt = 'Choose "It is a little hot."'
+
+  [[activities.options]]
+  id = "n5-48-little-hot-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "少し暑いです。"
+    hiragana = "すこしあついです。"
+    romaji = "sukoshi atsui desu."
+    english = "It is a little hot."
+
+  [[activities.options]]
+  id = "n5-48-little-hot-distractor-1"
+  isCorrect = false
+  feedback = 'That is "very hot".'
+
+    [activities.options.choice]
+    kanji = "とても暑いです。"
+    hiragana = "とてもあついです。"
+    romaji = "totemo atsui desu."
+    english = "It is very hot."
+
+  [[activities.options]]
+  id = "n5-48-little-hot-distractor-2"
+  isCorrect = false
+  feedback = 'That is "a little cold".'
+
+    [activities.options.choice]
+    kanji = "少し寒いです。"
+    hiragana = "すこしさむいです。"
+    romaji = "sukoshi samui desu."
+    english = "It is a little cold."
+
+[[activities]]
+id = "n5-48-very-warm-choice"
+type = "multiple_choice"
+prompt = 'Choose "It is very warm."'
+
+  [[activities.options]]
+  id = "n5-48-very-warm-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "とても暖かいです。"
+    hiragana = "とてもあたたかいです。"
+    romaji = "totemo atatakai desu."
+    english = "It is very warm."
+
+  [[activities.options]]
+  id = "n5-48-very-warm-distractor-1"
+  isCorrect = false
+  feedback = 'That is "a little warm".'
+
+    [activities.options.choice]
+    kanji = "少し暖かいです。"
+    hiragana = "すこしあたたかいです。"
+    romaji = "sukoshi atatakai desu."
+    english = "It is a little warm."
+
+  [[activities.options]]
+  id = "n5-48-very-warm-distractor-2"
+  isCorrect = false
+  feedback = 'That is "very cold".'
+
+    [activities.options.choice]
+    kanji = "とても寒いです。"
+    hiragana = "とてもさむいです。"
+    romaji = "totemo samui desu."
+    english = "It is very cold."
+
+[[activities]]
+id = "n5-48-cool-choice"
+type = "multiple_choice"
+prompt = 'How do you say "cool"?'
+
+  [[activities.options]]
+  id = "n5-48-cool-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "涼しい"
+    hiragana = "すずしい"
+    romaji = "suzushii"
+    english = "cool"
+
+  [[activities.options]]
+  id = "n5-48-cool-distractor-1"
+  isCorrect = false
+  feedback = 'That is "hot".'
+
+    [activities.options.choice]
+    kanji = "暑い"
+    hiragana = "あつい"
+    romaji = "atsui"
+    english = "hot"
+
+  [[activities.options]]
+  id = "n5-48-cool-distractor-2"
+  isCorrect = false
+  feedback = 'That is "warm".'
+
+    [activities.options.choice]
+    kanji = "暖かい"
+    hiragana = "あたたかい"
+    romaji = "atatakai"
+    english = "warm"
+
+[[activities]]
+id = "n5-48-very-cold-choice-2"
+type = "multiple_choice"
+prompt = 'Choose "Very cold".'
+
+  [[activities.options]]
+  id = "n5-48-very-cold-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "とても寒い"
+    hiragana = "とてもさむい"
+    romaji = "totemo samui"
+    english = "very cold"
+
+  [[activities.options]]
+  id = "n5-48-very-cold-distractor-1"
+  isCorrect = false
+  feedback = 'That is "a little cold".'
+
+    [activities.options.choice]
+    kanji = "少し寒い"
+    hiragana = "すこしさむい"
+    romaji = "sukoshi samui"
+    english = "a little cold"
+
+  [[activities.options]]
+  id = "n5-48-very-cold-distractor-2"
+  isCorrect = false
+  feedback = 'That is "very hot".'
+
+    [activities.options.choice]
+    kanji = "とても暑い"
+    hiragana = "とてもあつい"
+    romaji = "totemo atsui"
+    english = "very hot"
+
+[[activities]]
+id = "n5-48-a-little-warm-builder"
+type = "sentence_builder"
+prompt = "Build_  It is a little warm."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "少し暖かいです。"
+  hiragana = "すこしあたたかいです。"
+  romaji = "sukoshi atatakai desu."
+  english = "It is a little warm."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "少し"
+    hiragana = "すこし"
+    romaji = "sukoshi"
+    english = "a little"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "暖かいです。"
+    hiragana = "あたたかいです。"
+    romaji = "atatakai desu."
+    english = "warm."
+
+[[grammarDetails]]
+pattern = "adverb + adjective"
+meaning = "To describe the degree of an adjective (e.g., very hot)."
+
+  [grammarDetails.example]
+  kanji = "とても暑いです。"
+  hiragana = "とてもあついです。"
+  romaji = "totemo atsui desu."
+  english = "It is very hot."
+
+[[practiceLines]]
+kanji = "とても暑いです。"
+hiragana = "とてもあついです。"
+romaji = "totemo atsui desu."
+english = "It is very hot."
+
+[[practiceLines]]
+kanji = "少し寒いです。"
+hiragana = "すこしさむいです。"
+romaji = "sukoshi samui desu."
+english = "It is a little cold."
+
+[[practiceLines]]
+kanji = "とても寒いです。"
+hiragana = "とてもさむいです。"
+romaji = "totemo samui desu."
+english = "It is very cold."
+
+[[practiceLines]]
+kanji = "少し暖かいです。"
+hiragana = "すこしあたたかいです。"
+romaji = "sukoshi atatakai desu."
+english = "It is a little warm."
+
+[[practiceLines]]
+kanji = "とても涼しいです。"
+hiragana = "とてもすずしいです。"
+romaji = "totemo suzushii desu."
+english = "It is very cool."
+
+[[practiceLines]]
+kanji = "少し暑いです。"
+hiragana = "すこしあついです。"
+romaji = "sukoshi atsui desu."
+english = "It is a little hot."
+
+[[practiceLines]]
+kanji = "今日はとても暑いです。"
+hiragana = "きょうはとてもあついです。"
+romaji = "konnichiha totemo atsui desu."
+english = "Today is very hot."
+
+[[practiceLines]]
+kanji = "今日は少し寒いです。"
+hiragana = "きょうはすこしさむいです。"
+romaji = "konnichiha sukoshi samui desu."
+english = "Today is a little cold."
+
+[[practiceLines]]
+kanji = "涼しいですね。"
+hiragana = "すずしいですね。"
+romaji = "suzushii desune."
+english = "It's cool, isn't it?"
+
+[[practiceLines]]
+kanji = "とても暖かいです。"
+hiragana = "とてもあたたかいです。"
+romaji = "totemo atatakai desu."
+english = "It is very warm."

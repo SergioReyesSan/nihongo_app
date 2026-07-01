@@ -1,0 +1,511 @@
+id = "N5-65"
+level = "N5"
+title = "Rest and Recovery (休むこと)"
+scenario = "Giving simple advice to someone who is feeling unwell or tired."
+canDoStatements = [
+  "Suggest that someone should do something for their health using (～たほうがいい)."
+]
+culturalNotes = [
+  "In Japan, taking a break or resting when you are sick is highly respected to prevent spreading illness."
+]
+grammarPoints = [ "～たほうがいい" ]
+
+[[vocabulary]]
+kanji = "寝る"
+hiragana = "ねる"
+romaji = "neru"
+english = "to sleep"
+
+[[vocabulary]]
+kanji = "休む"
+hiragana = "やすむ"
+romaji = "yasumu"
+english = "to rest"
+
+[[vocabulary]]
+kanji = "水"
+hiragana = "みず"
+romaji = "mizu"
+english = "water"
+
+[[vocabulary]]
+kanji = "食べる"
+hiragana = "たべる"
+romaji = "tabe ru"
+english = "to eat"
+
+[[vocabulary]]
+kanji = "元気"
+hiragana = "げんき"
+romaji = "genki"
+english = "healthy / energetic"
+
+[[vocabulary]]
+kanji = "大丈夫"
+hiragana = "だいじょうぶ"
+romaji = "daijoubu"
+english = "okay / alright"
+
+[[vocabulary]]
+kanji = "薬"
+hiragana = "くすり"
+romaji = "kusuri"
+english = "medicine"
+
+[[vocabulary]]
+kanji = "病院"
+hiragana = "びょういん"
+romaji = "byouin"
+english = "hospital"
+
+[[vocabulary]]
+kanji = "早く"
+hiragana = "はやく"
+romaji = "hayaku"
+english = "early / quickly"
+
+[[vocabulary]]
+kanji = "ゆっくり"
+hiragana = "ゆっくり"
+romaji = "yukkuri"
+english = "slowly / relax"
+
+[[activities]]
+id = "n5-65-sleep-choice"
+type = "multiple_choice"
+prompt = 'Which one means "It is better to sleep early."?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "早く寝たほうがいいです。"
+    hiragana = "はやくねたほうがいいです。"
+    romaji = "hayaku neta hougaiidesu."
+    english = "It is better to sleep early."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = 'Incorrect. This is "I sleep early," not advice.'
+
+    [activities.options.choice]
+    kanji = "早く寝ます。"
+    hiragana = "はやくねます。"
+    romaji = "hayaku nema su."
+    english = "I sleep early."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = 'Incorrect. This is "I want to sleep early."'
+
+    [activities.options.choice]
+    kanji = "早く寝たいです。"
+    hiragana = "はやくねたいです。"
+    romaji = "hayaku neta idesu."
+    english = "I want to sleep early."
+
+[[activities]]
+id = "n5-65-rest-builder"
+type = "sentence_builder"
+prompt = 'Build "It is better to rest."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "休んだほうがいいです。"
+  hiragana = "やすんだほうがいいです。"
+  romaji = "yasun dahougaiidesu."
+  english = "It is better to rest."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "休んだ"
+    hiragana = "やすんだ"
+    romaji = "yasun da"
+    english = "rested"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "ほうがいいです。"
+    hiragana = "ほうがいいです。"
+    romaji = "hougaiidesu."
+    english = "it is better."
+
+[[activities]]
+id = "n5-65-medicine-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "Take medicine."'
+
+  [activities.target]
+  kanji = "薬を飲んだほうがいいです。"
+  hiragana = "くすりをのんだほうがいいです。"
+  romaji = "kusuri wo non dahougaiidesu."
+  english = "It is better to take medicine."
+
+  [activities.beforeGap]
+  kanji = "薬"
+  hiragana = "くすり"
+  romaji = "kusuri"
+  english = "medicine"
+
+  [activities.afterGap]
+  kanji = "飲んだほうがいいです。"
+  hiragana = "のんだほうがいいです。"
+  romaji = "non dahougaiidesu."
+  english = "it is better to drink/take."
+
+  [[activities.choices]]
+  id = "n5-65-p1-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を (o) marks the object (medicine)."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-65-p1-1"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-65-p1-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に (ni) is a direction/time particle."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-65-water-choice"
+type = "multiple_choice"
+prompt = 'Which one means "It is better to drink water."?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "水を飲んだほうがいいです。"
+    hiragana = "みずをのんだほうがいいです。"
+    romaji = "mizu wo non dahougaiidesu."
+    english = "It is better to drink water."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. This is a simple statement."
+
+    [activities.options.choice]
+    kanji = "水を飲みます。"
+    hiragana = "みずをのみます。"
+    romaji = "mizu wo nomi masu."
+    english = "I drink water."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = 'Incorrect. This is "I want to drink water."'
+
+    [activities.options.choice]
+    kanji = "水が飲みたいです。"
+    hiragana = "みずがのみたいです。"
+    romaji = "mizu ga nomi taidesu."
+    english = "I want to drink water."
+
+[[activities]]
+id = "n5-65-hospital-builder"
+type = "sentence_builder"
+prompt = 'Build "It is better to go to the hospital."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "病院へ行ったほうがいいです。"
+  hiragana = "びょういんへいったほうがいいです。"
+  romaji = "byouin he itta hougaiidesu."
+  english = "It is better to go to the hospital."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "病院へ"
+    hiragana = "びょういんへ"
+    romaji = "byouin he"
+    english = "to the hospital"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "行ったほうがいいです。"
+    hiragana = "いったほうがいいです。"
+    romaji = "itta hougaiidesu."
+    english = "it is better to go."
+
+[[activities]]
+id = "n5-65-rest-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "It is better to rest."'
+
+  [activities.target]
+  kanji = "ゆっくり休んだほうがいいです。"
+  hiragana = "ゆっくりやすんだほうがいいです。"
+  romaji = "yukkuri yasun dahougaiidesu."
+  english = "It is better to rest slowly."
+
+  [activities.beforeGap]
+  kanji = "ゆっくり"
+  hiragana = "ゆっくり"
+  romaji = "yukkuri"
+  english = "slowly"
+
+  [activities.afterGap]
+  kanji = "休んだほうがいいです。"
+  hiragana = "やすんだほうがいいです。"
+  romaji = "yasun dahougaiidesu."
+  english = "it is better to rest."
+
+  [[activities.choices]]
+  id = "n5-65-p2-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "ゆっくり is an adverb, it doesn't take a particle here."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-65-p2-1"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は (wa) is not needed after an adverb."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-65-p2-2"
+  particle = "(none)"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "No particle is needed after the adverb ゆっくり."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-65-eat-choice"
+type = "multiple_choice"
+prompt = 'Which one means "It is better to eat a lot."?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "たくさん食べたほうがいいです。"
+    hiragana = "たくさんたべたほうがいいです。"
+    romaji = "takusan tabeta hougaiidesu."
+    english = "It is better to eat a lot."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. This is a statement of fact."
+
+    [activities.options.choice]
+    kanji = "たくさん食べます。"
+    hiragana = "たくさんたべます。"
+    romaji = "takusan tabe masu."
+    english = "I eat a lot."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. This is casual past tense."
+
+    [activities.options.choice]
+    kanji = "たくさん食べた。"
+    hiragana = "たくさんたべた。"
+    romaji = "takusan tabeta."
+    english = "Ate a lot."
+
+[[activities]]
+id = "n5-65-go-home-builder"
+type = "sentence_builder"
+prompt = 'Build "It is better to go home early."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "早く帰ったほうがいいです。"
+  hiragana = "はやくかえったほうがいいです。"
+  romaji = "hayaku kaetsu tahougaiidesu."
+  english = "It is better to go home early."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "早く"
+    hiragana = "はやく"
+    romaji = "hayaku"
+    english = "early"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "帰ったほうがいいです。"
+    hiragana = "かえったほうがいいです。"
+    romaji = "kaetsu tahougaiidesu."
+    english = "it is better to go home."
+
+[[activities]]
+id = "n5-65-today-choice"
+type = "multiple_choice"
+prompt = 'Which one means "It is better to rest today."?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "今日は休んだほうがいいです。"
+    hiragana = "きょうはやすんだほうがいいです。"
+    romaji = "konnichiha yasun dahougaiidesu."
+    english = "It is better to rest today."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = 'Incorrect. This is "I will rest today."'
+
+    [activities.options.choice]
+    kanji = "今日休みます。"
+    hiragana = "きょうやすみます。"
+    romaji = "kyou yasumi masu."
+    english = "I will rest today."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. This is casual."
+
+    [activities.options.choice]
+    kanji = "今日休む。"
+    hiragana = "きょうやすむ。"
+    romaji = "kyou yasumu."
+    english = "Rest today."
+
+[[activities]]
+id = "n5-65-not-overdo-builder"
+type = "sentence_builder"
+prompt = 'Build "It is better not to overdo it."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "無理をしないほうがいいです。"
+  hiragana = "むりをしないほうがいいです。"
+  romaji = "muri woshinaihougaiidesu."
+  english = "It is better not to overdo it."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "無理を"
+    hiragana = "むりを"
+    romaji = "muri wo"
+    english = "overdoing (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "しないほうがいいです。"
+    hiragana = "しないほうがいいです。"
+    romaji = "shinaihougaiidesu."
+    english = "it is better not to do."
+
+[[grammarDetails]]
+pattern = "～たほうがいいです"
+meaning = "It is better to (do something)."
+
+  [grammarDetails.example]
+  kanji = "早く寝たほうがいいです。"
+  hiragana = "はやくねたほうがいいです。"
+  romaji = "hayaku neta hougaiidesu."
+  english = "It is better to sleep early."
+
+[[practiceLines]]
+kanji = "早く寝たほうがいいです。"
+hiragana = "はやくねたほうがいいです。"
+romaji = "hayaku neta hougaiidesu."
+english = "It is better to sleep early."
+
+[[practiceLines]]
+kanji = "ゆっくり休んだほうがいいです。"
+hiragana = "ゆっくりやすんだほうがいいです。"
+romaji = "yukkuri yasun dahougaiidesu."
+english = "It is better to rest slowly (relax)."
+
+[[practiceLines]]
+kanji = "薬を飲んだほうがいいです。"
+hiragana = "くすりをのんだほうがいいです。"
+romaji = "kusuri wo non dahougaiidesu."
+english = "It is better to take medicine."
+
+[[practiceLines]]
+kanji = "水を飲んだほうがいいです。"
+hiragana = "みずをのんだほうがいいです。"
+romaji = "mizu wo non dahougaiidesu."
+english = "It is better to drink water."
+
+[[practiceLines]]
+kanji = "病院へ行ったほうがいいです。"
+hiragana = "びょういんへいったほうがいいです。"
+romaji = "byouin he itta hougaiidesu."
+english = "It is better to go to the hospital."
+
+[[practiceLines]]
+kanji = "今日は休んだほうがいいです。"
+hiragana = "きょうはやすんだほうがいいです。"
+romaji = "konnichiha yasun dahougaiidesu."
+english = "It is better to rest today."
+
+[[practiceLines]]
+kanji = "たくさん食べたほうがいいです。"
+hiragana = "たくさんたべたほうがいいです。"
+romaji = "takusan tabeta hougaiidesu."
+english = "It is better to eat a lot."
+
+[[practiceLines]]
+kanji = "早く帰ったほうがいいです。"
+hiragana = "はやくかえったほうがいいです。"
+romaji = "hayaku kaetsu tahougaiidesu."
+english = "It is better to go home early."
+
+[[practiceLines]]
+kanji = "お風呂に入ったほうがいいです。"
+hiragana = "おふろにはいったほうがいいです。"
+romaji = "o furo ni itsutsu tahougaiidesu."
+english = "It is better to take a bath."
+
+[[practiceLines]]
+kanji = "無理をしないほうがいいです。"
+hiragana = "むりをしないほうがいいです。"
+romaji = "muri woshinaihougaiidesu."
+english = "It is better not to overdo it."

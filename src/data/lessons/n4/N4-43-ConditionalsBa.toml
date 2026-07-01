@@ -1,0 +1,511 @@
+id = "N4-43"
+level = "N4"
+title = "Conditionals (～ば) (条件形 - ば)"
+scenario = "Discussing more formal or theoretical conditions, such as 'if you study, you will pass' or 'if it's cheap, I'll buy it'."
+canDoStatements = [
+  "Express a condition using the ～ば form.",
+  "Talk about logical consequences or theoretical possibilities."
+]
+culturalNotes = [
+  "The ～ば form is often used in more formal contexts or when stating general truths/rules. It's slightly more formal than ～たら."
+]
+grammarPoints = [ "～ば" ]
+
+[[vocabulary]]
+kanji = "安ければ"
+hiragana = "やすければ"
+romaji = "tbd"
+english = "if it is cheap"
+
+[[vocabulary]]
+kanji = "勉強すれば"
+hiragana = "べんきょうすれば"
+romaji = "tbd"
+english = "if you study"
+
+[[vocabulary]]
+kanji = "行けば"
+hiragana = "いけば"
+romaji = "tbd"
+english = "if you go"
+
+[[vocabulary]]
+kanji = "食べれば"
+hiragana = "たべれば"
+romaji = "tbd"
+english = "if you eat"
+
+[[vocabulary]]
+kanji = "飲めば"
+hiragana = "のめば"
+romaji = "tbd"
+english = "if you drink"
+
+[[vocabulary]]
+kanji = "暑ければ"
+hiragana = "あつければ"
+romaji = "tbd"
+english = "if it is hot"
+
+[[vocabulary]]
+kanji = "寒ければ"
+hiragana = "さむければ"
+romaji = "tbd"
+english = "if it is cold"
+
+[[vocabulary]]
+kanji = "暇であれば"
+hiragana = "ひまであれば"
+romaji = "tbd"
+english = "if you are free (formal)"
+
+[[vocabulary]]
+kanji = "好きなら"
+hiragana = "すきなら"
+romaji = "tbd"
+english = "if you like it"
+
+[[vocabulary]]
+kanji = "読めば"
+hiragana = "よめば"
+romaji = "tbd"
+english = "if you read"
+
+[[vocabulary]]
+kanji = "書けば"
+hiragana = "かけば"
+romaji = "tbd"
+english = "if you write"
+
+[[vocabulary]]
+kanji = "会えば"
+hiragana = "あえば"
+romaji = "tbd"
+english = "if you meet"
+
+[[activities]]
+id = "n4-43-cheap-builder"
+type = "sentence_builder"
+prompt = 'Build_ "If it is cheap, I will buy it."'
+solutionTokenIds = [ "yasukereba", "kaimasu" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "安ければ、買います。"
+  hiragana = "やすければ、かいます。"
+  romaji = "tbd"
+  english = "If it is cheap, I will buy it."
+
+  [[activities.tokens]]
+  id = "yasukereba"
+
+    [activities.tokens.line]
+    kanji = "安ければ"
+    hiragana = "やすければ"
+    romaji = "tbd"
+    english = "if it is cheap"
+
+  [[activities.tokens]]
+  id = "kaimasu"
+
+    [activities.tokens.line]
+    kanji = "買います。"
+    hiragana = "かいます。"
+    romaji = "tbd"
+    english = "will buy."
+
+[[activities]]
+id = "n4-43-study-builder"
+type = "sentence_builder"
+prompt = 'Build_ "If you study, you will pass."'
+solutionTokenIds = [ "benkyou-sureba", "goukaku-shimasu" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "勉強すれば、合格します。"
+  hiragana = "べんきょうすれば、ごうかくします。"
+  romaji = "tbd"
+  english = "If you study, you will pass."
+
+  [[activities.tokens]]
+  id = "benkyou-sureba"
+
+    [activities.tokens.line]
+    kanji = "勉強すれば"
+    hiragana = "べんきょうすれば"
+    romaji = "tbd"
+    english = "if you study"
+
+  [[activities.tokens]]
+  id = "goukaku-shimasu"
+
+    [activities.tokens.line]
+    kanji = "合格します。"
+    hiragana = "ごうかくします。"
+    romaji = "tbd"
+    english = "will pass."
+
+[[activities]]
+id = "n4-43-hot-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'If it is hot, let's turn on the air conditioner'?"
+
+  [[activities.options]]
+  id = "n4-43-hot-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "暑ければ、エアコンをつけましょう。"
+    hiragana = "あつければ、エアコンをつけましょう。"
+    romaji = "tbd"
+    english = "If it is hot, let's turn on the air conditioner."
+
+  [[activities.options]]
+  id = "n4-43-hot-distractor-1"
+  isCorrect = false
+  feedback = "This is more like 'if it's hot (as you say)', but ～ば is better for the condition."
+
+    [activities.options.choice]
+    kanji = "暑いなら、エアコンをつけましょう。"
+    hiragana = "あついなら、エアコンをつけましょう。"
+    romaji = "tbd"
+    english = "If it is hot, let's turn on the air conditioner."
+
+  [[activities.options]]
+  id = "n4-43-hot-distractor-2"
+  isCorrect = false
+  feedback = "This is ～たら, which is also used, but ～ば is a valid alternative."
+
+    [activities.options.choice]
+    kanji = "暑かったら、エアコンをつけましょう。"
+    hiragana = "あつかったら、エアコンをつけましょう。"
+    romaji = "tbd"
+    english = "If it was hot, let's turn on the air conditioner."
+
+[[activities]]
+id = "n4-43-read-builder"
+type = "sentence_builder"
+prompt = 'Build_ "If you read it, you will understand."'
+solutionTokenIds = [ "yomeba", "wakarimasu" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "読めば、わかります。"
+  hiragana = "よめば、わかります。"
+  romaji = "tbd"
+  english = "If you read it, you will understand."
+
+  [[activities.tokens]]
+  id = "yomeba"
+
+    [activities.tokens.line]
+    kanji = "読めば"
+    hiragana = "よめば"
+    romaji = "tbd"
+    english = "if you read"
+
+  [[activities.tokens]]
+  id = "wakarimasu"
+
+    [activities.tokens.line]
+    kanji = "わかります。"
+    hiragana = "わかります。"
+    romaji = "tbd"
+    english = "will understand."
+
+[[activities]]
+id = "n4-43-meet-builder"
+type = "sentence_builder"
+prompt = 'Build_ "If we meet, we can talk."'
+solutionTokenIds = [ "aeba", "hanasemasu" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "会えば、話せます。"
+  hiragana = "あえば、はなせます。"
+  romaji = "tbd"
+  english = "If we meet, we can talk."
+
+  [[activities.tokens]]
+  id = "aeba"
+
+    [activities.tokens.line]
+    kanji = "会えば"
+    hiragana = "あえば"
+    romaji = "tbd"
+    english = "if we meet"
+
+  [[activities.tokens]]
+  id = "hanasemasu"
+
+    [activities.tokens.line]
+    kanji = "話せます。"
+    hiragana = "はなせます。"
+    romaji = "tbd"
+    english = "can talk."
+
+[[activities]]
+id = "n4-43-drink-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'If you drink it, you will become healthy'?"
+
+  [[activities.options]]
+  id = "n4-43-drink-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "飲めば、元気になります。"
+    hiragana = "のめば、げんきになります。"
+    romaji = "tbd"
+    english = "If you drink it, you will become healthy."
+
+  [[activities.options]]
+  id = "n4-43-drink-distractor-1"
+  isCorrect = false
+  feedback = "This is slightly different in nuance."
+
+    [activities.options.choice]
+    kanji = "飲むなら、元気になります。"
+    hiragana = "のむなら、げんきになります。"
+    romaji = "tbd"
+    english = "If you drink it, you will become healthy."
+
+  [[activities.options]]
+  id = "n4-43-drink-distractor-2"
+  isCorrect = false
+  feedback = "This is ～たら, which is also used, but ～ば is a valid alternative."
+
+    [activities.options.choice]
+    kanji = "飲んだら、元気になります。"
+    hiragana = "のんだら、げんきになります。"
+    romaji = "tbd"
+    english = "If you drink it, you will become healthy."
+
+[[activities]]
+id = "n4-43-write-builder"
+type = "sentence_builder"
+prompt = 'Build_ "If you write it, you will understand."'
+solutionTokenIds = [ "kakeba", "wakarimasu" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "書けば、わかります。"
+  hiragana = "かけば、わかります。"
+  romaji = "tbd"
+  english = "If you write it, you will understand."
+
+  [[activities.tokens]]
+  id = "kakeba"
+
+    [activities.tokens.line]
+    kanji = "書けば"
+    hiragana = "かけば"
+    romaji = "tbd"
+    english = "if you write"
+
+  [[activities.tokens]]
+  id = "wakarimasu"
+
+    [activities.tokens.line]
+    kanji = "わかります。"
+    hiragana = "わかります。"
+    romaji = "tbd"
+    english = "will understand."
+
+[[activities]]
+id = "n4-43-cold-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'If it is cold, please close the window'?"
+
+  [[activities.options]]
+  id = "n4-43-cold-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "寒ければ、窓を閉めてください。"
+    hiragana = "さむければ、まどをしめてください。"
+    romaji = "tbd"
+    english = "If it is cold, please close the window."
+
+  [[activities.options]]
+  id = "n4-43-cold-distractor-1"
+  isCorrect = false
+  feedback = "This is 'if it's cold (as you say)', but ～ば is better for the condition."
+
+    [activities.options.choice]
+    kanji = "寒いなら、窓を閉めてください。"
+    hiragana = "さむいなら、まどをしめてください。"
+    romaji = "tbd"
+    english = "If it is cold, please close the window."
+
+  [[activities.options]]
+  id = "n4-43-cold-distractor-2"
+  isCorrect = false
+  feedback = "This is ～たら, which is also used, but ～ば is a valid alternative."
+
+    [activities.options.choice]
+    kanji = "寒かったら、窓を閉めてください。"
+    hiragana = "さむかったら、まどをしめてください。"
+    romaji = "tbd"
+    english = "If it was cold, please close the window."
+
+[[activities]]
+id = "n4-43-study-builder-2"
+type = "sentence_builder"
+prompt = 'Build_ "If you study, you will pass."'
+solutionTokenIds = [ "benkyou-sureba", "goukaku-shimasu" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "勉強すれば、合格します。"
+  hiragana = "べんきょうすれば、ごうかくします。"
+  romaji = "tbd"
+  english = "If you study, you will pass."
+
+  [[activities.tokens]]
+  id = "benkyou-sureba"
+
+    [activities.tokens.line]
+    kanji = "勉強すれば"
+    hiragana = "べんきょうすれば"
+    romaji = "tbd"
+    english = "if you study"
+
+  [[activities.tokens]]
+  id = "goukaku-shimasu"
+
+    [activities.tokens.line]
+    kanji = "合格します。"
+    hiragana = "ごうかくします。"
+    romaji = "tbd"
+    english = "will pass."
+
+[[activities]]
+id = "n4-43-free-dialogue"
+type = "dialogue_branch"
+prompt = "Discuss what to do if you are free."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "A"
+
+    [activities.nodes.line]
+    kanji = "暇であれば、どこかへ行きませんか。"
+    hiragana = "ひまであれば、どこかへいきませんか。"
+    romaji = "hima deareba , dokokahe iki masenka."
+    english = "If you are free, would you like to go somewhere?"
+
+    [[activities.nodes.choices]]
+    id = "choice-yes"
+    feedback = "Let's go!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "はい、行きましょう。"
+      hiragana = "はい、いきましょう。"
+      romaji = "hai , iki mashou."
+      english = "Yes, let's go."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-no"
+    feedback = "No problem."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "すみません、忙しいです。"
+      hiragana = "すみません、いそがしいです。"
+      romaji = "sumimasen , isogashii desu."
+      english = "Sorry, I am busy."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "B"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "わかりました。"
+    hiragana = "わかりました。"
+    romaji = "wakarimashita."
+    english = "Understood."
+
+[[grammarDetails]]
+pattern = "～ば"
+meaning = "Expresses 'if'. It is used for more formal or logical conditions."
+
+  [grammarDetails.example]
+  kanji = "安ければ、買います。"
+  hiragana = "やすければ、かいます。"
+  romaji = "tbd"
+  english = "If it is cheap, I will buy it."
+
+[[practiceLines]]
+kanji = "安ければ、買います。"
+hiragana = "やすければ、かいます。"
+romaji = "tbd"
+english = "If it is cheap, I will buy it."
+
+[[practiceLines]]
+kanji = "勉強すれば、合格します。"
+hiragana = "べんきょうすれば、ごうかくします。"
+romaji = "tbd"
+english = "If you study, you will pass."
+
+[[practiceLines]]
+kanji = "行けば、わかります。"
+hiragana = "いけば、わかります。"
+romaji = "tbd"
+english = "If you go, you will understand."
+
+[[practiceLines]]
+kanji = "食べれば、おいしいですよ。"
+hiragana = "たべれば、おいしいですよ。"
+romaji = "tbd"
+english = "If you eat it, it's delicious."
+
+[[practiceLines]]
+kanji = "飲めば、元気になります。"
+hiragana = "のめば、げんきになります。"
+romaji = "tbd"
+english = "If you drink it, you will become healthy."
+
+[[practiceLines]]
+kanji = "暑ければ、エアコンをつけましょう。"
+hiragana = "あつければ、エアコンをつけましょう。"
+romaji = "tbd"
+english = "If it is hot, let's turn on the air conditioner."
+
+[[practiceLines]]
+kanji = "寒ければ、窓を閉めてください。"
+hiragana = "さむければ、まどをしめてください。"
+romaji = "tbd"
+english = "If it is cold, please close the window."
+
+[[practiceLines]]
+kanji = "本を読めば、わかります。"
+hiragana = "ほんをよめば、わかります。"
+romaji = "tbd"
+english = "If you read the book, you will understand."
+
+[[practiceLines]]
+kanji = "会えば、話せます。"
+hiragana = "あえば、はなせます。"
+romaji = "tbd"
+english = "If you meet, you can talk."
+
+[[practiceLines]]
+kanji = "書けば、わかります。"
+hiragana = "かけば、わかります。"
+romaji = "tbd"
+english = "If you write it, you will understand."

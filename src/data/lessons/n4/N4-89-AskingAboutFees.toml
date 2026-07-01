@@ -1,0 +1,535 @@
+id = "N4-89"
+level = "N4"
+title = "Asking About Fees (料金の確認)"
+scenario = "A review of N4 grammar and vocabulary used when inquiring about costs, additional fees, discounts, and total payments."
+canDoStatements = [
+  "Use '～かかりますか' to ask about costs.",
+  "Inquire about discounts and free services.",
+  "Confirm the total amount for a payment.",
+  "Handle vocabulary related to fees and payments."
+]
+culturalNotes = [
+  "In Japan, it's polite to confirm the total amount and any additional fees (like service charges) before making a payment to avoid surprises."
+]
+grammarPoints = [ "costs/prices" ]
+
+[[vocabulary]]
+kanji = "料金"
+hiragana = "りょうきん"
+romaji = "tbd"
+english = "fee/charge"
+
+[[vocabulary]]
+kanji = "追加"
+hiragana = "ついか"
+romaji = "tbd"
+english = "addition/extra"
+
+[[vocabulary]]
+kanji = "無料"
+hiragana = "むりょう"
+romaji = "tbd"
+english = "free of charge"
+
+[[vocabulary]]
+kanji = "割引"
+hiragana = "わりびき"
+romaji = "tbd"
+english = "discount"
+
+[[vocabulary]]
+kanji = "支払い"
+hiragana = "しはらい"
+romaji = "tbd"
+english = "payment"
+
+[[vocabulary]]
+kanji = "合計"
+hiragana = "ごうけい"
+romaji = "tbd"
+english = "total"
+
+[[vocabulary]]
+kanji = "いくら"
+hiragana = "いくら"
+romaji = "tbd"
+english = "how much"
+
+[[vocabulary]]
+kanji = "込み"
+hiragana = "こみ"
+romaji = "tbd"
+english = "included"
+
+[[vocabulary]]
+kanji = "サービス"
+hiragana = "さーびす"
+romaji = "tbd"
+english = "service"
+
+[[vocabulary]]
+kanji = "確認"
+hiragana = "かくにん"
+romaji = "tbd"
+english = "confirmation"
+
+[[activities]]
+id = "n4-89-cost-choice"
+type = "multiple_choice"
+prompt = "Which sentence asks 'How much is the total?'"
+
+  [[activities.options]]
+  id = "total-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "合計はいくらですか。"
+    hiragana = "ごうけいはいくらですか。"
+    romaji = "tbd"
+    english = "How much is the total?"
+
+  [[activities.options]]
+  id = "total-distractor-1"
+  isCorrect = false
+  feedback = "While understandable, 'いくらですか' is more common for the total amount."
+
+    [activities.options.choice]
+    kanji = "合計はいくらかかりますか。"
+    hiragana = "ごうけいはいくらかかりますか。"
+    romaji = "tbd"
+    english = "How much will the total cost?"
+
+  [[activities.options]]
+  id = "total-distractor-2"
+  isCorrect = false
+  feedback = "This doesn't ask for the amount."
+
+    [activities.options.choice]
+    kanji = "合計はありますか。"
+    hiragana = "ごうけいはありますか。"
+    romaji = "tbd"
+    english = "Is there a total?"
+
+[[activities]]
+id = "n4-89-extra-builder"
+type = "sentence_builder"
+prompt = 'Build_ "Will there be an extra charge?"'
+solutionTokenIds = [ "tsuika-ryookin", "kakarimasu-ka" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "追加料金はかかりますか。"
+  hiragana = "ついかりょうきんはかかりますか。"
+  romaji = "tbd"
+  english = "Will there be an extra charge?"
+
+  [[activities.tokens]]
+  id = "tsuika-ryookin"
+
+    [activities.tokens.line]
+    kanji = "追加料金は"
+    hiragana = "ついかりょうきんは"
+    romaji = "tbd"
+    english = "extra charge (topic)"
+
+  [[activities.tokens]]
+  id = "kakarimasu-ka"
+
+    [activities.tokens.line]
+    kanji = "かかりますか。"
+    hiragana = "かかりますか。"
+    romaji = "tbd"
+    english = "does it cost?"
+
+[[activities]]
+id = "n4-89-discount-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle: 'Is there [a] discount?'"
+
+  [activities.target]
+  kanji = "割引はありますか。"
+  hiragana = "わりびきはありますか。"
+  romaji = "tbd"
+  english = "Is there a discount?"
+
+  [activities.beforeGap]
+  kanji = "割引"
+  hiragana = "わりびき"
+  romaji = "tbd"
+  english = "discount"
+
+  [activities.afterGap]
+  kanji = "はありますか。"
+  hiragana = "はありますか。"
+  romaji = "tbd"
+  english = "is there?"
+
+  [[activities.choices]]
+  id = "n4-89-sniper-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! は marks the discount as the topic."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-89-sniper-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks an object."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-89-payment-dialogue"
+type = "dialogue_branch"
+prompt = "Paying at a restaurant."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "合計はいくらですか。"
+    hiragana = "ごうけいはいくらですか。"
+    romaji = "goukei haikuradesuka."
+    english = "How much is the total?"
+
+    [[activities.nodes.choices]]
+    id = "choice-ask-card"
+    feedback = "Good question."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "カードで払えますか。"
+      hiragana = "かーどではらえますか。"
+      romaji = "kaado de harae masuka."
+      english = "Can I pay by card?"
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+    [[activities.nodes.choices]]
+    id = "choice-ask-discount"
+    feedback = "Natural inquiry."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "割引はありますか。"
+      hiragana = "わりびきはありますか。"
+      romaji = "waribiki haarimasuka."
+      english = "Is there a discount?"
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Clerk"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "はい、カードが使えます。"
+    hiragana = "はい、かーどがつかえます。"
+    romaji = "hai , kaado ga tsukae masu."
+    english = "Yes, you can use a card."
+
+[[activities]]
+id = "n4-89-total-reading"
+type = "reading_matrix"
+prompt = "Read the receipt and answer."
+
+  [[activities.passage]]
+  kanji = "合計は五千円です。"
+  hiragana = "ごうけいはごせんえんです。"
+  romaji = "tbd"
+  english = "The total is 5,000 yen."
+
+  [[activities.passage]]
+  kanji = "追加料金はかかりません。"
+  hiragana = "ついかりょうきんはかかりません。"
+  romaji = "tbd"
+  english = "There is no extra charge."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "How much is the total?"
+
+    [activities.questions.line]
+    kanji = "合計はいくらですか。"
+    hiragana = "ごうけいはいくらですか。"
+    romaji = "tbd"
+    english = "How much is the total?"
+
+    [[activities.questions.options]]
+    id = "opt-5000"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "五千円"
+      hiragana = "ごせんえん"
+      romaji = "tbd"
+      english = "5,000 yen"
+
+    [[activities.questions.options]]
+    id = "opt-zero"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "無料"
+      hiragana = "むりょう"
+      romaji = "tbd"
+      english = "Free"
+
+[[activities]]
+id = "n4-89-free-builder"
+type = "sentence_builder"
+prompt = 'Build_ "Is this free?"'
+solutionTokenIds = [ "kore-wa", "muryou-desu-ka" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "これは無料ですか。"
+  hiragana = "これはむりょうですか。"
+  romaji = "tbd"
+  english = "Is this free?"
+
+  [[activities.tokens]]
+  id = "kore-wa"
+
+    [activities.tokens.line]
+    kanji = "これは"
+    hiragana = "これは"
+    romaji = "tbd"
+    english = "this (topic)"
+
+  [[activities.tokens]]
+  id = "muryou-desu-ka"
+
+    [activities.tokens.line]
+    kanji = "無料ですか。"
+    hiragana = "むりょうですか。"
+    romaji = "tbd"
+    english = "is it free?"
+
+[[activities]]
+id = "n4-89-discount-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'There is a discount'?"
+
+  [[activities.options]]
+  id = "discount-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "割引があります。"
+    hiragana = "わりびきがあります。"
+    romaji = "tbd"
+    english = "There is a discount."
+
+  [[activities.options]]
+  id = "discount-distractor-1"
+  isCorrect = false
+  feedback = "This is a request, not a statement."
+
+    [activities.options.choice]
+    kanji = "割引をしてください。"
+    hiragana = "わりびきをしてください。"
+    romaji = "tbd"
+    english = "Please give a discount."
+
+  [[activities.options]]
+  id = "discount-distractor-2"
+  isCorrect = false
+  feedback = "This is an intention."
+
+    [activities.options.choice]
+    kanji = "割引がしたいです。"
+    hiragana = "わりびきがしたいです。"
+    romaji = "tbd"
+    english = "I want to discount."
+
+[[activities]]
+id = "n4-89-service-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle: 'Service charge [is] included.'"
+
+  [activities.target]
+  kanji = "サービス料は込みです。"
+  hiragana = "さーびすりょうはこみです。"
+  romaji = "tbd"
+  english = "The service charge is included."
+
+  [activities.beforeGap]
+  kanji = "サービス料"
+  hiragana = "さーびすりょう"
+  romaji = "tbd"
+  english = "service charge"
+
+  [activities.afterGap]
+  kanji = "は込みです。"
+  hiragana = "はこみです。"
+  romaji = "tbd"
+  english = "is included."
+
+  [[activities.choices]]
+  id = "n4-89-sniper-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! は marks the service charge as the topic."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-89-sniper-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks an object."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-89-payment-builder"
+type = "sentence_builder"
+prompt = 'Build_ "Confirm the total."'
+solutionTokenIds = [ "goukei-o", "kakunin-shite-kudasai" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "合計を確認してください。"
+  hiragana = "ごうけいをかくにんしてください。"
+  romaji = "tbd"
+  english = "Please confirm the total."
+
+  [[activities.tokens]]
+  id = "goukei-o"
+
+    [activities.tokens.line]
+    kanji = "合計を"
+    hiragana = "ごうけいを"
+    romaji = "tbd"
+    english = "the total (object)"
+
+  [[activities.tokens]]
+  id = "kakunin-shite-kudasai"
+
+    [activities.tokens.line]
+    kanji = "確認してください。"
+    hiragana = "かくにんしてください。"
+    romaji = "tbd"
+    english = "please confirm."
+
+[[activities]]
+id = "n4-89-total-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'How much does it cost?'"
+
+  [[activities.options]]
+  id = "cost-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "いくらかかりますか。"
+    hiragana = "いくらかかりますか。"
+    romaji = "tbd"
+    english = "How much does it cost?"
+
+  [[activities.options]]
+  id = "cost-distractor-1"
+  isCorrect = false
+  feedback = "While correct, 'kakarimasu ka' specifically asks for the cost of an action/service."
+
+    [activities.options.choice]
+    kanji = "いくらですか。"
+    hiragana = "いくらですか。"
+    romaji = "tbd"
+    english = "How much is it?"
+
+  [[activities.options]]
+  id = "cost-distractor-2"
+  isCorrect = false
+  feedback = "This asks about existence/amount."
+
+    [activities.options.choice]
+    kanji = "いくらありますか。"
+    hiragana = "いくらありますか。"
+    romaji = "tbd"
+    english = "How much is there?"
+
+[[grammarDetails]]
+pattern = "[Noun] + はいくらかかりますか / [Noun] + はいくらですか (costs/is how much)"
+meaning = "how much does it cost?"
+
+  [grammarDetails.example]
+  kanji = "料金はいくらかかりますか。"
+  hiragana = "りょうきんはいくらかかりますか。"
+  romaji = "tbd"
+  english = "How much is the fee?"
+
+[[practiceLines]]
+kanji = "料金はいくらかかりますか。"
+hiragana = "りょうきんはいくらかかりますか。"
+romaji = "tbd"
+english = "How much is the fee?"
+
+[[practiceLines]]
+kanji = "合計はいくらですか。"
+hiragana = "ごうけいはいくらですか。"
+romaji = "tbd"
+english = "How much is the total?"
+
+[[practiceLines]]
+kanji = "追加料金はかかりますか。"
+hiragana = "ついかりょうきんはかかりますか。"
+romaji = "tbd"
+english = "Will there be an extra charge?"
+
+[[practiceLines]]
+kanji = "割引はありますか。"
+hiragana = "わりびきはありますか。"
+romaji = "tbd"
+english = "Is there a discount?"
+
+[[practiceLines]]
+kanji = "これは無料ですか。"
+hiragana = "これはむりょうですか。"
+romaji = "tbd"
+english = "Is this free?"
+
+[[practiceLines]]
+kanji = "支払いはカードでできますか。"
+hiragana = "しはらいはかーどでできますか。"
+romaji = "tbd"
+english = "Can I pay by card?"
+
+[[practiceLines]]
+kanji = "サービス料は込みですか。"
+hiragana = "さーびすりょうはこみですか。"
+romaji = "tbd"
+english = "Is the service charge included?"
+
+[[practiceLines]]
+kanji = "合計を確認してください。"
+hiragana = "ごうけいをかくにんしてください。"
+romaji = "tbd"
+english = "Please confirm the total."
+
+[[practiceLines]]
+kanji = "追加でお願いします。"
+hiragana = "ついかでおねがいします。"
+romaji = "tbd"
+english = "An extra, please."
+
+[[practiceLines]]
+kanji = "割引があります。"
+hiragana = "わりびきがあります。"
+romaji = "tbd"
+english = "There is a discount."

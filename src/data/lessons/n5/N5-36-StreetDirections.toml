@@ -1,0 +1,541 @@
+id = "N5-36"
+level = "N5"
+title = "Street Directions (道案内の基本)"
+scenario = "You are asking for or giving simple directions on the street."
+canDoStatements = [
+  "Understand basic direction words.",
+  "Give simple directional instructions."
+]
+culturalNotes = [
+  "When giving directions, it is polite to use \"～てください\" (please do...) to make the instruction sound like a helpful suggestion rather than a command."
+]
+grammarPoints = [ "～に曲がります" ]
+
+[[vocabulary]]
+kanji = "右"
+hiragana = "みぎ"
+romaji = "migi"
+english = "right"
+
+[[vocabulary]]
+kanji = "左"
+hiragana = "ひだり"
+romaji = "hidari"
+english = "left"
+
+[[vocabulary]]
+kanji = "まっすぐ"
+hiragana = "まっすぐ"
+romaji = "massugu"
+english = "straight"
+
+[[vocabulary]]
+kanji = "角"
+hiragana = "かど"
+romaji = "kaku"
+english = "corner"
+
+[[vocabulary]]
+kanji = "信号"
+hiragana = "しんごう"
+romaji = "shingou"
+english = "traffic light"
+
+[[vocabulary]]
+kanji = "道"
+hiragana = "みち"
+romaji = "michi"
+english = "road/way"
+
+[[activities]]
+id = "n5-36-direction-sentence-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "Turn right at the corner of the signal."'
+solutionTokenIds = [
+  "n5-36-tok-shingou",
+  "n5-36-tok-no",
+  "n5-36-tok-kado",
+  "n5-36-tok-wo",
+  "n5-36-tok-migi",
+  "n5-36-tok-ni",
+  "n5-36-tok-magarimasu"
+]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "信号の角を右に曲がります。"
+  hiragana = "しんごうのかどをみぎにまがります。"
+  romaji = "shingou no kaku wo migi ni magari masu."
+  english = "Turn right at the corner of the signal."
+
+  [[activities.tokens]]
+  id = "n5-36-tok-shingou"
+
+    [activities.tokens.line]
+    kanji = "信号"
+    hiragana = "しんごう"
+    romaji = "shingou"
+    english = "signal"
+
+  [[activities.tokens]]
+  id = "n5-36-tok-no"
+
+    [activities.tokens.line]
+    kanji = "の"
+    hiragana = "の"
+    romaji = "no"
+    english = "possessive particle"
+
+  [[activities.tokens]]
+  id = "n5-36-tok-kado"
+
+    [activities.tokens.line]
+    kanji = "角"
+    hiragana = "かど"
+    romaji = "kaku"
+    english = "corner"
+
+  [[activities.tokens]]
+  id = "n5-36-tok-wo"
+
+    [activities.tokens.line]
+    kanji = "を"
+    hiragana = "を"
+    romaji = "wo"
+    english = "object particle"
+
+  [[activities.tokens]]
+  id = "n5-36-tok-migi"
+
+    [activities.tokens.line]
+    kanji = "右"
+    hiragana = "みぎ"
+    romaji = "migi"
+    english = "right"
+
+  [[activities.tokens]]
+  id = "n5-36-tok-ni"
+
+    [activities.tokens.line]
+    kanji = "に"
+    hiragana = "に"
+    romaji = "ni"
+    english = "direction particle"
+
+  [[activities.tokens]]
+  id = "n5-36-tok-magarimasu"
+
+    [activities.tokens.line]
+    kanji = "曲がります"
+    hiragana = "まがります"
+    romaji = "magari masu"
+    english = "turn"
+
+[[activities]]
+id = "n5-36-right-turn-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "Please turn right."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "右に曲がってください。"
+  hiragana = "みぎにまがってください。"
+  romaji = "migi ni magatsu tekudasai."
+  english = "Please turn right."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "右に"
+    hiragana = "みぎに"
+    romaji = "migi ni"
+    english = "to the right"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "曲がって"
+    hiragana = "まがって"
+    romaji = "magatsu te"
+    english = "turn (te-form)"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "ください"
+    hiragana = "ください"
+    romaji = "kudasai"
+    english = "please"
+
+[[activities]]
+id = "n5-36-left-turn-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "Please turn left."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "左に曲がってください。"
+  hiragana = "ひだりにまがってください。"
+  romaji = "hidari ni magatsu tekudasai."
+  english = "Please turn left."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "左に"
+    hiragana = "ひだりに"
+    romaji = "hidari ni"
+    english = "to the left"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "曲がって"
+    hiragana = "まがって"
+    romaji = "magatsu te"
+    english = "turn (te-form)"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "ください"
+    hiragana = "ください"
+    romaji = "kudasai"
+    english = "please"
+
+[[activities]]
+id = "n5-36-corner-right-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "Turn right at the corner."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "角を右に曲がります。"
+    hiragana = "かどをみぎにまがります。"
+    romaji = "kaku wo migi ni magari masu."
+    english = "Turn right at the corner."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "角に右を曲がります。"
+    hiragana = "かどにみぎをまがります。"
+    romaji = "kaku ni migi wo magari masu."
+    english = "Turn right to the corner."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "右に曲がる角。"
+    hiragana = "みぎにまがるかど。"
+    romaji = "migi ni magaru kaku."
+    english = "A corner where you turn right."
+
+[[activities]]
+id = "n5-36-corner-left-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "Turn left at the corner."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "角を左に曲がります。"
+    hiragana = "かどをひだりにまがります。"
+    romaji = "kaku wo hidari ni magari masu."
+    english = "Turn left at the corner."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "角に左を曲がります。"
+    hiragana = "かどにひだりをまがります。"
+    romaji = "kaku ni hidari wo magari masu."
+    english = "Turn left to the corner."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "左に曲がる角。"
+    hiragana = "ひだりにまがるかど。"
+    romaji = "hidari ni magaru kaku."
+    english = "A corner where you turn left."
+
+[[activities]]
+id = "n5-36-straight-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "Go straight."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "まっすぐ行きます。"
+    hiragana = "まっすぐいきます。"
+    romaji = "massugu iki masu."
+    english = "Go straight."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "右に曲がります。"
+    hiragana = "みぎにまがります。"
+    romaji = "migi ni magari masu."
+    english = "Turn right."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "左に曲がります。"
+    hiragana = "ひだりにまがります。"
+    romaji = "hidari ni magari masu."
+    english = "Turn left."
+
+[[activities]]
+id = "n5-36-right-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "Turn right."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "右に曲がります。"
+    hiragana = "みぎにまがります。"
+    romaji = "migi ni magari masu."
+    english = "Turn right."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "左に曲がります。"
+    hiragana = "ひだりにまがります。"
+    romaji = "hidari ni magari masu."
+    english = "Turn left."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "まっすぐ行きます。"
+    hiragana = "まっすぐいきます。"
+    romaji = "massugu iki masu."
+    english = "Go straight."
+
+[[activities]]
+id = "n5-36-left-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "Turn left."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "左に曲がります。"
+    hiragana = "ひだりにまがります。"
+    romaji = "hidari ni magari masu."
+    english = "Turn left."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "右に曲がります。"
+    hiragana = "みぎにまがります。"
+    romaji = "migi ni magari masu."
+    english = "Turn right."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "まっすぐ行きます。"
+    hiragana = "まっすぐいきます。"
+    romaji = "massugu iki masu."
+    english = "Go straight."
+
+[[activities]]
+id = "n5-36-signal-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "Turn at the signal."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "信号で曲がります。"
+  hiragana = "しんごうでまがります。"
+  romaji = "shingou de magari masu."
+  english = "Turn at the signal."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "信号で"
+    hiragana = "しんごうで"
+    romaji = "shingou de"
+    english = "at the signal"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "曲がります"
+    hiragana = "まがります"
+    romaji = "magari masu"
+    english = "turn."
+
+[[activities]]
+id = "n5-36-road-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "Go straight on the road."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "道をまっすぐ行きます。"
+    hiragana = "みちをまっすぐいきます。"
+    romaji = "michi womassugu iki masu."
+    english = "Go straight on the road."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = 'Incorrect. Use "を" for the path/way.'
+
+    [activities.options.choice]
+    kanji = "道にまっすぐ行きます。"
+    hiragana = "みちにまっすぐいきます。"
+    romaji = "michi nimassugu iki masu."
+    english = "Go straight to the road. (Incorrect particle)"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "道がまっすぐ行きます。"
+    hiragana = "みちがまっすぐいきます。"
+    romaji = "michi gamassugu iki masu."
+    english = "The road goes straight. (Not a command/instruction)"
+
+[[grammarDetails]]
+pattern = "～に曲がります"
+meaning = 'Indicates the direction of a turn using the particle "ni".'
+
+  [grammarDetails.example]
+  kanji = "右に曲がります。"
+  hiragana = "みぎにまがります。"
+  romaji = "migi ni magari masu."
+  english = "Turn right."
+
+[[practiceLines]]
+kanji = "信号の角を左に曲がります。"
+hiragana = "しんごうのかどをひだりにまがります。"
+romaji = "shingou no kaku wo hidari ni magari masu."
+english = "Turn left at the traffic light corner."
+
+[[practiceLines]]
+kanji = "まっすぐ行きます。"
+hiragana = "まっすぐいきます。"
+romaji = "massugu iki masu."
+english = "Go straight."
+
+[[practiceLines]]
+kanji = "右に曲がってください。"
+hiragana = "みぎにまがってください。"
+romaji = "migi ni magatsu tekudasai."
+english = "Please turn right."
+
+[[practiceLines]]
+kanji = "左に曲がってください。"
+hiragana = "ひだりにまがってください。"
+romaji = "hidari ni magatsu tekudasai."
+english = "Please turn left."
+
+[[practiceLines]]
+kanji = "角を右に曲がります。"
+hiragana = "かどをみぎにまがります。"
+romaji = "kaku wo migi ni magari masu."
+english = "Turn right at the corner."
+
+[[practiceLines]]
+kanji = "角を左に曲がります。"
+hiragana = "かどをひだりにまがります。"
+romaji = "kaku wo hidari ni magari masu."
+english = "Turn left at the corner."
+
+[[practiceLines]]
+kanji = "道をまっすぐ行きます。"
+hiragana = "みちをまっすぐいきます。"
+romaji = "michi womassugu iki masu."
+english = "Go straight on the road."
+
+[[practiceLines]]
+kanji = "右に曲がります。"
+hiragana = "みぎにまがります。"
+romaji = "migi ni magari masu."
+english = "Turn right."
+
+[[practiceLines]]
+kanji = "左に曲がります。"
+hiragana = "ひだりにまがります。"
+romaji = "hidari ni magari masu."
+english = "Turn left."
+
+[[practiceLines]]
+kanji = "まっすぐ行きます。"
+hiragana = "まっすぐいきます。"
+romaji = "massugu iki masu."
+english = "Go straight."

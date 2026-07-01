@@ -1,0 +1,830 @@
+id = "N5-01"
+level = "N5"
+title = "Self-Introductions (自己紹介)"
+scenario = "A first classroom or workplace introduction where the learner gives a simple identity statement."
+canDoStatements = [
+  "Say your role using ～は～です.",
+  "Recognize ～も when another person shares the same role."
+]
+culturalNotes = [ "Short self-introductions often close with よろしく." ]
+grammarPoints = [ "～は～です", "～も" ]
+
+[[vocabulary]]
+kanji = "私"
+hiragana = "わたし"
+romaji = "watashi"
+english = "I; me"
+
+[[vocabulary]]
+kanji = "名前"
+hiragana = "なまえ"
+romaji = "namae"
+english = "name"
+
+[[vocabulary]]
+kanji = "出身"
+hiragana = "しゅっしん"
+romaji = "shusshin"
+english = "hometown; origin"
+
+[[vocabulary]]
+kanji = "会社員"
+hiragana = "かいしゃいん"
+romaji = "kaishain"
+english = "company employee"
+
+[[vocabulary]]
+kanji = "学生"
+hiragana = "がくせい"
+romaji = "gakusei"
+english = "student"
+
+[[vocabulary]]
+kanji = "よろしく"
+hiragana = "よろしく"
+romaji = "yoroshiku"
+english = "nice to meet you"
+
+[[vocabulary]]
+kanji = "先生"
+hiragana = "せんせい"
+romaji = "sensei"
+english = "teacher"
+
+[[vocabulary]]
+kanji = "彼"
+hiragana = "かれ"
+romaji = "kare"
+english = "he"
+
+[[vocabulary]]
+kanji = "彼女"
+hiragana = "かのじょ"
+romaji = "kanojo"
+english = "she"
+
+[[vocabulary]]
+kanji = "田中"
+hiragana = "たなか"
+romaji = "tanaka"
+english = "Tanaka (name)"
+
+[[vocabulary]]
+kanji = "ケン"
+hiragana = "けん"
+romaji = "ken"
+english = "Ken (name)"
+
+[[vocabulary]]
+kanji = "はじめまして"
+hiragana = "はじめまして"
+romaji = "hajimemashite"
+english = "nice to meet you (first time)"
+
+[[activities]]
+id = "n5-01-international-student-builder"
+type = "sentence_builder"
+prompt = "I am an international student."
+solutionTokenIds = [ "topic-watashi-wa", "international-student", "polite-copula" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "私は留学生です。"
+  hiragana = "わたしはりゅうがくせいです。"
+  romaji = "watashi ha ryuugakusei desu."
+  english = "I am an international student."
+
+  [[activities.tokens]]
+  id = "topic-watashi-wa"
+
+    [activities.tokens.line]
+    kanji = "私は"
+    hiragana = "わたしは"
+    romaji = "watashi ha"
+    english = "I am"
+
+  [[activities.tokens]]
+  id = "international-student"
+
+    [activities.tokens.line]
+    kanji = "留学生"
+    hiragana = "りゅうがくせい"
+    romaji = "ryuugakusei"
+    english = "international student"
+
+  [[activities.tokens]]
+  id = "polite-copula"
+
+    [activities.tokens.line]
+    kanji = "です。"
+    hiragana = "です。"
+    romaji = "desu."
+    english = "am"
+
+  [[activities.tokens]]
+  id = "also-student"
+
+    [activities.tokens.line]
+    kanji = "学生も"
+    hiragana = "がくせいも"
+    romaji = "gakusei mo"
+    english = "student also"
+
+[[activities]]
+id = "n5-01-role-student-choice"
+type = "multiple_choice"
+prompt = "Choose the sentence that says “I am a student.”"
+
+  [[activities.options]]
+  id = "n5-01-role-student-choice-correct"
+  isCorrect = true
+  feedback = "Correct. は marks 私 as the topic, and 学生です identifies the role politely."
+
+    [activities.options.choice]
+    kanji = "私は学生です。"
+    hiragana = "わたしはがくせいです。"
+    romaji = "watashi ha gakusei desu."
+    english = "I am a student."
+
+  [[activities.options]]
+  id = "n5-01-role-student-choice-distractor-1"
+  isCorrect = false
+  feedback = "も means also, and 会社員 changes the role."
+
+    [activities.options.choice]
+    kanji = "私も会社員です。"
+    hiragana = "わたしもかいしゃいんです。"
+    romaji = "watashi mo kaishain desu."
+    english = "I am also a company employee."
+
+  [[activities.options]]
+  id = "n5-01-role-student-choice-distractor-2"
+  isCorrect = false
+  feedback = "名前 is name, so this mixes the topic with the role."
+
+    [activities.options.choice]
+    kanji = "名前は学生です。"
+    hiragana = "なまえはがくせいです。"
+    romaji = "namae ha gakusei desu."
+    english = "The name is student."
+
+  [activities.listeningCue]
+  kanji = "私は学生です。"
+  hiragana = "わたしはがくせいです。"
+  romaji = "watashi ha gakusei desu."
+  english = "I am a student."
+
+[[activities]]
+id = "n5-01-also-role-choice"
+type = "multiple_choice"
+prompt = "Choose the sentence that naturally says “I am also from Mexico.”"
+
+  [[activities.options]]
+  id = "n5-01-also-role-choice-correct"
+  isCorrect = true
+  feedback = "Correct. も replaces は when adding “also” to the topic."
+
+    [activities.options.choice]
+    kanji = "私もメキシコ出身です。"
+    hiragana = "わたしもめきしこしゅっしんです。"
+    romaji = "watashi mo mekishiko shusshin desu."
+    english = "I am also from Mexico."
+
+  [[activities.options]]
+  id = "n5-01-also-role-choice-distractor-1"
+  isCorrect = false
+  feedback = "Putting も after メキシコ sounds like Mexico is the added item, not the speaker."
+
+    [activities.options.choice]
+    kanji = "私はメキシコも出身です。"
+    hiragana = "わたしはめきしこもしゅっしんです。"
+    romaji = "watashi ha mekishiko mo shusshin desu."
+    english = "I am Mexico also from."
+
+  [[activities.options]]
+  id = "n5-01-also-role-choice-distractor-2"
+  isCorrect = false
+  feedback = "This uses 名前, so it talks about a name rather than origin."
+
+    [activities.options.choice]
+    kanji = "私の名前もメキシコです。"
+    hiragana = "わたしのなまえもめきしこです。"
+    romaji = "watashi no namae mo mekishiko desu."
+    english = "My name is also Mexico."
+
+  [activities.listeningCue]
+  kanji = "私もメキシコ出身です。"
+  hiragana = "わたしもめきしこしゅっしんです。"
+  romaji = "watashi mo mekishiko shusshin desu."
+  english = "I am also from Mexico."
+
+[[activities]]
+id = "n5-01-name-ana-builder"
+type = "sentence_builder"
+prompt = "Build_ “My name is Ana.”"
+solutionTokenIds = [
+  "n5-01-name-watashi-no",
+  "n5-01-name-namae-wa",
+  "n5-01-name-ana-desu"
+]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "私の名前はアナです。"
+  hiragana = "わたしのなまえはあなです。"
+  romaji = "watashi no namae ha ana desu."
+  english = "My name is Ana."
+
+  [[activities.tokens]]
+  id = "n5-01-name-watashi-no"
+
+    [activities.tokens.line]
+    kanji = "私の"
+    hiragana = "わたしの"
+    romaji = "watashi no"
+    english = "my"
+
+  [[activities.tokens]]
+  id = "n5-01-name-namae-wa"
+
+    [activities.tokens.line]
+    kanji = "名前は"
+    hiragana = "なまえは"
+    romaji = "namae ha"
+    english = "name is"
+
+  [[activities.tokens]]
+  id = "n5-01-name-ana-desu"
+
+    [activities.tokens.line]
+    kanji = "アナです。"
+    hiragana = "あなです。"
+    romaji = "ana desu."
+    english = "Ana."
+
+  [[activities.tokens]]
+  id = "n5-01-name-mo-distractor"
+
+    [activities.tokens.line]
+    kanji = "名前も"
+    hiragana = "なまえも"
+    romaji = "namae mo"
+    english = "name also"
+
+[[activities]]
+id = "n5-01-teacher-choice"
+type = "multiple_choice"
+prompt = "Choose the sentence that says “I am a teacher.”"
+
+  [[activities.options]]
+  id = "n5-01-teacher-correct"
+  isCorrect = true
+  feedback = "Correct! 先生 means teacher."
+
+    [activities.options.choice]
+    kanji = "私は先生です。"
+    hiragana = "わたしはせんせいです。"
+    romaji = "watashi ha sensei desu."
+    english = "I am a teacher."
+
+  [[activities.options]]
+  id = "n5-01-teacher-distractor-1"
+  isCorrect = false
+  feedback = "This says student, not teacher."
+
+    [activities.options.choice]
+    kanji = "私は学生です。"
+    hiragana = "わたしはがくせいです。"
+    romaji = "watashi ha gakusei desu."
+    english = "I am a student."
+
+  [[activities.options]]
+  id = "n5-01-teacher-distractor-2"
+  isCorrect = false
+  feedback = "This reverses the subject and the person."
+
+    [activities.options.choice]
+    kanji = "先生は私です。"
+    hiragana = "せんせいはわたしです。"
+    romaji = "sensei ha watashi desu."
+    english = "The teacher is me."
+
+[[activities]]
+id = "n5-01-mexico-origin-builder"
+type = "sentence_builder"
+prompt = "Build_ My origin is Mexico."
+solutionTokenIds = [ "origin-shusshin-wa", "mexico", "copula" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "出身はメキシコです。"
+  hiragana = "しゅっしんはめきしこです。"
+  romaji = "shusshin ha mekishiko desu."
+  english = "My origin is Mexico."
+
+  [[activities.tokens]]
+  id = "origin-shusshin-wa"
+
+    [activities.tokens.line]
+    kanji = "出身は"
+    hiragana = "しゅっしんは"
+    romaji = "shusshin ha"
+    english = "origin is"
+
+  [[activities.tokens]]
+  id = "mexico"
+
+    [activities.tokens.line]
+    kanji = "メキシコ"
+    hiragana = "めきしこ"
+    romaji = "mekishiko"
+    english = "Mexico"
+
+  [[activities.tokens]]
+  id = "copula"
+
+    [activities.tokens.line]
+    kanji = "です。"
+    hiragana = "です。"
+    romaji = "desu."
+    english = "is"
+
+[[activities]]
+id = "n5-01-topic-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle."
+
+  [activities.target]
+  kanji = "私は学生です。"
+  hiragana = "わたしはがくせいです。"
+  romaji = "watashi ha gakusei desu."
+  english = "I am a student."
+
+  [activities.beforeGap]
+  kanji = "私"
+  hiragana = "わたし"
+  romaji = "watashi"
+  english = "I"
+
+  [activities.afterGap]
+  kanji = "学生です。"
+  hiragana = "がくせいです。"
+  romaji = "gakusei desu."
+  english = "am a student"
+
+  [[activities.choices]]
+  id = "sniper-wa"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! は marks the topic."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "sniper-ga"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject, but は is more natural for a simple introduction."
+  feedback = "Not quite."
+
+  [[activities.choices]]
+  id = "sniper-o"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is used for direct objects."
+  feedback = "Try again."
+
+[[activities]]
+id = "n5-01-also-employee-choice"
+type = "multiple_choice"
+prompt = "Choose the sentence that says “He is also a company employee.”"
+
+  [[activities.options]]
+  id = "n5-01-also-emp-correct"
+  isCorrect = true
+  feedback = 'Correct! も replaces は to mean "also".'
+
+    [activities.options.choice]
+    kanji = "彼も会社員です。"
+    hiragana = "かれもかいしゃいんです。"
+    romaji = "kare mo kaishain desu."
+    english = "He is also a company employee."
+
+  [[activities.options]]
+  id = "n5-01-also-emp-distractor-1"
+  isCorrect = false
+  feedback = 'This is missing the "also" part.'
+
+    [activities.options.choice]
+    kanji = "彼は会社員です。"
+    hiragana = "かれはかいしゃいんです。"
+    romaji = "kareha kaishain desu."
+    english = "He is a company employee."
+
+  [[activities.options]]
+  id = "n5-01-also-emp-distractor-2"
+  isCorrect = false
+  feedback = "This uses the wrong role (student instead of company employee)."
+
+    [activities.options.choice]
+    kanji = "彼も学生です。"
+    hiragana = "かれもがくせいです。"
+    romaji = "kare mo gakusei desu."
+    english = "He is also a student."
+
+[[activities]]
+id = "n5-01-name-builder"
+type = "sentence_builder"
+prompt = "Build_  My name is Ken."
+solutionTokenIds = [ "watashi-no", "namae-wa", "ken", "desu" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "私の名前はケンです。"
+  hiragana = "わたしのなまえはけんですです。"
+  romaji = "watashi no namae ha ken desu."
+  english = "My name is Ken."
+
+  [[activities.tokens]]
+  id = "watashi-no"
+
+    [activities.tokens.line]
+    kanji = "私の"
+    hiragana = "わたしの"
+    romaji = "watashi no"
+    english = "my"
+
+  [[activities.tokens]]
+  id = "namae-wa"
+
+    [activities.tokens.line]
+    kanji = "名前は"
+    hiragana = "なまえは"
+    romaji = "namae ha"
+    english = "name is"
+
+  [[activities.tokens]]
+  id = "ken"
+
+    [activities.tokens.line]
+    kanji = "ケン"
+    hiragana = "けん"
+    romaji = "ken"
+    english = "Ken"
+
+  [[activities.tokens]]
+  id = "desu"
+
+    [activities.tokens.line]
+    kanji = "です。"
+    hiragana = "です。"
+    romaji = "desu."
+    english = "is"
+
+[[activities]]
+id = "n5-01-origin-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle."
+
+  [activities.target]
+  kanji = "出身は日本です。"
+  hiragana = "しゅっしんはにほんです。"
+  romaji = "shusshin ha nippon desu."
+  english = "My origin is Japan."
+
+  [activities.beforeGap]
+  kanji = "出身"
+  hiragana = "しゅっしん"
+  romaji = "shusshin"
+  english = "origin"
+
+  [activities.afterGap]
+  kanji = "日本です。"
+  hiragana = "にほんです。"
+  romaji = "nippon desu."
+  english = "is Japan"
+
+  [[activities.choices]]
+  id = "sniper-origin-wa"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! は marks the topic."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "sniper-origin-mo"
+  particle = "も"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = 'も would mean "Origin is ALSO Japan", which is grammatically okay but less standard for a basic statement.'
+  feedback = "Not quite."
+
+  [[activities.choices]]
+  id = "sniper-origin-o"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is for direct objects."
+  feedback = "Try again."
+
+[[activities]]
+id = "n5-01-also-student-builder"
+type = "sentence_builder"
+prompt = "Build_  I am also a student."
+solutionTokenIds = [ "watashi-mo", "gakusei", "desu" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "私も学生です。"
+  hiragana = "わたしもがくせいです。"
+  romaji = "watashi mo gakusei desu."
+  english = "I am also a student."
+
+  [[activities.tokens]]
+  id = "watashi-mo"
+
+    [activities.tokens.line]
+    kanji = "私も"
+    hiragana = "わたしも"
+    romaji = "watashi mo"
+    english = "I also"
+
+  [[activities.tokens]]
+  id = "gakusei"
+
+    [activities.tokens.line]
+    kanji = "学生"
+    hiragana = "がくせい"
+    romaji = "gakusei"
+    english = "student"
+
+  [[activities.tokens]]
+  id = "desu"
+
+    [activities.tokens.line]
+    kanji = "です。"
+    hiragana = "です。"
+    romaji = "desu."
+    english = "am"
+
+[[activities]]
+id = "n5-01-intro-dialogue"
+type = "dialogue_branch"
+prompt = "Introduce yourself to a new classmate."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "Classmate"
+
+    [activities.nodes.line]
+    kanji = "こんにちは！"
+    hiragana = "こんにちは！"
+    romaji = "konnichiha!"
+    english = "Hello!"
+
+    [[activities.nodes.choices]]
+    id = "choice-polite"
+    feedback = "Polite and natural."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "はじめまして。私はアナです。"
+      hiragana = "はじめまして。わたしはあなです。"
+      romaji = "hajimemashite. watashi ha ana desu."
+      english = "Nice to meet you. I am Ana."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+    [[activities.nodes.choices]]
+    id = "choice-casual"
+    feedback = "Too casual for a first meeting."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "やあ！アナだよ。"
+      hiragana = "やあ！あなだよ。"
+      romaji = "yaa! ana dayo."
+      english = "Hi! I'm Ana."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = -1
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Classmate"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "よろしくお願いします。"
+    hiragana = "よろしくおねがいします。"
+    romaji = "yoroshikuo negai shimasu."
+    english = "Nice to meet you."
+
+[[activities]]
+id = "n5-01-reading-intro"
+type = "reading_matrix"
+prompt = "Read the passage and answer the question."
+
+  [[activities.passage]]
+  kanji = "私はアナです。"
+  hiragana = "わたしはあなです。"
+  romaji = "watashi ha ana desu."
+  english = "I am Ana."
+
+  [[activities.passage]]
+  kanji = "メキシコ出身です。"
+  hiragana = "めきしこしゅっしんです。"
+  romaji = "mekishiko shusshin desu."
+  english = "I am from Mexico."
+
+  [[activities.passage]]
+  kanji = "学生です。"
+  hiragana = "がくせいです。"
+  romaji = "gakusei desu."
+  english = "I am a student."
+
+  [[activities.passage]]
+  kanji = "よろしく。"
+  hiragana = "よろしく。"
+  romaji = "yoroshiku."
+  english = "Nice to meet you."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "Where is Ana from?"
+
+    [activities.questions.line]
+    kanji = "アナの出身はどこですか。"
+    hiragana = "あなのしゅっしんはどこですか。"
+    romaji = "ana no shusshin hadokodesuka."
+    english = "Where is Ana's origin?"
+
+    [[activities.questions.options]]
+    id = "opt-mexico"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "メキシコ"
+      hiragana = "めきしこ"
+      romaji = "mekishiko"
+      english = "Mexico"
+
+    [[activities.questions.options]]
+    id = "opt-japan"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "日本"
+      hiragana = "にほん"
+      romaji = "nippon"
+      english = "Japan"
+
+    [[activities.questions.options]]
+    id = "opt-usa"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "アメリカ"
+      hiragana = "あめりか"
+      romaji = "amerika"
+      english = "USA"
+
+[[activities]]
+id = "n5-01-role-choice"
+type = "multiple_choice"
+prompt = "Choose the sentence that says “Tanaka-san is a company employee.”"
+
+  [[activities.options]]
+  id = "n5-01-role-choice-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "田中さんは会社員です。"
+    hiragana = "たなかさんはかいしゃいんです。"
+    romaji = "tanaka sanha kaishain desu."
+    english = "Tanaka-san is a company employee."
+
+  [[activities.options]]
+  id = "n5-01-role-choice-distractor-1"
+  isCorrect = false
+  feedback = 'This says "also".'
+
+    [activities.options.choice]
+    kanji = "田中さんも会社員です。"
+    hiragana = "たなかさんもかいしゃいんです。"
+    romaji = "tanaka sanmo kaishain desu."
+    english = "Tanaka-san is also a company employee."
+
+  [[activities.options]]
+  id = "n5-01-role-choice-distractor-2"
+  isCorrect = false
+  feedback = "This uses the wrong role."
+
+    [activities.options.choice]
+    kanji = "田中さんは学生です。"
+    hiragana = "たなかさんはがくせいです。"
+    romaji = "tanaka sanha gakusei desu."
+    english = "Tanaka-san is a student."
+
+[[grammarDetails]]
+pattern = "～は～です"
+meaning = "Marks the topic and identifies it politely."
+
+  [grammarDetails.example]
+  kanji = "私は学生です。"
+  hiragana = "わたしはがくせいです。"
+  romaji = "watashi ha gakusei desu."
+  english = "I am a student."
+
+[[grammarDetails]]
+pattern = "～も"
+meaning = "Adds “also” to show shared information."
+
+  [grammarDetails.example]
+  kanji = "私も学生です。"
+  hiragana = "わたしもがくせいです。"
+  romaji = "watashi mo gakusei desu."
+  english = "I am also a student."
+
+[[practiceLines]]
+kanji = "私の名前はアナです。"
+hiragana = "わたしのなまえはあなです。"
+romaji = "watashi no namae ha ana desu."
+english = "My name is Ana."
+
+[[practiceLines]]
+kanji = "出身はメキシコです。"
+hiragana = "しゅっしんはめきしこです。"
+romaji = "shusshin ha mekishiko desu."
+english = "My hometown is Mexico."
+
+[[practiceLines]]
+kanji = "私は先生です。"
+hiragana = "わたしはせんせいです。"
+romaji = "watashi ha sensei desu."
+english = "I am a teacher."
+
+[[practiceLines]]
+kanji = "田中さんも学生です。"
+hiragana = "たなかさんもがくせいです。"
+romaji = "tanaka sanmo gakusei desu."
+english = "Tanaka-san is also a student."
+
+[[practiceLines]]
+kanji = "出身はアメリカです。"
+hiragana = "しゅっしんはあめりかです。"
+romaji = "shusshin ha amerika desu."
+english = "My hometown is America."
+
+[[practiceLines]]
+kanji = "私も会社員です。"
+hiragana = "わたしもかいしゃいんです。"
+romaji = "watashi mo kaishain desu."
+english = "I am also a company employee."
+
+[[practiceLines]]
+kanji = "名前はケンです。"
+hiragana = "なまえはけんですです。"
+romaji = "namae ha ken desu."
+english = "My name is Ken."
+
+[[practiceLines]]
+kanji = "彼は学生です。"
+hiragana = "かれはがくせいです。"
+romaji = "kareha gakusei desu."
+english = "He is a student."
+
+[[practiceLines]]
+kanji = "彼女は会社員です。"
+hiragana = "かのじょはかいしゃいんです。"
+romaji = "kanojo ha kaishain desu."
+english = "She is a company employee."
+
+[[practiceLines]]
+kanji = "私の出身は日本です。"
+hiragana = "わたしのしゅっしんはにほんです。"
+romaji = "watashi no shusshin ha nippon desu."
+english = "My hometown is Japan."
+
+[[practiceLines]]
+kanji = "アナさんも学生です。"
+hiragana = "あなさんもがくせいです。"
+romaji = "ana sanmo gakusei desu."
+english = "Ana-san is also a student."
+
+[[practiceLines]]
+kanji = "よろしくお願いします。"
+hiragana = "よろしくおねがいします。"
+romaji = "yoroshikuo negai shimasu."
+english = "Nice to meet you (polite)."

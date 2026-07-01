@@ -1,0 +1,839 @@
+id = "N5-27"
+level = "N5"
+title = "Lunch Ordering (昼ごはんの注文)"
+scenario = "Ordering food at a restaurant or cafe."
+canDoStatements = [
+  "Use \"～をお願いします\" to request something.",
+  "Ask for the price using \"いくらですか\"."
+]
+culturalNotes = [
+  "In Japan, it is common to say \"onegaishimasu\" when placing an order or asking for service."
+]
+
+[[vocabulary]]
+kanji = "注文"
+hiragana = "ちゅうもん"
+romaji = "chuumon"
+english = "order"
+
+[[vocabulary]]
+kanji = "メニュー"
+hiragana = "めにゅー"
+romaji = "menyuu"
+english = "menu"
+
+[[vocabulary]]
+kanji = "お願いします"
+hiragana = "おねがいします"
+romaji = "o negai shimasu"
+english = "please"
+
+[[vocabulary]]
+kanji = "これ"
+hiragana = "これ"
+romaji = "kore"
+english = "this"
+
+[[vocabulary]]
+kanji = "いくら"
+hiragana = "いくら"
+romaji = "ikura"
+english = "how much"
+
+[[vocabulary]]
+kanji = "昼ごはん"
+hiragana = "ひるごはん"
+romaji = "hiru gohan"
+english = "lunch"
+
+[[vocabulary]]
+kanji = "水"
+hiragana = "みず"
+romaji = "mizu"
+english = "water"
+
+[[vocabulary]]
+kanji = "お茶"
+hiragana = "おちゃ"
+romaji = "o cha"
+english = "tea"
+
+[[vocabulary]]
+kanji = "ラーメン"
+hiragana = "らーめん"
+romaji = "raamen"
+english = "ramen"
+
+[[vocabulary]]
+kanji = "弁当"
+hiragana = "べんとう"
+romaji = "bentou"
+english = "lunch box"
+
+[[vocabulary]]
+kanji = "会計"
+hiragana = "かいけい"
+romaji = "kaikei"
+english = "bill/check"
+
+[[vocabulary]]
+kanji = "食べる"
+hiragana = "たべる"
+romaji = "tabe ru"
+english = "to eat"
+
+[[vocabulary]]
+kanji = "飲む"
+hiragana = "のむ"
+romaji = "nomu"
+english = "to drink"
+
+[[activities]]
+id = "n5-27-order-choice"
+type = "multiple_choice"
+prompt = 'How do you say "This, please" when ordering?'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = 'Correct! "～をお願いします" is the standard way to make a request.'
+
+    [activities.options.choice]
+    kanji = "これをお願いします。"
+    hiragana = "これをおねがいします。"
+    romaji = "korewoo negai shimasu."
+    english = "This, please."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = 'Incorrect. "します" means "to do", not "please".'
+
+    [activities.options.choice]
+    kanji = "これをします。"
+    hiragana = "これをします。"
+    romaji = "korewoshimasu."
+    english = "I do this."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect. This is a statement that you eat it, not a request."
+
+    [activities.options.choice]
+    kanji = "これを食べます。"
+    hiragana = "これをたべます。"
+    romaji = "korewo tabe masu."
+    english = "I eat this."
+
+[[activities]]
+id = "n5-27-price-choice"
+type = "multiple_choice"
+prompt = 'How do you ask "How much is this?"'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = 'Correct! "いくらですか" is the standard way to ask for a price.'
+
+    [activities.options.choice]
+    kanji = "これはいくらですか。"
+    hiragana = "これはいくらですか。"
+    romaji = "korehaikuradesuka."
+    english = "How much is this?"
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = 'Incorrect. You need the question particle "か" at the end.'
+
+    [activities.options.choice]
+    kanji = "これはいくらです。"
+    hiragana = "これはいくらです。"
+    romaji = "korehaikuradesu."
+    english = "This is how much."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = 'Incorrect. "何" (nan) means "what", not "how much".'
+
+    [activities.options.choice]
+    kanji = "これは何ですか。"
+    hiragana = "これはなんですか。"
+    romaji = "koreha nande suka."
+    english = "What is this?"
+
+[[activities]]
+id = "n5-27-order-builder"
+type = "sentence_builder"
+prompt = 'Build_ the sentence "Please give me the menu."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct! You successfully requested the menu."
+
+  [activities.target]
+  kanji = "メニューをお願いします。"
+  hiragana = "めにゅーをおねがいします。"
+  romaji = "menyuu woo negai shimasu."
+  english = "Menu, please."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "メニューを"
+    hiragana = "めにゅーを"
+    romaji = "menyuu wo"
+    english = "menu (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "お願いします"
+    hiragana = "おねがいします"
+    romaji = "o negai shimasu"
+    english = "please"
+
+[[activities]]
+id = "n5-27-order-particle-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for "Please give me the ramen."'
+
+  [activities.target]
+  kanji = "ラーメンをお願いします。"
+  hiragana = "らーめんをおねがいします。"
+  romaji = "raamen woo negai shimasu."
+  english = "Ramen, please."
+
+  [activities.beforeGap]
+  kanji = "ラーメン"
+  hiragana = "らーめん"
+  romaji = "raamen"
+  english = "ramen"
+
+  [activities.afterGap]
+  kanji = "お願いします。"
+  hiragana = "おねがいします。"
+  romaji = "o negai shimasu."
+  english = "please."
+
+  [[activities.choices]]
+  id = "sniper-o"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! を marks the object."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "sniper-wa"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Not quite."
+
+  [[activities.choices]]
+  id = "sniper-ga"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Try again."
+
+[[activities]]
+id = "n5-27-lunch-reading-matrix"
+type = "reading_matrix"
+prompt = "Read the passage and answer the question."
+
+  [[activities.passage]]
+  kanji = "ラーメンをお願いします。"
+  hiragana = "らーめんをおねがいします。"
+  romaji = "raamen woo negai shimasu."
+  english = "Ramen, please."
+
+  [[activities.passage]]
+  kanji = "お茶を飲みます。"
+  hiragana = "おちゃをのみます。"
+  romaji = "o cha wo nomi masu."
+  english = "I drink tea."
+
+  [[activities.passage]]
+  kanji = "これはおいくらですか。"
+  hiragana = "これはいくらですか。"
+  romaji = "korehaoikuradesuka."
+  english = "How much is this?"
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "What is being ordered?"
+
+    [activities.questions.line]
+    kanji = "何をお願いしますか。"
+    hiragana = "なにをおねがいしますか。"
+    romaji = "naniwo o negai shimasuka."
+    english = "What is being ordered?"
+
+    [[activities.questions.options]]
+    id = "opt-ramen"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "ラーメン"
+      hiragana = "らーめん"
+      romaji = "raamen"
+      english = "Ramen"
+
+    [[activities.questions.options]]
+    id = "opt-tea"
+    isCorrect = false
+    feedback = "Tea is being drunk, not ordered."
+
+      [activities.questions.options.choice]
+      kanji = "お茶"
+      hiragana = "おちゃ"
+      romaji = "o cha"
+      english = "Tea"
+
+    [[activities.questions.options]]
+    id = "opt-water"
+    isCorrect = false
+    feedback = "Water was not mentioned."
+
+      [activities.questions.options.choice]
+      kanji = "水"
+      hiragana = "みず"
+      romaji = "mizu"
+      english = "Water"
+
+[[activities]]
+id = "n5-27-rice-particle-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for: "I eat rice."'
+
+  [activities.target]
+  kanji = "ご飯を食べます。"
+  hiragana = "ごはんをたべます。"
+  romaji = "go meshi wo tabe masu."
+  english = "I eat rice."
+
+  [activities.beforeGap]
+  kanji = "ご飯"
+  hiragana = "ごはん"
+  romaji = "go meshi"
+  english = "rice"
+
+  [activities.afterGap]
+  kanji = "食べます。"
+  hiragana = "たべます。"
+  romaji = "tabe masu."
+  english = "eat."
+
+  [[activities.choices]]
+  id = "n5-27-rice-particle-sniper-choice-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-27-rice-particle-sniper-choice-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-27-rice-particle-sniper-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = 'While "は" can be used, "を" is used for the object.'
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-27-milk-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I drink milk."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "牛乳を飲みます。"
+  hiragana = "ぎゅうにゅうをのみます。"
+  romaji = "gyuunyuu wo nomi masu."
+  english = "I drink milk."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "牛乳を"
+    hiragana = "ぎゅうにゅうを"
+    romaji = "gyuunyuu wo"
+    english = "milk (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "飲みます"
+    hiragana = "のみます"
+    romaji = "nomi masu"
+    english = "drink"
+
+[[activities]]
+id = "n5-27-tea-particle-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for: "I drink tea."'
+
+  [activities.target]
+  kanji = "お茶を飲みます。"
+  hiragana = "おちゃをのみます。"
+  romaji = "o cha wo nomi masu."
+  english = "I drink tea."
+
+  [activities.beforeGap]
+  kanji = "お茶"
+  hiragana = "おちゃ"
+  romaji = "o cha"
+  english = "tea"
+
+  [activities.afterGap]
+  kanji = "飲みます。"
+  hiragana = "のみます。"
+  romaji = "nomi masu."
+  english = "drink."
+
+  [[activities.choices]]
+  id = "n5-27-tea-particle-sniper-choice-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-27-tea-particle-sniper-choice-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-27-tea-particle-sniper-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = 'While "は" can be used, "を" is used for the object.'
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-27-bread-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I eat bread."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "パンを食べます。"
+  hiragana = "ぱんをたべます。"
+  romaji = "pan wo tabe masu."
+  english = "I eat bread."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "パンを"
+    hiragana = "ぱんを"
+    romaji = "pan wo"
+    english = "bread (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "食べます"
+    hiragana = "たべます"
+    romaji = "tabe masu"
+    english = "eat"
+
+[[activities]]
+id = "n5-27-egg-particle-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for: "I eat eggs."'
+
+  [activities.target]
+  kanji = "卵を食べます。"
+  hiragana = "たまごをたべます。"
+  romaji = "tamago wo tabe masu."
+  english = "I eat eggs."
+
+  [activities.beforeGap]
+  kanji = "卵"
+  hiragana = "たまご"
+  romaji = "tamago"
+  english = "egg"
+
+  [activities.afterGap]
+  kanji = "食べます。"
+  hiragana = "たべます。"
+  romaji = "tabe masu."
+  english = "eat."
+
+  [[activities.choices]]
+  id = "n5-27-egg-particle-sniper-choice-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-27-egg-particle-sniper-choice-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-27-egg-particle-sniper-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = 'While "は" can be used, "を" is used for the object.'
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-27-breakfast-builder-2"
+type = "sentence_builder"
+prompt = 'Build the sentence "I eat breakfast."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "朝ご飯を食べます。"
+  hiragana = "あさごはんをたべます。"
+  romaji = "asa go meshi wo tabe masu."
+  english = "I eat breakfast."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "朝ご飯を"
+    hiragana = "あさごはんを"
+    romaji = "asa go meshi wo"
+    english = "breakfast (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "食べます"
+    hiragana = "たべます"
+    romaji = "tabe masu"
+    english = "eat"
+
+[[activities]]
+id = "n5-27-coffee-particle-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for: "I drink coffee."'
+
+  [activities.target]
+  kanji = "コーヒーを飲みます。"
+  hiragana = "こーひーをのみます。"
+  romaji = "koohii wo nomi masu."
+  english = "I drink coffee."
+
+  [activities.beforeGap]
+  kanji = "コーヒー"
+  hiragana = "こーひー"
+  romaji = "koohii"
+  english = "coffee"
+
+  [activities.afterGap]
+  kanji = "飲みます。"
+  hiragana = "のみます。"
+  romaji = "nomi masu."
+  english = "drink."
+
+  [[activities.choices]]
+  id = "n5-27-coffee-particle-sniper-choice-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-27-coffee-particle-sniper-choice-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-27-coffee-particle-sniper-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = 'While "は" can be used, "を" is used for the object.'
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-27-water-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I drink water."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "水を飲みます。"
+  hiragana = "みずをのみます。"
+  romaji = "mizu wo nomi masu."
+  english = "I drink water."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "水を"
+    hiragana = "みずを"
+    romaji = "mizu wo"
+    english = "water (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "飲みます"
+    hiragana = "のみます"
+    romaji = "nomi masu"
+    english = "drink"
+
+[[activities]]
+id = "n5-27-egg-drink-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for: "I drink eggs."'
+
+  [activities.target]
+  kanji = "卵を飲みます。"
+  hiragana = "たまごをのみます。"
+  romaji = "tamago wo nomi masu."
+  english = "I drink eggs."
+
+  [activities.beforeGap]
+  kanji = "卵"
+  hiragana = "たまご"
+  romaji = "tamago"
+  english = "egg"
+
+  [activities.afterGap]
+  kanji = "飲みます。"
+  hiragana = "のみます。"
+  romaji = "nomi masu."
+  english = "drink."
+
+  [[activities.choices]]
+  id = "n5-27-egg-drink-sniper-choice-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-27-egg-drink-sniper-choice-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-27-egg-drink-sniper-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = 'While "は" can be used, "を" is used for the object.'
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-27-bread-drink-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I drink bread."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "パンを飲みます。"
+  hiragana = "ぱんをのみます。"
+  romaji = "pan wo nomi masu."
+  english = "I drink bread."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "パンを"
+    hiragana = "ぱんを"
+    romaji = "pan wo"
+    english = "bread (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "飲みます"
+    hiragana = "のみます"
+    romaji = "nomi masu"
+    english = "drink"
+
+[[grammarDetails]]
+pattern = "～をお願いします"
+meaning = "Please give me [something]."
+
+  [grammarDetails.example]
+  kanji = "これをお願いします。"
+  hiragana = "これをおねがいします。"
+  romaji = "korewoo negai shimasu."
+  english = "This, please."
+
+[[grammarDetails]]
+pattern = "～はいくらですか"
+meaning = "How much is [something]?"
+
+  [grammarDetails.example]
+  kanji = "これはいくらですか。"
+  hiragana = "これはいくらですか。"
+  romaji = "korehaikuradesuka."
+  english = "How much is this?"
+
+[[practiceLines]]
+kanji = "メニューをお願いします。"
+hiragana = "めにゅーをおねがいします。"
+romaji = "menyuu woo negai shimasu."
+english = "Menu, please."
+
+[[practiceLines]]
+kanji = "これはいくらですか。"
+hiragana = "これはいくらですか。"
+romaji = "korehaikuradesuka."
+english = "How much is this?"
+
+[[practiceLines]]
+kanji = "ラーメンをお願いします。"
+hiragana = "らーめんをおねがいします。"
+romaji = "raamen woo negai shimasu."
+english = "Ramen, please."
+
+[[practiceLines]]
+kanji = "水をお願いします。"
+hiragana = "みずをおねがいします。"
+romaji = "mizu woo negai shimasu."
+english = "Water, please."
+
+[[practiceLines]]
+kanji = "お茶を飲みます。"
+hiragana = "おちゃをのみます。"
+romaji = "o cha wo nomi masu."
+english = "I drink tea."
+
+[[practiceLines]]
+kanji = "弁当を食べます。"
+hiragana = "べんとうをたべます。"
+romaji = "bentou wo tabe masu."
+english = "I eat a lunch box."
+
+[[practiceLines]]
+kanji = "これを飲みます。"
+hiragana = "これをのみます。"
+romaji = "korewo nomi masu."
+english = "I drink this."
+
+[[practiceLines]]
+kanji = "注文をお願いします。"
+hiragana = "ちゅうもんをおねがいします。"
+romaji = "chuumon woo negai shimasu."
+english = "Order, please."
+
+[[practiceLines]]
+kanji = "ラーメンはいくらですか。"
+hiragana = "らーめんはいくらですか。"
+romaji = "raamen haikuradesuka."
+english = "How much is the ramen?"
+
+[[practiceLines]]
+kanji = "会計をお願いします。"
+hiragana = "かいけいをおねがいします。"
+romaji = "kaikei woo negai shimasu."
+english = "Bill, please."
+
+[[practiceLines]]
+kanji = "ラーメンを食べます。"
+hiragana = "らーめんをたべます。"
+romaji = "raamen wo tabe masu."
+english = "I eat ramen."
+
+[[practiceLines]]
+kanji = "弁当を食べます。"
+hiragana = "べんとうをたべます。"
+romaji = "bentou wo tabe masu."
+english = "I eat a lunch box."
+
+[[practiceLines]]
+kanji = "水を飲みます。"
+hiragana = "みずをのみます。"
+romaji = "mizu wo nomi masu."
+english = "I drink water."
+
+[[practiceLines]]
+kanji = "お茶を飲みます。"
+hiragana = "おちゃをのみます。"
+romaji = "o cha wo nomi masu."
+english = "I drink tea."
+
+[[practiceLines]]
+kanji = "これをお願いします。"
+hiragana = "これをおねがいします。"
+romaji = "korewoo negai shimasu."
+english = "This, please."
+
+[[practiceLines]]
+kanji = "これを飲みます。"
+hiragana = "これをのみます。"
+romaji = "korewo nomi masu."
+english = "I drink this."
+
+[[practiceLines]]
+kanji = "ラーメンはいくらですか。"
+hiragana = "らーめんはいくらですか。"
+romaji = "raamen haikuradesuka."
+english = "How much is the ramen?"
+
+[[practiceLines]]
+kanji = "会計をお願いします。"
+hiragana = "かいけいをおねがいします。"
+romaji = "kaikei woo negai shimasu."
+english = "Bill, please."
+
+[[practiceLines]]
+kanji = "お茶をお願いします。"
+hiragana = "おちゃをおねがいします。"
+romaji = "o cha woo negai shimasu."
+english = "Tea, please."
+
+[[practiceLines]]
+kanji = "水をお願いします。"
+hiragana = "みずをおねがいします。"
+romaji = "mizu woo negai shimasu."
+english = "Water, please."

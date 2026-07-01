@@ -1,0 +1,533 @@
+id = "N5-21"
+level = "N5"
+title = "Rooms at Home (家の部屋)"
+scenario = "Locating items and rooms in a house."
+canDoStatements = [
+  "Use \"～にあります\" to describe the location of things.",
+  "Identify common rooms in a house."
+]
+culturalNotes = [
+  "In Japanese houses, the \"genkan\" (entrance) is a very important area where you take off your shoes."
+]
+
+[[vocabulary]]
+kanji = "部屋"
+hiragana = "へや"
+romaji = "heya"
+english = "room"
+
+[[vocabulary]]
+kanji = "台所"
+hiragana = "だいどころ"
+romaji = "daidokoro"
+english = "kitchen"
+
+[[vocabulary]]
+kanji = "トイレ"
+hiragana = "といれ"
+romaji = "toire"
+english = "toilet"
+
+[[vocabulary]]
+kanji = "玄関"
+hiragana = "げんかん"
+romaji = "genkan"
+english = "entrance"
+
+[[vocabulary]]
+kanji = "窓"
+hiragana = "まど"
+romaji = "mado"
+english = "window"
+
+[[vocabulary]]
+kanji = "ドア"
+hiragana = "どあ"
+romaji = "doa"
+english = "door"
+
+[[activities]]
+id = "n5-21-room-location-choice"
+type = "multiple_choice"
+prompt = 'Which sentence correctly says "The toilet is in the room"?'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = 'Correct! "部屋に" correctly uses the location particle "に".'
+
+    [activities.options.choice]
+    kanji = "トイレは部屋にあります。"
+    hiragana = "といれはへやにあります。"
+    romaji = "toire ha heya niarimasu."
+    english = "The toilet is in the room."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = 'Incorrect. "に" is used for location of existence, not "を".'
+
+    [activities.options.choice]
+    kanji = "トイレは部屋をあります。"
+    hiragana = "といれはへやをあります。"
+    romaji = "toire ha heya woarimasu."
+    english = "The toilet is in the room. (Incorrect particle)"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = 'Incorrect. This means "The toilet is a room."'
+
+    [activities.options.choice]
+    kanji = "トイレは部屋です。"
+    hiragana = "といれはへやです。"
+    romaji = "toire ha heya desu."
+    english = "The toilet is a room."
+
+[[activities]]
+id = "n5-21-item-existence-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "The window is in the kitchen."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = 'Correct! "台所に" uses the location particle "に".'
+
+  [activities.target]
+  kanji = "窓は台所にあります。"
+  hiragana = "まどはだいどころにあります。"
+  romaji = "mado ha daidokoro niarimasu."
+  english = "The window is in the kitchen."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "窓は"
+    hiragana = "まどは"
+    romaji = "mado ha"
+    english = "window (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "台所に"
+    hiragana = "だいどころに"
+    romaji = "daidokoro ni"
+    english = "in the kitchen"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "あります"
+    hiragana = "あります"
+    romaji = "arimasu"
+    english = "is/exists"
+
+[[activities]]
+id = "n5-21-entrance-location-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "It is in the entrance."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "玄関にあります。"
+  hiragana = "げんかんにあります。"
+  romaji = "genkan niarimasu."
+  english = "It is in the entrance."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "玄関に"
+    hiragana = "げんかんに"
+    romaji = "genkan ni"
+    english = "in the entrance"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "あります"
+    hiragana = "あります"
+    romaji = "arimasu"
+    english = "is/exists"
+
+[[activities]]
+id = "n5-21-door-where-choice"
+type = "multiple_choice"
+prompt = "Where is the door?"
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "ドアはどこですか。"
+    hiragana = "どあはどこですか。"
+    romaji = "doa hadokodesuka."
+    english = "Where is the door?"
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "ドアはどこにあります。"
+    hiragana = "どあはどこにあります。"
+    romaji = "doa hadokoniarimasu."
+    english = "The door is where. (Grammatically incomplete)"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "ドアはどこをあります。"
+    hiragana = "どあはどこをあります。"
+    romaji = "doa hadokowoarimasu."
+    english = "The door exists where (wrong particle)."
+
+  [[activities.options]]
+  id = "distractor3"
+  isCorrect = false
+  feedback = 'Incorrect. "います" is for living things.'
+
+    [activities.options.choice]
+    kanji = "ドアはどこにいます。"
+    hiragana = "どあはどこにいます。"
+    romaji = "doa hadokoniimasu."
+    english = "The door is where (wrong verb for objects)."
+
+[[activities]]
+id = "n5-21-room-window-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "There is a window in the room."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "部屋に窓があります。"
+  hiragana = "へやにまどがあります。"
+  romaji = "heya ni mado gaarimasu."
+  english = "There is a window in the room."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "部屋に"
+    hiragana = "へやに"
+    romaji = "heya ni"
+    english = "in the room"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "窓が"
+    hiragana = "まどが"
+    romaji = "mado ga"
+    english = "a window"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "あります"
+    hiragana = "あります"
+    romaji = "arimasu"
+    english = "is/exists"
+
+[[activities]]
+id = "n5-21-kitchen-vocab-choice"
+type = "multiple_choice"
+prompt = 'Which means "kitchen"?'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "台所"
+    hiragana = "だいどころ"
+    romaji = "daidokoro"
+    english = "kitchen"
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "部屋"
+    hiragana = "へや"
+    romaji = "heya"
+    english = "room"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "玄関"
+    hiragana = "げんかん"
+    romaji = "genkan"
+    english = "entrance"
+
+  [[activities.options]]
+  id = "distractor3"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "トイレ"
+    hiragana = "といれ"
+    romaji = "toire"
+    english = "toilet"
+
+[[activities]]
+id = "n5-21-toilet-where-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "Where is the toilet?"'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "トイレはどこですか。"
+  hiragana = "といれはどこですか。"
+  romaji = "toire hadokodesuka."
+  english = "Where is the toilet?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "トイレは"
+    hiragana = "といれは"
+    romaji = "toire ha"
+    english = "toilet (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "どこですか"
+    hiragana = "どこですか"
+    romaji = "dokodesuka"
+    english = "where is it?"
+
+[[activities]]
+id = "n5-21-existence-verb-choice"
+type = "multiple_choice"
+prompt = "Which verb is used for objects/things?"
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "あります"
+    hiragana = "あります"
+    romaji = "arimasu"
+    english = "is/exists (inanimate)"
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = 'Incorrect. "います" is for living things.'
+
+    [activities.options.choice]
+    kanji = "います"
+    hiragana = "います"
+    romaji = "imasu"
+    english = "is/exists (animate)"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "なります"
+    hiragana = "なります"
+    romaji = "narimasu"
+    english = "to become"
+
+  [[activities.options]]
+  id = "distractor3"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "みます"
+    hiragana = "みます"
+    romaji = "mimasu"
+    english = "to see"
+
+[[activities]]
+id = "n5-21-entrance-door-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "There is a door at the entrance."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "玄関にドアがあります。"
+  hiragana = "げんかんにどあがあります。"
+  romaji = "genkan ni doa gaarimasu."
+  english = "There is a door at the entrance."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "玄関に"
+    hiragana = "げんかんに"
+    romaji = "genkan ni"
+    english = "at the entrance"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "ドアが"
+    hiragana = "どあが"
+    romaji = "doa ga"
+    english = "a door"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "あります"
+    hiragana = "あります"
+    romaji = "arimasu"
+    english = "is/exists"
+
+[[activities]]
+id = "n5-21-window-vocab-choice"
+type = "multiple_choice"
+prompt = 'Which means "window"?'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "窓"
+    hiragana = "まど"
+    romaji = "mado"
+    english = "window"
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "ドア"
+    hiragana = "どあ"
+    romaji = "doa"
+    english = "door"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "部屋"
+    hiragana = "へや"
+    romaji = "heya"
+    english = "room"
+
+  [[activities.options]]
+  id = "distractor3"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "玄関"
+    hiragana = "げんかん"
+    romaji = "genkan"
+    english = "entrance"
+
+[[grammarDetails]]
+pattern = "～にあります"
+meaning = "There is/are [something] in [place]."
+
+  [grammarDetails.example]
+  kanji = "部屋にあります。"
+  hiragana = "へやにあります。"
+  romaji = "heya niarimasu."
+  english = "It is in the room."
+
+[[practiceLines]]
+kanji = "トイレはどこですか。"
+hiragana = "といれはどこですか。"
+romaji = "toire hadokodesuka."
+english = "Where is the toilet?"
+
+[[practiceLines]]
+kanji = "窓があります。"
+hiragana = "まどがあります。"
+romaji = "mado gaarimasu."
+english = "There is a window."
+
+[[practiceLines]]
+kanji = "玄関にあります。"
+hiragana = "げんかんにあります。"
+romaji = "genkan niarimasu."
+english = "It is in the entrance."
+
+[[practiceLines]]
+kanji = "ドアはどこですか。"
+hiragana = "どあはどこですか。"
+romaji = "doa hadokodesuka."
+english = "Where is the door?"
+
+[[practiceLines]]
+kanji = "台所にあります。"
+hiragana = "だいどころにあります。"
+romaji = "daidokoro niarimasu."
+english = "It is in the kitchen."
+
+[[practiceLines]]
+kanji = "部屋に窓があります。"
+hiragana = "へやにまどがあります。"
+romaji = "heya ni mado gaarimasu."
+english = "There is a window in the room."
+
+[[practiceLines]]
+kanji = "トイレはどこにありますか。"
+hiragana = "といれはどこにありますか。"
+romaji = "toire hadokoniarimasuka."
+english = "Where is the toilet located?"
+
+[[practiceLines]]
+kanji = "玄関にドアがあります。"
+hiragana = "げんかんにどあがあります。"
+romaji = "genkan ni doa gaarimasu."
+english = "There is a door at the entrance."
+
+[[practiceLines]]
+kanji = "部屋にあります。"
+hiragana = "へやにあります。"
+romaji = "heya niarimasu."
+english = "It is in the room."
+
+[[practiceLines]]
+kanji = "窓はどこですか。"
+hiragana = "まどはどこですか。"
+romaji = "mado hadokodesuka."
+english = "Where is the window?"

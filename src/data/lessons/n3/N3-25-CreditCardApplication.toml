@@ -1,0 +1,956 @@
+id = "N3-25"
+level = "N3"
+title = "Credit Card Application (クレジットカード申請)"
+scenario = "You are applying for a credit card at a bank. You need to explain your situation, provide required information, and answer questions about the application process and card benefits."
+canDoStatements = [
+  "Explain your financial situation and employment status to a bank representative.",
+  "Provide required documentation and personal information for a credit card application.",
+  "Understand and respond to questions about credit card terms and conditions.",
+  "Discuss the benefits and limitations of different credit card plans.",
+  "Ask questions about the application process and timeline."
+]
+culturalNotes = [
+  "In Japan, banks often ask many questions about your financial status and employment to assess creditworthiness.",
+  "It's important to be honest and clear when providing personal information.",
+  "Banks may take several days to process applications, especially for new customers.",
+  "Credit cards in Japan often come with various benefits like travel insurance or point systems."
+]
+
+[[vocabulary]]
+kanji = "クレジットカード"
+hiragana = "クレジットかーど"
+romaji = "tbd"
+english = "credit card"
+
+[[vocabulary]]
+kanji = "申請"
+hiragana = "しんせい"
+romaji = "tbd"
+english = "application"
+
+[[vocabulary]]
+kanji = "勉強"
+hiragana = "べんきょう"
+romaji = "tbd"
+english = "study"
+
+[[vocabulary]]
+kanji = "勤務"
+hiragana = "きんむ"
+romaji = "tbd"
+english = "employment"
+
+[[vocabulary]]
+kanji = "年収"
+hiragana = "ねんしゅう"
+romaji = "tbd"
+english = "annual income"
+
+[[vocabulary]]
+kanji = "給与"
+hiragana = "きゅうよ"
+romaji = "tbd"
+english = "salary"
+
+[[vocabulary]]
+kanji = "月収"
+hiragana = "げっしゅう"
+romaji = "tbd"
+english = "monthly income"
+
+[[vocabulary]]
+kanji = "借りる"
+hiragana = "かりる"
+romaji = "tbd"
+english = "to borrow"
+
+[[vocabulary]]
+kanji = "消費"
+hiragana = "しょうひ"
+romaji = "tbd"
+english = "consumption"
+
+[[vocabulary]]
+kanji = "利点"
+hiragana = "りてん"
+romaji = "tbd"
+english = "advantage"
+
+[[vocabulary]]
+kanji = "制限"
+hiragana = "せいげん"
+romaji = "tbd"
+english = "restriction"
+
+[[vocabulary]]
+kanji = "有効"
+hiragana = "ゆうこう"
+romaji = "tbd"
+english = "valid"
+
+[[vocabulary]]
+kanji = "期限"
+hiragana = "きげん"
+romaji = "tbd"
+english = "deadline/expiration"
+
+[[vocabulary]]
+kanji = "保険"
+hiragana = "ほけん"
+romaji = "tbd"
+english = "insurance"
+
+[[vocabulary]]
+kanji = "ポイント"
+hiragana = "ぽいんと"
+romaji = "tbd"
+english = "points"
+
+[[activities]]
+id = "n3-25-credit-card-mc"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "I will apply for a credit card."'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct! ～を is used for the object."
+
+    [activities.options.choice]
+    kanji = "クレジットカードを申請します。"
+    hiragana = "クレジットかーどをしんせいします。"
+    romaji = "tbd"
+    english = "I will apply for a credit card."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "The correct particle for the object is ～を."
+
+    [activities.options.choice]
+    kanji = "クレジットカードに申請します。"
+    hiragana = "クレジットかーどにしんせいします。"
+    romaji = "tbd"
+    english = "I will apply to a credit card."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is not the right grammar."
+
+    [activities.options.choice]
+    kanji = "クレジットカードが申請します。"
+    hiragana = "クレジットかーどがしんせいします。"
+    romaji = "tbd"
+    english = "A credit card applies."
+
+[[activities]]
+id = "n3-25-workplace-info-sb"
+type = "sentence_builder"
+prompt = 'Build a sentence meaning "Please tell me information about my workplace."'
+solutionTokenIds = [ "kinmu-saki-no", "jōhō-wo", "oshiete-kudasai" ]
+feedback = "Good! This uses the proper grammar for requesting information."
+
+  [activities.target]
+  kanji = "勤務先の情報を教えてください。"
+  hiragana = "きんむさきのじょうほうをおしえてください。"
+  romaji = "tbd"
+  english = "Please tell me information about my workplace."
+
+  [[activities.tokens]]
+  id = "kinmu-saki-no"
+
+    [activities.tokens.line]
+    kanji = "勤務先の"
+    hiragana = "きんむさきの"
+    romaji = "tbd"
+    english = "of the workplace"
+
+  [[activities.tokens]]
+  id = "jōhō-wo"
+
+    [activities.tokens.line]
+    kanji = "情報を"
+    hiragana = "じょうほうを"
+    romaji = "tbd"
+    english = "information (object)"
+
+  [[activities.tokens]]
+  id = "oshiete-kudasai"
+
+    [activities.tokens.line]
+    kanji = "教えてください"
+    hiragana = "おしえてください"
+    romaji = "tbd"
+    english = "please tell me"
+
+[[activities]]
+id = "n3-25-income-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Annual income [gap] five million yen)."
+
+  [activities.target]
+  kanji = "年収は五百万円です。"
+  hiragana = "ねんしゅうはごひゃくまんえんです。"
+  romaji = "tbd"
+  english = "My annual income is five million yen."
+
+  [activities.beforeGap]
+  kanji = "年収"
+  hiragana = "ねんしゅう"
+  romaji = "tbd"
+  english = "annual income"
+
+  [activities.afterGap]
+  kanji = "は五百万円です。"
+  hiragana = "はごひゃくまんえんです。"
+  romaji = "tbd"
+  english = "is five million yen"
+
+  [[activities.choices]]
+  id = "n3-25-income-ps-choice-0"
+  particle = "は"
+  romaji = "ha"
+  isCorrect = true
+  explanation = "は marks the topic of the sentence."
+  feedback = "Correct! ～は is used to mark the topic."
+
+  [[activities.choices]]
+  id = "n3-25-income-ps-choice-1"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = false
+  explanation = "を marks the direct object."
+  feedback = "Incorrect. は is used to mark the topic."
+
+  [[activities.choices]]
+  id = "n3-25-income-ps-choice-2"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. は is used to mark the topic."
+
+[[activities]]
+id = "n3-25-credit-application-dialogue"
+type = "dialogue_branch"
+prompt = "You are applying for a credit card. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "クレジットカードを申請します。"
+    hiragana = "クレジットかーどをしんせいします。"
+    romaji = "kurejitto kaado wo shinsei shimasu."
+    english = "I will apply for a credit card."
+
+    [[activities.nodes.choices]]
+    id = "choice-apply"
+    feedback = "Good! You're asking for required information."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "勤務先の情報を教えてください。"
+      hiragana = "きんむさきのじょうほうをおしえてください。"
+      romaji = "kinmu saki no jōhō wo oshiete kudasai."
+      english = "Please tell me information about my workplace."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-income"
+    feedback = "Good! You're providing financial information."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "年収は五百万円です。"
+      hiragana = "ねんしゅうはごひゃくまんえんです。"
+      romaji = "nenshuu wa gohyakuman en desu."
+      english = "My annual income is five million yen."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Bank staff"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "了解しました。申請書を提出してください。"
+    hiragana = "りょうかいしました。しんせいしょをていけんしてください。"
+    romaji = "ryoukai shimashita. shinsei sho wo teiken shite kudasai."
+    english = "Understood. Please submit the application form."
+
+[[activities]]
+id = "n3-25-benefits-mc"
+type = "multiple_choice"
+prompt = "Which sentence correctly uses ～てから?"
+
+  [[activities.options]]
+  id = "opt-correct"
+  isCorrect = true
+  feedback = "Correct! ～てから indicates sequence of actions."
+
+    [activities.options.choice]
+    kanji = "申請書に署名してから提出します。"
+    hiragana = "しんせいしょにせんめいしてからていけんします。"
+    romaji = "tbd"
+    english = "I will submit after signing the application form."
+
+  [[activities.options]]
+  id = "opt-wrong"
+  isCorrect = false
+  feedback = "This is correct grammar."
+
+    [activities.options.choice]
+    kanji = "申請書に署名してから提出します。"
+    hiragana = "しんせいしょにせんめいしてからていけんします。"
+    romaji = "tbd"
+    english = "I will submit after signing the application form."
+
+  [[activities.options]]
+  id = "opt-wrong2"
+  isCorrect = false
+  feedback = "This is incorrect grammar. It should be ～てから, not ～てから."
+
+    [activities.options.choice]
+    kanji = "申請書に署名するてから提出します。"
+    hiragana = "しんせいしょにせんめいするてからていけんします。"
+    romaji = "tbd"
+    english = "I will submit after signing the application form."
+
+[[activities]]
+id = "n3-25-fee-dialogue"
+type = "dialogue_branch"
+prompt = "You're asking about application fees. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "申請の手数料を確認してください。"
+    hiragana = "しんせいのてすうりょうをかくにんしてください。"
+    romaji = "shinsei no tesuryō wo kakunin shite kudasai."
+    english = "Please confirm the application fee."
+
+    [[activities.nodes.choices]]
+    id = "choice-check-fee"
+    feedback = "Excellent! You're asking about both fee and processing time."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "申請の手数料はかかりますか。時間がかかりますか。"
+      hiragana = "しんせいのてすうりょうはかかるますか。じかんがかかりますか。"
+      romaji = "shinsei no tesuryō wa kakarimasu ka. jikan ga kakarimasu ka."
+      english = "Does the application fee apply? Does it take time?"
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 20
+
+    [[activities.nodes.choices]]
+    id = "choice-ask-fee"
+    feedback = "Good! You're asking for confirmation of the fee."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "申請の手数料を確認してください。"
+      hiragana = "しんせいのてすうりょうをかくにんしてください。"
+      romaji = "shinsei no tesuryō wo kakunin shite kudasai."
+      english = "Please confirm the application fee."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Bank staff"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "申請の手数料は無料です。処理に時間がかかります。"
+    hiragana = "しんせいのてすうりょうはむりょうです。しょりにじかんがかかります。"
+    romaji = "shinsei no tesuryō wa muryō desu. shori ni jikan ga kakarimasu."
+    english = "The application fee is free. It takes time to process."
+
+[[activities]]
+id = "n3-25-application-process-sb"
+type = "sentence_builder"
+prompt = 'Build a sentence meaning "The application process takes time."'
+solutionTokenIds = [ "shinsei-no-shori-ni", "jikan-ga-kakarimasu" ]
+feedback = "Perfect! ～に indicates where the time is needed, and ～が shows what is taking time."
+
+  [activities.target]
+  kanji = "申請の処理に時間がかかります。"
+  hiragana = "しんせいのしょりにじかんがかかります。"
+  romaji = "tbd"
+  english = "The application process takes time."
+
+  [[activities.tokens]]
+  id = "shinsei-no-shori-ni"
+
+    [activities.tokens.line]
+    kanji = "申請の処理に"
+    hiragana = "しんせいのしょりに"
+    romaji = "tbd"
+    english = "to the application process (location)"
+
+  [[activities.tokens]]
+  id = "jikan-ga-kakarimasu"
+
+    [activities.tokens.line]
+    kanji = "時間がかかります"
+    hiragana = "じかんがかかります"
+    romaji = "tbd"
+    english = "time takes (to complete)"
+
+[[activities]]
+id = "n3-25-application-details-rm"
+type = "reading_matrix"
+prompt = "Match the terms with their descriptions."
+
+  [[activities.passage]]
+  kanji = "申請書に署名してください。"
+  hiragana = "しんせいしょにせんめいしてください。"
+  romaji = "tbd"
+  english = "Please sign the application form."
+
+  [[activities.passage]]
+  kanji = "申請の手数料は無料です。"
+  hiragana = "しんせいのてすうりょうはむりょうです。"
+  romaji = "tbd"
+  english = "The application fee is free."
+
+  [[activities.passage]]
+  kanji = "申請の処理に時間がかかります。"
+  hiragana = "しんせいのしょりにじかんがかかります。"
+  romaji = "tbd"
+  english = "The application process takes time."
+
+  [[activities.passage]]
+  kanji = "申請の結果を確認します。"
+  hiragana = "しんせいのけっかをかくにんします。"
+  romaji = "tbd"
+  english = "I will confirm the application result."
+
+  [[activities.questions]]
+  id = "q-form"
+  prompt = "Which term refers to signing the application form?"
+
+    [activities.questions.line]
+    kanji = "申請書に署名してください。"
+    hiragana = "しんせいしょにせんめいしてください。"
+    romaji = "tbd"
+    english = "Please sign the application form."
+
+    [[activities.questions.options]]
+    id = "opt-sign"
+    isCorrect = true
+    feedback = "Correct! This requires signing."
+
+      [activities.questions.options.choice]
+      kanji = "申請書に署名してください。"
+      hiragana = "しんせいしょにせんめいしてください。"
+      romaji = "tbd"
+      english = "Please sign the application form."
+
+    [[activities.questions.options]]
+    id = "opt-fee"
+    isCorrect = false
+    feedback = "This refers to the fee, not signing."
+
+      [activities.questions.options.choice]
+      kanji = "申請の手数料は無料です。"
+      hiragana = "しんせいのてすうりょうはむりょうです。"
+      romaji = "tbd"
+      english = "The application fee is free."
+
+  [[activities.questions]]
+  id = "q-fee"
+  prompt = "Which term refers to the application fee?"
+
+    [activities.questions.line]
+    kanji = "申請の手数料は無料です。"
+    hiragana = "しんせいのてすうりょうはむりょうです。"
+    romaji = "tbd"
+    english = "The application fee is free."
+
+    [[activities.questions.options]]
+    id = "opt-fee"
+    isCorrect = true
+    feedback = "Correct! This refers to the fee."
+
+      [activities.questions.options.choice]
+      kanji = "申請の手数料は無料です。"
+      hiragana = "しんせいのてすうりょうはむりょうです。"
+      romaji = "tbd"
+      english = "The application fee is free."
+
+    [[activities.questions.options]]
+    id = "opt-process"
+    isCorrect = false
+    feedback = "This refers to processing time, not the fee."
+
+      [activities.questions.options.choice]
+      kanji = "申請の処理に時間がかかります。"
+      hiragana = "しんせいのしょりにじかんがかかります。"
+      romaji = "tbd"
+      english = "The application process takes time."
+
+[[activities]]
+id = "n3-25-credit-card-request-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Credit card [gap] apply)."
+
+  [activities.target]
+  kanji = "クレジットカードを申請します。"
+  hiragana = "クレジットかーどをしんせいします。"
+  romaji = "tbd"
+  english = "I will apply for a credit card."
+
+  [activities.beforeGap]
+  kanji = "クレジットカード"
+  hiragana = "クレジットかーど"
+  romaji = "tbd"
+  english = "credit card"
+
+  [activities.afterGap]
+  kanji = "を申請します。"
+  hiragana = "をしんせいします。"
+  romaji = "tbd"
+  english = "apply"
+
+  [[activities.choices]]
+  id = "n3-25-credit-card-request-ps-choice-0"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object."
+  feedback = "Correct! The credit card is the object being applied for."
+
+  [[activities.choices]]
+  id = "n3-25-credit-card-request-ps-choice-1"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is being applied for, not the object."
+
+  [[activities.choices]]
+  id = "n3-25-credit-card-request-ps-choice-2"
+  particle = "は"
+  romaji = "wa"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Incorrect. は is not used to indicate the object of application."
+
+[[activities]]
+id = "n3-25-credit-card-prohibition-mc"
+type = "multiple_choice"
+prompt = "What does ～てはいけません indicate?"
+
+  [[activities.options]]
+  id = "opt-prohibition"
+  isCorrect = true
+  feedback = "Correct! ～てはいけません indicates something that must not be done."
+
+    [activities.options.choice]
+    kanji = "禁止"
+    hiragana = "禁止"
+    romaji = "tbd"
+    english = "prohibition"
+
+  [[activities.options]]
+  id = "opt-permission"
+  isCorrect = false
+  feedback = "This indicates permission, not prohibition."
+
+    [activities.options.choice]
+    kanji = "許可"
+    hiragana = "許可"
+    romaji = "tbd"
+    english = "permission"
+
+  [[activities.options]]
+  id = "opt-request"
+  isCorrect = false
+  feedback = "This is a request, not a prohibition."
+
+    [activities.options.choice]
+    kanji = "要望"
+    hiragana = "要望"
+    romaji = "tbd"
+    english = "request"
+
+[[activities]]
+id = "n3-25-application-technical-dialogue"
+type = "dialogue_branch"
+prompt = "You're explaining your application details to a bank representative. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "申請を試してみます。もし失敗したら連絡します。"
+    hiragana = "しんせいをためしてみます。もししっぱいしたられんらくします。"
+    romaji = "shinsei wo tameshite mimasu. moshi shippai shitara renraku shimasu."
+    english = "I will try the application. If it fails, I will contact you."
+
+    [[activities.nodes.choices]]
+    id = "choice-explain"
+    feedback = "Good! You're showing understanding that failure is acceptable."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "申請を試してみます。失敗しても問題ありません。"
+      hiragana = "しんせいをためしてみます。しっぱいしてももんだいありません。"
+      romaji = "shinsei wo tameshite mimasu. shippai shite mo mondai arimasen."
+      english = "I will try the application. Even if it fails, it's not a problem."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-technical"
+    feedback = "Good! You're asking for confirmation of fees."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "申請を試してみます。手数料を確認してください。"
+      hiragana = "しんせいをためしてみます。てすうりょうをかくにんしてください。"
+      romaji = "shinsei wo tameshite mimasu. tesuryō wo kakunin shite kudasai."
+      english = "I will try the application. Please confirm the fee."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Bank staff"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "了解しました。手数料は無料です。"
+    hiragana = "りょうかいしました。てすうりょうはむりょうです。"
+    romaji = "ryoukai shimashita. tesuryō wa muryō desu."
+    english = "Understood. The fee is free."
+
+[[activities]]
+id = "n3-25-credit-application-purpose-mc"
+type = "multiple_choice"
+prompt = "Choose the sentence that shows purpose (to make the application easier)."
+
+  [[activities.options]]
+  id = "opt-correct"
+  isCorrect = true
+  feedback = "Correct! ～ように indicates purpose or intention."
+
+    [activities.options.choice]
+    kanji = "申請を簡単にするように努力します。"
+    hiragana = "しんせいをかんたんにするようにどりょくします。"
+    romaji = "tbd"
+    english = "I will try to make the application easier."
+
+  [[activities.options]]
+  id = "opt-wrong"
+  isCorrect = false
+  feedback = "This is incorrect grammar for expressing intention."
+
+    [activities.options.choice]
+    kanji = "申請を簡単になります。"
+    hiragana = "しんせいをかんたんになります。"
+    romaji = "tbd"
+    english = "The application becomes easy."
+
+  [[activities.options]]
+  id = "opt-wrong2"
+  isCorrect = false
+  feedback = "This is also correct but uses a different structure than the lesson."
+
+    [activities.options.choice]
+    kanji = "申請を簡単にするために努力します。"
+    hiragana = "しんせいをかんたんにするためにどりょくします。"
+    romaji = "tbd"
+    english = "I will try to make the application easier."
+
+[[activities]]
+id = "n3-25-application-purpose-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I will try to make the application easier)."
+solutionTokenIds = [ "shinsei-wo", "kantan-ni-suru-you-ni", "doryoku-shimasu" ]
+feedback = "Excellent! This shows proper use of ～ように for expressing intention."
+
+  [activities.target]
+  kanji = "申請を簡単にするように努力します。"
+  hiragana = "しんせいをかんたんにするようにどりょくします。"
+  romaji = "tbd"
+  english = "I will try to make the application easier."
+
+  [[activities.tokens]]
+  id = "shinsei-wo"
+
+    [activities.tokens.line]
+    kanji = "申請を"
+    hiragana = "しんせいを"
+    romaji = "tbd"
+    english = "application (object)"
+
+  [[activities.tokens]]
+  id = "kantan-ni-suru-you-ni"
+
+    [activities.tokens.line]
+    kanji = "簡単にするように"
+    hiragana = "かんたんにするように"
+    romaji = "tbd"
+    english = "in order to make it simple"
+
+  [[activities.tokens]]
+  id = "doryoku-shimasu"
+
+    [activities.tokens.line]
+    kanji = "努力します。"
+    hiragana = "どりょくします。"
+    romaji = "tbd"
+    english = "will try"
+
+[[grammarDetails]]
+pattern = "～てはいけません"
+meaning = "Indicates that something must not be done (prohibition)."
+
+  [grammarDetails.example]
+  kanji = "本人確認書類を提示してはいけません。"
+  hiragana = "ほんにんかくにんしょるいをていげんしてはいけません。"
+  romaji = "tbd"
+  english = "You must not present identification documents."
+
+[[grammarDetails]]
+pattern = "～てから"
+meaning = "Indicates that one action happens after another action."
+
+  [grammarDetails.example]
+  kanji = "申請書に署名してから提出します。"
+  hiragana = "しんせいしょにせんめいしてからていけんします。"
+  romaji = "tbd"
+  english = "I will submit after signing the application form."
+
+[[grammarDetails]]
+pattern = "～ように"
+meaning = "Indicates a purpose or intention to do something."
+
+  [grammarDetails.example]
+  kanji = "申請を簡単にするように努力します。"
+  hiragana = "しんせいをかんたんにするようにどりょくします。"
+  romaji = "tbd"
+  english = "I will try to make the application easier."
+
+[[practiceLines]]
+kanji = "クレジットカードを申請します。"
+hiragana = "クレジットかーどをしんせいします。"
+romaji = "tbd"
+english = "I will apply for a credit card."
+
+[[practiceLines]]
+kanji = "勤務先の情報を教えてください。"
+hiragana = "きんむさきのじょうほうをおしえてください。"
+romaji = "tbd"
+english = "Please tell me information about my workplace."
+
+[[practiceLines]]
+kanji = "年収は五百万円です。"
+hiragana = "ねんしゅうはごひゃくまんえんです。"
+romaji = "tbd"
+english = "My annual income is five million yen."
+
+[[practiceLines]]
+kanji = "借りるお金はありますか。"
+hiragana = "かりるおかねはありますか。"
+romaji = "tbd"
+english = "Do you have money to borrow?"
+
+[[practiceLines]]
+kanji = "消費の履歴を確認してください。"
+hiragana = "しょうひのりれきをかくにんしてください。"
+romaji = "tbd"
+english = "Please confirm the consumption history."
+
+[[practiceLines]]
+kanji = "利点を教えてください。"
+hiragana = "りてんをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the advantages."
+
+[[practiceLines]]
+kanji = "制限がありません。"
+hiragana = "せいげんがありません。"
+romaji = "tbd"
+english = "There are no restrictions."
+
+[[practiceLines]]
+kanji = "有効期限は一年です。"
+hiragana = "ゆうこうきげんはいちねんです。"
+romaji = "tbd"
+english = "The validity period is one year."
+
+[[practiceLines]]
+kanji = "保険に加入しています。"
+hiragana = "ほけんにかにゅうしています。"
+romaji = "tbd"
+english = "I am enrolled in insurance."
+
+[[practiceLines]]
+kanji = "ポイントが貯まっています。"
+hiragana = "ぽいんとがたまっています。"
+romaji = "tbd"
+english = "Points are accumulating."
+
+[[practiceLines]]
+kanji = "申請書に署名してください。"
+hiragana = "しんせいしょにせんめいしてください。"
+romaji = "tbd"
+english = "Please sign the application form."
+
+[[practiceLines]]
+kanji = "申請を簡単にするように努力します。"
+hiragana = "しんせいをかんたんにするようにどりょくします。"
+romaji = "tbd"
+english = "I will try to make the application easier."
+
+[[practiceLines]]
+kanji = "申請書を提出します。"
+hiragana = "しんせいしょをていけんします。"
+romaji = "tbd"
+english = "I will submit the application form."
+
+[[practiceLines]]
+kanji = "申請を終えてから確認します。"
+hiragana = "しんせいをおわえてからかくにんします。"
+romaji = "tbd"
+english = "I will confirm after completing the application."
+
+[[practiceLines]]
+kanji = "申請の処理に時間がかかります。"
+hiragana = "しんせいのしょりにじかんがかかります。"
+romaji = "tbd"
+english = "The application process takes time."
+
+[[practiceLines]]
+kanji = "申請は承諾されますか。"
+hiragana = "しんせいはしょうだくされますか。"
+romaji = "tbd"
+english = "Will the application be approved?"
+
+[[practiceLines]]
+kanji = "申請を試してみます。"
+hiragana = "しんせいをためしてみます。"
+romaji = "tbd"
+english = "I will try the application."
+
+[[practiceLines]]
+kanji = "申請を確認してください。"
+hiragana = "しんせいをかくにんしてください。"
+romaji = "tbd"
+english = "Please confirm the application."
+
+[[practiceLines]]
+kanji = "申請の結果を確認します。"
+hiragana = "しんせいのけっかをかくにんします。"
+romaji = "tbd"
+english = "I will confirm the application result."
+
+[[practiceLines]]
+kanji = "申請の状況を説明してください。"
+hiragana = "しんせいのじょうきょうをせつめいしてください。"
+romaji = "tbd"
+english = "Please explain the application status."
+
+[[practiceLines]]
+kanji = "申請の手順を教えてください。"
+hiragana = "しんせいのてじゅんをおしえてください。"
+romaji = "tbd"
+english = "Please teach me the application procedure."
+
+[[practiceLines]]
+kanji = "申請の詳細を確認してください。"
+hiragana = "しんせいのしょう細をかくにんしてください。"
+romaji = "tbd"
+english = "Please confirm the application details."
+
+[[practiceLines]]
+kanji = "申請の手数料を確認してください。"
+hiragana = "しんせいのてすうりょうをかくにんしてください。"
+romaji = "tbd"
+english = "Please confirm the application fee."
+
+[[practiceLines]]
+kanji = "申請を試してみます。手数料がかかるでしょうか。"
+hiragana = "しんせいをためしてみます。てすうりょうがかかるでしょうか。"
+romaji = "tbd"
+english = "I will try the application. Will there be a fee?"
+
+[[practiceLines]]
+kanji = "申請の処理に時間がかかります。手数料を確認してください。"
+hiragana = "しんせいのしょりにじかんがかかります。てすうりょうをかくにんしてください。"
+romaji = "tbd"
+english = "The application process takes time. Please confirm the fee."
+
+[[practiceLines]]
+kanji = "申請を試してみます。失敗しても問題ありません。"
+hiragana = "しんせいをためしてみます。しっぱいしてももんだいありません。"
+romaji = "tbd"
+english = "I will try the application. Even if it fails, it's not a problem."
+
+[[practiceLines]]
+kanji = "申請の詳細を確認してください。手数料を確認してください。"
+hiragana = "しんせいのしょう細をかくにんしてください。てすうりょうをかくにんしてください。"
+romaji = "tbd"
+english = "Please confirm the application details. Please confirm the fee."
+
+[[practiceLines]]
+kanji = "申請の手順を教えてください。手数料を確認してください。"
+hiragana = "しんせいのてじゅんをおしえてください。てすうりょうをかくにんしてください。"
+romaji = "tbd"
+english = "Please teach me the application procedure. Please confirm the fee."
+
+[[practiceLines]]
+kanji = "申請の処理に時間がかかります。失敗する可能性があります。"
+hiragana = "しんせいのしょりにじかんがかかります。しっぱいするかのうせいがあります。"
+romaji = "tbd"
+english = "The application process takes time. There is a possibility of failure."
+
+[[practiceLines]]
+kanji = "申請の手数料はかかりますか。時間がかかりますか。"
+hiragana = "しんせいのてすうりょうはかかるますか。じかんがかかりますか。"
+romaji = "tbd"
+english = "Does the application fee apply? Does it take time?"
+
+[[practiceLines]]
+kanji = "申請を試してみます。問題があれば連絡します。"
+hiragana = "しんせいをためしてみます。もんだいがあればれんらくします。"
+romaji = "tbd"
+english = "I will try the application. If there are any problems, I will contact you."
+
+[[practiceLines]]
+kanji = "申請を試してみます。失敗する可能性があります。"
+hiragana = "しんせいをためしてみます。しっぱいするかのうせいがあります。"
+romaji = "tbd"
+english = "I will try the application. There is a possibility of failure."
+
+[[practiceLines]]
+kanji = "申請の処理に時間がかかります。手数料を確認してください。"
+hiragana = "しんせいのしょりにじかんがかかります。てすうりょうをかくにんしてください。"
+romaji = "tbd"
+english = "The application process takes time. Please confirm the fee."

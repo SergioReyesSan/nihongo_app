@@ -1,0 +1,524 @@
+id = "N5-86"
+level = "N5"
+title = "Post Office Basics (郵便局の基本)"
+scenario = "You are at the post office to send some mail."
+canDoStatements = [
+  "Send letters or packages.",
+  "Ask for postage or mailing services."
+]
+culturalNotes = [
+  "In Japan, you can send almost anything through the post office, including large boxes and international mail."
+]
+grammarPoints = [ "～を送ります" ]
+
+[[vocabulary]]
+kanji = "郵便局"
+hiragana = "ゆうびんきょく"
+romaji = "yuubinkyoku"
+english = "post office"
+
+[[vocabulary]]
+kanji = "手紙"
+hiragana = "てがみ"
+romaji = "tegami"
+english = "letter"
+
+[[vocabulary]]
+kanji = "切手"
+hiragana = "きって"
+romaji = "kitte"
+english = "stamp"
+
+[[vocabulary]]
+kanji = "送ります"
+hiragana = "おくります"
+romaji = "okuri masu"
+english = "to send"
+
+[[vocabulary]]
+kanji = "箱"
+hiragana = "はこ"
+romaji = "hako"
+english = "box"
+
+[[vocabulary]]
+kanji = "荷物"
+hiragana = "にもつ"
+romaji = "nimotsu"
+english = "package/luggage"
+
+[[vocabulary]]
+kanji = "住所"
+hiragana = "じゅうしょ"
+romaji = "juusho"
+english = "address"
+
+[[vocabulary]]
+kanji = "名前"
+hiragana = "なまえ"
+romaji = "namae"
+english = "name"
+
+[[vocabulary]]
+kanji = "郵便物"
+hiragana = "ゆうびんぶつ"
+romaji = "yuubinbutsu"
+english = "mail"
+
+[[vocabulary]]
+kanji = "送り先"
+hiragana = "おくりさき"
+romaji = "okurisaki"
+english = "destination"
+
+[[vocabulary]]
+kanji = "はがき"
+hiragana = "はがき"
+romaji = "hagaki"
+english = "postcard"
+
+[[vocabulary]]
+kanji = "宛名"
+hiragana = "あてな"
+romaji = "atena"
+english = "recipient name"
+
+[[activities]]
+id = "n5-86-letter-choice"
+type = "multiple_choice"
+prompt = "Which one means (I will send a letter)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "手紙を送ります。"
+    hiragana = "てがみをおくります。"
+    romaji = "tegami wo okuri masu."
+    english = "I will send a letter."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is grammatically incorrect for this context."
+
+    [activities.options.choice]
+    kanji = "手紙が送ります。"
+    hiragana = "てがみがおくります。"
+    romaji = "tegami ga okuri masu."
+    english = "The letter sends."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is incorrect."
+
+    [activities.options.choice]
+    kanji = "手紙をします。"
+    hiragana = "てがみをします。"
+    romaji = "tegami woshimasu."
+    english = "I will do a letter."
+
+[[activities]]
+id = "n5-86-package-builder"
+type = "sentence_builder"
+prompt = "Build (I will send a package)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "荷物を送ります。"
+  hiragana = "にもつをおくります。"
+  romaji = "nimotsu wo okuri masu."
+  english = "I will send a package."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "荷物を"
+    hiragana = "にもつを"
+    romaji = "nimotsu wo"
+    english = "package (object marker)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "送ります。"
+    hiragana = "おくります。"
+    romaji = "okuri masu."
+    english = "to send."
+
+[[activities]]
+id = "n5-86-address-particle"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (I will write the address)."
+
+  [activities.target]
+  kanji = "住所を書きます。"
+  hiragana = "じゅうしょをかきます。"
+  romaji = "juusho wo kaki masu."
+  english = "I will write the address."
+
+  [activities.beforeGap]
+  kanji = "住所"
+  hiragana = "じゅうしょ"
+  romaji = "juusho"
+  english = "address"
+
+  [activities.afterGap]
+  kanji = "を書きます。"
+  hiragana = "をかきます。"
+  romaji = "wo kaki masu."
+  english = "write (object marker)"
+
+  [[activities.choices]]
+  id = "n5-86-p1-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を (o) marks the object being written."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-86-p1-1"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に (ni) marks a destination or time."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-86-p1-2"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-86-name-choice"
+type = "multiple_choice"
+prompt = "Which one means (I will write the name)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "名前を書きます。"
+    hiragana = "なまえをかきます。"
+    romaji = "namae wo kaki masu."
+    english = "I will write the name."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is (There is a name)."
+
+    [activities.options.choice]
+    kanji = "名前があります。"
+    hiragana = "なまえがあります。"
+    romaji = "namae gaarimasu."
+    english = "There is a name."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is incorrect."
+
+    [activities.options.choice]
+    kanji = "名前をします。"
+    hiragana = "なまえをします。"
+    romaji = "namae woshimasu."
+    english = "I will do a name."
+
+[[activities]]
+id = "n5-86-stamp-builder"
+type = "sentence_builder"
+prompt = "Build (I will buy a stamp)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "切手を買います。"
+  hiragana = "きってをかいます。"
+  romaji = "kitte wo kai masu."
+  english = "I will buy a stamp."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "切手を"
+    hiragana = "きってを"
+    romaji = "kitte wo"
+    english = "stamp (object marker)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "買います。"
+    hiragana = "かいます。"
+    romaji = "kai masu."
+    english = "to buy."
+
+[[activities]]
+id = "n5-86-box-particle"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (I will send a box)."
+
+  [activities.target]
+  kanji = "箱を送ります。"
+  hiragana = "はこをおくります。"
+  romaji = "hako wo okuri masu."
+  english = "I will send a box."
+
+  [activities.beforeGap]
+  kanji = "箱"
+  hiragana = "はこ"
+  romaji = "hako"
+  english = "box"
+
+  [activities.afterGap]
+  kanji = "を送ります。"
+  hiragana = "をおくります。"
+  romaji = "wo okuri masu."
+  english = "send (object marker)"
+
+  [[activities.choices]]
+  id = "n5-86-p2-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を (o) marks the object being sent."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-86-p2-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-86-p2-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に (ni) marks destination."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-86-postcard-choice"
+type = "multiple_choice"
+prompt = "Which one means (I will send a postcard)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "はがきを送ります。"
+    hiragana = "はがきをおくります。"
+    romaji = "hagakiwo okuri masu."
+    english = "I will send a postcard."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is (There is a postcard)."
+
+    [activities.options.choice]
+    kanji = "はがきがあります。"
+    hiragana = "はがきがあります。"
+    romaji = "hagakigaarimasu."
+    english = "There is a postcard."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is incorrect."
+
+    [activities.options.choice]
+    kanji = "はがきをします。"
+    hiragana = "はがきをします。"
+    romaji = "hagakiwoshimasu."
+    english = "I will do a postcard."
+
+[[activities]]
+id = "n5-86-destination-builder"
+type = "sentence_builder"
+prompt = "Build (Where is the destination?)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "送り先はどこですか。"
+  hiragana = "おくりさきはどこですか。"
+  romaji = "okurisaki hadokodesuka."
+  english = "Where is the destination?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "送り先は"
+    hiragana = "おくりさきは"
+    romaji = "okurisaki ha"
+    english = "destination (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "どこですか。"
+    hiragana = "どこですか。"
+    romaji = "dokodesuka."
+    english = "where is it?"
+
+[[activities]]
+id = "n5-86-mail-choice"
+type = "multiple_choice"
+prompt = "Which one means (I will send the mail)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "郵便物を送ります。"
+    hiragana = "ゆうびんぶつをおくります。"
+    romaji = "yuubinbutsu wo okuri masu."
+    english = "I will send the mail."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is (There is mail)."
+
+    [activities.options.choice]
+    kanji = "郵便物があります。"
+    hiragana = "ゆうびんぶつがあります。"
+    romaji = "yuubinbutsu gaarimasu."
+    english = "There is mail."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is incorrect."
+
+    [activities.options.choice]
+    kanji = "郵便物をします。"
+    hiragana = "ゆうびんぶつをします。"
+    romaji = "yuubinbutsu woshimasu."
+    english = "I will do the mail."
+
+[[activities]]
+id = "n5-86-name-builder"
+type = "sentence_builder"
+prompt = "Build (I will write the name)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "名前を書きます。"
+  hiragana = "なまえをかきます。"
+  romaji = "namae wo kaki masu."
+  english = "I will write the name."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "名前を"
+    hiragana = "なまえを"
+    romaji = "namae wo"
+    english = "name (object marker)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "書きます。"
+    hiragana = "かきます。"
+    romaji = "kaki masu."
+    english = "to write."
+
+[[grammarDetails]]
+pattern = "(Noun) + を + 送ります"
+meaning = "To send (Noun)."
+
+  [grammarDetails.example]
+  kanji = "手紙を送ります。"
+  hiragana = "てがみをおくります。"
+  romaji = "tegami wo okuri masu."
+  english = "I will send a letter."
+
+[[practiceLines]]
+kanji = "手紙を送ります。"
+hiragana = "てがみをおくります。"
+romaji = "tegami wo okuri masu."
+english = "I will send a letter."
+
+[[practiceLines]]
+kanji = "切手を買います。"
+hiragana = "きってをかいます。"
+romaji = "kitte wo kai masu."
+english = "I will buy a stamp."
+
+[[practiceLines]]
+kanji = "荷物を送ります。"
+hiragana = "にもつをおくります。"
+romaji = "nimotsu wo okuri masu."
+english = "I will send a package."
+
+[[practiceLines]]
+kanji = "住所を書きます。"
+hiragana = "じゅうしょをかきます。"
+romaji = "juusho wo kaki masu."
+english = "I will write the address."
+
+[[practiceLines]]
+kanji = "名前を書きます。"
+hiragana = "なまえをかきます。"
+romaji = "namae wo kaki masu."
+english = "I will write the name."
+
+[[practiceLines]]
+kanji = "郵便局はどこですか。"
+hiragana = "ゆうびんきょくはどこですか。"
+romaji = "yuubinkyoku hadokodesuka."
+english = "Where is the post office?"
+
+[[practiceLines]]
+kanji = "箱を送ります。"
+hiragana = "はこをおくります。"
+romaji = "hako wo okuri masu."
+english = "I will send a box."
+
+[[practiceLines]]
+kanji = "郵便物を送ります。"
+hiragana = "ゆうびんぶつをおくります。"
+romaji = "yuubinbutsu wo okuri masu."
+english = "I will send the mail."
+
+[[practiceLines]]
+kanji = "送り先はどこですか。"
+hiragana = "おくりさきはどこですか。"
+romaji = "okurisaki hadokodesuka."
+english = "Where is the destination?"
+
+[[practiceLines]]
+kanji = "はがきを送ります。"
+hiragana = "はがきをおくります。"
+romaji = "hagakiwo okuri masu."
+english = "I will send a postcard."

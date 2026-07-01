@@ -1,0 +1,594 @@
+id = "N4-31"
+level = "N4"
+title = "Describing Emotions and Feelings (感情と気持ち)"
+scenario = "A conversation between friends sharing how they feel about recent events like exams, trips, or news."
+canDoStatements = [
+  "Express happiness or sadness using ～がうれしいです / 悲しいです.",
+  "Express worry or relief using ～が心配です / 安心しました.",
+  "Connect feelings or reasons using the ～て form."
+]
+culturalNotes = [
+  "In Japan, expressing emotions can be subtle; often, people use phrases like 'slightly' (少し) to soften strong feelings."
+]
+grammarPoints = [ "～がうれしいです", "～が心配です", "～て (connection)" ]
+
+[[vocabulary]]
+kanji = "嬉しい"
+hiragana = "うれしい"
+romaji = "tbd"
+english = "happy"
+
+[[vocabulary]]
+kanji = "悲しい"
+hiragana = "かなしい"
+romaji = "tbd"
+english = "sad"
+
+[[vocabulary]]
+kanji = "心配"
+hiragana = "しんぱい"
+romaji = "tbd"
+english = "worry"
+
+[[vocabulary]]
+kanji = "安心"
+hiragana = "あんしん"
+romaji = "tbd"
+english = "relief"
+
+[[vocabulary]]
+kanji = "びっくりする"
+hiragana = "びっくりする"
+romaji = "tbd"
+english = "to be surprised"
+
+[[vocabulary]]
+kanji = "困る"
+hiragana = "こまる"
+romaji = "tbd"
+english = "to be in trouble"
+
+[[vocabulary]]
+kanji = "合格"
+hiragana = "ごうかく"
+romaji = "tbd"
+english = "passing (an exam)"
+
+[[vocabulary]]
+kanji = "試験"
+hiragana = "しけん"
+romaji = "tbd"
+english = "exam"
+
+[[vocabulary]]
+kanji = "結果"
+hiragana = "けっか"
+romaji = "tbd"
+english = "result"
+
+[[vocabulary]]
+kanji = "成功"
+hiragana = "せいこう"
+romaji = "tbd"
+english = "success"
+
+[[vocabulary]]
+kanji = "失敗"
+hiragana = "しっぱい"
+romaji = "tbd"
+english = "failure"
+
+[[vocabulary]]
+kanji = "ニュース"
+hiragana = "にゅーす"
+romaji = "tbd"
+english = "news"
+
+[[vocabulary]]
+kanji = "とても"
+hiragana = "とても"
+romaji = "tbd"
+english = "very"
+
+[[vocabulary]]
+kanji = "少し"
+hiragana = "すこし"
+romaji = "tbd"
+english = "a little"
+
+[[activities]]
+id = "n4-31-happiness-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I am happy that I passed."'
+solutionTokenIds = [ "goukaku-shite", "ureshii-desu" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "合格して、うれしいです。"
+  hiragana = "ごうかくして、うれしいです。"
+  romaji = "tbd"
+  english = "I am happy that I passed."
+
+  [[activities.tokens]]
+  id = "goukaku-shite"
+
+    [activities.tokens.line]
+    kanji = "合格して"
+    hiragana = "ごうかくして"
+    romaji = "tbd"
+    english = "having passed"
+
+  [[activities.tokens]]
+  id = "ureshii-desu"
+
+    [activities.tokens.line]
+    kanji = "うれしいです。"
+    hiragana = "うれしいです。"
+    romaji = "tbd"
+    english = "am happy."
+
+[[activities]]
+id = "n4-31-worry-choice"
+type = "multiple_choice"
+prompt = 'Choose the correct way to say "I am worried about the exam."'
+
+  [[activities.options]]
+  id = "n4-31-worry-correct"
+  isCorrect = true
+  feedback = "Correct! が is used with 心配."
+
+    [activities.options.choice]
+    kanji = "試験が心配です。"
+    hiragana = "しけんがしんぱいです。"
+    romaji = "tbd"
+    english = "I am worried about the exam."
+
+  [[activities.options]]
+  id = "n4-31-worry-distractor-1"
+  isCorrect = false
+  feedback = "Incorrect. 心配 uses が, not を."
+
+    [activities.options.choice]
+    kanji = "試験を心配です。"
+    hiragana = "しけんをしんぱいです。"
+    romaji = "tbd"
+    english = "I am worried the exam (incorrect particle)."
+
+  [[activities.options]]
+  id = "n4-31-worry-distractor-2"
+  isCorrect = false
+  feedback = "While possible, が is the standard particle for expressing the object of worry."
+
+    [activities.options.choice]
+    kanji = "試験は心配です。"
+    hiragana = "しけんはしんぱいです。"
+    romaji = "tbd"
+    english = "As for the exam, I am worried."
+
+  [activities.listeningCue]
+  kanji = "試験が心配です。"
+  hiragana = "しけんがしんぱいです。"
+  romaji = "tbd"
+  english = "I am worried about the exam."
+
+[[activities]]
+id = "n4-31-surprise-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for 'surprised by'."
+
+  [activities.target]
+  kanji = "ニュースを聞いて、びっくりしました。"
+  hiragana = "にゅーすをきいて、びっくりしました。"
+  romaji = "tbd"
+  english = "I heard the news and was surprised."
+
+  [activities.beforeGap]
+  kanji = "ニュースを"
+  hiragana = "にゅーすを"
+  romaji = "tbd"
+  english = "the news"
+
+  [activities.afterGap]
+  kanji = "聞いて、びっくりしました。"
+  hiragana = "きいて、びっくりしました。"
+  romaji = "tbd"
+  english = "heard and was surprised"
+
+  [[activities.choices]]
+  id = "n4-31-surprise-sniper-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! を marks the direct object of 聞く."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-31-surprise-sniper-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が would mark the news as the subject, which is incorrect here."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n4-31-surprise-sniper-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に is for destination or time."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-31-relief-dialogue"
+type = "dialogue_branch"
+prompt = "Discuss your feelings about the exam results."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "Miki"
+
+    [activities.nodes.line]
+    kanji = "試験の結果はどうでしたか。"
+    hiragana = "しけんのけっかはどうでしたか。"
+    romaji = "shiken no kekka hadoudeshitaka."
+    english = "How were the exam results?"
+
+    [[activities.nodes.choices]]
+    id = "choice-relieved"
+    feedback = "Great news!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "合格して、安心しました。"
+      hiragana = "ごうかくして、あんしんしました。"
+      romaji = "goukaku shite , anshinshi mashita."
+      english = "I passed and felt relieved."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-sad"
+    feedback = "I'm sorry to hear that."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "失敗して、とても悲しいです。"
+      hiragana = "しっぱいして、とてもかなしいです。"
+      romaji = "shippai shite , totemo kanashii desu."
+      english = "I failed and am very sad."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Miki"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "そうですか。次は頑張りましょう。"
+    hiragana = "そうですか。つぎはがんばりましょう。"
+    romaji = "soudesuka. tsugi ha ganbari mashou."
+    english = "I see. Let's do our best next time."
+
+[[activities]]
+id = "n4-31-emotion-reading"
+type = "reading_matrix"
+prompt = "Read the passage and answer the question."
+
+  [[activities.passage]]
+  kanji = "田中さんは試験に落ちました。"
+  hiragana = "たなかさんはしけんにおちました。"
+  romaji = "tbd"
+  english = "Tanaka-san failed the exam."
+
+  [[activities.passage]]
+  kanji = "彼はとても悲しいです。"
+  hiragana = "かれはとてもかなしいです。"
+  romaji = "tbd"
+  english = "He is very sad."
+
+  [[activities.passage]]
+  kanji = "でも、次は頑張ります。"
+  hiragana = "でも、つぎはがんばります。"
+  romaji = "tbd"
+  english = "But, he will do his best next time."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "How does Tanaka feel?"
+
+    [activities.questions.line]
+    kanji = "田中さんはどんな気持ちですか。"
+    hiragana = "たなかさんはどんなきもちですか。"
+    romaji = "tbd"
+    english = "How is Tanaka feeling?"
+
+    [[activities.questions.options]]
+    id = "opt-sad"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "悲しい"
+      hiragana = "かなしい"
+      romaji = "tbd"
+      english = "sad"
+
+    [[activities.questions.options]]
+    id = "opt-happy"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "嬉しい"
+      hiragana = "うれしい"
+      romaji = "tbd"
+      english = "happy"
+
+    [[activities.questions.options]]
+    id = "opt-relieved"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "安心している"
+      hiragana = "あんしんしている"
+      romaji = "tbd"
+      english = "relieved"
+
+[[activities]]
+id = "n4-31-sad-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I am sad because I failed."'
+solutionTokenIds = [ "shippai-shite", "kanashii-desu" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "失敗して、悲しいです。"
+  hiragana = "しっぱいして、かなしいです。"
+  romaji = "tbd"
+  english = "I am sad because I failed."
+
+  [[activities.tokens]]
+  id = "shippai-shite"
+
+    [activities.tokens.line]
+    kanji = "失敗して"
+    hiragana = "しっぱいして"
+    romaji = "tbd"
+    english = "having failed"
+
+  [[activities.tokens]]
+  id = "kanashii-desu"
+
+    [activities.tokens.line]
+    kanji = "悲しいです。"
+    hiragana = "かなしいです。"
+    romaji = "tbd"
+    english = "am sad."
+
+[[activities]]
+id = "n4-31-relief-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I am relieved that I passed."'
+solutionTokenIds = [ "goukaku-shite", "anshin-shimashita" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "合格して、安心しました。"
+  hiragana = "ごうかくして、あんしんしました。"
+  romaji = "tbd"
+  english = "I passed and felt relieved."
+
+  [[activities.tokens]]
+  id = "goukaku-shite"
+
+    [activities.tokens.line]
+    kanji = "合格して"
+    hiragana = "ごうかくして"
+    romaji = "tbd"
+    english = "having passed"
+
+  [[activities.tokens]]
+  id = "anshin-shimashita"
+
+    [activities.tokens.line]
+    kanji = "安心しました。"
+    hiragana = "あんしんしました。"
+    romaji = "tbd"
+    english = "felt relieved."
+
+[[activities]]
+id = "n4-31-surprise-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I was surprised to hear the news."'
+solutionTokenIds = [ "nyuusu-o-kiite", "bikkuri-shimashita" ]
+feedback = "Perfect!"
+
+  [activities.target]
+  kanji = "ニュースを聞いて、びっくりしました。"
+  hiragana = "にゅーすをきいて、びっくりしました。"
+  romaji = "tbd"
+  english = "I heard the news and was surprised."
+
+  [[activities.tokens]]
+  id = "nyuusu-o-kiite"
+
+    [activities.tokens.line]
+    kanji = "ニュースを聞いて"
+    hiragana = "にゅーすをきいて"
+    romaji = "tbd"
+    english = "hearing the news"
+
+  [[activities.tokens]]
+  id = "bikkuri-shimashita"
+
+    [activities.tokens.line]
+    kanji = "びっくりしました。"
+    hiragana = "びっくりしました。"
+    romaji = "tbd"
+    english = "was surprised."
+
+[[activities]]
+id = "n4-31-happiness-choice-distractor"
+type = "multiple_choice"
+prompt = "Choose the sentence that expresses happiness."
+
+  [[activities.options]]
+  id = "n4-31-happiness-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "合格して、うれしいです。"
+    hiragana = "ごうかくして、うれしいです。"
+    romaji = "tbd"
+    english = "I am happy that I passed."
+
+  [[activities.options]]
+  id = "n4-31-happiness-distractor-1"
+  isCorrect = false
+  feedback = "This is contradictory (unless you hate passing!)."
+
+    [activities.options.choice]
+    kanji = "合格して、悲しいです。"
+    hiragana = "ごうかくして、かなしいです。"
+    romaji = "tbd"
+    english = "I am sad that I passed."
+
+  [[activities.options]]
+  id = "n4-31-happiness-distractor-2"
+  isCorrect = false
+  feedback = "This is also contradictory."
+
+    [activities.options.choice]
+    kanji = "合格して、心配です。"
+    hiragana = "ごうかくして、しんぱいです。"
+    romaji = "tbd"
+    english = "I am worried that I passed."
+
+[[activities]]
+id = "n4-31-worry-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I am worried about the result."'
+solutionTokenIds = [ "kekka-ga", "shinpai-desu" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "結果が心配です。"
+  hiragana = "けっかがしんぱいです。"
+  romaji = "tbd"
+  english = "I am worried about the result."
+
+  [[activities.tokens]]
+  id = "kekka-ga"
+
+    [activities.tokens.line]
+    kanji = "結果が"
+    hiragana = "けっかが"
+    romaji = "tbd"
+    english = "the result"
+
+  [[activities.tokens]]
+  id = "shinpai-desu"
+
+    [activities.tokens.line]
+    kanji = "心配です。"
+    hiragana = "しんぱいです。"
+    romaji = "tbd"
+    english = "is a worry."
+
+[[grammarDetails]]
+pattern = "～がうれしいです"
+meaning = "Expresses happiness about something."
+
+  [grammarDetails.example]
+  kanji = "合格して、とてもうれしいです。"
+  hiragana = "ごうかくして、とてもうれしいです。"
+  romaji = "tbd"
+  english = "I am very happy that I passed."
+
+[[grammarDetails]]
+pattern = "～が心配です"
+meaning = "Expresses worry about something."
+
+  [grammarDetails.example]
+  kanji = "試験の結果が心配です。"
+  hiragana = "しけんのけっかがしんぱいです。"
+  romaji = "tbd"
+  english = "I am worried about the exam results."
+
+[[grammarDetails]]
+pattern = "～て、～"
+meaning = "Used to connect reasons and emotions (e.g., 'I was surprised and then...')."
+
+  [grammarDetails.example]
+  kanji = "ニュースを聞いて、びっくりしました。"
+  hiragana = "にゅーすをきいて、びっくりしました。"
+  romaji = "tbd"
+  english = "I heard the news and was surprised."
+
+[[practiceLines]]
+kanji = "試験に合格して、うれしいです。"
+hiragana = "しけんにごうかくして、うれしいです。"
+romaji = "tbd"
+english = "I am happy that I passed the exam."
+
+[[practiceLines]]
+kanji = "天気が悪くて、心配です。"
+hiragana = "てんきがわるくて、しんぱいです。"
+romaji = "tbd"
+english = "The weather is bad, so I am worried."
+
+[[practiceLines]]
+kanji = "ニュースを聞いて、びっくりしました。"
+hiragana = "にゅーすをきいて、びっくりしました。"
+romaji = "tbd"
+english = "I heard the news and was surprised."
+
+[[practiceLines]]
+kanji = "合格して、安心しました。"
+hiragana = "ごうかくして、あんしんしました。"
+romaji = "tbd"
+english = "I passed and felt relieved."
+
+[[practiceLines]]
+kanji = "道に迷って、困りました。"
+hiragana = "みちにまよって、こまりました。"
+romaji = "tbd"
+english = "I got lost and was in trouble."
+
+[[practiceLines]]
+kanji = "とても悲しいです。"
+hiragana = "とてもかなしいです。"
+romaji = "tbd"
+english = "I am very sad."
+
+[[practiceLines]]
+kanji = "試験の結果が心配です。"
+hiragana = "しけんのけっかがしんぱいです。"
+romaji = "tbd"
+english = "I am worried about the exam results."
+
+[[practiceLines]]
+kanji = "プレゼントをもらって、うれしかったです。"
+hiragana = "ぷれぜんとをもらって、うれしかったです。"
+romaji = "tbd"
+english = "I was happy to receive a present."
+
+[[practiceLines]]
+kanji = "失敗して、悲しいです。"
+hiragana = "しっぱいして、かなしいです。"
+romaji = "tbd"
+english = "I am sad because I failed."
+
+[[practiceLines]]
+kanji = "合格して、とてもうれしいです。"
+hiragana = "ごうかくして、とてもうれしいです。"
+romaji = "tbd"
+english = "I am very happy that I passed."

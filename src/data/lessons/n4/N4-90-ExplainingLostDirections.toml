@@ -1,0 +1,541 @@
+id = "N4-90"
+level = "N4"
+title = "Explaining Lost Directions (道に迷った説明)"
+scenario = "A review of N4 grammar used to explain getting lost, making mistakes with directions, and asking for help finding the way."
+canDoStatements = [
+  "Use '～てしまいました' to express accidentally getting lost or making a wrong turn.",
+  "Use '～ので' to explain why you are lost or late.",
+  "Use '～ていただけませんか' to politely ask for directions or help.",
+  "Understand vocabulary related to directions and maps."
+]
+culturalNotes = [
+  "When asking for directions in Japan, starting with \"Sumimasen\" (Excuse me) and explaining your situation politely is crucial for getting helpful responses."
+]
+grammarPoints = [ "regret, reason, polite requests" ]
+
+[[vocabulary]]
+kanji = "迷う"
+hiragana = "まよう"
+romaji = "tbd"
+english = "to get lost/be lost"
+
+[[vocabulary]]
+kanji = "曲がる"
+hiragana = "まがる"
+romaji = "tbd"
+english = "to turn"
+
+[[vocabulary]]
+kanji = "道"
+hiragana = "みち"
+romaji = "tbd"
+english = "road/way"
+
+[[vocabulary]]
+kanji = "地図"
+hiragana = "ちず"
+romaji = "tbd"
+english = "map"
+
+[[vocabulary]]
+kanji = "間違える"
+hiragana = "まちがえる"
+romaji = "tbd"
+english = "to make a mistake"
+
+[[vocabulary]]
+kanji = "右"
+hiragana = "みぎ"
+romaji = "tbd"
+english = "right"
+
+[[vocabulary]]
+kanji = "左"
+hiragana = "ひだり"
+romaji = "tbd"
+english = "left"
+
+[[vocabulary]]
+kanji = "直進"
+hiragana = "ちょくしん"
+romaji = "tbd"
+english = "straight ahead"
+
+[[vocabulary]]
+kanji = "角"
+hiragana = "かど"
+romaji = "tbd"
+english = "corner"
+
+[[vocabulary]]
+kanji = "場所"
+hiragana = "ばしょ"
+romaji = "tbd"
+english = "place/location"
+
+[[vocabulary]]
+kanji = "案内"
+hiragana = "あんない"
+romaji = "tbd"
+english = "guidance"
+
+[[activities]]
+id = "n4-90-regret-choice"
+type = "multiple_choice"
+prompt = "Which sentence expresses accidentally getting lost?"
+
+  [[activities.options]]
+  id = "regret-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "道に迷ってしまいました。"
+    hiragana = "みちにまよってしまいました。"
+    romaji = "tbd"
+    english = "I accidentally got lost on the way."
+
+  [[activities.options]]
+  id = "regret-distractor-1"
+  isCorrect = false
+  feedback = "This is a simple future/habitual statement."
+
+    [activities.options.choice]
+    kanji = "道に迷います。"
+    hiragana = "みちにまよいます。"
+    romaji = "tbd"
+    english = "I will get lost."
+
+  [[activities.options]]
+  id = "regret-distractor-2"
+  isCorrect = false
+  feedback = "This is a factual past action, but lacks the nuance of regret/accident."
+
+    [activities.options.choice]
+    kanji = "道に迷いました。"
+    hiragana = "みちにまよいました。"
+    romaji = "tbd"
+    english = "I got lost."
+
+[[activities]]
+id = "n4-90-request-builder"
+type = "sentence_builder"
+prompt = 'Build_ "Could you please tell me the way?"'
+solutionTokenIds = [ "michi-o", "oshiete-itadakemasen" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "道を教えていただけませんか。"
+  hiragana = "みちをおしえていただけませんか。"
+  romaji = "tbd"
+  english = "Could you please tell me the way?"
+
+  [[activities.tokens]]
+  id = "michi-o"
+
+    [activities.tokens.line]
+    kanji = "道を"
+    hiragana = "みちを"
+    romaji = "tbd"
+    english = "the way (object)"
+
+  [[activities.tokens]]
+  id = "oshiete-itadakemasen"
+
+    [activities.tokens.line]
+    kanji = "教えていただけませんか。"
+    hiragana = "おしえていただけませんか。"
+    romaji = "tbd"
+    english = "could you please tell me"
+
+[[activities]]
+id = "n4-90-corner-turn-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle: 'Turn [at] the corner.'"
+
+  [activities.target]
+  kanji = "角を曲がってください。"
+  hiragana = "かどをまがってください。"
+  romaji = "tbd"
+  english = "Please turn at the corner."
+
+  [activities.beforeGap]
+  kanji = "角"
+  hiragana = "かど"
+  romaji = "tbd"
+  english = "corner"
+
+  [activities.afterGap]
+  kanji = "を曲がってください。"
+  hiragana = "をまがってください。"
+  romaji = "tbd"
+  english = "please turn."
+
+  [[activities.choices]]
+  id = "n4-90-sniper-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! を marks the corner as the object/point of turning."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-90-sniper-1"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に is for destination."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-90-reason-dialogue"
+type = "dialogue_branch"
+prompt = "Explaining why you are lost."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "すみません、迷ってしまいました。"
+    hiragana = "すみません、まよってしまいました。"
+    romaji = "sumimasen , mayotsu teshimaimashita."
+    english = "Excuse me, I've accidentally gotten lost."
+
+    [[activities.nodes.choices]]
+    id = "choice-reason"
+    feedback = "Good explanation."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "地図が読めないので、迷いました。"
+      hiragana = "ちずがよめないので、まよいました。"
+      romaji = "chizu ga yome nainode , mayoi mashita."
+      english = "Because I can't read the map, I got lost."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-ask-location"
+    feedback = "Direct and useful."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "ここはどこですか。"
+      hiragana = "ここはどこですか。"
+      romaji = "kokohadokodesuka."
+      english = "Where am I?"
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Passerby"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "駅はあそこですよ。"
+    hiragana = "えきはあそこですよ。"
+    romaji = "eki haasokodesuyo."
+    english = "The station is over there."
+
+[[activities]]
+id = "n4-90-map-reading"
+type = "reading_matrix"
+prompt = "Read the directions and answer."
+
+  [[activities.passage]]
+  kanji = "次の角を右に曲がってください。"
+  hiragana = "つぎのかどをみぎにまがってください。"
+  romaji = "tbd"
+  english = "Please turn right at the next corner."
+
+  [[activities.passage]]
+  kanji = "そのまま直進してください。"
+  hiragana = "そのままちょくしんしてください。"
+  romaji = "tbd"
+  english = "Please go straight."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "What should you do at the next corner?"
+
+    [activities.questions.line]
+    kanji = "角で何をしますか。"
+    hiragana = "かどでなにをしますか。"
+    romaji = "tbd"
+    english = "What should you do at the corner?"
+
+    [[activities.questions.options]]
+    id = "opt-right"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "右に曲がる"
+      hiragana = "みぎにまがる"
+      romaji = "tbd"
+      english = "Turn right"
+
+    [[activities.questions.options]]
+    id = "opt-straight"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "直進する"
+      hiragana = "ちょくしんする"
+      romaji = "tbd"
+      english = "Go straight"
+
+[[activities]]
+id = "n4-90-mistake-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I accidentally made a mistake."'
+solutionTokenIds = [ "machigaete", "shimaimashita" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "間違えてしまいました。"
+  hiragana = "まちがえてしまいました。"
+  romaji = "tbd"
+  english = "I accidentally made a mistake."
+
+  [[activities.tokens]]
+  id = "machigaete"
+
+    [activities.tokens.line]
+    kanji = "間違えて"
+    hiragana = "まちがえて"
+    romaji = "tbd"
+    english = "making a mistake (te-form)"
+
+  [[activities.tokens]]
+  id = "shimaimashita"
+
+    [activities.tokens.line]
+    kanji = "しまいました。"
+    hiragana = "しまいました。"
+    romaji = "tbd"
+    english = "(regretful/accidental past)"
+
+[[activities]]
+id = "n4-90-lost-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I am lost'?"
+
+  [[activities.options]]
+  id = "lost-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "迷子になりました。"
+    hiragana = "まいごになりました。"
+    romaji = "tbd"
+    english = "I became lost."
+
+  [[activities.options]]
+  id = "lost-distractor-1"
+  isCorrect = false
+  feedback = "This is more about hesitation."
+
+    [activities.options.choice]
+    kanji = "迷っています。"
+    hiragana = "まよっています。"
+    romaji = "tbd"
+    english = "I am lost (in thought/hesitating)."
+
+  [[activities.options]]
+  id = "lost-distractor-2"
+  isCorrect = false
+  feedback = "This is looking for someone else."
+
+    [activities.options.choice]
+    kanji = "迷子をさがしています。"
+    hiragana = "まいごをさがしています。"
+    romaji = "tbd"
+    english = "I am looking for a lost child."
+
+[[activities]]
+id = "n4-90-left-turn-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle: 'Turn [to] the left.'"
+
+  [activities.target]
+  kanji = "左に曲がってください。"
+  hiragana = "ひだりにまがってください。"
+  romaji = "tbd"
+  english = "Please turn to the left."
+
+  [activities.beforeGap]
+  kanji = "左"
+  hiragana = "ひだり"
+  romaji = "tbd"
+  english = "left"
+
+  [activities.afterGap]
+  kanji = "に曲がってください。"
+  hiragana = "にまがってください。"
+  romaji = "tbd"
+  english = "please turn to."
+
+  [[activities.choices]]
+  id = "n4-90-sniper-0"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! に indicates direction."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-90-sniper-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks an object."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-90-map-builder"
+type = "sentence_builder"
+prompt = 'Build_ "Please look at the map."'
+solutionTokenIds = [ "chizu-o", "mite-kudasai" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "地図を見てください。"
+  hiragana = "ちずをみてください。"
+  romaji = "tbd"
+  english = "Please look at the map."
+
+  [[activities.tokens]]
+  id = "chizu-o"
+
+    [activities.tokens.line]
+    kanji = "地図を"
+    hiragana = "ちずを"
+    romaji = "tbd"
+    english = "the map (object)"
+
+  [[activities.tokens]]
+  id = "mite-kudasai"
+
+    [activities.tokens.line]
+    kanji = "見てください。"
+    hiragana = "みてください。"
+    romaji = "tbd"
+    english = "please look."
+
+[[activities]]
+id = "n4-90-place-question-choice"
+type = "multiple_choice"
+prompt = "Which sentence asks 'Where is the place?'"
+
+  [[activities.options]]
+  id = "loc-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "場所はどこですか。"
+    hiragana = "ばしょはどこですか。"
+    romaji = "tbd"
+    english = "Where is the place?"
+
+  [[activities.options]]
+  id = "loc-distractor-1"
+  isCorrect = false
+  feedback = "While correct, 'Basho wa...' is the direct translation for 'Where is the place?'."
+
+    [activities.options.choice]
+    kanji = "どこにありますか。"
+    hiragana = "どこにありますか。"
+    romaji = "tbd"
+    english = "Where is it?"
+
+  [[activities.options]]
+  id = "loc-distractor-2"
+  isCorrect = false
+  feedback = "This asks about the current location."
+
+    [activities.options.choice]
+    kanji = "ここはどこですか。"
+    hiragana = "ここはどこですか。"
+    romaji = "tbd"
+    english = "Where is this?"
+
+[[grammarDetails]]
+pattern = "～てしまいました (regret), ～ので (reason), ～ていただけませんか (polite request)"
+meaning = "did unintentionally/regrettably, because..., could you please..."
+
+  [grammarDetails.example]
+  kanji = "道を間違えてしまいました。"
+  hiragana = "みちをまちがえてしまいました。"
+  romaji = "tbd"
+  english = "I accidentally took the wrong way."
+
+[[practiceLines]]
+kanji = "道を間違えてしまいました。"
+hiragana = "みちをまちがえてしまいました。"
+romaji = "tbd"
+english = "I accidentally took the wrong way."
+
+[[practiceLines]]
+kanji = "迷ってしまいました。"
+hiragana = "まよってしまいました。"
+romaji = "tbd"
+english = "I accidentally got lost."
+
+[[practiceLines]]
+kanji = "右に曲がるのを間違えました。"
+hiragana = "みぎにまがるのをまちがえました。"
+romaji = "tbd"
+english = "I made a mistake turning right."
+
+[[practiceLines]]
+kanji = "地図を見てください。"
+hiragana = "ちずをみてください。"
+romaji = "tbd"
+english = "Please look at the map."
+
+[[practiceLines]]
+kanji = "ここはどこですか。"
+hiragana = "ここはどこですか。"
+romaji = "tbd"
+english = "Where is this place?"
+
+[[practiceLines]]
+kanji = "道を教えていただけませんか。"
+hiragana = "みちをおしえていただけませんか。"
+romaji = "tbd"
+english = "Could you please tell me the way?"
+
+[[practiceLines]]
+kanji = "角を曲がってください。"
+hiragana = "かどをまがってください。"
+romaji = "tbd"
+english = "Please turn at the corner."
+
+[[practiceLines]]
+kanji = "迷子になりました。"
+hiragana = "まいごになりました。"
+romaji = "tbd"
+english = "I became lost."
+
+[[practiceLines]]
+kanji = "案内をお願いします。"
+hiragana = "あんないをおねがいします。"
+romaji = "tbd"
+english = "Guidance, please."
+
+[[practiceLines]]
+kanji = "直進してください。"
+hiragana = "ちょくしんしてください。"
+romaji = "tbd"
+english = "Please go straight."

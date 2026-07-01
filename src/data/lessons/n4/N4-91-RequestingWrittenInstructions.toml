@@ -1,0 +1,543 @@
+id = "N4-91"
+level = "N4"
+title = "Requesting Written Instructions (書いた説明を頼む)"
+scenario = "A review of N4 grammar used when asking someone to write down instructions or notes for clarity, such as asking for a memo or a written explanation."
+canDoStatements = [
+  "Use '～ていただけませんか' to politely request someone to write something down.",
+  "Use '～ておきます' to express preparing notes or written info.",
+  "Use '～てください' for simple requests for written instructions.",
+  "Understand vocabulary related to writing and explaining."
+]
+culturalNotes = [
+  "In Japan, asking for information to be written down (memo/note) is a common and polite way to ensure accuracy and avoid mistakes in complex instructions."
+]
+
+[[vocabulary]]
+kanji = "書く"
+hiragana = "かく"
+romaji = "tbd"
+english = "to write"
+
+[[vocabulary]]
+kanji = "説明"
+hiragana = "せつめい"
+romaji = "tbd"
+english = "explanation"
+
+[[vocabulary]]
+kanji = "手順"
+hiragana = "てじゅん"
+romaji = "tbd"
+english = "procedure/steps"
+
+[[vocabulary]]
+kanji = "メモ"
+hiragana = "めも"
+romaji = "tbd"
+english = "memo/note"
+
+[[vocabulary]]
+kanji = "わかりやすい"
+hiragana = "わかりやすい"
+romaji = "tbd"
+english = "easy to understand"
+
+[[vocabulary]]
+kanji = "確認"
+hiragana = "かくにん"
+romaji = "tbd"
+english = "confirmation"
+
+[[vocabulary]]
+kanji = "書類"
+hiragana = "しょるい"
+romaji = "tbd"
+english = "documents"
+
+[[vocabulary]]
+kanji = "書く"
+hiragana = "かく"
+romaji = "tbd"
+english = "to write"
+
+[[vocabulary]]
+kanji = "読む"
+hiragana = "よむ"
+romaji = "tbd"
+english = "to read"
+
+[[vocabulary]]
+kanji = "忘れる"
+hiragana = "わすれる"
+romaji = "tbd"
+english = "to forget"
+
+[[activities]]
+id = "n4-91-request-builder"
+type = "sentence_builder"
+prompt = 'Build_ "Could you please write a memo?"'
+solutionTokenIds = [ "memo-o", "kaite-itadakemasen" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "メモを書いていただけませんか。"
+  hiragana = "めもをかいていただけませんか。"
+  romaji = "tbd"
+  english = "Could you please write a memo?"
+
+  [[activities.tokens]]
+  id = "memo-o"
+
+    [activities.tokens.line]
+    kanji = "メモを"
+    hiragana = "めもを"
+    romaji = "tbd"
+    english = "a memo (object)"
+
+  [[activities.tokens]]
+  id = "kaite-itadakemasen"
+
+    [activities.tokens.line]
+    kanji = "書いていただけませんか。"
+    hiragana = "かいていただけませんか。"
+    romaji = "tbd"
+    english = "could you please write"
+
+[[activities]]
+id = "n4-91-explanation-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'Please explain the procedure'?"
+
+  [[activities.options]]
+  id = "explain-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "手順を説明してください。"
+    hiragana = "てじゅんをせつめいしてください。"
+    romaji = "tbd"
+    english = "Please explain the procedure."
+
+  [[activities.options]]
+  id = "explain-distractor-1"
+  isCorrect = false
+  feedback = "This is a statement of intent, not a request."
+
+    [activities.options.choice]
+    kanji = "手順を説明します。"
+    hiragana = "てじゅんをせつめいします。"
+    romaji = "tbd"
+    english = "I will explain the procedure."
+
+  [[activities.options]]
+  id = "explain-distractor-2"
+  isCorrect = false
+  feedback = "Ga is incorrect here for an object."
+
+    [activities.options.choice]
+    kanji = "手順が説明してください。"
+    hiragana = "てじゅんがせつめいしてください。"
+    romaji = "tbd"
+    english = "Please explain the procedure (grammatically weird)."
+
+[[activities]]
+id = "n4-91-memo-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle: 'Write [a] memo.'"
+
+  [activities.target]
+  kanji = "メモを書きます。"
+  hiragana = "めもをかきます。"
+  romaji = "tbd"
+  english = "I will write a memo."
+
+  [activities.beforeGap]
+  kanji = "メモ"
+  hiragana = "めも"
+  romaji = "tbd"
+  english = "memo"
+
+  [activities.afterGap]
+  kanji = "を書きます。"
+  hiragana = "をかきます。"
+  romaji = "tbd"
+  english = "write."
+
+  [[activities.choices]]
+  id = "n4-91-sniper-0"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "Correct! を marks the memo as the object."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-91-sniper-1"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-91-instruction-dialogue"
+type = "dialogue_branch"
+prompt = "Asking for written instructions."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "わかりにくいので、メモを書いていただけませんか。"
+    hiragana = "わかりにくいので、めもをかいていただけませんか。"
+    romaji = "wakarinikuinode , memo wo kai teitadakemasenka."
+    english = "It's hard to understand, so could you please write a memo?"
+
+    [[activities.nodes.choices]]
+    id = "choice-ok"
+    feedback = "Great!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "はい、わかりました。書きますね。"
+      hiragana = "はい、わかりました。かきますね。"
+      romaji = "hai , wakarimashita. kaki masune."
+      english = "Yes, understood. I'll write it."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-no"
+    feedback = "A bit blunt, but okay."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "すみません、今は無理です。"
+      hiragana = "すみません、いまはむりです。"
+      romaji = "sumimasen , ima ha muri desu."
+      english = "Sorry, it's impossible right now."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Staff"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "はい、少々お待ちください。"
+    hiragana = "はい、しょうしょうおまちください。"
+    romaji = "hai , shoushou o machi kudasai."
+    english = "Yes, please wait a moment."
+
+[[activities]]
+id = "n4-91-clarity-reading"
+type = "reading_matrix"
+prompt = "Read the explanation and answer."
+
+  [[activities.passage]]
+  kanji = "この手順はわかりやすいです。"
+  hiragana = "このてじゅんはわかりやすいです。"
+  romaji = "tbd"
+  english = "This procedure is easy to understand."
+
+  [[activities.passage]]
+  kanji = "メモを書いたので、忘れません。"
+  hiragana = "めもをかいたので、わすれません。"
+  romaji = "tbd"
+  english = "Because I wrote a memo, I won't forget."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "Why won't they forget?"
+
+    [activities.questions.line]
+    kanji = "どうして忘れませんか。"
+    hiragana = "どうしてわすれませんか。"
+    romaji = "tbd"
+    english = "Why won't they forget?"
+
+    [[activities.questions.options]]
+    id = "opt-memo"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "メモを書いた"
+      hiragana = "めもをかいた"
+      romaji = "tbd"
+      english = "Because they wrote a memo"
+
+    [[activities.questions.options]]
+    id = "opt-easy"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "わかりやすい"
+      hiragana = "わかりやすい"
+      romaji = "tbd"
+      english = "Because it is easy"
+
+[[activities]]
+id = "n4-91-preparation-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I will write a memo in advance."'
+solutionTokenIds = [ "memo-o", "kaite-oku", "masu" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "メモを書いておきます。"
+  hiragana = "めもをかいておきます。"
+  romaji = "tbd"
+  english = "I will write a memo in advance."
+
+  [[activities.tokens]]
+  id = "memo-o"
+
+    [activities.tokens.line]
+    kanji = "メモを"
+    hiragana = "めもを"
+    romaji = "tbd"
+    english = "a memo (object)"
+
+  [[activities.tokens]]
+  id = "kaite-oku"
+
+    [activities.tokens.line]
+    kanji = "書いてお"
+    hiragana = "かいてお"
+    romaji = "tbd"
+    english = "writing (preparation)"
+
+  [[activities.tokens]]
+  id = "masu"
+
+    [activities.tokens.line]
+    kanji = "きます。"
+    hiragana = "きます。"
+    romaji = "tbd"
+    english = "(polite)"
+
+[[activities]]
+id = "n4-91-clarity-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'The explanation is easy to understand'?"
+
+  [[activities.options]]
+  id = "clear-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "説明はわかりやすいです。"
+    hiragana = "せつめいはわかりやすいです。"
+    romaji = "tbd"
+    english = "The explanation is easy to understand."
+
+  [[activities.options]]
+  id = "clear-distractor-1"
+  isCorrect = false
+  feedback = "This is an action, not a description of the explanation."
+
+    [activities.options.choice]
+    kanji = "説明をわかりやすくします。"
+    hiragana = "せつめいをわかりやすくします。"
+    romaji = "tbd"
+    english = "I will make the explanation easy to understand."
+
+  [[activities.options]]
+  id = "clear-distractor-2"
+  isCorrect = false
+  feedback = "While 'ga' is okay, 'wa' is more common for describing a topic."
+
+    [activities.options.choice]
+    kanji = "説明がわかりやすいです。"
+    hiragana = "せつめいがわかりやすいです。"
+    romaji = "tbd"
+    english = "The explanation is easy to understand (with 'ga')."
+
+[[activities]]
+id = "n4-91-request-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle: 'Please write [the] steps.'"
+
+  [activities.target]
+  kanji = "手順を書いてください。"
+  hiragana = "てじゅんをかいてください。"
+  romaji = "tbd"
+  english = "Please write the procedure."
+
+  [activities.beforeGap]
+  kanji = "手順"
+  hiragana = "てじゅん"
+  romaji = "tbd"
+  english = "procedure"
+
+  [activities.afterGap]
+  kanji = "を書いてください。"
+  hiragana = "をかいてください。"
+  romaji = "tbd"
+  english = "please write."
+
+  [[activities.choices]]
+  id = "n4-91-sniper-0"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "Correct! を marks the procedure as the object."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-91-sniper-1"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-91-step-builder"
+type = "sentence_builder"
+prompt = 'Build_ "Could you please write the procedure?"'
+solutionTokenIds = [ "tejun-o", "kaite-itadakemasen" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "手順を書いていただけませんか。"
+  hiragana = "てじゅんをかいていただけませんか。"
+  romaji = "tbd"
+  english = "Could you please write the procedure?"
+
+  [[activities.tokens]]
+  id = "tejun-o"
+
+    [activities.tokens.line]
+    kanji = "手順を"
+    hiragana = "てじゅんを"
+    romaji = "tbd"
+    english = "the procedure (object)"
+
+  [[activities.tokens]]
+  id = "kaite-itadakemasen"
+
+    [activities.tokens.line]
+    kanji = "書いていただけませんか。"
+    hiragana = "かいていただけませんか。"
+    romaji = "tbd"
+    english = "could you please write"
+
+[[activities]]
+id = "n4-91-note-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'Please write a note so you don't forget'?"
+
+  [[activities.options]]
+  id = "note-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "忘れないように、メモを書いてください。"
+    hiragana = "わすれないように、めもをかいてください。"
+    romaji = "tbd"
+    english = "Please write a memo so that you don't forget."
+
+  [[activities.options]]
+  id = "note-distractor-1"
+  isCorrect = false
+  feedback = "This is just a request not to forget, not to write a memo."
+
+    [activities.options.choice]
+    kanji = "忘れないでください。"
+    hiragana = "わすれないでください。"
+    romaji = "tbd"
+    english = "Please don't forget."
+
+  [[activities.options]]
+  id = "note-distractor-2"
+  isCorrect = false
+  feedback = "This is a simple request, without the 'so that' nuance."
+
+    [activities.options.choice]
+    kanji = "メモを書いてください。"
+    hiragana = "めもをかいてください。"
+    romaji = "tbd"
+    english = "Please write a memo."
+
+[[grammarDetails]]
+pattern = "～ていただけませんか (polite request), ～ておきます (preparation), ～てください (request)"
+meaning = "could you please..., do in advance, please do..."
+
+  [grammarDetails.example]
+  kanji = "メモを書いていただけませんか。"
+  hiragana = "めもをかいていただけませんか。"
+  romaji = "tbd"
+  english = "Could you please write a memo?"
+
+[[practiceLines]]
+kanji = "メモを書いていただけませんか。"
+hiragana = "めもをかいていただけませんか。"
+romaji = "tbd"
+english = "Could you please write a memo?"
+
+[[practiceLines]]
+kanji = "手順を説明してください。"
+hiragana = "てじゅんをせつめいしてください。"
+romaji = "tbd"
+english = "Please explain the procedure."
+
+[[practiceLines]]
+kanji = "メモを書いておきます。"
+hiragana = "めもをかいておきます。"
+romaji = "tbd"
+english = "I will write a memo in advance."
+
+[[practiceLines]]
+kanji = "わかりやすい説明をお願いします。"
+hiragana = "わかりやすいせつめいをおねがいします。"
+romaji = "tbd"
+english = "An easy-to-understand explanation, please."
+
+[[practiceLines]]
+kanji = "忘れないように、メモを書きます。"
+hiragana = "わすれないように、めもをかきます。"
+romaji = "tbd"
+english = "I will write a memo so that I don't forget."
+
+[[practiceLines]]
+kanji = "書類を確認してください。"
+hiragana = "しょるいをかくにんしてください。"
+romaji = "tbd"
+english = "Please confirm the documents."
+
+[[practiceLines]]
+kanji = "手順を書いていただけませんか。"
+hiragana = "てじゅんをかいていただけませんか。"
+romaji = "tbd"
+english = "Could you please write the procedure?"
+
+[[practiceLines]]
+kanji = "わかりやすいメモを書いておきます。"
+hiragana = "わかりやすいめもをかいておきます。"
+romaji = "tbd"
+english = "I will write an easy-to-understand memo in advance."
+
+[[practiceLines]]
+kanji = "説明をお願いします。"
+hiragana = "せつめいを おねがいします。"
+romaji = "tbd"
+english = "An explanation, please."
+
+[[practiceLines]]
+kanji = "メモを読みます。"
+hiragana = "めもをよみます。"
+romaji = "tbd"
+english = "I will read the memo."

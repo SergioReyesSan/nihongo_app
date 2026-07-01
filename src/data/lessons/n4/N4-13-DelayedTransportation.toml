@@ -1,0 +1,605 @@
+id = "N4-13"
+level = "N4"
+title = "Delayed Transportation (交通機関の遅延)"
+scenario = "Understanding announcements and information regarding train or bus delays, cancellations, or changes."
+canDoStatements = [
+  "Understand reported information using ～そうです.",
+  "Interpret transit delay announcements."
+]
+culturalNotes = [
+  "Public transportation in Japan is highly reliable, so delays and cancellations are often accompanied by very detailed announcements and alternative route suggestions."
+]
+grammarPoints = [ "～そうです" ]
+
+[[vocabulary]]
+kanji = "遅延"
+hiragana = "ちえん"
+romaji = "tbd"
+english = "delay"
+
+[[vocabulary]]
+kanji = "運休"
+hiragana = "うんきゅう"
+romaji = "tbd"
+english = "service suspension / cancellation"
+
+[[vocabulary]]
+kanji = "振替"
+hiragana = "ふりかえ"
+romaji = "tbd"
+english = "alternative transport / transfer"
+
+[[vocabulary]]
+kanji = "到着"
+hiragana = "とうちゃく"
+romaji = "tbd"
+english = "arrival"
+
+[[vocabulary]]
+kanji = "出発"
+hiragana = "しゅっぱつ"
+romaji = "tbd"
+english = "departure"
+
+[[vocabulary]]
+kanji = "案内"
+hiragana = "あんない"
+romaji = "tbd"
+english = "guidance / information"
+
+[[vocabulary]]
+kanji = "電車"
+hiragana = "でんしゃ"
+romaji = "tbd"
+english = "train"
+
+[[vocabulary]]
+kanji = "バス"
+hiragana = "ばす"
+romaji = "tbd"
+english = "bus"
+
+[[vocabulary]]
+kanji = "遅れる"
+hiragana = "おくれる"
+romaji = "tbd"
+english = "to be late / to be delayed"
+
+[[vocabulary]]
+kanji = "止まる"
+hiragana = "とまる"
+romaji = "tbd"
+english = "to stop"
+
+[[activities]]
+id = "n4-13-delay-builder"
+type = "sentence_builder"
+prompt = "Build_ I heard the train will be delayed."
+solutionTokenIds = [ "n4-13-dl-1", "n4-13-dl-2", "n4-13-dl-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "電車が遅れるそうです。"
+  hiragana = "でんしゃがおくれるそうです。"
+  romaji = "tbd"
+  english = "I heard the train will be delayed."
+
+  [[activities.tokens]]
+  id = "n4-13-dl-1"
+
+    [activities.tokens.line]
+    kanji = "電車が"
+    hiragana = "でんしゃが"
+    romaji = "tbd"
+    english = "train (subject)"
+
+  [[activities.tokens]]
+  id = "n4-13-dl-2"
+
+    [activities.tokens.line]
+    kanji = "遅れる"
+    hiragana = "おくれる"
+    romaji = "tbd"
+    english = "be delayed"
+
+  [[activities.tokens]]
+  id = "n4-13-dl-3"
+
+    [activities.tokens.line]
+    kanji = "そうです。"
+    hiragana = "そうです。"
+    romaji = "tbd"
+    english = "I heard / it seems."
+
+  [[activities.tokens]]
+  id = "n4-13-dl-x"
+
+    [activities.tokens.line]
+    kanji = "です。"
+    hiragana = "です。"
+    romaji = "tbd"
+    english = "is."
+
+[[activities]]
+id = "n4-13-bus-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I heard the bus service is suspended'?"
+
+  [[activities.options]]
+  id = "n4-13-bs-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "バスが運休だそうです。"
+    hiragana = "ばすがうんきゅうだそうです。"
+    romaji = "tbd"
+    english = "I heard the bus service is suspended."
+
+  [[activities.options]]
+  id = "n4-13-bs-c-1"
+  isCorrect = false
+  feedback = "This doesn't use the reported information pattern."
+
+    [activities.options.choice]
+    kanji = "バスが止まりました。"
+    hiragana = "ばすがとまりました。"
+    romaji = "tbd"
+    english = "The bus stopped."
+
+  [[activities.options]]
+  id = "n4-13-bs-c-2"
+  isCorrect = false
+  feedback = "This is a statement of fact, not reported information."
+
+    [activities.options.choice]
+    kanji = "バスが運休です。"
+    hiragana = "ばすがうんきゅうです。"
+    romaji = "tbd"
+    english = "The bus service is suspended."
+
+  [activities.listeningCue]
+  kanji = "バスが運休だそうです。"
+  hiragana = "ばすがうんきゅうだそうです。"
+  romaji = "tbd"
+  english = "I heard the bus service is suspended."
+
+[[activities]]
+id = "n4-13-accident-choice"
+type = "multiple_choice"
+prompt = "What does this announcement mean: 'Jiko de densha ga tomatta sou desu'?"
+
+  [[activities.options]]
+  id = "n4-13-ac-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "事故で電車が止まったそうです。"
+    hiragana = "じこででんしゃがとまったそうです。"
+    romaji = "tbd"
+    english = "I heard the train stopped due to an accident."
+
+  [[activities.options]]
+  id = "n4-13-ac-c-1"
+  isCorrect = false
+  feedback = "This is a future prediction/statement, not reported information."
+
+    [activities.options.choice]
+    kanji = "事故で電車が止まります。"
+    hiragana = "じこででんしゃがとまります。"
+    romaji = "tbd"
+    english = "The train will stop due to an accident."
+
+  [[activities.options]]
+  id = "n4-13-ac-c-2"
+  isCorrect = false
+  feedback = "This is a direct cause-effect statement, not reported."
+
+    [activities.options.choice]
+    kanji = "事故が電車を止めました。"
+    hiragana = "じこがでんしゃをとめました。"
+    romaji = "tbd"
+    english = "The accident stopped the train."
+
+  [activities.listeningCue]
+  kanji = "事故で電車が止まったそうです。"
+  hiragana = "じこででんしゃがとまったそうです。"
+  romaji = "tbd"
+  english = "I heard the train stopped due to an accident."
+
+[[activities]]
+id = "n4-13-arrival-builder"
+type = "sentence_builder"
+prompt = "Build_ I heard the arrival will be delayed."
+solutionTokenIds = [ "n4-13-ar-1", "n4-13-ar-2", "n4-13-ar-3" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "到着が遅れるそうです。"
+  hiragana = "とうちゃくがおくれるそうです。"
+  romaji = "tbd"
+  english = "I heard the arrival will be delayed."
+
+  [[activities.tokens]]
+  id = "n4-13-ar-1"
+
+    [activities.tokens.line]
+    kanji = "到着が"
+    hiragana = "とうちゃくが"
+    romaji = "tbd"
+    english = "arrival (subject)"
+
+  [[activities.tokens]]
+  id = "n4-13-ar-2"
+
+    [activities.tokens.line]
+    kanji = "遅れる"
+    hiragana = "おくれる"
+    romaji = "tbd"
+    english = "be delayed"
+
+  [[activities.tokens]]
+  id = "n4-13-ar-3"
+
+    [activities.tokens.line]
+    kanji = "そうです。"
+    hiragana = "そうです。"
+    romaji = "tbd"
+    english = "I heard."
+
+  [[activities.tokens]]
+  id = "n4-13-ar-x"
+
+    [activities.tokens.line]
+    kanji = "です。"
+    hiragana = "です。"
+    romaji = "tbd"
+    english = "is."
+
+[[activities]]
+id = "n4-13-guidance-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'There is guidance for departure'?"
+
+  [[activities.options]]
+  id = "n4-13-gd-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "出発の案内があります。"
+    hiragana = "しゅっぱつのあんないがあります。"
+    romaji = "tbd"
+    english = "There is guidance for departure."
+
+  [[activities.options]]
+  id = "n4-13-gd-c-1"
+  isCorrect = false
+  feedback = "This is an action, not a state of existence."
+
+    [activities.options.choice]
+    kanji = "出発の案内を聞きます。"
+    hiragana = "しゅっぱつのあんないをききます。"
+    romaji = "tbd"
+    english = "I will listen to the departure guidance."
+
+  [[activities.options]]
+  id = "n4-13-gd-c-2"
+  isCorrect = false
+  feedback = "This is a question."
+
+    [activities.options.choice]
+    kanji = "出発の案内がありますか。"
+    hiragana = "しゅっぱつのあんないがありますか。"
+    romaji = "tbd"
+    english = "Is there guidance for departure?"
+
+  [activities.listeningCue]
+  kanji = "出発の案内があります。"
+  hiragana = "しゅっぱつのあんないがあります。"
+  romaji = "tbd"
+  english = "There is guidance for departure."
+
+[[activities]]
+id = "n4-13-transfer-builder"
+type = "sentence_builder"
+prompt = "Build_ I heard there is alternative transport service."
+solutionTokenIds = [ "n4-13-tr-1", "n4-13-tr-2", "n4-13-tr-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "振替輸送がありますそうです。"
+  hiragana = "ふりかいそうゆがありますそうです。"
+  romaji = "tbd"
+  english = "I heard there is alternative transport service."
+
+  [[activities.tokens]]
+  id = "n4-13-tr-1"
+
+    [activities.tokens.line]
+    kanji = "振替輸送が"
+    hiragana = "ふりかいそうゆが"
+    romaji = "tbd"
+    english = "alternative transport (subject)"
+
+  [[activities.tokens]]
+  id = "n4-13-tr-2"
+
+    [activities.tokens.line]
+    kanji = "ある"
+    hiragana = "ある"
+    romaji = "tbd"
+    english = "there is"
+
+  [[activities.tokens]]
+  id = "n4-13-tr-3"
+
+    [activities.tokens.line]
+    kanji = "そうです。"
+    hiragana = "そうです。"
+    romaji = "tbd"
+    english = "I heard."
+
+  [[activities.tokens]]
+  id = "n4-13-tr-x"
+
+    [activities.tokens.line]
+    kanji = "あります。"
+    hiragana = "あります。"
+    romaji = "tbd"
+    english = "there is."
+
+[[activities]]
+id = "n4-13-bus-stop-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I heard the bus stopped'?"
+
+  [[activities.options]]
+  id = "n4-13-bs-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "バスが止まったそうです。"
+    hiragana = "ばすがとまったそうです。"
+    romaji = "tbd"
+    english = "I heard the bus stopped."
+
+  [[activities.options]]
+  id = "n4-13-bs-c-1"
+  isCorrect = false
+  feedback = "This is a future statement."
+
+    [activities.options.choice]
+    kanji = "バスが止まります。"
+    hiragana = "ばすがとまります。"
+    romaji = "tbd"
+    english = "The bus will stop."
+
+  [[activities.options]]
+  id = "n4-13-bs-c-2"
+  isCorrect = false
+  feedback = "This is a direct statement, not reported information."
+
+    [activities.options.choice]
+    kanji = "バスが止まりました。"
+    hiragana = "ばすがとまりました。"
+    romaji = "tbd"
+    english = "The bus stopped."
+
+  [activities.listeningCue]
+  kanji = "バスが止まったそうです。"
+  hiragana = "ばすがとまったそうです。"
+  romaji = "tbd"
+  english = "I heard the bus stopped."
+
+[[activities]]
+id = "n4-13-delay-notice-builder"
+type = "sentence_builder"
+prompt = "Build_ It is a notice of delay."
+solutionTokenIds = [ "n4-13-dn-1", "n4-13-dn-2", "n4-13-dn-3" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "遅延のお知らせです。"
+  hiragana = "ちえんのおしらせです。"
+  romaji = "tbd"
+  english = "It is a notice of delay."
+
+  [[activities.tokens]]
+  id = "n4-13-dn-1"
+
+    [activities.tokens.line]
+    kanji = "遅延の"
+    hiragana = "ちえんの"
+    romaji = "tbd"
+    english = "delay (possessive)"
+
+  [[activities.tokens]]
+  id = "n4-13-dn-2"
+
+    [activities.tokens.line]
+    kanji = "お知らせ"
+    hiragana = "おしらせ"
+    romaji = "tbd"
+    english = "notice"
+
+  [[activities.tokens]]
+  id = "n4-13-dn-3"
+
+    [activities.tokens.line]
+    kanji = "です。"
+    hiragana = "です。"
+    romaji = "tbd"
+    english = "is."
+
+  [[activities.tokens]]
+  id = "n4-13-dn-x"
+
+    [activities.tokens.line]
+    kanji = "です。"
+    hiragana = "です。"
+    romaji = "tbd"
+    english = "is."
+
+[[activities]]
+id = "n4-13-schedule-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I heard the schedule will change'?"
+
+  [[activities.options]]
+  id = "n4-13-sc-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "予定が変わるそうです。"
+    hiragana = "よていがかわるそうです。"
+    romaji = "tbd"
+    english = "I heard the schedule will change."
+
+  [[activities.options]]
+  id = "n4-13-sc-c-1"
+  isCorrect = false
+  feedback = "This is a direct statement of fact."
+
+    [activities.options.choice]
+    kanji = "予定が変わりました。"
+    hiragana = "よていがかわりました。"
+    romaji = "tbd"
+    english = "The schedule changed."
+
+  [[activities.options]]
+  id = "n4-13-sc-c-2"
+  isCorrect = false
+  feedback = "This is a plain statement, not reported."
+
+    [activities.options.choice]
+    kanji = "予定が変わる。"
+    hiragana = "よていがかわる。"
+    romaji = "tbd"
+    english = "The schedule will change."
+
+  [activities.listeningCue]
+  kanji = "予定が変わるそうです。"
+  hiragana = "よていがかわるそうです。"
+  romaji = "tbd"
+  english = "I heard the schedule will change."
+
+[[activities]]
+id = "n4-13-transfer-particle"
+type = "particle_sniper"
+prompt = "Choose the particle: I heard there is [ ] alternative transport service."
+
+  [activities.target]
+  kanji = "振替輸送がありますそうです。"
+  hiragana = "ふりかいそうゆがありますそうです。"
+  romaji = "tbd"
+  english = "I heard there is alternative transport service."
+
+  [activities.beforeGap]
+  kanji = "振替輸送"
+  hiragana = "ふりかいそうゆ"
+  romaji = "tbd"
+  english = "alternative transport"
+
+  [activities.afterGap]
+  kanji = "がありますそうです。"
+  hiragana = "がありますそうです。"
+  romaji = "tbd"
+  english = "there is (reported)."
+
+  [[activities.choices]]
+  id = "n4-13-tr-p-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-13-tr-p-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-13-tr-p-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に marks destination/time."
+  feedback = "N/A"
+
+[[grammarDetails]]
+pattern = "～そうです"
+meaning = "It seems that... / I heard that... (reporting information)"
+
+  [grammarDetails.example]
+  kanji = "電車が遅れるそうです。"
+  hiragana = "でんしゃがおくれるそうです。"
+  romaji = "tbd"
+  english = "I heard the train will be delayed."
+
+[[practiceLines]]
+kanji = "電車が遅れるそうです。"
+hiragana = "でんしゃがおくれるそうです。"
+romaji = "tbd"
+english = "I heard the train will be delayed."
+
+[[practiceLines]]
+kanji = "バスが運休だそうです。"
+hiragana = "ばすがうんきゅうだそうです。"
+romaji = "tbd"
+english = "I heard the bus service is suspended."
+
+[[practiceLines]]
+kanji = "振替輸送があります。"
+hiragana = "ふりかいそゆうがあります。"
+romaji = "tbd"
+english = "There is alternative transport service."
+
+[[practiceLines]]
+kanji = "到着が遅れるそうです。"
+hiragana = "とうちゃくがおくれるそうです。"
+romaji = "tbd"
+english = "I heard the arrival will be delayed."
+
+[[practiceLines]]
+kanji = "出発の案内があります。"
+hiragana = "しゅっぱつのあんないがあります。"
+romaji = "tbd"
+english = "There is guidance for departure."
+
+[[practiceLines]]
+kanji = "事故で電車が止まったそうです。"
+hiragana = "じこででんしゃがとまったそうです。"
+romaji = "tbd"
+english = "I heard the train stopped due to an accident."
+
+[[practiceLines]]
+kanji = "予定が変わるそうです。"
+hiragana = "よていがかわるそうです。"
+romaji = "tbd"
+english = "I heard the schedule will change."
+
+[[practiceLines]]
+kanji = "振替の案内を聞きました。"
+hiragana = "ふりかいのあんないをききました。"
+romaji = "tbd"
+english = "I heard the announcement for alternative transport."
+
+[[practiceLines]]
+kanji = "バスが止まったそうです。"
+hiragana = "ばすがとまったそうです。"
+romaji = "tbd"
+english = "I heard the bus stopped."
+
+[[practiceLines]]
+kanji = "遅延のお知らせです。"
+hiragana = "ちえんのおしらせです。"
+romaji = "tbd"
+english = "It is a notice of delay."

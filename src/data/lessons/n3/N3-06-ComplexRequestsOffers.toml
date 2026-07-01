@@ -1,0 +1,983 @@
+id = "N3-06"
+level = "N3"
+title = "Complex Requests & Offers (複雑な依頼と提案)"
+scenario = "You are in a professional workplace or social setting where you need to make a complex request or offer, such as asking for a favor, proposing a solution to a problem, or requesting an extension on a deadline."
+canDoStatements = [
+  "Make a complex request with justification and politeness.",
+  "Offer a solution or proposal that involves multiple steps.",
+  "Express willingness to compromise or adjust terms in a request.",
+  "Negotiate or discuss conditions in a professional or social context.",
+  "Explain the reasoning behind a request or offer in detail."
+]
+culturalNotes = [
+  "In Japan, complex requests often need to be explained thoroughly with context and reason.",
+  "It's polite to acknowledge that the request might be inconvenient for the other person.",
+  "When making an offer, it's important to clearly state the benefits for both parties.",
+  "The concept of \"saving face\" (顔を立てる) is important in negotiations and requests."
+]
+grammarPoints = [ "～てもいいですか", "～てから～", "～てはいけない", "～てもよい" ]
+
+[[vocabulary]]
+kanji = "依頼"
+hiragana = "よたい"
+romaji = "tbd"
+english = "request/favor"
+
+[[vocabulary]]
+kanji = "提案"
+hiragana = "ていあん"
+romaji = "tbd"
+english = "proposal"
+
+[[vocabulary]]
+kanji = "申し込む"
+hiragana = "もうしこむ"
+romaji = "tbd"
+english = "to apply/submit"
+
+[[vocabulary]]
+kanji = "時間"
+hiragana = "じかん"
+romaji = "tbd"
+english = "time"
+
+[[vocabulary]]
+kanji = "延期"
+hiragana = "えんき"
+romaji = "tbd"
+english = "extension"
+
+[[vocabulary]]
+kanji = "期限"
+hiragana = "きげん"
+romaji = "tbd"
+english = "deadline"
+
+[[vocabulary]]
+kanji = "お願い"
+hiragana = "おねがい"
+romaji = "tbd"
+english = "request/favor"
+
+[[vocabulary]]
+kanji = "理由"
+hiragana = "りゆう"
+romaji = "tbd"
+english = "reason"
+
+[[vocabulary]]
+kanji = "申し訳"
+hiragana = "もうしわけ"
+romaji = "tbd"
+english = "apology/explanation"
+
+[[vocabulary]]
+kanji = "お願いします"
+hiragana = "おねがいします"
+romaji = "tbd"
+english = "I request/ask"
+
+[[vocabulary]]
+kanji = "承知"
+hiragana = "しょうち"
+romaji = "tbd"
+english = "understanding/acknowledging"
+
+[[vocabulary]]
+kanji = "協力"
+hiragana = "きょうりょく"
+romaji = "tbd"
+english = "cooperation"
+
+[[vocabulary]]
+kanji = "作業"
+hiragana = "さぎょう"
+romaji = "tbd"
+english = "work/operation"
+
+[[vocabulary]]
+kanji = "説明"
+hiragana = "せつめい"
+romaji = "tbd"
+english = "explanation"
+
+[[vocabulary]]
+kanji = "訓練"
+hiragana = "くんれん"
+romaji = "tbd"
+english = "training"
+
+[[activities]]
+id = "n3-06-complex-request-mc"
+type = "multiple_choice"
+prompt = "Choose the most polite way to make a complex request."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This is polite and appropriate for formal situations."
+
+    [activities.options.choice]
+    kanji = "お願いします。"
+    hiragana = "おねがいします。"
+    romaji = "tbd"
+    english = "I request/ask."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is less polite and informal."
+
+    [activities.options.choice]
+    kanji = "お願い。"
+    hiragana = "おねがい。"
+    romaji = "tbd"
+    english = "Ask."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is less formal and not the correct way to make a request."
+
+    [activities.options.choice]
+    kanji = "お願いして。"
+    hiragana = "おねがいして。"
+    romaji = "tbd"
+    english = "Please ask."
+
+[[activities]]
+id = "n3-06-wait-permission-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (Is it okay to wait just a little bit?)."
+solutionTokenIds = [ "0", "1", "2" ]
+feedback = "Correct. (Verb stem + もいいですか) asks for permission to do something."
+
+  [activities.target]
+  kanji = "ちょっとだけ待ってもいいですか。"
+  hiragana = "ちょっとだけまってもいいですか。"
+  romaji = "tbd"
+  english = "Is it okay to wait just a little bit?"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "ちょっとだけ"
+    hiragana = "ちょっとだけ"
+    romaji = "tbd"
+    english = "just a little bit"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "待って"
+    hiragana = "まって"
+    romaji = "tbd"
+    english = "wait"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "もいいですか"
+    hiragana = "もいいですか"
+    romaji = "tbd"
+    english = "is it okay"
+
+[[activities]]
+id = "n3-06-allowable-activity-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle (Waiting [gap] acceptable)."
+
+  [activities.target]
+  kanji = "ちょっとだけ待ってもよいです。"
+  hiragana = "ちょっとだけまってもよいです。"
+  romaji = "tbd"
+  english = "It's okay to wait just a little bit."
+
+  [activities.beforeGap]
+  kanji = "ちょっとだけ待って"
+  hiragana = "ちょっとだけまって"
+  romaji = "tbd"
+  english = "just a little bit wait"
+
+  [activities.afterGap]
+  kanji = "もよいです。"
+  hiragana = "もよいです。"
+  romaji = "tbd"
+  english = "is okay"
+
+  [[activities.choices]]
+  id = "opt-mo"
+  particle = "も"
+  romaji = "mo"
+  isCorrect = true
+  explanation = "も indicates something is acceptable even if it's unusual."
+  feedback = "Correct. (Verb + もよい) indicates that something is allowed."
+
+  [[activities.choices]]
+  id = "opt-wa"
+  particle = "は"
+  romaji = "wa"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Incorrect."
+
+  [[activities.choices]]
+  id = "opt-wo"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = false
+  explanation = "を marks the direct object."
+  feedback = "Incorrect."
+
+[[activities]]
+id = "n3-06-work-activity-dialogue"
+type = "dialogue_branch"
+prompt = "You are at work and need to make a request. How should you phrase it?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "お願いします。"
+    hiragana = "おねがいします。"
+    romaji = "onegai shimasu."
+    english = "I request/ask."
+
+    [[activities.nodes.choices]]
+    id = "choice-correct"
+    feedback = "Natural and polite request."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "ちょっとだけ待ってもいいですか。"
+      hiragana = "ちょっとだけまってもいいですか。"
+      romaji = "chotto dake matte mo ii desuka."
+      english = "Is it okay to wait just a little bit?"
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-wrong"
+    feedback = "Too direct and impolite."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "待って。"
+      hiragana = "まって。"
+      romaji = "matte."
+      english = "Wait."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Colleague"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "はい、構いません。"
+    hiragana = "はい、かまいません。"
+    romaji = "hai , kamaimasen."
+    english = "Yes, it doesn't matter."
+
+[[activities]]
+id = "n3-06-proposal-matrix"
+type = "reading_matrix"
+prompt = "Match the term to its definition."
+
+  [[activities.passage]]
+  kanji = "依頼を聞いてください。"
+  hiragana = "よたいをきいてください。"
+  romaji = "tbd"
+  english = "Please listen to the request."
+
+  [[activities.passage]]
+  kanji = "提案を聞いてください。"
+  hiragana = "ていあんをきいてください。"
+  romaji = "tbd"
+  english = "Please listen to the proposal."
+
+  [[activities.questions]]
+  id = "q-request"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "依頼"
+    hiragana = "よたい"
+    romaji = "tbd"
+    english = "request/favor"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = true
+    feedback = "Correct."
+
+      [activities.questions.options.choice]
+      kanji = "依頼を聞いてください。"
+      hiragana = "よたいをきいてください。"
+      romaji = "tbd"
+      english = "Please listen to the request."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "提案を聞いてください。"
+      hiragana = "ていあんをきいてください。"
+      romaji = "tbd"
+      english = "Please listen to the proposal."
+
+  [[activities.questions]]
+  id = "q-proposal"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "提案"
+    hiragana = "ていあん"
+    romaji = "tbd"
+    english = "proposal"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "依頼を聞いてください。"
+      hiragana = "よたいをきいてください。"
+      romaji = "tbd"
+      english = "Please listen to the request."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = true
+    feedback = "Correct."
+
+      [activities.questions.options.choice]
+      kanji = "提案を聞いてください。"
+      hiragana = "ていあんをきいてください。"
+      romaji = "tbd"
+      english = "Please listen to the proposal."
+
+[[activities]]
+id = "n3-06-time-sequence-mc"
+type = "multiple_choice"
+prompt = "Which sentence means (I will go out after doing work)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. ～てから expresses sequence of actions."
+
+    [activities.options.choice]
+    kanji = "仕事をしてから出かけます。"
+    hiragana = "しごとをしてからでかけます。"
+    romaji = "tbd"
+    english = "I will go out after doing work."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is missing the から particle."
+
+    [activities.options.choice]
+    kanji = "仕事をして出かけます。"
+    hiragana = "しごとをしてでかけます。"
+    romaji = "tbd"
+    english = "I will go out after doing work."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect use of the particle から."
+
+    [activities.options.choice]
+    kanji = "仕事をから出かけます。"
+    hiragana = "しごとをからでかけます。"
+    romaji = "tbd"
+    english = "I will go out from work."
+
+[[activities]]
+id = "n3-06-acceptable-activity-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (It's okay to wait just a little bit)."
+solutionTokenIds = [ "0", "1" ]
+feedback = "Correct. (Verb + もよい) indicates that something is allowed."
+
+  [activities.target]
+  kanji = "ちょっとだけ待ってもよいです。"
+  hiragana = "ちょっとだけまってもよいです。"
+  romaji = "tbd"
+  english = "It's okay to wait just a little bit."
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "ちょっとだけ待って"
+    hiragana = "ちょっとだけまって"
+    romaji = "tbd"
+    english = "just a little bit wait"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "もよいです"
+    hiragana = "もよいです"
+    romaji = "tbd"
+    english = "is okay"
+
+[[activities]]
+id = "n3-06-permission-particle-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle (Is [gap] okay to wait just a little bit?)."
+
+  [activities.target]
+  kanji = "ちょっとだけ待ってもいいですか。"
+  hiragana = "ちょっとだけまってもいいですか。"
+  romaji = "tbd"
+  english = "Is it okay to wait just a little bit?"
+
+  [activities.beforeGap]
+  kanji = "ちょっとだけ待って"
+  hiragana = "ちょっとだけまって"
+  romaji = "tbd"
+  english = "just a little bit wait"
+
+  [activities.afterGap]
+  kanji = "もいいですか。"
+  hiragana = "もいいですか。"
+  romaji = "tbd"
+  english = "is it okay"
+
+  [[activities.choices]]
+  id = "opt-mo"
+  particle = "も"
+  romaji = "mo"
+  isCorrect = true
+  explanation = "も indicates even if something is unusual or might be inconvenient."
+  feedback = "Correct. (Verb + も) asks if something is allowed even if it's a bit unconventional."
+
+  [[activities.choices]]
+  id = "opt-ga"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect."
+
+  [[activities.choices]]
+  id = "opt-ni"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に marks the direction or time."
+  feedback = "Incorrect."
+
+[[activities]]
+id = "n3-06-request-explanation-dialogue"
+type = "dialogue_branch"
+prompt = "A colleague asks why you need help. How should you explain?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "Colleague"
+
+    [activities.nodes.line]
+    kanji = "なぜ、お願いしますか。"
+    hiragana = "なぜ、おねがいしますか。"
+    romaji = "naze , onegai shimasu ka."
+    english = "Why are you asking?"
+
+    [[activities.nodes.choices]]
+    id = "choice-correct"
+    feedback = "Appropriate response to request for explanation."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "理由を説明してください。"
+      hiragana = "りゆうをせつめいしてください。"
+      romaji = "riyuu wo setsumei shitekudasai."
+      english = "Please explain the reason."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-wrong"
+    feedback = "Not appropriate for a detailed request."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "いいよ。"
+      hiragana = "いいよ。"
+      romaji = "ii yo."
+      english = "It's fine."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "You"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "申し訳ありません。"
+    hiragana = "もうしわけありません。"
+    romaji = "moushiwake arimasen."
+    english = "I apologize."
+
+[[activities]]
+id = "n3-06-prohibition-mc"
+type = "multiple_choice"
+prompt = "Choose the sentence that means (That method is not acceptable)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. ～はいけません expresses prohibition."
+
+    [activities.options.choice]
+    kanji = "その方法はいけません。"
+    hiragana = "そのほうほうはいけません。"
+    romaji = "tbd"
+    english = "That method is not acceptable."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This expresses that something is not good, but not forbidden."
+
+    [activities.options.choice]
+    kanji = "その方法はよくありません。"
+    hiragana = "そのほうほうはよくありません。"
+    romaji = "tbd"
+    english = "That method is not good."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This expresses inability, not prohibition."
+
+    [activities.options.choice]
+    kanji = "その方法はできません。"
+    hiragana = "そのほうほうはできません。"
+    romaji = "tbd"
+    english = "That method cannot be done."
+
+[[activities]]
+id = "n3-06-complex-request-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I request/ask)."
+solutionTokenIds = [ "0", "1" ]
+feedback = "Correct. This is the standard polite form for making a request."
+
+  [activities.target]
+  kanji = "お願いします。"
+  hiragana = "おねがいします。"
+  romaji = "tbd"
+  english = "I request/ask."
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "お願い"
+    hiragana = "おねがい"
+    romaji = "tbd"
+    english = "request/favor"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "します"
+    hiragana = "します"
+    romaji = "tbd"
+    english = "do"
+
+[[activities]]
+id = "n3-06-apply-extension-dialogue"
+type = "dialogue_branch"
+prompt = "You want to apply for an extension. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "延期を申し込むことができます。"
+    hiragana = "えんきをもうしこむことができます。"
+    romaji = "enki wo moushikomu koto ga dekimasu."
+    english = "I can apply for an extension."
+
+    [[activities.nodes.choices]]
+    id = "choice-correct"
+    feedback = "Polite way to request an extension."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "申し訳ありませんが、延期を申し込むことができますか。"
+      hiragana = "もうしわけありませんが、えんきをもうしこむことができますか。"
+      romaji = "moushiwake arimasen ga , enki wo moushikomu koto ga dekimasu ka."
+      english = "I apologize, but can I apply for an extension?"
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-wrong"
+    feedback = "Less polite and formal."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "延期できますか。"
+      hiragana = "えんきできますか。"
+      romaji = "enki dekimasu ka."
+      english = "Can I extend?"
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Manager"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "はい、できます。"
+    hiragana = "はい、できます。"
+    romaji = "hai , dekimasu."
+    english = "Yes, you can."
+
+[[activities]]
+id = "n3-06-request-justification-mc"
+type = "multiple_choice"
+prompt = "Which sentence best expresses that something is acceptable even if it's a bit unusual?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. (Verb + もよい) indicates allowance or acceptability."
+
+    [activities.options.choice]
+    kanji = "ちょっとだけ待ってもよいです。"
+    hiragana = "ちょっとだけまってもよいです。"
+    romaji = "tbd"
+    english = "It's okay to wait just a little bit."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is a polite request but doesn't express acceptability of the unusual."
+
+    [activities.options.choice]
+    kanji = "ちょっとだけ待ってください。"
+    hiragana = "ちょっとだけまってください。"
+    romaji = "tbd"
+    english = "Please wait just a little bit."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This indicates prohibition, not acceptability."
+
+    [activities.options.choice]
+    kanji = "ちょっとだけ待ってもいけません。"
+    hiragana = "ちょっとだけまってもいけません。"
+    romaji = "tbd"
+    english = "It's not okay to wait just a little bit."
+
+[[activities]]
+id = "n3-06-work-progress-dialogue"
+type = "dialogue_branch"
+prompt = "You're asking about work progress. How should you phrase it?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "作業の進行を教えてください。"
+    hiragana = "さぎょうのしんこうをおしえてください。"
+    romaji = "sagyou no shinkou wo oshiete kudasai."
+    english = "Please tell me about the progress of work."
+
+    [[activities.nodes.choices]]
+    id = "choice-correct"
+    feedback = "Appropriate response to information."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "了解しました。"
+      hiragana = "りょうかいしました。"
+      romaji = "ryoukai shimashita."
+      english = "Understood."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-wrong"
+    feedback = "Not appropriate for professional context."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "いいよ。"
+      hiragana = "いいよ。"
+      romaji = "ii yo."
+      english = "It's fine."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Colleague"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "了解しました。"
+    hiragana = "りょうかいしました。"
+    romaji = "ryoukai shimashita."
+    english = "Understood."
+
+[[activities]]
+id = "n3-06-application-process-mc"
+type = "multiple_choice"
+prompt = "Choose the sentence that means (Please teach me how to apply)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This is a polite request for information."
+
+    [activities.options.choice]
+    kanji = "申し込む方法を教えてください。"
+    hiragana = "もうしこむほうほうをおしえてください。"
+    romaji = "tbd"
+    english = "Please teach me how to apply."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This states that you already know the method, not that you want to be taught."
+
+    [activities.options.choice]
+    kanji = "申し込む方法を知っています。"
+    hiragana = "もうしこむほうほうをしっています。"
+    romaji = "tbd"
+    english = "I know the method to apply."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This shows confusion, not a request to be taught."
+
+    [activities.options.choice]
+    kanji = "申し込む方法は分かりません。"
+    hiragana = "もうしこむほうほうはわかりません。"
+    romaji = "tbd"
+    english = "I don't understand the method to apply."
+
+[[activities]]
+id = "n3-06-acceptable-sentence-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (Is it okay to rain?)."
+solutionTokenIds = [ "0", "1", "2" ]
+feedback = "Correct. (Verb + もいいですか) asks for permission to do something."
+
+  [activities.target]
+  kanji = "雨が降ってもいいですか。"
+  hiragana = "あめがふってもいいですか。"
+  romaji = "tbd"
+  english = "Is it okay to rain?"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "雨が"
+    hiragana = "あめが"
+    romaji = "tbd"
+    english = "rain"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "降っても"
+    hiragana = "ふっても"
+    romaji = "tbd"
+    english = "even if it rains"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "いいですか"
+    hiragana = "いいですか"
+    romaji = "tbd"
+    english = "is it okay"
+
+[[grammarDetails]]
+pattern = "～てもいいですか"
+meaning = "Asks for permission to do something (even if it's a bit risky or unconventional)."
+
+  [grammarDetails.example]
+  kanji = "雨が降ってもいいですか。"
+  hiragana = "あめがふってもいいですか。"
+  romaji = "tbd"
+  english = "Is it okay to rain?"
+
+[[grammarDetails]]
+pattern = "～てから～"
+meaning = "Indicates that one action happens after another."
+
+  [grammarDetails.example]
+  kanji = "仕事をしてから出かけます。"
+  hiragana = "しごとをしてからでかけます。"
+  romaji = "tbd"
+  english = "I will go out after doing work."
+
+[[grammarDetails]]
+pattern = "～てはいけない"
+meaning = "Indicates a prohibition or something that should not be done."
+
+  [grammarDetails.example]
+  kanji = "その方法はいけません。"
+  hiragana = "そのほうほうはいけません。"
+  romaji = "tbd"
+  english = "That method is not acceptable."
+
+[[grammarDetails]]
+pattern = "～てもいいですか"
+meaning = "Asks for permission to do something even if it might be inconvenient."
+
+  [grammarDetails.example]
+  kanji = "ちょっとだけ待ってもいいですか。"
+  hiragana = "ちょっとだけまってもいいですか。"
+  romaji = "tbd"
+  english = "Is it okay to wait just a little bit?"
+
+[[grammarDetails]]
+pattern = "～てもよい"
+meaning = "Indicates that something is allowed or acceptable, even if it's unusual."
+
+  [grammarDetails.example]
+  kanji = "ちょっとだけ待ってもよいです。"
+  hiragana = "ちょっとだけまってもよいです。"
+  romaji = "tbd"
+  english = "It's okay to wait just a little bit."
+
+[[practiceLines]]
+kanji = "お願いします。"
+hiragana = "おねがいします。"
+romaji = "tbd"
+english = "I request/ask."
+
+[[practiceLines]]
+kanji = "ちょっとだけ待ってもいいですか。"
+hiragana = "ちょっとだけまってもいいですか。"
+romaji = "tbd"
+english = "Is it okay to wait just a little bit?"
+
+[[practiceLines]]
+kanji = "ちょっとだけ待ってもよいです。"
+hiragana = "ちょっとだけまってもよいです。"
+romaji = "tbd"
+english = "It's okay to wait just a little bit."
+
+[[practiceLines]]
+kanji = "仕事をしてから出かけます。"
+hiragana = "しごとをしてからでかけます。"
+romaji = "tbd"
+english = "I will go out after doing work."
+
+[[practiceLines]]
+kanji = "雨が降ってもいいですか。"
+hiragana = "あめがふってもいいですか。"
+romaji = "tbd"
+english = "Is it okay to rain?"
+
+[[practiceLines]]
+kanji = "その方法はいけません。"
+hiragana = "そのほうほうはいけません。"
+romaji = "tbd"
+english = "That method is not acceptable."
+
+[[practiceLines]]
+kanji = "提案を聞いてください。"
+hiragana = "ていあんをきいてください。"
+romaji = "tbd"
+english = "Please listen to the proposal."
+
+[[practiceLines]]
+kanji = "依頼をお願いします。"
+hiragana = "よたいをおねがいします。"
+romaji = "tbd"
+english = "I request/ask for a favor."
+
+[[practiceLines]]
+kanji = "理由を説明してください。"
+hiragana = "りゆうをせつめいしてください。"
+romaji = "tbd"
+english = "Please explain the reason."
+
+[[practiceLines]]
+kanji = "申し訳ありません。"
+hiragana = "もうしわけありません。"
+romaji = "tbd"
+english = "I apologize."
+
+[[practiceLines]]
+kanji = "協力をお願いします。"
+hiragana = "きょうりょくをおねがいします。"
+romaji = "tbd"
+english = "Please cooperate."
+
+[[practiceLines]]
+kanji = "期限までに完成させます。"
+hiragana = "きげんまでにかんせいさせます。"
+romaji = "tbd"
+english = "I will complete it by the deadline."
+
+[[practiceLines]]
+kanji = "延期を申し込むことができます。"
+hiragana = "えんきをもうしこむことができます。"
+romaji = "tbd"
+english = "I can apply for an extension."
+
+[[practiceLines]]
+kanji = "作業の進行を教えてください。"
+hiragana = "さぎょうのしんこうをおしえてください。"
+romaji = "tbd"
+english = "Please tell me about the progress of work."
+
+[[practiceLines]]
+kanji = "申し込む方法を教えてください。"
+hiragana = "もうしこむほうほうをおしえてください。"
+romaji = "tbd"
+english = "Please teach me how to apply."

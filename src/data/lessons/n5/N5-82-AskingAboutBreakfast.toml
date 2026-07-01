@@ -1,0 +1,512 @@
+id = "N5-82"
+level = "N5"
+title = "Asking About Breakfast (朝食の確認)"
+scenario = "You are at a hotel and want to check if breakfast is included or available."
+canDoStatements = [
+  "Ask if something exists using (～はありますか).",
+  "Inquire about breakfast availability."
+]
+culturalNotes = [
+  "When asking staff at a hotel, using polite forms like (ありますか) is essential."
+]
+grammarPoints = [ "～はありますか" ]
+
+[[vocabulary]]
+kanji = "朝食"
+hiragana = "ちょうしょく"
+romaji = "choushoku"
+english = "breakfast"
+
+[[vocabulary]]
+kanji = "あります"
+hiragana = "あります"
+romaji = "arimasu"
+english = "to be / to exist (inanimate)"
+
+[[vocabulary]]
+kanji = "水"
+hiragana = "みず"
+romaji = "mizu"
+english = "water"
+
+[[vocabulary]]
+kanji = "コーヒー"
+hiragana = "こーひー"
+romaji = "koohii"
+english = "coffee"
+
+[[vocabulary]]
+kanji = "パン"
+hiragana = "ぱん"
+romaji = "pan"
+english = "bread"
+
+[[vocabulary]]
+kanji = "卵"
+hiragana = "たまご"
+romaji = "tamago"
+english = "egg"
+
+[[vocabulary]]
+kanji = "果物"
+hiragana = "くだもの"
+romaji = "kudamono"
+english = "fruit"
+
+[[vocabulary]]
+kanji = "時間"
+hiragana = "じかん"
+romaji = "jikan"
+english = "time"
+
+[[vocabulary]]
+kanji = "場所"
+hiragana = "ばしょ"
+romaji = "basho"
+english = "place"
+
+[[vocabulary]]
+kanji = "お湯"
+hiragana = "おゆ"
+romaji = "o yu"
+english = "hot water"
+
+[[activities]]
+id = "n5-82-breakfast-choice"
+type = "multiple_choice"
+prompt = "Which one means (Is there breakfast)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct! (は) marks the topic, and (ありますか) asks for existence."
+
+    [activities.options.choice]
+    kanji = "朝食はありますか。"
+    hiragana = "ちょうしょくはありますか。"
+    romaji = "choushoku haarimasuka."
+    english = "Is there breakfast?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect particle. (は) is used for existence questions like this."
+
+    [activities.options.choice]
+    kanji = "朝食をありますか。"
+    hiragana = "ちょうしょくはありますか。"
+    romaji = "choushoku woarimasuka."
+    english = "Is there breakfast."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is a statement, not a question."
+
+    [activities.options.choice]
+    kanji = "朝食があります。"
+    hiragana = "ちょうしょくがあります。"
+    romaji = "choushoku gaarimasu."
+    english = "There is breakfast."
+
+[[activities]]
+id = "n5-82-water-builder"
+type = "sentence_builder"
+prompt = "Build (Is there water?)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "水はありますか。"
+  hiragana = "みずはありますか。"
+  romaji = "mizu haarimasuka."
+  english = "Is there water?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "水は"
+    hiragana = "みずは"
+    romaji = "mizu ha"
+    english = "water (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "ありますか。"
+    hiragana = "ありますか。"
+    romaji = "arimasuka."
+    english = "is there?"
+
+[[activities]]
+id = "n5-82-coffee-particle"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Is there coffee?)."
+
+  [activities.target]
+  kanji = "コーヒーはありますか。"
+  hiragana = "こーひーはありますか。"
+  romaji = "koohii haarimasuka."
+  english = "Is there coffee?"
+
+  [activities.beforeGap]
+  kanji = "コーヒー"
+  hiragana = "こーひー"
+  romaji = "koohii"
+  english = "coffee"
+
+  [activities.afterGap]
+  kanji = "ありますか。"
+  hiragana = "ありますか。"
+  romaji = "arimasuka."
+  english = "is there?"
+
+  [[activities.choices]]
+  id = "n5-82-p1-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は (wa) marks the topic of the question."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-82-p1-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) is for objects of actions."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-82-p1-2"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) is for subjects, but は (wa) is common for topics."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-82-bread-choice"
+type = "multiple_choice"
+prompt = "Which one means (Is there bread)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct! (が) can also be used."
+
+    [activities.options.choice]
+    kanji = "パンがありますか。"
+    hiragana = "ぱんがありますか。"
+    romaji = "pan gaarimasuka."
+    english = "Is there bread?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect particle. (を) is not used with (あります)."
+
+    [activities.options.choice]
+    kanji = "パンをありますか。"
+    hiragana = "ぱんがありますか。"
+    romaji = "pan woarimasuka."
+    english = "Is there bread."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is a statement, not a question."
+
+    [activities.options.choice]
+    kanji = "パンはあります。"
+    hiragana = "ぱんはあります。"
+    romaji = "pan haarimasu."
+    english = "There is bread."
+
+[[activities]]
+id = "n5-82-egg-builder"
+type = "sentence_builder"
+prompt = "Build (Are there eggs?)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "卵はありますか。"
+  hiragana = "たまごはありますか。"
+  romaji = "tamago haarimasuka."
+  english = "Are there eggs?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "卵は"
+    hiragana = "たまごは"
+    romaji = "tamago ha"
+    english = "egg (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "ありますか。"
+    hiragana = "ありますか。"
+    romaji = "arimasuka."
+    english = "are there?"
+
+[[activities]]
+id = "n5-82-fruit-choice"
+type = "multiple_choice"
+prompt = "Which one means (Is there fruit)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "果物がありますか。"
+    hiragana = "くだものがありますか。"
+    romaji = "kudamono gaarimasuka."
+    english = "Is there fruit?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect particle."
+
+    [activities.options.choice]
+    kanji = "果物をありますか。"
+    hiragana = "くだものをありますか。"
+    romaji = "kudamono woarimasuka."
+    english = "Is there fruit."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is a statement."
+
+    [activities.options.choice]
+    kanji = "果物はあります。"
+    hiragana = "くだものはあります。"
+    romaji = "kudamono haarimasu."
+    english = "There is fruit."
+
+[[activities]]
+id = "n5-82-hotwater-particle"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Is there hot water?)."
+
+  [activities.target]
+  kanji = "お湯はありますか。"
+  hiragana = "おゆはありますか。"
+  romaji = "o yu haarimasuka."
+  english = "Is there hot water?"
+
+  [activities.beforeGap]
+  kanji = "お湯"
+  hiragana = "おゆ"
+  romaji = "o yu"
+  english = "hot water"
+
+  [activities.afterGap]
+  kanji = "ありますか。"
+  hiragana = "ありますか。"
+  romaji = "arimasuka."
+  english = "is there?"
+
+  [[activities.choices]]
+  id = "n5-82-p2-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-82-p2-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) is for objects of actions."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-82-p2-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に (ni) marks destination."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-82-time-builder"
+type = "sentence_builder"
+prompt = "Build (Is there time?)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "時間はありますか。"
+  hiragana = "じかんはありますか。"
+  romaji = "jikan haarimasuka."
+  english = "Is there time?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "時間は"
+    hiragana = "じかんは"
+    romaji = "jikan ha"
+    english = "time (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "ありますか。"
+    hiragana = "ありますか。"
+    romaji = "arimasuka."
+    english = "is there?"
+
+[[activities]]
+id = "n5-82-place-choice"
+type = "multiple_choice"
+prompt = "Which one means (Is there a place)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "場所はありますか。"
+    hiragana = "ばしょはありますか。"
+    romaji = "basho haarimasuka."
+    english = "Is there a place?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect particle."
+
+    [activities.options.choice]
+    kanji = "場所がありますか。"
+    hiragana = "ばしょがありますか。"
+    romaji = "basho gaarimasuka."
+    english = "Is there a place?"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect particle."
+
+    [activities.options.choice]
+    kanji = "場所をありますか。"
+    hiragana = "ばしょをありますか。"
+    romaji = "basho woarimasuka."
+    english = "Is there a place."
+
+[[activities]]
+id = "n5-82-breakfast-builder"
+type = "sentence_builder"
+prompt = "Build (Is there breakfast?)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "朝食はありますか。"
+  hiragana = "ちょうしょくはありますか。"
+  romaji = "choushoku haarimasuka."
+  english = "Is there breakfast?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "朝食は"
+    hiragana = "ちょうしょくは"
+    romaji = "choushoku ha"
+    english = "breakfast (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "ありますか。"
+    hiragana = "ありますか。"
+    romaji = "arimasuka."
+    english = "is there?"
+
+[[grammarDetails]]
+pattern = "(Noun) + はありますか"
+meaning = "Is there (Noun)? / Do you have (Noun)?"
+
+  [grammarDetails.example]
+  kanji = "朝食はありますか。"
+  hiragana = "ちょうしょくはありますか。"
+  romaji = "choushoku haarimasuka."
+  english = "Is there breakfast?"
+
+[[practiceLines]]
+kanji = "朝食はありますか。"
+hiragana = "ちょうしょくはありますか。"
+romaji = "choushoku haarimasuka."
+english = "Is there breakfast?"
+
+[[practiceLines]]
+kanji = "水はありますか。"
+hiragana = "みずはありますか。"
+romaji = "mizu haarimasuka."
+english = "Is there water?"
+
+[[practiceLines]]
+kanji = "コーヒーはありますか。"
+hiragana = "こーひーはありますか。"
+romaji = "koohii haarimasuka."
+english = "Is there coffee?"
+
+[[practiceLines]]
+kanji = "パンはありますか。"
+hiragana = "ぱんはありますか。"
+romaji = "pan haarimasuka."
+english = "Is there bread?"
+
+[[practiceLines]]
+kanji = "卵はありますか。"
+hiragana = "たまごはありますか。"
+romaji = "tamago haarimasuka."
+english = "Are there eggs?"
+
+[[practiceLines]]
+kanji = "果物はありますか。"
+hiragana = "くだものはありますか。"
+romaji = "kudamono haarimasuka."
+english = "Is there fruit?"
+
+[[practiceLines]]
+kanji = "お湯はありますか。"
+hiragana = "おゆはありますか。"
+romaji = "o yu haarimasuka."
+english = "Is there hot water?"
+
+[[practiceLines]]
+kanji = "時間はありますか。"
+hiragana = "じかんはありますか。"
+romaji = "jikan haarimasuka."
+english = "Is there time?"
+
+[[practiceLines]]
+kanji = "場所はありますか。"
+hiragana = "ばしょはありますか。"
+romaji = "basho haarimasuka."
+english = "Is there a place?"
+
+[[practiceLines]]
+kanji = "朝食はありますか。"
+hiragana = "ちょうしょくはありますか。"
+romaji = "choushoku haarimasuka."
+english = "Do you have breakfast?"

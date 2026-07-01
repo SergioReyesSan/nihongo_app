@@ -1,0 +1,743 @@
+id = "N5-07"
+level = "N5"
+title = "Basic Polite Requests (丁寧な頼み方)"
+scenario = "Learning how to make polite requests and ask for help in common situations."
+canDoStatements = [
+  "Make a polite request using ください.",
+  "Ask for help using てください."
+]
+culturalNotes = [
+  "\"Kudasai\" is used for objects, while \"te kudasai\" is used for actions."
+]
+grammarPoints = [ "～をください", "～てください" ]
+
+[[vocabulary]]
+kanji = "ください"
+hiragana = "ください"
+romaji = "kudasai"
+english = "please give me"
+
+[[vocabulary]]
+kanji = "お願いします"
+hiragana = "おねがいします"
+romaji = "o negai shimasu"
+english = "please (more formal)"
+
+[[vocabulary]]
+kanji = "すみません"
+hiragana = "すみません"
+romaji = "sumimasen"
+english = "excuse me / sorry"
+
+[[vocabulary]]
+kanji = "手伝う"
+hiragana = "てつだう"
+romaji = "tetsudau"
+english = "to help"
+
+[[vocabulary]]
+kanji = "静か"
+hiragana = "しずか"
+romaji = "shizuka"
+english = "quiet"
+
+[[vocabulary]]
+kanji = "ちょっと"
+hiragana = "ちょっと"
+romaji = "chotto"
+english = "a little / a moment"
+
+[[vocabulary]]
+kanji = "待つ"
+hiragana = "まつ"
+romaji = "matsu"
+english = "to wait"
+
+[[vocabulary]]
+kanji = "見せる"
+hiragana = "みせる"
+romaji = "mise ru"
+english = "to show"
+
+[[vocabulary]]
+kanji = "言う"
+hiragana = "いう"
+romaji = "iu"
+english = "to say"
+
+[[vocabulary]]
+kanji = "書く"
+hiragana = "かく"
+romaji = "kaku"
+english = "to write"
+
+[[vocabulary]]
+kanji = "教える"
+hiragana = "おしえる"
+romaji = "oshie ru"
+english = "to teach/tell"
+
+[[vocabulary]]
+kanji = "話す"
+hiragana = "はなす"
+romaji = "hanasu"
+english = "to speak"
+
+[[vocabulary]]
+kanji = "ゆっくり"
+hiragana = "ゆっくり"
+romaji = "yukkuri"
+english = "slowly"
+
+[[vocabulary]]
+kanji = "助ける"
+hiragana = "たすける"
+romaji = "tasuke ru"
+english = "to help"
+
+[[vocabulary]]
+kanji = "名前"
+hiragana = "なまえ"
+romaji = "namae"
+english = "name"
+
+[[vocabulary]]
+kanji = "もう一度"
+hiragana = "もういちど"
+romaji = "mou ichido"
+english = "once more"
+
+[[activities]]
+id = "n5-07-help-builder"
+type = "sentence_builder"
+prompt = "Build_  Please help me."
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "手伝ってください。"
+  hiragana = "てつだってください。"
+  romaji = "tetsudatsu tekudasai."
+  english = "Please help me."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "手伝って"
+    hiragana = "てつだって"
+    romaji = "tetsudatsu te"
+    english = "help"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "ください"
+    hiragana = "ください"
+    romaji = "kudasai"
+    english = "please"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "。"
+    hiragana = "。"
+    romaji = "."
+    english = "."
+
+[[activities]]
+id = "n5-07-water-builder"
+type = "sentence_builder"
+prompt = "Build_  Please give me water."
+solutionTokenIds = [ "t1", "t2", "t3", "t4" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "水をください。"
+  hiragana = "みずをください。"
+  romaji = "mizu wokudasai."
+  english = "Please give me water."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "水"
+    hiragana = "みず"
+    romaji = "mizu"
+    english = "water"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "を"
+    hiragana = "を"
+    romaji = "wo"
+    english = "particle"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "ください"
+    hiragana = "ください"
+    romaji = "kudasai"
+    english = "please"
+
+  [[activities.tokens]]
+  id = "t4"
+
+    [activities.tokens.line]
+    kanji = "。"
+    hiragana = "。"
+    romaji = "."
+    english = "."
+
+[[activities]]
+id = "n5-07-excuse-me-choice"
+type = "multiple_choice"
+prompt = "How do you say \"Excuse me\" to get someone's attention?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct! すみません (sumimasen) is a standard way to say excuse me."
+
+    [activities.options.choice]
+    kanji = "すみません。"
+    hiragana = "すみません。"
+    romaji = "sumimasen."
+    english = "Excuse me."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. ありがとう (arigatou) means thank you."
+
+    [activities.options.choice]
+    kanji = "ありがとう。"
+    hiragana = "ありがとう。"
+    romaji = "arigatou."
+    english = "Thank you."
+
+[[activities]]
+id = "n5-07-please-wait-builder"
+type = "sentence_builder"
+prompt = 'Build_  "Please wait a moment."'
+solutionTokenIds = [ "chotto", "matte", "kudasai" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "ちょっと待ってください。"
+  hiragana = "ちょっとまってください。"
+  romaji = "chotto matsu tekudasai."
+  english = "Please wait a moment."
+
+  [[activities.tokens]]
+  id = "chotto"
+
+    [activities.tokens.line]
+    kanji = "ちょっと"
+    hiragana = "ちょっと"
+    romaji = "chotto"
+    english = "a moment"
+
+  [[activities.tokens]]
+  id = "matte"
+
+    [activities.tokens.line]
+    kanji = "待って"
+    hiragana = "まって"
+    romaji = "matsu te"
+    english = "wait"
+
+  [[activities.tokens]]
+  id = "kudasai"
+
+    [activities.tokens.line]
+    kanji = "ください。"
+    hiragana = "ください。"
+    romaji = "kudasai."
+    english = "please"
+
+[[activities]]
+id = "n5-07-show-me-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence for "Please show me."'
+
+  [[activities.options]]
+  id = "n5-07-show-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "見せてください。"
+    hiragana = "みせてください。"
+    romaji = "mise tekudasai."
+    english = "Please show me."
+
+  [[activities.options]]
+  id = "n5-07-show-distractor-1"
+  isCorrect = false
+  feedback = "This is for telling/teaching."
+
+    [activities.options.choice]
+    kanji = "教えてください。"
+    hiragana = "おしえてください。"
+    romaji = "oshie tekudasai."
+    english = "Please tell me."
+
+  [[activities.options]]
+  id = "n5-07-show-distractor-2"
+  isCorrect = false
+  feedback = "This is for writing."
+
+    [activities.options.choice]
+    kanji = "書いてください。"
+    hiragana = "かいてください。"
+    romaji = "kai tekudasai."
+    english = "Please write it down."
+
+[[activities]]
+id = "n5-07-quiet-please-builder"
+type = "sentence_builder"
+prompt = 'Build_  "Please be quiet."'
+solutionTokenIds = [ "shizuka-ni", "shite-kudasai" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "静かにしてください。"
+  hiragana = "しずかにしてください。"
+  romaji = "shizuka nishitekudasai."
+  english = "Please be quiet."
+
+  [[activities.tokens]]
+  id = "shizuka-ni"
+
+    [activities.tokens.line]
+    kanji = "静かに"
+    hiragana = "しずかに"
+    romaji = "shizuka ni"
+    english = "quietly"
+
+  [[activities.tokens]]
+  id = "shite-kudasai"
+
+    [activities.tokens.line]
+    kanji = "してください。"
+    hiragana = "してください。"
+    romaji = "shitekudasai."
+    english = "please do"
+
+[[activities]]
+id = "n5-07-please-repeat-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle."
+
+  [activities.target]
+  kanji = "名前を言ってください。"
+  hiragana = "なまえをいってください。"
+  romaji = "namae wo itte kudasai."
+  english = "Please say your name."
+
+  [activities.beforeGap]
+  kanji = "名前"
+  hiragana = "なまえ"
+  romaji = "namae"
+  english = "name"
+
+  [activities.afterGap]
+  kanji = "言ってください。"
+  hiragana = "いってください。"
+  romaji = "itte kudasai."
+  english = "please say"
+
+  [[activities.choices]]
+  id = "n5-07-repeat-sniper-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the direct object."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n5-07-repeat-sniper-1"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n5-07-repeat-sniper-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に is for destination."
+  feedback = "Try again."
+
+[[activities]]
+id = "n5-07-please-help-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence for "Please help me."'
+
+  [[activities.options]]
+  id = "n5-07-help-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "助けてください。"
+    hiragana = "たすけてください。"
+    romaji = "tasuke tekudasai."
+    english = "Please help me."
+
+  [[activities.options]]
+  id = "n5-07-help-distractor-1"
+  isCorrect = false
+  feedback = "This is also a form of help, but 'tasukete' is more for urgent help."
+
+    [activities.options.choice]
+    kanji = "手伝ってください。"
+    hiragana = "てつだってください。"
+    romaji = "tetsudatsu tekudasai."
+    english = "Please assist me."
+
+  [[activities.options]]
+  id = "n5-07-help-distractor-2"
+  isCorrect = false
+  feedback = "This is for information."
+
+    [activities.options.choice]
+    kanji = "教えてください。"
+    hiragana = "おしえてください。"
+    romaji = "oshie tekudasai."
+    english = "Please tell me."
+
+[[activities]]
+id = "n5-07-please-write-builder"
+type = "sentence_builder"
+prompt = 'Build_  "Please write it down."'
+solutionTokenIds = [ "kaite", "kudasai" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "書いてください。"
+  hiragana = "かいてください。"
+  romaji = "kai tekudasai."
+  english = "Please write it down."
+
+  [[activities.tokens]]
+  id = "kaite"
+
+    [activities.tokens.line]
+    kanji = "書いて"
+    hiragana = "かいて"
+    romaji = "kai te"
+    english = "write"
+
+  [[activities.tokens]]
+  id = "kudasai"
+
+    [activities.tokens.line]
+    kanji = "ください。"
+    hiragana = "ください。"
+    romaji = "kudasai."
+    english = "please"
+
+[[activities]]
+id = "n5-07-please-say-sniper"
+type = "particle_sniper"
+prompt = "Select the particle."
+
+  [activities.target]
+  kanji = "名前を言ってください。"
+  hiragana = "なまえをいってください。"
+  romaji = "namae wo itte kudasai."
+  english = "Please say your name."
+
+  [activities.beforeGap]
+  kanji = "名前"
+  hiragana = "なまえ"
+  romaji = "namae"
+  english = "name"
+
+  [activities.afterGap]
+  kanji = "言ってください。"
+  hiragana = "いってください。"
+  romaji = "itte kudasai."
+  english = "please say"
+
+  [[activities.choices]]
+  id = "n5-07-say-sniper-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the object."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n5-07-say-sniper-1"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n5-07-say-sniper-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に marks destination."
+  feedback = "Try again."
+
+[[activities]]
+id = "n5-07-dialogue-request"
+type = "dialogue_branch"
+prompt = "Ask for help in a shop."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "Customer"
+
+    [activities.nodes.line]
+    kanji = "すみません。"
+    hiragana = "すみません。"
+    romaji = "sumimasen."
+    english = "Excuse me."
+
+    [[activities.nodes.choices]]
+    id = "choice-water"
+    feedback = "Correct."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "水をください。"
+      hiragana = "みずをください。"
+      romaji = "mizu wokudasai."
+      english = "Water, please."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+    [[activities.nodes.choices]]
+    id = "choice-help"
+    feedback = "Correct."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "手伝ってください。"
+      hiragana = "てつだってください。"
+      romaji = "tetsudatsu tekudasai."
+      english = "Please help me."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Clerk"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "はい、わかりました。"
+    hiragana = "はい、わかりました。"
+    romaji = "hai , wakarimashita."
+    english = "Yes, understood."
+
+[[activities]]
+id = "n5-07-reading-request"
+type = "reading_matrix"
+prompt = "Read the request and answer."
+
+  [[activities.passage]]
+  kanji = "書いてください。"
+  hiragana = "かいてください。"
+  romaji = "kai tekudasai."
+  english = "Please write."
+
+  [[activities.passage]]
+  kanji = "名前を書いてください。"
+  hiragana = "なまえをかいてください。"
+  romaji = "namae wo kai tekudasai."
+  english = "Please write your name."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "What should you write?"
+
+    [activities.questions.line]
+    kanji = "何を書いてくださいか。"
+    hiragana = "なにをかいてくださいか。"
+    romaji = "naniwo kai tekudasaika."
+    english = "What should you write?"
+
+    [[activities.questions.options]]
+    id = "opt-name"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "名前"
+      hiragana = "なまえ"
+      romaji = "namae"
+      english = "name"
+
+    [[activities.questions.options]]
+    id = "opt-water"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "水"
+      hiragana = "みず"
+      romaji = "mizu"
+      english = "water"
+
+    [[activities.questions.options]]
+    id = "opt-teacher"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "先生"
+      hiragana = "せんせい"
+      romaji = "sensei"
+      english = "teacher"
+
+[[activities]]
+id = "n5-07-please-read-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence for "Please read this."'
+
+  [[activities.options]]
+  id = "n5-07-read-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "これを読んでください。"
+    hiragana = "これをよんでください。"
+    romaji = "korewo yonde kudasai."
+    english = "Please read this."
+
+  [[activities.options]]
+  id = "n5-07-read-distractor-1"
+  isCorrect = false
+  feedback = "This is for writing."
+
+    [activities.options.choice]
+    kanji = "これを書いてください。"
+    hiragana = "これをかいてください。"
+    romaji = "korewo kai tekudasai."
+    english = "Please write this."
+
+  [[activities.options]]
+  id = "n5-07-read-distractor-2"
+  isCorrect = false
+  feedback = "This is for saying."
+
+    [activities.options.choice]
+    kanji = "これを言ってください。"
+    hiragana = "これをいってください。"
+    romaji = "korewo itte kudasai."
+    english = "Please say this."
+
+[[grammarDetails]]
+pattern = "～をください"
+meaning = "Please give me [object]."
+
+  [grammarDetails.example]
+  kanji = "水をください。"
+  hiragana = "みずをください。"
+  romaji = "mizu wokudasai."
+  english = "Please give me water."
+
+[[grammarDetails]]
+pattern = "～てください"
+meaning = "Please do [action]."
+
+  [grammarDetails.example]
+  kanji = "手伝ってください。"
+  hiragana = "てつだってください。"
+  romaji = "tetsudatsu tekudasai."
+  english = "Please help me."
+
+[[practiceLines]]
+kanji = "水をください。"
+hiragana = "みずをください。"
+romaji = "mizu wokudasai."
+english = "Please give me water."
+
+[[practiceLines]]
+kanji = "手伝ってください。"
+hiragana = "てつだってください。"
+romaji = "tetsudatsu tekudasai."
+english = "Please help me."
+
+[[practiceLines]]
+kanji = "ちょっと待ってください。"
+hiragana = "ちょっとまってください。"
+romaji = "chotto matsu tekudasai."
+english = "Please wait a moment."
+
+[[practiceLines]]
+kanji = "見せてください。"
+hiragana = "みせてください。"
+romaji = "mise tekudasai."
+english = "Please show me."
+
+[[practiceLines]]
+kanji = "静かにしてください。"
+hiragana = "しずかにしてください。"
+romaji = "shizuka nishitekudasai."
+english = "Please be quiet."
+
+[[practiceLines]]
+kanji = "もう一度言ってください。"
+hiragana = "もういちどいってください。"
+romaji = "mou ichido itte kudasai."
+english = "Please say it once more."
+
+[[practiceLines]]
+kanji = "書いてください。"
+hiragana = "かいてください。"
+romaji = "kai tekudasai."
+english = "Please write it down."
+
+[[practiceLines]]
+kanji = "教えてください。"
+hiragana = "おしえてください。"
+romaji = "oshie tekudasai."
+english = "Please tell me."
+
+[[practiceLines]]
+kanji = "ゆっくり話してください。"
+hiragana = "ゆっくりはなしてください。"
+romaji = "yukkuri hanashi tekudasai."
+english = "Please speak slowly."
+
+[[practiceLines]]
+kanji = "助けてください。"
+hiragana = "たすけてください。"
+romaji = "tasuke tekudasai."
+english = "Please help me."
+
+[[practiceLines]]
+kanji = "名前を書いてください。"
+hiragana = "なまえをかいてください。"
+romaji = "namae wo kai tekudasai."
+english = "Please write your name."
+
+[[practiceLines]]
+kanji = "これを見せてください。"
+hiragana = "これをみせてください。"
+romaji = "korewo mise tekudasai."
+english = "Please show me this."

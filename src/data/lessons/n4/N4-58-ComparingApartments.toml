@@ -1,0 +1,540 @@
+id = "N4-58"
+level = "N4"
+title = "Comparing Apartments (部屋の比較)"
+scenario = "Comparing different apartments or rooms based on various factors like rent, location, size, and sunlight, using the '～より～のほうが' pattern."
+canDoStatements = [
+  "Compare two items using the '～より～のほうが' pattern.",
+  "Use adjectives to describe apartment features (rent, size, location, etc.).",
+  "Express preferences between two options."
+]
+culturalNotes = [
+  "In Japan, when looking for apartments, factors like 'ekichika' (near the station) and 'hiatari' (sunlight) are extremely important and commonly discussed."
+]
+grammarPoints = [ "～より～のほうが" ]
+
+[[vocabulary]]
+kanji = "家賃"
+hiragana = "やちん"
+romaji = "tbd"
+english = "rent"
+
+[[vocabulary]]
+kanji = "駅近"
+hiragana = "えきちか"
+romaji = "tbd"
+english = "near the station"
+
+[[vocabulary]]
+kanji = "日当たり"
+hiragana = "ひあたり"
+romaji = "tbd"
+english = "sunlight"
+
+[[vocabulary]]
+kanji = "広さ"
+hiragana = "ひろさ"
+romaji = "tbd"
+english = "spaciousness/size"
+
+[[vocabulary]]
+kanji = "静か"
+hiragana = "しずか"
+romaji = "tbd"
+english = "quiet"
+
+[[vocabulary]]
+kanji = "便利"
+hiragana = "べんり"
+romaji = "tbd"
+english = "convenient"
+
+[[vocabulary]]
+kanji = "広い"
+hiragana = "ひろい"
+romaji = "tbd"
+english = "spacious/wide"
+
+[[vocabulary]]
+kanji = "狭い"
+hiragana = "せまい"
+romaji = "tbd"
+english = "narrow/small"
+
+[[vocabulary]]
+kanji = "安い"
+hiragana = "やすい"
+romaji = "tbd"
+english = "cheap"
+
+[[vocabulary]]
+kanji = "高い"
+hiragana = "たかい"
+romaji = "tbd"
+english = "expensive/high"
+
+[[vocabulary]]
+kanji = "部屋"
+hiragana = "へや"
+romaji = "tbd"
+english = "room"
+
+[[vocabulary]]
+kanji = "アパート"
+hiragana = "あぱーと"
+romaji = "tbd"
+english = "apartment"
+
+[[activities]]
+id = "n4-58-cheap-builder"
+type = "sentence_builder"
+prompt = 'Build_ "This room is cheaper than that one."'
+solutionTokenIds = [ "kono-heya-wa", "ano-heya-yori", "yasui-desu" ]
+feedback = "Correct! Using '～より' for comparison."
+
+  [activities.target]
+  kanji = "この部屋は、あの部屋より安いです。"
+  hiragana = "このへやは、あのへやよりやすいです。"
+  romaji = "tbd"
+  english = "This room is cheaper than that room."
+
+  [[activities.tokens]]
+  id = "kono-heya-wa"
+
+    [activities.tokens.line]
+    kanji = "この部屋は、"
+    hiragana = "このへやは、"
+    romaji = "tbd"
+    english = "this room (topic)"
+
+  [[activities.tokens]]
+  id = "ano-heya-yori"
+
+    [activities.tokens.line]
+    kanji = "あの部屋より"
+    hiragana = "あのへやより"
+    romaji = "tbd"
+    english = "than that room"
+
+  [[activities.tokens]]
+  id = "yasui-desu"
+
+    [activities.tokens.line]
+    kanji = "安いです。"
+    hiragana = "やすいです。"
+    romaji = "tbd"
+    english = "is cheap."
+
+[[activities]]
+id = "n4-58-spacious-builder"
+type = "sentence_builder"
+prompt = 'Build_ "That room is more spacious."'
+solutionTokenIds = [ "ano-heya-no-hou", "hiroi-desu" ]
+feedback = "Good! Using '～のほうが' to emphasize the chosen option."
+
+  [activities.target]
+  kanji = "あの部屋のほうが、広いです。"
+  hiragana = "あのへやのほうが、ひろいです。"
+  romaji = "tbd"
+  english = "That room is more spacious."
+
+  [[activities.tokens]]
+  id = "ano-heya-no-hou"
+
+    [activities.tokens.line]
+    kanji = "あの部屋のほうが、"
+    hiragana = "あのへやのほうが、"
+    romaji = "tbd"
+    english = "that room is the one that..."
+
+  [[activities.tokens]]
+  id = "hiroi-desu"
+
+    [activities.tokens.line]
+    kanji = "広いです。"
+    hiragana = "ひろいです。"
+    romaji = "tbd"
+    english = "is spacious."
+
+[[activities]]
+id = "n4-58-station-choice"
+type = "multiple_choice"
+prompt = "Which phrase means 'near the station'?"
+
+  [[activities.options]]
+  id = "n4-58-ekichika-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "駅近"
+    hiragana = "えきちか"
+    romaji = "tbd"
+    english = "near the station"
+
+  [[activities.options]]
+  id = "n4-58-ekichika-distractor-1"
+  isCorrect = false
+  feedback = "While also correct, 'ekichika' is the specific compound term often used in real estate."
+
+    [activities.options.choice]
+    kanji = "駅の近く"
+    hiragana = "えきのちかく"
+    romaji = "tbd"
+    english = "near the station"
+
+  [[activities.options]]
+  id = "n4-58-ekichika-distractor-2"
+  isCorrect = false
+  feedback = "That means 'being at the station'."
+
+    [activities.options.choice]
+    kanji = "駅にいる"
+    hiragana = "えきにいる"
+    romaji = "tbd"
+    english = "being at the station"
+
+[[activities]]
+id = "n4-58-comparison-sniper"
+type = "particle_sniper"
+prompt = "Complete the sentence: 'That room is more spacious'."
+
+  [activities.target]
+  kanji = "あの部屋のほうが、広いです。"
+  hiragana = "あのへやのほうが、ひろいです。"
+  romaji = "tbd"
+  english = "That room is more spacious."
+
+  [activities.beforeGap]
+  kanji = "あの部屋"
+  hiragana = "あのへや"
+  romaji = "tbd"
+  english = "that room"
+
+  [activities.afterGap]
+  kanji = "が、広いです。"
+  hiragana = "が、ひろいです。"
+  romaji = "tbd"
+  english = "is more spacious."
+
+  [[activities.choices]]
+  id = "n4-58-sniper-0"
+  particle = "のほうが"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! '～のほうが' is used to indicate the side being compared."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-58-sniper-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "Just 'ga' doesn't complete the comparison pattern '～のほうが'."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-58-convenient-builder"
+type = "sentence_builder"
+prompt = 'Build_ "The one near the station is more convenient."'
+solutionTokenIds = [ "eki-ni-chikai", "hou-ga-benri" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "駅に近いほうが、便利です。"
+  hiragana = "えきにちかいほうが、べんりです。"
+  romaji = "tbd"
+  english = "The one near the station is more convenient."
+
+  [[activities.tokens]]
+  id = "eki-ni-chikai"
+
+    [activities.tokens.line]
+    kanji = "駅に近い"
+    hiragana = "えきにちかい"
+    romaji = "tbd"
+    english = "near the station"
+
+  [[activities.tokens]]
+  id = "hou-ga-benri"
+
+    [activities.tokens.line]
+    kanji = "ほうが、便利です。"
+    hiragana = "ほうが、べんりです。"
+    romaji = "tbd"
+    english = "is more convenient."
+
+[[activities]]
+id = "n4-58-apartment-dialogue"
+type = "dialogue_branch"
+prompt = "Choosing an apartment based on preferences."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "A"
+
+    [activities.nodes.line]
+    kanji = "どちらのアパートがいいですか。"
+    hiragana = "どちらのあぱーとは、どっちがいいですか。"
+    romaji = "dochirano apaato gaiidesuka."
+    english = "Which apartment would you like?"
+
+    [[activities.nodes.choices]]
+    id = "choice-cheap"
+    feedback = "Practical choice!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "家賃が安いほうがいいです。"
+      hiragana = "やちんがやすいほうがいいです。"
+      romaji = "yachin ga yasui hougaiidesu."
+      english = "The one with cheaper rent is better."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+    [[activities.nodes.choices]]
+    id = "choice-spacious"
+    feedback = "A great choice!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "広いほうがいいです。"
+      hiragana = "ひろいほうがいいです。"
+      romaji = "hiroi hougaiidesu."
+      english = "The spacious one is better."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "B"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "わかりました。探しましょう。"
+    hiragana = "わかりました。さがしましょう。"
+    romaji = "wakarimashita. sagashi mashou."
+    english = "Understood. Let's look for it."
+
+[[activities]]
+id = "n4-58-comparison-reading"
+type = "reading_matrix"
+prompt = "Read the apartment comparison and answer."
+
+  [[activities.passage]]
+  kanji = "部屋Aは、駅に近いです。"
+  hiragana = "へやAは、えきにちかいです。"
+  romaji = "tbd"
+  english = "Room A is near the station."
+
+  [[activities.passage]]
+  kanji = "部屋Bは、部屋Aより安いです。"
+  hiragana = "へやBは、へやAよりやすいです。"
+  romaji = "tbd"
+  english = "Room B is cheaper than Room A."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "Which room is cheaper?"
+
+    [activities.questions.line]
+    kanji = "どちらの部屋が安いですか。"
+    hiragana = "どちらのへやがやすいですか。"
+    romaji = "tbd"
+    english = "Which room is cheaper?"
+
+    [[activities.questions.options]]
+    id = "opt-room-b"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "部屋B"
+      hiragana = "へやB"
+      romaji = "tbd"
+      english = "Room B"
+
+    [[activities.questions.options]]
+    id = "opt-room-a"
+    isCorrect = false
+    feedback = "Incorrect. Room B is cheaper."
+
+      [activities.questions.options.choice]
+      kanji = "部屋A"
+      hiragana = "へやA"
+      romaji = "tbd"
+      english = "Room A"
+
+[[activities]]
+id = "n4-58-preference-choice"
+type = "multiple_choice"
+prompt = "How do you say 'I prefer spacious rooms'?"
+
+  [[activities.options]]
+  id = "n4-58-pref-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "広いほうが好きです。"
+    hiragana = "ひろいほうがすきです。"
+    romaji = "tbd"
+    english = "I prefer spacious ones."
+
+  [[activities.options]]
+  id = "n4-58-pref-distractor-1"
+  isCorrect = false
+  feedback = "This sounds like a person's name."
+
+    [activities.options.choice]
+    kanji = "広いが好きです。"
+    hiragana = "ひろきがすきです。"
+    romaji = "tbd"
+    english = "I like Hiroki (name)."
+
+  [[activities.options]]
+  id = "n4-58-pref-distractor-2"
+  isCorrect = false
+  feedback = "This is also correct, but '～のほうが' is the standard comparison pattern."
+
+    [activities.options.choice]
+    kanji = "広いが好きです。"
+    hiragana = "ひろいのがすきです。"
+    romaji = "tbd"
+    english = "I like spacious ones."
+
+[[activities]]
+id = "n4-58-apartment-builder"
+type = "sentence_builder"
+prompt = 'Build_ "This apartment is convenient and spacious."'
+solutionTokenIds = [ "kono-apaato-wa", "benri-de-hiroi" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "このアパートは、便利で広いです。"
+  hiragana = "このあぱーとは、べんりでひろいです。"
+  romaji = "tbd"
+  english = "This apartment is convenient and spacious."
+
+  [[activities.tokens]]
+  id = "kono-apaato-wa"
+
+    [activities.tokens.line]
+    kanji = "このアパートは、"
+    hiragana = "このあぱーとは、"
+    romaji = "tbd"
+    english = "this apartment (topic)"
+
+  [[activities.tokens]]
+  id = "benri-de-hiroi"
+
+    [activities.tokens.line]
+    kanji = "便利で広いです。"
+    hiragana = "べんりでひろいです。"
+    romaji = "tbd"
+    english = "is convenient and spacious."
+
+[[activities]]
+id = "n4-58-expensive-builder"
+type = "sentence_builder"
+prompt = 'Build_ "That room is more expensive than the station (side rooms)."'
+solutionTokenIds = [ "ano-heya-wa", "eki-yori-takai" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "あの部屋は、駅より高いです。"
+  hiragana = "あのへやは、えきよりたかいです。"
+  romaji = "tbd"
+  english = "That room is more expensive than the station (side rooms)."
+
+  [[activities.tokens]]
+  id = "ano-heya-wa"
+
+    [activities.tokens.line]
+    kanji = "あの部屋は、"
+    hiragana = "あのへやは、"
+    romaji = "tbd"
+    english = "that room (topic)"
+
+  [[activities.tokens]]
+  id = "eki-yori-takai"
+
+    [activities.tokens.line]
+    kanji = "駅より高いです。"
+    hiragana = "えきよりたかいです。"
+    romaji = "tbd"
+    english = "is more expensive than the station."
+
+[[grammarDetails]]
+pattern = "～より～のほうが"
+meaning = "A is more [adjective] than B / B is more [adjective] than A."
+
+  [grammarDetails.example]
+  kanji = "この部屋は、あの部屋より安いです。"
+  hiragana = "このへやは、あのへやよりやすいです。"
+  romaji = "tbd"
+  english = "This room is cheaper than that room."
+
+[[practiceLines]]
+kanji = "この部屋は、あの部屋より安いです。"
+hiragana = "このへやは、あのへやよりやすいです。"
+romaji = "tbd"
+english = "This room is cheaper than that room."
+
+[[practiceLines]]
+kanji = "あの部屋のほうが、広いです。"
+hiragana = "あのへやのほうが、ひろいです。"
+romaji = "tbd"
+english = "That room is more spacious."
+
+[[practiceLines]]
+kanji = "駅に近いほうが、便利です。"
+hiragana = "えきにちかいほうが、べんりです。"
+romaji = "tbd"
+english = "The one near the station is more convenient."
+
+[[practiceLines]]
+kanji = "家賃が安いほうが、いいです。"
+hiragana = "やちんがやすいほうが、いいです。"
+romaji = "tbd"
+english = "The one with cheaper rent is better."
+
+[[practiceLines]]
+kanji = "この部屋は、日当たりがいいです。"
+hiragana = "このへやは、ひあたりがいいです。"
+romaji = "tbd"
+english = "This room has good sunlight."
+
+[[practiceLines]]
+kanji = "あの部屋は、静かです。"
+hiragana = "あのへやは、しずかです。"
+romaji = "tbd"
+english = "That room is quiet."
+
+[[practiceLines]]
+kanji = "広いほうが、好きです。"
+hiragana = "ひろいほうが、すきです。"
+romaji = "tbd"
+english = "I prefer spacious ones."
+
+[[practiceLines]]
+kanji = "駅に近いほうが、いいです。"
+hiragana = "えきにちかいほうが、いいです。"
+romaji = "tbd"
+english = "The one near the station is better."
+
+[[practiceLines]]
+kanji = "このアパートは、日当たりがよくて、広いです。"
+hiragana = "このあぱーとは、ひあたりがよくて、ひろいです。"
+romaji = "tbd"
+english = "This apartment has good sunlight and is spacious."
+
+[[practiceLines]]
+kanji = "あの部屋は、駅より高いです。"
+hiragana = "あのへやは、えきよりたかいです。"
+romaji = "tbd"
+english = "That room is more expensive than the station (meaning, more expensive than being near the station/compared to station-side rooms)."

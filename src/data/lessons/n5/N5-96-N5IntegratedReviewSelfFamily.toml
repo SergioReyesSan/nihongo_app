@@ -1,0 +1,547 @@
+id = "N5-96"
+level = "N5"
+title = "Self and Family (自己と家族)"
+scenario = "You are introducing yourself and talking about your family members."
+canDoStatements = [
+  "Use (Watashi wa ... desu) to introduce yourself.",
+  "Use (ga imasu) to say someone is present."
+]
+culturalNotes = [
+  "When introducing yourself, it is common to use (Watashi wa ...) to clearly state your name or role."
+]
+grammarPoints = [ "～は～です", "～がいます" ]
+
+[[vocabulary]]
+kanji = "私"
+hiragana = "わたし"
+romaji = "watashi"
+english = "I"
+
+[[vocabulary]]
+kanji = "学生"
+hiragana = "がくせい"
+romaji = "gakusei"
+english = "student"
+
+[[vocabulary]]
+kanji = "家族"
+hiragana = "かぞく"
+romaji = "kazoku"
+english = "family"
+
+[[vocabulary]]
+kanji = "母"
+hiragana = "はは"
+romaji = "haha"
+english = "mother"
+
+[[vocabulary]]
+kanji = "父"
+hiragana = "ちち"
+romaji = "chichi"
+english = "father"
+
+[[vocabulary]]
+kanji = "猫"
+hiragana = "ねこ"
+romaji = "neko"
+english = "cat"
+
+[[vocabulary]]
+kanji = "犬"
+hiragana = "いぬ"
+romaji = "inu"
+english = "dog"
+
+[[vocabulary]]
+kanji = "友達"
+hiragana = "ともだち"
+romaji = "tomodachi"
+english = "friend"
+
+[[vocabulary]]
+kanji = "います"
+hiragana = "います"
+romaji = "imasu"
+english = "there is (living)"
+
+[[vocabulary]]
+kanji = "です"
+hiragana = "です"
+romaji = "desu"
+english = "is/am/are"
+
+[[activities]]
+id = "n5-96-intro-choice"
+type = "multiple_choice"
+prompt = "Which sentence means (I am a student)?"
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "私は学生です。"
+    hiragana = "わたしはがくせいです。"
+    romaji = "watashi ha gakusei desu."
+    english = "I am a student."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "This means there is a student."
+
+    [activities.options.choice]
+    kanji = "学生がいます。"
+    hiragana = "がくせいがいます。"
+    romaji = "gakusei gaimasu."
+    english = "There is a student."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "This is missing the polite (desu)."
+
+    [activities.options.choice]
+    kanji = "私は学生。"
+    hiragana = "わたしはがくせい。"
+    romaji = "watashi ha gakusei."
+    english = "I student."
+
+[[activities]]
+id = "n5-96-cat-builder"
+type = "sentence_builder"
+prompt = "Build the sentence (There is a cat.)"
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "猫がいます。"
+  hiragana = "ねこがいます。"
+  romaji = "neko gaimasu."
+  english = "There is a cat."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "猫が"
+    hiragana = "ねこが"
+    romaji = "neko ga"
+    english = "cat (subject)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "います。"
+    hiragana = "います。"
+    romaji = "imasu."
+    english = "there is (living)."
+
+[[activities]]
+id = "n5-96-mother-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for (母 ( ) います。)"
+
+  [activities.target]
+  kanji = "母がいます。"
+  hiragana = "ははがいます。"
+  romaji = "haha gaimasu."
+  english = "My mother is here."
+
+  [activities.beforeGap]
+  kanji = "母"
+  hiragana = "はは"
+  romaji = "haha"
+  english = "mother"
+
+  [activities.afterGap]
+  kanji = "います。"
+  hiragana = "います。"
+  romaji = "imasu."
+  english = "there is (living)."
+
+  [[activities.choices]]
+  id = "n5-96-mother-sniper-choice-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-96-mother-sniper-choice-1"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-96-mother-sniper-choice-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-96-dog-choice"
+type = "multiple_choice"
+prompt = "Which sentence means (There is a dog)?"
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "犬がいます。"
+    hiragana = "いぬがいます。"
+    romaji = "inu gaimasu."
+    english = "There is a dog."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "あります is for non-living things."
+
+    [activities.options.choice]
+    kanji = "犬があります。"
+    hiragana = "いぬがあります。"
+    romaji = "inu gaarimasu."
+    english = "There is a dog (non-living)."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "This is incomplete."
+
+    [activities.options.choice]
+    kanji = "犬は。"
+    hiragana = "いぬは。"
+    romaji = "inu ha."
+    english = "As for the dog."
+
+[[activities]]
+id = "n5-96-friend-builder"
+type = "sentence_builder"
+prompt = "Build the sentence (There is a friend.)"
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "友達がいます。"
+  hiragana = "ともだちがいます。"
+  romaji = "tomodachi gaimasu."
+  english = "There is a friend."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "友達が"
+    hiragana = "ともだちが"
+    romaji = "tomodachi ga"
+    english = "friend (subject)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "います。"
+    hiragana = "います。"
+    romaji = "imasu."
+    english = "there is (living)."
+
+[[activities]]
+id = "n5-96-family-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for (家族 ( ) います。)"
+
+  [activities.target]
+  kanji = "家族がいます。"
+  hiragana = "かぞくがいます。"
+  romaji = "kazoku gaimasu."
+  english = "There is a family."
+
+  [activities.beforeGap]
+  kanji = "家族"
+  hiragana = "かぞく"
+  romaji = "kazoku"
+  english = "family"
+
+  [activities.afterGap]
+  kanji = "います。"
+  hiragana = "います。"
+  romaji = "imasu."
+  english = "there is (living)."
+
+  [[activities.choices]]
+  id = "n5-96-family-sniper-choice-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-96-family-sniper-choice-1"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-96-family-sniper-choice-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-96-tanaka-builder"
+type = "sentence_builder"
+prompt = "Build the sentence (I am Tanaka.)"
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "私は田中です。"
+  hiragana = "わたしはたなかです。"
+  romaji = "watashi ha tanaka desu."
+  english = "I am Tanaka."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "私は"
+    hiragana = "わたしは"
+    romaji = "watashi ha"
+    english = "I (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "田中です。"
+    hiragana = "たなかです。"
+    romaji = "tanaka desu."
+    english = "is Tanaka."
+
+[[activities]]
+id = "n5-96-dog-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for (犬 ( ) います。)"
+
+  [activities.target]
+  kanji = "犬がいます。"
+  hiragana = "いぬがいます。"
+  romaji = "inu gaimasu."
+  english = "There is a dog."
+
+  [activities.beforeGap]
+  kanji = "犬"
+  hiragana = "いぬ"
+  romaji = "inu"
+  english = "dog"
+
+  [activities.afterGap]
+  kanji = "います。"
+  hiragana = "います。"
+  romaji = "imasu."
+  english = "there is (living)."
+
+  [[activities.choices]]
+  id = "n5-96-dog-sniper-choice-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-96-dog-sniper-choice-1"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-96-dog-sniper-choice-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-96-father-choice"
+type = "multiple_choice"
+prompt = "Which sentence means (My father is here)?"
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "父がいます。"
+    hiragana = "ちちがいます。"
+    romaji = "chichi gaimasu."
+    english = "My father is here."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "This is incomplete."
+
+    [activities.options.choice]
+    kanji = "父は。"
+    hiragana = "ちちは。"
+    romaji = "chichi ha."
+    english = "As for my father."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "あります is for non-living things."
+
+    [activities.options.choice]
+    kanji = "父があります。"
+    hiragana = "ちちがあります。"
+    romaji = "chichi gaarimasu."
+    english = "My father exists (non-living)."
+
+[[activities]]
+id = "n5-96-student-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for (学生 ( ) です。)"
+
+  [activities.target]
+  kanji = "学生です。"
+  hiragana = "がくせいです。"
+  romaji = "gakusei desu."
+  english = "(I) am a student."
+
+  [activities.beforeGap]
+  kanji = "学生"
+  hiragana = "がくせい"
+  romaji = "gakusei"
+  english = "student"
+
+  [activities.afterGap]
+  kanji = "です。"
+  hiragana = "です。"
+  romaji = "desu."
+  english = "is."
+
+  [[activities.choices]]
+  id = "n5-96-student-sniper-choice-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-96-student-sniper-choice-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-96-student-sniper-choice-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+[[grammarDetails]]
+pattern = "～は～です"
+meaning = "Marks the topic and identifies it."
+
+  [grammarDetails.example]
+  kanji = "私は学生です。"
+  hiragana = "わたしはがくせいです。"
+  romaji = "watashi ha gakusei desu."
+  english = "I am a student."
+
+[[grammarDetails]]
+pattern = "～がいます"
+meaning = "Indicates the existence of a living thing."
+
+  [grammarDetails.example]
+  kanji = "猫がいます。"
+  hiragana = "ねこがいます。"
+  romaji = "neko gaimasu."
+  english = "There is a cat."
+
+[[practiceLines]]
+kanji = "私は学生です。"
+hiragana = "わたしはがくせいです。"
+romaji = "watashi ha gakusei desu."
+english = "I am a student."
+
+[[practiceLines]]
+kanji = "私の家族は四人です。"
+hiragana = "わたしのかぞくはよにんです。"
+romaji = "watashi no kazoku ha yonin desu."
+english = "There are four people in my family."
+
+[[practiceLines]]
+kanji = "母がいます。"
+hiragana = "ははがいます。"
+romaji = "haha gaimasu."
+english = "My mother is here."
+
+[[practiceLines]]
+kanji = "父がいます。"
+hiragana = "ちちがいます。"
+romaji = "chichi gaimasu."
+english = "My father is here."
+
+[[practiceLines]]
+kanji = "犬がいます。"
+hiragana = "いぬがいます。"
+romaji = "inu gaimasu."
+english = "There is a dog."
+
+[[practiceLines]]
+kanji = "猫がいます。"
+hiragana = "ねこがいます。"
+romaji = "neko gaimasu."
+english = "There is a cat."
+
+[[practiceLines]]
+kanji = "友達がいます。"
+hiragana = "ともだちがいます。"
+romaji = "tomodachi gaimasu."
+english = "There is a friend."
+
+[[practiceLines]]
+kanji = "私は田中です。"
+hiragana = "わたしはたなかです。"
+romaji = "watashi ha tanaka desu."
+english = "I am Tanaka."
+
+[[practiceLines]]
+kanji = "家族がいます。"
+hiragana = "かぞくがいます。"
+romaji = "kazoku gaimasu."
+english = "There is a family."
+
+[[practiceLines]]
+kanji = "学生です。"
+hiragana = "がくせいです。"
+romaji = "gakusei desu."
+english = "(I) am a student."

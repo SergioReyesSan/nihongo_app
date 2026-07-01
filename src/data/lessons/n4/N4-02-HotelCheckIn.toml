@@ -1,0 +1,290 @@
+id = "N4-02"
+level = "N4"
+title = "Checking Into a Hotel/Ryokan (ホテルの受付)"
+scenario = "A hotel check-in conversation about keys, breakfast, luggage, and bath rules."
+canDoStatements = [
+  "Ask permission with ～てもいいですか.",
+  "Understand simple hotel prohibitions."
+]
+culturalNotes = [ "Many hotels can hold luggage before check-in." ]
+grammarPoints = [ "～てもいいですか", "～てはいけません" ]
+
+[[vocabulary]]
+kanji = "鍵"
+hiragana = "かぎ"
+romaji = "tbd"
+english = "key"
+
+[[vocabulary]]
+kanji = "朝食"
+hiragana = "ちょうしょく"
+romaji = "tbd"
+english = "breakfast"
+
+[[vocabulary]]
+kanji = "チェックイン"
+hiragana = "ちぇっくいん"
+romaji = "tbd"
+english = "check-in"
+
+[[vocabulary]]
+kanji = "荷物"
+hiragana = "にもつ"
+romaji = "tbd"
+english = "luggage"
+
+[[vocabulary]]
+kanji = "預ける"
+hiragana = "あずける"
+romaji = "tbd"
+english = "leave in someone’s care"
+
+[[vocabulary]]
+kanji = "大浴場"
+hiragana = "だいよくじょう"
+romaji = "tbd"
+english = "large public bath"
+
+[[activities]]
+id = "n4-luggage-permission-builder"
+type = "sentence_builder"
+prompt = "Build_  May I leave my luggage before check-in?"
+solutionTokenIds = [
+  "n4-luggage-permission-1",
+  "n4-luggage-permission-2",
+  "n4-luggage-permission-3"
+]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "チェックインの前に荷物を預けてもいいですか。"
+  hiragana = "ちぇっくいんのまえににもつをあずけてもいいですか。"
+  romaji = "tbd"
+  english = "May I leave my luggage before check-in?"
+
+  [[activities.tokens]]
+  id = "n4-luggage-permission-1"
+
+    [activities.tokens.line]
+    kanji = "チェックインの前に"
+    hiragana = "ちぇっくいんのまえに"
+    romaji = "tbd"
+    english = "before check-in"
+
+  [[activities.tokens]]
+  id = "n4-luggage-permission-2"
+
+    [activities.tokens.line]
+    kanji = "荷物を"
+    hiragana = "にもつを"
+    romaji = "tbd"
+    english = "luggage"
+
+  [[activities.tokens]]
+  id = "n4-luggage-permission-3"
+
+    [activities.tokens.line]
+    kanji = "預けてもいいですか。"
+    hiragana = "あずけてもいいですか。"
+    romaji = "tbd"
+    english = "may I leave it"
+
+  [[activities.tokens]]
+  id = "n4-luggage-permission-x"
+
+    [activities.tokens.line]
+    kanji = "預けてはいけませんか。"
+    hiragana = "あずけてはいけませんか。"
+    romaji = "tbd"
+    english = "must I not leave it"
+
+[[activities]]
+id = "n4-luggage-o-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for leaving luggage."
+
+  [activities.target]
+  kanji = "荷物を預けます。"
+  hiragana = "にもつをあずけます。"
+  romaji = "tbd"
+  english = "I leave my luggage."
+
+  [activities.beforeGap]
+  kanji = "荷物"
+  hiragana = "にもつ"
+  romaji = "tbd"
+  english = "luggage"
+
+  [activities.afterGap]
+  kanji = "預けます。"
+  hiragana = "あずけます。"
+  romaji = "tbd"
+  english = "leave with someone"
+
+  [[activities.choices]]
+  id = "n4-luggage-o-particle-choice-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks luggage as what you leave at the desk."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-luggage-o-particle-choice-1"
+  particle = "で"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "で would mark a tool or location, not the item being left."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-luggage-o-particle-choice-2"
+  particle = "へ"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "へ marks direction and does not fit this transitive verb."
+  feedback = "N/A"
+
+[[activities]]
+id = "n4-hotel-luggage-choice"
+type = "multiple_choice"
+prompt = "Choose the phrase that asks permission to leave luggage."
+
+  [[activities.options]]
+  id = "n4-hotel-luggage-choice-correct"
+  isCorrect = true
+  feedback = "Correct. ～てもいいですか asks permission politely."
+
+    [activities.options.choice]
+    kanji = "荷物を預けてもいいですか。"
+    hiragana = "にもつをあずけてもいいですか。"
+    romaji = "tbd"
+    english = "May I leave my luggage?"
+
+  [[activities.options]]
+  id = "n4-hotel-luggage-choice-distractor-1"
+  isCorrect = false
+  feedback = "This states a prohibition instead of asking permission."
+
+    [activities.options.choice]
+    kanji = "荷物を預けてはいけません。"
+    hiragana = "にもつをあずけてはいけません。"
+    romaji = "tbd"
+    english = "You must not leave luggage."
+
+  [[activities.options]]
+  id = "n4-hotel-luggage-choice-distractor-2"
+  isCorrect = false
+  feedback = "This keeps the grammar but swaps in the wrong noun."
+
+    [activities.options.choice]
+    kanji = "朝食を預けてもいいですか。"
+    hiragana = "ちょうしょくをあずけてもいいですか。"
+    romaji = "tbd"
+    english = "May I leave breakfast?"
+
+  [activities.listeningCue]
+  kanji = "チェックインは三時からです。"
+  hiragana = "ちぇっくいんはさんじからです。"
+  romaji = "tbd"
+  english = "Check-in starts at three."
+
+[[activities]]
+id = "n4-hotel-luggage-dialogue"
+type = "dialogue_branch"
+prompt = "Dialogue: Ask to leave your luggage before check-in."
+openingNodeId = "n4-dialogue-node-1"
+
+  [[activities.nodes]]
+  id = "n4-dialogue-node-1"
+  speaker = "Receptionist"
+
+    [activities.nodes.line]
+    kanji = "いらっしゃいませ。チェックインですか？"
+    hiragana = "いらっしゃいませ。ちぇっくいんですか？"
+    romaji = "irasshaimase. chekkuin desuka ？"
+    english = "Welcome. Are you checking in?"
+
+    [[activities.nodes.choices]]
+    id = "n4-dialogue-choice-correct"
+    feedback = "Perfectly polite!"
+    nextNodeId = "n4-dialogue-node-2"
+
+      [activities.nodes.choices.response]
+      kanji = "はい。チェックインの前に荷物を預けてもいいですか。"
+      hiragana = "はい。ちぇっくいんのまえににもつをあずけてもいいですか。"
+      romaji = "hai. chekkuin no mae ni nimotsu wo azuke temoiidesuka."
+      english = "Yes. May I leave my luggage before check-in?"
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "n4-dialogue-choice-wrong"
+    feedback = "That sounds a bit strange in this context."
+    nextNodeId = "n4-dialogue-node-3"
+
+      [activities.nodes.choices.response]
+      kanji = "荷物を預けてはいけませんか。"
+      hiragana = "にもつをあずけてはいけませんか。"
+      romaji = "nimotsu wo azuke tehaikemasenka."
+      english = "Must I not leave my luggage?"
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = -1
+      xp = 0
+
+  [[activities.nodes]]
+  id = "n4-dialogue-node-2"
+  speaker = "Receptionist"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "はい、かしこまりました。お預かりします。"
+    hiragana = "はい、かしこまりました。おあずかりします。"
+    romaji = "hai , kashikomarimashita. o azuka rishimasu."
+    english = "Yes, certainly. We will hold it for you."
+
+  [[activities.nodes]]
+  id = "n4-dialogue-node-3"
+  speaker = "Receptionist"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "すみません、よくわかりません。"
+    hiragana = "すみません、よくわかりません。"
+    romaji = "sumimasen , yokuwakarimasen."
+    english = "I'm sorry, I don't quite understand."
+
+[[grammarDetails]]
+pattern = "～てもいいですか"
+meaning = "Asks permission to do something."
+
+  [grammarDetails.example]
+  kanji = "チェックインの前に荷物を預けてもいいですか。"
+  hiragana = "ちぇっくいんのまえににもつをあずけてもいいですか。"
+  romaji = "tbd"
+  english = "May I leave my luggage before check-in?"
+
+[[grammarDetails]]
+pattern = "～てはいけません"
+meaning = "States that something must not be done."
+
+  [grammarDetails.example]
+  kanji = "大浴場で走ってはいけません。"
+  hiragana = "だいよくじょうではしってはいけません。"
+  romaji = "tbd"
+  english = "You must not run in the public bath."
+
+[[practiceLines]]
+kanji = "チェックインの前に荷物を預けてもいいですか。"
+hiragana = "ちぇっくいんのまえににもつをあずけてもいいですか。"
+romaji = "tbd"
+english = "May I leave my luggage before check-in?"
+
+[[practiceLines]]
+kanji = "朝食のときは鍵を持ってください。"
+hiragana = "ちょうしょくのときはかぎをもってください。"
+romaji = "tbd"
+english = "When it is breakfast time, please bring your key."

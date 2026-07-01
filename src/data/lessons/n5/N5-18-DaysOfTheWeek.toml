@@ -1,0 +1,544 @@
+id = "N5-18"
+level = "N5"
+title = "Days of the Week (曜日)"
+scenario = "Talking about your schedule and the days of the week."
+canDoStatements = [
+  "Identify the days of the week.",
+  "Use the particle \"に\" with days of the week."
+]
+culturalNotes = [
+  "Japanese days of the week are named after the elements: Moon (月), Fire (火), Water (水), Wood (木), Gold/Metal (金), Earth (土), and Sun (日)."
+]
+grammarPoints = [ "～曜日に" ]
+
+[[vocabulary]]
+kanji = "月曜日"
+hiragana = "げつようび"
+romaji = "getsuyoubi"
+english = "Monday"
+
+[[vocabulary]]
+kanji = "火曜日"
+hiragana = "かようび"
+romaji = "kayoubi"
+english = "Tuesday"
+
+[[vocabulary]]
+kanji = "水曜日"
+hiragana = "すいようび"
+romaji = "suiyoubi"
+english = "Wednesday"
+
+[[vocabulary]]
+kanji = "木曜日"
+hiragana = "もくようび"
+romaji = "mokuyoubi"
+english = "Thursday"
+
+[[vocabulary]]
+kanji = "金曜日"
+hiragana = "きんようび"
+romaji = "kinyoubi"
+english = "Friday"
+
+[[vocabulary]]
+kanji = "土曜日"
+hiragana = "どようび"
+romaji = "doyoubi"
+english = "Saturday"
+
+[[vocabulary]]
+kanji = "日曜日"
+hiragana = "にちようび"
+romaji = "nichiyoubi"
+english = "Sunday"
+
+[[vocabulary]]
+kanji = "週末"
+hiragana = "しゅうまつ"
+romaji = "shuumatsu"
+english = "weekend"
+
+[[vocabulary]]
+kanji = "休み"
+hiragana = "やすみ"
+romaji = "yasumi"
+english = "holiday / rest"
+
+[[vocabulary]]
+kanji = "買い物"
+hiragana = "かいもの"
+romaji = "kaimono"
+english = "shopping"
+
+[[vocabulary]]
+kanji = "映画"
+hiragana = "えいが"
+romaji = "eiga"
+english = "movie"
+
+[[vocabulary]]
+kanji = "会う"
+hiragana = "あう"
+romaji = "au"
+english = "to meet"
+
+[[activities]]
+id = "n5-18-day-choice"
+type = "multiple_choice"
+prompt = 'Which one means "Monday"?'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct! 月曜日 is Monday."
+
+    [activities.options.choice]
+    kanji = "月曜日"
+    hiragana = "げつようび"
+    romaji = "getsuyoubi"
+    english = "Monday"
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect. 火曜日 is Tuesday."
+
+    [activities.options.choice]
+    kanji = "火曜日"
+    hiragana = "かようび"
+    romaji = "kayoubi"
+    english = "Tuesday"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect. 水曜日 is Wednesday."
+
+    [activities.options.choice]
+    kanji = "水曜日"
+    hiragana = "すいようび"
+    romaji = "suiyoubi"
+    english = "Wednesday"
+
+  [[activities.options]]
+  id = "distractor3"
+  isCorrect = false
+  feedback = "Incorrect. 木曜日 is Thursday."
+
+    [activities.options.choice]
+    kanji = "木曜日"
+    hiragana = "もくようび"
+    romaji = "mokuyoubi"
+    english = "Thursday"
+
+[[activities]]
+id = "n5-18-day-particle-sniper"
+type = "particle_sniper"
+prompt = "Choose the correct particle for the day of the week."
+
+  [activities.target]
+  kanji = "日曜日に公園へ行きます。"
+  hiragana = "にちようびにこうえんへいきます。"
+  romaji = "nichiyoubi ni kouen he iki masu."
+  english = "I go to the park on Sunday."
+
+  [activities.beforeGap]
+  kanji = "日曜日"
+  hiragana = "にちようび"
+  romaji = "nichiyoubi"
+  english = "Sunday"
+
+  [activities.afterGap]
+  kanji = "公園へ行きます。"
+  hiragana = "こうえんへいきます。"
+  romaji = "kouen he iki masu."
+  english = "go to the park."
+
+  [[activities.choices]]
+  id = "n5-18-day-particle-sniper-choice-0"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "に is used to indicate a specific point in time, like a day of the week."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n5-18-day-particle-sniper-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is an object marker, not for time."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n5-18-day-particle-sniper-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は is a topic marker, but に is needed to specify the time of action."
+  feedback = "Try again."
+
+[[activities]]
+id = "n5-18-weekday-mc"
+type = "multiple_choice"
+prompt = 'Which word means "Friday"?'
+
+  [[activities.options]]
+  id = "kinyoubi-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "金曜日"
+    hiragana = "きんようび"
+    romaji = "kinyoubi"
+    english = "Friday"
+
+  [[activities.options]]
+  id = "doyoubi-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is Saturday."
+
+    [activities.options.choice]
+    kanji = "土曜日"
+    hiragana = "どようび"
+    romaji = "doyoubi"
+    english = "Saturday"
+
+  [[activities.options]]
+  id = "nichiyoubi-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is Sunday."
+
+    [activities.options.choice]
+    kanji = "日曜日"
+    hiragana = "にちようび"
+    romaji = "nichiyoubi"
+    english = "Sunday"
+
+[[activities]]
+id = "n5-18-weekend-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I go shopping on the weekend."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "週末に買い物に行きます。"
+  hiragana = "しゅうまつにかいものにいきます。"
+  romaji = "shuumatsu ni kaimono ni iki masu."
+  english = "I go shopping on the weekend."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "週末に"
+    hiragana = "しゅうまつに"
+    romaji = "shuumatsu ni"
+    english = "on the weekend"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "買い物に"
+    hiragana = "かいものに"
+    romaji = "kaimono ni"
+    english = "shopping"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "行きます。"
+    hiragana = "いきます。"
+    romaji = "iki masu."
+    english = "go."
+
+[[activities]]
+id = "n5-18-friday-choice"
+type = "multiple_choice"
+prompt = 'Choose "Friday".'
+
+  [[activities.options]]
+  id = "kinyoubi-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "金曜日"
+    hiragana = "きんようび"
+    romaji = "kinyoubi"
+    english = "Friday"
+
+  [[activities.options]]
+  id = "getsuyoubi-distractor"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "月曜日"
+    hiragana = "げつようび"
+    romaji = "getsuyoubi"
+    english = "Monday"
+
+  [[activities.options]]
+  id = "kayoubi-distractor"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "火曜日"
+    hiragana = "かようび"
+    romaji = "kayoubi"
+    english = "Tuesday"
+
+[[activities]]
+id = "n5-18-shopping-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I go shopping on Saturday."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "土曜日に買い物に行きます。"
+  hiragana = "どようびにかいものにいきます。"
+  romaji = "doyoubi ni kaimono ni iki masu."
+  english = "I go shopping on Saturday."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "土曜日に"
+    hiragana = "どようびに"
+    romaji = "doyoubi ni"
+    english = "on Saturday"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "買い物に"
+    hiragana = "かいものに"
+    romaji = "kaimono ni"
+    english = "shopping"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "行きます。"
+    hiragana = "いきます。"
+    romaji = "iki masu."
+    english = "go."
+
+[[activities]]
+id = "n5-18-monday-mc"
+type = "multiple_choice"
+prompt = 'Choose "Monday".'
+
+  [[activities.options]]
+  id = "getsuyoubi-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "月曜日"
+    hiragana = "げつようび"
+    romaji = "getsuyoubi"
+    english = "Monday"
+
+  [[activities.options]]
+  id = "suiyoubi-distractor"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "水曜日"
+    hiragana = "すいようび"
+    romaji = "suiyoubi"
+    english = "Wednesday"
+
+  [[activities.options]]
+  id = "mokuyoubi-distractor"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "木曜日"
+    hiragana = "もくようび"
+    romaji = "mokuyoubi"
+    english = "Thursday"
+
+[[activities]]
+id = "n5-18-rest-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I rest on Sunday."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "日曜日に休みます。"
+  hiragana = "にちようびにやすみます。"
+  romaji = "nichiyoubi ni yasumi masu."
+  english = "I rest on Sunday."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "日曜日に"
+    hiragana = "にちようびに"
+    romaji = "nichiyoubi ni"
+    english = "on Sunday"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "休みます。"
+    hiragana = "やすみます。"
+    romaji = "yasumi masu."
+    english = "rest."
+
+[[activities]]
+id = "n5-18-wednesday-choice"
+type = "multiple_choice"
+prompt = 'Choose "Wednesday".'
+
+  [[activities.options]]
+  id = "suiyoubi-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "水曜日"
+    hiragana = "すいようび"
+    romaji = "suiyoubi"
+    english = "Wednesday"
+
+  [[activities.options]]
+  id = "kayoubi-distractor"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "火曜日"
+    hiragana = "かようび"
+    romaji = "kayoubi"
+    english = "Tuesday"
+
+  [[activities.options]]
+  id = "kinyoubi-distractor"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "金曜日"
+    hiragana = "きんようび"
+    romaji = "kinyoubi"
+    english = "Friday"
+
+[[activities]]
+id = "n5-18-study-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I study on Wednesday."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "水曜日に勉強します。"
+  hiragana = "すいようびにべんきょうします。"
+  romaji = "suiyoubi ni benkyou shimasu."
+  english = "I study on Wednesday."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "水曜日に"
+    hiragana = "すいようびに"
+    romaji = "suiyoubi ni"
+    english = "on Wednesday"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "勉強します。"
+    hiragana = "べんきょうします。"
+    romaji = "benkyou shimasu."
+    english = "study."
+
+[[grammarDetails]]
+pattern = "～曜日に"
+meaning = "On [day of the week]"
+
+  [grammarDetails.example]
+  kanji = "月曜日に学校へ行きます。"
+  hiragana = "げつようびにがっこうへいきます。"
+  romaji = "getsuyoubi ni gakkou he iki masu."
+  english = "I go to school on Monday."
+
+[[practiceLines]]
+kanji = "月曜日は休みです。"
+hiragana = "げつようびはやすみです。"
+romaji = "getsuyoubi ha yasumi desu."
+english = "Monday is a holiday."
+
+[[practiceLines]]
+kanji = "週末に買い物に行きます。"
+hiragana = "しゅうまつにかいものにいきます。"
+romaji = "shuumatsu ni kaimono ni iki masu."
+english = "I go shopping on the weekend."
+
+[[practiceLines]]
+kanji = "火曜日に学校へ行きます。"
+hiragana = "かようびにがっこうへいきます。"
+romaji = "kayoubi ni gakkou he iki masu."
+english = "I go to school on Tuesday."
+
+[[practiceLines]]
+kanji = "水曜日に勉強します。"
+hiragana = "すいようびにべんきょうします。"
+romaji = "suiyoubi ni benkyou shimasu."
+english = "I study on Wednesday."
+
+[[practiceLines]]
+kanji = "木曜日に友達に会います。"
+hiragana = "もくようびにともだちにあいます。"
+romaji = "mokuyoubi ni tomodachi ni ai masu."
+english = "I meet a friend on Thursday."
+
+[[practiceLines]]
+kanji = "金曜日に映画を見ます。"
+hiragana = "きんようびにえいがをみます。"
+romaji = "kinyoubi ni eiga wo mima su."
+english = "I watch a movie on Friday."
+
+[[practiceLines]]
+kanji = "土曜日に買い物に行きます。"
+hiragana = "どようびにかいものにいきます。"
+romaji = "doyoubi ni kaimono ni iki masu."
+english = "I go shopping on Saturday."
+
+[[practiceLines]]
+kanji = "日曜日に休みます。"
+hiragana = "にちようびにやすみます。"
+romaji = "nichiyoubi ni yasumi masu."
+english = "I rest on Sunday."
+
+[[practiceLines]]
+kanji = "月曜日に仕事があります。"
+hiragana = "げつようびにしごとがあります。"
+romaji = "getsuyoubi ni shigoto gaarimasu."
+english = "I have work on Monday."
+
+[[practiceLines]]
+kanji = "水曜日に水を飲みます。"
+hiragana = "すいようびにみずをのみます。"
+romaji = "suiyoubi ni mizu wo nomi masu."
+english = "I drink water on Wednesday."

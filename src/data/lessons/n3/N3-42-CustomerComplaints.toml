@@ -1,0 +1,496 @@
+id = "N3-42"
+level = "N3"
+title = "Handling Customer Complaints (顧客苦情の対応)"
+scenario = "A learner is handling customer complaints with a customer service representative, addressing issues, proposing solutions, and ensuring customer satisfaction."
+canDoStatements = [
+  "Address customer complaints professionally and politely.",
+  "Propose solutions to customer problems.",
+  "Ensure customer satisfaction while maintaining company standards.",
+  "Communicate effectively with customers to resolve issues."
+]
+culturalNotes = [
+  "In Japan, customer service emphasizes politeness and maintaining harmony.",
+  "The concept of 'onaji' (same) is important in ensuring consistent service.",
+  "It's important to listen carefully to customer concerns and respond appropriately.",
+  "Customer complaints are seen as opportunities to improve service."
+]
+grammarPoints = [ "～てはいけません", "～てはならない", "～てはいけない" ]
+
+[[vocabulary]]
+kanji = "顧客"
+hiragana = "こきゃく"
+romaji = "tbd"
+english = "customer"
+
+[[vocabulary]]
+kanji = "苦情"
+hiragana = "くじょう"
+romaji = "tbd"
+english = "complaint"
+
+[[vocabulary]]
+kanji = "対応"
+hiragana = "たいおう"
+romaji = "tbd"
+english = "response"
+
+[[vocabulary]]
+kanji = "要求"
+hiragana = "ようきゅう"
+romaji = "tbd"
+english = "request"
+
+[[vocabulary]]
+kanji = "時間"
+hiragana = "じかん"
+romaji = "tbd"
+english = "time"
+
+[[vocabulary]]
+kanji = "怒り"
+hiragana = "いかり"
+romaji = "tbd"
+english = "anger"
+
+[[vocabulary]]
+kanji = "満足"
+hiragana = "まんぞく"
+romaji = "tbd"
+english = "satisfaction"
+
+[[vocabulary]]
+kanji = "サポート"
+hiragana = "さぽーと"
+romaji = "tbd"
+english = "support"
+
+[[vocabulary]]
+kanji = "サービス"
+hiragana = "さーびす"
+romaji = "tbd"
+english = "service"
+
+[[vocabulary]]
+kanji = "感謝"
+hiragana = "かんしゃ"
+romaji = "tbd"
+english = "gratitude"
+
+[[vocabulary]]
+kanji = "連絡"
+hiragana = "れんらく"
+romaji = "tbd"
+english = "contact"
+
+[[vocabulary]]
+kanji = "応じる"
+hiragana = "おうじる"
+romaji = "tbd"
+english = "to respond"
+
+[[vocabulary]]
+kanji = "対処"
+hiragana = "たいしょ"
+romaji = "tbd"
+english = "dealing with"
+
+[[vocabulary]]
+kanji = "運営"
+hiragana = "うんえい"
+romaji = "tbd"
+english = "management"
+
+[[vocabulary]]
+kanji = "設定"
+hiragana = "せってい"
+romaji = "tbd"
+english = "setting"
+
+[[activities]]
+id = "n3-customer-complaints-builder-1"
+type = "sentence_builder"
+prompt = "Build_  You must not ignore the customer's anger."
+solutionTokenIds = [ "n3-customer-complaints-1-1" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "顧客の怒りを無視してはいけません。"
+  hiragana = "こきゃくのいかりをむししてはいけません。"
+  romaji = "tbd"
+  english = "You must not ignore the customer's anger."
+
+  [[activities.tokens]]
+  id = "n3-customer-complaints-1-1"
+
+    [activities.tokens.line]
+    kanji = "顧客の怒りを無視してはいけません。"
+    hiragana = "こきゃくのいかりをむししてはいけません。"
+    romaji = "tbd"
+    english = "You must not ignore the customer's anger"
+
+  [[activities.tokens]]
+  id = "n3-customer-complaints-1-2"
+
+    [activities.tokens.line]
+    kanji = "顧客の怒りを無視する。"
+    hiragana = "こきゃくのいかりをむしする。"
+    romaji = "tbd"
+    english = "to ignore the customer's anger"
+
+  [[activities.tokens]]
+  id = "n3-customer-complaints-1-3"
+
+    [activities.tokens.line]
+    kanji = "顧客の怒りを無視します。"
+    hiragana = "こきゃくのいかりをむしします。"
+    romaji = "tbd"
+    english = "to ignore the customer's anger"
+
+  [[activities.tokens]]
+  id = "n3-customer-complaints-1-x"
+
+    [activities.tokens.line]
+    kanji = "顧客の怒りを気にする"
+    hiragana = "こきゃくのいかりをきにする"
+    romaji = "tbd"
+    english = "to be concerned about the customer's anger"
+
+[[activities]]
+id = "n3-customer-complaints-builder-2"
+type = "sentence_builder"
+prompt = "Build_  It is not permitted to ignore the customer's time."
+solutionTokenIds = [ "n3-customer-complaints-2-1" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "顧客の時間を無視してはならない。"
+  hiragana = "こきゃくのじかんをむししてはならない。"
+  romaji = "tbd"
+  english = "It is not permitted to ignore the customer's time."
+
+  [[activities.tokens]]
+  id = "n3-customer-complaints-2-1"
+
+    [activities.tokens.line]
+    kanji = "顧客の時間を無視してはならない。"
+    hiragana = "こきゃくのじかんをむししてはならない。"
+    romaji = "tbd"
+    english = "It is not permitted to ignore the customer's time"
+
+  [[activities.tokens]]
+  id = "n3-customer-complaints-2-2"
+
+    [activities.tokens.line]
+    kanji = "顧客の時間を無視する。"
+    hiragana = "こきゃくのじかんをむしする。"
+    romaji = "tbd"
+    english = "to ignore the customer's time"
+
+  [[activities.tokens]]
+  id = "n3-customer-complaints-2-3"
+
+    [activities.tokens.line]
+    kanji = "顧客の時間を無視します。"
+    hiragana = "こきゃくのじかんをむしします。"
+    romaji = "tbd"
+    english = "to ignore the customer's time"
+
+  [[activities.tokens]]
+  id = "n3-customer-complaints-2-x"
+
+    [activities.tokens.line]
+    kanji = "顧客の時間を大切にする"
+    hiragana = "こきゃくのじかんをたいせつにする"
+    romaji = "tbd"
+    english = "to value the customer's time"
+
+[[activities]]
+id = "n3-customer-complaints-particle-1"
+type = "particle_sniper"
+prompt = 'Choose the particle for the object of "to ignore".'
+
+  [activities.target]
+  kanji = "顧客の怒りを無視してはいけません。"
+  hiragana = "こきゃくのいかりをむししてはいけません。"
+  romaji = "tbd"
+  english = "You must not ignore the customer's anger."
+
+  [activities.beforeGap]
+  kanji = "顧客の怒り"
+  hiragana = "こきゃくのいかり"
+  romaji = "tbd"
+  english = "customer's anger"
+
+  [activities.afterGap]
+  kanji = "を無視してはいけません。"
+  hiragana = "をむししてはいけません。"
+  romaji = "tbd"
+  english = "to ignore the customer's anger"
+
+  [[activities.choices]]
+  id = "n3-customer-complaints-particle-1-choice-0"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = 'を marks the direct object of the verb "to ignore".'
+  feedback = "Correct. を marks the direct object (anger)."
+
+  [[activities.choices]]
+  id = "n3-customer-complaints-particle-1-choice-1"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が would mark the subject."
+  feedback = "This marks the subject, not the object."
+
+  [[activities.choices]]
+  id = "n3-customer-complaints-particle-1-choice-2"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に would mark the location or direction."
+  feedback = "This marks location or direction, not the object."
+
+[[activities]]
+id = "n3-customer-complaints-particle-2"
+type = "particle_sniper"
+prompt = "Choose the particle for the time."
+
+  [activities.target]
+  kanji = "顧客の時間を無視してはならない。"
+  hiragana = "こきゃくのじかんをむししてはならない。"
+  romaji = "tbd"
+  english = "It is not permitted to ignore the customer's time."
+
+  [activities.beforeGap]
+  kanji = "顧客の時間"
+  hiragana = "こきゃくのじかん"
+  romaji = "tbd"
+  english = "customer's time"
+
+  [activities.afterGap]
+  kanji = "を無視してはならない。"
+  hiragana = "をむししてはならない。"
+  romaji = "tbd"
+  english = "to ignore the customer's time"
+
+  [[activities.choices]]
+  id = "n3-customer-complaints-particle-2-choice-0"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = 'を marks the direct object of the verb "to ignore".'
+  feedback = "Correct. を marks the direct object (time)."
+
+  [[activities.choices]]
+  id = "n3-customer-complaints-particle-2-choice-1"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が would mark the subject."
+  feedback = "This marks the subject, not the object."
+
+  [[activities.choices]]
+  id = "n3-customer-complaints-particle-2-choice-2"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に would mark the location or direction."
+  feedback = "This marks location or direction, not the object."
+
+[[activities]]
+id = "n3-customer-complaints-choice-1"
+type = "multiple_choice"
+prompt = "Choose the natural way to say \"You must not ignore the customer's anger.\""
+
+  [[activities.options]]
+  id = "n3-customer-complaints-choice-1-correct"
+  isCorrect = true
+  feedback = "Correct. This expresses a strong prohibition."
+
+    [activities.options.choice]
+    kanji = "顧客の怒りを無視してはいけません。"
+    hiragana = "こきゃくのいかりをむししてはいけません。"
+    romaji = "tbd"
+    english = "You must not ignore the customer's anger."
+
+  [[activities.options]]
+  id = "n3-customer-complaints-choice-1-distractor-1"
+  isCorrect = false
+  feedback = "This expresses a general action, not prohibition."
+
+    [activities.options.choice]
+    kanji = "顧客の怒りを無視する。"
+    hiragana = "こきゃくのいかりをむしする。"
+    romaji = "tbd"
+    english = "to ignore the customer's anger."
+
+  [[activities.options]]
+  id = "n3-customer-complaints-choice-1-distractor-2"
+  isCorrect = false
+  feedback = "This expresses a completed action, not prohibition."
+
+    [activities.options.choice]
+    kanji = "顧客の怒りを無視します。"
+    hiragana = "こきゃくのいかりをむしします。"
+    romaji = "tbd"
+    english = "to ignore the customer's anger."
+
+  [activities.listeningCue]
+  kanji = "顧客の怒りを無視してはいけません。"
+  hiragana = "こきゃくのいかりをむししてはいけません。"
+  romaji = "tbd"
+  english = "You must not ignore the customer's anger."
+
+[[activities]]
+id = "n3-customer-complaints-choice-2"
+type = "multiple_choice"
+prompt = "Choose the natural way to say \"It is not permitted to ignore the customer's time.\""
+
+  [[activities.options]]
+  id = "n3-customer-complaints-choice-2-correct"
+  isCorrect = true
+  feedback = "Correct. This expresses a strong prohibition."
+
+    [activities.options.choice]
+    kanji = "顧客の時間を無視してはならない。"
+    hiragana = "こきゃくのじかんをむししてはならない。"
+    romaji = "tbd"
+    english = "It is not permitted to ignore the customer's time."
+
+  [[activities.options]]
+  id = "n3-customer-complaints-choice-2-distractor-1"
+  isCorrect = false
+  feedback = "This expresses a general action, not prohibition."
+
+    [activities.options.choice]
+    kanji = "顧客の時間を無視する。"
+    hiragana = "こきゃくのじかんをむしする。"
+    romaji = "tbd"
+    english = "to ignore the customer's time."
+
+  [[activities.options]]
+  id = "n3-customer-complaints-choice-2-distractor-2"
+  isCorrect = false
+  feedback = "This expresses a completed action, not prohibition."
+
+    [activities.options.choice]
+    kanji = "顧客の時間を無視します。"
+    hiragana = "こきゃくのじかんをむしします。"
+    romaji = "tbd"
+    english = "to ignore the customer's time."
+
+  [activities.listeningCue]
+  kanji = "顧客の時間を無視してはならない。"
+  hiragana = "こきゃくのじかんをむししてはならない。"
+  romaji = "tbd"
+  english = "It is not permitted to ignore the customer's time."
+
+[[activities]]
+id = "n3-customer-complaints-dialogue"
+type = "dialogue_branch"
+prompt = "Handling customer complaints with a representative"
+openingNodeId = ""
+nodes = [ ]
+
+[[grammarDetails]]
+pattern = "～てはいけません"
+meaning = "Must not do something; prohibition"
+
+  [grammarDetails.example]
+  kanji = "顧客の怒りを無視してはいけません。"
+  hiragana = "こきゃくのいかりをむししてはいけません。"
+  romaji = "tbd"
+  english = "You must not ignore the customer's anger."
+
+[[grammarDetails]]
+pattern = "～てはならない"
+meaning = "It is not permitted to do something; strong prohibition"
+
+  [grammarDetails.example]
+  kanji = "顧客の時間を無視してはならない。"
+  hiragana = "こきゃくのじかんをむししてはならない。"
+  romaji = "tbd"
+  english = "It is not permitted to ignore the customer's time."
+
+[[grammarDetails]]
+pattern = "～てはいけない"
+meaning = "Must not do something; prohibition"
+
+  [grammarDetails.example]
+  kanji = "顧客の要求に応じてはいけない。"
+  hiragana = "こきゃくのようきゅうにおうじてはいけない。"
+  romaji = "tbd"
+  english = "You must not respond to customer requests."
+
+[[practiceLines]]
+kanji = "顧客の怒りを無視してはいけません。"
+hiragana = "こきゃくのいかりをむししてはいけません。"
+romaji = "tbd"
+english = "You must not ignore the customer's anger."
+
+[[practiceLines]]
+kanji = "顧客の時間を無視してはならない。"
+hiragana = "こきゃくのじかんをむししてはならない。"
+romaji = "tbd"
+english = "It is not permitted to ignore the customer's time."
+
+[[practiceLines]]
+kanji = "顧客の要求に応じてはいけない。"
+hiragana = "こきゃくのようきゅうにおうじてはいけない。"
+romaji = "tbd"
+english = "You must not respond to customer requests."
+
+[[practiceLines]]
+kanji = "顧客苦情に対応します。"
+hiragana = "こきゃくくじょうにたいおうします。"
+romaji = "tbd"
+english = "I will respond to customer complaints."
+
+[[practiceLines]]
+kanji = "顧客の満足を確保します。"
+hiragana = "こきゃくのまんぞくをかくほします。"
+romaji = "tbd"
+english = "I will ensure customer satisfaction."
+
+[[practiceLines]]
+kanji = "顧客サービスを提供します。"
+hiragana = "こきゃくさーびすをていきょうします。"
+romaji = "tbd"
+english = "I will provide customer service."
+
+[[practiceLines]]
+kanji = "顧客の要望に応じます。"
+hiragana = "こきゃくのようぼうにおうじます。"
+romaji = "tbd"
+english = "I will respond to customer requests."
+
+[[practiceLines]]
+kanji = "顧客との連絡を取ります。"
+hiragana = "こきゃくとのれんらくをとります。"
+romaji = "tbd"
+english = "I will contact the customer."
+
+[[practiceLines]]
+kanji = "顧客の問題を解決します。"
+hiragana = "こきゃくのもんだいをかいけつします。"
+romaji = "tbd"
+english = "I will solve customer problems."
+
+[[practiceLines]]
+kanji = "顧客の意見を尊重します。"
+hiragana = "こきゃくのいげんをそんちょうします。"
+romaji = "tbd"
+english = "I will respect customer opinions."
+
+[[practiceLines]]
+kanji = "顧客の要望を満たします。"
+hiragana = "こきゃくのようぼうをみたします。"
+romaji = "tbd"
+english = "I will meet customer requests."
+
+[[practiceLines]]
+kanji = "顧客サービスの向上を図ります。"
+hiragana = "こきゃくさーびすのこうじょうをはかれます。"
+romaji = "tbd"
+english = "I will strive to improve customer service."

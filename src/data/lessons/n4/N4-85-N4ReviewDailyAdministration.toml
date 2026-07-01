@@ -1,0 +1,562 @@
+id = "N4-85"
+level = "N4"
+title = "N4 Review: Daily Administration (N4総復習：生活手続き)"
+scenario = "A review of N4 grammar and vocabulary for administrative tasks like applying for things, managing bank accounts, and handling mail/addresses."
+canDoStatements = [
+  "Use '～必要があります' to express necessity.",
+  "Use '～なければなりません' to express obligation.",
+  "Use '～ておきます' to express preparation for future administrative steps.",
+  "Understand vocabulary related to documents, accounts, and submissions."
+]
+culturalNotes = [
+  "In Japan, many administrative procedures require specific forms (shinseisho) and precise information, often involving physical or digital submissions."
+]
+grammarPoints = [ "necessity, obligation, preparation" ]
+
+[[vocabulary]]
+kanji = "申請書"
+hiragana = "しんせいしょ"
+romaji = "tbd"
+english = "application form"
+
+[[vocabulary]]
+kanji = "口座"
+hiragana = "こうざ"
+romaji = "tbd"
+english = "bank account"
+
+[[vocabulary]]
+kanji = "郵便"
+hiragana = "ゆうびん"
+romaji = "tbd"
+english = "mail/post"
+
+[[vocabulary]]
+kanji = "住所"
+hiragana = "じゅうしょ"
+romaji = "tbd"
+english = "address"
+
+[[vocabulary]]
+kanji = "必要"
+hiragana = "ひつよう"
+romaji = "tbd"
+english = "necessary"
+
+[[vocabulary]]
+kanji = "提出"
+hiragana = "ていしゅつ"
+romaji = "tbd"
+english = "submission"
+
+[[vocabulary]]
+kanji = "書類"
+hiragana = "しょるい"
+romaji = "tbd"
+english = "documents"
+
+[[vocabulary]]
+kanji = "作成"
+hiragana = "さくせい"
+romaji = "tbd"
+english = "creation/preparation"
+
+[[vocabulary]]
+kanji = "変更"
+hiragana = "へんこう"
+romaji = "tbd"
+english = "change"
+
+[[vocabulary]]
+kanji = "確認"
+hiragana = "かくにん"
+romaji = "tbd"
+english = "confirmation"
+
+[[activities]]
+id = "n4-85-necessity-choice"
+type = "multiple_choice"
+prompt = "Which sentence expresses a necessity?"
+
+  [[activities.options]]
+  id = "nec-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "申請書を出す必要があります。"
+    hiragana = "しんせいしょをだすひつようがあります。"
+    romaji = "tbd"
+    english = "It is necessary to submit the application form."
+
+  [[activities.options]]
+  id = "nec-distractor-1"
+  isCorrect = false
+  feedback = "This is a request, not a statement of necessity."
+
+    [activities.options.choice]
+    kanji = "申請書を出してください。"
+    hiragana = "しんせいしょをだしてください。"
+    romaji = "tbd"
+    english = "Please submit the application form."
+
+  [[activities.options]]
+  id = "nec-distractor-2"
+  isCorrect = false
+  feedback = "This is a past action."
+
+    [activities.options.choice]
+    kanji = "申請書を出しました。"
+    hiragana = "しんせいしょをだしました。"
+    romaji = "tbd"
+    english = "I submitted the application form."
+
+[[activities]]
+id = "n4-85-obligation-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I must create a bank account."'
+solutionTokenIds = [ "kouza-o", "sakusei-shinakereba", "narimasen" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "口座を作成しなければなりません。"
+  hiragana = "こうざをさくせいしなければなりません。"
+  romaji = "tbd"
+  english = "I must create a bank account."
+
+  [[activities.tokens]]
+  id = "kouza-o"
+
+    [activities.tokens.line]
+    kanji = "口座を"
+    hiragana = "こうざを"
+    romaji = "tbd"
+    english = "a bank account (object)"
+
+  [[activities.tokens]]
+  id = "sakusei-shinakereba"
+
+    [activities.tokens.line]
+    kanji = "作成しなければ"
+    hiragana = "さくせいしなければ"
+    romaji = "tbd"
+    english = "if not create"
+
+  [[activities.tokens]]
+  id = "narimasen"
+
+    [activities.tokens.line]
+    kanji = "なりません。"
+    hiragana = "なりません。"
+    romaji = "tbd"
+    english = "it won't do."
+
+[[activities]]
+id = "n4-85-preparation-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle: 'Prepare the documents [in advance].'"
+
+  [activities.target]
+  kanji = "書類を準備しておきます。"
+  hiragana = "しょるいをじゅんびしておきます。"
+  romaji = "tbd"
+  english = "I will prepare the documents in advance."
+
+  [activities.beforeGap]
+  kanji = "書類"
+  hiragana = "しょるい"
+  romaji = "tbd"
+  english = "documents"
+
+  [activities.afterGap]
+  kanji = "を準備しておきます。"
+  hiragana = "をじゅんびしておきます。"
+  romaji = "tbd"
+  english = "prepare in advance."
+
+  [[activities.choices]]
+  id = "n4-85-sniper-0"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "Correct! を marks the documents as the object."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-85-sniper-1"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-85-submission-dialogue"
+type = "dialogue_branch"
+prompt = "Submitting documents at an office."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "Staff"
+
+    [activities.nodes.line]
+    kanji = "こちらに書類を提出してください。"
+    hiragana = "こちらにしょるいをていしゅつしてください。"
+    romaji = "kochirani shorui wo teishutsu shitekudasai."
+    english = "Please submit the documents here."
+
+    [[activities.nodes.choices]]
+    id = "choice-ok"
+    feedback = "Good."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "はい、わかりました。"
+      hiragana = "はい、わかりました。"
+      romaji = "hai , wakarimashita."
+      english = "Yes, understood."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 5
+
+    [[activities.nodes.choices]]
+    id = "choice-question"
+    feedback = "Good question."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "申請書も必要ですか。"
+      hiragana = "しんせいしょもひつようですか。"
+      romaji = "shinseisho mo hitsuyou desuka."
+      english = "Is an application form also necessary?"
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Staff"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "はい、必要です。"
+    hiragana = "はい、ひつようです。"
+    romaji = "hai , hitsuyou desu."
+    english = "Yes, it is necessary."
+
+[[activities]]
+id = "n4-85-address-reading"
+type = "reading_matrix"
+prompt = "Read the address instruction and answer."
+
+  [[activities.passage]]
+  kanji = "住所を書いてください。"
+  hiragana = "じゅうしょをかいてください。"
+  romaji = "tbd"
+  english = "Please write your address."
+
+  [[activities.passage]]
+  kanji = "郵便番号も必要です。"
+  hiragana = "ゆうびんばんごうもひつようです。"
+  romaji = "tbd"
+  english = "The postal code is also necessary."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "What needs to be written?"
+
+    [activities.questions.line]
+    kanji = "何を書いてくださいか。"
+    hiragana = "なにをかいてくださいか。"
+    romaji = "tbd"
+    english = "What should be written?"
+
+    [[activities.questions.options]]
+    id = "opt-address"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "住所"
+      hiragana = "じゅうしょ"
+      romaji = "tbd"
+      english = "The address"
+
+    [[activities.questions.options]]
+    id = "opt-postal"
+    isCorrect = false
+    feedback = "The postal code is also needed, but the instruction is to write the address."
+
+      [activities.questions.options.choice]
+      kanji = "郵便番号"
+      hiragana = "ゆうびんばんごう"
+      romaji = "tbd"
+      english = "The postal code"
+
+[[activities]]
+id = "n4-85-submission-obligation-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I must submit the application form."'
+solutionTokenIds = [ "shinseisho-o", "teishutsu-shinakereba", "narimasen" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "申請書を提出しなければなりません。"
+  hiragana = "しんせいしょをていしゅつしなければなりません。"
+  romaji = "tbd"
+  english = "I must submit the application form."
+
+  [[activities.tokens]]
+  id = "shinseisho-o"
+
+    [activities.tokens.line]
+    kanji = "申請書を"
+    hiragana = "しんせいしょを"
+    romaji = "tbd"
+    english = "the application form (object)"
+
+  [[activities.tokens]]
+  id = "teishutsu-shinakereba"
+
+    [activities.tokens.line]
+    kanji = "提出しなければ"
+    hiragana = "ていしゅつしなければ"
+    romaji = "tbd"
+    english = "if not submit"
+
+  [[activities.tokens]]
+  id = "narimasen"
+
+    [activities.tokens.line]
+    kanji = "なりません。"
+    hiragana = "なりません。"
+    romaji = "tbd"
+    english = "it won't do."
+
+[[activities]]
+id = "n4-85-preparation-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I will prepare the documents in advance'?"
+
+  [[activities.options]]
+  id = "prep-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "書類を準備しておきます。"
+    hiragana = "しょるいをじゅんびしておきます。"
+    romaji = "tbd"
+    english = "I will prepare the documents in advance."
+
+  [[activities.options]]
+  id = "prep-distractor-1"
+  isCorrect = false
+  feedback = 'This lacks the "in advance" nuance.'
+
+    [activities.options.choice]
+    kanji = "書類を準備します。"
+    hiragana = "しょるいをじゅんびします。"
+    romaji = "tbd"
+    english = "I will prepare the documents."
+
+  [[activities.options]]
+  id = "prep-distractor-2"
+  isCorrect = false
+  feedback = "This is a request."
+
+    [activities.options.choice]
+    kanji = "書類を準備してください。"
+    hiragana = "しょるいをじゅんびしてください。"
+    romaji = "tbd"
+    english = "Please prepare the documents."
+
+[[activities]]
+id = "n4-85-account-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle: 'I must open [a] bank account.'"
+
+  [activities.target]
+  kanji = "口座を作らなければなりません。"
+  hiragana = "こうざをつくらなければなりません。"
+  romaji = "tbd"
+  english = "I must open a bank account."
+
+  [activities.beforeGap]
+  kanji = "口座"
+  hiragana = "こうざ"
+  romaji = "tbd"
+  english = "bank account"
+
+  [activities.afterGap]
+  kanji = "を作らなければなりません。"
+  hiragana = "をつくらなければなりません。"
+  romaji = "tbd"
+  english = "must create."
+
+  [[activities.choices]]
+  id = "n4-85-sniper-0"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "Correct! を marks the account as the object."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-85-sniper-1"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-85-submission-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I need to submit the documents."'
+solutionTokenIds = [ "shorui-o", "teishutsu-suru-hitsuyou", "ga-arimasu" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "書類を提出する必要があります。"
+  hiragana = "しょるいをていしゅつするひつようがあります。"
+  romaji = "tbd"
+  english = "I need to submit the documents."
+
+  [[activities.tokens]]
+  id = "shorui-o"
+
+    [activities.tokens.line]
+    kanji = "書類を"
+    hiragana = "しょるいを"
+    romaji = "tbd"
+    english = "the documents (object)"
+
+  [[activities.tokens]]
+  id = "teishutsu-suru-hitsuyou"
+
+    [activities.tokens.line]
+    kanji = "提出するひつよう"
+    hiragana = "ていしゅつするひつよう"
+    romaji = "tbd"
+    english = "necessity of submitting"
+
+  [[activities.tokens]]
+  id = "ga-arimasu"
+
+    [activities.tokens.line]
+    kanji = "があります。"
+    hiragana = "があります。"
+    romaji = "tbd"
+    english = "there is."
+
+[[activities]]
+id = "n4-85-address-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'It is necessary to change the address'?"
+
+  [[activities.options]]
+  id = "addr-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "住所を変更する必要があります。"
+    hiragana = "じゅうしょをへんこうするひつようがあります。"
+    romaji = "tbd"
+    english = "It is necessary to change the address."
+
+  [[activities.options]]
+  id = "addr-distractor-1"
+  isCorrect = false
+  feedback = "This is a request."
+
+    [activities.options.choice]
+    kanji = "住所を変更してください。"
+    hiragana = "じゅうしょをへんこうしてください。"
+    romaji = "tbd"
+    english = "Please change the address."
+
+  [[activities.options]]
+  id = "addr-distractor-2"
+  isCorrect = false
+  feedback = "This is a past action."
+
+    [activities.options.choice]
+    kanji = "住所を変更しました。"
+    hiragana = "じゅうしょをへんこうしました。"
+    romaji = "tbd"
+    english = "I changed the address."
+
+[[grammarDetails]]
+pattern = "～必要があります (necessity), ～なければなりません (obligation), ～ておきます (preparation)"
+meaning = "need to..., must..., do in advance"
+
+  [grammarDetails.example]
+  kanji = "申請書を出す必要があります。"
+  hiragana = "しんせいしょをだすひつようがあります。"
+  romaji = "tbd"
+  english = "It is necessary to submit the application form."
+
+[[practiceLines]]
+kanji = "申請書を出す必要があります。"
+hiragana = "しんせいしょをだすひつようがあります。"
+romaji = "tbd"
+english = "It is necessary to submit the application form."
+
+[[practiceLines]]
+kanji = "口座を作らなければなりません。"
+hiragana = "こうざをつくらなければなりません。"
+romaji = "tbd"
+english = "I must open a bank account."
+
+[[practiceLines]]
+kanji = "書類を準備しておきます。"
+hiragana = "しょるいをじゅんびしておきます。"
+romaji = "tbd"
+english = "I will prepare the documents in advance."
+
+[[practiceLines]]
+kanji = "住所を変更する必要があります。"
+hiragana = "じゅうしょをへんこうするひつようがあります。"
+romaji = "tbd"
+english = "It is necessary to change the address."
+
+[[practiceLines]]
+kanji = "郵便を出す必要があります。"
+hiragana = "ゆうびんをだすひつようがあります。"
+romaji = "tbd"
+english = "It is necessary to send the mail."
+
+[[practiceLines]]
+kanji = "名前を書かなければなりません。"
+hiragana = "なまえをかかなければなりません。"
+romaji = "tbd"
+english = "I must write my name."
+
+[[practiceLines]]
+kanji = "提出してください。"
+hiragana = "ていしゅつしてください。"
+romaji = "tbd"
+english = "Please submit."
+
+[[practiceLines]]
+kanji = "住所を確認しておきます。"
+hiragana = "じゅうしょをかくにんしておきます。"
+romaji = "tbd"
+english = "I will check the address in advance."
+
+[[practiceLines]]
+kanji = "申請書を作成する必要があります。"
+hiragana = "しんせいしょをさくせいするひつようがあります。"
+romaji = "tbd"
+english = "It is necessary to create the application form."
+
+[[practiceLines]]
+kanji = "書類を提出しなければなりません。"
+hiragana = "しょるいをていしゅつしなければなりません。"
+romaji = "tbd"
+english = "I must submit the documents."

@@ -1,0 +1,511 @@
+id = "N5-53"
+level = "N5"
+title = "Sports Basics (スポーツ)"
+scenario = "Talking about sports you can do or are good at."
+canDoStatements = [
+  "State which sports you can do.",
+  "Use \"ga dekimasu\" to express ability."
+]
+culturalNotes = [ "Sports like soccer and baseball are very popular in Japan." ]
+grammarPoints = [ "～ができます", "～が上手です" ]
+
+[[vocabulary]]
+kanji = "スポーツ"
+hiragana = "すぽーつ"
+romaji = "supootsu"
+english = "sports"
+
+[[vocabulary]]
+kanji = "サッカー"
+hiragana = "さっかー"
+romaji = "sakkaa"
+english = "soccer"
+
+[[vocabulary]]
+kanji = "野球"
+hiragana = "やきゅう"
+romaji = "yakyuu"
+english = "baseball"
+
+[[vocabulary]]
+kanji = "水泳"
+hiragana = "すいえい"
+romaji = "suiei"
+english = "swimming"
+
+[[vocabulary]]
+kanji = "テニス"
+hiragana = "てにす"
+romaji = "tenisu"
+english = "tennis"
+
+[[vocabulary]]
+kanji = "バスケットボール"
+hiragana = "ばすけっとぼーる"
+romaji = "basukettobooru"
+english = "basketball"
+
+[[vocabulary]]
+kanji = "得意"
+hiragana = "とくい"
+romaji = "tokui"
+english = "good at"
+
+[[vocabulary]]
+kanji = "上手"
+hiragana = "じょうず"
+romaji = "jouzu"
+english = "skillful"
+
+[[vocabulary]]
+kanji = "できる"
+hiragana = "できる"
+romaji = "dekiru"
+english = "can do"
+
+[[vocabulary]]
+kanji = "練習"
+hiragana = "れんしゅう"
+romaji = "renshuu"
+english = "practice"
+
+[[activities]]
+id = "n5-53-soccer-choice"
+type = "multiple_choice"
+prompt = 'How do you say "I can play soccer"?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct! が (ga) is used with できます (dekimasu)."
+
+    [activities.options.choice]
+    kanji = "サッカーができます。"
+    hiragana = "さっかーができます。"
+    romaji = "sakkaa gadekimasu."
+    english = "I can play soccer."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = 'Incorrect. This means "I play soccer" (habit/action), not "I can play soccer".'
+
+    [activities.options.choice]
+    kanji = "サッカーをします。"
+    hiragana = "さっかーをします。"
+    romaji = "sakkaa woshimasu."
+    english = "I play soccer."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. This is a question."
+
+    [activities.options.choice]
+    kanji = "サッカーができますか。"
+    hiragana = "さっかーができますか。"
+    romaji = "sakkaa gadekimasuka."
+    english = "Can you play soccer?"
+
+[[activities]]
+id = "n5-53-baseball-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I can play baseball."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "野球ができます。"
+  hiragana = "やきゅうができます。"
+  romaji = "yakyuu gadekimasu."
+  english = "I can play baseball."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "野球が"
+    hiragana = "やきゅうが"
+    romaji = "yakyuu ga"
+    english = "baseball (subject of ability)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "できます。"
+    hiragana = "できます。"
+    romaji = "dekimasu."
+    english = "can do."
+
+[[activities]]
+id = "n5-53-swimming-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "I can swim."'
+
+  [activities.target]
+  kanji = "水泳ができます。"
+  hiragana = "すいえいができます。"
+  romaji = "suiei gadekimasu."
+  english = "I can swim."
+
+  [activities.beforeGap]
+  kanji = "水泳"
+  hiragana = "すいえい"
+  romaji = "suiei"
+  english = "swimming"
+
+  [activities.afterGap]
+  kanji = "できます。"
+  hiragana = "できます。"
+  romaji = "dekimasu."
+  english = "can do."
+
+  [[activities.choices]]
+  id = "n5-53-particle-choice-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "が marks the object of the ability verb できます."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-53-particle-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "While often used for objects, が is the standard with できます."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-53-particle-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は marks the topic, but が is used for the object of ability."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-53-tennis-choice"
+type = "multiple_choice"
+prompt = 'Which sentence means "I can play tennis"?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "テニスができます。"
+    hiragana = "てにすができます。"
+    romaji = "tenisu gadekimasu."
+    english = "I can play tennis."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = 'Incorrect. This means "I play tennis".'
+
+    [activities.options.choice]
+    kanji = "テニスをします。"
+    hiragana = "てにすをします。"
+    romaji = "tenisu woshimasu."
+    english = "I play tennis."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = 'Incorrect. This means "I am good at tennis".'
+
+    [activities.options.choice]
+    kanji = "テニスが上手です。"
+    hiragana = "てにすがじょうずです。"
+    romaji = "tenisu ga jouzu desu."
+    english = "I am good at tennis."
+
+[[activities]]
+id = "n5-53-basketball-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I can play basketball."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "バスケットボールができます。"
+  hiragana = "ばすけっとぼーるができます。"
+  romaji = "basukettobooru gadekimasu."
+  english = "I can play basketball."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "バスケットボールが"
+    hiragana = "ばすけっとぼーるが"
+    romaji = "basukettobooru ga"
+    english = "basketball (subject of ability)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "できます。"
+    hiragana = "できます。"
+    romaji = "dekimasu."
+    english = "can do."
+
+[[activities]]
+id = "n5-53-skillful-choice"
+type = "multiple_choice"
+prompt = 'How do you say "I am good at soccer"?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "サッカーが上手です。"
+    hiragana = "さっかーがじょうずです。"
+    romaji = "sakkaa ga jouzu desu."
+    english = "I am good at soccer."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = 'Incorrect. This means "I can play soccer".'
+
+    [activities.options.choice]
+    kanji = "サッカーができます。"
+    hiragana = "さっかーができます。"
+    romaji = "sakkaa gadekimasu."
+    english = "I can play soccer."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = 'Incorrect. This means "I play soccer".'
+
+    [activities.options.choice]
+    kanji = "サッカーをします。"
+    hiragana = "さっかーをします。"
+    romaji = "sakkaa woshimasu."
+    english = "I play soccer."
+
+[[activities]]
+id = "n5-53-practice-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I can practice."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "練習ができます。"
+  hiragana = "れんしゅうができます。"
+  romaji = "renshuu gadekimasu."
+  english = "I can practice."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "練習が"
+    hiragana = "れんしゅうが"
+    romaji = "renshuu ga"
+    english = "practice (subject of ability)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "できます。"
+    hiragana = "できます。"
+    romaji = "dekimasu."
+    english = "can do."
+
+[[activities]]
+id = "n5-53-good-at-choice"
+type = "multiple_choice"
+prompt = 'Which sentence means "I am good at swimming"?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "水泳が上手です。"
+    hiragana = "すいえいがじょうずです。"
+    romaji = "suiei ga jouzu desu."
+    english = "I am good at swimming."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = 'Incorrect. This means "I can swim".'
+
+    [activities.options.choice]
+    kanji = "水泳ができます。"
+    hiragana = "すいえいができます。"
+    romaji = "suiei gadekimasu."
+    english = "I can swim."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = 'Incorrect. This means "I do swimming".'
+
+    [activities.options.choice]
+    kanji = "水泳をします。"
+    hiragana = "すいえいをします。"
+    romaji = "suiei woshimasu."
+    english = "I do swimming."
+
+[[activities]]
+id = "n5-53-tennis-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I am good at tennis."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "テニスが上手です。"
+  hiragana = "てにすがじょうずです。"
+  romaji = "tenisu ga jouzu desu."
+  english = "I am good at tennis."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "テニスが"
+    hiragana = "てにすが"
+    romaji = "tenisu ga"
+    english = "tennis (subject of skill)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "上手です。"
+    hiragana = "じょうずです。"
+    romaji = "jouzu desu."
+    english = "is skillful."
+
+[[activities]]
+id = "n5-53-soccer-skill-choice"
+type = "multiple_choice"
+prompt = 'How do you say "I am good at soccer"?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "サッカーが上手です。"
+    hiragana = "さっかーがじょうずです。"
+    romaji = "sakkaa ga jouzu desu."
+    english = "I am good at soccer."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = 'Incorrect. This means "I can play soccer".'
+
+    [activities.options.choice]
+    kanji = "サッカーができます。"
+    hiragana = "さっかーができます。"
+    romaji = "sakkaa gadekimasu."
+    english = "I can play soccer."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "サッカーがです。"
+    hiragana = "さっかーがです。"
+    romaji = "sakkaa gadesu."
+    english = "Soccer is..."
+
+[[grammarDetails]]
+pattern = "～ができます"
+meaning = "To be able to do [something]."
+
+  [grammarDetails.example]
+  kanji = "サッカーができます。"
+  hiragana = "さっかーができます。"
+  romaji = "sakkaa gadekimasu."
+  english = "I can play soccer."
+
+[[grammarDetails]]
+pattern = "～が上手です"
+meaning = "To be good at [something]."
+
+  [grammarDetails.example]
+  kanji = "野球が上手です。"
+  hiragana = "やきゅうがじょうずです。"
+  romaji = "yakyuu ga jouzu desu."
+  english = "I am good at baseball."
+
+[[practiceLines]]
+kanji = "サッカーができます。"
+hiragana = "さっかーができます。"
+romaji = "sakkaa gadekimasu."
+english = "I can play soccer."
+
+[[practiceLines]]
+kanji = "野球ができます。"
+hiragana = "やきゅうができます。"
+romaji = "yakyuu gadekimasu."
+english = "I can play baseball."
+
+[[practiceLines]]
+kanji = "水泳ができます。"
+hiragana = "すいえいができます。"
+romaji = "suiei gadekimasu."
+english = "I can swim."
+
+[[practiceLines]]
+kanji = "テニスができます。"
+hiragana = "てにすができます。"
+romaji = "tenisu gadekimasu."
+english = "I can play tennis."
+
+[[practiceLines]]
+kanji = "バスケットボールができます。"
+hiragana = "ばすけっとぼーるができます。"
+romaji = "basukettobooru gadekimasu."
+english = "I can play basketball."
+
+[[practiceLines]]
+kanji = "サッカーが上手です。"
+hiragana = "さっかーがじょうずです。"
+romaji = "sakkaa ga jouzu desu."
+english = "I am good at soccer."
+
+[[practiceLines]]
+kanji = "野球が上手です。"
+hiragana = "やきゅうがじょうずです。"
+romaji = "yakyuu ga jouzu desu."
+english = "I am good at baseball."
+
+[[practiceLines]]
+kanji = "水泳が上手です。"
+hiragana = "すいえいがじょうずです。"
+romaji = "suiei ga jouzu desu."
+english = "I am good at swimming."
+
+[[practiceLines]]
+kanji = "テニスが上手です。"
+hiragana = "てにすがじょうずです。"
+romaji = "tenisu ga jouzu desu."
+english = "I am good at tennis."
+
+[[practiceLines]]
+kanji = "練習ができます。"
+hiragana = "れんしゅうができます。"
+romaji = "renshuu gadekimasu."
+english = "I can practice."

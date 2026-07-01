@@ -1,0 +1,638 @@
+id = "N4-18"
+level = "N4"
+title = "Abilities & Skills (能力とスキル)"
+scenario = "Discussing what you can or cannot do, and what you are good or bad at."
+canDoStatements = [
+  "Express ability using ～ことができます.",
+  "Describe proficiency using ～が得意です or ～が苦手です."
+]
+culturalNotes = [
+  "When talking about your own skills in a professional setting, using \"tokui\" (good at) is more common and polite than \"jouzu\" (which is often used for others)."
+]
+grammarPoints = [ "～ことができます", "～が得意です", "～が苦手です" ]
+
+[[vocabulary]]
+kanji = "能力"
+hiragana = "のうりょく"
+romaji = "tbd"
+english = "ability"
+
+[[vocabulary]]
+kanji = "得意"
+hiragana = "とくい"
+romaji = "tbd"
+english = "good at"
+
+[[vocabulary]]
+kanji = "苦手"
+hiragana = "にがて"
+romaji = "tbd"
+english = "not good at"
+
+[[vocabulary]]
+kanji = "できる"
+hiragana = "できる"
+romaji = "tbd"
+english = "can do"
+
+[[vocabulary]]
+kanji = "泳ぐ"
+hiragana = "およぐ"
+romaji = "tbd"
+english = "to swim"
+
+[[vocabulary]]
+kanji = "歌う"
+hiragana = "うたう"
+romaji = "tbd"
+english = "to sing"
+
+[[vocabulary]]
+kanji = "車"
+hiragana = "くるま"
+romaji = "tbd"
+english = "car"
+
+[[vocabulary]]
+kanji = "運転"
+hiragana = "うんてん"
+romaji = "tbd"
+english = "driving"
+
+[[vocabulary]]
+kanji = "ピアノ"
+hiragana = "ぴあの"
+romaji = "tbd"
+english = "piano"
+
+[[vocabulary]]
+kanji = "スポーツ"
+hiragana = "すぽーつ"
+romaji = "tbd"
+english = "sports"
+
+[[activities]]
+id = "n4-18-piano-builder"
+type = "sentence_builder"
+prompt = "Build_ I can play the piano."
+solutionTokenIds = [ "n4-18-pi-1", "n4-18-pi-2", "n4-18-pi-3", "n4-18-pi-4" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "ピアノを弾くことができます。"
+  hiragana = "ぴあのをひくことができます。"
+  romaji = "tbd"
+  english = "I can play the piano."
+
+  [[activities.tokens]]
+  id = "n4-18-pi-1"
+
+    [activities.tokens.line]
+    kanji = "ピアノを"
+    hiragana = "ぴあのを"
+    romaji = "tbd"
+    english = "piano (object)"
+
+  [[activities.tokens]]
+  id = "n4-18-pi-2"
+
+    [activities.tokens.line]
+    kanji = "弾く"
+    hiragana = "ひく"
+    romaji = "tbd"
+    english = "play"
+
+  [[activities.tokens]]
+  id = "n4-18-pi-3"
+
+    [activities.tokens.line]
+    kanji = "こと"
+    hiragana = "こと"
+    romaji = "tbd"
+    english = "thing (nominalizer)"
+
+  [[activities.tokens]]
+  id = "n4-18-pi-4"
+
+    [activities.tokens.line]
+    kanji = "ができます。"
+    hiragana = "ができます。"
+    romaji = "tbd"
+    english = "can do."
+
+  [[activities.tokens]]
+  id = "n4-18-pi-x"
+
+    [activities.tokens.line]
+    kanji = "できます。"
+    hiragana = "できます。"
+    romaji = "tbd"
+    english = "can do."
+
+[[activities]]
+id = "n4-18-car-builder"
+type = "sentence_builder"
+prompt = "Build_ I can drive a car."
+solutionTokenIds = [ "n4-18-ca-1", "n4-18-ca-2", "n4-18-ca-3" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "車の運転ができます。"
+  hiragana = "くるまのうんてんができます。"
+  romaji = "tbd"
+  english = "I can drive a car."
+
+  [[activities.tokens]]
+  id = "n4-18-ca-1"
+
+    [activities.tokens.line]
+    kanji = "車の"
+    hiragana = "くるまの"
+    romaji = "tbd"
+    english = "car's"
+
+  [[activities.tokens]]
+  id = "n4-18-ca-2"
+
+    [activities.tokens.line]
+    kanji = "運転が"
+    hiragana = "うんてんが"
+    romaji = "tbd"
+    english = "driving (subject)"
+
+  [[activities.tokens]]
+  id = "n4-18-ca-3"
+
+    [activities.tokens.line]
+    kanji = "できます。"
+    hiragana = "できます。"
+    romaji = "tbd"
+    english = "can do."
+
+  [[activities.tokens]]
+  id = "n4-18-ca-x"
+
+    [activities.tokens.line]
+    kanji = "できません。"
+    hiragana = "できません。"
+    romaji = "tbd"
+    english = "cannot do."
+
+[[activities]]
+id = "n4-18-english-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I am good at English'?"
+
+  [[activities.options]]
+  id = "n4-18-en-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "英語が得意です。"
+    hiragana = "えいごがとくいです。"
+    romaji = "tbd"
+    english = "I am good at English."
+
+  [[activities.options]]
+  id = "n4-18-en-c-1"
+  isCorrect = false
+  feedback = "This is the opposite."
+
+    [activities.options.choice]
+    kanji = "英語が苦手です。"
+    hiragana = "えいごがにがてです。"
+    romaji = "tbd"
+    english = "I am not good at English."
+
+  [[activities.options]]
+  id = "n4-18-en-c-2"
+  isCorrect = false
+  feedback = "This doesn't express proficiency."
+
+    [activities.options.choice]
+    kanji = "英語を話します。"
+    hiragana = "えいごをはなします。"
+    romaji = "tbd"
+    english = "I speak English."
+
+  [activities.listeningCue]
+  kanji = "英語が得意です。"
+  hiragana = "えいごがとくいです。"
+  romaji = "tbd"
+  english = "I am good at English."
+
+[[activities]]
+id = "n4-18-cooking-particle"
+type = "particle_sniper"
+prompt = "Choose the particle: I am good [ ] cooking."
+
+  [activities.target]
+  kanji = "料理が得意です。"
+  hiragana = "りょうりがとくいです。"
+  romaji = "tbd"
+  english = "I am good at cooking."
+
+  [activities.beforeGap]
+  kanji = "料理"
+  hiragana = "りょうり"
+  romaji = "tbd"
+  english = "cooking"
+
+  [activities.afterGap]
+  kanji = "が得意です。"
+  hiragana = "がとくいです。"
+  romaji = "tbd"
+  english = "is good at."
+
+  [[activities.choices]]
+  id = "n4-18-ck-p-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "が marks the object of proficiency."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-18-ck-p-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-18-ck-p-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は is a topic marker."
+  feedback = "N/A"
+
+[[activities]]
+id = "n4-18-swim-builder"
+type = "sentence_builder"
+prompt = "Build_ I cannot swim."
+solutionTokenIds = [ "n4-18-sw-1", "n4-18-sw-2", "n4-18-sw-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "泳ぐことができません。"
+  hiragana = "およぐことができません。"
+  romaji = "tbd"
+  english = "I cannot swim."
+
+  [[activities.tokens]]
+  id = "n4-18-sw-1"
+
+    [activities.tokens.line]
+    kanji = "泳ぐ"
+    hiragana = "およぐ"
+    romaji = "tbd"
+    english = "swim"
+
+  [[activities.tokens]]
+  id = "n4-18-sw-2"
+
+    [activities.tokens.line]
+    kanji = "こと"
+    hiragana = "こと"
+    romaji = "tbd"
+    english = "thing (nominalizer)"
+
+  [[activities.tokens]]
+  id = "n4-18-sw-3"
+
+    [activities.tokens.line]
+    kanji = "ができません。"
+    hiragana = "ができません。"
+    romaji = "tbd"
+    english = "cannot do."
+
+  [[activities.tokens]]
+  id = "n4-18-sw-x"
+
+    [activities.tokens.line]
+    kanji = "ができます。"
+    hiragana = "ができます。"
+    romaji = "tbd"
+    english = "can do."
+
+[[activities]]
+id = "n4-18-math-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I am not good at math'?"
+
+  [[activities.options]]
+  id = "n4-18-ma-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "数学が苦手です。"
+    hiragana = "すうがくがにがてです。"
+    romaji = "tbd"
+    english = "I am not good at math."
+
+  [[activities.options]]
+  id = "n4-18-ma-c-1"
+  isCorrect = false
+  feedback = "This is the opposite."
+
+    [activities.options.choice]
+    kanji = "数学が得意です。"
+    hiragana = "すうがくがとくいです。"
+    romaji = "tbd"
+    english = "I am good at math."
+
+  [[activities.options]]
+  id = "n4-18-ma-c-2"
+  isCorrect = false
+  feedback = "This doesn't express proficiency."
+
+    [activities.options.choice]
+    kanji = "数学をします。"
+    hiragana = "すうがくをします。"
+    romaji = "tbd"
+    english = "I do math."
+
+  [activities.listeningCue]
+  kanji = "数学が苦手です。"
+  hiragana = "すうがくがにがてです。"
+  romaji = "tbd"
+  english = "I am not good at math."
+
+[[activities]]
+id = "n4-18-sing-builder"
+type = "sentence_builder"
+prompt = "Build_ I can sing."
+solutionTokenIds = [ "n4-18-si-1", "n4-18-si-2", "n4-18-si-3" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "歌うことができます。"
+  hiragana = "うたうことができます。"
+  romaji = "tbd"
+  english = "I can sing."
+
+  [[activities.tokens]]
+  id = "n4-18-si-1"
+
+    [activities.tokens.line]
+    kanji = "歌う"
+    hiragana = "うたう"
+    romaji = "tbd"
+    english = "sing"
+
+  [[activities.tokens]]
+  id = "n4-18-si-2"
+
+    [activities.tokens.line]
+    kanji = "こと"
+    hiragana = "こと"
+    romaji = "tbd"
+    english = "thing (nominalizer)"
+
+  [[activities.tokens]]
+  id = "n4-18-si-3"
+
+    [activities.tokens.line]
+    kanji = "ができます。"
+    hiragana = "ができます。"
+    romaji = "tbd"
+    english = "can do."
+
+  [[activities.tokens]]
+  id = "n4-18-si-x"
+
+    [activities.tokens.line]
+    kanji = "できません。"
+    hiragana = "できません。"
+    romaji = "tbd"
+    english = "cannot do."
+
+[[activities]]
+id = "n4-18-sport-choice"
+type = "multiple_choice"
+prompt = "If someone asks 'Can you play sports?' and you want to say you are good at it, what should you say?"
+
+  [[activities.options]]
+  id = "n4-18-sp-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "スポーツが得意です。"
+    hiragana = "すぽーつがとくいです。"
+    romaji = "tbd"
+    english = "I am good at sports."
+
+  [[activities.options]]
+  id = "n4-18-sp-c-1"
+  isCorrect = false
+  feedback = "This is correct, but 'tokui' specifically means being good at it."
+
+    [activities.options.choice]
+    kanji = "スポーツができます。"
+    hiragana = "すぽーつができます。"
+    romaji = "tbd"
+    english = "I can do sports."
+
+  [[activities.options]]
+  id = "n4-18-sp-c-2"
+  isCorrect = false
+  feedback = "This expresses preference, not proficiency."
+
+    [activities.options.choice]
+    kanji = "スポーツが好きです。"
+    hiragana = "すぽーつがすきです。"
+    romaji = "tbd"
+    english = "I like sports."
+
+  [activities.listeningCue]
+  kanji = "スポーツが得意です。"
+  hiragana = "すぽーつがとくいです。"
+  romaji = "tbd"
+  english = "I am good at sports."
+
+[[activities]]
+id = "n4-18-kanji-builder"
+type = "sentence_builder"
+prompt = "Build_ I can write kanji."
+solutionTokenIds = [ "n4-18-ka-1", "n4-18-ka-2", "n4-18-ka-3", "n4-18-ka-4" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "漢字を書くことができます。"
+  hiragana = "かんじをかくことができます。"
+  romaji = "tbd"
+  english = "I can write kanji."
+
+  [[activities.tokens]]
+  id = "n4-18-ka-1"
+
+    [activities.tokens.line]
+    kanji = "漢字を"
+    hiragana = "かんじを"
+    romaji = "tbd"
+    english = "kanji (object)"
+
+  [[activities.tokens]]
+  id = "n4-18-ka-2"
+
+    [activities.tokens.line]
+    kanji = "書く"
+    hiragana = "かく"
+    romaji = "tbd"
+    english = "write"
+
+  [[activities.tokens]]
+  id = "n4-18-ka-3"
+
+    [activities.tokens.line]
+    kanji = "こと"
+    hiragana = "こと"
+    romaji = "tbd"
+    english = "thing (nominalizer)"
+
+  [[activities.tokens]]
+  id = "n4-18-ka-4"
+
+    [activities.tokens.line]
+    kanji = "ができます。"
+    hiragana = "ができます。"
+    romaji = "tbd"
+    english = "can do."
+
+  [[activities.tokens]]
+  id = "n4-18-ka-x"
+
+    [activities.tokens.line]
+    kanji = "できません。"
+    hiragana = "できません。"
+    romaji = "tbd"
+    english = "cannot do."
+
+[[activities]]
+id = "n4-18-drive-choice"
+type = "multiple_choice"
+prompt = "Which is the most natural way to say 'I can drive'?"
+
+  [[activities.options]]
+  id = "n4-18-dr-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "車の運転ができます。"
+    hiragana = "くるまのうんてんができます。"
+    romaji = "tbd"
+    english = "I can drive a car."
+
+  [[activities.options]]
+  id = "n4-18-dr-c-1"
+  isCorrect = false
+  feedback = "This is a statement of fact/habit, not ability."
+
+    [activities.options.choice]
+    kanji = "車を運転します。"
+    hiragana = "くるまをうんてんします。"
+    romaji = "tbd"
+    english = "I drive a car."
+
+  [[activities.options]]
+  id = "n4-18-dr-c-2"
+  isCorrect = false
+  feedback = "This is okay, but 'Kuruma no unten ga dekimasu' is more common."
+
+    [activities.options.choice]
+    kanji = "車が運転できます。"
+    hiragana = "くるまがうんてんできます。"
+    romaji = "tbd"
+    english = "I can drive a car (less natural)."
+
+  [activities.listeningCue]
+  kanji = "車の運転ができます。"
+  hiragana = "くるまのうんてんができます。"
+  romaji = "tbd"
+  english = "I can drive a car."
+
+[[grammarDetails]]
+pattern = "～ことができます"
+meaning = "Can do [something]."
+
+  [grammarDetails.example]
+  kanji = "日本語を話すことができます。"
+  hiragana = "にほんごをはなすことができます。"
+  romaji = "tbd"
+  english = "I can speak Japanese."
+
+[[grammarDetails]]
+pattern = "～が得意です"
+meaning = "To be good at [something]."
+
+  [grammarDetails.example]
+  kanji = "料理が得意です。"
+  hiragana = "りょうりがとくいです。"
+  romaji = "tbd"
+  english = "I am good at cooking."
+
+[[practiceLines]]
+kanji = "ピアノを弾くことができます。"
+hiragana = "ぴあのをひくことができます。"
+romaji = "tbd"
+english = "I can play the piano."
+
+[[practiceLines]]
+kanji = "車の運転ができます。"
+hiragana = "くるまのうんてんができます。"
+romaji = "tbd"
+english = "I can drive a car."
+
+[[practiceLines]]
+kanji = "泳ぐことができません。"
+hiragana = "およぐことができません。"
+romaji = "tbd"
+english = "I cannot swim."
+
+[[practiceLines]]
+kanji = "英語が得意です。"
+hiragana = "えいごがとくいです。"
+romaji = "tbd"
+english = "I am good at English."
+
+[[practiceLines]]
+kanji = "料理が苦手です。"
+hiragana = "りょうりがにがてです。"
+romaji = "tbd"
+english = "I am not good at cooking."
+
+[[practiceLines]]
+kanji = "スポーツが得意です。"
+hiragana = "すぽーつがとくいです。"
+romaji = "tbd"
+english = "I am good at sports."
+
+[[practiceLines]]
+kanji = "歌うことができます。"
+hiragana = "うたうことができます。"
+romaji = "tbd"
+english = "I can sing."
+
+[[practiceLines]]
+kanji = "漢字を書くことができます。"
+hiragana = "かんじをかくことができます。"
+romaji = "tbd"
+english = "I can write kanji."
+
+[[practiceLines]]
+kanji = "数学が苦手です。"
+hiragana = "すうがくがにがてです。"
+romaji = "tbd"
+english = "I am not good at math."
+
+[[practiceLines]]
+kanji = "運転ができますか。"
+hiragana = "うんてんができますか。"
+romaji = "tbd"
+english = "Can you drive?"

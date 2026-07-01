@@ -1,0 +1,434 @@
+id = "N3-04"
+level = "N3"
+title = "Nuanced Disagreement (慎重な異議)"
+scenario = "You are in a meeting or a social discussion and need to express a different opinion or disagree politely without being rude."
+canDoStatements = [
+  "Express disagreement using polite, indirect language.",
+  "Offer an alternative perspective or suggestion.",
+  "Soften a refusal or a contradictory statement."
+]
+grammarPoints = [ "～かもしれない", "～とは限らない", "～のではないか" ]
+
+[[vocabulary]]
+kanji = "意見"
+hiragana = "いけん"
+romaji = "tbd"
+english = "opinion"
+
+[[vocabulary]]
+kanji = "反対"
+hiragana = "はんたい"
+romaji = "tbd"
+english = "opposition"
+
+[[vocabulary]]
+kanji = "提案"
+hiragana = "ていあん"
+romaji = "tbd"
+english = "proposal"
+
+[[vocabulary]]
+kanji = "同意"
+hiragana = "どうい"
+romaji = "tbd"
+english = "agreement"
+
+[[vocabulary]]
+kanji = "慎重に"
+hiragana = "しんちょうに"
+romaji = "tbd"
+english = "carefully/cautiously"
+
+[[vocabulary]]
+kanji = "検討する"
+hiragana = "けんとうする"
+romaji = "tbd"
+english = "to consider/examine"
+
+[[vocabulary]]
+kanji = "難しい"
+hiragana = "むずかしい"
+romaji = "tbd"
+english = "difficult"
+
+[[vocabulary]]
+kanji = "別の"
+hiragana = "べつの"
+romaji = "tbd"
+english = "another/different"
+
+[[vocabulary]]
+kanji = "可能性"
+hiragana = "かのうせい"
+romaji = "tbd"
+english = "possibility"
+
+[[vocabulary]]
+kanji = "納得"
+hiragana = "なっとく"
+romaji = "tbd"
+english = "understanding/agreement"
+
+[[activities]]
+id = "n3-04-polite-disagreement-mc"
+type = "multiple_choice"
+prompt = "Choose the most polite way to disagree."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = false
+  feedback = "This is too direct and can be seen as rude."
+
+    [activities.options.choice]
+    kanji = "いいえ、違います。"
+    hiragana = "いいえ、ちがいます。"
+    romaji = "tbd"
+    english = "No, you are wrong."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = true
+  feedback = "Correct. This acknowledges the other person's view before expressing doubt."
+
+    [activities.options.choice]
+    kanji = "確かにそうですが、少し難しいかもしれません。"
+    hiragana = "たしかにそうですが、すこしむずかしいかもしれません。"
+    romaji = "tbd"
+    english = "Certainly that is true, but it might be a little difficult."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Very blunt and confrontational."
+
+    [activities.options.choice]
+    kanji = "それは間違いです。"
+    hiragana = "それはまちがいです。"
+    romaji = "tbd"
+    english = "That is a mistake."
+
+[[activities]]
+id = "n3-04-might-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (That might be difficult)."
+solutionTokenIds = [ "", "", "" ]
+feedback = "Correct."
+
+  [activities.target]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "それは"
+    hiragana = "それは"
+    romaji = "tbd"
+    english = "That"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "難しい"
+    hiragana = "むずかしい"
+    romaji = "tbd"
+    english = "difficult"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "かもしれません。"
+    hiragana = "かもしれません。"
+    romaji = "tbd"
+    english = "might be."
+
+[[activities]]
+id = "n3-04-agreement-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle (Agree [gap] a proposal)."
+choices = [ ]
+
+  [activities.target]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [activities.beforeGap]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [activities.afterGap]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+[[activities]]
+id = "n3-04-meeting-dialogue"
+type = "dialogue_branch"
+prompt = "Disagree with a proposal in a meeting."
+openingNodeId = ""
+nodes = [ ]
+
+[[activities]]
+id = "n3-04-terms-matrix"
+type = "reading_matrix"
+prompt = "Match the term to its definition."
+questions = [ ]
+
+  [[activities.passage]]
+  kanji = "別の方法を提案します。"
+  hiragana = "べつのほうほうをていあんします。"
+  romaji = "tbd"
+  english = "I will propose another method."
+
+  [[activities.passage]]
+  kanji = "その意見に同意します。"
+  hiragana = "そのいけんにどういします。"
+  romaji = "tbd"
+  english = "I agree with that opinion."
+
+[[activities]]
+id = "n3-04-not-necessarily-mc"
+type = "multiple_choice"
+prompt = "Which sentence means (That is not necessarily true)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct."
+
+    [activities.options.choice]
+    kanji = "そうとは限りません。"
+    hiragana = "そうとはかぎりません。"
+    romaji = "tbd"
+    english = "That is not necessarily so."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = 'This is a direct denial, not "not necessarily".'
+
+    [activities.options.choice]
+    kanji = "そうではありません。"
+    hiragana = "そうではありません。"
+    romaji = "tbd"
+    english = "That is not so."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This means the opposite."
+
+    [activities.options.choice]
+    kanji = "そうなはずです。"
+    hiragana = "そうなはずです。"
+    romaji = "tbd"
+    english = "It should be so."
+
+[[activities]]
+id = "n3-04-consider-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (Please let me consider it)."
+solutionTokenIds = [ "", "", "" ]
+feedback = 'Correct. (Verb causative form + kudasai) means "please let me do [verb]".'
+
+  [activities.target]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "検討"
+    hiragana = "けんとう"
+    romaji = "tbd"
+    english = "consideration"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "させて"
+    hiragana = "させて"
+    romaji = "tbd"
+    english = "let me do"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "ください。"
+    hiragana = "ください。"
+    romaji = "tbd"
+    english = "please."
+
+[[activities]]
+id = "n3-04-possibility-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle (Different [gap] possibility)."
+choices = [ ]
+
+  [activities.target]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [activities.beforeGap]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [activities.afterGap]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+[[activities]]
+id = "n3-04-alternative-dialogue"
+type = "dialogue_branch"
+prompt = "Suggest an alternative."
+openingNodeId = ""
+nodes = [ ]
+
+[[activities]]
+id = "n3-04-is-it-not-mc"
+type = "multiple_choice"
+prompt = "Which sentence expresses (Is it not the case that...?) politely?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct."
+
+    [activities.options.choice]
+    kanji = "違うのではないですか。"
+    hiragana = "ちがうのではないですか。"
+    romaji = "tbd"
+    english = "Is it not the case that it's wrong?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Too direct."
+
+    [activities.options.choice]
+    kanji = "違いますか。"
+    hiragana = "ちがいますか。"
+    romaji = "tbd"
+    english = "Are you wrong?"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Not idiomatic for this nuance."
+
+    [activities.options.choice]
+    kanji = "違わないですか。"
+    hiragana = "ちがわないですか。"
+    romaji = "tbd"
+    english = "Is it not wrong? (awkward)"
+
+[[grammarDetails]]
+pattern = "～かもしれない"
+meaning = "Indicates a possibility."
+
+  [grammarDetails.example]
+  kanji = "それは難しいかもしれません。"
+  hiragana = "それはむずかしいかもしれません。"
+  romaji = "tbd"
+  english = "That might be difficult."
+
+[[grammarDetails]]
+pattern = "～とは限らない"
+meaning = "Indicates that something is not necessarily the case."
+
+  [grammarDetails.example]
+  kanji = "高いものが良いとは限りません。"
+  hiragana = "たかいものがよいとはかぎりません。"
+  romaji = "tbd"
+  english = "Expensive things are not necessarily good."
+
+[[grammarDetails]]
+pattern = "～のではないか"
+meaning = "A polite way to express an opinion or a doubt (Is it not the case that...?)."
+
+  [grammarDetails.example]
+  kanji = "間違っているのではないですか。"
+  hiragana = "まちがっているのではないですか。"
+  romaji = "tbd"
+  english = "Is it not the case that it is wrong?"
+
+[[practiceLines]]
+kanji = "それは難しいかもしれません。"
+hiragana = "それはむずかしいかもしれません。"
+romaji = "tbd"
+english = "That might be difficult."
+
+[[practiceLines]]
+kanji = "別の方法もあります。"
+hiragana = "べつのほうほうもあります。"
+romaji = "tbd"
+english = "There are also other ways."
+
+[[practiceLines]]
+kanji = "意見が違います。"
+hiragana = "いけんがちがいます。"
+romaji = "tbd"
+english = "The opinions are different."
+
+[[practiceLines]]
+kanji = "そうとは限りません。"
+hiragana = "そうとはかぎりません。"
+romaji = "tbd"
+english = "That is not necessarily so."
+
+[[practiceLines]]
+kanji = "検討させてください。"
+hiragana = "けんとうさせてください。"
+romaji = "tbd"
+english = "Please let me consider it."
+
+[[practiceLines]]
+kanji = "少し慎重に考えるべきです。"
+hiragana = "すこししんちょうにかんがえるべきです。"
+romaji = "tbd"
+english = "We should think about it a bit more carefully."
+
+[[practiceLines]]
+kanji = "別の可能性も考えましょう。"
+hiragana = "べつのかのうせいもかんがえましょう。"
+romaji = "tbd"
+english = "Let's also consider other possibilities."
+
+[[practiceLines]]
+kanji = "確かにそうですが、しかし..."
+hiragana = "たしかにそうですが、しかし..."
+romaji = "tbd"
+english = "Certainly that is true, but..."
+
+[[practiceLines]]
+kanji = "もしかしたら、間違っているのではないですか。"
+hiragana = "もしかしたら、まちがっているのではないですか。"
+romaji = "tbd"
+english = "Perhaps, is it not the case that it is wrong?"
+
+[[practiceLines]]
+kanji = "提案に同意できません。"
+hiragana = "ていあんにどういできません。"
+romaji = "tbd"
+english = "I cannot agree to the proposal."

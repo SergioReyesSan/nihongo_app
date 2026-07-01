@@ -1,0 +1,651 @@
+id = "N4-23"
+level = "N4"
+title = "Expressing Intentions & Goals (意図と目標)"
+scenario = "Talking about your future plans, intentions, and what you are thinking of doing."
+canDoStatements = [
+  "Express intention using ～つもりです.",
+  "Express plans using ～予定です.",
+  "Express thoughts/intentions using ～と思っています."
+]
+culturalNotes = [
+  "When talking about plans, using \"yotei\" sounds more formal and definite than \"tsumori\"."
+]
+grammarPoints = [ "～つもりです", "～予定です", "～と思っています" ]
+
+[[vocabulary]]
+kanji = "予定"
+hiragana = "よてい"
+romaji = "tbd"
+english = "plan"
+
+[[vocabulary]]
+kanji = "つもり"
+hiragana = "つもり"
+romaji = "tbd"
+english = "intention"
+
+[[vocabulary]]
+kanji = "思う"
+hiragana = "おもう"
+romaji = "tbd"
+english = "to think"
+
+[[vocabulary]]
+kanji = "旅行"
+hiragana = "りょこう"
+romaji = "tbd"
+english = "travel"
+
+[[vocabulary]]
+kanji = "勉強"
+hiragana = "べんきょう"
+romaji = "tbd"
+english = "study"
+
+[[vocabulary]]
+kanji = "仕事"
+hiragana = "しごと"
+romaji = "tbd"
+english = "work"
+
+[[vocabulary]]
+kanji = "会う"
+hiragana = "あう"
+romaji = "tbd"
+english = "to meet"
+
+[[vocabulary]]
+kanji = "行く"
+hiragana = "いく"
+romaji = "tbd"
+english = "to go"
+
+[[vocabulary]]
+kanji = "食べる"
+hiragana = "たべる"
+romaji = "tbd"
+english = "to eat"
+
+[[vocabulary]]
+kanji = "日本"
+hiragana = "にほん"
+romaji = "tbd"
+english = "Japan"
+
+[[activities]]
+id = "n4-23-tsumori-builder"
+type = "sentence_builder"
+prompt = "Build_ I intend to go to Japan."
+solutionTokenIds = [ "n4-23-ts-1", "n4-23-ts-2", "n4-23-ts-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "日本に行くつもりです。"
+  hiragana = "にほんにいくつもりです。"
+  romaji = "tbd"
+  english = "I intend to go to Japan."
+
+  [[activities.tokens]]
+  id = "n4-23-ts-1"
+
+    [activities.tokens.line]
+    kanji = "日本に"
+    hiragana = "にほんに"
+    romaji = "tbd"
+    english = "to Japan"
+
+  [[activities.tokens]]
+  id = "n4-23-ts-2"
+
+    [activities.tokens.line]
+    kanji = "行く"
+    hiragana = "いく"
+    romaji = "tbd"
+    english = "to go"
+
+  [[activities.tokens]]
+  id = "n4-23-ts-3"
+
+    [activities.tokens.line]
+    kanji = "つもりです。"
+    hiragana = "つもりです。"
+    romaji = "tbd"
+    english = "intend to."
+
+  [[activities.tokens]]
+  id = "n4-23-ts-x"
+
+    [activities.tokens.line]
+    kanji = "予定です。"
+    hiragana = "よていです。"
+    romaji = "tbd"
+    english = "plan to."
+
+[[activities]]
+id = "n4-23-yotei-builder"
+type = "sentence_builder"
+prompt = "Build_ I plan to meet a friend tomorrow."
+solutionTokenIds = [ "n4-23-yt-1", "n4-23-yt-2", "n4-23-yt-3", "n4-23-yt-4" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "明日、友達に会う予定です。"
+  hiragana = "あした、ともだちにあうよていです。"
+  romaji = "tbd"
+  english = "I plan to meet a friend tomorrow."
+
+  [[activities.tokens]]
+  id = "n4-23-yt-1"
+
+    [activities.tokens.line]
+    kanji = "明日、"
+    hiragana = "あした、"
+    romaji = "tbd"
+    english = "tomorrow,"
+
+  [[activities.tokens]]
+  id = "n4-23-yt-2"
+
+    [activities.tokens.line]
+    kanji = "友達に"
+    hiragana = "ともだちに"
+    romaji = "tbd"
+    english = "to a friend"
+
+  [[activities.tokens]]
+  id = "n4-23-yt-3"
+
+    [activities.tokens.line]
+    kanji = "会う"
+    hiragana = "あう"
+    romaji = "tbd"
+    english = "meet"
+
+  [[activities.tokens]]
+  id = "n4-23-yt-4"
+
+    [activities.tokens.line]
+    kanji = "予定です。"
+    hiragana = "よていです。"
+    romaji = "tbd"
+    english = "plan to."
+
+  [[activities.tokens]]
+  id = "n4-23-yt-x"
+
+    [activities.tokens.line]
+    kanji = "つもりです。"
+    hiragana = "つもりです。"
+    romaji = "tbd"
+    english = "intend to."
+
+[[activities]]
+id = "n4-23-omotte-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I am thinking of eating Japanese food'?"
+
+  [[activities.options]]
+  id = "n4-23-om-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "日本料理を食べようと思っています。"
+    hiragana = "にほんりょうりをたべようとおもっています。"
+    romaji = "tbd"
+    english = "I am thinking of eating Japanese food."
+
+  [[activities.options]]
+  id = "n4-23-om-c-1"
+  isCorrect = false
+  feedback = "This is a simple future/habitual statement."
+
+    [activities.options.choice]
+    kanji = "日本料理を食べます。"
+    hiragana = "にほんりょうりをたべます。"
+    romaji = "tbd"
+    english = "I will eat Japanese food."
+
+  [[activities.options]]
+  id = "n4-23-om-c-2"
+  isCorrect = false
+  feedback = "This is past tense."
+
+    [activities.options.choice]
+    kanji = "日本料理を食べました。"
+    hiragana = "にほんりょうりをたべました。"
+    romaji = "tbd"
+    english = "I ate Japanese food."
+
+  [activities.listeningCue]
+  kanji = "日本料理を食べようと思っています。"
+  hiragana = "にほんりょうりをたべようとおもっています。"
+  romaji = "tbd"
+  english = "I am thinking of eating Japanese food."
+
+[[activities]]
+id = "n4-23-ryokou-builder"
+type = "sentence_builder"
+prompt = "Build_ I intend to travel next year."
+solutionTokenIds = [ "n4-23-ry-1", "n4-23-ry-2", "n4-23-ry-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "来年、旅行するつもりです。"
+  hiragana = "らいねん、りょこうするつもりです。"
+  romaji = "tbd"
+  english = "I intend to travel next year."
+
+  [[activities.tokens]]
+  id = "n4-23-ry-1"
+
+    [activities.tokens.line]
+    kanji = "来年、"
+    hiragana = "らいねん、"
+    romaji = "tbd"
+    english = "next year,"
+
+  [[activities.tokens]]
+  id = "n4-23-ry-2"
+
+    [activities.tokens.line]
+    kanji = "旅行する"
+    hiragana = "りょこうする"
+    romaji = "tbd"
+    english = "travel"
+
+  [[activities.tokens]]
+  id = "n4-23-ry-3"
+
+    [activities.tokens.line]
+    kanji = "つもりです。"
+    hiragana = "つもりです。"
+    romaji = "tbd"
+    english = "intend to."
+
+  [[activities.tokens]]
+  id = "n4-23-ry-x"
+
+    [activities.tokens.line]
+    kanji = "予定です。"
+    hiragana = "よていです。"
+    romaji = "tbd"
+    english = "plan to."
+
+[[activities]]
+id = "n4-23-shigoto-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I plan to take a day off from work today'?"
+
+  [[activities.options]]
+  id = "n4-23-sh-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "今日は仕事を休む予定です。"
+    hiragana = "きょうはしごとをやすむよていです。"
+    romaji = "tbd"
+    english = "I plan to take a day off from work today."
+
+  [[activities.options]]
+  id = "n4-23-sh-c-1"
+  isCorrect = false
+  feedback = "This is the opposite of taking a day off."
+
+    [activities.options.choice]
+    kanji = "今日は仕事をします。"
+    hiragana = "きょうはしごとをします。"
+    romaji = "tbd"
+    english = "I will work today."
+
+  [[activities.options]]
+  id = "n4-23-sh-c-2"
+  isCorrect = false
+  feedback = "This describes a current state, not a plan."
+
+    [activities.options.choice]
+    kanji = "今日は仕事を休んでいます。"
+    hiragana = "きょうはしごとをやすんでいます。"
+    romaji = "tbd"
+    english = "I am taking a day off from work today."
+
+  [activities.listeningCue]
+  kanji = "今日は仕事を休む予定です。"
+  hiragana = "きょうはしごとをやすむよていです。"
+  romaji = "tbd"
+  english = "I plan to take a day off from work today."
+
+[[activities]]
+id = "n4-23-kuruma-builder"
+type = "sentence_builder"
+prompt = "Build_ I am thinking of buying a new car."
+solutionTokenIds = [ "n4-23-ku-1", "n4-23-ku-2", "n4-23-ku-3", "n4-23-ku-4" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "新しい車を買おうと思っています。"
+  hiragana = "あたらしいくるまをかおうとおもっています。"
+  romaji = "tbd"
+  english = "I am thinking of buying a new car."
+
+  [[activities.tokens]]
+  id = "n4-23-ku-1"
+
+    [activities.tokens.line]
+    kanji = "新しい"
+    hiragana = "あたらしい"
+    romaji = "tbd"
+    english = "new"
+
+  [[activities.tokens]]
+  id = "n4-23-ku-2"
+
+    [activities.tokens.line]
+    kanji = "車を"
+    hiragana = "くるまを"
+    romaji = "tbd"
+    english = "car (object)"
+
+  [[activities.tokens]]
+  id = "n4-23-ku-3"
+
+    [activities.tokens.line]
+    kanji = "買おうと"
+    hiragana = "かおうと"
+    romaji = "tbd"
+    english = "thinking of buying"
+
+  [[activities.tokens]]
+  id = "n4-23-ku-4"
+
+    [activities.tokens.line]
+    kanji = "思っています。"
+    hiragana = "おもっています。"
+    romaji = "tbd"
+    english = "am thinking."
+
+  [[activities.tokens]]
+  id = "n4-23-ku-x"
+
+    [activities.tokens.line]
+    kanji = "買います。"
+    hiragana = "かいます。"
+    romaji = "tbd"
+    english = "will buy."
+
+[[activities]]
+id = "n4-23-weekend-builder"
+type = "sentence_builder"
+prompt = "Build_ I intend to travel on the weekend."
+solutionTokenIds = [ "n4-23-wk-1", "n4-23-wk-2", "n4-23-wk-3" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "週末に旅行するつもりです。"
+  hiragana = "しゅうまつにりょこうするつもりです。"
+  romaji = "tbd"
+  english = "I intend to travel on the weekend."
+
+  [[activities.tokens]]
+  id = "n4-23-wk-1"
+
+    [activities.tokens.line]
+    kanji = "週末に"
+    hiragana = "しゅうまつに"
+    romaji = "tbd"
+    english = "on the weekend"
+
+  [[activities.tokens]]
+  id = "n4-23-wk-2"
+
+    [activities.tokens.line]
+    kanji = "旅行する"
+    hiragana = "りょこうする"
+    romaji = "tbd"
+    english = "travel"
+
+  [[activities.tokens]]
+  id = "n4-23-wk-3"
+
+    [activities.tokens.line]
+    kanji = "つもりです。"
+    hiragana = "つもりです。"
+    romaji = "tbd"
+    english = "intend to."
+
+  [[activities.tokens]]
+  id = "n4-23-wk-x"
+
+    [activities.tokens.line]
+    kanji = "予定です。"
+    hiragana = "よていです。"
+    romaji = "tbd"
+    english = "plan to."
+
+[[activities]]
+id = "n4-23-study-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I plan to study every day'?"
+
+  [[activities.options]]
+  id = "n4-23-st-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "毎日、勉強する予定です。"
+    hiragana = "まいにち、べんきょうするよていです。"
+    romaji = "tbd"
+    english = "I plan to study every day."
+
+  [[activities.options]]
+  id = "n4-23-st-c-1"
+  isCorrect = false
+  feedback = "This is a current continuous state."
+
+    [activities.options.choice]
+    kanji = "毎日、勉強しています。"
+    hiragana = "まいにち、べんきょうしています。"
+    romaji = "tbd"
+    english = "I am studying every day."
+
+  [[activities.options]]
+  id = "n4-23-st-c-2"
+  isCorrect = false
+  feedback = "This is past desire."
+
+    [activities.options.choice]
+    kanji = "毎日、勉強したかったです。"
+    hiragana = "まいにち、べんきょうしたかったです。"
+    romaji = "tbd"
+    english = "I wanted to study every day."
+
+  [activities.listeningCue]
+  kanji = "毎日、勉強する予定です。"
+  hiragana = "まいにち、べんきょうするよていです。"
+  romaji = "tbd"
+  english = "I plan to study every day."
+
+[[activities]]
+id = "n4-23-movie-builder"
+type = "sentence_builder"
+prompt = "Build_ I am thinking of watching a movie."
+solutionTokenIds = [ "n4-23-mv-1", "n4-23-mv-2", "n4-23-mv-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "映画を見ようと思っています。"
+  hiragana = "えいがをみようとおもっています。"
+  romaji = "tbd"
+  english = "I am thinking of watching a movie."
+
+  [[activities.tokens]]
+  id = "n4-23-mv-1"
+
+    [activities.tokens.line]
+    kanji = "映画を"
+    hiragana = "えいがを"
+    romaji = "tbd"
+    english = "a movie (object)"
+
+  [[activities.tokens]]
+  id = "n4-23-mv-2"
+
+    [activities.tokens.line]
+    kanji = "見ようと"
+    hiragana = "みようと"
+    romaji = "tbd"
+    english = "thinking of watching"
+
+  [[activities.tokens]]
+  id = "n4-23-mv-3"
+
+    [activities.tokens.line]
+    kanji = "思っています。"
+    hiragana = "おもっています。"
+    romaji = "tbd"
+    english = "am thinking."
+
+  [[activities.tokens]]
+  id = "n4-23-mv-x"
+
+    [activities.tokens.line]
+    kanji = "見ます。"
+    hiragana = "みます。"
+    romaji = "tbd"
+    english = "will watch."
+
+[[activities]]
+id = "n4-23-kanji-intent-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I intend to study kanji'?"
+
+  [[activities.options]]
+  id = "n4-23-ki-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "漢字を勉強するつもりです。"
+    hiragana = "かんじをべんきょうするつもりです。"
+    romaji = "tbd"
+    english = "I intend to study kanji."
+
+  [[activities.options]]
+  id = "n4-23-ki-c-1"
+  isCorrect = false
+  feedback = "This is past tense."
+
+    [activities.options.choice]
+    kanji = "漢字を勉強しました。"
+    hiragana = "かんじをべんきょうしました。"
+    romaji = "tbd"
+    english = "I studied kanji."
+
+  [[activities.options]]
+  id = "n4-23-ki-c-2"
+  isCorrect = false
+  feedback = "This is a desire, not necessarily an intention/plan."
+
+    [activities.options.choice]
+    kanji = "漢字を勉強したいです。"
+    hiragana = "かんじをべんきょうしたいです。"
+    romaji = "tbd"
+    english = "I want to study kanji."
+
+  [activities.listeningCue]
+  kanji = "漢字を勉強するつもりです。"
+  hiragana = "かんじをべんきょうするつもりです。"
+  romaji = "tbd"
+  english = "I intend to study kanji."
+
+[[grammarDetails]]
+pattern = "(Verb Dictionary Form) つもりです"
+meaning = "Intend to (do something)."
+
+  [grammarDetails.example]
+  kanji = "日本に行くつもりです。"
+  hiragana = "にほんにいくつもりです。"
+  romaji = "tbd"
+  english = "I intend to go to Japan."
+
+[[grammarDetails]]
+pattern = "(Verb Dictionary Form) 予定です"
+meaning = "Plan to (do something)."
+
+  [grammarDetails.example]
+  kanji = "明日、友達に会う予定です。"
+  hiragana = "あした、ともだちにあうよていです。"
+  romaji = "tbd"
+  english = "I plan to meet a friend tomorrow."
+
+[[grammarDetails]]
+pattern = "(Verb Dictionary Form) と思っています"
+meaning = "Thinking of (doing something)."
+
+  [grammarDetails.example]
+  kanji = "日本料理を食べようと思っています。"
+  hiragana = "にほんりょうりをたべようとおもっています。"
+  romaji = "tbd"
+  english = "I am thinking of eating Japanese food."
+
+[[practiceLines]]
+kanji = "日本に行くつもりです。"
+hiragana = "にほんにいくつもりです。"
+romaji = "tbd"
+english = "I intend to go to Japan."
+
+[[practiceLines]]
+kanji = "明日、友達に会う予定です。"
+hiragana = "あした、ともだちにあうよていです。"
+romaji = "tbd"
+english = "I plan to meet a friend tomorrow."
+
+[[practiceLines]]
+kanji = "日本料理を食べようと思っています。"
+hiragana = "にほんりょうりをたべようとおもっています。"
+romaji = "tbd"
+english = "I am thinking of eating Japanese food."
+
+[[practiceLines]]
+kanji = "来年、留学するつもりです。"
+hiragana = "らいねん、りゅうがくするつもりです。"
+romaji = "tbd"
+english = "I intend to study abroad next year."
+
+[[practiceLines]]
+kanji = "今日は仕事を休む予定です。"
+hiragana = "きょうはしごとをやすむよていです。"
+romaji = "tbd"
+english = "I plan to take a day off from work today."
+
+[[practiceLines]]
+kanji = "新しい車を買おうと思っています。"
+hiragana = "あたらしいくるまをかおうとおもっています。"
+romaji = "tbd"
+english = "I am thinking of buying a new car."
+
+[[practiceLines]]
+kanji = "週末に旅行するつもりです。"
+hiragana = "しゅうまつにりょこうするつもりです。"
+romaji = "tbd"
+english = "I intend to travel on the weekend."
+
+[[practiceLines]]
+kanji = "毎日、勉強する予定です。"
+hiragana = "まいにち、べんきょうするよていです。"
+romaji = "tbd"
+english = "I plan to study every day."
+
+[[practiceLines]]
+kanji = "映画を見ようと思っています。"
+hiragana = "えいがをみようとおもっています。"
+romaji = "tbd"
+english = "I am thinking of watching a movie."
+
+[[practiceLines]]
+kanji = "漢字を勉強するつもりです。"
+hiragana = "かんじをべんきょうするつもりです。"
+romaji = "tbd"
+english = "I intend to study kanji."

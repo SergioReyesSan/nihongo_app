@@ -1,0 +1,555 @@
+id = "N4-56"
+level = "N4"
+title = "Unexpected Changes (予定外の変更)"
+scenario = "Explaining that a plan or situation has changed unexpectedly, such as a meeting being cancelled or a trip being postponed, using the '～ことになりました' pattern."
+canDoStatements = [
+  "Use '～ことになりました' to describe a decision or outcome that has been made.",
+  "Express sudden changes in plans or schedules.",
+  "Communicate cancellations or postponements politely."
+]
+culturalNotes = [
+  "In business, using '～ことになりました' helps to soften the impact of a change by implying it's a formal decision rather than just a personal whim."
+]
+grammarPoints = [ "～ことになりました" ]
+
+[[vocabulary]]
+kanji = "急に"
+hiragana = "きゅうに"
+romaji = "tbd"
+english = "suddenly"
+
+[[vocabulary]]
+kanji = "変更"
+hiragana = "へんこう"
+romaji = "tbd"
+english = "change"
+
+[[vocabulary]]
+kanji = "中止"
+hiragana = "ちゅうし"
+romaji = "tbd"
+english = "cancellation"
+
+[[vocabulary]]
+kanji = "延期"
+hiragana = "えんき"
+romaji = "tbd"
+english = "postponement"
+
+[[vocabulary]]
+kanji = "困る"
+hiragana = "こまる"
+romaji = "tbd"
+english = "to be troubled/in trouble"
+
+[[vocabulary]]
+kanji = "連絡"
+hiragana = "れんらく"
+romaji = "tbd"
+english = "contact/communication"
+
+[[vocabulary]]
+kanji = "会議"
+hiragana = "かいぎ"
+romaji = "tbd"
+english = "meeting"
+
+[[vocabulary]]
+kanji = "旅行"
+hiragana = "りょこう"
+romaji = "tbd"
+english = "trip"
+
+[[vocabulary]]
+kanji = "予定"
+hiragana = "よてい"
+romaji = "tbd"
+english = "plan"
+
+[[vocabulary]]
+kanji = "決まる"
+hiragana = "きまる"
+romaji = "tbd"
+english = "to be decided"
+
+[[activities]]
+id = "n4-56-meeting-builder"
+type = "sentence_builder"
+prompt = 'Build_ "The meeting was suddenly cancelled."'
+solutionTokenIds = [ "kaigi-ga", "kyuu-ni-chuushi", "ni-narimashita" ]
+feedback = "Correct! Using '～になりました' for a change in state."
+
+  [activities.target]
+  kanji = "会議が急に中止になりました。"
+  hiragana = "かいぎがきゅうにちゅうしになりました。"
+  romaji = "tbd"
+  english = "The meeting was suddenly cancelled."
+
+  [[activities.tokens]]
+  id = "kaigi-ga"
+
+    [activities.tokens.line]
+    kanji = "会議が"
+    hiragana = "かいぎが"
+    romaji = "tbd"
+    english = "the meeting (subject)"
+
+  [[activities.tokens]]
+  id = "kyuu-ni-chuushi"
+
+    [activities.tokens.line]
+    kanji = "急に中止"
+    hiragana = "きゅうにちゅうし"
+    romaji = "tbd"
+    english = "suddenly cancellation"
+
+  [[activities.tokens]]
+  id = "ni-narimashita"
+
+    [activities.tokens.line]
+    kanji = "になりました。"
+    hiragana = "になりました。"
+    romaji = "tbd"
+    english = "became (result)."
+
+[[activities]]
+id = "n4-56-trip-postponed-builder"
+type = "sentence_builder"
+prompt = 'Build_ "The trip has been postponed."'
+solutionTokenIds = [ "ryokou-ga-enki", "sareru-koto-ni", "narimashita" ]
+feedback = "Well done! '～ことになりました' is used for formal decisions."
+
+  [activities.target]
+  kanji = "旅行が延期されることになりました。"
+  hiragana = "りょこうがえんきされることになりました。"
+  romaji = "tbd"
+  english = "It has been decided that the trip will be postponed."
+
+  [[activities.tokens]]
+  id = "ryokou-ga-enki"
+
+    [activities.tokens.line]
+    kanji = "旅行が延期"
+    hiragana = "りょこうがえんき"
+    romaji = "tbd"
+    english = "trip postponement"
+
+  [[activities.tokens]]
+  id = "sareru-koto-ni"
+
+    [activities.tokens.line]
+    kanji = "されることに"
+    hiragana = "されることに"
+    romaji = "tbd"
+    english = "it has been decided to..."
+
+  [[activities.tokens]]
+  id = "narimashita"
+
+    [activities.tokens.line]
+    kanji = "なりました。"
+    hiragana = "なりました。"
+    romaji = "tbd"
+    english = "become (result)."
+
+[[activities]]
+id = "n4-56-suddenly-choice"
+type = "multiple_choice"
+prompt = "Which word means 'suddenly'?"
+
+  [[activities.options]]
+  id = "n4-56-kyuu-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "急に"
+    hiragana = "きゅうに"
+    romaji = "tbd"
+    english = "suddenly"
+
+  [[activities.options]]
+  id = "n4-56-kyuu-distractor-1"
+  isCorrect = false
+  feedback = "That means 'slowly'."
+
+    [activities.options.choice]
+    kanji = "ゆっくり"
+    hiragana = "ゆっくり"
+    romaji = "tbd"
+    english = "slowly"
+
+  [[activities.options]]
+  id = "n4-56-kyuu-distractor-2"
+  isCorrect = false
+  feedback = "That means 'very'."
+
+    [activities.options.choice]
+    kanji = "とても"
+    hiragana = "とても"
+    romaji = "tbd"
+    english = "very"
+
+[[activities]]
+id = "n4-56-plan-sniper"
+type = "particle_sniper"
+prompt = "Complete the sentence: 'The plan has changed'."
+
+  [activities.target]
+  kanji = "予定が変更になりました。"
+  hiragana = "よていがへんこうになりました。"
+  romaji = "tbd"
+  english = "The plan has changed."
+
+  [activities.beforeGap]
+  kanji = "予定"
+  hiragana = "よてい"
+  romaji = "tbd"
+  english = "plan"
+
+  [activities.afterGap]
+  kanji = "が変更になりました。"
+  hiragana = "がへんこうになりました。"
+  romaji = "tbd"
+  english = "has changed."
+
+  [[activities.choices]]
+  id = "n4-56-sniper-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! が marks the subject (the plan) that underwent the change."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-56-sniper-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks the object, but the plan is the subject of the change."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-56-troubled-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I am troubled because the plan changed suddenly."'
+solutionTokenIds = [ "kyuu-ni-yotei-ga", "kawatte-komatte", "imasu" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "急に予定が変わって困っています。"
+  hiragana = "きゅうによていがかわってこまっています。"
+  romaji = "tbd"
+  english = "I am troubled because the plan changed suddenly."
+
+  [[activities.tokens]]
+  id = "kyuu-ni-yotei-ga"
+
+    [activities.tokens.line]
+    kanji = "急に予定が"
+    hiragana = "きゅうによていが"
+    romaji = "tbd"
+    english = "Suddenly, the plan"
+
+  [[activities.tokens]]
+  id = "kawatte-komatte"
+
+    [activities.tokens.line]
+    kanji = "変わって困って"
+    hiragana = "かわってこまって"
+    romaji = "tbd"
+    english = "changed and is troubled"
+
+  [[activities.tokens]]
+  id = "imasu"
+
+    [activities.tokens.line]
+    kanji = "います。"
+    hiragana = "います。"
+    romaji = "tbd"
+    english = "is (ongoing state)."
+
+[[activities]]
+id = "n4-56-friend-dialogue"
+type = "dialogue_branch"
+prompt = "Inform a friend about a change in plans."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "来週の旅行、中止になりました。"
+    hiragana = "らいしゅうのりょこう、ちゅうしになりました。"
+    romaji = "raishuu no ryokou , chuushi ninarimashita."
+    english = "Next week's trip has been cancelled."
+
+    [[activities.nodes.choices]]
+    id = "choice-sorry"
+    feedback = "Polite and informative!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "急に決まったので、すみません。"
+      hiragana = "きゅうにきまったので、すみません。"
+      romaji = "kyuuni kima ttanode , sumimasen."
+      english = "It was decided suddenly, so I'm sorry."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-blunt"
+    feedback = "A bit too blunt for a friend."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "旅行、なしです。"
+      hiragana = "りょこう、なしです。"
+      romaji = "ryokou , nashidesu."
+      english = "Trip, no."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Friend"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "そうですか。残念ですね。"
+    hiragana = "そうですか。ざんねんですね。"
+    romaji = "soudesuka. zannen desune."
+    english = "I see. That's a shame."
+
+[[activities]]
+id = "n4-56-notice-reading"
+type = "reading_matrix"
+prompt = "Read the cancellation notice and answer."
+
+  [[activities.passage]]
+  kanji = "【お知らせ】"
+  hiragana = "【おしらせ】"
+  romaji = "tbd"
+  english = "Notice"
+
+  [[activities.passage]]
+  kanji = "明日の会議は中止になりました。"
+  hiragana = "あしたのかいぎはちゅうしになりました。"
+  romaji = "tbd"
+  english = "Tomorrow's meeting has been cancelled."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "What happened to tomorrow's meeting?"
+
+    [activities.questions.line]
+    kanji = "明日の会議はどうなりましたか。"
+    hiragana = "あしたのかいぎはどうなりましたか。"
+    romaji = "tbd"
+    english = "What happened to tomorrow's meeting?"
+
+    [[activities.questions.options]]
+    id = "opt-cancelled"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "中止になりました"
+      hiragana = "ちゅうしになりました"
+      romaji = "tbd"
+      english = "It was cancelled"
+
+    [[activities.questions.options]]
+    id = "opt-postponed"
+    isCorrect = false
+    feedback = "Incorrect. The text says 'chuushi' (cancellation)."
+
+      [activities.questions.options.choice]
+      kanji = "延期になりました"
+      hiragana = "えんきになりました"
+      romaji = "tbd"
+      english = "It was postponed"
+
+[[activities]]
+id = "n4-56-decision-choice"
+type = "multiple_choice"
+prompt = "Which means 'It has been decided that... (as an outcome)'?"
+
+  [[activities.options]]
+  id = "n4-56-decision-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "～ことになりました"
+    hiragana = "～ことになりました"
+    romaji = "tbd"
+    english = "It has been decided that..."
+
+  [[activities.options]]
+  id = "n4-56-decision-distractor-1"
+  isCorrect = false
+  feedback = "This means 'I (personally) decided to...', whereas 'koto ni narimashita' is for external decisions/outcomes."
+
+    [activities.options.choice]
+    kanji = "～ことにしました"
+    hiragana = "～ことにしました"
+    romaji = "tbd"
+    english = "I decided to..."
+
+  [[activities.options]]
+  id = "n4-56-decision-distractor-2"
+  isCorrect = false
+  feedback = "This is a simple definition/nominalization."
+
+    [activities.options.choice]
+    kanji = "～することです"
+    hiragana = "～することです"
+    romaji = "tbd"
+    english = "is to do..."
+
+[[activities]]
+id = "n4-56-contact-builder"
+type = "sentence_builder"
+prompt = 'Build_ "Please contact me if there is a change."'
+solutionTokenIds = [ "henkou-ga-areba", "renraku-shite-kudasai" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "変更があれば、連絡してください。"
+  hiragana = "へんこうがあれば、れんらくしてください。"
+  romaji = "tbd"
+  english = "Please contact me if there is a change."
+
+  [[activities.tokens]]
+  id = "henkou-ga-areba"
+
+    [activities.tokens.line]
+    kanji = "変更があれば、"
+    hiragana = "へんこうがあれば、"
+    romaji = "tbd"
+    english = "if there is a change,"
+
+  [[activities.tokens]]
+  id = "renraku-shite-kudasai"
+
+    [activities.tokens.line]
+    kanji = "連絡してください。"
+    hiragana = "れんらくしてください。"
+    romaji = "tbd"
+    english = "please contact me."
+
+[[activities]]
+id = "n4-56-postponed-builder"
+type = "sentence_builder"
+prompt = 'Build_ "It has been decided that the meeting will be postponed."'
+solutionTokenIds = [ "kaigi-ga-enki", "sareru-koto-ni", "narimashita" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "会議が延期されることになりました。"
+  hiragana = "かいぎがえんきされることになりました。"
+  romaji = "tbd"
+  english = "It has been decided that the meeting will be postponed."
+
+  [[activities.tokens]]
+  id = "kaigi-ga-enki"
+
+    [activities.tokens.line]
+    kanji = "会議が延期"
+    hiragana = "かいぎがえんき"
+    romaji = "tbd"
+    english = "meeting postponement"
+
+  [[activities.tokens]]
+  id = "sareru-koto-ni"
+
+    [activities.tokens.line]
+    kanji = "されることに"
+    hiragana = "されることに"
+    romaji = "tbd"
+    english = "it has been decided to..."
+
+  [[activities.tokens]]
+  id = "narimashita"
+
+    [activities.tokens.line]
+    kanji = "なりました。"
+    hiragana = "なりました。"
+    romaji = "tbd"
+    english = "become (result)."
+
+[[grammarDetails]]
+pattern = "～ことになりました"
+meaning = "It has been decided that... / It has come to pass that..."
+
+  [grammarDetails.example]
+  kanji = "会議が中止になることになりました。"
+  hiragana = "かいぎがちゅうしになることになりました。"
+  romaji = "tbd"
+  english = "It has been decided that the meeting will be cancelled."
+
+[[practiceLines]]
+kanji = "会議が急に中止になりました。"
+hiragana = "かいぎがきゅうにちゅうしになりました。"
+romaji = "tbd"
+english = "The meeting was suddenly cancelled."
+
+[[practiceLines]]
+kanji = "旅行が延期されることになりました。"
+hiragana = "りょこうがえんきされることになりました。"
+romaji = "tbd"
+english = "It has been decided that the trip will be postponed."
+
+[[practiceLines]]
+kanji = "予定が変更になりました。"
+hiragana = "よていがへんこうになりました。"
+romaji = "tbd"
+english = "The plan has changed."
+
+[[practiceLines]]
+kanji = "急に予定が変わって困っています。"
+hiragana = "きゅうによていがかわってこまっています。"
+romaji = "tbd"
+english = "I am troubled because the plan changed suddenly."
+
+[[practiceLines]]
+kanji = "来週の会議は中止になりました。"
+hiragana = "らいしゅうのかいぎはちゅうしになりました。"
+romaji = "tbd"
+english = "Next week's meeting has been cancelled."
+
+[[practiceLines]]
+kanji = "旅行の日程が決まりました。"
+hiragana = "りょこうのにっていがきまりました。"
+romaji = "tbd"
+english = "The trip schedule has been decided."
+
+[[practiceLines]]
+kanji = "連絡が遅れてすみません。"
+hiragana = "れんらくがおくれてすみません。"
+romaji = "tbd"
+english = "Sorry for the late contact."
+
+[[practiceLines]]
+kanji = "予定が変わることになりました。"
+hiragana = "よていがかわることになりました。"
+romaji = "tbd"
+english = "It has been decided that the plan will change."
+
+[[practiceLines]]
+kanji = "急に予定が入りました。"
+hiragana = "きゅうによていがいりました。"
+romaji = "tbd"
+english = "A plan has suddenly come up."
+
+[[practiceLines]]
+kanji = "会議が延期されることになりました。"
+hiragana = "かいぎがえんきされることになりました。"
+romaji = "tbd"
+english = "It has been decided that the meeting will be postponed."

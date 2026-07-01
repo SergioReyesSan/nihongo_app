@@ -1,0 +1,623 @@
+id = "N4-27"
+level = "N4"
+title = "Directions & Location (方向と場所)"
+scenario = "Asking for and giving directions to places."
+canDoStatements = [
+  "Describe the location of a place.",
+  "Give simple directions.",
+  "Use position words like \"next to\" or \"behind\"."
+]
+culturalNotes = [
+  "When asking for directions in Japan, it's polite to start with \"Sumimasen\" (Excuse me)."
+]
+grammarPoints = [ "Describing locations", "Giving directions" ]
+
+[[vocabulary]]
+kanji = "右"
+hiragana = "みぎ"
+romaji = "tbd"
+english = "right"
+
+[[vocabulary]]
+kanji = "左"
+hiragana = "ひだり"
+romaji = "tbd"
+english = "left"
+
+[[vocabulary]]
+kanji = "角"
+hiragana = "かど"
+romaji = "tbd"
+english = "corner"
+
+[[vocabulary]]
+kanji = "隣"
+hiragana = "となり"
+romaji = "tbd"
+english = "next to"
+
+[[vocabulary]]
+kanji = "前"
+hiragana = "まえ"
+romaji = "tbd"
+english = "front"
+
+[[vocabulary]]
+kanji = "後ろ"
+hiragana = "うしろ"
+romaji = "tbd"
+english = "behind"
+
+[[vocabulary]]
+kanji = "中"
+hiragana = "なか"
+romaji = "tbd"
+english = "inside"
+
+[[vocabulary]]
+kanji = "外"
+hiragana = "そと"
+romaji = "tbd"
+english = "outside"
+
+[[vocabulary]]
+kanji = "銀行"
+hiragana = "ぎんこう"
+romaji = "tbd"
+english = "bank"
+
+[[vocabulary]]
+kanji = "コンビニ"
+hiragana = "コンビニ"
+romaji = "tbd"
+english = "convenience store"
+
+[[activities]]
+id = "n4-27-bank-builder"
+type = "sentence_builder"
+prompt = "Build_ The bank is next to the convenience store."
+solutionTokenIds = [ "n4-27-bk-1", "n4-27-bk-2", "n4-27-bk-3", "n4-27-bk-4" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "銀行はコンビニの隣にあります。"
+  hiragana = "ぎんこうはコンビニのとなりにあります。"
+  romaji = "tbd"
+  english = "The bank is next to the convenience store."
+
+  [[activities.tokens]]
+  id = "n4-27-bk-1"
+
+    [activities.tokens.line]
+    kanji = "銀行は"
+    hiragana = "ぎんこうは"
+    romaji = "tbd"
+    english = "the bank (topic)"
+
+  [[activities.tokens]]
+  id = "n4-27-bk-2"
+
+    [activities.tokens.line]
+    kanji = "コンビニの"
+    hiragana = "コンビニの"
+    romaji = "tbd"
+    english = "convenience store's"
+
+  [[activities.tokens]]
+  id = "n4-27-bk-3"
+
+    [activities.tokens.line]
+    kanji = "隣に"
+    hiragana = "となりに"
+    romaji = "tbd"
+    english = "next to"
+
+  [[activities.tokens]]
+  id = "n4-27-bk-4"
+
+    [activities.tokens.line]
+    kanji = "あります。"
+    hiragana = "あります。"
+    romaji = "tbd"
+    english = "is."
+
+  [[activities.tokens]]
+  id = "n4-27-bk-x"
+
+    [activities.tokens.line]
+    kanji = "ありません。"
+    hiragana = "ありません。"
+    romaji = "tbd"
+    english = "is not."
+
+[[activities]]
+id = "n4-27-corner-builder"
+type = "sentence_builder"
+prompt = "Build_ Turn right at the corner."
+solutionTokenIds = [ "n4-27-cr-1", "n4-27-cr-2", "n4-27-cr-3" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "角を右に曲がります。"
+  hiragana = "かどをみぎにまがります。"
+  romaji = "tbd"
+  english = "Turn right at the corner."
+
+  [[activities.tokens]]
+  id = "n4-27-cr-1"
+
+    [activities.tokens.line]
+    kanji = "角を"
+    hiragana = "かどを"
+    romaji = "tbd"
+    english = "corner (object)"
+
+  [[activities.tokens]]
+  id = "n4-27-cr-2"
+
+    [activities.tokens.line]
+    kanji = "右に"
+    hiragana = "みぎに"
+    romaji = "tbd"
+    english = "to the right"
+
+  [[activities.tokens]]
+  id = "n4-27-cr-3"
+
+    [activities.tokens.line]
+    kanji = "曲がります。"
+    hiragana = "まがります。"
+    romaji = "tbd"
+    english = "turn."
+
+  [[activities.tokens]]
+  id = "n4-27-cr-x"
+
+    [activities.tokens.line]
+    kanji = "曲がりません。"
+    hiragana = "まがりません。"
+    romaji = "tbd"
+    english = "do not turn."
+
+[[activities]]
+id = "n4-27-station-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'The post office is in front of the station'?"
+
+  [[activities.options]]
+  id = "n4-27-st-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "郵便局は駅の前にあります。"
+    hiragana = "ゆうびんきょくはえきのまえにあります。"
+    romaji = "tbd"
+    english = "The post office is in front of the station."
+
+  [[activities.options]]
+  id = "n4-27-st-c-1"
+  isCorrect = false
+  feedback = 'This is "behind".'
+
+    [activities.options.choice]
+    kanji = "郵便局は駅の後ろにあります。"
+    hiragana = "ゆうびんきょくはえきのうしろにあります。"
+    romaji = "tbd"
+    english = "The post office is behind the station."
+
+  [[activities.options]]
+  id = "n4-27-st-c-2"
+  isCorrect = false
+  feedback = 'This is "next to".'
+
+    [activities.options.choice]
+    kanji = "郵便局は駅の隣にあります。"
+    hiragana = "ゆうびんきょくはえきのとなりにあります。"
+    romaji = "tbd"
+    english = "The post office is next to the station."
+
+  [activities.listeningCue]
+  kanji = "郵便局は駅の前にあります。"
+  hiragana = "ゆうびんきょくはえきのまえにあります。"
+  romaji = "tbd"
+  english = "The post office is in front of the station."
+
+[[activities]]
+id = "n4-27-left-builder"
+type = "sentence_builder"
+prompt = "Build_ Please turn left."
+solutionTokenIds = [ "n4-27-lt-1", "n4-27-lt-2", "n4-27-lt-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "左に曲がってください。"
+  hiragana = "ひだりにまがってください。"
+  romaji = "tbd"
+  english = "Please turn left."
+
+  [[activities.tokens]]
+  id = "n4-27-lt-1"
+
+    [activities.tokens.line]
+    kanji = "左に"
+    hiragana = "ひだりに"
+    romaji = "tbd"
+    english = "to the left"
+
+  [[activities.tokens]]
+  id = "n4-27-lt-2"
+
+    [activities.tokens.line]
+    kanji = "曲がって"
+    hiragana = "まがって"
+    romaji = "tbd"
+    english = "turn (te-form)"
+
+  [[activities.tokens]]
+  id = "n4-27-lt-3"
+
+    [activities.tokens.line]
+    kanji = "ください。"
+    hiragana = "ください。"
+    romaji = "tbd"
+    english = "please."
+
+  [[activities.tokens]]
+  id = "n4-27-lt-x"
+
+    [activities.tokens.line]
+    kanji = "曲がります。"
+    hiragana = "まがります。"
+    romaji = "tbd"
+    english = "turn."
+
+[[activities]]
+id = "n4-27-straight-choice"
+type = "multiple_choice"
+prompt = "If someone says 'Massugu itte kudasai', what are they asking you to do?"
+
+  [[activities.options]]
+  id = "n4-27-st-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "まっすぐ行ってください。"
+    hiragana = "まっすぐいってください。"
+    romaji = "tbd"
+    english = "Please go straight."
+
+  [[activities.options]]
+  id = "n4-27-st-c-1"
+  isCorrect = false
+  feedback = "This is turn right."
+
+    [activities.options.choice]
+    kanji = "右に曲がってください。"
+    hiragana = "みぎにまがってください。"
+    romaji = "tbd"
+    english = "Please turn right."
+
+  [[activities.options]]
+  id = "n4-27-st-c-2"
+  isCorrect = false
+  feedback = "This is turn left."
+
+    [activities.options.choice]
+    kanji = "左に曲がってください。"
+    hiragana = "ひだりにまがってください。"
+    romaji = "tbd"
+    english = "Please turn left."
+
+  [activities.listeningCue]
+  kanji = "まっすぐ行ってください。"
+  hiragana = "まっすぐいってください。"
+  romaji = "tbd"
+  english = "Please go straight."
+
+[[activities]]
+id = "n4-27-inside-builder"
+type = "sentence_builder"
+prompt = "Build_ It is inside the box."
+solutionTokenIds = [ "n4-27-in-1", "n4-27-in-2", "n4-27-in-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "箱の中に入っています。"
+  hiragana = "はこのなかにはいっています。"
+  romaji = "tbd"
+  english = "It is inside the box."
+
+  [[activities.tokens]]
+  id = "n4-27-in-1"
+
+    [activities.tokens.line]
+    kanji = "箱の"
+    hiragana = "はこの"
+    romaji = "tbd"
+    english = "box's"
+
+  [[activities.tokens]]
+  id = "n4-27-in-2"
+
+    [activities.tokens.line]
+    kanji = "中に"
+    hiragana = "なかに"
+    romaji = "tbd"
+    english = "inside"
+
+  [[activities.tokens]]
+  id = "n4-27-in-3"
+
+    [activities.tokens.line]
+    kanji = "入っています。"
+    hiragana = "はいっています。"
+    romaji = "tbd"
+    english = "is in."
+
+  [[activities.tokens]]
+  id = "n4-27-in-x"
+
+    [activities.tokens.line]
+    kanji = "入っていません。"
+    hiragana = "はいっていません。"
+    romaji = "tbd"
+    english = "is not in."
+
+[[activities]]
+id = "n4-27-behind-choice"
+type = "multiple_choice"
+prompt = "Which phrase means 'behind the house'?"
+
+  [[activities.options]]
+  id = "n4-27-bh-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "家の後ろにあります。"
+    hiragana = "いえのうしろにあります。"
+    romaji = "tbd"
+    english = "It is behind the house."
+
+  [[activities.options]]
+  id = "n4-27-bh-c-1"
+  isCorrect = false
+  feedback = 'This is "in front of".'
+
+    [activities.options.choice]
+    kanji = "家の前にあります。"
+    hiragana = "いえのまえにあります。"
+    romaji = "tbd"
+    english = "It is in front of the house."
+
+  [[activities.options]]
+  id = "n4-27-bh-c-2"
+  isCorrect = false
+  feedback = 'This is "next to".'
+
+    [activities.options.choice]
+    kanji = "家の隣にあります。"
+    hiragana = "いえのとなりにあります。"
+    romaji = "tbd"
+    english = "It is next to the house."
+
+  [activities.listeningCue]
+  kanji = "家の後ろにあります。"
+  hiragana = "いえのうしろにあります。"
+  romaji = "tbd"
+  english = "It is behind the house."
+
+[[activities]]
+id = "n4-27-outside-builder"
+type = "sentence_builder"
+prompt = "Build_ It is cold outside."
+solutionTokenIds = [ "n4-27-ot-1", "n4-27-ot-2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "外は寒いです。"
+  hiragana = "そとはさむいです。"
+  romaji = "tbd"
+  english = "It is cold outside."
+
+  [[activities.tokens]]
+  id = "n4-27-ot-1"
+
+    [activities.tokens.line]
+    kanji = "外は"
+    hiragana = "そとは"
+    romaji = "tbd"
+    english = "outside (topic)"
+
+  [[activities.tokens]]
+  id = "n4-27-ot-2"
+
+    [activities.tokens.line]
+    kanji = "寒いです。"
+    hiragana = "さむいです。"
+    romaji = "tbd"
+    english = "is cold."
+
+  [[activities.tokens]]
+  id = "n4-27-ot-x"
+
+    [activities.tokens.line]
+    kanji = "暑いです。"
+    hiragana = "あついです。"
+    romaji = "tbd"
+    english = "is hot."
+
+[[activities]]
+id = "n4-27-bank-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'Where is the bank?'"
+
+  [[activities.options]]
+  id = "n4-27-bk-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "銀行はどこですか。"
+    hiragana = "ぎんこうはどこですか。"
+    romaji = "tbd"
+    english = "Where is the bank?"
+
+  [[activities.options]]
+  id = "n4-27-bk-c-1"
+  isCorrect = false
+  feedback = "This is also correct, but the target was different."
+
+    [activities.options.choice]
+    kanji = "銀行はどこにありますか。"
+    hiragana = "ぎんこうはどこにありますか。"
+    romaji = "tbd"
+    english = "Where is the bank located?"
+
+  [[activities.options]]
+  id = "n4-27-bk-c-2"
+  isCorrect = false
+  feedback = "This is a statement of action."
+
+    [activities.options.choice]
+    kanji = "銀行へ行きます。"
+    hiragana = "ぎんこうへいきます。"
+    romaji = "tbd"
+    english = "I will go to the bank."
+
+  [activities.listeningCue]
+  kanji = "銀行はどこですか。"
+  hiragana = "ぎんこうはどこですか。"
+  romaji = "tbd"
+  english = "Where is the bank?"
+
+[[activities]]
+id = "n4-27-right-builder"
+type = "sentence_builder"
+prompt = "Build_ Turn right."
+solutionTokenIds = [ "n4-27-rt-1", "n4-27-rt-2", "n4-27-rt-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "右に曲がってください。"
+  hiragana = "みぎにまがってください。"
+  romaji = "tbd"
+  english = "Please turn right."
+
+  [[activities.tokens]]
+  id = "n4-27-rt-1"
+
+    [activities.tokens.line]
+    kanji = "右に"
+    hiragana = "みぎに"
+    romaji = "tbd"
+    english = "to the right"
+
+  [[activities.tokens]]
+  id = "n4-27-rt-2"
+
+    [activities.tokens.line]
+    kanji = "曲がって"
+    hiragana = "まがって"
+    romaji = "tbd"
+    english = "turn (te-form)"
+
+  [[activities.tokens]]
+  id = "n4-27-rt-3"
+
+    [activities.tokens.line]
+    kanji = "ください。"
+    hiragana = "ください。"
+    romaji = "tbd"
+    english = "please."
+
+  [[activities.tokens]]
+  id = "n4-27-rt-x"
+
+    [activities.tokens.line]
+    kanji = "曲がります。"
+    hiragana = "まがります。"
+    romaji = "tbd"
+    english = "turn."
+
+[[grammarDetails]]
+pattern = "(Place) の (Position) にあります"
+meaning = "Is at the (position) of (place)."
+
+  [grammarDetails.example]
+  kanji = "銀行はコンビニの隣にあります。"
+  hiragana = "ぎんこうはコンビニのとなりにあります。"
+  romaji = "tbd"
+  english = "The bank is next to the convenience store."
+
+[[grammarDetails]]
+pattern = "(Direction) に曲がります"
+meaning = "Turn (direction)."
+
+  [grammarDetails.example]
+  kanji = "角を右に曲がります。"
+  hiragana = "かどをみぎにまがります。"
+  romaji = "tbd"
+  english = "Turn right at the corner."
+
+[[practiceLines]]
+kanji = "銀行はコンビニの隣にあります。"
+hiragana = "ぎんこうはコンビニのとなりにあります。"
+romaji = "tbd"
+english = "The bank is next to the convenience store."
+
+[[practiceLines]]
+kanji = "角を右に曲がります。"
+hiragana = "かどをみぎにまがります。"
+romaji = "tbd"
+english = "Turn right at the corner."
+
+[[practiceLines]]
+kanji = "郵便局は駅の前にあります。"
+hiragana = "ゆうびんきょくはえきのまえにあります。"
+romaji = "tbd"
+english = "The post office is in front of the station."
+
+[[practiceLines]]
+kanji = "コンビニの隣にあります。"
+hiragana = "コンビニのとなりにあります。"
+romaji = "tbd"
+english = "It is next to the convenience store."
+
+[[practiceLines]]
+kanji = "左に曲がってください。"
+hiragana = "ひだりにまがってください。"
+romaji = "tbd"
+english = "Please turn left."
+
+[[practiceLines]]
+kanji = "まっすぐ行ってください。"
+hiragana = "まっすぐいってください。"
+romaji = "tbd"
+english = "Please go straight."
+
+[[practiceLines]]
+kanji = "箱の中に入っています。"
+hiragana = "はこのなかにはいっています。"
+romaji = "tbd"
+english = "It is inside the box."
+
+[[practiceLines]]
+kanji = "家の後ろにあります。"
+hiragana = "いえのうしろにあります。"
+romaji = "tbd"
+english = "It is behind the house."
+
+[[practiceLines]]
+kanji = "外は寒いです。"
+hiragana = "そとはさむいです。"
+romaji = "tbd"
+english = "It is cold outside."
+
+[[practiceLines]]
+kanji = "銀行はどこですか。"
+hiragana = "ぎんこうはどこですか。"
+romaji = "tbd"
+english = "Where is the bank?"

@@ -1,0 +1,374 @@
+id = "N4-04"
+level = "N4"
+title = "Apparel Shopping & Fitting Rooms (服屋での買い物)"
+scenario = "A clothing store exchange where the learner asks to try items, compare sizes, and pay."
+canDoStatements = [
+  "Ask to try clothing with ～てみます.",
+  "Give simple size advice with ～ほうがいい."
+]
+culturalNotes = [
+  "Staff may guide customers to fitting rooms and ask about size or color preferences."
+]
+grammarPoints = [ "～てみます", "～ほうがいい" ]
+
+[[vocabulary]]
+kanji = "試着"
+hiragana = "しちゃく"
+romaji = "tbd"
+english = "trying on clothes"
+
+[[vocabulary]]
+kanji = "サイズ"
+hiragana = "さいず"
+romaji = "tbd"
+english = "size"
+
+[[vocabulary]]
+kanji = "大きい"
+hiragana = "おおきい"
+romaji = "tbd"
+english = "big"
+
+[[vocabulary]]
+kanji = "小さい"
+hiragana = "ちいさい"
+romaji = "tbd"
+english = "small"
+
+[[vocabulary]]
+kanji = "色違い"
+hiragana = "いろちがい"
+romaji = "tbd"
+english = "different color"
+
+[[vocabulary]]
+kanji = "会計"
+hiragana = "かいけい"
+romaji = "tbd"
+english = "checkout"
+
+[[activities]]
+id = "n4-breakfast-time-builder"
+type = "sentence_builder"
+prompt = "Build_  When it is breakfast time, please bring your key."
+solutionTokenIds = [
+  "n4-breakfast-time-1",
+  "n4-breakfast-time-2",
+  "n4-breakfast-time-3"
+]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "朝食のときは鍵を持ってください。"
+  hiragana = "ちょうしょくのときはかぎをもってください。"
+  romaji = "tbd"
+  english = "When it is breakfast time, please bring your key."
+
+  [[activities.tokens]]
+  id = "n4-breakfast-time-1"
+
+    [activities.tokens.line]
+    kanji = "朝食のときは"
+    hiragana = "ちょうしょくのときは"
+    romaji = "tbd"
+    english = "at breakfast time"
+
+  [[activities.tokens]]
+  id = "n4-breakfast-time-2"
+
+    [activities.tokens.line]
+    kanji = "鍵を"
+    hiragana = "かぎを"
+    romaji = "tbd"
+    english = "the key"
+
+  [[activities.tokens]]
+  id = "n4-breakfast-time-3"
+
+    [activities.tokens.line]
+    kanji = "持ってください。"
+    hiragana = "もってください。"
+    romaji = "tbd"
+    english = "please bring"
+
+  [[activities.tokens]]
+  id = "n4-breakfast-time-x"
+
+    [activities.tokens.line]
+    kanji = "鍵に"
+    hiragana = "かぎに"
+    romaji = "tbd"
+    english = "to the key"
+
+[[activities]]
+id = "n4-after-payment-builder"
+type = "sentence_builder"
+prompt = "Build_  After paying, I go to the exit."
+solutionTokenIds = [
+  "n4-after-payment-1",
+  "n4-after-payment-2",
+  "n4-after-payment-3"
+]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "会計をしてから出口へ行きます。"
+  hiragana = "かいけいをしてからでぐちへいきます。"
+  romaji = "tbd"
+  english = "After paying, I go to the exit."
+
+  [[activities.tokens]]
+  id = "n4-after-payment-1"
+
+    [activities.tokens.line]
+    kanji = "会計をしてから"
+    hiragana = "かいけいをしてから"
+    romaji = "tbd"
+    english = "after paying"
+
+  [[activities.tokens]]
+  id = "n4-after-payment-2"
+
+    [activities.tokens.line]
+    kanji = "出口へ"
+    hiragana = "でぐちへ"
+    romaji = "tbd"
+    english = "to the exit"
+
+  [[activities.tokens]]
+  id = "n4-after-payment-3"
+
+    [activities.tokens.line]
+    kanji = "行きます。"
+    hiragana = "いきます。"
+    romaji = "tbd"
+    english = "go"
+
+  [[activities.tokens]]
+  id = "n4-after-payment-x"
+
+    [activities.tokens.line]
+    kanji = "会計のときから"
+    hiragana = "かいけいのときから"
+    romaji = "tbd"
+    english = "from when paying"
+
+[[activities]]
+id = "n4-size-o-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for trying on a size."
+
+  [activities.target]
+  kanji = "このサイズを試着します。"
+  hiragana = "このさいずをしちゃくします。"
+  romaji = "tbd"
+  english = "I try on this size."
+
+  [activities.beforeGap]
+  kanji = "このサイズ"
+  hiragana = "このさいず"
+  romaji = "tbd"
+  english = "this size"
+
+  [activities.afterGap]
+  kanji = "試着します。"
+  hiragana = "しちゃくします。"
+  romaji = "tbd"
+  english = "try on"
+
+  [[activities.choices]]
+  id = "n4-size-o-particle-choice-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the item being tried on."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-size-o-particle-choice-1"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に is tempting with size changes, but 試着する takes the item with を."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-size-o-particle-choice-2"
+  particle = "で"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "で would mark a method or place."
+  feedback = "N/A"
+
+[[activities]]
+id = "n4-color-ga-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for describing the available color."
+
+  [activities.target]
+  kanji = "色違いがあります。"
+  hiragana = "いろちがいがあります。"
+  romaji = "tbd"
+  english = "There is another color."
+
+  [activities.beforeGap]
+  kanji = "色違い"
+  hiragana = "いろちがい"
+  romaji = "tbd"
+  english = "different color"
+
+  [activities.afterGap]
+  kanji = "あります。"
+  hiragana = "あります。"
+  romaji = "tbd"
+  english = "exists"
+
+  [[activities.choices]]
+  id = "n4-color-ga-particle-choice-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "が marks what exists with あります."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-color-ga-particle-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "あります does not take 色違い as a direct object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-color-ga-particle-choice-2"
+  particle = "で"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "で does not mark the thing that exists."
+  feedback = "N/A"
+
+[[activities]]
+id = "n4-fitting-room-choice"
+type = "multiple_choice"
+prompt = "Choose the request for trying on clothes."
+
+  [[activities.options]]
+  id = "n4-fitting-room-choice-correct"
+  isCorrect = true
+  feedback = "Correct. ～てみます means to try doing something."
+
+    [activities.options.choice]
+    kanji = "はい、試着してみます。"
+    hiragana = "はい、しちゃくしてみます。"
+    romaji = "tbd"
+    english = "Yes, I will try it on."
+
+  [[activities.options]]
+  id = "n4-fitting-room-choice-distractor-1"
+  isCorrect = false
+  feedback = "This changes the action to paying."
+
+    [activities.options.choice]
+    kanji = "はい、会計してみます。"
+    hiragana = "はい、かいけいしてみます。"
+    romaji = "tbd"
+    english = "Yes, I will try paying."
+
+  [[activities.options]]
+  id = "n4-fitting-room-choice-distractor-2"
+  isCorrect = false
+  feedback = "This may be useful later but does not answer the try-on question."
+
+    [activities.options.choice]
+    kanji = "いいえ、大きいです。"
+    hiragana = "いいえ、おおきいです。"
+    romaji = "tbd"
+    english = "No, it is big."
+
+  [activities.listeningCue]
+  kanji = "ご試着ですか。"
+  hiragana = "ごしちゃくですか。"
+  romaji = "tbd"
+  english = "Would you like to try it on?"
+
+[[activities]]
+id = "n4-size-advice-choice"
+type = "multiple_choice"
+prompt = "Choose the advice for a shirt that is too big."
+
+  [[activities.options]]
+  id = "n4-size-advice-choice-correct"
+  isCorrect = true
+  feedback = "Correct. ～ほうがいい gives practical advice."
+
+    [activities.options.choice]
+    kanji = "小さいサイズのほうがいいです。"
+    hiragana = "ちいさいさいずのほうがいいです。"
+    romaji = "tbd"
+    english = "The smaller size is better."
+
+  [[activities.options]]
+  id = "n4-size-advice-choice-distractor-1"
+  isCorrect = false
+  feedback = "This recommends the opposite size."
+
+    [activities.options.choice]
+    kanji = "大きいサイズのほうがいいです。"
+    hiragana = "おおきいさいずのほうがいいです。"
+    romaji = "tbd"
+    english = "The larger size is better."
+
+  [[activities.options]]
+  id = "n4-size-advice-choice-distractor-2"
+  isCorrect = false
+  feedback = "This is the right pattern but the wrong topic."
+
+    [activities.options.choice]
+    kanji = "禁煙席のほうがいいです。"
+    hiragana = "きんえんせきのほうがいいです。"
+    romaji = "tbd"
+    english = "The non-smoking seat is better."
+
+  [activities.listeningCue]
+  kanji = "少し大きいです。"
+  hiragana = "すこしおおきいです。"
+  romaji = "tbd"
+  english = "It is a little big."
+
+[[grammarDetails]]
+pattern = "～てみます"
+meaning = "Try doing something."
+
+  [grammarDetails.example]
+  kanji = "小さいサイズを試着してみます。"
+  hiragana = "ちいさいさいずをしちゃくしてみます。"
+  romaji = "tbd"
+  english = "I will try on the smaller size."
+
+[[grammarDetails]]
+pattern = "～ほうがいい"
+meaning = "It is better to do or choose something."
+
+  [grammarDetails.example]
+  kanji = "色違いを見たほうがいいです。"
+  hiragana = "いろちがいをみたほうがいいです。"
+  romaji = "tbd"
+  english = "It is better to look at another color."
+
+[[practiceLines]]
+kanji = "小さいサイズを試着してみます。"
+hiragana = "ちいさいさいずをしちゃくしてみます。"
+romaji = "tbd"
+english = "I will try on the smaller size."
+
+[[practiceLines]]
+kanji = "色違いを見たほうがいいです。"
+hiragana = "いろちがいをみたほうがいいです。"
+romaji = "tbd"
+english = "It is better to look at another color."
+
+[[practiceLines]]
+kanji = "会計をしてから出口へ行きます。"
+hiragana = "かいけいをしてからでぐちへいきます。"
+romaji = "tbd"
+english = "After paying, I go to the exit."

@@ -1,0 +1,488 @@
+id = "N5-33"
+level = "N5"
+title = "Paying at Registers (会計の基本)"
+scenario = "You are at a checkout and need to pay for your items."
+canDoStatements = [
+  "State how you will pay (cash or card).",
+  "Understand terms related to payment at a register."
+]
+culturalNotes = [
+  "In Japan, it is common to place money or cards on a small tray provided at the counter rather than handing them directly to the staff."
+]
+grammarPoints = [ "～で払います" ]
+
+[[vocabulary]]
+kanji = "現金"
+hiragana = "げんきん"
+romaji = "genkin"
+english = "cash"
+
+[[vocabulary]]
+kanji = "カード"
+hiragana = "かーど"
+romaji = "kaado"
+english = "card"
+
+[[vocabulary]]
+kanji = "レシート"
+hiragana = "れしーと"
+romaji = "reshiito"
+english = "receipt"
+
+[[vocabulary]]
+kanji = "会計"
+hiragana = "かいけい"
+romaji = "kaikei"
+english = "payment/bill"
+
+[[vocabulary]]
+kanji = "支払い"
+hiragana = "しはらい"
+romaji = "shiharai"
+english = "payment"
+
+[[vocabulary]]
+kanji = "おつり"
+hiragana = "おつり"
+romaji = "otsuri"
+english = "change"
+
+[[activities]]
+id = "n5-33-payment-method-sniper"
+type = "particle_sniper"
+prompt = "Choose the correct particle for the payment method."
+
+  [activities.target]
+  kanji = "現金で払います。"
+  hiragana = "げんきんではらいます。"
+  romaji = "genkin de harai masu."
+  english = "I will pay in cash."
+
+  [activities.beforeGap]
+  kanji = "現金"
+  hiragana = "げんきん"
+  romaji = "genkin"
+  english = "cash"
+
+  [activities.afterGap]
+  kanji = "払います。"
+  hiragana = "はらいます。"
+  romaji = "harai masu."
+  english = "I will pay."
+
+  [[activities.choices]]
+  id = "n5-33-payment-method-sniper-choice-0"
+  particle = "で"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! で is used to indicate the means or instrument of an action."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-33-payment-method-sniper-choice-1"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "Incorrect. に is used for destination or time."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-33-payment-method-sniper-choice-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "Incorrect. を is the direct object marker."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-33-cash-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I will pay in cash."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "現金で払います。"
+  hiragana = "げんきんではらいます。"
+  romaji = "genkin de harai masu."
+  english = "I will pay in cash."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "現金で"
+    hiragana = "げんきんで"
+    romaji = "genkin de"
+    english = "in cash"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "払います"
+    hiragana = "はらいます"
+    romaji = "harai masu"
+    english = "will pay"
+
+[[activities]]
+id = "n5-33-card-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I will pay by card."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "カードで払います。"
+  hiragana = "かーどではらいます。"
+  romaji = "kaado de harai masu."
+  english = "I will pay by card."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "カードで"
+    hiragana = "かーどで"
+    romaji = "kaado de"
+    english = "by card"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "払います"
+    hiragana = "はらいます"
+    romaji = "harai masu"
+    english = "will pay"
+
+[[activities]]
+id = "n5-33-receipt-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "Receipt, please."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "レシートをください。"
+    hiragana = "れしーとをください。"
+    romaji = "reshiito wokudasai."
+    english = "Receipt, please."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = 'Incorrect. Use "を" for the object you want.'
+
+    [activities.options.choice]
+    kanji = "レシートでください。"
+    hiragana = "れしーとでください。"
+    romaji = "reshiito dekudasai."
+    english = "By receipt, please. (Incorrect particle)"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "レシートにください。"
+    hiragana = "れしーとにください。"
+    romaji = "reshiito nikudasai."
+    english = "To the receipt, please. (Incorrect particle)"
+
+[[activities]]
+id = "n5-33-change-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "Change, please."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "おつりをください。"
+  hiragana = "おつりをください。"
+  romaji = "otsuriwokudasai."
+  english = "Change, please."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "おつりを"
+    hiragana = "おつりを"
+    romaji = "otsuriwo"
+    english = "change"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "ください"
+    hiragana = "ください"
+    romaji = "kudasai"
+    english = "please"
+
+[[activities]]
+id = "n5-33-payment-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "Payment, please."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "会計をお願いします。"
+    hiragana = "かいけいをおねがいします。"
+    romaji = "kaikei woo negai shimasu."
+    english = "Payment, please."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = 'Incorrect. Use "を" for the object of the request.'
+
+    [activities.options.choice]
+    kanji = "会計でお願いします。"
+    hiragana = "かいけいでおねがいします。"
+    romaji = "kaikei deo negai shimasu."
+    english = "By payment, please. (Incorrect particle)"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "会計にお願いします。"
+    hiragana = "かいけいにねがいします。"
+    romaji = "kaikei nio negai shimasu."
+    english = "To the payment, please. (Incorrect particle)"
+
+[[activities]]
+id = "n5-33-card-sniper"
+type = "particle_sniper"
+prompt = "Choose the correct particle for the payment method."
+
+  [activities.target]
+  kanji = "カードで払います。"
+  hiragana = "かーどではらいます。"
+  romaji = "kaado de harai masu."
+  english = "I will pay by card."
+
+  [activities.beforeGap]
+  kanji = "カード"
+  hiragana = "かーど"
+  romaji = "kaado"
+  english = "card"
+
+  [activities.afterGap]
+  kanji = "払います。"
+  hiragana = "はらいます。"
+  romaji = "harai masu."
+  english = "will pay."
+
+  [[activities.choices]]
+  id = "n5-33-card-sniper-choice-0"
+  particle = "で"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct!"
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-33-card-sniper-choice-1"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "Incorrect."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-33-card-sniper-choice-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "Incorrect."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-33-cash-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "I will pay in cash."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "現金で払います。"
+    hiragana = "げんきんではらいます。"
+    romaji = "genkin de harai masu."
+    english = "I will pay in cash."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "現金に払います。"
+    hiragana = "げんきんにはらいます。"
+    romaji = "genkin ni harai masu."
+    english = "I will pay to cash. (Incorrect particle)"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = 'Incorrect. Use "で" for the means.'
+
+    [activities.options.choice]
+    kanji = "現金を払います。"
+    hiragana = "げんきんをはらいます。"
+    romaji = "genkin wo harai masu."
+    english = "I will pay cash. (Technically okay in some contexts, but 'de' is the grammar point)"
+
+[[activities]]
+id = "n5-33-receipt-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "Receipt, please."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "レシートをください。"
+  hiragana = "れしーとをください。"
+  romaji = "reshiito wokudasai."
+  english = "Receipt, please."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "レシートを"
+    hiragana = "れしーとを"
+    romaji = "reshiito wo"
+    english = "receipt"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "ください"
+    hiragana = "ください"
+    romaji = "kudasai"
+    english = "please"
+
+[[activities]]
+id = "n5-33-change-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "Change, please."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "おつりをください。"
+    hiragana = "おつりをください。"
+    romaji = "otsuriwokudasai."
+    english = "Change, please."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = 'Incorrect. Use "を" for the object you want.'
+
+    [activities.options.choice]
+    kanji = "おつりでください。"
+    hiragana = "おつりでください。"
+    romaji = "otsuridekudasai."
+    english = "By change, please. (Incorrect particle)"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "おつりにください。"
+    hiragana = "おつりにください。"
+    romaji = "otsurinikudasai."
+    english = "To the change, please. (Incorrect particle)"
+
+[[grammarDetails]]
+pattern = "～で払います"
+meaning = 'Specifies the means of payment using the particle "de".'
+
+  [grammarDetails.example]
+  kanji = "カードで払います。"
+  hiragana = "かーどではらいます。"
+  romaji = "kaado de harai masu."
+  english = "I will pay by card."
+
+[[practiceLines]]
+kanji = "現金で払います。"
+hiragana = "げんきんではらいます。"
+romaji = "genkin de harai masu."
+english = "I will pay in cash."
+
+[[practiceLines]]
+kanji = "カードで払います。"
+hiragana = "かーどではらいます。"
+romaji = "kaado de harai masu."
+english = "I will pay by card."
+
+[[practiceLines]]
+kanji = "現金でお願いします。"
+hiragana = "げんきんでおねがいします。"
+romaji = "genkin deo negai shimasu."
+english = "Cash, please."
+
+[[practiceLines]]
+kanji = "カードでお願いします。"
+hiragana = "かーどでおねがいします。"
+romaji = "kaado deo negai shimasu."
+english = "Card, please."
+
+[[practiceLines]]
+kanji = "おつりをください。"
+hiragana = "おつりをください。"
+romaji = "otsuriwokudasai."
+english = "Change, please."
+
+[[practiceLines]]
+kanji = "レシートをください。"
+hiragana = "れしーとをください。"
+romaji = "reshiito wokudasai."
+english = "Receipt, please."
+
+[[practiceLines]]
+kanji = "会計をお願いします。"
+hiragana = "かいけいをおねがいします。"
+romaji = "kaikei woo negai shimasu."
+english = "Payment, please."
+
+[[practiceLines]]
+kanji = "支払いをお願いします。"
+hiragana = "しはらいをおねがいします。"
+romaji = "shiharai woo negai shimasu."
+english = "Payment, please."
+
+[[practiceLines]]
+kanji = "現金で払います。"
+hiragana = "げんきんではらいます。"
+romaji = "genkin de harai masu."
+english = "I will pay in cash."
+
+[[practiceLines]]
+kanji = "カードで払います。"
+hiragana = "かーどではらいます。"
+romaji = "kaado de harai masu."
+english = "I will pay by card."

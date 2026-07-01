@@ -1,0 +1,494 @@
+id = "N5-49"
+level = "N5"
+title = "Rainy Day Plans (雨の日の予定)"
+scenario = "Discussing what you will or won't do when it rains."
+canDoStatements = [
+  "Express negative intentions or actions.",
+  "Discuss activities like watching movies or staying home."
+]
+culturalNotes = [
+  "Rainy days in Japan are common during the \"Tsuyu\" (rainy season)."
+]
+grammarPoints = [ "～ません" ]
+
+[[vocabulary]]
+kanji = "雨"
+hiragana = "あめ"
+romaji = "ame"
+english = "rain"
+
+[[vocabulary]]
+kanji = "傘"
+hiragana = "かさ"
+romaji = "kasa"
+english = "umbrella"
+
+[[vocabulary]]
+kanji = "家"
+hiragana = "いえ"
+romaji = "ie"
+english = "house; home"
+
+[[vocabulary]]
+kanji = "映画"
+hiragana = "えいが"
+romaji = "eiga"
+english = "movie"
+
+[[vocabulary]]
+kanji = "行かない"
+hiragana = "いかない"
+romaji = "ika nai"
+english = "not go (casual)"
+
+[[vocabulary]]
+kanji = "見る"
+hiragana = "みる"
+romaji = "miru"
+english = "to see; to watch"
+
+[[vocabulary]]
+kanji = "降る"
+hiragana = "ふる"
+romaji = "furu"
+english = "to fall (rain/snow)"
+
+[[vocabulary]]
+kanji = "使う"
+hiragana = "つかう"
+romaji = "tsukau"
+english = "to use"
+
+[[vocabulary]]
+kanji = "休み"
+hiragana = "やすみ"
+romaji = "yasumi"
+english = "holiday; rest"
+
+[[vocabulary]]
+kanji = "今日"
+hiragana = "きょう"
+romaji = "kyou"
+english = "today"
+
+[[activities]]
+id = "n5-49-rain-choice"
+type = "multiple_choice"
+prompt = 'Choose the word for "rain".'
+
+  [[activities.options]]
+  id = "opt-rain-correct"
+  isCorrect = true
+  feedback = "Correct! 雨 (ame) is rain."
+
+    [activities.options.choice]
+    kanji = "雨"
+    hiragana = "あめ"
+    romaji = "ame"
+    english = "rain"
+
+  [[activities.options]]
+  id = "opt-rain-distractor-1"
+  isCorrect = false
+  feedback = "Incorrect. 傘 (kasa) is umbrella."
+
+    [activities.options.choice]
+    kanji = "傘"
+    hiragana = "かさ"
+    romaji = "kasa"
+    english = "umbrella"
+
+  [[activities.options]]
+  id = "opt-rain-distractor-2"
+  isCorrect = false
+  feedback = "Incorrect. 映画 (eiga) is movie."
+
+    [activities.options.choice]
+    kanji = "映画"
+    hiragana = "えいが"
+    romaji = "eiga"
+    english = "movie"
+
+[[activities]]
+id = "n5-49-umbrella-builder"
+type = "sentence_builder"
+prompt = "Build_  Use an umbrella."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "傘を使います。"
+  hiragana = "かさをつかいます。"
+  romaji = "kasa wo tsukai masu."
+  english = "Use an umbrella."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "傘を"
+    hiragana = "かさを"
+    romaji = "kasa wo"
+    english = "an umbrella"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "使います。"
+    hiragana = "つかいます。"
+    romaji = "tsukai masu."
+    english = "use."
+
+[[activities]]
+id = "n5-49-no-rain-choice"
+type = "multiple_choice"
+prompt = 'Which one means "It does not rain"?'
+
+  [[activities.options]]
+  id = "n5-49-no-rain-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "雨が降りません。"
+    hiragana = "あめがふりません。"
+    romaji = "ame ga ori masen."
+    english = "It does not rain."
+
+  [[activities.options]]
+  id = "n5-49-no-rain-distractor-1"
+  isCorrect = false
+  feedback = "This says it *does* rain."
+
+    [activities.options.choice]
+    kanji = "雨が降ります。"
+    hiragana = "あめがふります。"
+    romaji = "ame ga ori masu."
+    english = "It rains."
+
+  [[activities.options]]
+  id = "n5-49-no-rain-distractor-2"
+  isCorrect = false
+  feedback = "This says you like rain."
+
+    [activities.options.choice]
+    kanji = "雨が好きです。"
+    hiragana = "あめがすきです。"
+    romaji = "ame ga suki desu."
+    english = "I like rain."
+
+[[activities]]
+id = "n5-49-stay-home-builder"
+type = "sentence_builder"
+prompt = "Build_  I will not go home."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "家に行きません。"
+  hiragana = "いえにいきません。"
+  romaji = "ie ni iki masen."
+  english = "I will not go home."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "家に"
+    hiragana = "いえに"
+    romaji = "ie ni"
+    english = "home"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "行きません。"
+    hiragana = "いきません。"
+    romaji = "iki masen."
+    english = "will not go."
+
+[[activities]]
+id = "n5-49-movie-choice"
+type = "multiple_choice"
+prompt = 'Choose "movie".'
+
+  [[activities.options]]
+  id = "n5-49-movie-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "映画"
+    hiragana = "えいが"
+    romaji = "eiga"
+    english = "movie"
+
+  [[activities.options]]
+  id = "n5-49-movie-distractor-1"
+  isCorrect = false
+  feedback = "That is book."
+
+    [activities.options.choice]
+    kanji = "本"
+    hiragana = "ほん"
+    romaji = "hon"
+    english = "book"
+
+  [[activities.options]]
+  id = "n5-49-movie-distractor-2"
+  isCorrect = false
+  feedback = "That is umbrella."
+
+    [activities.options.choice]
+    kanji = "傘"
+    hiragana = "かさ"
+    romaji = "kasa"
+    english = "umbrella"
+
+[[activities]]
+id = "n5-49-not-watch-builder"
+type = "sentence_builder"
+prompt = "Build_  I will not watch a movie."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "映画を見ません。"
+  hiragana = "えいがをみません。"
+  romaji = "eiga wo mima sen."
+  english = "I will not watch a movie."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "映画を"
+    hiragana = "えいがを"
+    romaji = "eiga wo"
+    english = "a movie"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "見ません。"
+    hiragana = "みません。"
+    romaji = "mima sen."
+    english = "will not watch."
+
+[[activities]]
+id = "n5-49-umbrella-use-choice"
+type = "multiple_choice"
+prompt = 'Choose "Use an umbrella."'
+
+  [[activities.options]]
+  id = "n5-49-umbrella-use-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "傘を使います。"
+    hiragana = "かさをつかいます。"
+    romaji = "kasa wo tsukai masu."
+    english = "Use an umbrella."
+
+  [[activities.options]]
+  id = "n5-49-umbrella-use-distractor-1"
+  isCorrect = false
+  feedback = 'This says "buy", not "use".'
+
+    [activities.options.choice]
+    kanji = "傘を買います。"
+    hiragana = "かさをかいます。"
+    romaji = "kasa wo kai masu."
+    english = "Buy an umbrella."
+
+  [[activities.options]]
+  id = "n5-49-umbrella-use-distractor-2"
+  isCorrect = false
+  feedback = 'This says "there is no umbrella".'
+
+    [activities.options.choice]
+    kanji = "傘がありません。"
+    hiragana = "かさがありません。"
+    romaji = "kasa gaarimasen."
+    english = "There is no umbrella."
+
+[[activities]]
+id = "n5-49-rain-today-choice"
+type = "multiple_choice"
+prompt = 'Choose "Today is rainy."'
+
+  [[activities.options]]
+  id = "n5-49-rain-today-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "今日は雨です。"
+    hiragana = "きょうはあめです。"
+    romaji = "konnichiha ame desu."
+    english = "Today is rainy."
+
+  [[activities.options]]
+  id = "n5-49-rain-today-distractor-1"
+  isCorrect = false
+  feedback = 'This says "sunny".'
+
+    [activities.options.choice]
+    kanji = "今日は晴れです。"
+    hiragana = "きょうははれです。"
+    romaji = "konnichiha hare desu."
+    english = "Today is sunny."
+
+  [[activities.options]]
+  id = "n5-49-rain-today-distractor-2"
+  isCorrect = false
+  feedback = 'This says "tomorrow".'
+
+    [activities.options.choice]
+    kanji = "明日は雨です。"
+    hiragana = "あしたはあめです。"
+    romaji = "ashita ha ame desu."
+    english = "Tomorrow is rainy."
+
+[[activities]]
+id = "n5-49-use-umbrella-builder"
+type = "sentence_builder"
+prompt = "Build_  I use an umbrella."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "傘を使います。"
+  hiragana = "かさをつかいます。"
+  romaji = "kasa wo tsukai masu."
+  english = "I use an umbrella."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "傘を"
+    hiragana = "かさを"
+    romaji = "kasa wo"
+    english = "an umbrella"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "使います。"
+    hiragana = "つかいます。"
+    romaji = "tsukai masu."
+    english = "use."
+
+[[activities]]
+id = "n5-49-no-movie-choice"
+type = "multiple_choice"
+prompt = "Choose \"I don't watch movies.\""
+
+  [[activities.options]]
+  id = "n5-49-no-movie-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "映画を見ません。"
+    hiragana = "えいがをみません。"
+    romaji = "eiga wo mima sen."
+    english = "I do not watch a movie."
+
+  [[activities.options]]
+  id = "n5-49-no-movie-distractor-1"
+  isCorrect = false
+  feedback = "This says you *do* watch."
+
+    [activities.options.choice]
+    kanji = "映画を見ます。"
+    hiragana = "えいがをみます。"
+    romaji = "eiga wo mima su."
+    english = "I watch a movie."
+
+  [[activities.options]]
+  id = "n5-49-no-movie-distractor-2"
+  isCorrect = false
+  feedback = "This says you like them."
+
+    [activities.options.choice]
+    kanji = "映画が好きです。"
+    hiragana = "えいががすきです。"
+    romaji = "eiga ga suki desu."
+    english = "I like movies."
+
+[[grammarDetails]]
+pattern = "～ません"
+meaning = "Do not ~ (polite negative)"
+
+  [grammarDetails.example]
+  kanji = "行きません。"
+  hiragana = "いきません。"
+  romaji = "iki masen."
+  english = "I do not go."
+
+[[practiceLines]]
+kanji = "雨が降ります。"
+hiragana = "あめがふります。"
+romaji = "ame ga ori masu."
+english = "It rains."
+
+[[practiceLines]]
+kanji = "雨が降りません。"
+hiragana = "あめがふりません。"
+romaji = "ame ga ori masen."
+english = "It does not rain."
+
+[[practiceLines]]
+kanji = "傘を使います。"
+hiragana = "かさをつかいます。"
+romaji = "kasa wo tsukai masu."
+english = "I use an umbrella."
+
+[[practiceLines]]
+kanji = "傘を使いません。"
+hiragana = "かさをつかいません。"
+romaji = "kasa wo tsukai masen."
+english = "I do not use an umbrella."
+
+[[practiceLines]]
+kanji = "家にいます。"
+hiragana = "いえにいます。"
+romaji = "ie niimasu."
+english = "I am at home."
+
+[[practiceLines]]
+kanji = "家に行きません。"
+hiragana = "いえにいきません。"
+romaji = "ie ni iki masen."
+english = "I do not go home."
+
+[[practiceLines]]
+kanji = "映画を見ます。"
+hiragana = "えいがをみます。"
+romaji = "eiga wo mima su."
+english = "I watch a movie."
+
+[[practiceLines]]
+kanji = "映画を見ません。"
+hiragana = "えいがをみません。"
+romaji = "eiga wo mima sen."
+english = "I do not watch a movie."
+
+[[practiceLines]]
+kanji = "今日は雨です。"
+hiragana = "きょうはあめです。"
+romaji = "konnichiha ame desu."
+english = "Today is rainy."
+
+[[practiceLines]]
+kanji = "映画を見に行きません。"
+hiragana = "えいがをみにいきません。"
+romaji = "eiga wo miniiki masen."
+english = "I will not go to see a movie."

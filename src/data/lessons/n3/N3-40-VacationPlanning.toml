@@ -1,0 +1,496 @@
+id = "N3-40"
+level = "N3"
+title = "Planning a Vacation Trip (旅行計画)"
+scenario = "A learner is planning a vacation trip with a travel agent or friend, discussing destinations, accommodations, and travel logistics."
+canDoStatements = [
+  "Plan a vacation trip with a travel agent or friend.",
+  "Discuss destinations, accommodations, and travel dates.",
+  "Ask questions about travel costs and logistics.",
+  "Compare different travel options and packages."
+]
+culturalNotes = [
+  "In Japan, vacation planning often involves careful consideration of travel dates and costs.",
+  "It's common to discuss travel insurance and safety measures when planning trips.",
+  "The concept of 'shukujitsu' (holidays) affects travel planning in Japan.",
+  "Japanese tourists often prefer organized tours rather than independent travel."
+]
+grammarPoints = [ "～てもいいです", "～てもよいです", "～ても構わない" ]
+
+[[vocabulary]]
+kanji = "旅行"
+hiragana = "りょこう"
+romaji = "tbd"
+english = "travel"
+
+[[vocabulary]]
+kanji = "計画"
+hiragana = "けいかく"
+romaji = "tbd"
+english = "plan"
+
+[[vocabulary]]
+kanji = "旅行先"
+hiragana = "りょこうさき"
+romaji = "tbd"
+english = "travel destination"
+
+[[vocabulary]]
+kanji = "滞在"
+hiragana = "たいざん"
+romaji = "tbd"
+english = "stay"
+
+[[vocabulary]]
+kanji = "日程"
+hiragana = "にちてい"
+romaji = "tbd"
+english = "schedule"
+
+[[vocabulary]]
+kanji = "予約"
+hiragana = "よやく"
+romaji = "tbd"
+english = "reservation"
+
+[[vocabulary]]
+kanji = "宿泊"
+hiragana = "しゅくはく"
+romaji = "tbd"
+english = "accommodation"
+
+[[vocabulary]]
+kanji = "交通"
+hiragana = "こうつう"
+romaji = "tbd"
+english = "transportation"
+
+[[vocabulary]]
+kanji = "旅行者"
+hiragana = "りょこうしゃ"
+romaji = "tbd"
+english = "traveler"
+
+[[vocabulary]]
+kanji = "道路"
+hiragana = "どうろ"
+romaji = "tbd"
+english = "road"
+
+[[vocabulary]]
+kanji = "飛行機"
+hiragana = "ひこうき"
+romaji = "tbd"
+english = "airplane"
+
+[[vocabulary]]
+kanji = "電車"
+hiragana = "でんしゃ"
+romaji = "tbd"
+english = "train"
+
+[[vocabulary]]
+kanji = "バス"
+hiragana = "ばす"
+romaji = "tbd"
+english = "bus"
+
+[[vocabulary]]
+kanji = "予算"
+hiragana = "よさん"
+romaji = "tbd"
+english = "budget"
+
+[[vocabulary]]
+kanji = "費用"
+hiragana = "ひよう"
+romaji = "tbd"
+english = "cost, fee"
+
+[[activities]]
+id = "n3-vacation-planning-builder-1"
+type = "sentence_builder"
+prompt = "Build_  It is okay to stay at the travel destination."
+solutionTokenIds = [ "n3-vacation-planning-1-1" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "旅行先に滞在してもいいです。"
+  hiragana = "りょこうさきにたいざんしてもいいです。"
+  romaji = "tbd"
+  english = "It is okay to stay at the travel destination."
+
+  [[activities.tokens]]
+  id = "n3-vacation-planning-1-1"
+
+    [activities.tokens.line]
+    kanji = "旅行先に滞在してもいいです。"
+    hiragana = "りょこうさきにたいざんしてもいいです。"
+    romaji = "tbd"
+    english = "It is okay to stay at the travel destination"
+
+  [[activities.tokens]]
+  id = "n3-vacation-planning-1-2"
+
+    [activities.tokens.line]
+    kanji = "旅行先に滞在する。"
+    hiragana = "りょこうさきにたいざんする。"
+    romaji = "tbd"
+    english = "to stay at the travel destination"
+
+  [[activities.tokens]]
+  id = "n3-vacation-planning-1-3"
+
+    [activities.tokens.line]
+    kanji = "旅行先に滞在します。"
+    hiragana = "りょこうさきにたいざんします。"
+    romaji = "tbd"
+    english = "to stay at the travel destination"
+
+  [[activities.tokens]]
+  id = "n3-vacation-planning-1-x"
+
+    [activities.tokens.line]
+    kanji = "旅行先に滞在しない"
+    hiragana = "りょこうさきにたいざんしない"
+    romaji = "tbd"
+    english = "not to stay at the travel destination"
+
+[[activities]]
+id = "n3-vacation-planning-builder-2"
+type = "sentence_builder"
+prompt = "Build_  It is allowable to change the travel schedule."
+solutionTokenIds = [ "n3-vacation-planning-2-1" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "旅行の日程を変更してもよいです。"
+  hiragana = "りょこうのにちていをへんこうしてもよいです。"
+  romaji = "tbd"
+  english = "It is allowable to change the travel schedule."
+
+  [[activities.tokens]]
+  id = "n3-vacation-planning-2-1"
+
+    [activities.tokens.line]
+    kanji = "旅行の日程を変更してもよいです。"
+    hiragana = "りょこうのにちていをへんこうしてもよいです。"
+    romaji = "tbd"
+    english = "It is allowable to change the travel schedule"
+
+  [[activities.tokens]]
+  id = "n3-vacation-planning-2-2"
+
+    [activities.tokens.line]
+    kanji = "旅行の日程を変更する。"
+    hiragana = "りょこうのにちていをへんこうする。"
+    romaji = "tbd"
+    english = "to change the travel schedule"
+
+  [[activities.tokens]]
+  id = "n3-vacation-planning-2-3"
+
+    [activities.tokens.line]
+    kanji = "旅行の日程を変更します。"
+    hiragana = "りょこうのにちていをへんこうします。"
+    romaji = "tbd"
+    english = "to change the travel schedule"
+
+  [[activities.tokens]]
+  id = "n3-vacation-planning-2-x"
+
+    [activities.tokens.line]
+    kanji = "旅行の日程を変更しない"
+    hiragana = "りょこうのにちていをへんこうしない"
+    romaji = "tbd"
+    english = "not to change the travel schedule"
+
+[[activities]]
+id = "n3-vacation-planning-particle-1"
+type = "particle_sniper"
+prompt = "Choose the particle for the place."
+
+  [activities.target]
+  kanji = "旅行先に滞在してもいいです。"
+  hiragana = "りょこうさきにたいざんしてもいいです。"
+  romaji = "tbd"
+  english = "It is okay to stay at the travel destination."
+
+  [activities.beforeGap]
+  kanji = "旅行先"
+  hiragana = "りょこうさき"
+  romaji = "tbd"
+  english = "travel destination"
+
+  [activities.afterGap]
+  kanji = "に滞在してもいいです。"
+  hiragana = "にたいざんしてもいいです。"
+  romaji = "tbd"
+  english = "to stay at the travel destination"
+
+  [[activities.choices]]
+  id = "n3-vacation-planning-particle-1-choice-0"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = true
+  explanation = "に marks the location where the action occurs."
+  feedback = "Correct. に marks the location (travel destination)."
+
+  [[activities.choices]]
+  id = "n3-vacation-planning-particle-1-choice-1"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = false
+  explanation = "を would mark the direct object of the verb."
+  feedback = "This marks the direct object, not the location."
+
+  [[activities.choices]]
+  id = "n3-vacation-planning-particle-1-choice-2"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が would mark the subject."
+  feedback = "This marks the subject, not the location."
+
+[[activities]]
+id = "n3-vacation-planning-particle-2"
+type = "particle_sniper"
+prompt = 'Choose the particle for the object of "to change".'
+
+  [activities.target]
+  kanji = "旅行の日程を変更してもよいです。"
+  hiragana = "りょこうのにちていをへんこうしてもよいです。"
+  romaji = "tbd"
+  english = "It is allowable to change the travel schedule."
+
+  [activities.beforeGap]
+  kanji = "旅行の日程"
+  hiragana = "りょこうのにちてい"
+  romaji = "tbd"
+  english = "travel schedule"
+
+  [activities.afterGap]
+  kanji = "を変更してもよいです。"
+  hiragana = "をへんこうしてもよいです。"
+  romaji = "tbd"
+  english = "to change the travel schedule"
+
+  [[activities.choices]]
+  id = "n3-vacation-planning-particle-2-choice-0"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = 'を marks the direct object of the verb "to change".'
+  feedback = "Correct. を marks the direct object (schedule)."
+
+  [[activities.choices]]
+  id = "n3-vacation-planning-particle-2-choice-1"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が would mark the subject."
+  feedback = "This marks the subject, not the object."
+
+  [[activities.choices]]
+  id = "n3-vacation-planning-particle-2-choice-2"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に would mark the location or direction."
+  feedback = "This marks location or direction, not the object."
+
+[[activities]]
+id = "n3-vacation-planning-choice-1"
+type = "multiple_choice"
+prompt = 'Choose the natural way to say "It is okay to stay at the travel destination."'
+
+  [[activities.options]]
+  id = "n3-vacation-planning-choice-1-correct"
+  isCorrect = true
+  feedback = "Correct. This expresses permission."
+
+    [activities.options.choice]
+    kanji = "旅行先に滞在してもいいです。"
+    hiragana = "りょこうさきにたいざんしてもいいです。"
+    romaji = "tbd"
+    english = "It is okay to stay at the travel destination."
+
+  [[activities.options]]
+  id = "n3-vacation-planning-choice-1-distractor-1"
+  isCorrect = false
+  feedback = "This expresses a general action, not permission."
+
+    [activities.options.choice]
+    kanji = "旅行先に滞在する。"
+    hiragana = "りょこうさきにたいざんする。"
+    romaji = "tbd"
+    english = "to stay at the travel destination."
+
+  [[activities.options]]
+  id = "n3-vacation-planning-choice-1-distractor-2"
+  isCorrect = false
+  feedback = "This expresses a completed action, not permission."
+
+    [activities.options.choice]
+    kanji = "旅行先に滞在します。"
+    hiragana = "りょこうさきにたいざんします。"
+    romaji = "tbd"
+    english = "to stay at the travel destination."
+
+  [activities.listeningCue]
+  kanji = "旅行先に滞在してもいいです。"
+  hiragana = "りょこうさきにたいざんしてもいいです。"
+  romaji = "tbd"
+  english = "It is okay to stay at the travel destination."
+
+[[activities]]
+id = "n3-vacation-planning-choice-2"
+type = "multiple_choice"
+prompt = 'Choose the natural way to say "It is allowable to change the travel schedule."'
+
+  [[activities.options]]
+  id = "n3-vacation-planning-choice-2-correct"
+  isCorrect = true
+  feedback = "Correct. This expresses allowance."
+
+    [activities.options.choice]
+    kanji = "旅行の日程を変更してもよいです。"
+    hiragana = "りょこうのにちていをへんこうしてもよいです。"
+    romaji = "tbd"
+    english = "It is allowable to change the travel schedule."
+
+  [[activities.options]]
+  id = "n3-vacation-planning-choice-2-distractor-1"
+  isCorrect = false
+  feedback = "This expresses a general action, not allowance."
+
+    [activities.options.choice]
+    kanji = "旅行の日程を変更する。"
+    hiragana = "りょこうのにちていをへんこうする。"
+    romaji = "tbd"
+    english = "to change the travel schedule."
+
+  [[activities.options]]
+  id = "n3-vacation-planning-choice-2-distractor-2"
+  isCorrect = false
+  feedback = "This expresses a completed action, not allowance."
+
+    [activities.options.choice]
+    kanji = "旅行の日程を変更します。"
+    hiragana = "りょこうのにちていをへんこうします。"
+    romaji = "tbd"
+    english = "to change the travel schedule."
+
+  [activities.listeningCue]
+  kanji = "旅行の日程を変更してもよいです。"
+  hiragana = "りょこうのにちていをへんこうしてもよいです。"
+  romaji = "tbd"
+  english = "It is allowable to change the travel schedule."
+
+[[activities]]
+id = "n3-vacation-planning-dialogue"
+type = "dialogue_branch"
+prompt = "Planning a vacation trip with a travel agent"
+openingNodeId = ""
+nodes = [ ]
+
+[[grammarDetails]]
+pattern = "～てもいいです"
+meaning = "It is okay to do something; permission to do it is granted"
+
+  [grammarDetails.example]
+  kanji = "旅行先に滞在してもいいです。"
+  hiragana = "りょこうさきにたいざんしてもいいです。"
+  romaji = "tbd"
+  english = "It is okay to stay at the travel destination."
+
+[[grammarDetails]]
+pattern = "～てもよいです"
+meaning = "It is allowable to do something; permission to do it is granted (more formal)"
+
+  [grammarDetails.example]
+  kanji = "旅行の日程を変更してもよいです。"
+  hiragana = "りょこうのにちていをへんこうしてもよいです。"
+  romaji = "tbd"
+  english = "It is allowable to change the travel schedule."
+
+[[grammarDetails]]
+pattern = "～ても構わない"
+meaning = "It doesn't matter if X; it's okay to do X (more casual)"
+
+  [grammarDetails.example]
+  kanji = "旅行の計画を変更しても構わない。"
+  hiragana = "りょこうのけいかくをへんこうしてもかまわない。"
+  romaji = "tbd"
+  english = "It doesn't matter if the travel plan is changed."
+
+[[practiceLines]]
+kanji = "旅行先に滞在してもいいです。"
+hiragana = "りょこうさきにたいざんしてもいいです。"
+romaji = "tbd"
+english = "It is okay to stay at the travel destination."
+
+[[practiceLines]]
+kanji = "旅行の日程を変更してもよいです。"
+hiragana = "りょこうのにちていをへんこうしてもよいです。"
+romaji = "tbd"
+english = "It is allowable to change the travel schedule."
+
+[[practiceLines]]
+kanji = "旅行の計画を変更しても構わない。"
+hiragana = "りょこうのけいかくをへんこうしてもかまわない。"
+romaji = "tbd"
+english = "It doesn't matter if the travel plan is changed."
+
+[[practiceLines]]
+kanji = "旅行の予算は十分です。"
+hiragana = "りょこうのよさんはじゅうぶんです。"
+romaji = "tbd"
+english = "The travel budget is sufficient."
+
+[[practiceLines]]
+kanji = "旅行の日程を確認してください。"
+hiragana = "りょこうのにちていをかくにんしてください。"
+romaji = "tbd"
+english = "Please confirm the travel schedule."
+
+[[practiceLines]]
+kanji = "宿泊の予約が可能です。"
+hiragana = "しゅくはくのよやくができます。"
+romaji = "tbd"
+english = "Accommodation reservation is possible."
+
+[[practiceLines]]
+kanji = "交通手段を確認してください。"
+hiragana = "こうつうしゅだんをかくにんしてください。"
+romaji = "tbd"
+english = "Please confirm the transportation method."
+
+[[practiceLines]]
+kanji = "旅行の計画を立ててください。"
+hiragana = "りょこうのけいかくをたってください。"
+romaji = "tbd"
+english = "Please make the travel plan."
+
+[[practiceLines]]
+kanji = "旅行の日程は柔軟にします。"
+hiragana = "りょこうのにちていはじゅうなんにします。"
+romaji = "tbd"
+english = "The travel schedule is flexible."
+
+[[practiceLines]]
+kanji = "旅行の費用を節約します。"
+hiragana = "りょこうのひようをせつやくします。"
+romaji = "tbd"
+english = "I will save money on travel costs."
+
+[[practiceLines]]
+kanji = "旅行の日程を調整します。"
+hiragana = "りょこうのにちていをちょうせいします。"
+romaji = "tbd"
+english = "I will adjust the travel schedule."
+
+[[practiceLines]]
+kanji = "旅行の計画を共有します。"
+hiragana = "りょこうのけいかくをきょうゆうします。"
+romaji = "tbd"
+english = "I will share the travel plan."

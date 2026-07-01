@@ -1,0 +1,496 @@
+id = "N3-39"
+level = "N3"
+title = "Financial Planning for Housing (住宅資金の計画)"
+scenario = "A learner is discussing financial planning for housing with a bank representative or financial advisor, considering loan options, interest rates, and payment schedules."
+canDoStatements = [
+  "Explain financial plans for housing to a financial advisor or bank representative.",
+  "Compare different loan options and their interest rates.",
+  "Discuss payment schedules and monthly commitments.",
+  "Ask questions about financial requirements and qualification for housing loans."
+]
+culturalNotes = [
+  "In Japan, housing loans often require detailed financial planning and documentation.",
+  "It's common to have a financial advisor or bank representative help with housing loan decisions.",
+  "The concept of 'shikaku' (qualification) is important in loan applications.",
+  "Japanese banks often consider the borrower's employment stability and income when evaluating housing loans."
+]
+grammarPoints = [ "～ないといけない", "～なくてはいけない", "～なければなりません" ]
+
+[[vocabulary]]
+kanji = "住宅"
+hiragana = "じゅうたく"
+romaji = "tbd"
+english = "housing"
+
+[[vocabulary]]
+kanji = "貸付"
+hiragana = "かしゅ"
+romaji = "tbd"
+english = "lending"
+
+[[vocabulary]]
+kanji = "金融"
+hiragana = "きんゆう"
+romaji = "tbd"
+english = "finance"
+
+[[vocabulary]]
+kanji = "借入"
+hiragana = "しゃくる"
+romaji = "tbd"
+english = "borrowing"
+
+[[vocabulary]]
+kanji = "利率"
+hiragana = "りりつ"
+romaji = "tbd"
+english = "interest rate"
+
+[[vocabulary]]
+kanji = "月々"
+hiragana = "げつもつ"
+romaji = "tbd"
+english = "monthly"
+
+[[vocabulary]]
+kanji = "支払い"
+hiragana = "しはらい"
+romaji = "tbd"
+english = "payment"
+
+[[vocabulary]]
+kanji = "申請"
+hiragana = "しんせい"
+romaji = "tbd"
+english = "application"
+
+[[vocabulary]]
+kanji = "資金"
+hiragana = "しきん"
+romaji = "tbd"
+english = "funds"
+
+[[vocabulary]]
+kanji = "貸付金"
+hiragana = "かしゅきん"
+romaji = "tbd"
+english = "loan"
+
+[[vocabulary]]
+kanji = "保証人"
+hiragana = "ほしょうじん"
+romaji = "tbd"
+english = "guarantor"
+
+[[vocabulary]]
+kanji = "契約"
+hiragana = "けいやく"
+romaji = "tbd"
+english = "contract"
+
+[[vocabulary]]
+kanji = "借貸"
+hiragana = "しゃかい"
+romaji = "tbd"
+english = "lending/borrowing"
+
+[[vocabulary]]
+kanji = "借入金"
+hiragana = "しゃくりんきん"
+romaji = "tbd"
+english = "borrowed money"
+
+[[vocabulary]]
+kanji = "経営"
+hiragana = "けいえい"
+romaji = "tbd"
+english = "management"
+
+[[activities]]
+id = "n3-financial-planning-builder-1"
+type = "sentence_builder"
+prompt = "Build_  Monthly payments must never be missed."
+solutionTokenIds = [ "n3-financial-planning-1-1" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "月々の支払いは決してないといけない。"
+  hiragana = "げつもつのしはらいはけっしてないといけない。"
+  romaji = "tbd"
+  english = "Monthly payments must never be missed."
+
+  [[activities.tokens]]
+  id = "n3-financial-planning-1-1"
+
+    [activities.tokens.line]
+    kanji = "月々の支払いは決してないといけない。"
+    hiragana = "げつもつのしはらいはけっしてないといけない。"
+    romaji = "tbd"
+    english = "Monthly payments must never be missed"
+
+  [[activities.tokens]]
+  id = "n3-financial-planning-1-2"
+
+    [activities.tokens.line]
+    kanji = "月々の支払いは決してしないといけない。"
+    hiragana = "げつもつのしはらいはけっしてしないといけない。"
+    romaji = "tbd"
+    english = "Monthly payments must never be missed"
+
+  [[activities.tokens]]
+  id = "n3-financial-planning-1-3"
+
+    [activities.tokens.line]
+    kanji = "月々の支払いは決してしなければいけない。"
+    hiragana = "げつもつのしはらいはけっしてしなければいけない。"
+    romaji = "tbd"
+    english = "Monthly payments must never be missed"
+
+  [[activities.tokens]]
+  id = "n3-financial-planning-1-x"
+
+    [activities.tokens.line]
+    kanji = "月々の支払いは決してする"
+    hiragana = "げつもつのしはらいはけっしてする"
+    romaji = "tbd"
+    english = "Monthly payments must never be done"
+
+[[activities]]
+id = "n3-financial-planning-builder-2"
+type = "sentence_builder"
+prompt = "Build_  The application form must be submitted."
+solutionTokenIds = [ "n3-financial-planning-2-1" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "申請書は提出なくてはいけない。"
+  hiragana = "しんせいしょはていしんなくてはいけない。"
+  romaji = "tbd"
+  english = "The application form must be submitted."
+
+  [[activities.tokens]]
+  id = "n3-financial-planning-2-1"
+
+    [activities.tokens.line]
+    kanji = "申請書は提出なくてはいけない。"
+    hiragana = "しんせいしょはていしんなくてはいけない。"
+    romaji = "tbd"
+    english = "The application form must be submitted"
+
+  [[activities.tokens]]
+  id = "n3-financial-planning-2-2"
+
+    [activities.tokens.line]
+    kanji = "申請書は提出する。"
+    hiragana = "しんせいしょはていしんする。"
+    romaji = "tbd"
+    english = "The application form is submitted"
+
+  [[activities.tokens]]
+  id = "n3-financial-planning-2-3"
+
+    [activities.tokens.line]
+    kanji = "申請書は提出します。"
+    hiragana = "しんせいしょはていしんします。"
+    romaji = "tbd"
+    english = "The application form is submitted"
+
+  [[activities.tokens]]
+  id = "n3-financial-planning-2-x"
+
+    [activities.tokens.line]
+    kanji = "申請書は提出しない"
+    hiragana = "しんせいしょはていしんしない"
+    romaji = "tbd"
+    english = "The application form is not submitted"
+
+[[activities]]
+id = "n3-financial-planning-particle-1"
+type = "particle_sniper"
+prompt = 'Choose the particle for the object of "to miss".'
+
+  [activities.target]
+  kanji = "月々の支払いは決してないといけない。"
+  hiragana = "げつもつのしはらいはけっしてないといけない。"
+  romaji = "tbd"
+  english = "Monthly payments must never be missed."
+
+  [activities.beforeGap]
+  kanji = "月々の支払い"
+  hiragana = "げつもつのしはらい"
+  romaji = "tbd"
+  english = "monthly payments"
+
+  [activities.afterGap]
+  kanji = "は決してないといけない。"
+  hiragana = "はけっしてないといけない。"
+  romaji = "tbd"
+  english = "must never be missed"
+
+  [[activities.choices]]
+  id = "n3-financial-planning-particle-1-choice-0"
+  particle = "は"
+  romaji = "wa"
+  isCorrect = true
+  explanation = "は marks the topic of the sentence."
+  feedback = "Correct. は marks the topic (monthly payments)."
+
+  [[activities.choices]]
+  id = "n3-financial-planning-particle-1-choice-1"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = false
+  explanation = "を would mark the direct object, but here we're marking the topic."
+  feedback = "This marks the direct object, not the topic."
+
+  [[activities.choices]]
+  id = "n3-financial-planning-particle-1-choice-2"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が would mark the subject, but here we're marking the topic."
+  feedback = "This marks the subject, not the topic."
+
+[[activities]]
+id = "n3-financial-planning-particle-2"
+type = "particle_sniper"
+prompt = "Choose the particle for the time."
+
+  [activities.target]
+  kanji = "月々の支払いは決してないといけない。"
+  hiragana = "げつもつのしはらいはけっしてないといけない。"
+  romaji = "tbd"
+  english = "Monthly payments must never be missed."
+
+  [activities.beforeGap]
+  kanji = "月々の支払いは"
+  hiragana = "げつもつのしはらいは"
+  romaji = "tbd"
+  english = "monthly payments"
+
+  [activities.afterGap]
+  kanji = "決してないといけない。"
+  hiragana = "けっしてないといけない。"
+  romaji = "tbd"
+  english = "must never be missed"
+
+  [[activities.choices]]
+  id = "n3-financial-planning-particle-2-choice-0"
+  particle = "は"
+  romaji = "wa"
+  isCorrect = true
+  explanation = "は marks the topic of the sentence."
+  feedback = "Correct. は marks the topic (monthly payments)."
+
+  [[activities.choices]]
+  id = "n3-financial-planning-particle-2-choice-1"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が would mark the subject, but here we're marking the topic."
+  feedback = "This marks the subject, not the topic."
+
+  [[activities.choices]]
+  id = "n3-financial-planning-particle-2-choice-2"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = false
+  explanation = "を would mark the direct object, but here we're marking the topic."
+  feedback = "This marks the direct object, not the topic."
+
+[[activities]]
+id = "n3-financial-planning-choice-1"
+type = "multiple_choice"
+prompt = 'Choose the natural way to say "Monthly payments must never be missed."'
+
+  [[activities.options]]
+  id = "n3-financial-planning-choice-1-correct"
+  isCorrect = true
+  feedback = "Correct. This expresses necessity."
+
+    [activities.options.choice]
+    kanji = "月々の支払いは決してないといけない。"
+    hiragana = "げつもつのしはらいはけっしてないといけない。"
+    romaji = "tbd"
+    english = "Monthly payments must never be missed."
+
+  [[activities.options]]
+  id = "n3-financial-planning-choice-1-distractor-1"
+  isCorrect = false
+  feedback = "This is grammatically incorrect."
+
+    [activities.options.choice]
+    kanji = "月々の支払いは決してしなければいけない。"
+    hiragana = "げつもつのしはらいはけっしてしなければいけない。"
+    romaji = "tbd"
+    english = "Monthly payments must never be missed."
+
+  [[activities.options]]
+  id = "n3-financial-planning-choice-1-distractor-2"
+  isCorrect = false
+  feedback = "This changes the meaning entirely."
+
+    [activities.options.choice]
+    kanji = "月々の支払いは決してする。"
+    hiragana = "げつもつのしはらいはけっしてする。"
+    romaji = "tbd"
+    english = "Monthly payments must never be done."
+
+  [activities.listeningCue]
+  kanji = "月々の支払いは決してないといけない。"
+  hiragana = "げつもつのしはらいはけっしてないといけない。"
+  romaji = "tbd"
+  english = "Monthly payments must never be missed."
+
+[[activities]]
+id = "n3-financial-planning-choice-2"
+type = "multiple_choice"
+prompt = 'Choose the natural way to say "The application form must be submitted."'
+
+  [[activities.options]]
+  id = "n3-financial-planning-choice-2-correct"
+  isCorrect = true
+  feedback = "Correct. This expresses necessity."
+
+    [activities.options.choice]
+    kanji = "申請書は提出なくてはいけない。"
+    hiragana = "しんせいしょはていしんなくてはいけない。"
+    romaji = "tbd"
+    english = "The application form must be submitted."
+
+  [[activities.options]]
+  id = "n3-financial-planning-choice-2-distractor-1"
+  isCorrect = false
+  feedback = "This expresses a completed action."
+
+    [activities.options.choice]
+    kanji = "申請書は提出する。"
+    hiragana = "しんせいしょはていしんする。"
+    romaji = "tbd"
+    english = "The application form is submitted."
+
+  [[activities.options]]
+  id = "n3-financial-planning-choice-2-distractor-2"
+  isCorrect = false
+  feedback = "This expresses a completed action."
+
+    [activities.options.choice]
+    kanji = "申請書は提出します。"
+    hiragana = "しんせいしょはていしんします。"
+    romaji = "tbd"
+    english = "The application form is submitted."
+
+  [activities.listeningCue]
+  kanji = "申請書は提出なくてはいけない。"
+  hiragana = "しんせいしょはていしんなくてはいけない。"
+  romaji = "tbd"
+  english = "The application form must be submitted."
+
+[[activities]]
+id = "n3-financial-planning-dialogue"
+type = "dialogue_branch"
+prompt = "Financial planning for housing with a bank representative"
+openingNodeId = ""
+nodes = [ ]
+
+[[grammarDetails]]
+pattern = "～ないといけない"
+meaning = "Must do X (expressing necessity)"
+
+  [grammarDetails.example]
+  kanji = "月々の支払いは決してないといけない。"
+  hiragana = "げつもつのしはらいはけっしてないといけない。"
+  romaji = "tbd"
+  english = "Monthly payments must never be missed."
+
+[[grammarDetails]]
+pattern = "～なくてはいけない"
+meaning = "Must do X (expressing necessity, more formal)"
+
+  [grammarDetails.example]
+  kanji = "申請書は提出なくてはいけない。"
+  hiragana = "しんせいしょはていしんなくてはいけない。"
+  romaji = "tbd"
+  english = "The application form must be submitted."
+
+[[grammarDetails]]
+pattern = "～なければなりません"
+meaning = "Must do something; there is an obligation to do it"
+
+  [grammarDetails.example]
+  kanji = "保証人は必ずしも必要ではありません。"
+  hiragana = "ほしょうじんはかならずしもひつようではありません。"
+  romaji = "tbd"
+  english = "A guarantor is not necessarily required."
+
+[[practiceLines]]
+kanji = "月々の支払いは決してないといけない。"
+hiragana = "げつもつのしはらいはけっしてないといけない。"
+romaji = "tbd"
+english = "Monthly payments must never be missed."
+
+[[practiceLines]]
+kanji = "申請書は提出なくてはいけない。"
+hiragana = "しんせいしょはていしんなくてはいけない。"
+romaji = "tbd"
+english = "The application form must be submitted."
+
+[[practiceLines]]
+kanji = "保証人は必ずしも必要ではありません。"
+hiragana = "ほしょうじんはかならずしもひつようではありません。"
+romaji = "tbd"
+english = "A guarantor is not necessarily required."
+
+[[practiceLines]]
+kanji = "貸付金の利率は低いです。"
+hiragana = "かしゅきんのりりつはひくいです。"
+romaji = "tbd"
+english = "The loan interest rate is low."
+
+[[practiceLines]]
+kanji = "住宅資金の計画が必要です。"
+hiragana = "じゅうたくしきんのけいかくがひつようです。"
+romaji = "tbd"
+english = "Housing fund planning is necessary."
+
+[[practiceLines]]
+kanji = "借入は銀行で行われます。"
+hiragana = "しゃくるはぎんこうでこなされます。"
+romaji = "tbd"
+english = "Borrowing is done at the bank."
+
+[[practiceLines]]
+kanji = "利率の変更を申請します。"
+hiragana = "りりつのへんこうをしんせいします。"
+romaji = "tbd"
+english = "I will apply for interest rate changes."
+
+[[practiceLines]]
+kanji = "月々の支払いは安定しています。"
+hiragana = "げつもつのしはらいはあんていしています。"
+romaji = "tbd"
+english = "Monthly payments are stable."
+
+[[practiceLines]]
+kanji = "資金の準備が整っています。"
+hiragana = "しきんのじゅんびがととのっています。"
+romaji = "tbd"
+english = "The funds are ready."
+
+[[practiceLines]]
+kanji = "住宅購入の資金が必要です。"
+hiragana = "じゅうたくこうにゅうのしきんがひつようです。"
+romaji = "tbd"
+english = "Funds are needed for house purchase."
+
+[[practiceLines]]
+kanji = "契約書の署名が必要です。"
+hiragana = "けいやくしょのしょめいがひつようです。"
+romaji = "tbd"
+english = "Signature on the contract is needed."
+
+[[practiceLines]]
+kanji = "金融機関の審査が必要です。"
+hiragana = "きんゆうきかんのしんさがひつようです。"
+romaji = "tbd"
+english = "Financial institution review is necessary."

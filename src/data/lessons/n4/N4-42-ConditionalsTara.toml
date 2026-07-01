@@ -1,0 +1,479 @@
+id = "N4-42"
+level = "N4"
+title = "Conditionals (～たら) (条件形 - たら)"
+scenario = "Talking about what you will do if certain conditions are met, such as if it rains, if you have time, or when an action is completed."
+canDoStatements = [
+  "Express a condition or timing using ～たら.",
+  "Talk about future plans based on a condition.",
+  "Describe what to do in certain situations."
+]
+culturalNotes = [
+  "～たら is one of the most versatile conditional forms in Japanese and is very commonly used in daily conversation to express 'if' or 'when'."
+]
+grammarPoints = [ "～たら" ]
+
+[[vocabulary]]
+kanji = "時間があったら"
+hiragana = "じかんがあったら"
+romaji = "tbd"
+english = "if there is time"
+
+[[vocabulary]]
+kanji = "雨が降ったら"
+hiragana = "あめがふったら"
+romaji = "tbd"
+english = "if it rains"
+
+[[vocabulary]]
+kanji = "暇だったら"
+hiragana = "ひまだったら"
+romaji = "tbd"
+english = "if you are free"
+
+[[vocabulary]]
+kanji = "終わったら"
+hiragana = "おわったら"
+romaji = "tbd"
+english = "when/if finished"
+
+[[vocabulary]]
+kanji = "行ったら"
+hiragana = "いったら"
+romaji = "tbd"
+english = "if you go"
+
+[[vocabulary]]
+kanji = "食べたら"
+hiragana = "たべたら"
+romaji = "tbd"
+english = "if you eat"
+
+[[vocabulary]]
+kanji = "買ったら"
+hiragana = "かったら"
+romaji = "tbd"
+english = "if you buy"
+
+[[vocabulary]]
+kanji = "休みだったら"
+hiragana = "やすみだったら"
+romaji = "tbd"
+english = "if it's a holiday"
+
+[[vocabulary]]
+kanji = "会ったら"
+hiragana = "あったら"
+romaji = "tbd"
+english = "if you meet"
+
+[[vocabulary]]
+kanji = "暑くなったら"
+hiragana = "あつくなったら"
+romaji = "tbd"
+english = "if it becomes hot"
+
+[[vocabulary]]
+kanji = "寒くなったら"
+hiragana = "さむくなったら"
+romaji = "tbd"
+english = "if it becomes cold"
+
+[[vocabulary]]
+kanji = "暇"
+hiragana = "ひま"
+romaji = "tbd"
+english = "free/idle"
+
+[[activities]]
+id = "n4-42-rain-builder"
+type = "sentence_builder"
+prompt = "Build_ \"If it rains, I won't go.\""
+solutionTokenIds = [ "ame-futtara", "ikimasen" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "雨が降ったら、行きません。"
+  hiragana = "あめがふったら、いきません。"
+  romaji = "tbd"
+  english = "If it rains, I won't go."
+
+  [[activities.tokens]]
+  id = "ame-futtara"
+
+    [activities.tokens.line]
+    kanji = "雨が降ったら"
+    hiragana = "あめがふったら"
+    romaji = "tbd"
+    english = "if it rains"
+
+  [[activities.tokens]]
+  id = "ikimasen"
+
+    [activities.tokens.line]
+    kanji = "行きません。"
+    hiragana = "いきません。"
+    romaji = "tbd"
+    english = "won't go."
+
+[[activities]]
+id = "n4-42-time-builder"
+type = "sentence_builder"
+prompt = 'Build_ "If I have time, I will watch a movie."'
+solutionTokenIds = [ "jikan-attara", "eiga-mimasu" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "時間があったら、映画を見ます。"
+  hiragana = "じかんがあったら、えいがをみます。"
+  romaji = "tbd"
+  english = "If I have time, I will watch a movie."
+
+  [[activities.tokens]]
+  id = "jikan-attara"
+
+    [activities.tokens.line]
+    kanji = "時間があったら"
+    hiragana = "じかんがあったら"
+    romaji = "tbd"
+    english = "if there is time"
+
+  [[activities.tokens]]
+  id = "eiga-mimasu"
+
+    [activities.tokens.line]
+    kanji = "映画を見ます。"
+    hiragana = "えいがをみます。"
+    romaji = "tbd"
+    english = "will watch a movie."
+
+[[activities]]
+id = "n4-42-free-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'If you are free, please come to play'?"
+
+  [[activities.options]]
+  id = "n4-42-free-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "暇だったら、遊びに来てください。"
+    hiragana = "ひまだったら、あそびにきてください。"
+    romaji = "tbd"
+    english = "If you are free, please come to play."
+
+  [[activities.options]]
+  id = "n4-42-free-distractor-1"
+  isCorrect = false
+  feedback = "This is not a conditional statement."
+
+    [activities.options.choice]
+    kanji = "暇です、遊びに来てください。"
+    hiragana = "ひまです、あそびにきてください。"
+    romaji = "tbd"
+    english = "I am free, please come to play."
+
+  [[activities.options]]
+  id = "n4-42-free-distractor-2"
+  isCorrect = false
+  feedback = "This uses past tense incorrectly for a condition."
+
+    [activities.options.choice]
+    kanji = "暇だった、遊びに来てください。"
+    hiragana = "ひまだった、あそびにきてください。"
+    romaji = "tbd"
+    english = "You were free, please come to play."
+
+[[activities]]
+id = "n4-42-finish-builder"
+type = "sentence_builder"
+prompt = 'Build_ "When the work is finished, I will call you."'
+solutionTokenIds = [ "shigoto-owattara", "denwa-shimasu" ]
+feedback = "Perfect!"
+
+  [activities.target]
+  kanji = "仕事が終わったら、電話します。"
+  hiragana = "しごとがおわったら、でんわします。"
+  romaji = "tbd"
+  english = "When the work is finished, I will call you."
+
+  [[activities.tokens]]
+  id = "shigoto-owattara"
+
+    [activities.tokens.line]
+    kanji = "仕事が終わったら"
+    hiragana = "しごとがおわったら"
+    romaji = "tbd"
+    english = "when the work is finished"
+
+  [[activities.tokens]]
+  id = "denwa-shimasu"
+
+    [activities.tokens.line]
+    kanji = "電話します。"
+    hiragana = "でんわします。"
+    romaji = "tbd"
+    english = "will call."
+
+[[activities]]
+id = "n4-42-japan-builder"
+type = "sentence_builder"
+prompt = 'Build_ "If I go to Japan, I want to eat sushi."'
+solutionTokenIds = [ "nihon-ittara", "sushi-tabetai" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "日本に行ったら、寿司を食べたいです。"
+  hiragana = "にほんにいったら、すしをたべたいです。"
+  romaji = "tbd"
+  english = "If I go to Japan, I want to eat sushi."
+
+  [[activities.tokens]]
+  id = "nihon-ittara"
+
+    [activities.tokens.line]
+    kanji = "日本に行ったら"
+    hiragana = "にほんにいったら"
+    romaji = "tbd"
+    english = "if I go to Japan"
+
+  [[activities.tokens]]
+  id = "sushi-tabetai"
+
+    [activities.tokens.line]
+    kanji = "寿司を食べたいです。"
+    hiragana = "すしをたべたいです。"
+    romaji = "tbd"
+    english = "want to eat sushi."
+
+[[activities]]
+id = "n4-42-cheap-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'If it is cheap, I will buy it'?"
+
+  [[activities.options]]
+  id = "n4-42-cheap-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "安かったら、買います。"
+    hiragana = "やすかったら、かいます。"
+    romaji = "tbd"
+    english = "If it is cheap, I will buy it."
+
+  [[activities.options]]
+  id = "n4-42-cheap-distractor-1"
+  isCorrect = false
+  feedback = "This is not a conditional sentence."
+
+    [activities.options.choice]
+    kanji = "安い、買います。"
+    hiragana = "やすい、かいます。"
+    romaji = "tbd"
+    english = "It is cheap, I will buy it."
+
+  [[activities.options]]
+  id = "n4-42-cheap-distractor-2"
+  isCorrect = false
+  feedback = "This is past tense."
+
+    [activities.options.choice]
+    kanji = "安かった、買いました。"
+    hiragana = "やすかった、かいました。"
+    romaji = "tbd"
+    english = "It was cheap, I bought it."
+
+[[activities]]
+id = "n4-42-holiday-builder"
+type = "sentence_builder"
+prompt = 'Build_ "If it is a holiday, I will go somewhere."'
+solutionTokenIds = [ "yasumi-dattara", "dokoka-ikimasu" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "休みだったら、どこかへ行きます。"
+  hiragana = "やすみだったら、どこかへいきます。"
+  romaji = "tbd"
+  english = "If it is a holiday, I will go somewhere."
+
+  [[activities.tokens]]
+  id = "yasumi-dattara"
+
+    [activities.tokens.line]
+    kanji = "休みだったら"
+    hiragana = "やすみだったら"
+    romaji = "tbd"
+    english = "if it is a holiday"
+
+  [[activities.tokens]]
+  id = "dokoka-ikimasu"
+
+    [activities.tokens.line]
+    kanji = "どこかへ行きます。"
+    hiragana = "どこかへいきます。"
+    romaji = "tbd"
+    english = "will go somewhere."
+
+[[activities]]
+id = "n4-42-meet-builder"
+type = "sentence_builder"
+prompt = 'Build_ "If I meet my friend, I will tell them."'
+solutionTokenIds = [ "tomodachi-attara", "tsutaemasu" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "友達に会ったら、伝えます。"
+  hiragana = "ともだちにあったら、つたえます。"
+  romaji = "tbd"
+  english = "If I meet my friend, I will tell them."
+
+  [[activities.tokens]]
+  id = "tomodachi-attara"
+
+    [activities.tokens.line]
+    kanji = "友達に会ったら"
+    hiragana = "ともだちにあったら"
+    romaji = "tbd"
+    english = "if I meet my friend"
+
+  [[activities.tokens]]
+  id = "tsutaemasu"
+
+    [activities.tokens.line]
+    kanji = "伝えます。"
+    hiragana = "つたえます。"
+    romaji = "tbd"
+    english = "will tell."
+
+[[activities]]
+id = "n4-42-hot-builder"
+type = "sentence_builder"
+prompt = "Build_ \"If it becomes hot, let's eat ice cream.\""
+solutionTokenIds = [ "atsuku-nattara", "aisu-tabemashou" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "暑くなったら、アイスを食べましょう。"
+  hiragana = "あつくなったら、あいすをたべましょう。"
+  romaji = "tbd"
+  english = "If it becomes hot, let's eat ice cream."
+
+  [[activities.tokens]]
+  id = "atsuku-nattara"
+
+    [activities.tokens.line]
+    kanji = "暑くなったら"
+    hiragana = "あつくなったら"
+    romaji = "tbd"
+    english = "if it becomes hot"
+
+  [[activities.tokens]]
+  id = "aisu-tabemashou"
+
+    [activities.tokens.line]
+    kanji = "アイスを食べましょう。"
+    hiragana = "あいすをたべましょう。"
+    romaji = "tbd"
+    english = "let's eat ice cream."
+
+[[activities]]
+id = "n4-42-cold-builder"
+type = "sentence_builder"
+prompt = 'Build_ "If it becomes cold, I will wear a coat."'
+solutionTokenIds = [ "samuku-nattara", "kooto-kimasu" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "寒くなったら、コートを着ます。"
+  hiragana = "さむくなったら、こーとをきます。"
+  romaji = "tbd"
+  english = "If it becomes cold, I will wear a coat."
+
+  [[activities.tokens]]
+  id = "samuku-nattara"
+
+    [activities.tokens.line]
+    kanji = "寒くなったら"
+    hiragana = "さむくなったら"
+    romaji = "tbd"
+    english = "if it becomes cold"
+
+  [[activities.tokens]]
+  id = "kooto-kimasu"
+
+    [activities.tokens.line]
+    kanji = "コートを着ます。"
+    hiragana = "こーとをきます。"
+    romaji = "tbd"
+    english = "will wear a coat."
+
+[[grammarDetails]]
+pattern = "～たら"
+meaning = "Expresses 'if' or 'when'. It is used to describe a condition that must be met before the next action occurs."
+
+  [grammarDetails.example]
+  kanji = "雨が降ったら、行きません。"
+  hiragana = "あめがふったら、いきません。"
+  romaji = "tbd"
+  english = "If it rains, I won't go."
+
+[[practiceLines]]
+kanji = "雨が降ったら、家に行きます。"
+hiragana = "あめがふったら、うちにいきます。"
+romaji = "tbd"
+english = "If it rains, I will go home."
+
+[[practiceLines]]
+kanji = "時間があったら、映画を見ます。"
+hiragana = "じかんがあったら、えいがをみます。"
+romaji = "tbd"
+english = "If I have time, I will watch a movie."
+
+[[practiceLines]]
+kanji = "暇だったら、遊びに来てください。"
+hiragana = "ひまだったら、あそびにきてください。"
+romaji = "tbd"
+english = "If you are free, please come to play."
+
+[[practiceLines]]
+kanji = "仕事が終わったら、電話します。"
+hiragana = "しごとがおわったら、でんわします。"
+romaji = "tbd"
+english = "When the work is finished, I will call you."
+
+[[practiceLines]]
+kanji = "日本に行ったら、寿司を食べたいです。"
+hiragana = "にほんにいったら、すしをたべたいです。"
+romaji = "tbd"
+english = "If I go to Japan, I want to eat sushi."
+
+[[practiceLines]]
+kanji = "安かったら、買います。"
+hiragana = "やすかったら、かいます。"
+romaji = "tbd"
+english = "If it is cheap, I will buy it."
+
+[[practiceLines]]
+kanji = "休みだったら、どこかへ行きます。"
+hiragana = "やすみだったら、どこかへいきます。"
+romaji = "tbd"
+english = "If it is a holiday, I will go somewhere."
+
+[[practiceLines]]
+kanji = "友達に会ったら、伝えます。"
+hiragana = "ともだちにあったら、つたえます。"
+romaji = "tbd"
+english = "If I meet my friend, I will tell them."
+
+[[practiceLines]]
+kanji = "暑くなったら、アイスを食べましょう。"
+hiragana = "あつくなったら、あいすをたべましょう。"
+romaji = "tbd"
+english = "If it becomes hot, let's eat ice cream."
+
+[[practiceLines]]
+kanji = "寒くなったら、コートを着ます。"
+hiragana = "さむくなったら、こーとをきます。"
+romaji = "tbd"
+english = "If it becomes cold, I will wear a coat."

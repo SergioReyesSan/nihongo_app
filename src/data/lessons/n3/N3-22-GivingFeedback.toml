@@ -1,0 +1,1265 @@
+id = "N3-22"
+level = "N3"
+title = "Giving Feedback (フィードバックの出し方)"
+scenario = "You are working in an office and need to give feedback to colleagues or supervisors regarding work performance, project progress, or workplace issues. This lesson focuses on the appropriate ways to express opinions and suggestions while maintaining professional relationships."
+canDoStatements = [
+  "Give constructive feedback on work performance or project progress.",
+  "Express concerns about workplace issues or project problems in a respectful manner.",
+  "Provide suggestions for improvement while maintaining politeness.",
+  "Ask for clarification when feedback is unclear or needs more details.",
+  "Respond appropriately to feedback received from others."
+]
+culturalNotes = [
+  "In Japanese workplaces, feedback is typically given indirectly to preserve harmony.",
+  "It's common to start with positive points before addressing issues.",
+  "Using ～てはいけません (prohibition) and ～てもいいですか (permission) shows proper respect for others' opinions.",
+  "Feedback should be delivered with sincerity and a focus on improvement rather than blame."
+]
+
+[[vocabulary]]
+kanji = "フィードバック"
+hiragana = "ふぃーどばっく"
+romaji = "tbd"
+english = "feedback"
+
+[[vocabulary]]
+kanji = "報告"
+hiragana = "ほうこく"
+romaji = "tbd"
+english = "report"
+
+[[vocabulary]]
+kanji = "建議"
+hiragana = "けんぎ"
+romaji = "tbd"
+english = "suggestion"
+
+[[vocabulary]]
+kanji = "改善"
+hiragana = "かいぜん"
+romaji = "tbd"
+english = "improvement"
+
+[[vocabulary]]
+kanji = "指摘"
+hiragana = "してき"
+romaji = "tbd"
+english = "pointing out"
+
+[[vocabulary]]
+kanji = "意見"
+hiragana = "いけん"
+romaji = "tbd"
+english = "opinion"
+
+[[vocabulary]]
+kanji = "評価"
+hiragana = "ひょうか"
+romaji = "tbd"
+english = "evaluation"
+
+[[vocabulary]]
+kanji = "実行"
+hiragana = "じっこう"
+romaji = "tbd"
+english = "execution"
+
+[[vocabulary]]
+kanji = "説明"
+hiragana = "せつめい"
+romaji = "tbd"
+english = "explanation"
+
+[[vocabulary]]
+kanji = "結果"
+hiragana = "けっか"
+romaji = "tbd"
+english = "result"
+
+[[vocabulary]]
+kanji = "進捗"
+hiragana = "しんけつ"
+romaji = "tbd"
+english = "progress"
+
+[[vocabulary]]
+kanji = "プロジェクト"
+hiragana = "ぷろじぇくと"
+romaji = "tbd"
+english = "project"
+
+[[vocabulary]]
+kanji = "課題"
+hiragana = "かだい"
+romaji = "tbd"
+english = "issue"
+
+[[vocabulary]]
+kanji = "報告書"
+hiragana = "ほうこくしょ"
+romaji = "tbd"
+english = "report"
+
+[[vocabulary]]
+kanji = "課題解決"
+hiragana = "かだいかいけつ"
+romaji = "tbd"
+english = "issue resolution"
+
+[[activities]]
+id = "n3-22-feedback-mc"
+type = "multiple_choice"
+prompt = "Choose the correct way to say (You must not misreport important information)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. ～てはいけません indicates prohibition."
+
+    [activities.options.choice]
+    kanji = "重要な情報を誤ってはいけません。"
+    hiragana = "じゅうようなじょうほうをあやってはいけません。"
+    romaji = "tbd"
+    english = "You must not misreport important information."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This would mean it's okay to misreport, which contradicts the meaning."
+
+    [activities.options.choice]
+    kanji = "重要な情報を誤ってもいいです。"
+    hiragana = "じゅうようなじょうほうをあやってもいいです。"
+    romaji = "tbd"
+    english = "It's okay to misreport important information."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "The correct pattern is ～てはいけません, not ～てはいけます."
+
+    [activities.options.choice]
+    kanji = "重要な情報を誤ってはいけます。"
+    hiragana = "じゅうようなじょうほうをあやってはいけます。"
+    romaji = "tbd"
+    english = "You must not misreport important information."
+
+[[activities]]
+id = "n3-22-feedback-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (Please let me hear your opinion)."
+solutionTokenIds = [ "iken-wo", "kikasete-kudasai", "", "" ]
+feedback = "Correct. This is a polite request using ～てください."
+
+  [activities.target]
+  kanji = "意見を聞かせてください。"
+  hiragana = "いけんをきかせてください。"
+  romaji = "tbd"
+  english = "Please let me hear your opinion."
+
+  [[activities.tokens]]
+  id = "iken-wo"
+
+    [activities.tokens.line]
+    kanji = "意見を"
+    hiragana = "いけんを"
+    romaji = "tbd"
+    english = "opinion (object)"
+
+  [[activities.tokens]]
+  id = "kikasete-kudasai"
+
+    [activities.tokens.line]
+    kanji = "聞かせてください"
+    hiragana = "きかせてください"
+    romaji = "tbd"
+    english = "please let me hear"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[activities]]
+id = "n3-22-particle-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Important information [gap] must not be misreported)."
+
+  [activities.target]
+  kanji = "重要な情報を誤ってはいけません。"
+  hiragana = "じゅうようなじょうほうをあやってはいけません。"
+  romaji = "tbd"
+  english = "Important information must not be misreported."
+
+  [activities.beforeGap]
+  kanji = "重要な情報"
+  hiragana = "じゅうようなじょうほう"
+  romaji = "tbd"
+  english = "important information"
+
+  [activities.afterGap]
+  kanji = "誤ってはいけません。"
+  hiragana = "あやってはいけません。"
+  romaji = "tbd"
+  english = "must not be misreported"
+
+  [[activities.choices]]
+  id = "opt-wo"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object of the action."
+  feedback = "Correct. 重要な情報を誤ってはいけません - the important information is the object being misreported."
+
+  [[activities.choices]]
+  id = "opt-ga"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is misreported, not what must not be misreported."
+
+  [[activities.choices]]
+  id = "opt-wa"
+  particle = "は"
+  romaji = "wa"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Incorrect. は is not used to indicate the object of misreporting."
+
+[[activities]]
+id = "n3-22-dialogue-branch"
+type = "dialogue_branch"
+prompt = "You're giving feedback to a colleague about a project. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "フィードバックを出すとき、注意してください。"
+    hiragana = "ふぃーどばっくをだすとき、ちゅういしてください。"
+    romaji = "fīdobakkusu wo dasu toki, chūi shite kudasai."
+    english = "When giving feedback, please be careful."
+
+    [[activities.nodes.choices]]
+    id = "choice-correct"
+    feedback = "Good example of using ～てはいけません to emphasize the importance of being careful."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "フィードバックを出すときは、慎重にしなければいけません。"
+      hiragana = "ふぃーどばっくをだすときは、しんちょうにしなければいけません。"
+      romaji = "fīdobakkusu wo dasu toki wa, shinchō ni shinakereba ikemasu."
+      english = "When giving feedback, you must be cautious."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-wrong"
+    feedback = "While correct, it doesn't emphasize the necessity of caution like the more complex sentence does."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "フィードバックを出すときに、丁寧に話してください。"
+      hiragana = "ふぃーどばっくをだすときに、ていねいにはなしてください。"
+      romaji = "fīdobakkusu wo dasu toki ni, teinei ni hanashite kudasai."
+      english = "When giving feedback, please speak politely."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Colleague"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "了解しました。確認してから対応します。"
+    hiragana = "りょうかいしました。かくにんしてからたいおうします。"
+    romaji = "ryoukai shimashita. kakunin shite kara taio shimasu."
+    english = "Understood. I will confirm and then respond."
+
+[[activities]]
+id = "n3-22-reading-matrix"
+type = "reading_matrix"
+prompt = "Match the term to its definition."
+
+  [[activities.passage]]
+  kanji = "重要な情報を誤ってはいけません。"
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = "じゅうようなじょうほうをあやってはいけません。"
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = "You must not misreport important information."
+
+  [[activities.passage]]
+  kanji = "フィードバックを出すとき、注意してください。"
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = "ふぃーどばっくをだすとき、ちゅういしてください。"
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = "When giving feedback, please be careful."
+
+  [[activities.questions]]
+  id = "q-feedback"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "フィードバック"
+    hiragana = "ふぃーどばっく"
+    romaji = "tbd"
+    english = "feedback"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = true
+    feedback = "Correct. Feedback involves sharing information, which must be accurate."
+
+      [activities.questions.options.choice]
+      kanji = "重要な情報を誤ってはいけません。"
+      hiragana = "じゅうようなじょうほうをあやってはいけません。"
+      romaji = "tbd"
+      english = "You must not misreport important information."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = false
+    feedback = "This is about being careful when giving feedback, not defining what feedback is."
+
+      [activities.questions.options.choice]
+      kanji = "フィードバックを出すとき、注意してください。"
+      hiragana = "ふぃーどばっくをだすとき、ちゅういしてください。"
+      romaji = "tbd"
+      english = "When giving feedback, please be careful."
+
+  [[activities.questions]]
+  id = "q-information"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "情報"
+    hiragana = "じょうほう"
+    romaji = "tbd"
+    english = "information"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = true
+    feedback = "Correct. Information is the object of misreporting in this sentence."
+
+      [activities.questions.options.choice]
+      kanji = "重要な情報を誤ってはいけません。"
+      hiragana = "じゅうようなじょうほうをあやってはいけません。"
+      romaji = "tbd"
+      english = "You must not misreport important information."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = false
+    feedback = "This is about being careful when giving feedback, not defining information."
+
+      [activities.questions.options.choice]
+      kanji = "フィードバックを出すとき、注意してください。"
+      hiragana = "ふぃーどばっくをだすとき、ちゅういしてください。"
+      romaji = "tbd"
+      english = "When giving feedback, please be careful."
+
+[[activities]]
+id = "n3-22-suggestion-mc"
+type = "multiple_choice"
+prompt = "Choose the best way to say (Is it okay if I extend this work a little?)"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This uses ～てもいいですか to ask for permission."
+
+    [activities.options.choice]
+    kanji = "この仕事を少し延ばしてもいいですか。"
+    hiragana = "このしごとをすこしのばしてもいいですか。"
+    romaji = "tbd"
+    english = "Is it okay if I extend this work a little?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is just stating the action without asking for permission."
+
+    [activities.options.choice]
+    kanji = "この仕事を少し延ばします。"
+    hiragana = "このしごとをすこしのばします。"
+    romaji = "tbd"
+    english = "I will extend this work a little."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This indicates prohibition rather than asking for permission."
+
+    [activities.options.choice]
+    kanji = "この仕事を少し延ばしてはいけません。"
+    hiragana = "このしごとをすこしのばしてはいけません。"
+    romaji = "tbd"
+    english = "You must not extend this work a little."
+
+[[activities]]
+id = "n3-22-improvement-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (Please present proposals for improvement)."
+solutionTokenIds = [ "kaizen-no-tame-no-teian-wo", "da-shite-kudasai", "", "" ]
+feedback = "Correct. This is a polite request using ～てください."
+
+  [activities.target]
+  kanji = "改善のための提案を出してください。"
+  hiragana = "かいぜんのためのていあんをだしてください。"
+  romaji = "tbd"
+  english = "Please present proposals for improvement."
+
+  [[activities.tokens]]
+  id = "kaizen-no-tame-no-teian-wo"
+
+    [activities.tokens.line]
+    kanji = "改善のための提案を"
+    hiragana = "かいぜんのためのていあんを"
+    romaji = "tbd"
+    english = "proposals for improvement (object)"
+
+  [[activities.tokens]]
+  id = "da-shite-kudasai"
+
+    [activities.tokens.line]
+    kanji = "出してください"
+    hiragana = "だしてください"
+    romaji = "tbd"
+    english = "please present"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[activities]]
+id = "n3-22-feedback-type-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Project progress [gap] should not be ignored)."
+
+  [activities.target]
+  kanji = "プロジェクトの進捗を無視してはいけません。"
+  hiragana = "ぷろじぇくとのしんけつをむししてはいけません。"
+  romaji = "tbd"
+  english = "Project progress should not be ignored."
+
+  [activities.beforeGap]
+  kanji = "プロジェクトの進捗"
+  hiragana = "ぷろじぇくとのしんけつ"
+  romaji = "tbd"
+  english = "project progress"
+
+  [activities.afterGap]
+  kanji = "無視してはいけません。"
+  hiragana = "むししてはいけません。"
+  romaji = "tbd"
+  english = "should not be ignored"
+
+  [[activities.choices]]
+  id = "opt-wo"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object of the action."
+  feedback = "Correct. プロジェクトの進捗を無視してはいけません - project progress is the object that should not be ignored."
+
+  [[activities.choices]]
+  id = "opt-ga"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is being ignored, not what should not be ignored."
+
+  [[activities.choices]]
+  id = "opt-wa"
+  particle = "は"
+  romaji = "wa"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Incorrect. は is not used to indicate the object of ignoring."
+
+[[activities]]
+id = "n3-22-sequence-mc"
+type = "multiple_choice"
+prompt = "Which sentence uses ～てはいけません correctly?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. ～てはいけません indicates prohibition."
+
+    [activities.options.choice]
+    kanji = "重要な情報を誤ってはいけません。"
+    hiragana = "じゅうようなじょうほうをあやってはいけません。"
+    romaji = "tbd"
+    english = "You must not misreport important information."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This would mean it's okay to misreport, which contradicts the meaning."
+
+    [activities.options.choice]
+    kanji = "重要な情報を誤ってもいいです。"
+    hiragana = "じゅうようなじょうほうをあやってもいいです。"
+    romaji = "tbd"
+    english = "It's okay to misreport important information."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "The correct pattern is ～てはいけません, not ～てはいけます."
+
+    [activities.options.choice]
+    kanji = "重要な情報を誤ってはいけます。"
+    hiragana = "じゅうようなじょうほうをあやってはいけます。"
+    romaji = "tbd"
+    english = "You must not misreport important information."
+
+[[activities]]
+id = "n3-22-confirmation-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (Please confirm the content of the feedback)."
+solutionTokenIds = [ "fīdobakkusu-no-naiyō-wo", "kakunin-shite-kudasai", "", "" ]
+feedback = "Correct. This is a polite request using ～てください."
+
+  [activities.target]
+  kanji = "フィードバックの内容を確認してください。"
+  hiragana = "ふぃーどばっくのないようをかくにんしてください。"
+  romaji = "tbd"
+  english = "Please confirm the content of the feedback."
+
+  [[activities.tokens]]
+  id = "fīdobakkusu-no-naiyō-wo"
+
+    [activities.tokens.line]
+    kanji = "フィードバックの内容を"
+    hiragana = "ふぃーどばっくのないようを"
+    romaji = "tbd"
+    english = "content of the feedback (object)"
+
+  [[activities.tokens]]
+  id = "kakunin-shite-kudasai"
+
+    [activities.tokens.line]
+    kanji = "確認してください"
+    hiragana = "かくにんしてください"
+    romaji = "tbd"
+    english = "please confirm"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[activities]]
+id = "n3-22-feedback-report-mc"
+type = "multiple_choice"
+prompt = "Choose the correct way to say (I will report on project progress)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This uses the standard reporting pattern."
+
+    [activities.options.choice]
+    kanji = "プロジェクトの進捗を報告します。"
+    hiragana = "ぷろじぇくとのしんけつをほうこくします。"
+    romaji = "tbd"
+    english = "I will report on project progress."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This expresses delay, not reporting."
+
+    [activities.options.choice]
+    kanji = "プロジェクトの進捗が遅れています。"
+    hiragana = "ぷろじぇくとのしんけつがおくれています。"
+    romaji = "tbd"
+    english = "Project progress is delayed."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This expresses prohibition, not reporting."
+
+    [activities.options.choice]
+    kanji = "プロジェクトの進捗を無視してはいけません。"
+    hiragana = "ぷろじぇくとのしんけつをむししてはいけません。"
+    romaji = "tbd"
+    english = "Project progress should not be ignored."
+
+[[activities]]
+id = "n3-22-suggestion-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (Please make suggestions before giving feedback)."
+solutionTokenIds = [ "kengi-wo-dasu-mae-ni", "kakunin-shite-kudasai", "", "" ]
+feedback = "Correct. This is a polite request using ～てください."
+
+  [activities.target]
+  kanji = "建議を出す前に、確認してください。"
+  hiragana = "けんぎをだすまえに、かくにんしてください。"
+  romaji = "tbd"
+  english = "Please confirm before making suggestions."
+
+  [[activities.tokens]]
+  id = "kengi-wo-dasu-mae-ni"
+
+    [activities.tokens.line]
+    kanji = "建議を出す前に"
+    hiragana = "けんぎをだすまえに"
+    romaji = "tbd"
+    english = "before making suggestions (time phrase)"
+
+  [[activities.tokens]]
+  id = "kakunin-shite-kudasai"
+
+    [activities.tokens.line]
+    kanji = "確認してください"
+    hiragana = "かくにんしてください"
+    romaji = "tbd"
+    english = "please confirm"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[activities]]
+id = "n3-22-feedback-context-mc"
+type = "multiple_choice"
+prompt = "Choose the correct way to say (When giving feedback, please be careful)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This expresses a polite instruction."
+
+    [activities.options.choice]
+    kanji = "フィードバックを出すとき、注意してください。"
+    hiragana = "ふぃーどばっくをだすとき、ちゅういしてください。"
+    romaji = "tbd"
+    english = "When giving feedback, please be careful."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This uses ～てはいけません, which is more strict than just a reminder."
+
+    [activities.options.choice]
+    kanji = "フィードバックを出すときは、慎重にしなければいけません。"
+    hiragana = "ふぃーどばっくをだすときは、しんちょうにしなければいけません。"
+    romaji = "tbd"
+    english = "When giving feedback, you must be cautious."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This focuses on politeness, not just carefulness."
+
+    [activities.options.choice]
+    kanji = "フィードバックを出すときに、丁寧に話してください。"
+    hiragana = "ふぃーどばっくをだすときに、ていねいにはなしてください。"
+    romaji = "tbd"
+    english = "When giving feedback, please speak politely."
+
+[[activities]]
+id = "n3-22-feedback-progress-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I have confirmed the content of the feedback)."
+solutionTokenIds = [ "fīdobakkusu-no-naiyō-wo-kakunin-shimashita" ]
+feedback = "Correct. This uses the past tense ～ました to express completed action."
+
+  [activities.target]
+  kanji = "フィードバックの内容を確認しました。"
+  hiragana = "ふぃーどばっくのないようをかくにんしました。"
+  romaji = "tbd"
+  english = "I have confirmed the content of the feedback."
+
+  [[activities.tokens]]
+  id = "fīdobakkusu-no-naiyō-wo-kakunin-shimashita"
+
+    [activities.tokens.line]
+    kanji = "フィードバックの内容を確認しました"
+    hiragana = "ふぃーどばっくのないようをかくにんしました"
+    romaji = "tbd"
+    english = "I have confirmed the content of the feedback (subject + action)"
+
+[[activities]]
+id = "n3-22-feedback-misreporting-mc"
+type = "multiple_choice"
+prompt = "Choose the correct way to say (You must not misreport important information)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This uses the ～てはいけません pattern for prohibition."
+
+    [activities.options.choice]
+    kanji = "重要な情報を誤ってはいけません。"
+    hiragana = "じゅうようなじょうほうをあやってはいけません。"
+    romaji = "tbd"
+    english = "You must not misreport important information."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This would mean it's okay to misreport, which contradicts the meaning."
+
+    [activities.options.choice]
+    kanji = "重要な情報を誤ってもいいです。"
+    hiragana = "じゅうようなじょうほうをあやってもいいです。"
+    romaji = "tbd"
+    english = "It's okay to misreport important information."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "The correct pattern is ～てはいけません, not ～てはいけます."
+
+    [activities.options.choice]
+    kanji = "重要な情報を誤ってはいけます。"
+    hiragana = "じゅうようなじょうほうをあやってはいけます。"
+    romaji = "tbd"
+    english = "You must not misreport important information."
+
+[[activities]]
+id = "n3-22-project-progress-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (Project progress should not be ignored)."
+solutionTokenIds = [
+  "purojekuto-no-shinketsu-wo",
+  "mushi-shite-wa-ikemasu",
+  "",
+  ""
+]
+feedback = "Correct. This uses ～てはいけません to indicate prohibition."
+
+  [activities.target]
+  kanji = "プロジェクトの進捗を無視してはいけません。"
+  hiragana = "ぷろじぇくとのしんけつをむししてはいけません。"
+  romaji = "tbd"
+  english = "Project progress should not be ignored."
+
+  [[activities.tokens]]
+  id = "purojekuto-no-shinketsu-wo"
+
+    [activities.tokens.line]
+    kanji = "プロジェクトの進捗を"
+    hiragana = "ぷろじぇくとのしんけつを"
+    romaji = "tbd"
+    english = "project progress (object)"
+
+  [[activities.tokens]]
+  id = "mushi-shite-wa-ikemasu"
+
+    [activities.tokens.line]
+    kanji = "無視してはいけません"
+    hiragana = "むししてはいけません"
+    romaji = "tbd"
+    english = "must not be ignored"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[grammarDetails]]
+pattern = "～てはいけない"
+meaning = "Indicates a prohibition or what should not be done."
+
+  [grammarDetails.example]
+  kanji = "重要な情報を誤ってはいけません。"
+  hiragana = "じゅうようなじょうほうをあやってはいけません。"
+  romaji = "tbd"
+  english = "You must not misreport important information."
+
+[[grammarDetails]]
+pattern = "～てもいいですか"
+meaning = "Asks for permission or confirmation to do something, showing respect for others' opinions."
+
+  [grammarDetails.example]
+  kanji = "この仕事を少し延ばしてもいいですか。"
+  hiragana = "このしごとをすこしのばしてもいいですか。"
+  romaji = "tbd"
+  english = "Is it okay if I extend this work a little?"
+
+[[grammarDetails]]
+pattern = "～てはいけません"
+meaning = "Indicates a prohibition or what should not be done."
+
+  [grammarDetails.example]
+  kanji = "プロジェクトの進捗を無視してはいけません。"
+  hiragana = "ぷろじぇくとのしんけつをむししてはいけません。"
+  romaji = "tbd"
+  english = "You must not ignore project progress."
+
+[[practiceLines]]
+kanji = "フィードバックを出すとき、注意してください。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "ふぃーどばっくをだすとき、ちゅういしてください。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "When giving feedback, please be careful."
+
+[[practiceLines]]
+kanji = "重要な情報を誤ってはいけません。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "じゅうようなじょうほうをあやってはいけません。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "You must not misreport important information."
+
+[[practiceLines]]
+kanji = "建議を出すときに、丁寧に話してください。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "けんぎをだすときに、ていねいにはなしてください。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "When giving suggestions, please speak politely."
+
+[[practiceLines]]
+kanji = "プロジェクトの進捗を無視してはいけません。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "ぷろじぇくとのしんけつをむししてはいけません。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "You must not ignore project progress."
+
+[[practiceLines]]
+kanji = "この仕事を少し延ばしてもいいですか。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "このしごとをすこしのばしてもいいですか。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Is it okay if I extend this work a little?"
+
+[[practiceLines]]
+kanji = "意見を聞かせてください。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "いけんをきかせてください。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Please let me hear your opinion."
+
+[[practiceLines]]
+kanji = "改善のための提案を出してください。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "かいぜんのためのていあんをだしてください。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Please present proposals for improvement."
+
+[[practiceLines]]
+kanji = "進捗状況についてご説明ください。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "しんけつじょうきょうについてごせつめいください。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Please explain the progress status."
+
+[[practiceLines]]
+kanji = "指摘した内容を確認してください。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "してきしたないようをかくにんしてください。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Please confirm the pointed out content."
+
+[[practiceLines]]
+kanji = "重要な情報を正確に伝える必要があります。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "じゅうようなじょうほうをせきかくにつたえるひつようがあります。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "It is necessary to convey important information accurately."
+
+[[practiceLines]]
+kanji = "フィードバックの内容を確認しました。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "ふぃーどばっくのないようをかくにんしました。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I have confirmed the content of the feedback."
+
+[[practiceLines]]
+kanji = "フィードバックを出すときは、慎重にしなければいけません。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "ふぃーどばっくをだすときは、しんちょうにしなければいけません。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "When giving feedback, you must be cautious."
+
+[[practiceLines]]
+kanji = "建議を出す前に、確認してください。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "けんぎをだすまえに、かくにんしてください。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Please confirm before making suggestions."
+
+[[practiceLines]]
+kanji = "プロジェクトの進捗を報告します。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "ぷろじぇくとのしんけつをほうこくします。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I will report on project progress."
+
+[[practiceLines]]
+kanji = "指摘された内容を修正しました。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "してきされたないようをしゅうせいしました。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I have corrected the pointed out content."

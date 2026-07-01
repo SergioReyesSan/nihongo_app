@@ -1,0 +1,560 @@
+id = "N4-41"
+level = "N4"
+title = "Expressing Probability and Guessing (推測と可能性)"
+scenario = "Discussing possibilities, such as weather forecasts, predicting outcomes, or guessing someone's intentions."
+canDoStatements = [
+  "Express a possibility using ～かもしれない.",
+  "Express a stronger probability or conjecture using ～でしょう.",
+  "Talk about uncertain situations."
+]
+culturalNotes = [
+  "In Japanese conversation, using ～かもしれない or ～でしょう can help soften a statement when you are not 100% sure, making your communication more polite and less assertive."
+]
+grammarPoints = [ "～かもしれない", "～でしょう" ]
+
+[[vocabulary]]
+kanji = "雨"
+hiragana = "あめ"
+romaji = "tbd"
+english = "rain"
+
+[[vocabulary]]
+kanji = "明日"
+hiragana = "あした"
+romaji = "tbd"
+english = "tomorrow"
+
+[[vocabulary]]
+kanji = "おそらく"
+hiragana = "おそらく"
+romaji = "tbd"
+english = "probably"
+
+[[vocabulary]]
+kanji = "降る"
+hiragana = "ふる"
+romaji = "tbd"
+english = "to fall (rain/snow)"
+
+[[vocabulary]]
+kanji = "忙しい"
+hiragana = "いそがしい"
+romaji = "tbd"
+english = "busy"
+
+[[vocabulary]]
+kanji = "休み"
+hiragana = "やすみ"
+romaji = "tbd"
+english = "holiday / rest"
+
+[[vocabulary]]
+kanji = "難しい"
+hiragana = "むずかしい"
+romaji = "tbd"
+english = "difficult"
+
+[[vocabulary]]
+kanji = "簡単"
+hiragana = "かんたん"
+romaji = "tbd"
+english = "easy"
+
+[[vocabulary]]
+kanji = "成功する"
+hiragana = "せいこうする"
+romaji = "tbd"
+english = "to succeed"
+
+[[vocabulary]]
+kanji = "失敗する"
+hiragana = "しっぱいする"
+romaji = "tbd"
+english = "to fail"
+
+[[vocabulary]]
+kanji = "嘘"
+hiragana = "うそ"
+romaji = "tbd"
+english = "lie"
+
+[[vocabulary]]
+kanji = "本当"
+hiragana = "ほんとう"
+romaji = "tbd"
+english = "truth / real"
+
+[[vocabulary]]
+kanji = "予報"
+hiragana = "よほう"
+romaji = "tbd"
+english = "forecast"
+
+[[vocabulary]]
+kanji = "天気"
+hiragana = "てんき"
+romaji = "tbd"
+english = "weather"
+
+[[activities]]
+id = "n4-41-weather-builder"
+type = "sentence_builder"
+prompt = 'Build_ "It might rain tomorrow."'
+solutionTokenIds = [ "ashita-ame", "furu-kamoshiremasen" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "明日は雨が降るかもしれません。"
+  hiragana = "あしたはあめがふるかもしれません。"
+  romaji = "tbd"
+  english = "It might rain tomorrow."
+
+  [[activities.tokens]]
+  id = "ashita-ame"
+
+    [activities.tokens.line]
+    kanji = "明日は雨が"
+    hiragana = "あしたはあめが"
+    romaji = "tbd"
+    english = "tomorrow, rain"
+
+  [[activities.tokens]]
+  id = "furu-kamoshiremasen"
+
+    [activities.tokens.line]
+    kanji = "降るかもしれません。"
+    hiragana = "ふるかもしれません。"
+    romaji = "tbd"
+    english = "might fall."
+
+[[activities]]
+id = "n4-41-sunny-builder"
+type = "sentence_builder"
+prompt = 'Build_ "It will probably be sunny tomorrow."'
+solutionTokenIds = [ "ashita-hareru", "deshou" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "明日は晴れるでしょう。"
+  hiragana = "あしたははれるでしょう。"
+  romaji = "tbd"
+  english = "It will probably be sunny tomorrow."
+
+  [[activities.tokens]]
+  id = "ashita-hareru"
+
+    [activities.tokens.line]
+    kanji = "明日は晴れる"
+    hiragana = "あしたははれる"
+    romaji = "tbd"
+    english = "tomorrow, will be sunny"
+
+  [[activities.tokens]]
+  id = "deshou"
+
+    [activities.tokens.line]
+    kanji = "でしょう。"
+    hiragana = "でしょう。"
+    romaji = "tbd"
+    english = "probably."
+
+[[activities]]
+id = "n4-41-busy-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'He might be busy'?"
+
+  [[activities.options]]
+  id = "n4-41-busy-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "彼は忙しいかもしれません。"
+    hiragana = "かれはいそがしいかもしれません。"
+    romaji = "tbd"
+    english = "He might be busy."
+
+  [[activities.options]]
+  id = "n4-41-busy-distractor-1"
+  isCorrect = false
+  feedback = "This is a stronger probability than 'might'."
+
+    [activities.options.choice]
+    kanji = "彼は忙しいでしょう。"
+    hiragana = "かれはいそがしいでしょう。"
+    romaji = "tbd"
+    english = "He will probably be busy."
+
+  [[activities.options]]
+  id = "n4-41-busy-distractor-2"
+  isCorrect = false
+  feedback = "This is a certain statement."
+
+    [activities.options.choice]
+    kanji = "彼は忙しいです。"
+    hiragana = "かれはいそがしいです。"
+    romaji = "tbd"
+    english = "He is busy."
+
+[[activities]]
+id = "n4-41-mistake-builder"
+type = "sentence_builder"
+prompt = 'Build_ "It might be a mistake."'
+solutionTokenIds = [ "machigai", "kamoshiremasen" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "間違いかもしれません。"
+  hiragana = "まちがいかもしれません。"
+  romaji = "tbd"
+  english = "It might be a mistake."
+
+  [[activities.tokens]]
+  id = "machigai"
+
+    [activities.tokens.line]
+    kanji = "間違い"
+    hiragana = "まちがい"
+    romaji = "tbd"
+    english = "mistake"
+
+  [[activities.tokens]]
+  id = "kamoshiremasen"
+
+    [activities.tokens.line]
+    kanji = "かもしれません。"
+    hiragana = "かもしれません。"
+    romaji = "tbd"
+    english = "might be."
+
+[[activities]]
+id = "n4-41-success-choice"
+type = "multiple_choice"
+prompt = "Choose the sentence that means 'She will probably succeed'."
+
+  [[activities.options]]
+  id = "n4-41-success-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "彼女は成功するでしょう。"
+    hiragana = "かのじょはせいこうするでしょう。"
+    romaji = "tbd"
+    english = "She will probably succeed."
+
+  [[activities.options]]
+  id = "n4-41-success-distractor-1"
+  isCorrect = false
+  feedback = "This is 'might succeed', which is less certain than 'will probably succeed'."
+
+    [activities.options.choice]
+    kanji = "彼女は成功するかもしれません。"
+    hiragana = "かのじょはせいこうするかもしれません。"
+    romaji = "tbd"
+    english = "She might succeed."
+
+  [[activities.options]]
+  id = "n4-41-success-distractor-2"
+  isCorrect = false
+  feedback = "This is past tense."
+
+    [activities.options.choice]
+    kanji = "彼女は成功しました。"
+    hiragana = "かのじょはせいこうしました。"
+    romaji = "tbd"
+    english = "She succeeded."
+
+[[activities]]
+id = "n4-41-weather-dialogue"
+type = "dialogue_branch"
+prompt = "Discuss the weather forecast."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "A"
+
+    [activities.nodes.line]
+    kanji = "明日の天気はどうでしょうか。"
+    hiragana = "あしたのてんきはどうでしょうか。"
+    romaji = "ashita no tenki hadoudeshouka."
+    english = "How will the weather be tomorrow?"
+
+    [[activities.nodes.choices]]
+    id = "choice-rain"
+    feedback = "Better bring an umbrella!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "雨が降るかもしれません。"
+      hiragana = "あめがふるかもしれません。"
+      romaji = "ame ga furu kamoshiremasen."
+      english = "It might rain."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+    [[activities.nodes.choices]]
+    id = "choice-sunny"
+    feedback = "Great, let's go out!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "晴れるでしょう。"
+      hiragana = "はれるでしょう。"
+      romaji = "hare rudeshou."
+      english = "It will probably be sunny."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "B"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "そうですね。"
+    hiragana = "そうですね。"
+    romaji = "soudesune."
+    english = "I see."
+
+[[activities]]
+id = "n4-41-lie-builder"
+type = "sentence_builder"
+prompt = 'Build_ "He might be telling a lie."'
+solutionTokenIds = [ "kare-uso", "tsuite-iru-kamoshiremasen" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "彼は嘘をついているかもしれません。"
+  hiragana = "かれはうそをついているかもしれません。"
+  romaji = "tbd"
+  english = "He might be telling a lie."
+
+  [[activities.tokens]]
+  id = "kare-uso"
+
+    [activities.tokens.line]
+    kanji = "彼は嘘を"
+    hiragana = "かれはうそを"
+    romaji = "tbd"
+    english = "he, a lie"
+
+  [[activities.tokens]]
+  id = "tsuite-iru-kamoshiremasen"
+
+    [activities.tokens.line]
+    kanji = "ついているかもしれません。"
+    hiragana = "ついているかもしれません。"
+    romaji = "tbd"
+    english = "might be telling."
+
+[[activities]]
+id = "n4-41-truth-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'That might be true'?"
+
+  [[activities.options]]
+  id = "n4-41-truth-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "それは本当かもしれません。"
+    hiragana = "それはほんとうかもしれません。"
+    romaji = "tbd"
+    english = "That might be true."
+
+  [[activities.options]]
+  id = "n4-41-truth-distractor-1"
+  isCorrect = false
+  feedback = "This is 'probably true', not 'might be true'."
+
+    [activities.options.choice]
+    kanji = "それは本当でしょう。"
+    hiragana = "それはほんとうでしょう。"
+    romaji = "tbd"
+    english = "That will probably be true."
+
+  [[activities.options]]
+  id = "n4-41-truth-distractor-2"
+  isCorrect = false
+  feedback = "This is a certain statement."
+
+    [activities.options.choice]
+    kanji = "それは本当です。"
+    hiragana = "それはほんとうです。"
+    romaji = "tbd"
+    english = "That is true."
+
+[[activities]]
+id = "n4-41-difficulty-builder"
+type = "sentence_builder"
+prompt = 'Build_ "The exam will probably be difficult."'
+solutionTokenIds = [ "shiken-muzukashii", "deshou" ]
+feedback = "Good luck with the exam!"
+
+  [activities.target]
+  kanji = "試験は難しいでしょう。"
+  hiragana = "しけんはむずかしいでしょう。"
+  romaji = "tbd"
+  english = "The exam will probably be difficult."
+
+  [[activities.tokens]]
+  id = "shiken-muzukashii"
+
+    [activities.tokens.line]
+    kanji = "試験は難しい"
+    hiragana = "しけんはむずかしい"
+    romaji = "tbd"
+    english = "exam is difficult"
+
+  [[activities.tokens]]
+  id = "deshou"
+
+    [activities.tokens.line]
+    kanji = "でしょう。"
+    hiragana = "でしょう。"
+    romaji = "tbd"
+    english = "probably."
+
+[[activities]]
+id = "n4-41-forecast-dialogue"
+type = "dialogue_branch"
+prompt = "Discuss the weather forecast."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "A"
+
+    [activities.nodes.line]
+    kanji = "天気予報を見ましたか。"
+    hiragana = "てんきよほうをみましたか。"
+    romaji = "tenkiyohou wo mima shitaka."
+    english = "Did you see the weather forecast?"
+
+    [[activities.nodes.choices]]
+    id = "choice-yes"
+    feedback = "That's good news!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "はい、明日は晴れるでしょう。"
+      hiragana = "はい、あしたははれるでしょう。"
+      romaji = "hai , ashita ha hare rudeshou."
+      english = "Yes, it will probably be sunny tomorrow."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-no"
+    feedback = "You should check it!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "いいえ、まだ見ていません。"
+      hiragana = "いいえ、まだみていません。"
+      romaji = "iie , mada mite imasen."
+      english = "No, I haven't seen it yet."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "A"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "そうですか。"
+    hiragana = "そうですか。"
+    romaji = "soudesuka."
+    english = "I see."
+
+[[grammarDetails]]
+pattern = "～かもしれない"
+meaning = "Expresses a possibility (might / may)."
+
+  [grammarDetails.example]
+  kanji = "明日は雨が降るかもしれません。"
+  hiragana = "あしたはあめがふるかもしれません。"
+  romaji = "tbd"
+  english = "It might rain tomorrow."
+
+[[grammarDetails]]
+pattern = "～でしょう"
+meaning = "Expresses a higher degree of probability or a polite conjecture (probably / will likely)."
+
+  [grammarDetails.example]
+  kanji = "明日は晴れるでしょう。"
+  hiragana = "あしたははれるでしょう。"
+  romaji = "tbd"
+  english = "It will probably be sunny tomorrow."
+
+[[practiceLines]]
+kanji = "明日は雨が降るかもしれません。"
+hiragana = "あしたはあめがふるかもしれません。"
+romaji = "tbd"
+english = "It might rain tomorrow."
+
+[[practiceLines]]
+kanji = "明日は晴れるでしょう。"
+hiragana = "あしたははれるでしょう。"
+romaji = "tbd"
+english = "It will probably be sunny tomorrow."
+
+[[practiceLines]]
+kanji = "彼は忙しいかもしれません。"
+hiragana = "かれはいそがしいかもしれません。"
+romaji = "tbd"
+english = "He might be busy."
+
+[[practiceLines]]
+kanji = "試験は難しいでしょう。"
+hiragana = "しけんはむずかしいでしょう。"
+romaji = "tbd"
+english = "The exam will probably be difficult."
+
+[[practiceLines]]
+kanji = "それは本当かもしれません。"
+hiragana = "それはほんとうかもしれません。"
+romaji = "tbd"
+english = "That might be true."
+
+[[practiceLines]]
+kanji = "明日は休みでしょう。"
+hiragana = "あしたはやすみでしょう。"
+romaji = "tbd"
+english = "Tomorrow will probably be a holiday."
+
+[[practiceLines]]
+kanji = "彼女は成功するでしょう。"
+hiragana = "かのじょはせいこうするでしょう。"
+romaji = "tbd"
+english = "She will probably succeed."
+
+[[practiceLines]]
+kanji = "間違いかもしれません。"
+hiragana = "まちがいかもしれません。"
+romaji = "tbd"
+english = "It might be a mistake."
+
+[[practiceLines]]
+kanji = "雨が降るでしょう。"
+hiragana = "あめがふるでしょう。"
+romaji = "tbd"
+english = "It will probably rain."
+
+[[practiceLines]]
+kanji = "彼は嘘をついているかもしれません。"
+hiragana = "かれはうそをついているかもしれません。"
+romaji = "tbd"
+english = "He might be telling a lie."

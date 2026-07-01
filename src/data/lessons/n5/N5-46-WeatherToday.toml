@@ -1,0 +1,520 @@
+id = "N5-46"
+level = "N5"
+title = "Weather and Seasons (天気と季節)"
+scenario = "Learning to describe the weather and the four seasons in Japan."
+canDoStatements = [ "Describe the weather.", "Name the four seasons." ]
+culturalNotes = [
+  "Japan has four very distinct seasons: spring, summer, autumn, and winter."
+]
+grammarPoints = [ "～です", "～が降ります" ]
+
+[[vocabulary]]
+kanji = "天気"
+hiragana = "てんき"
+romaji = "tenki"
+english = "weather"
+
+[[vocabulary]]
+kanji = "暑い"
+hiragana = "あつい"
+romaji = "atsui"
+english = "hot"
+
+[[vocabulary]]
+kanji = "寒い"
+hiragana = "さむい"
+romaji = "samui"
+english = "cold"
+
+[[vocabulary]]
+kanji = "雨"
+hiragana = "あめ"
+romaji = "ame"
+english = "rain"
+
+[[vocabulary]]
+kanji = "雪"
+hiragana = "ゆき"
+romaji = "yuki"
+english = "snow"
+
+[[vocabulary]]
+kanji = "春"
+hiragana = "はる"
+romaji = "haru"
+english = "spring"
+
+[[vocabulary]]
+kanji = "夏"
+hiragana = "なつ"
+romaji = "natsu"
+english = "summer"
+
+[[vocabulary]]
+kanji = "秋"
+hiragana = "あき"
+romaji = "aki"
+english = "autumn"
+
+[[vocabulary]]
+kanji = "冬"
+hiragana = "ふゆ"
+romaji = "fuyu"
+english = "winter"
+
+[[activities]]
+id = "n5-46-season-choice"
+type = "multiple_choice"
+prompt = 'Which season is "Spring"?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct! 春 (haru) is spring."
+
+    [activities.options.choice]
+    kanji = "春"
+    hiragana = "はる"
+    romaji = "haru"
+    english = "spring"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. 夏 (natsu) is summer."
+
+    [activities.options.choice]
+    kanji = "夏"
+    hiragana = "なつ"
+    romaji = "natsu"
+    english = "summer"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. 冬 (fuyu) is winter."
+
+    [activities.options.choice]
+    kanji = "冬"
+    hiragana = "ふゆ"
+    romaji = "fuyu"
+    english = "winter"
+
+[[activities]]
+id = "n5-46-weather-builder"
+type = "sentence_builder"
+prompt = "Build_  It is hot today."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "今日は暑いです。"
+  hiragana = "きょうはあついです。"
+  romaji = "konnichiha atsui desu."
+  english = "It is hot today."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "今日は"
+    hiragana = "きょうは"
+    romaji = "konnichiha"
+    english = "today is"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "暑いです。"
+    hiragana = "あついです。"
+    romaji = "atsui desu."
+    english = "is hot."
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "寒いです。"
+    hiragana = "さむいです。"
+    romaji = "samui desu."
+    english = "is cold."
+
+[[activities]]
+id = "n5-46-rain-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for precipitation."
+
+  [activities.target]
+  kanji = "雨が降ります。"
+  hiragana = "あめがふります。"
+  romaji = "ame ga ori masu."
+  english = "It rains."
+
+  [activities.beforeGap]
+  kanji = "雨"
+  hiragana = "あめ"
+  romaji = "ame"
+  english = "rain"
+
+  [activities.afterGap]
+  kanji = "降ります。"
+  hiragana = "ふります。"
+  romaji = "ori masu."
+  english = "falls"
+
+  [[activities.choices]]
+  id = "n5-46-rain-particle-choice-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "が marks the subject of the natural phenomenon."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-46-rain-particle-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is for direct objects."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-46-rain-particle-choice-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に marks time or location."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-46-snow-choice"
+type = "multiple_choice"
+prompt = 'How do you say "It is snowing"?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct! 雪 (yuki) is snow."
+
+    [activities.options.choice]
+    kanji = "雪が降っています。"
+    hiragana = "ゆきがふっています。"
+    romaji = "yuki ga futsu teimasu."
+    english = "It is snowing."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. 雨 (ame) is rain."
+
+    [activities.options.choice]
+    kanji = "雨が降っています。"
+    hiragana = "あめがふっています。"
+    romaji = "ame ga futsu teimasu."
+    english = "It is raining."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. This describes temperature, not precipitation."
+
+    [activities.options.choice]
+    kanji = "暑いです。"
+    hiragana = "あついです。"
+    romaji = "atsui desu."
+    english = "It is hot."
+
+[[activities]]
+id = "n5-46-summer-choice"
+type = "multiple_choice"
+prompt = 'Which season is "Summer"?'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "夏"
+    hiragana = "なつ"
+    romaji = "natsu"
+    english = "summer"
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "春"
+    hiragana = "はる"
+    romaji = "haru"
+    english = "spring"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "冬"
+    hiragana = "ふゆ"
+    romaji = "fuyu"
+    english = "winter"
+
+[[activities]]
+id = "n5-46-winter-choice"
+type = "multiple_choice"
+prompt = 'Which season is "Winter"?'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "冬"
+    hiragana = "ふゆ"
+    romaji = "fuyu"
+    english = "winter"
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "秋"
+    hiragana = "あき"
+    romaji = "aki"
+    english = "autumn"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "夏"
+    hiragana = "なつ"
+    romaji = "natsu"
+    english = "summer"
+
+[[activities]]
+id = "n5-46-autumn-choice"
+type = "multiple_choice"
+prompt = 'Which season is "Autumn"?'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "秋"
+    hiragana = "あき"
+    romaji = "aki"
+    english = "autumn"
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "春"
+    hiragana = "はる"
+    romaji = "haru"
+    english = "spring"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "冬"
+    hiragana = "ふゆ"
+    romaji = "fuyu"
+    english = "winter"
+
+[[activities]]
+id = "n5-46-spring-choice"
+type = "multiple_choice"
+prompt = 'Which season is "Spring"?'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "春"
+    hiragana = "はる"
+    romaji = "haru"
+    english = "spring"
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "夏"
+    hiragana = "なつ"
+    romaji = "natsu"
+    english = "summer"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "秋"
+    hiragana = "あき"
+    romaji = "aki"
+    english = "autumn"
+
+[[activities]]
+id = "n5-46-cold-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "It is cold today."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "今日は寒いです。"
+  hiragana = "きょうはさむいです。"
+  romaji = "konnichiha samui desu."
+  english = "It is cold today."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "今日は"
+    hiragana = "きょうは"
+    romaji = "konnichiha"
+    english = "today is"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "寒いです"
+    hiragana = "さむいです"
+    romaji = "samui desu"
+    english = "is cold."
+
+[[activities]]
+id = "n5-46-rain-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "It rains."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "雨が降ります。"
+  hiragana = "あめがふります。"
+  romaji = "ame ga ori masu."
+  english = "It rains."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "雨が"
+    hiragana = "あめが"
+    romaji = "ame ga"
+    english = "rain (subject)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "降ります"
+    hiragana = "ふります"
+    romaji = "ori masu"
+    english = "falls."
+
+[[grammarDetails]]
+pattern = "～です"
+meaning = 'The standard polite way to say "is/am/are".'
+
+  [grammarDetails.example]
+  kanji = "今日は暑いです。"
+  hiragana = "きょうはあついです。"
+  romaji = "konnichiha atsui desu."
+  english = "It is hot today."
+
+[[grammarDetails]]
+pattern = "～が降ります"
+meaning = "Used for precipitation like rain or snow."
+
+  [grammarDetails.example]
+  kanji = "雨が降ります。"
+  hiragana = "あめがふります。"
+  romaji = "ame ga ori masu."
+  english = "It rains."
+
+[[practiceLines]]
+kanji = "今日はとても暑いです。"
+hiragana = "きょうはとてもあついです。"
+romaji = "konnichiha totemo atsui desu."
+english = "It is very hot today."
+
+[[practiceLines]]
+kanji = "今日は雪が降っています。"
+hiragana = "きょうはゆきがふっています。"
+romaji = "konnichiha yuki ga futsu teimasu."
+english = "It is snowing today."
+
+[[practiceLines]]
+kanji = "今日は寒いです。"
+hiragana = "きょうはさむいです。"
+romaji = "konnichiha samui desu."
+english = "It is cold today."
+
+[[practiceLines]]
+kanji = "春です。"
+hiragana = "はるです。"
+romaji = "haru desu."
+english = "It is spring."
+
+[[practiceLines]]
+kanji = "夏です。"
+hiragana = "なつです。"
+romaji = "natsu desu."
+english = "It is summer."
+
+[[practiceLines]]
+kanji = "秋です。"
+hiragana = "あきです。"
+romaji = "aki desu."
+english = "It is autumn."
+
+[[practiceLines]]
+kanji = "冬です。"
+hiragana = "ふゆです。"
+romaji = "fuyu desu."
+english = "It is winter."
+
+[[practiceLines]]
+kanji = "雨が降ります。"
+hiragana = "あめがふります。"
+romaji = "ame ga ori masu."
+english = "It rains."
+
+[[practiceLines]]
+kanji = "雪が降ります。"
+hiragana = "ゆきがふります。"
+romaji = "yuki ga ori masu."
+english = "It snows."
+
+[[practiceLines]]
+kanji = "天気はいいです。"
+hiragana = "てんきはいいです。"
+romaji = "tenki haiidesu."
+english = "The weather is good."

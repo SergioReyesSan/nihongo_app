@@ -1,0 +1,544 @@
+id = "N4-84"
+level = "N4"
+title = "N4 Review: Social Communication (N4総復習：人間関係)"
+scenario = "A comprehensive review of N4 grammar and vocabulary used in social interactions, such as making invitations, declining, apologizing, and giving advice."
+canDoStatements = [
+  "Use '～ので' to explain reasons politely.",
+  "Use '～てもらえますか' to make polite requests for assistance.",
+  "Use '～ほうがいい' to give advice or suggestions.",
+  "Navigate common social interactions (invitations, apologies, etc.)."
+]
+culturalNotes = [
+  "In Japanese social settings, providing a reason (using '～ので') when declining an invitation is considered polite and helps maintain good relationships."
+]
+grammarPoints = [ "reasons, requests, advice" ]
+
+[[vocabulary]]
+kanji = "誘う"
+hiragana = "さそう"
+romaji = "tbd"
+english = "to invite"
+
+[[vocabulary]]
+kanji = "断る"
+hiragana = "ことわる"
+romaji = "tbd"
+english = "to decline/refuse"
+
+[[vocabulary]]
+kanji = "謝る"
+hiragana = "あやまる"
+romaji = "tbd"
+english = "to apologize"
+
+[[vocabulary]]
+kanji = "相談"
+hiragana = "そうだん"
+romaji = "tbd"
+english = "consultation/discussion"
+
+[[vocabulary]]
+kanji = "理由"
+hiragana = "りゆう"
+romaji = "tbd"
+english = "reason"
+
+[[vocabulary]]
+kanji = "都合"
+hiragana = "つごう"
+romaji = "tbd"
+english = "convenience/circumstances"
+
+[[vocabulary]]
+kanji = "忙しい"
+hiragana = "いそがしい"
+romaji = "tbd"
+english = "busy"
+
+[[vocabulary]]
+kanji = "助ける"
+hiragana = "たすける"
+romaji = "tbd"
+english = "to help"
+
+[[vocabulary]]
+kanji = "相談する"
+hiragana = "そうだんする"
+romaji = "tbd"
+english = "to consult"
+
+[[vocabulary]]
+kanji = "大事"
+hiragana = "だいじ"
+romaji = "tbd"
+english = "important"
+
+[[activities]]
+id = "n4-84-reason-choice"
+type = "multiple_choice"
+prompt = "Which sentence uses '～ので' to explain a reason?"
+
+  [[activities.options]]
+  id = "reason-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "雨が降るので、行きません。"
+    hiragana = "あめがふるので、いきません。"
+    romaji = "tbd"
+    english = "Because it is raining, I won't go."
+
+  [[activities.options]]
+  id = "reason-distractor-1"
+  isCorrect = false
+  feedback = "This is a statement, not a reason."
+
+    [activities.options.choice]
+    kanji = "雨が降ります。"
+    hiragana = "あめがふります。"
+    romaji = "tbd"
+    english = "It will rain."
+
+  [[activities.options]]
+  id = "reason-distractor-2"
+  isCorrect = false
+  feedback = "This is a request."
+
+    [activities.options.choice]
+    kanji = "雨が降ってください。"
+    hiragana = "あめがふってください。"
+    romaji = "tbd"
+    english = "Please let it rain."
+
+[[activities]]
+id = "n4-84-request-builder"
+type = "sentence_builder"
+prompt = 'Build_ "Can you help me?"'
+solutionTokenIds = [ "tetsudatte", "moraemasu-ka" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "手伝ってもらえますか。"
+  hiragana = "てつだってもらえますか。"
+  romaji = "tbd"
+  english = "Can you help me?"
+
+  [[activities.tokens]]
+  id = "tetsudatte"
+
+    [activities.tokens.line]
+    kanji = "手伝って"
+    hiragana = "てつだって"
+    romaji = "tbd"
+    english = "helping (te-form)"
+
+  [[activities.tokens]]
+  id = "moraemasu-ka"
+
+    [activities.tokens.line]
+    kanji = "もらえますか。"
+    hiragana = "もらえますか。"
+    romaji = "tbd"
+    english = "can I receive?"
+
+[[activities]]
+id = "n4-84-advice-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle: 'You should go [to] the hospital.'"
+
+  [activities.target]
+  kanji = "病院に行ったほうがいいです。"
+  hiragana = "びょういんにいったほうがいいです。"
+  romaji = "tbd"
+  english = "You should go to the hospital."
+
+  [activities.beforeGap]
+  kanji = "病院"
+  hiragana = "びょういん"
+  romaji = "tbd"
+  english = "hospital"
+
+  [activities.afterGap]
+  kanji = "に行ったほうがいいです。"
+  hiragana = "にいったほうがいいです。"
+  romaji = "tbd"
+  english = "you should go to."
+
+  [[activities.choices]]
+  id = "n4-84-sniper-0"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = true
+  explanation = "Correct! に indicates the destination."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-84-sniper-1"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = false
+  explanation = "を marks an object."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-84-decline-dialogue"
+type = "dialogue_branch"
+prompt = "Declining an invitation."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "Friend"
+
+    [activities.nodes.line]
+    kanji = "明日、パーティーに行きませんか。"
+    hiragana = "あした、ぱーてぃーにいきませんか。"
+    romaji = "ashita , paateii ni iki masenka."
+    english = "Why don't you come to the party tomorrow?"
+
+    [[activities.nodes.choices]]
+    id = "choice-decline"
+    feedback = "Very polite!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "すみません、用事があるので、行けません。"
+      hiragana = "すみません、ようじがあるので、いけません。"
+      romaji = "sumimasen , youji gaarunode , ike masen."
+      english = "Sorry, because I have errands, I cannot go."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-accept"
+    feedback = "Enthusiastic!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "はい、行きましょう！"
+      hiragana = "はい、いきましょう！"
+      romaji = "hai , iki mashou!"
+      english = "Yes, let's go!"
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Friend"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "わかりました。また今度。"
+    hiragana = "わかりました。またこんど。"
+    romaji = "wakarimashita. mata kondo."
+    english = "Understood. Next time."
+
+[[activities]]
+id = "n4-84-reason-reading"
+type = "reading_matrix"
+prompt = "Read the reason and answer."
+
+  [[activities.passage]]
+  kanji = "用事があるので、明日は行けません。"
+  hiragana = "ようじがあるので、あしたはいけません。"
+  romaji = "tbd"
+  english = "Because I have errands, I cannot go tomorrow."
+
+  [[activities.passage]]
+  kanji = "忙しいので、今日は休みます。"
+  hiragana = "いそがしいので、きょうはやすみます。"
+  romaji = "tbd"
+  english = "Because I am busy, I will take today off."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "Why can't the person go tomorrow?"
+
+    [activities.questions.line]
+    kanji = "どうして明日は行けませんか。"
+    hiragana = "どうしてあしたはいけませんか。"
+    romaji = "tbd"
+    english = "Why can't they go tomorrow?"
+
+    [[activities.questions.options]]
+    id = "opt-errands"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "用事がある"
+      hiragana = "ようじがある"
+      romaji = "tbd"
+      english = "They have errands"
+
+    [[activities.questions.options]]
+    id = "opt-busy"
+    isCorrect = false
+    feedback = "That's the reason for today."
+
+      [activities.questions.options.choice]
+      kanji = "忙しい"
+      hiragana = "いそがしい"
+      romaji = "tbd"
+      english = "They are busy"
+
+[[activities]]
+id = "n4-84-advice-builder"
+type = "sentence_builder"
+prompt = 'Build_ "You should go to the doctor."'
+solutionTokenIds = [ "isha-ni", "itta-hou-ga", "ii-desu" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "医者に行ったほうがいいです。"
+  hiragana = "いしゃにいったほうがいいです。"
+  romaji = "tbd"
+  english = "You should go to the doctor."
+
+  [[activities.tokens]]
+  id = "isha-ni"
+
+    [activities.tokens.line]
+    kanji = "医者に"
+    hiragana = "いしゃに"
+    romaji = "tbd"
+    english = "to the doctor"
+
+  [[activities.tokens]]
+  id = "itta-hou-ga"
+
+    [activities.tokens.line]
+    kanji = "行ったほうが"
+    hiragana = "いったほうが"
+    romaji = "tbd"
+    english = "[if you] went (advice)"
+
+  [[activities.tokens]]
+  id = "ii-desu"
+
+    [activities.tokens.line]
+    kanji = "いいです。"
+    hiragana = "いいです。"
+    romaji = "tbd"
+    english = "is good."
+
+[[activities]]
+id = "n4-84-request-choice"
+type = "multiple_choice"
+prompt = "Which sentence is a polite request for help?"
+
+  [[activities.options]]
+  id = "request-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "教えてもらえますか。"
+    hiragana = "おしえてもらえますか。"
+    romaji = "tbd"
+    english = "Can you tell me?"
+
+  [[activities.options]]
+  id = "request-distractor-1"
+  isCorrect = false
+  feedback = "This is a direct request, not as soft as 'moraemasu ka'."
+
+    [activities.options.choice]
+    kanji = "教えてください。"
+    hiragana = "おしえてください。"
+    romaji = "tbd"
+    english = "Please tell me."
+
+  [[activities.options]]
+  id = "request-distractor-2"
+  isCorrect = false
+  feedback = "This focuses on ability, not asking for a favor."
+
+    [activities.options.choice]
+    kanji = "教えることができますか。"
+    hiragana = "おしえることができますか。"
+    romaji = "tbd"
+    english = "Are you able to tell me?"
+
+[[activities]]
+id = "n4-84-apology-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle: 'Please apologize [for] the mistake.'"
+
+  [activities.target]
+  kanji = "間違いを謝ってください。"
+  hiragana = "まちがいをあやまってください。"
+  romaji = "tbd"
+  english = "Please apologize for the mistake."
+
+  [activities.beforeGap]
+  kanji = "間違い"
+  hiragana = "まちがい"
+  romaji = "tbd"
+  english = "mistake"
+
+  [activities.afterGap]
+  kanji = "を謝ってください。"
+  hiragana = "をあやまってください。"
+  romaji = "tbd"
+  english = "please apologize for."
+
+  [[activities.choices]]
+  id = "n4-84-sniper-0"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "Correct! を marks the mistake as the object of the apology."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-84-sniper-1"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-84-convenience-builder"
+type = "sentence_builder"
+prompt = 'Build_ "It is inconvenient."'
+solutionTokenIds = [ "tsugou-ga", "warui-desu" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "都合が悪いです。"
+  hiragana = "つごうがわるいです。"
+  romaji = "tbd"
+  english = "It is inconvenient."
+
+  [[activities.tokens]]
+  id = "tsugou-ga"
+
+    [activities.tokens.line]
+    kanji = "都合が"
+    hiragana = "つごうが"
+    romaji = "tbd"
+    english = "convenience (subject)"
+
+  [[activities.tokens]]
+  id = "warui-desu"
+
+    [activities.tokens.line]
+    kanji = "悪いです。"
+    hiragana = "わるいです。"
+    romaji = "tbd"
+    english = "is bad."
+
+[[activities]]
+id = "n4-84-invite-choice"
+type = "multiple_choice"
+prompt = "Which sentence is an invitation?"
+
+  [[activities.options]]
+  id = "invite-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "一緒に食べませんか。"
+    hiragana = "いっしょにたべませんか。"
+    romaji = "tbd"
+    english = "Why don't we eat together?"
+
+  [[activities.options]]
+  id = "invite-distractor-1"
+  isCorrect = false
+  feedback = "This is a statement of fact."
+
+    [activities.options.choice]
+    kanji = "一緒に食べます。"
+    hiragana = "いっしょにたべます。"
+    romaji = "tbd"
+    english = "I will eat together."
+
+  [[activities.options]]
+  id = "invite-distractor-2"
+  isCorrect = false
+  feedback = "This is a suggestion, but 'masen ka' is a more common invitation form."
+
+    [activities.options.choice]
+    kanji = "一緒に食べましょう。"
+    hiragana = "いっしょにたべましょう。"
+    romaji = "tbd"
+    english = "Let's eat together."
+
+[[grammarDetails]]
+pattern = "～ので (reason), ～てもらえますか (request), ～ほうがいい (advice)"
+meaning = "because..., can you..., you should..."
+
+  [grammarDetails.example]
+  kanji = "忙しいので、行けません。"
+  hiragana = "いそがしいので、いけません。"
+  romaji = "tbd"
+  english = "Because I am busy, I cannot go."
+
+[[practiceLines]]
+kanji = "忙しいので、行けません。"
+hiragana = "いそがしいので、いけません。"
+romaji = "tbd"
+english = "Because I am busy, I cannot go."
+
+[[practiceLines]]
+kanji = "手伝ってもらえますか。"
+hiragana = "てつだってもらえますか。"
+romaji = "tbd"
+english = "Can you help me?"
+
+[[practiceLines]]
+kanji = "病院に行ったほうがいいです。"
+hiragana = "びょういんにいったほうがいいです。"
+romaji = "tbd"
+english = "You should go to the hospital."
+
+[[practiceLines]]
+kanji = "用事があるので、断ります。"
+hiragana = "ようじがあるので、ことわります。"
+romaji = "tbd"
+english = "Because I have errands, I will decline."
+
+[[practiceLines]]
+kanji = "相談したいんですが。"
+hiragana = "そうだんしたいんですが。"
+romaji = "tbd"
+english = "I'd like to consult you..."
+
+[[practiceLines]]
+kanji = "謝ってください。"
+hiragana = "あやまってください。"
+romaji = "tbd"
+english = "Please apologize."
+
+[[practiceLines]]
+kanji = "都合が悪いです。"
+hiragana = "つごうがわるいです。"
+romaji = "tbd"
+english = "It is inconvenient."
+
+[[practiceLines]]
+kanji = "理由を教えてください。"
+hiragana = "りゆうをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the reason."
+
+[[practiceLines]]
+kanji = "誘ってもらいました。"
+hiragana = "さそってもらいました。"
+romaji = "tbd"
+english = "I was invited."
+
+[[practiceLines]]
+kanji = "早めに連絡したほうがいいです。"
+hiragana = "はやめにれんらくしたほうがいいです。"
+romaji = "tbd"
+english = "You should contact [them] early."

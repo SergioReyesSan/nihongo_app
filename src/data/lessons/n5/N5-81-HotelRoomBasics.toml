@@ -1,0 +1,512 @@
+id = "N5-81"
+level = "N5"
+title = "Hotel Room Basics (ホテルの部屋)"
+scenario = "You are booking a hotel room and discussing basic room features."
+canDoStatements = [
+  "Express that you have reserved something using (～を予約しました).",
+  "Identify basic hotel amenities."
+]
+culturalNotes = [
+  "In Japan, it is polite to confirm your reservation clearly when arriving at a hotel."
+]
+grammarPoints = [ "～を予約しました" ]
+
+[[vocabulary]]
+kanji = "予約"
+hiragana = "よやく"
+romaji = "yoyaku"
+english = "reservation"
+
+[[vocabulary]]
+kanji = "部屋"
+hiragana = "へや"
+romaji = "heya"
+english = "room"
+
+[[vocabulary]]
+kanji = "鍵"
+hiragana = "かぎ"
+romaji = "kagi"
+english = "key"
+
+[[vocabulary]]
+kanji = "窓"
+hiragana = "まど"
+romaji = "mado"
+english = "window"
+
+[[vocabulary]]
+kanji = "ベッド"
+hiragana = "べっど"
+romaji = "beddo"
+english = "bed"
+
+[[vocabulary]]
+kanji = "荷物"
+hiragana = "にもつ"
+romaji = "nimotsu"
+english = "luggage"
+
+[[vocabulary]]
+kanji = "フロント"
+hiragana = "ふろんと"
+romaji = "furonto"
+english = "front desk"
+
+[[vocabulary]]
+kanji = "名前"
+hiragana = "なまえ"
+romaji = "namae"
+english = "name"
+
+[[vocabulary]]
+kanji = "宿泊"
+hiragana = "しゅくはく"
+romaji = "shukuhaku"
+english = "stay/accommodation"
+
+[[vocabulary]]
+kanji = "予約"
+hiragana = "よやく"
+romaji = "yoyaku"
+english = "reservation"
+
+[[activities]]
+id = "n5-81-reserve-choice"
+type = "multiple_choice"
+prompt = "Which one means (I reserved a room)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct! (を) marks the object being reserved."
+
+    [activities.options.choice]
+    kanji = "部屋を予約しました。"
+    hiragana = "へやをよやくしました。"
+    romaji = "heya wo yoyaku shimashita."
+    english = "I reserved a room."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect particle. (を) should be used for the object."
+
+    [activities.options.choice]
+    kanji = "部屋が予約しました。"
+    hiragana = "へやがよやくしました。"
+    romaji = "heya ga yoyaku shimashita."
+    english = "A room reserved."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is present tense, not past tense."
+
+    [activities.options.choice]
+    kanji = "部屋を予約します。"
+    hiragana = "へやをよやくします。"
+    romaji = "heya wo yoyaku shimasu."
+    english = "I reserve a room."
+
+[[activities]]
+id = "n5-81-hotel-builder"
+type = "sentence_builder"
+prompt = "Build (I reserved a hotel)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "ホテルを予約しました。"
+  hiragana = "ほてるをよやくしました。"
+  romaji = "hoteru wo yoyaku shimashita."
+  english = "I reserved a hotel."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "ホテルを"
+    hiragana = "ほてるを"
+    romaji = "hoteru wo"
+    english = "hotel (object marker)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "予約しました。"
+    hiragana = "よやくしました。"
+    romaji = "yoyaku shimashita."
+    english = "reserved."
+
+[[activities]]
+id = "n5-81-name-particle"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (I reserved a room under my name). (Simplified to (I reserved a name).)"
+
+  [activities.target]
+  kanji = "名前を予約しました。"
+  hiragana = "なまえをよやくしました。"
+  romaji = "namae wo yoyaku shimashita."
+  english = "I reserved a name."
+
+  [activities.beforeGap]
+  kanji = "名前"
+  hiragana = "なまえ"
+  romaji = "namae"
+  english = "name"
+
+  [activities.afterGap]
+  kanji = "予約しました。"
+  hiragana = "よやくしました。"
+  romaji = "yoyaku shimashita."
+  english = "reserved."
+
+  [[activities.choices]]
+  id = "n5-81-p1-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を (o) marks the object of reservation."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-81-p1-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-81-p1-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に (ni) marks destination."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-81-luggage-choice"
+type = "multiple_choice"
+prompt = "Which one means (I reserved luggage)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "荷物を予約しました。"
+    hiragana = "にもつをよやくしました。"
+    romaji = "nimotsu wo yoyaku shimashita."
+    english = "I reserved luggage."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect particle."
+
+    [activities.options.choice]
+    kanji = "荷物が予約しました。"
+    hiragana = "にもつがよやくしました。"
+    romaji = "nimotsu ga yoyaku shimashita."
+    english = "Luggage reserved."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is present tense."
+
+    [activities.options.choice]
+    kanji = "荷物を予約します。"
+    hiragana = "にもつをよやくします。"
+    romaji = "nimotsu wo yoyaku shimasu."
+    english = "I reserve luggage."
+
+[[activities]]
+id = "n5-81-bed-builder"
+type = "sentence_builder"
+prompt = "Build (I reserved a bed)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "ベッドを予約しました。"
+  hiragana = "べっどをよやくしました。"
+  romaji = "beddo wo yoyaku shimashita."
+  english = "I reserved a bed."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "ベッドを"
+    hiragana = "べっどを"
+    romaji = "beddo wo"
+    english = "bed (object marker)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "予約しました。"
+    hiragana = "よやくしました。"
+    romaji = "yoyaku shimashita."
+    english = "reserved."
+
+[[activities]]
+id = "n5-81-window-choice"
+type = "multiple_choice"
+prompt = "Which one means (I reserved a window)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "窓を予約しました。"
+    hiragana = "まどをよやくしました。"
+    romaji = "mado wo yoyaku shimashita."
+    english = "I reserved a window."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect particle."
+
+    [activities.options.choice]
+    kanji = "窓が予約しました。"
+    hiragana = "まどがよやくしました。"
+    romaji = "mado ga yoyaku shimashita."
+    english = "A window reserved."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is present tense."
+
+    [activities.options.choice]
+    kanji = "窓を予約します。"
+    hiragana = "まどをよやくします。"
+    romaji = "mado wo yoyaku shimasu."
+    english = "I reserve a window."
+
+[[activities]]
+id = "n5-81-key-particle"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (I reserved a key)."
+
+  [activities.target]
+  kanji = "鍵を予約しました。"
+  hiragana = "かぎをよやくしました。"
+  romaji = "kagi wo yoyaku shimashita."
+  english = "I reserved a key."
+
+  [activities.beforeGap]
+  kanji = "鍵"
+  hiragana = "かぎ"
+  romaji = "kagi"
+  english = "key"
+
+  [activities.afterGap]
+  kanji = "予約しました。"
+  hiragana = "よやくしました。"
+  romaji = "yoyaku shimashita."
+  english = "reserved."
+
+  [[activities.choices]]
+  id = "n5-81-p2-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-81-p2-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-81-p2-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に (ni) marks destination."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-81-accommodation-builder"
+type = "sentence_builder"
+prompt = "Build (I reserved accommodation)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "宿泊を予約しました。"
+  hiragana = "しゅくはくをよやくしました。"
+  romaji = "shukuhaku wo yoyaku shimashita."
+  english = "I reserved accommodation."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "宿泊を"
+    hiragana = "しゅくはくを"
+    romaji = "shukuhaku wo"
+    english = "accommodation (object marker)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "予約しました。"
+    hiragana = "よやくしました。"
+    romaji = "yoyaku shimashita."
+    english = "reserved."
+
+[[activities]]
+id = "n5-81-front-choice"
+type = "multiple_choice"
+prompt = "Which one means (I reserved the front desk)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "フロントを予約しました。"
+    hiragana = "ふろんとをよやくしました。"
+    romaji = "furonto wo yoyaku shimashita."
+    english = "I reserved the front desk."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This means the desk did the reserving."
+
+    [activities.options.choice]
+    kanji = "フロントが予約しました。"
+    hiragana = "ふろんとがよやくしました。"
+    romaji = "furonto ga yoyaku shimashita."
+    english = "The front desk reserved."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is present tense."
+
+    [activities.options.choice]
+    kanji = "フロントを予約します。"
+    hiragana = "ふろんとをよやくします。"
+    romaji = "furonto wo yoyaku shimasu."
+    english = "I reserve the front desk."
+
+[[activities]]
+id = "n5-81-room-builder"
+type = "sentence_builder"
+prompt = "Build (I reserved a room)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "部屋を予約しました。"
+  hiragana = "へやをよやくしました。"
+  romaji = "heya wo yoyaku shimashita."
+  english = "I reserved a room."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "部屋を"
+    hiragana = "へやを"
+    romaji = "heya wo"
+    english = "room (object marker)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "予約しました。"
+    hiragana = "よやくしました。"
+    romaji = "yoyaku shimashita."
+    english = "reserved."
+
+[[grammarDetails]]
+pattern = "(Noun) + を予約しました"
+meaning = "I reserved (Noun)."
+
+  [grammarDetails.example]
+  kanji = "ホテルを予約しました。"
+  hiragana = "ほてるをよやくしました。"
+  romaji = "hoteru wo yoyaku shimashita."
+  english = "I reserved a hotel."
+
+[[practiceLines]]
+kanji = "部屋を予約しました。"
+hiragana = "へやをよやくしました。"
+romaji = "heya wo yoyaku shimashita."
+english = "I reserved a room."
+
+[[practiceLines]]
+kanji = "ホテルを予約しました。"
+hiragana = "ほてるをよやくしました。"
+romaji = "hoteru wo yoyaku shimashita."
+english = "I reserved a hotel."
+
+[[practiceLines]]
+kanji = "鍵を予約しました。"
+hiragana = "かぎをよやくしました。"
+romaji = "kagi wo yoyaku shimashita."
+english = "I reserved a key."
+
+[[practiceLines]]
+kanji = "名前を予約しました。"
+hiragana = "なまえをよやくしました。"
+romaji = "namae wo yoyaku shimashita."
+english = "I reserved a name."
+
+[[practiceLines]]
+kanji = "荷物を予約しました。"
+hiragana = "にもつをよやくしました。"
+romaji = "nimotsu wo yoyaku shimashita."
+english = "I reserved luggage."
+
+[[practiceLines]]
+kanji = "ベッドを予約しました。"
+hiragana = "べっどをよやくしました。"
+romaji = "beddo wo yoyaku shimashita."
+english = "I reserved a bed."
+
+[[practiceLines]]
+kanji = "窓を予約しました。"
+hiragana = "まどをよやくしました。"
+romaji = "mado wo yoyaku shimashita."
+english = "I reserved a window."
+
+[[practiceLines]]
+kanji = "宿泊を予約しました。"
+hiragana = "しゅくはくをよやくしました。"
+romaji = "shukuhaku wo yoyaku shimashita."
+english = "I reserved accommodation."
+
+[[practiceLines]]
+kanji = "フロントを予約しました。"
+hiragana = "ふろんとをよやくしました。"
+romaji = "furonto wo yoyaku shimashita."
+english = "I reserved the front desk."
+
+[[practiceLines]]
+kanji = "部屋を予約しました。"
+hiragana = "へやをよやくしました。"
+romaji = "heya wo yoyaku shimashita."
+english = "I reserved a room."

@@ -1,0 +1,567 @@
+id = "N4-50"
+level = "N4"
+title = "Expressing Intentions (～つもりです)"
+scenario = "Discussing personal intentions and plans for the future, such as what you intend to do during your next vacation or after graduation."
+canDoStatements = [
+  "Express an intention to do something using ～つもりです.",
+  "Talk about your future plans and goals."
+]
+culturalNotes = [
+  "～つもりです expresses a personal intention that the speaker has already decided on. For more formal, scheduled plans, ～予定です (yotei desu) is often used instead."
+]
+grammarPoints = [ "～つもりです" ]
+
+[[vocabulary]]
+kanji = "つもり"
+hiragana = "つもり"
+romaji = "tbd"
+english = "intention"
+
+[[vocabulary]]
+kanji = "予定"
+hiragana = "よてい"
+romaji = "tbd"
+english = "plan/schedule"
+
+[[vocabulary]]
+kanji = "来月"
+hiragana = "らいげつ"
+romaji = "tbd"
+english = "next month"
+
+[[vocabulary]]
+kanji = "来年"
+hiragana = "らいねん"
+romaji = "tbd"
+english = "next year"
+
+[[vocabulary]]
+kanji = "旅行"
+hiragana = "りょこう"
+romaji = "tbd"
+english = "travel"
+
+[[vocabulary]]
+kanji = "勉強"
+hiragana = "べんきょう"
+romaji = "tbd"
+english = "study"
+
+[[vocabulary]]
+kanji = "結婚"
+hiragana = "けっこん"
+romaji = "tbd"
+english = "marriage"
+
+[[vocabulary]]
+kanji = "仕事"
+hiragana = "しごと"
+romaji = "tbd"
+english = "work"
+
+[[vocabulary]]
+kanji = "辞める"
+hiragana = "やめる"
+romaji = "tbd"
+english = "to quit"
+
+[[vocabulary]]
+kanji = "買う"
+hiragana = "かう"
+romaji = "tbd"
+english = "to buy"
+
+[[vocabulary]]
+kanji = "休む"
+hiragana = "やすむ"
+romaji = "tbd"
+english = "to rest/take a day off"
+
+[[vocabulary]]
+kanji = "会う"
+hiragana = "あう"
+romaji = "tbd"
+english = "to meet"
+
+[[vocabulary]]
+kanji = "読む"
+hiragana = "よむ"
+romaji = "tbd"
+english = "to read"
+
+[[vocabulary]]
+kanji = "泳ぐ"
+hiragana = "およぐ"
+romaji = "tbd"
+english = "to swim"
+
+[[vocabulary]]
+kanji = "帰る"
+hiragana = "かえる"
+romaji = "tbd"
+english = "to return/go home"
+
+[[activities]]
+id = "n4-50-intention-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I intend to go to Japan next month."'
+solutionTokenIds = [ "raigetsu-nihon-iku", "tsumori-desu" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "来月、日本へ行くつもりです。"
+  hiragana = "らいげつ、にほんへいくつもりです。"
+  romaji = "tbd"
+  english = "I intend to go to Japan next month."
+
+  [[activities.tokens]]
+  id = "raigetsu-nihon-iku"
+
+    [activities.tokens.line]
+    kanji = "来月、日本へ行く"
+    hiragana = "らいげつ、にほんへいく"
+    romaji = "tbd"
+    english = "next month, go to Japan"
+
+  [[activities.tokens]]
+  id = "tsumori-desu"
+
+    [activities.tokens.line]
+    kanji = "つもりです。"
+    hiragana = "つもりです。"
+    romaji = "tbd"
+    english = "intend to."
+
+[[activities]]
+id = "n4-50-plan-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I intend to study every day'?"
+
+  [[activities.options]]
+  id = "n4-50-plan-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "毎日、勉強するつもりです。"
+    hiragana = "まいにち、べんきょうするつもりです。"
+    romaji = "tbd"
+    english = "I intend to study every day."
+
+  [[activities.options]]
+  id = "n4-50-plan-distractor-1"
+  isCorrect = false
+  feedback = "This is a statement of fact, not an intention."
+
+    [activities.options.choice]
+    kanji = "毎日、勉強します。"
+    hiragana = "まいにち、べんきょうします。"
+    romaji = "tbd"
+    english = "I study every day."
+
+  [[activities.options]]
+  id = "n4-50-plan-distractor-2"
+  isCorrect = false
+  feedback = "This is a past desire, not an intention."
+
+    [activities.options.choice]
+    kanji = "毎日、勉強したかったです。"
+    hiragana = "まいにち、べんきょうしたかったです。"
+    romaji = "tbd"
+    english = "I wanted to study every day."
+
+[[activities]]
+id = "n4-50-intention-sniper"
+type = "particle_sniper"
+prompt = "Select the correct part of the sentence for 'intend to'."
+
+  [activities.target]
+  kanji = "来年、結婚するつもりです。"
+  hiragana = "らいねん、けっこんするつもりです。"
+  romaji = "tbd"
+  english = "I intend to get married next year."
+
+  [activities.beforeGap]
+  kanji = "来年、結婚する"
+  hiragana = "らいねん、けっこんする"
+  romaji = "tbd"
+  english = "next year, marry"
+
+  [activities.afterGap]
+  kanji = "つもりです。"
+  hiragana = "つもりです。"
+  romaji = "tbd"
+  english = "intend to."
+
+  [[activities.choices]]
+  id = "n4-50-intention-sniper-0"
+  particle = "つもり"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! ～つもり means 'intention'."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-50-intention-sniper-1"
+  particle = "予定"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "～予定 means 'plan/schedule', which is more formal."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n4-50-intention-sniper-2"
+  particle = "考え"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "～考え means 'thought'."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-50-intention-dialogue"
+type = "dialogue_branch"
+prompt = "Discuss your summer plans."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "A"
+
+    [activities.nodes.line]
+    kanji = "夏休み、何をしますか。"
+    hiragana = "なつやすみ、なにをしますか。"
+    romaji = "natsuyasumi , naniwo shimasuka."
+    english = "What will you do during summer vacation?"
+
+    [[activities.nodes.choices]]
+    id = "choice-travel"
+    feedback = "Sounds fun!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "旅行するつもりです。"
+      hiragana = "りょこうするつもりです。"
+      romaji = "ryokou surutsumoridesu."
+      english = "I intend to travel."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-study"
+    feedback = "That's great!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "日本語を勉強するつもりです。"
+      hiragana = "にほんごをべんきょうするつもりです。"
+      romaji = "nihongo wo benkyou surutsumoridesu."
+      english = "I intend to study Japanese."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "B"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "いいですね。"
+    hiragana = "いいですね。"
+    romaji = "iidesune."
+    english = "That's nice."
+
+[[activities]]
+id = "n4-50-intention-builder-2"
+type = "sentence_builder"
+prompt = 'Build_ "I intend to buy a new car."'
+solutionTokenIds = [ "atarashii-kuruma-kau", "tsumori-desu" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "新しい車を買うつもりです。"
+  hiragana = "あたらしいくるまをかうつもりです。"
+  romaji = "tbd"
+  english = "I intend to buy a new car."
+
+  [[activities.tokens]]
+  id = "atarashii-kuruma-kau"
+
+    [activities.tokens.line]
+    kanji = "新しい車を買う"
+    hiragana = "あたらしいくるまをかう"
+    romaji = "tbd"
+    english = "buy a new car"
+
+  [[activities.tokens]]
+  id = "tsumori-desu"
+
+    [activities.tokens.line]
+    kanji = "つもりです。"
+    hiragana = "つもりです。"
+    romaji = "tbd"
+    english = "intend to."
+
+[[activities]]
+id = "n4-50-plan-reading"
+type = "reading_matrix"
+prompt = "Read the passage and answer the question."
+
+  [[activities.passage]]
+  kanji = "田中さんは来月、結婚するつもりです。"
+  hiragana = "たなかさんはらいげつ、けっこんするつもりです。"
+  romaji = "tbd"
+  english = "Mr. Tanaka intends to get married next month."
+
+  [[activities.passage]]
+  kanji = "とても幸せそうです。"
+  hiragana = "とてもしあわせそうです。"
+  romaji = "tbd"
+  english = "He looks very happy."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "What is Mr. Tanaka's intention?"
+
+    [activities.questions.line]
+    kanji = "田中さんは何をしますか。"
+    hiragana = "たなかさんはなにをしますか。"
+    romaji = "tbd"
+    english = "What will Mr. Tanaka do?"
+
+    [[activities.questions.options]]
+    id = "opt-marriage"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "結婚する"
+      hiragana = "けっこんする"
+      romaji = "tbd"
+      english = "to get married"
+
+    [[activities.questions.options]]
+    id = "opt-travel"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "旅行する"
+      hiragana = "りょこうする"
+      romaji = "tbd"
+      english = "to travel"
+
+    [[activities.questions.options]]
+    id = "opt-study"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "勉強する"
+      hiragana = "べんきょうする"
+      romaji = "tbd"
+      english = "to study"
+
+[[activities]]
+id = "n4-50-intention-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I intend to quit my job'?"
+
+  [[activities.options]]
+  id = "n4-50-intention-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "仕事を辞めるつもりです。"
+    hiragana = "しごとをやめるつもりです。"
+    romaji = "tbd"
+    english = "I intend to quit my job."
+
+  [[activities.options]]
+  id = "n4-50-intention-distractor-1"
+  isCorrect = false
+  feedback = "This is a past action, not an intention."
+
+    [activities.options.choice]
+    kanji = "仕事を辞めました。"
+    hiragana = "しごとをやめました。"
+    romaji = "tbd"
+    english = "I quit my job."
+
+  [[activities.options]]
+  id = "n4-50-intention-distractor-2"
+  isCorrect = false
+  feedback = "This is a simple future/habitual statement, not expressing intention."
+
+    [activities.options.choice]
+    kanji = "仕事を辞めます。"
+    hiragana = "しごとをやめます。"
+    romaji = "tbd"
+    english = "I will quit my job."
+
+[[activities]]
+id = "n4-50-intention-builder-3"
+type = "sentence_builder"
+prompt = 'Build_ "I intend to meet my friend."'
+solutionTokenIds = [ "tomodachi-au", "tsumori-desu" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "友達に会うつもりです。"
+  hiragana = "ともだちにあうつもりです。"
+  romaji = "tbd"
+  english = "I intend to meet my friend."
+
+  [[activities.tokens]]
+  id = "tomodachi-au"
+
+    [activities.tokens.line]
+    kanji = "友達に会う"
+    hiragana = "ともだちにあう"
+    romaji = "tbd"
+    english = "meet friend"
+
+  [[activities.tokens]]
+  id = "tsumori-desu"
+
+    [activities.tokens.line]
+    kanji = "つもりです。"
+    hiragana = "つもりです。"
+    romaji = "tbd"
+    english = "intend to."
+
+[[activities]]
+id = "n4-50-intention-builder-4"
+type = "sentence_builder"
+prompt = 'Build_ "I intend to read a book."'
+solutionTokenIds = [ "hon-yomu", "tsumori-desu" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "本を読むつもりです。"
+  hiragana = "ほんをよむつもりです。"
+  romaji = "tbd"
+  english = "I intend to read a book."
+
+  [[activities.tokens]]
+  id = "hon-yomu"
+
+    [activities.tokens.line]
+    kanji = "本を読む"
+    hiragana = "ほんをよむ"
+    romaji = "tbd"
+    english = "read a book"
+
+  [[activities.tokens]]
+  id = "tsumori-desu"
+
+    [activities.tokens.line]
+    kanji = "つもりです。"
+    hiragana = "つもりです。"
+    romaji = "tbd"
+    english = "intend to."
+
+[[activities]]
+id = "n4-50-intention-builder-5"
+type = "sentence_builder"
+prompt = 'Build_ "I intend to swim."'
+solutionTokenIds = [ "oyogu", "tsumori-desu" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "泳ぐつもりです。"
+  hiragana = "およぐつもりです。"
+  romaji = "tbd"
+  english = "I intend to swim."
+
+  [[activities.tokens]]
+  id = "oyogu"
+
+    [activities.tokens.line]
+    kanji = "泳ぐ"
+    hiragana = "およぐ"
+    romaji = "tbd"
+    english = "swim"
+
+  [[activities.tokens]]
+  id = "tsumori-desu"
+
+    [activities.tokens.line]
+    kanji = "つもりです。"
+    hiragana = "つもりです。"
+    romaji = "tbd"
+    english = "intend to."
+
+[[grammarDetails]]
+pattern = "～つもりです"
+meaning = "Indicates an intention to do an action (intend to...)."
+
+  [grammarDetails.example]
+  kanji = "来月、日本へ行くつもりです。"
+  hiragana = "らいげつ、にほんへいくつもりです。"
+  romaji = "tbd"
+  english = "I intend to go to Japan next month."
+
+[[practiceLines]]
+kanji = "来月、日本へ行くつもりです。"
+hiragana = "らいげつ、にほんへいくつもりです。"
+romaji = "tbd"
+english = "I intend to go to Japan next month."
+
+[[practiceLines]]
+kanji = "夏休みに、旅行するつもりです。"
+hiragana = "なつやすみに、りょこうするつもりです。"
+romaji = "tbd"
+english = "I intend to travel during summer vacation."
+
+[[practiceLines]]
+kanji = "毎日、勉強するつもりです。"
+hiragana = "まいにち、べんきょうするつもりです。"
+romaji = "tbd"
+english = "I intend to study every day."
+
+[[practiceLines]]
+kanji = "来年、結婚するつもりです。"
+hiragana = "らいねん、けっこんするつもりです。"
+romaji = "tbd"
+english = "I intend to get married next year."
+
+[[practiceLines]]
+kanji = "仕事を辞めるつもりです。"
+hiragana = "しごとをやめるつもりです。"
+romaji = "tbd"
+english = "I intend to quit my job."
+
+[[practiceLines]]
+kanji = "新しい車を買うつもりです。"
+hiragana = "あたらしいくるまをかうつもりです。"
+romaji = "tbd"
+english = "I intend to buy a new car."
+
+[[practiceLines]]
+kanji = "週末は家で休むつもりです。"
+hiragana = "しゅうまつはいえでやすむつもりです。"
+romaji = "tbd"
+english = "I intend to rest at home this weekend."
+
+[[practiceLines]]
+kanji = "友達に会うつもりです。"
+hiragana = "ともだちにあうつもりです。"
+romaji = "tbd"
+english = "I intend to meet my friend."
+
+[[practiceLines]]
+kanji = "日本語を話せるようになるつもりです。"
+hiragana = "にほんごをはなせるようになるつもりです。"
+romaji = "tbd"
+english = "I intend to become able to speak Japanese."
+
+[[practiceLines]]
+kanji = "会社に帰るつもりです。"
+hiragana = "かいしゃにかえるつもりです。"
+romaji = "tbd"
+english = "I intend to return to the company."

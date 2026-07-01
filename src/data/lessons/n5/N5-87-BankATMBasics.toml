@@ -1,0 +1,521 @@
+id = "N5-87"
+level = "N5"
+title = "Bank ATM Basics (ATMの基本)"
+scenario = "You are at an ATM or a bank to handle your money."
+canDoStatements = [
+  "Withdraw money from an ATM.",
+  "Talk about bank accounts and cards."
+]
+culturalNotes = [
+  "ATMs in Japan are widely available and can be used at many convenience stores, not just banks."
+]
+grammarPoints = [ "～でお金を出します" ]
+
+[[vocabulary]]
+kanji = "銀行"
+hiragana = "ぎんこう"
+romaji = "ginkou"
+english = "bank"
+
+[[vocabulary]]
+kanji = "お金"
+hiragana = "おかね"
+romaji = "o kin"
+english = "money"
+
+[[vocabulary]]
+kanji = "出します"
+hiragana = "だします"
+romaji = "dashi masu"
+english = "to take out / withdraw"
+
+[[vocabulary]]
+kanji = "ATM"
+hiragana = "えーてぃーえむ"
+romaji = "ATM"
+english = "ATM"
+
+[[vocabulary]]
+kanji = "通帳"
+hiragana = "つうちょう"
+romaji = "tsuuchou"
+english = "bankbook"
+
+[[vocabulary]]
+kanji = "暗証番号"
+hiragana = "あんしょうばんごう"
+romaji = "anshoubangou"
+english = "PIN"
+
+[[vocabulary]]
+kanji = "口座"
+hiragana = "こうざ"
+romaji = "kouza"
+english = "account"
+
+[[vocabulary]]
+kanji = "現金"
+hiragana = "げんきん"
+romaji = "genkin"
+english = "cash"
+
+[[vocabulary]]
+kanji = "窓口"
+hiragana = "まどぐち"
+romaji = "madoguchi"
+english = "counter"
+
+[[vocabulary]]
+kanji = "カード"
+hiragana = "かーど"
+romaji = "kaado"
+english = "card"
+
+[[activities]]
+id = "n5-87-atm-choice"
+type = "multiple_choice"
+prompt = "Which one means (I will withdraw money at the ATM)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "ATMでお金を出します。"
+    hiragana = "えーてぃーえむでおかねをだします。"
+    romaji = "ATM deo kin wo dashi masu."
+    english = "I will withdraw money at the ATM."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is a statement of existence."
+
+    [activities.options.choice]
+    kanji = "ATMにお金があります。"
+    hiragana = "えーてぃーえむにおかねがあります。"
+    romaji = "ATM nio kin gaarimasu."
+    english = "There is money in the ATM."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is incorrect."
+
+    [activities.options.choice]
+    kanji = "ATMにお金をします。"
+    hiragana = "えーてぃーえむにおかねをします。"
+    romaji = "ATM nio kin woshimasu."
+    english = "(Incorrect grammar)"
+
+[[activities]]
+id = "n5-87-money-builder"
+type = "sentence_builder"
+prompt = "Build (I will withdraw cash)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "現金を出します。"
+  hiragana = "げんきんをだします。"
+  romaji = "genkin wo dashi masu."
+  english = "I will withdraw cash."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "現金を"
+    hiragana = "げんきんを"
+    romaji = "genkin wo"
+    english = "cash (object marker)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "出します。"
+    hiragana = "だします。"
+    romaji = "dashi masu."
+    english = "to take out."
+
+[[activities]]
+id = "n5-87-bank-particle"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (I will go to the bank)."
+
+  [activities.target]
+  kanji = "銀行へ行きます。"
+  hiragana = "ぎんこうへいきます。"
+  romaji = "ginkou he iki masu."
+  english = "I will go to the bank."
+
+  [activities.beforeGap]
+  kanji = "銀行"
+  hiragana = "ぎんこう"
+  romaji = "ginkou"
+  english = "bank"
+
+  [activities.afterGap]
+  kanji = "行きます。"
+  hiragana = "いきます。"
+  romaji = "iki masu."
+  english = "to go."
+
+  [[activities.choices]]
+  id = "n5-87-p1-0"
+  particle = "へ"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "へ (e) marks the direction/destination."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-87-p1-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-87-p1-2"
+  particle = "で"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "で (de) marks the place of action."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-87-account-choice"
+type = "multiple_choice"
+prompt = "Which one means (I will make an account)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "口座を作ります。"
+    hiragana = "こうざをつくります。"
+    romaji = "kouza wo tsukuri masu."
+    english = "I will make an account."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is (There is an account)."
+
+    [activities.options.choice]
+    kanji = "口座があります。"
+    hiragana = "こうざがあります。"
+    romaji = "kouza gaarimasu."
+    english = "There is an account."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is incorrect."
+
+    [activities.options.choice]
+    kanji = "口座をします。"
+    hiragana = "こうざをします。"
+    romaji = "kouza woshimasu."
+    english = "I will do an account."
+
+[[activities]]
+id = "n5-87-card-builder"
+type = "sentence_builder"
+prompt = "Build (I will use a card)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "カードを使います。"
+  hiragana = "かーどをつかいます。"
+  romaji = "kaado wo tsukai masu."
+  english = "I will use a card."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "カードを"
+    hiragana = "かーどを"
+    romaji = "kaado wo"
+    english = "card (object marker)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "使います。"
+    hiragana = "つかいます。"
+    romaji = "tsukai masu."
+    english = "to use."
+
+[[activities]]
+id = "n5-87-pin-particle"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (I will enter the PIN)."
+
+  [activities.target]
+  kanji = "暗証番号を入れます。"
+  hiragana = "あんしょうばんごうをいれます。"
+  romaji = "anshoubangou wo ire masu."
+  english = "I will enter the PIN."
+
+  [activities.beforeGap]
+  kanji = "暗証番号"
+  hiragana = "あんしょうばんごう"
+  romaji = "anshoubangou"
+  english = "PIN"
+
+  [activities.afterGap]
+  kanji = "を入れます。"
+  hiragana = "をいれます。"
+  romaji = "wo ire masu."
+  english = "enter (object marker)"
+
+  [[activities.choices]]
+  id = "n5-87-p2-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を (o) marks the object being entered."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-87-p2-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-87-p2-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に (ni) marks destination."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-87-cash-choice"
+type = "multiple_choice"
+prompt = "Which one means (There is no money)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "お金がありません。"
+    hiragana = "おかねがありません。"
+    romaji = "o kin gaarimasen."
+    english = "There is no money."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is (There is money)."
+
+    [activities.options.choice]
+    kanji = "お金があります。"
+    hiragana = "おかねがあります。"
+    romaji = "o kin gaarimasu."
+    english = "There is money."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is incorrect."
+
+    [activities.options.choice]
+    kanji = "お金をします。"
+    hiragana = "おかねをします。"
+    romaji = "o kin woshimasu."
+    english = "(Incorrect grammar)"
+
+[[activities]]
+id = "n5-87-counter-builder"
+type = "sentence_builder"
+prompt = "Build (I will talk at the counter)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "窓口で話します。"
+  hiragana = "まどぐちではなします。"
+  romaji = "madoguchi de hanashi masu."
+  english = "I will talk at the counter."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "窓口で"
+    hiragana = "まどぐちで"
+    romaji = "madoguchi de"
+    english = "counter (location marker)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "話します。"
+    hiragana = "はなします。"
+    romaji = "hanashi masu."
+    english = "to talk."
+
+[[activities]]
+id = "n5-87-bankbook-choice"
+type = "multiple_choice"
+prompt = "Which one means (Where is the bankbook)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "通帳はどこですか。"
+    hiragana = "つうちょうはどこですか。"
+    romaji = "tsuuchou hadokodesuka."
+    english = "Where is the bankbook?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is (There is a bankbook)."
+
+    [activities.options.choice]
+    kanji = "通帳があります。"
+    hiragana = "つうちょうがあります。"
+    romaji = "tsuuchou gaarimasu."
+    english = "There is a bankbook."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is incorrect."
+
+    [activities.options.choice]
+    kanji = "通帳をします。"
+    hiragana = "つうちょうをします。"
+    romaji = "tsuuchou woshimasu."
+    english = "I will do a bankbook."
+
+[[activities]]
+id = "n5-87-atm-builder"
+type = "sentence_builder"
+prompt = "Build (I will withdraw money at the ATM)."
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Perfect!"
+
+  [activities.target]
+  kanji = "ATMでお金を出します。"
+  hiragana = "えーてぃーえむでおかねをだします。"
+  romaji = "ATM deo kin wo dashi masu."
+  english = "I will withdraw money at the ATM."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "ATMで"
+    hiragana = "えーてぃーえむで"
+    romaji = "ATM de"
+    english = "ATM (location marker)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "お金を"
+    hiragana = "おかねを"
+    romaji = "o kin wo"
+    english = "money (object marker)"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "出します。"
+    hiragana = "だします。"
+    romaji = "dashi masu."
+    english = "to take out."
+
+[[grammarDetails]]
+pattern = "(Place) + で + (Noun) + を + 出します"
+meaning = "To take out (Noun) at (Place)."
+
+  [grammarDetails.example]
+  kanji = "ATMでお金を出します。"
+  hiragana = "えーてぃーえむでおかねをだします。"
+  romaji = "ATM deo kin wo dashi masu."
+  english = "I will withdraw money at the ATM."
+
+[[practiceLines]]
+kanji = "ATMでお金を出します。"
+hiragana = "えーてぃーえむでおかねをだします。"
+romaji = "ATM deo kin wo dashi masu."
+english = "I will withdraw money at the ATM."
+
+[[practiceLines]]
+kanji = "銀行へ行きます。"
+hiragana = "ぎんこうへいきます。"
+romaji = "ginkou he iki masu."
+english = "I will go to the bank."
+
+[[practiceLines]]
+kanji = "現金を出します。"
+hiragana = "げんきんをだします。"
+romaji = "genkin wo dashi masu."
+english = "I will withdraw cash."
+
+[[practiceLines]]
+kanji = "お金を出します。"
+hiragana = "おかねをだします。"
+romaji = "o kin wo dashi masu."
+english = "I will take out money."
+
+[[practiceLines]]
+kanji = "口座を作ります。"
+hiragana = "こうざをつくります。"
+romaji = "kouza wo tsukuri masu."
+english = "I will make an account."
+
+[[practiceLines]]
+kanji = "カードを使います。"
+hiragana = "かーどをつかいます。"
+romaji = "kaado wo tsukai masu."
+english = "I will use a card."
+
+[[practiceLines]]
+kanji = "通帳はどこですか。"
+hiragana = "つうちょうはどこですか。"
+romaji = "tsuuchou hadokodesuka."
+english = "Where is the bankbook?"
+
+[[practiceLines]]
+kanji = "暗証番号を入れます。"
+hiragana = "あんしょうばんごうをいれます。"
+romaji = "anshoubangou wo ire masu."
+english = "I will enter the PIN."
+
+[[practiceLines]]
+kanji = "窓口で話します。"
+hiragana = "まどぐちではなします。"
+romaji = "madoguchi de hanashi masu."
+english = "I will talk at the counter."
+
+[[practiceLines]]
+kanji = "お金がありません。"
+hiragana = "おかねがありません。"
+romaji = "o kin gaarimasen."
+english = "There is no money."

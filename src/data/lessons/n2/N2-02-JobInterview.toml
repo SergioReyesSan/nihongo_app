@@ -1,0 +1,336 @@
+id = "N2-02"
+level = "N2"
+title = "Corporate Job Interviews (面接対応)"
+scenario = "Formal interview answers about motivation, strengths, weaknesses, and contribution."
+canDoStatements = [
+  "Use formal interview self-reference.",
+  "Avoid applying honorific forms to yourself."
+]
+culturalNotes = [
+  "御社 is typically used for the company in spoken interview contexts."
+]
+grammarPoints = [ "～に際して", "～つつも" ]
+
+[[vocabulary]]
+kanji = "志望動機"
+hiragana = "しぼうどうき"
+romaji = "tbd"
+english = "motivation for applying"
+
+[[vocabulary]]
+kanji = "自己PR"
+hiragana = "じこぴーあーる"
+romaji = "tbd"
+english = "self-promotion"
+
+[[vocabulary]]
+kanji = "強み"
+hiragana = "つよみ"
+romaji = "tbd"
+english = "strength"
+
+[[vocabulary]]
+kanji = "弱み"
+hiragana = "よわみ"
+romaji = "tbd"
+english = "weakness"
+
+[[vocabulary]]
+kanji = "貢献する"
+hiragana = "こうけんする"
+romaji = "tbd"
+english = "contribute"
+
+[[vocabulary]]
+kanji = "経歴"
+hiragana = "けいれき"
+romaji = "tbd"
+english = "career history"
+
+[[activities]]
+id = "n2-interview-motivation-dialogue"
+type = "dialogue_branch"
+prompt = "Answer an interview motivation question."
+openingNodeId = "n2-interview-motivation-dialogue-opening"
+
+  [[activities.nodes]]
+  id = "n2-interview-motivation-dialogue-opening"
+  speaker = "Interviewer"
+
+    [activities.nodes.line]
+    kanji = "志望動機をお聞かせください。"
+    hiragana = "しぼうどうきをおきかせください。"
+    romaji = "shiboudouki woo kika sekudasai."
+    english = "Please tell me your motivation for applying."
+
+    [[activities.nodes.choices]]
+    id = "n2-interview-motivation-dialogue-response-1"
+    feedback = "Strong interview formality with 御社 and おります."
+    nextNodeId = "n2-interview-motivation-dialogue-closing"
+
+      [activities.nodes.choices.response]
+      kanji = "御社の海外事業に貢献したいと考えております。"
+      hiragana = "おんしゃのかいがいじぎょうにこうけんしたいとかんがえております。"
+      romaji = "onsha no kaigai jigyou ni kouken shitaito kangae teorimasu."
+      english = "I hope to contribute to your overseas business."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "n2-interview-motivation-dialogue-response-2"
+    feedback = "参る is humble and should not become honorific with れたい."
+    nextNodeId = "n2-interview-motivation-dialogue-closing"
+
+      [activities.nodes.choices.response]
+      kanji = "貴社に参られたいです。"
+      hiragana = "きしゃにまいられたいです。"
+      romaji = "kisha ni maira retaidesu."
+      english = "I want to humbly-honorifically go to your company."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = -1
+      xp = 0
+
+  [[activities.nodes]]
+  id = "n2-interview-motivation-dialogue-closing"
+  speaker = "Interviewer"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "確認しました。ありがとうございます。"
+    hiragana = "かくにんしました。ありがとうございます。"
+    romaji = "kakuninshi mashita. arigatougozaimasu."
+    english = "I confirmed it. Thank you very much."
+
+[[activities]]
+id = "n2-weakness-dialogue"
+type = "dialogue_branch"
+prompt = "Frame a weakness in an interview."
+openingNodeId = "n2-weakness-dialogue-opening"
+
+  [[activities.nodes]]
+  id = "n2-weakness-dialogue-opening"
+  speaker = "Interviewer"
+
+    [activities.nodes.line]
+    kanji = "弱みについて教えてください。"
+    hiragana = "よわみについておしえてください。"
+    romaji = "yowami nitsuite oshie tekudasai."
+    english = "Please tell me about a weakness."
+
+    [[activities.nodes.choices]]
+    id = "n2-weakness-dialogue-response-1"
+    feedback = "Polite, concrete, and professionally framed."
+    nextNodeId = "n2-weakness-dialogue-closing"
+
+      [activities.nodes.choices.response]
+      kanji = "慎重すぎる点を改善しております。"
+      hiragana = "しんちょうすぎるてんをかいぜんしております。"
+      romaji = "shinchou sugiru ten wo kaizen shiteorimasu."
+      english = "I am improving the point that I can be too cautious."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "n2-weakness-dialogue-response-2"
+    feedback = "This avoids the question and sounds unrealistic."
+    nextNodeId = "n2-weakness-dialogue-closing"
+
+      [activities.nodes.choices.response]
+      kanji = "弱みはございませんでした。"
+      hiragana = "よわみはございませんでした。"
+      romaji = "yowami hagozaimasendeshita."
+      english = "I did not have weaknesses."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = -1
+      xp = 0
+
+  [[activities.nodes]]
+  id = "n2-weakness-dialogue-closing"
+  speaker = "Interviewer"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "確認しました。ありがとうございます。"
+    hiragana = "かくにんしました。ありがとうございます。"
+    romaji = "kakuninshi mashita. arigatougozaimasu."
+    english = "I confirmed it. Thank you very much."
+
+[[activities]]
+id = "n2-interview-ni-saishite-particle"
+type = "particle_sniper"
+prompt = "Choose the particle in に際して."
+
+  [activities.target]
+  kanji = "面接に際して資料を準備しました。"
+  hiragana = "めんせつにさいしてしりょうをじゅんびしました。"
+  romaji = "tbd"
+  english = "I prepared materials for the occasion of the interview."
+
+  [activities.beforeGap]
+  kanji = "面接"
+  hiragana = "めんせつ"
+  romaji = "tbd"
+  english = "interview"
+
+  [activities.afterGap]
+  kanji = "際して資料を準備しました。"
+  hiragana = "さいしてしりょうをじゅんびしました。"
+  romaji = "tbd"
+  english = "on the occasion, prepared materials"
+
+  [[activities.choices]]
+  id = "n2-interview-ni-saishite-particle-choice-0"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "に際して is the set phrase for “on the occasion of.”"
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n2-interview-ni-saishite-particle-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を際して is not the pattern."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n2-interview-ni-saishite-particle-choice-2"
+  particle = "で"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "で does not form this expression."
+  feedback = "N/A"
+
+[[activities]]
+id = "n2-strength-de-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for contributing by a strength."
+
+  [activities.target]
+  kanji = "強みで貢献します。"
+  hiragana = "つよみでこうけんします。"
+  romaji = "tbd"
+  english = "I will contribute with my strength."
+
+  [activities.beforeGap]
+  kanji = "強み"
+  hiragana = "つよみ"
+  romaji = "tbd"
+  english = "strength"
+
+  [activities.afterGap]
+  kanji = "貢献します。"
+  hiragana = "こうけんします。"
+  romaji = "tbd"
+  english = "contribute"
+
+  [[activities.choices]]
+  id = "n2-strength-de-particle-choice-0"
+  particle = "で"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "で can mark the means used to contribute."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n2-strength-de-particle-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "貢献する does not take 強み as a direct object here."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n2-strength-de-particle-choice-2"
+  particle = "へ"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "へ marks direction, not the means."
+  feedback = "N/A"
+
+[[activities]]
+id = "n2-interview-reading"
+type = "reading_matrix"
+prompt = "Identify the interview preparation action."
+
+  [[activities.passage]]
+  kanji = "面接に際して、自己PRと志望動機を整理しておきましょう。"
+  hiragana = "めんせつにさいして、じこぴーあーるとしぼうどうきをせいりしておきましょう。"
+  romaji = "tbd"
+  english = "For the interview, organize your self-promotion and motivation in advance."
+
+  [[activities.questions]]
+  id = "n2-interview-reading-question"
+  prompt = "Identify the interview preparation action."
+
+    [activities.questions.line]
+    kanji = "何を整理しますか。"
+    hiragana = "なにをせいりしますか。"
+    romaji = "tbd"
+    english = "What should be organized?"
+
+    [[activities.questions.options]]
+    id = "n2-interview-reading-correct"
+    isCorrect = true
+    feedback = "Correct; both are named in the passage."
+
+      [activities.questions.options.choice]
+      kanji = "自己PRと志望動機です。"
+      hiragana = "じこぴーあーるとしぼうどうきです。"
+      romaji = "tbd"
+      english = "Self-promotion and motivation."
+
+    [[activities.questions.options]]
+    id = "n2-interview-reading-distractor-1"
+    isCorrect = false
+    feedback = "These belong to city hall, not interview preparation."
+
+      [activities.questions.options.choice]
+      kanji = "印鑑と住民票です。"
+      hiragana = "いんかんとじゅうみんひょうです。"
+      romaji = "tbd"
+      english = "A seal and residence certificate."
+
+    [[activities.questions.options]]
+    id = "n2-interview-reading-distractor-2"
+    isCorrect = false
+    feedback = "These are business words but not the listed preparation."
+
+      [activities.questions.options.choice]
+      kanji = "名刺と契約書です。"
+      hiragana = "めいしとけいやくしょです。"
+      romaji = "tbd"
+      english = "Business cards and contracts."
+
+[[grammarDetails]]
+pattern = "～に際して"
+meaning = "On the occasion of."
+
+  [grammarDetails.example]
+  kanji = "面接に際して資料を準備しました。"
+  hiragana = "めんせつにさいしてしりょうをじゅんびしました。"
+  romaji = "tbd"
+  english = "I prepared materials for the occasion of the interview."
+
+[[grammarDetails]]
+pattern = "～つつも"
+meaning = "While or although."
+
+  [grammarDetails.example]
+  kanji = "緊張しつつも、丁寧に答えました。"
+  hiragana = "きんちょうしつつも、ていねいにこたえました。"
+  romaji = "tbd"
+  english = "Although nervous, I answered politely."
+
+[[practiceLines]]
+kanji = "御社の海外事業に貢献したいと考えております。"
+hiragana = "おんしゃのかいがいじぎょうにこうけんしたいとかんがえております。"
+romaji = "tbd"
+english = "I hope to contribute to your overseas business."

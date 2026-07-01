@@ -1,0 +1,326 @@
+id = "N3-72"
+level = "N3"
+title = "Planning a Career Change"
+scenario = "A learner is planning a career change with a mentor or career counselor, covering transition, preparation, and opportunities."
+canDoStatements = [
+  "Discuss planning a career change with a professional or colleague.",
+  "Propose solutions to planning a career change issues.",
+  "Seek resolution or improvement in planning a career change.",
+  "Express your opinions and concerns regarding planning a career change."
+]
+culturalNotes = [
+  "In Japan, planning a career change is often approached with consideration for group harmony.",
+  "It's important to maintain proper respect and communication when discussing planning a career change.",
+  "The concept of planning a career change is understood differently in Japanese culture compared to Western approaches."
+]
+grammarPoints = [ "～なくてもかまわない" ]
+
+[[vocabulary]]
+kanji = "実施"
+hiragana = "じっし"
+romaji = "tbd"
+english = "implementation"
+
+[[vocabulary]]
+kanji = "手段"
+hiragana = "しゅだん"
+romaji = "tbd"
+english = "means"
+
+[[vocabulary]]
+kanji = "評価"
+hiragana = "ひょうか"
+romaji = "tbd"
+english = "evaluation"
+
+[[vocabulary]]
+kanji = "重要"
+hiragana = "じゅうよう"
+romaji = "tbd"
+english = "important"
+
+[[vocabulary]]
+kanji = "資金"
+hiragana = "しきん"
+romaji = "tbd"
+english = "funds"
+
+[[vocabulary]]
+kanji = "責任"
+hiragana = "せきにん"
+romaji = "tbd"
+english = "responsibility"
+
+[[vocabulary]]
+kanji = "計画"
+hiragana = "けいかく"
+romaji = "tbd"
+english = "plan"
+
+[[vocabulary]]
+kanji = "調整"
+hiragana = "ちょうせい"
+romaji = "tbd"
+english = "adjustment"
+
+[[vocabulary]]
+kanji = "実行"
+hiragana = "じっこう"
+romaji = "tbd"
+english = "execution"
+
+[[vocabulary]]
+kanji = "対応"
+hiragana = "たいおう"
+romaji = "tbd"
+english = "response"
+
+[[vocabulary]]
+kanji = "合意"
+hiragana = "がい"
+romaji = "tbd"
+english = "agreement"
+
+[[vocabulary]]
+kanji = "方法"
+hiragana = "ほうほう"
+romaji = "tbd"
+english = "method"
+
+[[vocabulary]]
+kanji = "時間"
+hiragana = "じかん"
+romaji = "tbd"
+english = "time"
+
+[[vocabulary]]
+kanji = "費用"
+hiragana = "ひよう"
+romaji = "tbd"
+english = "cost, fee"
+
+[[vocabulary]]
+kanji = "希望"
+hiragana = "きぼう"
+romaji = "tbd"
+english = "hope"
+
+[[activities]]
+id = "n3-749-builder"
+type = "sentence_builder"
+prompt = "Build_  Example sentence for practice"
+solutionTokenIds = [ "n3-951-token-1" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "例文"
+  hiragana = "れいぶん"
+  romaji = "tbd"
+  english = "example sentence"
+
+  [[activities.tokens]]
+  id = "n3-750-token-1"
+
+    [activities.tokens.line]
+    kanji = "例文"
+    hiragana = "れいぶん"
+    romaji = "tbd"
+    english = "example sentence"
+
+  [[activities.tokens]]
+  id = "n3-381-token-2"
+
+    [activities.tokens.line]
+    kanji = "別の文"
+    hiragana = "べつないぶん"
+    romaji = "tbd"
+    english = "another sentence"
+
+  [[activities.tokens]]
+  id = "n3-973-token-3"
+
+    [activities.tokens.line]
+    kanji = "文の一部"
+    hiragana = "ぶんのいちぶ"
+    romaji = "tbd"
+    english = "part of sentence"
+
+[[activities]]
+id = "n3-779-particle"
+type = "particle_sniper"
+prompt = "Choose the particle"
+
+  [activities.target]
+  kanji = "例文"
+  hiragana = "れいぶん"
+  romaji = "tbd"
+  english = "example sentence"
+
+  [activities.beforeGap]
+  kanji = "文の前"
+  hiragana = "ぶんのまえ"
+  romaji = "tbd"
+  english = "before the sentence"
+
+  [activities.afterGap]
+  kanji = "文の後"
+  hiragana = "ぶんのあと"
+  romaji = "tbd"
+  english = "after the sentence"
+
+  [[activities.choices]]
+  id = "n3-53-choice-0"
+  particle = "は"
+  romaji = "wa"
+  isCorrect = true
+  explanation = "This is the correct particle"
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n3-480-choice-1"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = false
+  explanation = "This is not the correct particle"
+  feedback = "Incorrect"
+
+  [[activities.choices]]
+  id = "n3-957-choice-2"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "This is not the correct particle"
+  feedback = "Incorrect"
+
+[[activities]]
+id = "n3-893-choice"
+type = "multiple_choice"
+prompt = "Choose the correct sentence"
+
+  [[activities.options]]
+  id = "n3-150-option-1"
+  isCorrect = true
+  feedback = "Correct"
+
+    [activities.options.choice]
+    kanji = "例文"
+    hiragana = "れいぶん"
+    romaji = "tbd"
+    english = "example sentence"
+
+  [[activities.options]]
+  id = "n3-331-option-2"
+  isCorrect = false
+  feedback = "Incorrect"
+
+    [activities.options.choice]
+    kanji = "別の文"
+    hiragana = "べつないぶん"
+    romaji = "tbd"
+    english = "another sentence"
+
+  [[activities.options]]
+  id = "n3-460-option-3"
+  isCorrect = false
+  feedback = "Incorrect"
+
+    [activities.options.choice]
+    kanji = "文の一部"
+    hiragana = "ぶんのいちぶ"
+    romaji = "tbd"
+    english = "part of sentence"
+
+  [activities.listeningCue]
+  kanji = "例文"
+  hiragana = "れいぶん"
+  romaji = "tbd"
+  english = "example sentence"
+
+[[activities]]
+id = "n3-594-dialogue"
+type = "dialogue_branch"
+prompt = "Dialogue for practice"
+openingNodeId = ""
+nodes = [ ]
+
+[[grammarDetails]]
+pattern = "～なくてもいいです"
+meaning = "It's okay not to do something; permission to not do it is granted"
+
+  [grammarDetails.example]
+  kanji = "試験の前には寝なくてもいいです。"
+  hiragana = "試験の前には寝なくてもいいです。"
+  romaji = "tbd"
+  english = "試験の前には寝なくてもいいです。"
+
+[[practiceLines]]
+kanji = "文1の例文"
+hiragana = "ぶん1のれいぶん"
+romaji = "tbd"
+english = "Example sentence 1"
+
+[[practiceLines]]
+kanji = "文2の例文"
+hiragana = "ぶん2のれいぶん"
+romaji = "tbd"
+english = "Example sentence 2"
+
+[[practiceLines]]
+kanji = "文3の例文"
+hiragana = "ぶん3のれいぶん"
+romaji = "tbd"
+english = "Example sentence 3"
+
+[[practiceLines]]
+kanji = "文4の例文"
+hiragana = "ぶん4のれいぶん"
+romaji = "tbd"
+english = "Example sentence 4"
+
+[[practiceLines]]
+kanji = "文5の例文"
+hiragana = "ぶん5のれいぶん"
+romaji = "tbd"
+english = "Example sentence 5"
+
+[[practiceLines]]
+kanji = "文6の例文"
+hiragana = "ぶん6のれいぶん"
+romaji = "tbd"
+english = "Example sentence 6"
+
+[[practiceLines]]
+kanji = "文7の例文"
+hiragana = "ぶん7のれいぶん"
+romaji = "tbd"
+english = "Example sentence 7"
+
+[[practiceLines]]
+kanji = "文8の例文"
+hiragana = "ぶん8のれいぶん"
+romaji = "tbd"
+english = "Example sentence 8"
+
+[[practiceLines]]
+kanji = "文9の例文"
+hiragana = "ぶん9のれいぶん"
+romaji = "tbd"
+english = "Example sentence 9"
+
+[[practiceLines]]
+kanji = "文10の例文"
+hiragana = "ぶん10のれいぶん"
+romaji = "tbd"
+english = "Example sentence 10"
+
+[[practiceLines]]
+kanji = "文11の例文"
+hiragana = "ぶん11のれいぶん"
+romaji = "tbd"
+english = "Example sentence 11"
+
+[[practiceLines]]
+kanji = "文12の例文"
+hiragana = "ぶん12のれいぶん"
+romaji = "tbd"
+english = "Example sentence 12"

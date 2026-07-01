@@ -1,0 +1,522 @@
+id = "N4-45"
+level = "N4"
+title = "Potential Form (可能形 - かのうけい)"
+scenario = "Talking about what you can or cannot do, such as skills, abilities, or possibilities."
+canDoStatements = [
+  "Express ability to do something using the potential form (～られる) or ～ができる.",
+  "Discuss skills and what you are capable of.",
+  "Talk about things you can't do."
+]
+culturalNotes = [
+  "In Japanese, the potential form is used to express ability. For some verbs, ～ができる is more common, while for others, the potential verb form (e.g., 読める) is used."
+]
+grammarPoints = [ "～ができる", "～られる" ]
+
+[[vocabulary]]
+kanji = "できる"
+hiragana = "できる"
+romaji = "tbd"
+english = "can / be able to"
+
+[[vocabulary]]
+kanji = "泳げる"
+hiragana = "およげる"
+romaji = "tbd"
+english = "can swim"
+
+[[vocabulary]]
+kanji = "書ける"
+hiragana = "かける"
+romaji = "tbd"
+english = "can write"
+
+[[vocabulary]]
+kanji = "話せる"
+hiragana = "はなせる"
+romaji = "tbd"
+english = "can speak"
+
+[[vocabulary]]
+kanji = "弾ける"
+hiragana = "ひける"
+romaji = "tbd"
+english = "can play (instrument)"
+
+[[vocabulary]]
+kanji = "運転できる"
+hiragana = "うんてんできる"
+romaji = "tbd"
+english = "can drive"
+
+[[vocabulary]]
+kanji = "料理ができる"
+hiragana = "りょうりができる"
+romaji = "tbd"
+english = "can cook"
+
+[[vocabulary]]
+kanji = "英語ができる"
+hiragana = "えいごができる"
+romaji = "tbd"
+english = "can speak English"
+
+[[vocabulary]]
+kanji = "歌える"
+hiragana = "うたえる"
+romaji = "tbd"
+english = "can sing"
+
+[[vocabulary]]
+kanji = "走れる"
+hiragana = "はしれる"
+romaji = "tbd"
+english = "can run"
+
+[[vocabulary]]
+kanji = "読める"
+hiragana = "よめる"
+romaji = "tbd"
+english = "can read"
+
+[[vocabulary]]
+kanji = "聞ける"
+hiragana = "きける"
+romaji = "tbd"
+english = "can hear/listen"
+
+[[activities]]
+id = "n4-45-cook-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I can cook."'
+solutionTokenIds = [ "ryouri-ga", "dekimasu" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "料理ができます。"
+  hiragana = "りょうりができます。"
+  romaji = "tbd"
+  english = "I can cook."
+
+  [[activities.tokens]]
+  id = "ryouri-ga"
+
+    [activities.tokens.line]
+    kanji = "料理が"
+    hiragana = "りょうりが"
+    romaji = "tbd"
+    english = "cooking (object)"
+
+  [[activities.tokens]]
+  id = "dekimasu"
+
+    [activities.tokens.line]
+    kanji = "できます。"
+    hiragana = "できます。"
+    romaji = "tbd"
+    english = "can."
+
+[[activities]]
+id = "n4-45-japanese-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I can speak Japanese."'
+solutionTokenIds = [ "nihongo-ga", "hanasemasu" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "日本語が話せます。"
+  hiragana = "にほんごがはなせます。"
+  romaji = "tbd"
+  english = "I can speak Japanese."
+
+  [[activities.tokens]]
+  id = "nihongo-ga"
+
+    [activities.tokens.line]
+    kanji = "日本語が"
+    hiragana = "にほんごが"
+    romaji = "tbd"
+    english = "Japanese (subject)"
+
+  [[activities.tokens]]
+  id = "hanasemasu"
+
+    [activities.tokens.line]
+    kanji = "話せます。"
+    hiragana = "はなせます。"
+    romaji = "tbd"
+    english = "can speak."
+
+[[activities]]
+id = "n4-45-kanji-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I can write Kanji'?"
+
+  [[activities.options]]
+  id = "n4-45-kanji-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "漢字が書けます。"
+    hiragana = "かんじがかけます。"
+    romaji = "tbd"
+    english = "I can write Kanji."
+
+  [[activities.options]]
+  id = "n4-45-kanji-distractor-1"
+  isCorrect = false
+  feedback = "This is a statement of fact, not ability."
+
+    [activities.options.choice]
+    kanji = "漢字を書きます。"
+    hiragana = "かんじをかきます。"
+    romaji = "tbd"
+    english = "I write Kanji."
+
+  [[activities.options]]
+  id = "n4-45-kanji-distractor-2"
+  isCorrect = false
+  feedback = "This is a question."
+
+    [activities.options.choice]
+    kanji = "漢字が書けますか。"
+    hiragana = "かんじがかけますか。"
+    romaji = "tbd"
+    english = "Can you write Kanji?"
+
+[[activities]]
+id = "n4-45-piano-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I can play the piano."'
+solutionTokenIds = [ "piano-ga", "hikemasu" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "ピアノが弾けます。"
+  hiragana = "ぴあのがひけます。"
+  romaji = "tbd"
+  english = "I can play the piano."
+
+  [[activities.tokens]]
+  id = "piano-ga"
+
+    [activities.tokens.line]
+    kanji = "ピアノが"
+    hiragana = "ぴあのが"
+    romaji = "tbd"
+    english = "the piano (subject/object in potential)"
+
+  [[activities.tokens]]
+  id = "hikemasu"
+
+    [activities.tokens.line]
+    kanji = "弾けます。"
+    hiragana = "ひけます。"
+    romaji = "tbd"
+    english = "can play."
+
+[[activities]]
+id = "n4-45-drive-choice"
+type = "multiple_choice"
+prompt = "Which phrase means 'I can drive a car'?"
+
+  [[activities.options]]
+  id = "n4-45-drive-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "車を運転できます。"
+    hiragana = "くるまをうんてんできます。"
+    romaji = "tbd"
+    english = "I can drive a car."
+
+  [[activities.options]]
+  id = "n4-45-drive-distractor-1"
+  isCorrect = false
+  feedback = "This is a simple action, not ability."
+
+    [activities.options.choice]
+    kanji = "車を運転します。"
+    hiragana = "くるまをうんてんします。"
+    romaji = "tbd"
+    english = "I drive a car."
+
+  [[activities.options]]
+  id = "n4-45-drive-distractor-2"
+  isCorrect = false
+  feedback = "This is a desire, not ability."
+
+    [activities.options.choice]
+    kanji = "車を運転したいです。"
+    hiragana = "くるまをうんてんしたいです。"
+    romaji = "tbd"
+    english = "I want to drive a car."
+
+[[activities]]
+id = "n4-45-sing-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I can sing a song."'
+solutionTokenIds = [ "uta-o", "utaemasu" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "歌を歌えます。"
+  hiragana = "うたをうたえます。"
+  romaji = "tbd"
+  english = "I can sing a song."
+
+  [[activities.tokens]]
+  id = "uta-o"
+
+    [activities.tokens.line]
+    kanji = "歌を"
+    hiragana = "うたを"
+    romaji = "tbd"
+    english = "a song (object)"
+
+  [[activities.tokens]]
+  id = "utaemasu"
+
+    [activities.tokens.line]
+    kanji = "歌えます。"
+    hiragana = "うたえます。"
+    romaji = "tbd"
+    english = "can sing."
+
+[[activities]]
+id = "n4-45-read-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I can read a book."'
+solutionTokenIds = [ "hon-o", "yomemasu" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "本を読めます。"
+  hiragana = "ほんをよめます。"
+  romaji = "tbd"
+  english = "I can read a book."
+
+  [[activities.tokens]]
+  id = "hon-o"
+
+    [activities.tokens.line]
+    kanji = "本を"
+    hiragana = "ほんを"
+    romaji = "tbd"
+    english = "a book (object)"
+
+  [[activities.tokens]]
+  id = "yomemasu"
+
+    [activities.tokens.line]
+    kanji = "読めます。"
+    hiragana = "よめます。"
+    romaji = "tbd"
+    english = "can read."
+
+[[activities]]
+id = "n4-45-english-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I can speak English'?"
+
+  [[activities.options]]
+  id = "n4-45-english-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "英語ができます。"
+    hiragana = "えいごができます。"
+    romaji = "tbd"
+    english = "I can speak English."
+
+  [[activities.options]]
+  id = "n4-45-english-distractor-1"
+  isCorrect = false
+  feedback = "This is a simple statement, not ability."
+
+    [activities.options.choice]
+    kanji = "英語を話します。"
+    hiragana = "えいごをはなします。"
+    romaji = "tbd"
+    english = "I speak English."
+
+  [[activities.options]]
+  id = "n4-45-english-distractor-2"
+  isCorrect = false
+  feedback = "This is a desire, not ability."
+
+    [activities.options.choice]
+    kanji = "英語を話したいです。"
+    hiragana = "えいごをはなしたいです。"
+    romaji = "tbd"
+    english = "I want to speak English."
+
+[[activities]]
+id = "n4-45-run-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I can run fast."'
+solutionTokenIds = [ "hayaku", "hashiremasu" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "速く走れます。"
+  hiragana = "はやくはしれます。"
+  romaji = "tbd"
+  english = "I can run fast."
+
+  [[activities.tokens]]
+  id = "hayaku"
+
+    [activities.tokens.line]
+    kanji = "速く"
+    hiragana = "はやく"
+    romaji = "tbd"
+    english = "fast"
+
+  [[activities.tokens]]
+  id = "hashiremasu"
+
+    [activities.tokens.line]
+    kanji = "走れます。"
+    hiragana = "はしれます。"
+    romaji = "tbd"
+    english = "can run."
+
+[[activities]]
+id = "n4-45-ability-dialogue"
+type = "dialogue_branch"
+prompt = "Discuss your abilities."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "A"
+
+    [activities.nodes.line]
+    kanji = "ピアノが弾けますか。"
+    hiragana = "ぴあのがひけますか。"
+    romaji = "piano ga hike masuka."
+    english = "Can you play the piano?"
+
+    [[activities.nodes.choices]]
+    id = "choice-yes"
+    feedback = "That's impressive!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "はい、少し弾けます。"
+      hiragana = "はい、すこしひけます。"
+      romaji = "hai , sukoshi hike masu."
+      english = "Yes, I can play a little."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-no"
+    feedback = "That's okay!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "いいえ、弾けません。"
+      hiragana = "いいえ、ひけません。"
+      romaji = "iie , hike masen."
+      english = "No, I cannot play it."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "A"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "そうですか。"
+    hiragana = "そうですか。"
+    romaji = "soudesuka."
+    english = "I see."
+
+[[grammarDetails]]
+pattern = "～ができる"
+meaning = "Expresses the ability to do something."
+
+  [grammarDetails.example]
+  kanji = "料理ができます。"
+  hiragana = "りょうりができます。"
+  romaji = "tbd"
+  english = "I can cook."
+
+[[grammarDetails]]
+pattern = "～られる (Potential Form)"
+meaning = "Expresses the ability to do something (verb conjugation)."
+
+  [grammarDetails.example]
+  kanji = "日本語が話せます。"
+  hiragana = "にほんごがはなせます。"
+  romaji = "tbd"
+  english = "I can speak Japanese."
+
+[[practiceLines]]
+kanji = "料理ができます。"
+hiragana = "りょうりができます。"
+romaji = "tbd"
+english = "I can cook."
+
+[[practiceLines]]
+kanji = "日本語が話せます。"
+hiragana = "にほんごがはなせます。"
+romaji = "tbd"
+english = "I can speak Japanese."
+
+[[practiceLines]]
+kanji = "漢字が書けます。"
+hiragana = "かんじがかけます。"
+romaji = "tbd"
+english = "I can write Kanji."
+
+[[practiceLines]]
+kanji = "ピアノが弾けます。"
+hiragana = "ぴあのがひけます。"
+romaji = "tbd"
+english = "I can play the piano."
+
+[[practiceLines]]
+kanji = "車を運転できます。"
+hiragana = "くるまをうんてんできます。"
+romaji = "tbd"
+english = "I can drive a car."
+
+[[practiceLines]]
+kanji = "英語ができます。"
+hiragana = "えいごができます。"
+romaji = "tbd"
+english = "I can speak English."
+
+[[practiceLines]]
+kanji = "歌を歌えます。"
+hiragana = "うたをうたえます。"
+romaji = "tbd"
+english = "I can sing a song."
+
+[[practiceLines]]
+kanji = "速く走れます。"
+hiragana = "はやくはしれます。"
+romaji = "tbd"
+english = "I can run fast."
+
+[[practiceLines]]
+kanji = "本を読めます。"
+hiragana = "ほんをよめます。"
+romaji = "tbd"
+english = "I can read a book."
+
+[[practiceLines]]
+kanji = "音楽を聞けます。"
+hiragana = "おんがくをきけます。"
+romaji = "tbd"
+english = "I can listen to music."

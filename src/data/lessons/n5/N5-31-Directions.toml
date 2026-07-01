@@ -1,0 +1,488 @@
+id = "N5-31"
+level = "N5"
+title = "Directions (道案内)"
+scenario = "Giving and receiving simple directions."
+canDoStatements = [
+  "Understand basic direction terms like right, left, and straight.",
+  "Use \"～を曲がります\" to describe turning."
+]
+culturalNotes = [
+  "When giving directions, it is polite to use clear and simple language, especially if the person is a learner."
+]
+grammarPoints = [ "～を曲がります" ]
+
+[[vocabulary]]
+kanji = "右"
+hiragana = "みぎ"
+romaji = "migi"
+english = "right"
+
+[[vocabulary]]
+kanji = "左"
+hiragana = "ひだり"
+romaji = "hidari"
+english = "left"
+
+[[vocabulary]]
+kanji = "まっすぐ"
+hiragana = "まっすぐ"
+romaji = "massugu"
+english = "straight"
+
+[[vocabulary]]
+kanji = "曲がる"
+hiragana = "まがる"
+romaji = "magaru"
+english = "to turn"
+
+[[vocabulary]]
+kanji = "角"
+hiragana = "かど"
+romaji = "kaku"
+english = "corner"
+
+[[vocabulary]]
+kanji = "あります"
+hiragana = "あります"
+romaji = "arimasu"
+english = "there is"
+
+[[activities]]
+id = "n5-31-turn-choice"
+type = "multiple_choice"
+prompt = 'Which sentence means "Turn right at the corner"?'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = 'Correct! "角を" is the location of the turn, and "右に" is the direction.'
+
+    [activities.options.choice]
+    kanji = "角を右に曲がります。"
+    hiragana = "かどをみぎにまがります。"
+    romaji = "kaku wo migi ni magari masu."
+    english = "Turn right at the corner."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = 'Incorrect. Use "を" for the place you turn at, and "に" for the direction.'
+
+    [activities.options.choice]
+    kanji = "角に右を曲がります。"
+    hiragana = "かどにみぎをまがります。"
+    romaji = "kaku ni migi wo magari masu."
+    english = "Turn right to the corner. (Incorrect particles)"
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect. This is a noun phrase, not a complete sentence."
+
+    [activities.options.choice]
+    kanji = "右に曲がる角。"
+    hiragana = "みぎにまがるかど。"
+    romaji = "migi ni magaru kaku."
+    english = "A corner where you turn right. (Not a sentence)"
+
+[[activities]]
+id = "n5-31-straight-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "Go straight."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct! You successfully built the direction."
+
+  [activities.target]
+  kanji = "まっすぐ行きます。"
+  hiragana = "まっすぐいきます。"
+  romaji = "massugu iki masu."
+  english = "Go straight."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "まっすぐ"
+    hiragana = "まっすぐ"
+    romaji = "massugu"
+    english = "straight"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "行きます"
+    hiragana = "いきます"
+    romaji = "iki masu"
+    english = "go"
+
+[[activities]]
+id = "n5-31-left-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "Turn left."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "左に曲がります。"
+    hiragana = "ひだりにまがります。"
+    romaji = "hidari ni magari masu."
+    english = "Turn left."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = 'Incorrect. The prompt asks for "left".'
+
+    [activities.options.choice]
+    kanji = "右に曲がります。"
+    hiragana = "みぎにまがります。"
+    romaji = "migi ni magari masu."
+    english = "Turn right."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "まっすぐ行きます。"
+    hiragana = "まっすぐいきます。"
+    romaji = "massugu iki masu."
+    english = "Go straight."
+
+[[activities]]
+id = "n5-31-corner-left-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "Turn left at the corner."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "角を左に曲がります。"
+  hiragana = "かどをひだりにまがります。"
+  romaji = "kaku wo hidari ni magari masu."
+  english = "Turn left at the corner."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "角を"
+    hiragana = "かどを"
+    romaji = "kaku wo"
+    english = "at the corner"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "左に"
+    hiragana = "ひだりに"
+    romaji = "hidari ni"
+    english = "to the left"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "曲がります"
+    hiragana = "まがります"
+    romaji = "magari masu"
+    english = "turn"
+
+[[activities]]
+id = "n5-31-corner-right-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "Turn right at the corner."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "角を右に曲がります。"
+  hiragana = "かどをみぎにまがります。"
+  romaji = "kaku wo migi ni magari masu."
+  english = "Turn right at the corner."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "角を"
+    hiragana = "かどを"
+    romaji = "kaku wo"
+    english = "at the corner"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "右に"
+    hiragana = "みぎに"
+    romaji = "migi ni"
+    english = "to the right"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "曲がります"
+    hiragana = "まがります"
+    romaji = "magari masu"
+    english = "turn"
+
+[[activities]]
+id = "n5-31-right-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "It is on the right."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "右にあります。"
+    hiragana = "みぎにあります。"
+    romaji = "migi niarimasu."
+    english = "It is on the right."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "左にあります。"
+    hiragana = "ひだりにあります。"
+    romaji = "hidari niarimasu."
+    english = "It is on the left."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "角にあります。"
+    hiragana = "かどにあります。"
+    romaji = "kaku niarimasu."
+    english = "It is at the corner."
+
+[[activities]]
+id = "n5-31-left-existence-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "It is on the left."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "左にあります。"
+    hiragana = "ひだりにあります。"
+    romaji = "hidari niarimasu."
+    english = "It is on the left."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "右にあります。"
+    hiragana = "みぎにあります。"
+    romaji = "migi niarimasu."
+    english = "It is on the right."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "角にあります。"
+    hiragana = "かどにあります。"
+    romaji = "kaku niarimasu."
+    english = "It is at the corner."
+
+[[activities]]
+id = "n5-31-corner-existence-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "It is at the corner."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "角にあります。"
+    hiragana = "かどにあります。"
+    romaji = "kaku niarimasu."
+    english = "It is at the corner."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "右にあります。"
+    hiragana = "みぎにあります。"
+    romaji = "migi niarimasu."
+    english = "It is on the right."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "左にあります。"
+    hiragana = "ひだりにあります。"
+    romaji = "hidari niarimasu."
+    english = "It is on the left."
+
+[[activities]]
+id = "n5-31-straight-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "Go straight."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "まっすぐ行きます。"
+    hiragana = "まっすぐいきます。"
+    romaji = "massugu iki masu."
+    english = "Go straight."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "右に曲がります。"
+    hiragana = "みぎにまがります。"
+    romaji = "migi ni magari masu."
+    english = "Turn right."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "左に曲がります。"
+    hiragana = "ひだりにまがります。"
+    romaji = "hidari ni magari masu."
+    english = "Turn left."
+
+[[activities]]
+id = "n5-31-left-turn-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "Turn left."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "左に曲がります。"
+  hiragana = "ひだりにまがります。"
+  romaji = "hidari ni magari masu."
+  english = "Turn left."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "左に"
+    hiragana = "ひだりに"
+    romaji = "hidari ni"
+    english = "to the left"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "曲がります"
+    hiragana = "まがります"
+    romaji = "magari masu"
+    english = "turn"
+
+[[grammarDetails]]
+pattern = "～を曲がります"
+meaning = "To turn at [a place/point]."
+
+  [grammarDetails.example]
+  kanji = "角を右に曲がります。"
+  hiragana = "かどをみぎにまがります。"
+  romaji = "kaku wo migi ni magari masu."
+  english = "Turn right at the corner."
+
+[[practiceLines]]
+kanji = "右に曲がります。"
+hiragana = "みぎにまがります。"
+romaji = "migi ni magari masu."
+english = "Turn right."
+
+[[practiceLines]]
+kanji = "左に曲がります。"
+hiragana = "ひだりにまがります。"
+romaji = "hidari ni magari masu."
+english = "Turn left."
+
+[[practiceLines]]
+kanji = "まっすぐ行きます。"
+hiragana = "まっすぐいきます。"
+romaji = "massugu iki masu."
+english = "Go straight."
+
+[[practiceLines]]
+kanji = "角を右に曲がります。"
+hiragana = "かどをみぎにまがります。"
+romaji = "kaku wo migi ni magari masu."
+english = "Turn right at the corner."
+
+[[practiceLines]]
+kanji = "角を左に曲がります。"
+hiragana = "かどをひだりにまがります。"
+romaji = "kaku wo hidari ni magari masu."
+english = "Turn left at the corner."
+
+[[practiceLines]]
+kanji = "右にあります。"
+hiragana = "みぎにあります。"
+romaji = "migi niarimasu."
+english = "It is on the right."
+
+[[practiceLines]]
+kanji = "左にあります。"
+hiragana = "ひだりにあります。"
+romaji = "hidari niarimasu."
+english = "It is on the left."
+
+[[practiceLines]]
+kanji = "角にあります。"
+hiragana = "かどにあります。"
+romaji = "kaku niarimasu."
+english = "It is at the corner."
+
+[[practiceLines]]
+kanji = "まっすぐ行きます。"
+hiragana = "まっすぐいきます。"
+romaji = "massugu iki masu."
+english = "Go straight."
+
+[[practiceLines]]
+kanji = "右に曲がります。"
+hiragana = "みぎにまがります。"
+romaji = "migi ni magari masu."
+english = "Turn right."

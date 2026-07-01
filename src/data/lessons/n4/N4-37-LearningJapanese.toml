@@ -1,0 +1,595 @@
+id = "N4-37"
+level = "N4"
+title = "Learning/Studying Japanese (日本語の学習)"
+scenario = "Talking about the experience of studying Japanese, including challenges, methods, and progress."
+canDoStatements = [
+  "Express difficulty or ease using ～のが難しいです / 易しいです.",
+  "Describe progress in ability using ～ようになります.",
+  "Discuss the purpose of study using ～ために."
+]
+culturalNotes = [
+  "Studying Japanese involves mastering three writing systems: Hiragana, Katakana, and Kanji, which is a common topic of conversation among learners."
+]
+grammarPoints = [ "～のが難しいです", "～ようになります", "～ために" ]
+
+[[vocabulary]]
+kanji = "日本語"
+hiragana = "にほんご"
+romaji = "tbd"
+english = "Japanese language"
+
+[[vocabulary]]
+kanji = "勉強"
+hiragana = "べんきょう"
+romaji = "tbd"
+english = "study"
+
+[[vocabulary]]
+kanji = "難しい"
+hiragana = "むずかしい"
+romaji = "tbd"
+english = "difficult"
+
+[[vocabulary]]
+kanji = "易しい"
+hiragana = "やさしい"
+romaji = "tbd"
+english = "easy"
+
+[[vocabulary]]
+kanji = "漢字"
+hiragana = "かんじ"
+romaji = "tbd"
+english = "Kanji"
+
+[[vocabulary]]
+kanji = "文法"
+hiragana = "ぶんぽう"
+romaji = "tbd"
+english = "grammar"
+
+[[vocabulary]]
+kanji = "練習"
+hiragana = "れんしゅう"
+romaji = "tbd"
+english = "practice"
+
+[[vocabulary]]
+kanji = "覚える"
+hiragana = "おぼえる"
+romaji = "tbd"
+english = "to remember/memorize"
+
+[[vocabulary]]
+kanji = "話す"
+hiragana = "はなす"
+romaji = "tbd"
+english = "to speak"
+
+[[vocabulary]]
+kanji = "読む"
+hiragana = "よむ"
+romaji = "tbd"
+english = "to read"
+
+[[vocabulary]]
+kanji = "書く"
+hiragana = "かく"
+romaji = "tbd"
+english = "to write"
+
+[[vocabulary]]
+kanji = "毎日"
+hiragana = "まいにち"
+romaji = "tbd"
+english = "every day"
+
+[[vocabulary]]
+kanji = "独学"
+hiragana = "どくがく"
+romaji = "tbd"
+english = "self-study"
+
+[[vocabulary]]
+kanji = "先生"
+hiragana = "せんせい"
+romaji = "tbd"
+english = "teacher"
+
+[[activities]]
+id = "n4-37-difficulty-builder"
+type = "sentence_builder"
+prompt = 'Build_ "It is difficult to remember Kanji."'
+solutionTokenIds = [ "kanji-o-oboeru-no-ga", "muzukashii-desu" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "漢字を覚えるのが難しいです。"
+  hiragana = "かんじをおぼえるのがむずかしいです。"
+  romaji = "tbd"
+  english = "It is difficult to remember Kanji."
+
+  [[activities.tokens]]
+  id = "kanji-o-oboeru-no-ga"
+
+    [activities.tokens.line]
+    kanji = "漢字を覚えるのが"
+    hiragana = "かんじをおぼえるのが"
+    romaji = "tbd"
+    english = "remembering Kanji"
+
+  [[activities.tokens]]
+  id = "muzukashii-desu"
+
+    [activities.tokens.line]
+    kanji = "難しいです。"
+    hiragana = "むずかしいです。"
+    romaji = "tbd"
+    english = "is difficult."
+
+[[activities]]
+id = "n4-37-ability-choice"
+type = "multiple_choice"
+prompt = 'Choose the correct way to say "I have become able to speak Japanese."'
+
+  [[activities.options]]
+  id = "n4-37-ability-correct"
+  isCorrect = true
+  feedback = "Correct! ～ようになります describes a change in ability."
+
+    [activities.options.choice]
+    kanji = "日本語が話せるようになりました。"
+    hiragana = "にほんごがはなせるようになりました。"
+    romaji = "tbd"
+    english = "I have come to be able to speak Japanese."
+
+  [[activities.options]]
+  id = "n4-37-ability-distractor-1"
+  isCorrect = false
+  feedback = "Use the potential form (話せる) for ability changes."
+
+    [activities.options.choice]
+    kanji = "日本語が話すようになりました。"
+    hiragana = "にほんごがはなすようになりました。"
+    romaji = "tbd"
+    english = "I have come to speak Japanese (dictionary form)."
+
+  [[activities.options]]
+  id = "n4-37-ability-distractor-2"
+  isCorrect = false
+  feedback = "This is just current ability, not the change to it."
+
+    [activities.options.choice]
+    kanji = "日本語を話せます。"
+    hiragana = "にほんごをはなせます。"
+    romaji = "tbd"
+    english = "I can speak Japanese."
+
+  [activities.listeningCue]
+  kanji = "日本語が話せるようになりました。"
+  hiragana = "にほんごがはなせるようになりました。"
+  romaji = "tbd"
+  english = "I have come to be able to speak Japanese."
+
+[[activities]]
+id = "n4-37-study-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for 'study Japanese'."
+
+  [activities.target]
+  kanji = "日本語を勉強しています。"
+  hiragana = "にほんごをべんきょうしています。"
+  romaji = "tbd"
+  english = "I am studying Japanese."
+
+  [activities.beforeGap]
+  kanji = "日本語"
+  hiragana = "にほんご"
+  romaji = "tbd"
+  english = "Japanese language"
+
+  [activities.afterGap]
+  kanji = "勉強しています。"
+  hiragana = "べんきょうしています。"
+  romaji = "tbd"
+  english = "am studying."
+
+  [[activities.choices]]
+  id = "n4-37-study-sniper-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! を marks the direct object of study."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-37-study-sniper-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject, but study is an action performed on an object."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n4-37-study-sniper-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に is for destination or time."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-37-progress-dialogue"
+type = "dialogue_branch"
+prompt = "Talk about your Japanese study progress."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "Tanaka"
+
+    [activities.nodes.line]
+    kanji = "日本語の勉強はどうですか。"
+    hiragana = "にほんごのべんきょうはどうですか。"
+    romaji = "nihongo no benkyou hadoudesuka."
+    english = "How is your Japanese study going?"
+
+    [[activities.nodes.choices]]
+    id = "choice-difficult"
+    feedback = "Yes, it can be hard!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "漢字がとても難しいです。"
+      hiragana = "かんじがとてもむずかしいです。"
+      romaji = "kanji gatotemo muzukashii desu."
+      english = "Kanji is very difficult."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+    [[activities.nodes.choices]]
+    id = "choice-progress"
+    feedback = "That's great progress!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "少しずつ上手になってきました。"
+      hiragana = "すこしずつじょうずになってきました。"
+      romaji = "sukoshi zutsu jouzu ninattekimashita."
+      english = "I have gradually become better."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Tanaka"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "頑張ってください！"
+    hiragana = "がんばってください！"
+    romaji = "ganbatsu tekudasai!"
+    english = "Good luck / Do your best!"
+
+[[activities]]
+id = "n4-37-study-reading"
+type = "reading_matrix"
+prompt = "Read the passage and answer the question."
+
+  [[activities.passage]]
+  kanji = "私は毎日、漢字を練習しています。"
+  hiragana = "わたしはまいにち、かんじをれんしゅうしています。"
+  romaji = "tbd"
+  english = "I am practicing Kanji every day."
+
+  [[activities.passage]]
+  kanji = "漢字は難しいですが、楽しいです。"
+  hiragana = "かんじはむずかしいですが、たのしいです。"
+  romaji = "tbd"
+  english = "Kanji is difficult, but it is fun."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "What is the speaker practicing every day?"
+
+    [activities.questions.line]
+    kanji = "毎日、何を練習していますか。"
+    hiragana = "まいにち、なにをれんしゅうしていますか。"
+    romaji = "tbd"
+    english = "What is the speaker practicing every day?"
+
+    [[activities.questions.options]]
+    id = "opt-kanji"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "漢字"
+      hiragana = "かんじ"
+      romaji = "tbd"
+      english = "Kanji"
+
+    [[activities.questions.options]]
+    id = "opt-grammar"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "文法"
+      hiragana = "ぶんぽう"
+      romaji = "tbd"
+      english = "grammar"
+
+    [[activities.questions.options]]
+    id = "opt-words"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "単語"
+      hiragana = "たんご"
+      romaji = "tbd"
+      english = "words"
+
+[[activities]]
+id = "n4-37-purpose-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I study in order to pass the exam."'
+solutionTokenIds = [ "shiken-goukaku-tame-ni", "benkyou-shimasu" ]
+feedback = "Perfect!"
+
+  [activities.target]
+  kanji = "試験に合格するために、勉強します。"
+  hiragana = "しけんにごうかくするために、べんきょうします。"
+  romaji = "tbd"
+  english = "I study in order to pass the exam."
+
+  [[activities.tokens]]
+  id = "shiken-goukaku-tame-ni"
+
+    [activities.tokens.line]
+    kanji = "試験に合格するために"
+    hiragana = "しけんにごうかくするために"
+    romaji = "tbd"
+    english = "in order to pass the exam"
+
+  [[activities.tokens]]
+  id = "benkyou-shimasu"
+
+    [activities.tokens.line]
+    kanji = "勉強します。"
+    hiragana = "べんきょうします。"
+    romaji = "tbd"
+    english = "will study."
+
+[[activities]]
+id = "n4-37-difficult-builder"
+type = "sentence_builder"
+prompt = 'Build_ "It is difficult to read Kanji."'
+solutionTokenIds = [ "kanji-yomu-no-ga", "muzukashii-desu" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "漢字を読むのが難しいです。"
+  hiragana = "かんじをよむのがむずかしいです。"
+  romaji = "tbd"
+  english = "It is difficult to read Kanji."
+
+  [[activities.tokens]]
+  id = "kanji-yomu-no-ga"
+
+    [activities.tokens.line]
+    kanji = "漢字を読むのが"
+    hiragana = "かんじをよむのが"
+    romaji = "tbd"
+    english = "reading Kanji"
+
+  [[activities.tokens]]
+  id = "muzukashii-desu"
+
+    [activities.tokens.line]
+    kanji = "難しいです。"
+    hiragana = "むずかしいです。"
+    romaji = "tbd"
+    english = "is difficult."
+
+[[activities]]
+id = "n4-37-ability-choice-distractor"
+type = "multiple_choice"
+prompt = "Choose the sentence that describes a change in ability."
+
+  [[activities.options]]
+  id = "n4-37-ability-correct"
+  isCorrect = true
+  feedback = "Correct! ～ようになります describes a change in ability."
+
+    [activities.options.choice]
+    kanji = "漢字が書けるようになりました。"
+    hiragana = "かんじがかけるようになりました。"
+    romaji = "tbd"
+    english = "I have come to be able to write Kanji."
+
+  [[activities.options]]
+  id = "n4-37-ability-distractor-1"
+  isCorrect = false
+  feedback = "This is a simple action, not a change."
+
+    [activities.options.choice]
+    kanji = "漢字を書きます。"
+    hiragana = "かんじをかきます。"
+    romaji = "tbd"
+    english = "I write Kanji."
+
+  [[activities.options]]
+  id = "n4-37-ability-distractor-2"
+  isCorrect = false
+  feedback = "This is just the past tense."
+
+    [activities.options.choice]
+    kanji = "漢字を書きました。"
+    hiragana = "かんじをかきました。"
+    romaji = "tbd"
+    english = "I wrote Kanji."
+
+[[activities]]
+id = "n4-37-study-builder-2"
+type = "sentence_builder"
+prompt = 'Build_ "I am studying Japanese every day."'
+solutionTokenIds = [ "mainichi-nihongo-o", "benkyou-shite-imasu" ]
+feedback = "Perfect!"
+
+  [activities.target]
+  kanji = "毎日、日本語を勉強しています。"
+  hiragana = "まいにち、にほんごをべんきょうしています。"
+  romaji = "tbd"
+  english = "I am studying Japanese every day."
+
+  [[activities.tokens]]
+  id = "mainichi-nihongo-o"
+
+    [activities.tokens.line]
+    kanji = "毎日、日本語を"
+    hiragana = "まいにち、にほんごを"
+    romaji = "tbd"
+    english = "Every day, Japanese"
+
+  [[activities.tokens]]
+  id = "benkyou-shite-imasu"
+
+    [activities.tokens.line]
+    kanji = "勉強しています。"
+    hiragana = "べんきょうしています。"
+    romaji = "tbd"
+    english = "am studying."
+
+[[activities]]
+id = "n4-37-difficulty-choice-distractor"
+type = "multiple_choice"
+prompt = "Choose the correct way to say 'It is difficult to read Kanji'."
+
+  [[activities.options]]
+  id = "n4-37-difficulty-correct"
+  isCorrect = true
+  feedback = "Correct! ～のが難しい is used for difficulty in doing something."
+
+    [activities.options.choice]
+    kanji = "漢字を読むのが難しいです。"
+    hiragana = "かんじをよむのがむずかしいです。"
+    romaji = "tbd"
+    english = "It is difficult to read Kanji."
+
+  [[activities.options]]
+  id = "n4-37-difficulty-distractor-1"
+  isCorrect = false
+  feedback = "This is just a simple action."
+
+    [activities.options.choice]
+    kanji = "漢字を読みます。"
+    hiragana = "かんじをよみます。"
+    romaji = "tbd"
+    english = "I read Kanji."
+
+  [[activities.options]]
+  id = "n4-37-difficulty-distractor-2"
+  isCorrect = false
+  feedback = "This says the Kanji itself is difficult, not the *action* of reading it."
+
+    [activities.options.choice]
+    kanji = "漢字が難しいです。"
+    hiragana = "かんじがむずかしいです。"
+    romaji = "tbd"
+    english = "Kanji is difficult."
+
+[[grammarDetails]]
+pattern = "～のが難しいです"
+meaning = "Expresses that doing an action is difficult."
+
+  [grammarDetails.example]
+  kanji = "漢字を書くのが難しいです。"
+  hiragana = "かんじをかくのがむずかしいです。"
+  romaji = "tbd"
+  english = "Writing Kanji is difficult."
+
+[[grammarDetails]]
+pattern = "～ようになります"
+meaning = "Indicates a change in ability or habit (come to...)."
+
+  [grammarDetails.example]
+  kanji = "日本語が話せるようになりました。"
+  hiragana = "にほんごがはなせるようになりました。"
+  romaji = "tbd"
+  english = "I have come to be able to speak Japanese."
+
+[[grammarDetails]]
+pattern = "～ために"
+meaning = "Indicates a purpose ('in order to')."
+
+  [grammarDetails.example]
+  kanji = "JLPTに合格するために、勉強しています。"
+  hiragana = "JLPTにごうかくするために、べんきょうしています。"
+  romaji = "tbd"
+  english = "I am studying in order to pass the JLPT."
+
+[[practiceLines]]
+kanji = "漢字を覚えるのが難しいです。"
+hiragana = "かんじをおぼえるのがむずかしいです。"
+romaji = "tbd"
+english = "It is difficult to remember Kanji."
+
+[[practiceLines]]
+kanji = "日本語が話せるようになりました。"
+hiragana = "にほんごがはなせるようになりました。"
+romaji = "tbd"
+english = "I have come to be able to speak Japanese."
+
+[[practiceLines]]
+kanji = "JLPTに合格するために、毎日勉強しています。"
+hiragana = "JLPTにごうかくするために、まいにちべんきょうしています。"
+romaji = "tbd"
+english = "I am studying every day in order to pass the JLPT."
+
+[[practiceLines]]
+kanji = "文法を勉強するのは楽しいです。"
+hiragana = "ぶんぽうをべんきょうするのはたのしいです。"
+romaji = "tbd"
+english = "Studying grammar is fun."
+
+[[practiceLines]]
+kanji = "毎日、単語を練習しています。"
+hiragana = "まいにち、たんごをれんしゅうしています。"
+romaji = "tbd"
+english = "I am practicing vocabulary every day."
+
+[[practiceLines]]
+kanji = "漢字を読むのが易しいです。"
+hiragana = "かんじをよむのがやさしいです。"
+romaji = "tbd"
+english = "It is easy to read Kanji."
+
+[[practiceLines]]
+kanji = "独学で日本語を勉強しています。"
+hiragana = "どくがくでにほんごをべんきょうしています。"
+romaji = "tbd"
+english = "I am studying Japanese through self-study."
+
+[[practiceLines]]
+kanji = "先生に教えてもらっています。"
+hiragana = "せんせいにおしえてもらっています。"
+romaji = "tbd"
+english = "I am being taught by a teacher."
+
+[[practiceLines]]
+kanji = "日本語の単語を覚えるのは大変です。"
+hiragana = "にほんごのたんごをおぼえるのはたいへんです。"
+romaji = "tbd"
+english = "Memorizing Japanese words is hard."
+
+[[practiceLines]]
+kanji = "もっと上手になりたいです。"
+hiragana = "もっとじょうずになりたいです。"
+romaji = "tbd"
+english = "I want to become more skillful."

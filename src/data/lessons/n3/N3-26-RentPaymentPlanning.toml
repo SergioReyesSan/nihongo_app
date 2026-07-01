@@ -1,0 +1,634 @@
+id = "N3-26"
+level = "N3"
+title = "Rent Payment Planning (家賃支払い計画)"
+scenario = "A learner is planning rent payments with a landlord or property manager, discussing payment methods, late fees, and payment schedule adjustments."
+canDoStatements = [
+  "Explain their payment plan and schedule to a landlord or property manager.",
+  "Request adjustments to the rent payment schedule or method.",
+  "Discuss late fees and payment consequences with a property manager.",
+  "Propose alternative payment methods or arrangements."
+]
+culturalNotes = [
+  "In Japan, rent payments are typically made at the beginning of the month, but arrangements can be made for flexibility.",
+  "Landlords usually expect prompt payment of rent, and late fees are commonly applied.",
+  "It's polite to communicate in advance about payment issues or changes in payment plans."
+]
+
+[[vocabulary]]
+kanji = "家賃"
+hiragana = "かちん"
+romaji = "tbd"
+english = "rent"
+
+[[vocabulary]]
+kanji = "支払い"
+hiragana = "しはらい"
+romaji = "tbd"
+english = "payment"
+
+[[vocabulary]]
+kanji = "月末"
+hiragana = "げつまつ"
+romaji = "tbd"
+english = "end of month"
+
+[[vocabulary]]
+kanji = "前払い"
+hiragana = "まえばらい"
+romaji = "tbd"
+english = "advance payment"
+
+[[vocabulary]]
+kanji = "滞納"
+hiragana = "たいのう"
+romaji = "tbd"
+english = "overdue payment"
+
+[[vocabulary]]
+kanji = "遅延"
+hiragana = "ちえん"
+romaji = "tbd"
+english = "delay"
+
+[[vocabulary]]
+kanji = "費用"
+hiragana = "ひよう"
+romaji = "tbd"
+english = "cost, fee"
+
+[[vocabulary]]
+kanji = "締切"
+hiragana = "しめきり"
+romaji = "tbd"
+english = "deadline"
+
+[[vocabulary]]
+kanji = "予算"
+hiragana = "よさん"
+romaji = "tbd"
+english = "budget"
+
+[[vocabulary]]
+kanji = "個人"
+hiragana = "こじん"
+romaji = "tbd"
+english = "personal"
+
+[[vocabulary]]
+kanji = "提案"
+hiragana = "ていあん"
+romaji = "tbd"
+english = "proposal"
+
+[[vocabulary]]
+kanji = "課金"
+hiragana = "かきん"
+romaji = "tbd"
+english = "billing"
+
+[[vocabulary]]
+kanji = "利用"
+hiragana = "りよう"
+romaji = "tbd"
+english = "use, utilization"
+
+[[vocabulary]]
+kanji = "一時"
+hiragana = "いちじ"
+romaji = "tbd"
+english = "temporary"
+
+[[vocabulary]]
+kanji = "代替"
+hiragana = "だいじょう"
+romaji = "tbd"
+english = "alternative"
+
+[[activities]]
+id = "n3-rent-payment-planning-builder"
+type = "sentence_builder"
+prompt = "Build_  Rent must be paid on the date of each month."
+solutionTokenIds = [ "n3-rent-payment-planning-1", "n3-rent-payment-planning-2" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "家賃は毎月の日付に支払う必要があります。"
+  hiragana = "かちんはまいつきのひづけにしはらうひつようがあります。"
+  romaji = "tbd"
+  english = "Rent must be paid on the date of each month."
+
+  [[activities.tokens]]
+  id = "n3-rent-payment-planning-1"
+
+    [activities.tokens.line]
+    kanji = "家賃は毎月の日付に"
+    hiragana = "かちんはまいつきのひづけに"
+    romaji = "tbd"
+    english = "Rent must be paid on the date of each month"
+
+  [[activities.tokens]]
+  id = "n3-rent-payment-planning-2"
+
+    [activities.tokens.line]
+    kanji = "支払う必要があります。"
+    hiragana = "しはらうひつようがあります。"
+    romaji = "tbd"
+    english = "must be paid"
+
+  [[activities.tokens]]
+  id = "n3-rent-payment-planning-3"
+
+    [activities.tokens.line]
+    kanji = "月末に支払う必要があります。"
+    hiragana = "げつまつにしはらうひつようがあります。"
+    romaji = "tbd"
+    english = "must be paid at the end of the month"
+
+  [[activities.tokens]]
+  id = "n3-rent-payment-planning-x"
+
+    [activities.tokens.line]
+    kanji = "支払ってください。"
+    hiragana = "しはらってください。"
+    romaji = "tbd"
+    english = "please pay"
+
+[[activities]]
+id = "n3-rent-payment-delay-builder"
+type = "sentence_builder"
+prompt = "Build_  After paying at the end of the month, I will check the rent for next month."
+solutionTokenIds = [ "n3-rent-payment-delay-1", "n3-rent-payment-delay-2" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "月末に支払いをした後から、次の月の家賃を確認します。"
+  hiragana = "げつまつにしはらいをしたあとから、つぎのつきのかちんをかくにんします。"
+  romaji = "tbd"
+  english = "After paying at the end of the month, I will check the rent for next month."
+
+  [[activities.tokens]]
+  id = "n3-rent-payment-delay-1"
+
+    [activities.tokens.line]
+    kanji = "月末に支払いをした後から"
+    hiragana = "げつまつにしはらいをしたあとから"
+    romaji = "tbd"
+    english = "After paying at the end of the month"
+
+  [[activities.tokens]]
+  id = "n3-rent-payment-delay-2"
+
+    [activities.tokens.line]
+    kanji = "次の月の家賃を確認します。"
+    hiragana = "つぎのつきのかちんをかくにんします。"
+    romaji = "tbd"
+    english = "I will check the rent for next month"
+
+  [[activities.tokens]]
+  id = "n3-rent-payment-delay-3"
+
+    [activities.tokens.line]
+    kanji = "次の月の家賃を支払います。"
+    hiragana = "つぎのつきのかちんをしはらいます。"
+    romaji = "tbd"
+    english = "I will pay the rent for next month"
+
+  [[activities.tokens]]
+  id = "n3-rent-payment-delay-x"
+
+    [activities.tokens.line]
+    kanji = "月末に支払った後"
+    hiragana = "げつまつにしらったあと"
+    romaji = "tbd"
+    english = "After paying at the end of the month"
+
+[[activities]]
+id = "n3-rent-payment-advance-builder"
+type = "sentence_builder"
+prompt = "Build_  It is okay to pay one month's rent in advance."
+solutionTokenIds = [ "n3-rent-payment-advance-1" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "一ヶ月の家賃を前払いしてもいいです。"
+  hiragana = "いっかげつのかちんをまえばらいしてもいいです。"
+  romaji = "tbd"
+  english = "It is okay to pay one month's rent in advance."
+
+  [[activities.tokens]]
+  id = "n3-rent-payment-advance-1"
+
+    [activities.tokens.line]
+    kanji = "一ヶ月の家賃を前払いしてもいいです。"
+    hiragana = "いっかげつのかちんをまえばらいしてもいいです。"
+    romaji = "tbd"
+    english = "It is okay to pay one month's rent in advance"
+
+  [[activities.tokens]]
+  id = "n3-rent-payment-advance-2"
+
+    [activities.tokens.line]
+    kanji = "一ヶ月の家賃を前払いします。"
+    hiragana = "いっかげつのかちんをまえばらいします。"
+    romaji = "tbd"
+    english = "I will pay one month's rent in advance"
+
+  [[activities.tokens]]
+  id = "n3-rent-payment-advance-3"
+
+    [activities.tokens.line]
+    kanji = "家賃を前払いしてもいいです。"
+    hiragana = "かちんをまえばらいしてもいいです。"
+    romaji = "tbd"
+    english = "It is okay to pay rent in advance"
+
+  [[activities.tokens]]
+  id = "n3-rent-payment-advance-x"
+
+    [activities.tokens.line]
+    kanji = "家賃を前払ってもよいです。"
+    hiragana = "かちんをまえばってもよいです。"
+    romaji = "tbd"
+    english = "It is okay to pay rent in advance"
+
+[[activities]]
+id = "n3-rent-payment-particle-1"
+type = "particle_sniper"
+prompt = "Choose the particle for rent payment."
+
+  [activities.target]
+  kanji = "家賃を支払う必要があります。"
+  hiragana = "かちんをしはらうひつようがあります。"
+  romaji = "tbd"
+  english = "Rent must be paid."
+
+  [activities.beforeGap]
+  kanji = "家賃"
+  hiragana = "かちん"
+  romaji = "tbd"
+  english = "rent"
+
+  [activities.afterGap]
+  kanji = "支払う必要があります。"
+  hiragana = "しはらうひつようがあります。"
+  romaji = "tbd"
+  english = "must be paid"
+
+  [[activities.choices]]
+  id = "n3-rent-payment-particle-1-choice-0"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the rent as the object being paid."
+  feedback = 'Correct. を marks the object of the action "to pay."'
+
+  [[activities.choices]]
+  id = "n3-rent-payment-particle-1-choice-1"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が would indicate the subject of the verb, but here we want to mark the object being paid."
+  feedback = "This marks the subject, not the object of payment."
+
+  [[activities.choices]]
+  id = "n3-rent-payment-particle-1-choice-2"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に would point toward a destination or recipient, not the object being paid."
+  feedback = "This marks direction or target, not the object of payment."
+
+[[activities]]
+id = "n3-rent-payment-particle-2"
+type = "particle_sniper"
+prompt = "Choose the particle for the payment deadline."
+
+  [activities.target]
+  kanji = "締切に支払う必要があります。"
+  hiragana = "しめきりにしはらうひつようがあります。"
+  romaji = "tbd"
+  english = "Payment must be made by the deadline."
+
+  [activities.beforeGap]
+  kanji = "締切"
+  hiragana = "しめきり"
+  romaji = "tbd"
+  english = "deadline"
+
+  [activities.afterGap]
+  kanji = "支払う必要があります。"
+  hiragana = "しはらうひつようがあります。"
+  romaji = "tbd"
+  english = "must be paid"
+
+  [[activities.choices]]
+  id = "n3-rent-payment-particle-2-choice-0"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = true
+  explanation = "に marks the time or deadline by which the action must occur."
+  feedback = "Correct. に marks the deadline by which payment must be made."
+
+  [[activities.choices]]
+  id = "n3-rent-payment-particle-2-choice-1"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = false
+  explanation = "を would mark an object, but here we want to mark the deadline."
+  feedback = "This marks the object, but we want to mark the deadline."
+
+  [[activities.choices]]
+  id = "n3-rent-payment-particle-2-choice-2"
+  particle = "で"
+  romaji = "de"
+  isCorrect = false
+  explanation = "で marks a place or means, not a deadline."
+  feedback = "This marks a place or means, not the deadline."
+
+[[activities]]
+id = "n3-rent-payment-particle-3"
+type = "particle_sniper"
+prompt = "Choose the particle for the payment method."
+
+  [activities.target]
+  kanji = "銀行振込の方法で支払います。"
+  hiragana = "ぎんこうふりこみのほうほうでしはらいます。"
+  romaji = "tbd"
+  english = "I will pay by bank transfer."
+
+  [activities.beforeGap]
+  kanji = "銀行振込の方法"
+  hiragana = "ぎんこうふりこみのほうほう"
+  romaji = "tbd"
+  english = "the method of bank transfer"
+
+  [activities.afterGap]
+  kanji = "支払います。"
+  hiragana = "しはらいます。"
+  romaji = "tbd"
+  english = "I will pay"
+
+  [[activities.choices]]
+  id = "n3-rent-payment-particle-3-choice-0"
+  particle = "で"
+  romaji = "de"
+  isCorrect = true
+  explanation = "で marks the means or method by which an action is done."
+  feedback = "Correct. で marks the method or means of payment."
+
+  [[activities.choices]]
+  id = "n3-rent-payment-particle-3-choice-1"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に would mark the destination or target of the payment."
+  feedback = "This marks the target, not the method of payment."
+
+  [[activities.choices]]
+  id = "n3-rent-payment-particle-3-choice-2"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = false
+  explanation = "を would mark the object of payment, but here we mark the method."
+  feedback = "This marks the object of payment, not the payment method."
+
+[[activities]]
+id = "n3-rent-payment-choice-1"
+type = "multiple_choice"
+prompt = 'Choose the natural way to say "Rent must be paid on the date of each month."'
+
+  [[activities.options]]
+  id = "n3-rent-payment-choice-1-correct"
+  isCorrect = true
+  feedback = "Correct. This expresses the obligation to pay rent on the set date."
+
+    [activities.options.choice]
+    kanji = "家賃は毎月の日付に支払う必要があります。"
+    hiragana = "かちんはまいつきのひづけにしはらうひつようがあります。"
+    romaji = "tbd"
+    english = "Rent must be paid on the date of each month."
+
+  [[activities.options]]
+  id = "n3-rent-payment-choice-1-distractor-1"
+  isCorrect = false
+  feedback = "This is a request, not an obligation."
+
+    [activities.options.choice]
+    kanji = "家賃は毎月の日付に支払ってください。"
+    hiragana = "かちんはまいつきのひづけにしはらってください。"
+    romaji = "tbd"
+    english = "Please pay rent on the date of each month."
+
+  [[activities.options]]
+  id = "n3-rent-payment-choice-1-distractor-2"
+  isCorrect = false
+  feedback = "This expresses ability, not obligation."
+
+    [activities.options.choice]
+    kanji = "家賃は毎月の日付に支払うことができます。"
+    hiragana = "かちんはまいつきのひづけにしはらうこたえがあります。"
+    romaji = "tbd"
+    english = "Rent can be paid on the date of each month."
+
+  [activities.listeningCue]
+  kanji = "家賃は毎月の日付に支払う必要があります。"
+  hiragana = "かちんはまいつきのひづけにしはらうひつようがあります。"
+  romaji = "tbd"
+  english = "Rent must be paid on the date of each month."
+
+[[activities]]
+id = "n3-rent-payment-choice-2"
+type = "multiple_choice"
+prompt = "Choose the natural way to say \"It is okay to pay one month's rent in advance.\""
+
+  [[activities.options]]
+  id = "n3-rent-payment-choice-2-correct"
+  isCorrect = true
+  feedback = "Correct. This expresses that advance payment is allowed."
+
+    [activities.options.choice]
+    kanji = "一ヶ月の家賃を前払いしてもいいです。"
+    hiragana = "いっかげつのかちんをまえばらいしてもいいです。"
+    romaji = "tbd"
+    english = "It is okay to pay one month's rent in advance."
+
+  [[activities.options]]
+  id = "n3-rent-payment-choice-2-distractor-1"
+  isCorrect = false
+  feedback = "This expresses prohibition, not permission."
+
+    [activities.options.choice]
+    kanji = "一ヶ月の家賃を前払いしてはいけません。"
+    hiragana = "いっかげつのかちんをまえばらいしてはいけません。"
+    romaji = "tbd"
+    english = "One must not pay one month's rent in advance."
+
+  [[activities.options]]
+  id = "n3-rent-payment-choice-2-distractor-2"
+  isCorrect = false
+  feedback = "This expresses obligation, not permission."
+
+    [activities.options.choice]
+    kanji = "一ヶ月の家賃を前払いする必要があります。"
+    hiragana = "いっかげつのかちんをまえばらいするひつようがあります。"
+    romaji = "tbd"
+    english = "One must pay one month's rent in advance."
+
+  [activities.listeningCue]
+  kanji = "一ヶ月の家賃を前払いしてもいいです。"
+  hiragana = "いっかげつのかちんをまえばらいしてもいいです。"
+  romaji = "tbd"
+  english = "It is okay to pay one month's rent in advance."
+
+[[activities]]
+id = "n3-rent-payment-choice-3"
+type = "multiple_choice"
+prompt = 'Choose the natural way to say "There is a possibility that rent payment will be delayed."'
+
+  [[activities.options]]
+  id = "n3-rent-payment-choice-3-correct"
+  isCorrect = true
+  feedback = "Correct. This expresses the possibility of delay in payment."
+
+    [activities.options.choice]
+    kanji = "家賃の支払いが遅れる可能性があります。"
+    hiragana = "かちんのしはらいがおくれるかのうせいがあります。"
+    romaji = "tbd"
+    english = "There is a possibility that rent payment will be delayed."
+
+  [[activities.options]]
+  id = "n3-rent-payment-choice-3-distractor-1"
+  isCorrect = false
+  feedback = "This expresses certainty, not possibility."
+
+    [activities.options.choice]
+    kanji = "家賃の支払いが遅れます。"
+    hiragana = "かちんのしはらいがおくれます。"
+    romaji = "tbd"
+    english = "Rent payment will be delayed."
+
+  [[activities.options]]
+  id = "n3-rent-payment-choice-3-distractor-2"
+  isCorrect = false
+  feedback = "This expresses obligation, not possibility."
+
+    [activities.options.choice]
+    kanji = "家賃の支払いは遅れる必要があります。"
+    hiragana = "かちんのしはらいはおくれるひつようがあります。"
+    romaji = "tbd"
+    english = "Rent payment must be delayed."
+
+  [activities.listeningCue]
+  kanji = "家賃の支払いが遅れる可能性があります。"
+  hiragana = "かちんのしはらいがおくれるかのうせいがあります。"
+  romaji = "tbd"
+  english = "There is a possibility that rent payment will be delayed."
+
+[[activities]]
+id = "n3-rent-payment-dialogue"
+type = "dialogue_branch"
+prompt = "Planning rent payment with a landlord"
+openingNodeId = ""
+nodes = [ ]
+
+[[grammarDetails]]
+pattern = "～てから"
+meaning = "After doing one action, another action follows."
+
+  [grammarDetails.example]
+  kanji = "月末に支払いをした後から、次の月の家賃を確認します。"
+  hiragana = "げつまつにしはらいをしたあとから、つぎのつきのかちんをかくにんします。"
+  romaji = "tbd"
+  english = "After paying at the end of the month, I will check the rent for next month."
+
+[[grammarDetails]]
+pattern = "～なければなりません"
+meaning = "Must do something; there is an obligation to do it."
+
+  [grammarDetails.example]
+  kanji = "家賃は毎月の日付に支払う必要があります。"
+  hiragana = "かちんはまいつきのひづけにしはらうひつようがあります。"
+  romaji = "tbd"
+  english = "Rent must be paid on the date of each month."
+
+[[grammarDetails]]
+pattern = "～てもいいです"
+meaning = "It is okay to do something; permission to do it is granted."
+
+  [grammarDetails.example]
+  kanji = "一ヶ月の家賃を前払いしてもいいです。"
+  hiragana = "いっかげつのかちんをまえばらいしてもいいです。"
+  romaji = "tbd"
+  english = "It is okay to pay one month's rent in advance."
+
+[[practiceLines]]
+kanji = "家賃は毎月の日付に支払う必要があります。"
+hiragana = "かちんはまいつきのひづけにしはらうひつようがあります。"
+romaji = "tbd"
+english = "Rent must be paid on the date of each month."
+
+[[practiceLines]]
+kanji = "月末に支払いをした後から、次の月の家賃を確認します。"
+hiragana = "げつまつにしはらいをしたあとから、つぎのつきのかちんをかくにんします。"
+romaji = "tbd"
+english = "After paying at the end of the month, I will check the rent for next month."
+
+[[practiceLines]]
+kanji = "一ヶ月の家賃を前払いしてもいいです。"
+hiragana = "いっかげつのかちんをまえばらいしてもいいです。"
+romaji = "tbd"
+english = "It is okay to pay one month's rent in advance."
+
+[[practiceLines]]
+kanji = "滞納の場合は、追加の費用が発生します。"
+hiragana = "たいのうのばあいは、ついかのひようがはっせいします。"
+romaji = "tbd"
+english = "If it is overdue, additional costs will occur."
+
+[[practiceLines]]
+kanji = "遅延の場合は、手数料がかかることがあります。"
+hiragana = "ちえんのばあいは、てすうりょうがかかることがあります。"
+romaji = "tbd"
+english = "If there is a delay, a handling fee may be charged."
+
+[[practiceLines]]
+kanji = "予算を確認した後で、家賃の支払い方法を調整します。"
+hiragana = "よさんをかくにんしたあとで、かちんのしはらいほうほうをちょうせいします。"
+romaji = "tbd"
+english = "After checking the budget, I will adjust the rent payment method."
+
+[[practiceLines]]
+kanji = "一時的に支払いを遅らせることもできます。"
+hiragana = "いちじてきにしはらいをおくらせることもできます。"
+romaji = "tbd"
+english = "It is also possible to delay payment temporarily."
+
+[[practiceLines]]
+kanji = "代替手段を提案して、支払いの調整を進めます。"
+hiragana = "だいじょうしゅだんをていあんして、しはらいのちょうせいをすすめます。"
+romaji = "tbd"
+english = "Propose an alternative method and proceed with payment adjustments."
+
+[[practiceLines]]
+kanji = "家賃を支払う際は、銀行振込の方法でお願いします。"
+hiragana = "かちんをしはらうさいは、ぎんこうふりこみのほうほうでおねがいします。"
+romaji = "tbd"
+english = "When paying rent, please use bank transfer."
+
+[[practiceLines]]
+kanji = "すべての費用が明確に示されていることを確認してください。"
+hiragana = "すべてのひようがめいかくにしめられていることをかくにんしてください。"
+romaji = "tbd"
+english = "Please make sure all costs are clearly stated."
+
+[[practiceLines]]
+kanji = "一ヶ月の家賃は、毎月の日付に支払う必要があります。"
+hiragana = "いっかげつのかちんは、まいつきのひづけにしはらうひつようがあります。"
+romaji = "tbd"
+english = "One month's rent must be paid on the date of each month."
+
+[[practiceLines]]
+kanji = "家賃の支払いが遅れる可能性があります。"
+hiragana = "かちんのしはらいがおくれるかのうせいがあります。"
+romaji = "tbd"
+english = "There is a possibility that rent payment will be delayed."

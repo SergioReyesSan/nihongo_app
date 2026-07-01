@@ -1,0 +1,773 @@
+id = "N5-26"
+level = "N5"
+title = "Breakfast Choices (朝ごはん)"
+scenario = "Deciding what to eat and drink for breakfast."
+canDoStatements = [
+  "Identify common breakfast foods and drinks.",
+  "Use \"～を食べます\" and \"～を飲みます\" to describe eating and drinking."
+]
+culturalNotes = [
+  "In Japan, breakfast can range from traditional rice-based meals to Western-style bread and coffee."
+]
+
+[[vocabulary]]
+kanji = "ご飯"
+hiragana = "ごはん"
+romaji = "go meshi"
+english = "meal/rice"
+
+[[vocabulary]]
+kanji = "パン"
+hiragana = "ぱん"
+romaji = "pan"
+english = "bread"
+
+[[vocabulary]]
+kanji = "卵"
+hiragana = "たまご"
+romaji = "tamago"
+english = "egg"
+
+[[vocabulary]]
+kanji = "牛乳"
+hiragana = "ぎゅうにゅう"
+romaji = "gyuunyuu"
+english = "milk"
+
+[[vocabulary]]
+kanji = "コーヒー"
+hiragana = "こーひー"
+romaji = "koohii"
+english = "coffee"
+
+[[vocabulary]]
+kanji = "水"
+hiragana = "みず"
+romaji = "mizu"
+english = "water"
+
+[[vocabulary]]
+kanji = "お茶"
+hiragana = "おちゃ"
+romaji = "o cha"
+english = "tea"
+
+[[vocabulary]]
+kanji = "朝ご飯"
+hiragana = "あさごはん"
+romaji = "asa go meshi"
+english = "breakfast"
+
+[[vocabulary]]
+kanji = "食べる"
+hiragana = "たべる"
+romaji = "tabe ru"
+english = "to eat"
+
+[[vocabulary]]
+kanji = "飲む"
+hiragana = "のむ"
+romaji = "nomu"
+english = "to drink"
+
+[[activities]]
+id = "n5-26-breakfast-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "I eat bread."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = 'Correct! "パン" is the object and "を食べます" is the verb for eating.'
+
+    [activities.options.choice]
+    kanji = "パンを食べます。"
+    hiragana = "ぱんをたべます。"
+    romaji = "pan wo tabe masu."
+    english = "I eat bread."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = 'Incorrect. "飲みます" is used for drinking, not eating bread.'
+
+    [activities.options.choice]
+    kanji = "パンを飲みます。"
+    hiragana = "ぱんをのみます。"
+    romaji = "pan wo nomi masu."
+    english = "I drink bread."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect. You drink milk, you don't eat it."
+
+    [activities.options.choice]
+    kanji = "牛乳を食べます。"
+    hiragana = "ぎゅうにゅうをたべます。"
+    romaji = "gyuunyuu wo tabe masu."
+    english = "I eat milk."
+
+[[activities]]
+id = "n5-26-drink-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "I drink coffee."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = 'Correct! "コーヒー" is the object and "を飲みます" is the verb for drinking.'
+
+    [activities.options.choice]
+    kanji = "コーヒーを飲みます。"
+    hiragana = "こーひーをのみます。"
+    romaji = "koohii wo nomi masu."
+    english = "I drink coffee."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect. You drink coffee, you don't eat it."
+
+    [activities.options.choice]
+    kanji = "コーヒーを食べます。"
+    hiragana = "こーひーをたべます。"
+    romaji = "koohii wo tabe masu."
+    english = "I eat coffee."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect. You eat bread, you don't drink it."
+
+    [activities.options.choice]
+    kanji = "パンを飲みます。"
+    hiragana = "ぱんをのみます。"
+    romaji = "pan wo nomi masu."
+    english = "I drink bread."
+
+[[activities]]
+id = "n5-26-breakfast-builder"
+type = "sentence_builder"
+prompt = 'Build_ the sentence "I eat eggs."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct! You built a complete sentence for eating eggs."
+
+  [activities.target]
+  kanji = "卵を食べます。"
+  hiragana = "たまごをたべます。"
+  romaji = "tamago wo tabe masu."
+  english = "I eat eggs."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "卵を"
+    hiragana = "たまごを"
+    romaji = "tamago wo"
+    english = "eggs (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "食べます"
+    hiragana = "たべます"
+    romaji = "tabe masu"
+    english = "eat"
+
+[[activities]]
+id = "n5-26-water-particle-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for "I drink water."'
+
+  [activities.target]
+  kanji = "水を飲みます。"
+  hiragana = "みずをのみます。"
+  romaji = "mizu wo nomi masu."
+  english = "I drink water."
+
+  [activities.beforeGap]
+  kanji = "水"
+  hiragana = "みず"
+  romaji = "mizu"
+  english = "water"
+
+  [activities.afterGap]
+  kanji = "飲みます。"
+  hiragana = "のみます。"
+  romaji = "nomi masu."
+  english = "drink."
+
+  [[activities.choices]]
+  id = "sniper-o"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! を marks the object."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "sniper-wa"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は marks the topic, but を is needed for the object."
+  feedback = "Not quite."
+
+  [[activities.choices]]
+  id = "sniper-ga"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Try again."
+
+[[activities]]
+id = "n5-26-breakfast-reading-matrix"
+type = "reading_matrix"
+prompt = "Read the passage and answer the question."
+
+  [[activities.passage]]
+  kanji = "私は朝ご飯を食べます。"
+  hiragana = "わたしはあさごはんをたべます。"
+  romaji = "watashi ha asa go meshi wo tabe masu."
+  english = "I eat breakfast."
+
+  [[activities.passage]]
+  kanji = "パンと卵を食べます。"
+  hiragana = "ぱんとたまごをたべます。"
+  romaji = "pan to tamago wo tabe masu."
+  english = "I eat bread and eggs."
+
+  [[activities.passage]]
+  kanji = "そして、コーヒーを飲みます。"
+  hiragana = "そして、こーひーをのみます。"
+  romaji = "soshite , koohii wo nomi masu."
+  english = "And, I drink coffee."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "What does the person eat?"
+
+    [activities.questions.line]
+    kanji = "何を食べますか。"
+    hiragana = "なにをたべますか。"
+    romaji = "naniwo tabe masuka."
+    english = "What do they eat?"
+
+    [[activities.questions.options]]
+    id = "opt-bread-eggs"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "パンと卵"
+      hiragana = "ぱんとたまご"
+      romaji = "pan to tamago"
+      english = "Bread and eggs"
+
+    [[activities.questions.options]]
+    id = "opt-coffee"
+    isCorrect = false
+    feedback = "That is what they drink."
+
+      [activities.questions.options.choice]
+      kanji = "コーヒー"
+      hiragana = "こーひー"
+      romaji = "koohii"
+      english = "Coffee"
+
+    [[activities.questions.options]]
+    id = "opt-water"
+    isCorrect = false
+    feedback = "That is not mentioned."
+
+      [activities.questions.options.choice]
+      kanji = "水"
+      hiragana = "みず"
+      romaji = "mizu"
+      english = "Water"
+
+[[activities]]
+id = "n5-26-rice-particle-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for: "I eat rice."'
+
+  [activities.target]
+  kanji = "ご飯を食べます。"
+  hiragana = "ごはんをたべます。"
+  romaji = "go meshi wo tabe masu."
+  english = "I eat rice."
+
+  [activities.beforeGap]
+  kanji = "ご飯"
+  hiragana = "ごはん"
+  romaji = "go meshi"
+  english = "rice"
+
+  [activities.afterGap]
+  kanji = "食べます。"
+  hiragana = "たべます。"
+  romaji = "tabe masu."
+  english = "eat."
+
+  [[activities.choices]]
+  id = "n5-26-rice-particle-sniper-choice-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-26-rice-particle-sniper-choice-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-26-rice-particle-sniper-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = 'While "は" can be used, "を" is used for the object.'
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-26-milk-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I drink milk."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "牛乳を飲みます。"
+  hiragana = "ぎゅうにゅうをのみます。"
+  romaji = "gyuunyuu wo nomi masu."
+  english = "I drink milk."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "牛乳を"
+    hiragana = "ぎゅうにゅうを"
+    romaji = "gyuunyuu wo"
+    english = "milk (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "飲みます"
+    hiragana = "のみます"
+    romaji = "nomi masu"
+    english = "drink"
+
+[[activities]]
+id = "n5-26-tea-particle-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for: "I drink tea."'
+
+  [activities.target]
+  kanji = "お茶を飲みます。"
+  hiragana = "おちゃをのみます。"
+  romaji = "o cha wo nomi masu."
+  english = "I drink tea."
+
+  [activities.beforeGap]
+  kanji = "お茶"
+  hiragana = "おちゃ"
+  romaji = "o cha"
+  english = "tea"
+
+  [activities.afterGap]
+  kanji = "飲みます。"
+  hiragana = "のみます。"
+  romaji = "nomi masu."
+  english = "drink."
+
+  [[activities.choices]]
+  id = "n5-26-tea-particle-sniper-choice-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-26-tea-particle-sniper-choice-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-26-tea-particle-sniper-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = 'While "は" can be used, "を" is used for the object.'
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-26-bread-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I eat bread."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "パンを食べます。"
+  hiragana = "ぱんをたべます。"
+  romaji = "pan wo tabe masu."
+  english = "I eat bread."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "パンを"
+    hiragana = "ぱんを"
+    romaji = "pan wo"
+    english = "bread (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "食べます"
+    hiragana = "たべます"
+    romaji = "tabe masu"
+    english = "eat"
+
+[[activities]]
+id = "n5-26-egg-particle-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for: "I eat eggs."'
+
+  [activities.target]
+  kanji = "卵を食べます。"
+  hiragana = "たまごをたべます。"
+  romaji = "tamago wo tabe masu."
+  english = "I eat eggs."
+
+  [activities.beforeGap]
+  kanji = "卵"
+  hiragana = "たまご"
+  romaji = "tamago"
+  english = "egg"
+
+  [activities.afterGap]
+  kanji = "食べます。"
+  hiragana = "たべます。"
+  romaji = "tabe masu."
+  english = "eat."
+
+  [[activities.choices]]
+  id = "n5-26-egg-particle-sniper-choice-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-26-egg-particle-sniper-choice-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-26-egg-particle-sniper-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = 'While "は" can be used, "を" is used for the object.'
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-26-breakfast-builder-2"
+type = "sentence_builder"
+prompt = 'Build the sentence "I eat breakfast."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "朝ご飯を食べます。"
+  hiragana = "あさごはんをたべます。"
+  romaji = "asa go meshi wo tabe masu."
+  english = "I eat breakfast."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "朝ご飯を"
+    hiragana = "あさごはんを"
+    romaji = "asa go meshi wo"
+    english = "breakfast (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "食べます"
+    hiragana = "たべます"
+    romaji = "tabe masu"
+    english = "eat"
+
+[[activities]]
+id = "n5-26-coffee-particle-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for: "I drink coffee."'
+
+  [activities.target]
+  kanji = "コーヒーを飲みます。"
+  hiragana = "こーひーをのみます。"
+  romaji = "koohii wo nomi masu."
+  english = "I drink coffee."
+
+  [activities.beforeGap]
+  kanji = "コーヒー"
+  hiragana = "こーひー"
+  romaji = "koohii"
+  english = "coffee"
+
+  [activities.afterGap]
+  kanji = "飲みます。"
+  hiragana = "のみます。"
+  romaji = "nomi masu."
+  english = "drink."
+
+  [[activities.choices]]
+  id = "n5-26-coffee-particle-sniper-choice-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-26-coffee-particle-sniper-choice-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-26-coffee-particle-sniper-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = 'While "は" can be used, "を" is used for the object.'
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-26-water-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I drink water."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "水を飲みます。"
+  hiragana = "みずをのみます。"
+  romaji = "mizu wo nomi masu."
+  english = "I drink water."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "水を"
+    hiragana = "みずを"
+    romaji = "mizu wo"
+    english = "water (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "飲みます"
+    hiragana = "のみます"
+    romaji = "nomi masu"
+    english = "drink"
+
+[[activities]]
+id = "n5-26-egg-drink-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for: "I drink eggs."'
+
+  [activities.target]
+  kanji = "卵を飲みます。"
+  hiragana = "たまごをのみます。"
+  romaji = "tamago wo nomi masu."
+  english = "I drink eggs."
+
+  [activities.beforeGap]
+  kanji = "卵"
+  hiragana = "たまご"
+  romaji = "tamago"
+  english = "egg"
+
+  [activities.afterGap]
+  kanji = "飲みます。"
+  hiragana = "のみます。"
+  romaji = "nomi masu."
+  english = "drink."
+
+  [[activities.choices]]
+  id = "n5-26-egg-drink-sniper-choice-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-26-egg-drink-sniper-choice-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-26-egg-drink-sniper-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = 'While "は" can be used, "を" is used for the object.'
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-26-bread-drink-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I drink bread."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "パンを飲みます。"
+  hiragana = "ぱんをのみます。"
+  romaji = "pan wo nomi masu."
+  english = "I drink bread."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "パンを"
+    hiragana = "ぱんを"
+    romaji = "pan wo"
+    english = "bread (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "飲みます"
+    hiragana = "のみます"
+    romaji = "nomi masu"
+    english = "drink"
+
+[[grammarDetails]]
+pattern = "～を食べます"
+meaning = "To eat [something]."
+
+  [grammarDetails.example]
+  kanji = "パンを食べます。"
+  hiragana = "ぱんをたべます。"
+  romaji = "pan wo tabe masu."
+  english = "I eat bread."
+
+[[grammarDetails]]
+pattern = "～を飲みます"
+meaning = "To drink [something]."
+
+  [grammarDetails.example]
+  kanji = "コーヒーを飲みます。"
+  hiragana = "こーひーをのみます。"
+  romaji = "koohii wo nomi masu."
+  english = "I drink coffee."
+
+[[practiceLines]]
+kanji = "洗濯をします。"
+hiragana = "せんたくをします。"
+romaji = "sentaku woshimasu."
+english = "I do laundry."
+
+[[practiceLines]]
+kanji = "料理をします。"
+hiragana = "りょうりをします。"
+romaji = "ryouri woshimasu."
+english = "I cook."
+
+[[practiceLines]]
+kanji = "パンを食べます。"
+hiragana = "ぱんをたべます。"
+romaji = "pan wo tabe masu."
+english = "I eat bread."
+
+[[practiceLines]]
+kanji = "コーヒーを飲みます。"
+hiragana = "こーひーをのみます。"
+romaji = "koohii wo nomi masu."
+english = "I drink coffee."
+
+[[practiceLines]]
+kanji = "水を飲みます。"
+hiragana = "みずをのみます。"
+romaji = "mizu wo nomi masu."
+english = "I drink water."
+
+[[practiceLines]]
+kanji = "お茶を飲みます。"
+hiragana = "おちゃをのみます。"
+romaji = "o cha wo nomi masu."
+english = "I drink tea."
+
+[[practiceLines]]
+kanji = "卵を食べます。"
+hiragana = "たまごをたべます。"
+romaji = "tamago wo tabe masu."
+english = "I eat eggs."
+
+[[practiceLines]]
+kanji = "朝ご飯を食べます。"
+hiragana = "あさごはんをたべます。"
+romaji = "asa go meshi wo tabe masu."
+english = "I eat breakfast."
+
+[[practiceLines]]
+kanji = "牛乳を飲みます。"
+hiragana = "ぎゅうにゅうをのみます。"
+romaji = "gyuunyuu wo nomi masu."
+english = "I drink milk."
+
+[[practiceLines]]
+kanji = "ご飯を食べます。"
+hiragana = "ごはんをたべます。"
+romaji = "go meshi wo tabe masu."
+english = "I eat rice."
+
+[[practiceLines]]
+kanji = "卵を飲みます。"
+hiragana = "たまごをのみます。"
+romaji = "tamago wo nomi masu."
+english = "I drink eggs."
+
+[[practiceLines]]
+kanji = "パンを飲みます。"
+hiragana = "ぱんをのみます。"
+romaji = "pan wo nomi masu."
+english = "I drink bread."

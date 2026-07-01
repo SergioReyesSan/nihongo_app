@@ -1,0 +1,769 @@
+id = "N5-28"
+level = "N5"
+title = "Dinner & Drinks (晩ごはんとお酒)"
+scenario = "Discussing what you eat and drink for dinner."
+canDoStatements = [
+  "Identify common dinner foods and drinks.",
+  "Use \"～も\" to express \"also\" or \"too\"."
+]
+culturalNotes = [
+  "In Japan, \"osake\" is a general term for alcohol, though it specifically refers to sake. Many people also enjoy \"biiru\" (beer)."
+]
+grammarPoints = [ "～も" ]
+
+[[vocabulary]]
+kanji = "晩ごはん"
+hiragana = "ばんごはん"
+romaji = "ban gohan"
+english = "dinner"
+
+[[vocabulary]]
+kanji = "お酒"
+hiragana = "おさけ"
+romaji = "o sake"
+english = "alcohol"
+
+[[vocabulary]]
+kanji = "ビール"
+hiragana = "びーる"
+romaji = "biiru"
+english = "beer"
+
+[[vocabulary]]
+kanji = "水"
+hiragana = "みず"
+romaji = "mizu"
+english = "water"
+
+[[vocabulary]]
+kanji = "飲み物"
+hiragana = "のみもの"
+romaji = "nomimono"
+english = "drink/beverage"
+
+[[vocabulary]]
+kanji = "食べる"
+hiragana = "たべる"
+romaji = "tabe ru"
+english = "to eat"
+
+[[vocabulary]]
+kanji = "飲む"
+hiragana = "のむ"
+romaji = "nomu"
+english = "to drink"
+
+[[vocabulary]]
+kanji = "お茶"
+hiragana = "おちゃ"
+romaji = "o cha"
+english = "tea"
+
+[[vocabulary]]
+kanji = "肉"
+hiragana = "にく"
+romaji = "niku"
+english = "meat"
+
+[[vocabulary]]
+kanji = "魚"
+hiragana = "さかな"
+romaji = "sakana"
+english = "fish"
+
+[[vocabulary]]
+kanji = "野菜"
+hiragana = "やさい"
+romaji = "yasai"
+english = "vegetables"
+
+[[vocabulary]]
+kanji = "ワイン"
+hiragana = "わいん"
+romaji = "wain"
+english = "wine"
+
+[[vocabulary]]
+kanji = "パン"
+hiragana = "ぱん"
+romaji = "pan"
+english = "bread"
+
+[[vocabulary]]
+kanji = "卵"
+hiragana = "たまご"
+romaji = "tamago"
+english = "egg"
+
+[[vocabulary]]
+kanji = "果物"
+hiragana = "くだもの"
+romaji = "kudamono"
+english = "fruit"
+
+[[vocabulary]]
+kanji = "牛肉"
+hiragana = "ぎゅうにく"
+romaji = "gyuuniku"
+english = "beef"
+
+[[vocabulary]]
+kanji = "鶏肉"
+hiragana = "とりにく"
+romaji = "toriniku"
+english = "chicken"
+
+[[vocabulary]]
+kanji = "ジュース"
+hiragana = "じゅーす"
+romaji = "juusu"
+english = "juice"
+
+[[activities]]
+id = "n5-28-also-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "I also drink beer."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = 'Correct! (も) replaces (を) to mean "also".'
+
+    [activities.options.choice]
+    kanji = "ビールも飲みます。"
+    hiragana = "びーるものみます。"
+    romaji = "biiru mo nomi masu."
+    english = "I also drink beer."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = 'Incorrect. This means "I drink beer", but it lacks the "also" (も).'
+
+    [activities.options.choice]
+    kanji = "ビールを飲みます。"
+    hiragana = "びーるをのみます。"
+    romaji = "biiru wo nomi masu."
+    english = "I drink beer."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect. You drink beer, you don't eat it."
+
+    [activities.options.choice]
+    kanji = "ビールをたべます。"
+    hiragana = "びーるをたべます。"
+    romaji = "biiru wotabemasu."
+    english = "I eat beer."
+
+[[activities]]
+id = "n5-28-water-builder"
+type = "sentence_builder"
+prompt = 'Build_ the sentence "I drink water."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct! You successfully built the sentence for drinking water."
+
+  [activities.target]
+  kanji = "水を飲みます。"
+  hiragana = "みずをのみます。"
+  romaji = "mizu wo nomi masu."
+  english = "I drink water."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "水を"
+    hiragana = "みずを"
+    romaji = "mizu wo"
+    english = "water (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "飲みます"
+    hiragana = "のみます"
+    romaji = "nomi masu"
+    english = "drink"
+
+[[activities]]
+id = "n5-28-also-particle-sniper"
+type = "particle_sniper"
+prompt = 'Select the correct particle for "I also eat fish."'
+
+  [activities.target]
+  kanji = "魚も食べます。"
+  hiragana = "さかなもたべます。"
+  romaji = "sakana mo tabe masu."
+  english = "I also eat fish."
+
+  [activities.beforeGap]
+  kanji = "魚"
+  hiragana = "さかな"
+  romaji = "sakana"
+  english = "fish"
+
+  [activities.afterGap]
+  kanji = "食べます。"
+  hiragana = "たべます。"
+  romaji = "tabe masu."
+  english = "eat."
+
+  [[activities.choices]]
+  id = "sniper-mo"
+  particle = "も"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = 'Correct! も means "also".'
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "sniper-o"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = 'を marks the object, but も expresses "also".'
+  feedback = "Not quite."
+
+  [[activities.choices]]
+  id = "sniper-wa"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Try again."
+
+[[activities]]
+id = "n5-28-dinner-reading-matrix"
+type = "reading_matrix"
+prompt = "Read the passage and answer the question."
+
+  [[activities.passage]]
+  kanji = "晩ごはんを食べます。"
+  hiragana = "ばんごはんをたべます。"
+  romaji = "ban gohanwo tabe masu."
+  english = "I eat dinner."
+
+  [[activities.passage]]
+  kanji = "魚と肉を食べます。"
+  hiragana = "さかなとにくをたべます。"
+  romaji = "sakana to niku wo tabe masu."
+  english = "I eat fish and meat."
+
+  [[activities.passage]]
+  kanji = "そして、お酒も飲みます。"
+  hiragana = "そして、おさけものみます。"
+  romaji = "soshite , o sake mo nomi masu."
+  english = "And, I also drink alcohol."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "What does the person eat?"
+
+    [activities.questions.line]
+    kanji = "何を食べますか。"
+    hiragana = "なにをたべますか。"
+    romaji = "naniwo tabe masuka."
+    english = "What do they eat?"
+
+    [[activities.questions.options]]
+    id = "opt-fish-meat"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "魚と肉"
+      hiragana = "さかなとにく"
+      romaji = "sakana to niku"
+      english = "Fish and meat"
+
+    [[activities.questions.options]]
+    id = "opt-alcohol"
+    isCorrect = false
+    feedback = "That is what they drink."
+
+      [activities.questions.options.choice]
+      kanji = "お酒"
+      hiragana = "おさけ"
+      romaji = "o sake"
+      english = "Alcohol"
+
+    [[activities.questions.options]]
+    id = "opt-tea"
+    isCorrect = false
+    feedback = "Tea was not mentioned."
+
+      [activities.questions.options.choice]
+      kanji = "お茶"
+      hiragana = "おちゃ"
+      romaji = "o cha"
+      english = "Tea"
+
+[[activities]]
+id = "n5-28-bread-builder"
+type = "sentence_builder"
+prompt = 'Build_ the sentence "I also eat bread."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "パンも食べます。"
+  hiragana = "ぱんもたべます。"
+  romaji = "pan mo tabe masu."
+  english = "I also eat bread."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "パンも"
+    hiragana = "ぱんも"
+    romaji = "pan mo"
+    english = "bread also"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "食べます"
+    hiragana = "たべます"
+    romaji = "tabe masu"
+    english = "eat"
+
+[[activities]]
+id = "n5-28-egg-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "I also eat an egg."'
+
+  [[activities.options]]
+  id = "n5-28-egg-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "卵も食べます。"
+    hiragana = "たまごもたべます。"
+    romaji = "tamago mo tabe masu."
+    english = "I also eat an egg."
+
+  [[activities.options]]
+  id = "n5-28-egg-distractor-1"
+  isCorrect = false
+  feedback = 'This is missing the "also" (も).'
+
+    [activities.options.choice]
+    kanji = "卵を食べます。"
+    hiragana = "たまごをたべます。"
+    romaji = "tamago wo tabe masu."
+    english = "I eat an egg."
+
+  [[activities.options]]
+  id = "n5-28-egg-distractor-2"
+  isCorrect = false
+  feedback = "You eat an egg, you don't drink it."
+
+    [activities.options.choice]
+    kanji = "卵を飲みます。"
+    hiragana = "たまごをのみます。"
+    romaji = "tamago wo nomi masu."
+    english = "I drink an egg."
+
+[[activities]]
+id = "n5-28-fruit-builder"
+type = "sentence_builder"
+prompt = 'Build_ the sentence "I also eat fruit."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "果物も食べます。"
+  hiragana = "くだものもたべます。"
+  romaji = "kudamono mo tabe masu."
+  english = "I also eat fruit."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "果物も"
+    hiragana = "くだものも"
+    romaji = "kudamono mo"
+    english = "fruit also"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "食べます"
+    hiragana = "たべます"
+    romaji = "tabe masu"
+    english = "eat"
+
+[[activities]]
+id = "n5-28-beef-choice"
+type = "multiple_choice"
+prompt = 'Which one says "I also eat beef"?'
+
+  [[activities.options]]
+  id = "n5-28-beef-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "牛肉も食べます。"
+    hiragana = "ぎゅうにくもたべます。"
+    romaji = "gyuuniku mo tabe masu."
+    english = "I also eat beef."
+
+  [[activities.options]]
+  id = "n5-28-beef-distractor-1"
+  isCorrect = false
+  feedback = 'Missing the "also" (も).'
+
+    [activities.options.choice]
+    kanji = "牛肉を食べます。"
+    hiragana = "ぎゅうにくをたべます。"
+    romaji = "gyuuniku wo tabe masu."
+    english = "I eat beef."
+
+  [[activities.options]]
+  id = "n5-28-beef-distractor-2"
+  isCorrect = false
+  feedback = "That is incorrect."
+
+    [activities.options.choice]
+    kanji = "牛肉を飲みます。"
+    hiragana = "ぎゅうにくをのみます。"
+    romaji = "gyuuniku wo nomi masu."
+    english = "I drink beef."
+
+[[activities]]
+id = "n5-28-chicken-builder"
+type = "sentence_builder"
+prompt = 'Build_ the sentence "I also eat chicken."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "鶏肉も食べます。"
+  hiragana = "とりにくもたべます。"
+  romaji = "toriniku mo tabe masu."
+  english = "I also eat chicken."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "鶏肉も"
+    hiragana = "とりにくも"
+    romaji = "toriniku mo"
+    english = "chicken also"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "食べます"
+    hiragana = "たべます"
+    romaji = "tabe masu"
+    english = "eat"
+
+[[activities]]
+id = "n5-28-juice-choice"
+type = "multiple_choice"
+prompt = 'Choose "I also drink juice."'
+
+  [[activities.options]]
+  id = "n5-28-juice-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "ジュースも飲みます。"
+    hiragana = "じゅーすものみます。"
+    romaji = "juusu mo nomi masu."
+    english = "I also drink juice."
+
+  [[activities.options]]
+  id = "n5-28-juice-distractor-1"
+  isCorrect = false
+  feedback = 'Missing the "also" (も).'
+
+    [activities.options.choice]
+    kanji = "ジュースを飲みます。"
+    hiragana = "じゅーすをのみます。"
+    romaji = "juusu wo nomi masu."
+    english = "I drink juice."
+
+  [[activities.options]]
+  id = "n5-28-juice-distractor-2"
+  isCorrect = false
+  feedback = "You drink juice."
+
+    [activities.options.choice]
+    kanji = "ジュースを食べます。"
+    hiragana = "じゅーすをたべます。"
+    romaji = "juusu wo tabe masu."
+    english = "I eat juice."
+
+[[activities]]
+id = "n5-28-meat-also-builder"
+type = "sentence_builder"
+prompt = 'Build_ the sentence "I also eat meat."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "肉も食べます。"
+  hiragana = "にくもたべます。"
+  romaji = "niku mo tabe masu."
+  english = "I also eat meat."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "肉も"
+    hiragana = "にくも"
+    romaji = "niku mo"
+    english = "meat also"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "食べます"
+    hiragana = "たべます"
+    romaji = "tabe masu"
+    english = "eat"
+
+[[activities]]
+id = "n5-28-tea-also-choice"
+type = "multiple_choice"
+prompt = 'Which one says "I also drink tea"?'
+
+  [[activities.options]]
+  id = "n5-28-tea-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "お茶も飲みます。"
+    hiragana = "おちゃものみます。"
+    romaji = "o cha mo nomi masu."
+    english = "I also drink tea."
+
+  [[activities.options]]
+  id = "n5-28-tea-distractor-1"
+  isCorrect = false
+  feedback = 'Missing the "also" (も).'
+
+    [activities.options.choice]
+    kanji = "お茶を飲みます。"
+    hiragana = "おちゃをのみます。"
+    romaji = "o cha wo nomi masu."
+    english = "I drink tea."
+
+  [[activities.options]]
+  id = "n5-28-tea-distractor-2"
+  isCorrect = false
+  feedback = "You drink tea."
+
+    [activities.options.choice]
+    kanji = "お茶を食べます。"
+    hiragana = "おちゃをたべます。"
+    romaji = "o cha wo tabe masu."
+    english = "I eat tea."
+
+[[activities]]
+id = "n5-28-juice-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle."
+
+  [activities.target]
+  kanji = "ジュースも飲みます。"
+  hiragana = "じゅーすものみます。"
+  romaji = "juusu mo nomi masu."
+  english = "I also drink juice."
+
+  [activities.beforeGap]
+  kanji = "ジュース"
+  hiragana = "じゅーす"
+  romaji = "juusu"
+  english = "juice"
+
+  [activities.afterGap]
+  kanji = "飲みます。"
+  hiragana = "のみます。"
+  romaji = "nomi masu."
+  english = "drink."
+
+  [[activities.choices]]
+  id = "n5-28-sniper-mo"
+  particle = "も"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = 'Correct! も expresses "also".'
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n5-28-sniper-o"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = 'を marks the object, but も is needed for "also".'
+  feedback = "Not quite."
+
+  [[activities.choices]]
+  id = "n5-28-sniper-wa"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Try again."
+
+[[activities]]
+id = "n5-28-dinner-choice"
+type = "multiple_choice"
+prompt = 'Choose "I eat dinner too."'
+
+  [[activities.options]]
+  id = "n5-28-dinner-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "晩ごはんも食べます。"
+    hiragana = "ばんごはんもたべます。"
+    romaji = "ban gohanmo tabe masu."
+    english = "I eat dinner too."
+
+  [[activities.options]]
+  id = "n5-28-dinner-distractor-1"
+  isCorrect = false
+  feedback = 'Missing the "too" (も).'
+
+    [activities.options.choice]
+    kanji = "晩ごはんを食べます。"
+    hiragana = "ばんごはんをたべます。"
+    romaji = "ban gohanwo tabe masu."
+    english = "I eat dinner."
+
+  [[activities.options]]
+  id = "n5-28-dinner-distractor-2"
+  isCorrect = false
+  feedback = "That is incorrect."
+
+    [activities.options.choice]
+    kanji = "晩ごはんを飲みます。"
+    hiragana = "ばんごはんをのみます。"
+    romaji = "ban gohanwo nomi masu."
+    english = "I drink dinner."
+
+[[grammarDetails]]
+pattern = "～も"
+meaning = "Also, too."
+
+  [grammarDetails.example]
+  kanji = "ビールも飲みます。"
+  hiragana = "びーるものみます。"
+  romaji = "biiru mo nomi masu."
+  english = "I also drink beer."
+
+[[practiceLines]]
+kanji = "ビールも飲みます。"
+hiragana = "びーるものみます。"
+romaji = "biiru mo nomi masu."
+english = "I also drink beer."
+
+[[practiceLines]]
+kanji = "水も飲みます。"
+hiragana = "みずものみます。"
+romaji = "mizu mo nomi masu."
+english = "I also drink water."
+
+[[practiceLines]]
+kanji = "お酒も飲みます。"
+hiragana = "おさけものみます。"
+romaji = "o sake mo nomi masu."
+english = "I also drink alcohol."
+
+[[practiceLines]]
+kanji = "魚も食べます。"
+hiragana = "さかなもたべます。"
+romaji = "sakana mo tabe masu."
+english = "I also eat fish."
+
+[[practiceLines]]
+kanji = "肉も食べます。"
+hiragana = "にくもたべます。"
+romaji = "niku mo tabe masu."
+english = "I also eat meat."
+
+[[practiceLines]]
+kanji = "お茶も飲みます。"
+hiragana = "おちゃものみます。"
+romaji = "o cha mo nomi masu."
+english = "I also drink tea."
+
+[[practiceLines]]
+kanji = "野菜も食べます。"
+hiragana = "やさいもたべます。"
+romaji = "yasai mo tabe masu."
+english = "I also eat vegetables."
+
+[[practiceLines]]
+kanji = "ワインも飲みます。"
+hiragana = "わいんものみます。"
+romaji = "wain mo nomi masu."
+english = "I also drink wine."
+
+[[practiceLines]]
+kanji = "晩ごはんを食べます。"
+hiragana = "ばんごはんをたべます。"
+romaji = "ban gohanwo tabe masu."
+english = "I eat dinner."
+
+[[practiceLines]]
+kanji = "飲み物も買います。"
+hiragana = "のみものもかいます。"
+romaji = "nomimono mo kai masu."
+english = "I also buy drinks."
+
+[[practiceLines]]
+kanji = "パンも食べます。"
+hiragana = "ぱんもたべます。"
+romaji = "pan mo tabe masu."
+english = "I also eat bread."
+
+[[practiceLines]]
+kanji = "卵も食べます。"
+hiragana = "たまごもたべます。"
+romaji = "tamago mo tabe masu."
+english = "I also eat an egg."
+
+[[practiceLines]]
+kanji = "果物も食べます。"
+hiragana = "くだものもたべます。"
+romaji = "kudamono mo tabe masu."
+english = "I also eat fruit."
+
+[[practiceLines]]
+kanji = "牛肉も食べます。"
+hiragana = "ぎゅうにくもたべます。"
+romaji = "gyuuniku mo tabe masu."
+english = "I also eat beef."
+
+[[practiceLines]]
+kanji = "鶏肉も食べます。"
+hiragana = "とりにくもたべます。"
+romaji = "toriniku mo tabe masu."
+english = "I also eat chicken."
+
+[[practiceLines]]
+kanji = "ジュースも飲みます。"
+hiragana = "じゅーすものみます。"
+romaji = "juusu mo nomi masu."
+english = "I also drink juice."

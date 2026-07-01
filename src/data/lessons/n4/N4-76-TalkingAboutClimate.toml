@@ -1,0 +1,575 @@
+id = "N4-76"
+level = "N4"
+title = "Talking About Climate (気候について話す)"
+scenario = "Comparing the climate of different regions or seasons, or discussing how the weather affects life."
+canDoStatements = [
+  "Compare climates using '～より' (than).",
+  "Describe weather/climate using adjectives.",
+  "Talk about preferences regarding seasons/climate."
+]
+culturalNotes = [
+  "Japan has four distinct seasons, which significantly influences lifestyle, food, and clothing."
+]
+grammarPoints = [ "A は B より [adjective] です" ]
+
+[[vocabulary]]
+kanji = "気候"
+hiragana = "きこう"
+romaji = "tbd"
+english = "climate"
+
+[[vocabulary]]
+kanji = "暑い"
+hiragana = "あつい"
+romaji = "tbd"
+english = "hot"
+
+[[vocabulary]]
+kanji = "寒い"
+hiragana = "さむい"
+romaji = "tbd"
+english = "cold"
+
+[[vocabulary]]
+kanji = "暖かい"
+hiragana = "あたたかい"
+romaji = "tbd"
+english = "warm"
+
+[[vocabulary]]
+kanji = "涼しい"
+hiragana = "すずしい"
+romaji = "tbd"
+english = "cool"
+
+[[vocabulary]]
+kanji = "雨"
+hiragana = "あめ"
+romaji = "tbd"
+english = "rain"
+
+[[vocabulary]]
+kanji = "雪"
+hiragana = "ゆき"
+romaji = "tbd"
+english = "snow"
+
+[[vocabulary]]
+kanji = "季節"
+hiragana = "きせつ"
+romaji = "tbd"
+english = "season"
+
+[[vocabulary]]
+kanji = "湿度"
+hiragana = "しつど"
+romaji = "tbd"
+english = "humidity"
+
+[[vocabulary]]
+kanji = "乾燥"
+hiragana = "かんそう"
+romaji = "tbd"
+english = "dryness"
+
+[[vocabulary]]
+kanji = "比較"
+hiragana = "ひかく"
+romaji = "tbd"
+english = "comparison"
+
+[[vocabulary]]
+kanji = "違う"
+hiragana = "ちがう"
+romaji = "tbd"
+english = "to be different"
+
+[[activities]]
+id = "n4-76-comparison-builder"
+type = "sentence_builder"
+prompt = 'Build_ "Japan is colder than Thailand."'
+solutionTokenIds = [ "nihon-wa", "tai-yori", "samui-desu" ]
+feedback = "Correct! Using 'より' to compare."
+
+  [activities.target]
+  kanji = "日本はタイより寒いです。"
+  hiragana = "にほんはたいよりさむいです。"
+  romaji = "tbd"
+  english = "Japan is colder than Thailand."
+
+  [[activities.tokens]]
+  id = "nihon-wa"
+
+    [activities.tokens.line]
+    kanji = "日本は"
+    hiragana = "にほんは"
+    romaji = "tbd"
+    english = "Japan (topic)"
+
+  [[activities.tokens]]
+  id = "tai-yori"
+
+    [activities.tokens.line]
+    kanji = "タイより"
+    hiragana = "たいより"
+    romaji = "tbd"
+    english = "than Thailand"
+
+  [[activities.tokens]]
+  id = "samui-desu"
+
+    [activities.tokens.line]
+    kanji = "寒いです。"
+    hiragana = "さむいです。"
+    romaji = "tbd"
+    english = "is cold."
+
+[[activities]]
+id = "n4-76-today-builder"
+type = "sentence_builder"
+prompt = 'Build_ "Today is hotter than yesterday."'
+solutionTokenIds = [ "kyou-wa", "kinou-yori", "atsui-desu" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "今日は昨日より暑いです。"
+  hiragana = "きょうはきのうよりあついです。"
+  romaji = "tbd"
+  english = "Today is hotter than yesterday."
+
+  [[activities.tokens]]
+  id = "kyou-wa"
+
+    [activities.tokens.line]
+    kanji = "今日は"
+    hiragana = "きょうは"
+    romaji = "tbd"
+    english = "Today (topic)"
+
+  [[activities.tokens]]
+  id = "kinou-yori"
+
+    [activities.tokens.line]
+    kanji = "昨日より"
+    hiragana = "きのうより"
+    romaji = "tbd"
+    english = "than yesterday"
+
+  [[activities.tokens]]
+  id = "atsui-desu"
+
+    [activities.tokens.line]
+    kanji = "暑いです。"
+    hiragana = "あついです。"
+    romaji = "tbd"
+    english = "is hot."
+
+[[activities]]
+id = "n4-76-winter-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'Winter is colder than summer'?"
+
+  [[activities.options]]
+  id = "winter-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "冬は夏より寒いです。"
+    hiragana = "ふゆはなつよりさむいです。"
+    romaji = "tbd"
+    english = "Winter is colder than summer."
+
+  [[activities.options]]
+  id = "winter-distractor-1"
+  isCorrect = false
+  feedback = "While 'ga' can sometimes be used, 'wa' is the standard way to set the topic for this comparison."
+
+    [activities.options.choice]
+    kanji = "冬が夏より寒いです。"
+    hiragana = "ふゆがなつよりさむいです。"
+    romaji = "tbd"
+    english = "Winter is colder than summer. (Using 'ga')"
+
+  [[activities.options]]
+  id = "winter-distractor-2"
+  isCorrect = false
+  feedback = "This says the opposite!"
+
+    [activities.options.choice]
+    kanji = "夏は冬より寒いです。"
+    hiragana = "なつはふゆよりさむいです。"
+    romaji = "tbd"
+    english = "Summer is colder than winter."
+
+[[activities]]
+id = "n4-76-comparison-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for comparison: 'Japan [than] Thailand is cold'."
+
+  [activities.target]
+  kanji = "日本はタイより寒いです。"
+  hiragana = "にほんはたいよりさむいです。"
+  romaji = "tbd"
+  english = "Japan is colder than Thailand."
+
+  [activities.beforeGap]
+  kanji = "日本はタイ"
+  hiragana = "にほんはたい"
+  romaji = "tbd"
+  english = "Japan and Thailand"
+
+  [activities.afterGap]
+  kanji = "寒いです。"
+  hiragana = "さむいです。"
+  romaji = "tbd"
+  english = "is cold."
+
+  [[activities.choices]]
+  id = "n4-76-sniper-0"
+  particle = "より"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! より is used to indicate the standard of comparison."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-76-sniper-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is an object marker, not for comparison."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-76-preference-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I like winter more than summer'?"
+
+  [[activities.options]]
+  id = "pref-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "私は夏より冬が好きです。"
+    hiragana = "わたしはなつよりふゆがすきです。"
+    romaji = "tbd"
+    english = "I like winter more than summer."
+
+  [[activities.options]]
+  id = "pref-distractor-1"
+  isCorrect = false
+  feedback = "This is a simple statement and lacks the comparison."
+
+    [activities.options.choice]
+    kanji = "私は冬が好きです。"
+    hiragana = "わたしはふゆがすきです。"
+    romaji = "tbd"
+    english = "I like winter."
+
+  [[activities.options]]
+  id = "pref-distractor-2"
+  isCorrect = false
+  feedback = "This is grammatically awkward for expressing personal preference."
+
+    [activities.options.choice]
+    kanji = "冬は夏より好きです。"
+    hiragana = "ふゆはなつよりすきです。"
+    romaji = "tbd"
+    english = "Winter is more liked than summer."
+
+[[activities]]
+id = "n4-76-hokkaido-builder"
+type = "sentence_builder"
+prompt = 'Build_ "Hokkaido is colder than Okinawa."'
+solutionTokenIds = [ "hokkaido-wa", "okinawa-yori", "samui-desu" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "北海道は沖縄より寒いです。"
+  hiragana = "ほっかいどうはおきなわよりさむいです。"
+  romaji = "tbd"
+  english = "Hokkaido is colder than Okinawa."
+
+  [[activities.tokens]]
+  id = "hokkaido-wa"
+
+    [activities.tokens.line]
+    kanji = "北海道は"
+    hiragana = "ほっかいどうは"
+    romaji = "tbd"
+    english = "Hokkaido (topic)"
+
+  [[activities.tokens]]
+  id = "okinawa-yori"
+
+    [activities.tokens.line]
+    kanji = "沖縄より"
+    hiragana = "おきなわより"
+    romaji = "tbd"
+    english = "than Okinawa"
+
+  [[activities.tokens]]
+  id = "samui-desu"
+
+    [activities.tokens.line]
+    kanji = "寒いです。"
+    hiragana = "さむいです。"
+    romaji = "tbd"
+    english = "is cold."
+
+[[activities]]
+id = "n4-76-season-dialogue"
+type = "dialogue_branch"
+prompt = "Discuss seasonal preferences."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "どの季節が好きですか。"
+    hiragana = "どのきせつがすきですか。"
+    romaji = "dono kisetsu ga suki desuka."
+    english = "Which season do you like?"
+
+    [[activities.nodes.choices]]
+    id = "choice-summer"
+    feedback = "Good!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "夏が好きです。"
+      hiragana = "なつがすきです。"
+      romaji = "natsu ga suki desu."
+      english = "I like summer."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+    [[activities.nodes.choices]]
+    id = "choice-winter"
+    feedback = "Natural expression!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "冬の方が好きです。"
+      hiragana = "ふゆのほうがすきです。"
+      romaji = "fuyu no houga suki desu."
+      english = "I like winter more."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Friend"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "そうですか。"
+    hiragana = "そうですか。"
+    romaji = "soudesuka."
+    english = "Is that so?"
+
+[[activities]]
+id = "n4-76-climate-reading"
+type = "reading_matrix"
+prompt = "Read the climate comparison and answer."
+
+  [[activities.passage]]
+  kanji = "東京は大阪より寒いです。"
+  hiragana = "とうきょうはおおさかよりさむいです。"
+  romaji = "tbd"
+  english = "Tokyo is colder than Osaka."
+
+  [[activities.passage]]
+  kanji = "大阪は東京より暖かいです。"
+  hiragana = "おおさかとうきょうよりあたたかいです。"
+  romaji = "tbd"
+  english = "Osaka is warmer than Tokyo."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "Which city is colder?"
+
+    [activities.questions.line]
+    kanji = "どちらの町がより寒いですか。"
+    hiragana = "どちらのまちがよりさむいですか。"
+    romaji = "tbd"
+    english = "Which city is colder?"
+
+    [[activities.questions.options]]
+    id = "opt-tokyo"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "東京"
+      hiragana = "とうきょう"
+      romaji = "tbd"
+      english = "Tokyo"
+
+    [[activities.questions.options]]
+    id = "opt-osaka"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "大阪"
+      hiragana = "おおさか"
+      romaji = "tbd"
+      english = "Osaka"
+
+[[activities]]
+id = "n4-76-town-builder"
+type = "sentence_builder"
+prompt = 'Build_ "This town is warmer than that town."'
+solutionTokenIds = [ "kono-machi-wa", "ano-machi-yori", "atatakai-desu" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "この町はあの町より暖かいです。"
+  hiragana = "このまちわあのまちよりあたたかいです。"
+  romaji = "tbd"
+  english = "This town is warmer than that town."
+
+  [[activities.tokens]]
+  id = "kono-machi-wa"
+
+    [activities.tokens.line]
+    kanji = "この町は"
+    hiragana = "このまちわ"
+    romaji = "tbd"
+    english = "This town (topic)"
+
+  [[activities.tokens]]
+  id = "ano-machi-yori"
+
+    [activities.tokens.line]
+    kanji = "あの町より"
+    hiragana = "あのまちより"
+    romaji = "tbd"
+    english = "than that town"
+
+  [[activities.tokens]]
+  id = "atatakai-desu"
+
+    [activities.tokens.line]
+    kanji = "暖かいです。"
+    hiragana = "あたたかいです。"
+    romaji = "tbd"
+    english = "is warm."
+
+[[activities]]
+id = "n4-76-yesterday-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for: 'Yesterday [than] today was cool'."
+
+  [activities.target]
+  kanji = "昨日は今日より涼しかったです。"
+  hiragana = "きのうはきょうよりすずしかったです。"
+  romaji = "tbd"
+  english = "Yesterday was cooler than today."
+
+  [activities.beforeGap]
+  kanji = "昨日は今日"
+  hiragana = "きのうはきょう"
+  romaji = "tbd"
+  english = "Yesterday and today"
+
+  [activities.afterGap]
+  kanji = "涼しかったです。"
+  hiragana = "すずしかったです。"
+  romaji = "tbd"
+  english = "was cool."
+
+  [[activities.choices]]
+  id = "n4-76-sniper-0"
+  particle = "より"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! より is the particle used for comparison."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-76-sniper-1"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に is used for time or direction, not comparison."
+  feedback = "Try again."
+
+[[grammarDetails]]
+pattern = "A は B より [adjective] です"
+meaning = "A is more [adjective] than B."
+
+  [grammarDetails.example]
+  kanji = "日本の夏は、タイの夏より暑いです。"
+  hiragana = "にほんのなつは、たいのなつよりあついです。"
+  romaji = "tbd"
+  english = "Japan's summer is hotter than Thailand's summer."
+
+[[practiceLines]]
+kanji = "日本はタイより寒いです。"
+hiragana = "にほんはたいよりさむいです。"
+romaji = "tbd"
+english = "Japan is colder than Thailand."
+
+[[practiceLines]]
+kanji = "今日は昨日より暑いです。"
+hiragana = "きょうはきのうよりあついです。"
+romaji = "tbd"
+english = "Today is hotter than yesterday."
+
+[[practiceLines]]
+kanji = "この町はあの町より暖かいです。"
+hiragana = "このまちわあのまちよりあたたかいです。"
+romaji = "tbd"
+english = "This town is warmer than that town."
+
+[[practiceLines]]
+kanji = "冬は夏より寒いです。"
+hiragana = "ふゆはなつよりさむいです。"
+romaji = "tbd"
+english = "Winter is colder than summer."
+
+[[practiceLines]]
+kanji = "去年より雨が多いです。"
+hiragana = "きょねんよりあめがおおいです。"
+romaji = "tbd"
+english = "There is more rain than last year."
+
+[[practiceLines]]
+kanji = "私は夏より冬が好きです。"
+hiragana = "わたしはなつよりふゆがすきです。"
+romaji = "tbd"
+english = "I like winter more than summer."
+
+[[practiceLines]]
+kanji = "北海道は沖縄より寒いです。"
+hiragana = "ほっかいどうはおきなわよりさむいです。"
+romaji = "tbd"
+english = "Hokkaido is colder than Okinawa."
+
+[[practiceLines]]
+kanji = "昨日は今日より涼しかったです。"
+hiragana = "きのうはきょうよりすずしかったです。"
+romaji = "tbd"
+english = "Yesterday was cooler than today."
+
+[[practiceLines]]
+kanji = "この部屋はあの部屋より乾燥しています。"
+hiragana = "このへやはあのへやよりかんそうしています。"
+romaji = "tbd"
+english = "This room is drier than that room."
+
+[[practiceLines]]
+kanji = "湿度が高いです。"
+hiragana = "しつどがたかいです。"
+romaji = "tbd"
+english = "The humidity is high."

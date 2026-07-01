@@ -1,0 +1,603 @@
+id = "N4-28"
+level = "N4"
+title = "Hobbies and Interests (趣味と興味)"
+scenario = "A conversation between two acquaintances discussing what they like to do in their free time."
+canDoStatements = [
+  "Express your hobbies using ～が趣味です.",
+  "State things you like using ～が好きです.",
+  "Talk about abilities using ～ことができます."
+]
+culturalNotes = [
+  "When talking about hobbies in Japan, it is common to mention things like music, travel, or anime."
+]
+grammarPoints = [ "～が趣味です", "～が好きです", "～ことができます" ]
+
+[[vocabulary]]
+kanji = "趣味"
+hiragana = "しゅみ"
+romaji = "tbd"
+english = "hobby"
+
+[[vocabulary]]
+kanji = "音楽"
+hiragana = "おんがく"
+romaji = "tbd"
+english = "music"
+
+[[vocabulary]]
+kanji = "写真"
+hiragana = "しゃしん"
+romaji = "tbd"
+english = "photography"
+
+[[vocabulary]]
+kanji = "旅行"
+hiragana = "りょこう"
+romaji = "tbd"
+english = "travel"
+
+[[vocabulary]]
+kanji = "映画"
+hiragana = "えいが"
+romaji = "tbd"
+english = "movie"
+
+[[vocabulary]]
+kanji = "料理"
+hiragana = "りょうり"
+romaji = "tbd"
+english = "cooking"
+
+[[vocabulary]]
+kanji = "読書"
+hiragana = "どくしょ"
+romaji = "tbd"
+english = "reading"
+
+[[vocabulary]]
+kanji = "楽器"
+hiragana = "がっき"
+romaji = "tbd"
+english = "musical instrument"
+
+[[vocabulary]]
+kanji = "ギター"
+hiragana = "ぎたー"
+romaji = "tbd"
+english = "guitar"
+
+[[vocabulary]]
+kanji = "泳ぐ"
+hiragana = "およぐ"
+romaji = "tbd"
+english = "to swim"
+
+[[vocabulary]]
+kanji = "歌う"
+hiragana = "うたう"
+romaji = "tbd"
+english = "to sing"
+
+[[vocabulary]]
+kanji = "描く"
+hiragana = "かく"
+romaji = "tbd"
+english = "to draw"
+
+[[vocabulary]]
+kanji = "練習"
+hiragana = "れんしゅう"
+romaji = "tbd"
+english = "practice"
+
+[[vocabulary]]
+kanji = "暇"
+hiragana = "ひま"
+romaji = "tbd"
+english = "free time"
+
+[[activities]]
+id = "n4-28-hobby-builder"
+type = "sentence_builder"
+prompt = 'Build_ "My hobby is photography."'
+solutionTokenIds = [ "my-hobby-wa", "photography", "polite-copula" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "私の趣味は写真です。"
+  hiragana = "わたしのしゅみはしゃしんです。"
+  romaji = "tbd"
+  english = "My hobby is photography."
+
+  [[activities.tokens]]
+  id = "my-hobby-wa"
+
+    [activities.tokens.line]
+    kanji = "私の趣味は"
+    hiragana = "わたしのしゅみは"
+    romaji = "tbd"
+    english = "My hobby is"
+
+  [[activities.tokens]]
+  id = "photography"
+
+    [activities.tokens.line]
+    kanji = "写真"
+    hiragana = "しゃしん"
+    romaji = "tbd"
+    english = "photography"
+
+  [[activities.tokens]]
+  id = "polite-copula"
+
+    [activities.tokens.line]
+    kanji = "です。"
+    hiragana = "です。"
+    romaji = "tbd"
+    english = "is"
+
+[[activities]]
+id = "n4-28-like-music-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that says "I like music."'
+
+  [[activities.options]]
+  id = "n4-28-like-music-correct"
+  isCorrect = true
+  feedback = "Correct! が is used with 好き."
+
+    [activities.options.choice]
+    kanji = "音楽が好きです。"
+    hiragana = "おんがくがすきです。"
+    romaji = "tbd"
+    english = "I like music."
+
+  [[activities.options]]
+  id = "n4-28-like-music-distractor-1"
+  isCorrect = false
+  feedback = "Incorrect. 好き uses the particle が, not を."
+
+    [activities.options.choice]
+    kanji = "音楽を好きです。"
+    hiragana = "おんがくをすきです。"
+    romaji = "tbd"
+    english = "I like music (incorrect particle)."
+
+  [[activities.options]]
+  id = "n4-28-like-music-distractor-2"
+  isCorrect = false
+  feedback = "While grammatically possible in some contexts, が is the standard particle for expressing likes."
+
+    [activities.options.choice]
+    kanji = "音楽は好きです。"
+    hiragana = "おんがくはすきです。"
+    romaji = "tbd"
+    english = "As for music, I like it."
+
+  [activities.listeningCue]
+  kanji = "音楽が好きです。"
+  hiragana = "おんがくがすきです。"
+  romaji = "tbd"
+  english = "I like music."
+
+[[activities]]
+id = "n4-28-ability-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for expressing ability."
+
+  [activities.target]
+  kanji = "ギターを弾くことができます。"
+  hiragana = "ぎたーをひくことができます。"
+  romaji = "tbd"
+  english = "I can play the guitar."
+
+  [activities.beforeGap]
+  kanji = "弾くことが"
+  hiragana = "ひくことが"
+  romaji = "tbd"
+  english = "can play"
+
+  [activities.afterGap]
+  kanji = "できます。"
+  hiragana = "できます。"
+  romaji = "tbd"
+  english = "can"
+
+  [[activities.choices]]
+  id = "n4-28-ability-sniper-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! ～ことができます uses が."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-28-ability-sniper-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is for direct objects, not the potentiality expression."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n4-28-ability-sniper-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に is for destination or time."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-28-hobby-dialogue"
+type = "dialogue_branch"
+prompt = "Talk about your hobbies with a new friend."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "Tanaka"
+
+    [activities.nodes.line]
+    kanji = "趣味は何ですか。"
+    hiragana = "しゅみはなんですか。"
+    romaji = "shumi ha nande suka."
+    english = "What is your hobby?"
+
+    [[activities.nodes.choices]]
+    id = "choice-photography"
+    feedback = "A bit repetitive, but correct."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "写真は、写真を撮ることが好きです。"
+      hiragana = "しゃしんは、しゃしんをとることがすきです。"
+      romaji = "shashin ha , shashin wo toru kotoga suki desu."
+      english = "As for photography, I like taking photos."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+    [[activities.nodes.choices]]
+    id = "choice-cooking"
+    feedback = "Natural and direct."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "料理が趣味です。"
+      hiragana = "りょうりがしゅみです。"
+      romaji = "ryouri ga shumi desu."
+      english = "My hobby is cooking."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Tanaka"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "そうですか。いいですね！"
+    hiragana = "そうですか。いいですね！"
+    romaji = "soudesuka. iidesune!"
+    english = "I see. That's nice!"
+
+[[activities]]
+id = "n4-28-hobby-reading"
+type = "reading_matrix"
+prompt = "Read the passage and answer the question."
+
+  [[activities.passage]]
+  kanji = "私の名前はケンです。"
+  hiragana = "わたしのなまえはけんです。"
+  romaji = "tbd"
+  english = "My name is Ken."
+
+  [[activities.passage]]
+  kanji = "趣味は読書です。"
+  hiragana = "しゅみはどくしょです。"
+  romaji = "tbd"
+  english = "My hobby is reading."
+
+  [[activities.passage]]
+  kanji = "本をたくさん読むことができます。"
+  hiragana = "ほんをたくさんよむことができます。"
+  romaji = "tbd"
+  english = "I can read many books."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "What is Ken's hobby?"
+
+    [activities.questions.line]
+    kanji = "ケンの趣味は何ですか。"
+    hiragana = "けんのしゅみはなんですか。"
+    romaji = "tbd"
+    english = "What is Ken's hobby?"
+
+    [[activities.questions.options]]
+    id = "opt-reading"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "読書"
+      hiragana = "どくしょ"
+      romaji = "tbd"
+      english = "reading"
+
+    [[activities.questions.options]]
+    id = "opt-music"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "音楽"
+      hiragana = "おんがく"
+      romaji = "tbd"
+      english = "music"
+
+    [[activities.questions.options]]
+    id = "opt-cooking"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "料理"
+      hiragana = "りょうり"
+      romaji = "tbd"
+      english = "cooking"
+
+[[activities]]
+id = "n4-28-music-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I like singing songs."'
+solutionTokenIds = [ "uta-o", "utau-koto-ga", "suki-desu" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "歌を歌うことが好きです。"
+  hiragana = "うたをうたうことがすきです。"
+  romaji = "tbd"
+  english = "I like singing songs."
+
+  [[activities.tokens]]
+  id = "uta-o"
+
+    [activities.tokens.line]
+    kanji = "歌を"
+    hiragana = "うたを"
+    romaji = "tbd"
+    english = "songs"
+
+  [[activities.tokens]]
+  id = "utau-koto-ga"
+
+    [activities.tokens.line]
+    kanji = "歌うことが"
+    hiragana = "うたうことが"
+    romaji = "tbd"
+    english = "singing"
+
+  [[activities.tokens]]
+  id = "suki-desu"
+
+    [activities.tokens.line]
+    kanji = "好きです。"
+    hiragana = "すきです。"
+    romaji = "tbd"
+    english = "like."
+
+[[activities]]
+id = "n4-28-can-swim-choice"
+type = "multiple_choice"
+prompt = 'Choose the correct way to say "I can swim."'
+
+  [[activities.options]]
+  id = "n4-28-can-swim-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "泳ぐことができます。"
+    hiragana = "およぐことができます。"
+    romaji = "tbd"
+    english = "I can swim."
+
+  [[activities.options]]
+  id = "n4-28-can-swim-distractor-1"
+  isCorrect = false
+  feedback = "This says you like swimming, not that you can do it."
+
+    [activities.options.choice]
+    kanji = "泳ぎが好きです。"
+    hiragana = "およぎがすきです。"
+    romaji = "tbd"
+    english = "I like swimming."
+
+  [[activities.options]]
+  id = "n4-28-can-swim-distractor-2"
+  isCorrect = false
+  feedback = "This is past tense."
+
+    [activities.options.choice]
+    kanji = "泳ぎました。"
+    hiragana = "およぎました。"
+    romaji = "tbd"
+    english = "I swam."
+
+  [activities.listeningCue]
+  kanji = "泳ぐことができます。"
+  hiragana = "およぐことができます。"
+  romaji = "tbd"
+  english = "I can swim."
+
+[[activities]]
+id = "n4-28-guitar-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I can play the guitar."'
+solutionTokenIds = [ "guitar-o", "hiku-koto-ga", "dekimasu" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "ギターを弾くことができます。"
+  hiragana = "ぎたーをひくことができます。"
+  romaji = "tbd"
+  english = "I can play the guitar."
+
+  [[activities.tokens]]
+  id = "guitar-o"
+
+    [activities.tokens.line]
+    kanji = "ギターを"
+    hiragana = "ぎたーを"
+    romaji = "tbd"
+    english = "guitar"
+
+  [[activities.tokens]]
+  id = "hiku-koto-ga"
+
+    [activities.tokens.line]
+    kanji = "弾くことが"
+    hiragana = "ひくことが"
+    romaji = "tbd"
+    english = "can play"
+
+  [[activities.tokens]]
+  id = "dekimasu"
+
+    [activities.tokens.line]
+    kanji = "できます。"
+    hiragana = "できます。"
+    romaji = "tbd"
+    english = "can."
+
+[[activities]]
+id = "n4-28-hobby-choice-fixed"
+type = "multiple_choice"
+prompt = 'Choose the correct response to "What is your hobby?" if you like reading.'
+
+  [[activities.options]]
+  id = "n4-28-hobby-choice-correct"
+  isCorrect = true
+  feedback = "Correct."
+
+    [activities.options.choice]
+    kanji = "読書です。"
+    hiragana = "どくしょです。"
+    romaji = "tbd"
+    english = "It is reading."
+
+  [[activities.options]]
+  id = "n4-28-hobby-choice-distractor-1"
+  isCorrect = false
+  feedback = "While natural, 'Dokusho desu' directly answers 'What is your hobby?' more precisely as a noun."
+
+    [activities.options.choice]
+    kanji = "本が好きです。"
+    hiragana = "ほんがすきです。"
+    romaji = "tbd"
+    english = "I like books."
+
+  [[activities.options]]
+  id = "n4-28-hobby-choice-distractor-2"
+  isCorrect = false
+  feedback = "This is a verb sentence."
+
+    [activities.options.choice]
+    kanji = "本を読みます。"
+    hiragana = "ほんをよみます。"
+    romaji = "tbd"
+    english = "I read books."
+
+[[grammarDetails]]
+pattern = "～が趣味です"
+meaning = "Indicates what one's hobby is."
+
+  [grammarDetails.example]
+  kanji = "私の趣味は写真です。"
+  hiragana = "わたしのしゅみはしゃしんです。"
+  romaji = "tbd"
+  english = "My hobby is photography."
+
+[[grammarDetails]]
+pattern = "～が好きです"
+meaning = "Expresses liking or preference for something."
+
+  [grammarDetails.example]
+  kanji = "音楽が好きです。"
+  hiragana = "おんがくがすきです。"
+  romaji = "tbd"
+  english = "I like music."
+
+[[grammarDetails]]
+pattern = "～ことができます"
+meaning = "Expresses the ability to do something."
+
+  [grammarDetails.example]
+  kanji = "ギターを弾くことができます。"
+  hiragana = "ぎたーをひくことができます。"
+  romaji = "tbd"
+  english = "I can play the guitar."
+
+[[practiceLines]]
+kanji = "私の趣味は料理です。"
+hiragana = "わたしのしゅみはりょうりです。"
+romaji = "tbd"
+english = "My hobby is cooking."
+
+[[practiceLines]]
+kanji = "あなたは音楽が好きですか。"
+hiragana = "あなたはおんがくがすきですか。"
+romaji = "tbd"
+english = "Do you like music?"
+
+[[practiceLines]]
+kanji = "日本語を話すことができます。"
+hiragana = "にほんごをはなすことができます。"
+romaji = "tbd"
+english = "I can speak Japanese."
+
+[[practiceLines]]
+kanji = "映画を見ることが好きです。"
+hiragana = "えいがをみることがすきです。"
+romaji = "tbd"
+english = "I like watching movies."
+
+[[practiceLines]]
+kanji = "旅行に行くのが趣味です。"
+hiragana = "りょこうにいくのがしゅみです。"
+romaji = "tbd"
+english = "Traveling is my hobby."
+
+[[practiceLines]]
+kanji = "テニスをすることができます。"
+hiragana = "てにすをすることができます。"
+romaji = "tbd"
+english = "I can play tennis."
+
+[[practiceLines]]
+kanji = "写真を撮ることが好きです。"
+hiragana = "しゃしんをとることがすきです。"
+romaji = "tbd"
+english = "I like taking photos."
+
+[[practiceLines]]
+kanji = "本を読むのが趣味です。"
+hiragana = "ほんをよむのがしゅみです。"
+romaji = "tbd"
+english = "Reading books is my hobby."
+
+[[practiceLines]]
+kanji = "泳ぐことができます。"
+hiragana = "およぐことができます。"
+romaji = "tbd"
+english = "I can swim."
+
+[[practiceLines]]
+kanji = "歌を歌うことが好きです。"
+hiragana = "うたをうたうことがすきです。"
+romaji = "tbd"
+english = "I like singing songs."

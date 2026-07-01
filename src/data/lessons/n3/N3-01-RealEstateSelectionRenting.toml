@@ -1,0 +1,673 @@
+id = "N3-01"
+level = "N3"
+title = "Real Estate Selection & Renting (不動産屋での部屋探し)"
+scenario = "You are visiting a real estate agency to search for a new apartment that meets your specific needs and budget."
+canDoStatements = [
+  "Ask about the total monthly cost including rent and management fees.",
+  "Specify requirements for an apartment such as floor level or proximity to a station.",
+  "Discuss initial costs like deposit and key money."
+]
+
+[[vocabulary]]
+kanji = "不動産屋"
+hiragana = "ふどうさんや"
+romaji = "tbd"
+english = "real estate agency"
+
+[[vocabulary]]
+kanji = "家賃"
+hiragana = "やちん"
+romaji = "tbd"
+english = "rent"
+
+[[vocabulary]]
+kanji = "管理費"
+hiragana = "かんりひ"
+romaji = "tbd"
+english = "management fee"
+
+[[vocabulary]]
+kanji = "敷金"
+hiragana = "しききん"
+romaji = "tbd"
+english = "deposit"
+
+[[vocabulary]]
+kanji = "礼金"
+hiragana = "れいきん"
+romaji = "tbd"
+english = "key money"
+
+[[vocabulary]]
+kanji = "物件"
+hiragana = "ぶっけん"
+romaji = "tbd"
+english = "property"
+
+[[vocabulary]]
+kanji = "内見"
+hiragana = "ないけん"
+romaji = "tbd"
+english = "viewing a property"
+
+[[vocabulary]]
+kanji = "仲介手数料"
+hiragana = "ちゅうかいてすうりょう"
+romaji = "tbd"
+english = "brokerage fee"
+
+[[vocabulary]]
+kanji = "更新料"
+hiragana = "こうしんりょう"
+romaji = "tbd"
+english = "renewal fee"
+
+[[vocabulary]]
+kanji = "周辺環境"
+hiragana = "しゅうへんかんきょう"
+romaji = "tbd"
+english = "surrounding environment"
+
+[[activities]]
+id = "n3-01-rent-cost-mc"
+type = "multiple_choice"
+prompt = "Choose the correct question to ask about the total monthly cost."
+
+  [[activities.options]]
+  id = "option-1"
+  isCorrect = false
+  feedback = "This only asks about rent, not the total cost including management fees."
+
+    [activities.options.choice]
+    kanji = "家賃はいくらですか。"
+    hiragana = "やちんはいくらですか。"
+    romaji = "tbd"
+    english = "How much is the rent?"
+
+  [[activities.options]]
+  id = "option-2"
+  isCorrect = true
+  feedback = "Correct. This asks for the total (goukei) of both."
+
+    [activities.options.choice]
+    kanji = "家賃と管理費は合計でいくらですか。"
+    hiragana = "やちんとかんりひはごうけいでいくらですか。"
+    romaji = "tbd"
+    english = "How much is the total for rent and management fees?"
+
+  [[activities.options]]
+  id = "option-3"
+  isCorrect = false
+  feedback = "This only asks about the management fee."
+
+    [activities.options.choice]
+    kanji = "管理費はいくらですか。"
+    hiragana = "かんりひはいくらですか。"
+    romaji = "tbd"
+    english = "How much is the management fee?"
+
+[[activities]]
+id = "n3-01-property-condition-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I am looking for conditions such as properties near the station)."
+solutionTokenIds = [
+  "watashi-ha",
+  "eki-ni-chikai",
+  "bukken",
+  "toitta",
+  "jouken-wo",
+  "sagashiteimasu"
+]
+feedback = "Correct. The pattern (A to itta B) means (B such as A)."
+
+  [activities.target]
+  kanji = "私は駅に近い物件といった条件を探しています。"
+  hiragana = "わたしはえきちかいぶっけんといったじょうけんをさがしています。"
+  romaji = "tbd"
+  english = "I am looking for conditions such as properties close to the station."
+
+  [[activities.tokens]]
+  id = "watashi-ha"
+
+    [activities.tokens.line]
+    kanji = "私は"
+    hiragana = "わたしは"
+    romaji = "tbd"
+    english = "I"
+
+  [[activities.tokens]]
+  id = "eki-ni-chikai"
+
+    [activities.tokens.line]
+    kanji = "駅に近い"
+    hiragana = "えきちかい"
+    romaji = "tbd"
+    english = "near the station"
+
+  [[activities.tokens]]
+  id = "bukken"
+
+    [activities.tokens.line]
+    kanji = "物件"
+    hiragana = "ぶっけん"
+    romaji = "tbd"
+    english = "property"
+
+  [[activities.tokens]]
+  id = "toitta"
+
+    [activities.tokens.line]
+    kanji = "といった"
+    hiragana = "といった"
+    romaji = "tbd"
+    english = "such as"
+
+  [[activities.tokens]]
+  id = "jouken-wo"
+
+    [activities.tokens.line]
+    kanji = "条件を"
+    hiragana = "じょうけんを"
+    romaji = "tbd"
+    english = "conditions"
+
+  [[activities.tokens]]
+  id = "sagashiteimasu"
+
+    [activities.tokens.line]
+    kanji = "探しています"
+    hiragana = "さがしています"
+    romaji = "tbd"
+    english = "am looking for"
+
+[[activities]]
+id = "n3-01-deposit-reikin-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for the sentence (The deposit [gap] key money is required)."
+
+  [activities.target]
+  kanji = "敷金と礼金は必要です。"
+  hiragana = "しききんとれいきんはひつようです。"
+  romaji = "tbd"
+  english = "The deposit and key money are required."
+
+  [activities.beforeGap]
+  kanji = "敷金"
+  hiragana = "しききん"
+  romaji = "tbd"
+  english = "deposit"
+
+  [activities.afterGap]
+  kanji = "礼金"
+  hiragana = "れいきん"
+  romaji = "tbd"
+  english = "key money"
+
+  [[activities.choices]]
+  id = "opt-wa"
+  particle = "は"
+  romaji = "ha"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Incorrect."
+
+  [[activities.choices]]
+  id = "opt-to"
+  particle = "と"
+  romaji = "to"
+  isCorrect = true
+  explanation = "と is used to list items."
+  feedback = "Correct. (A to B) means (A and B)."
+
+  [[activities.choices]]
+  id = "opt-ga"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect."
+
+[[activities]]
+id = "n3-01-viewing-dialogue"
+type = "dialogue_branch"
+prompt = "You want to schedule a viewing. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "すみません、新しい部屋を探しているのですが。"
+    hiragana = "すみません、あたらしいへやをさがしているのですが。"
+    romaji = "sumimasen , atarashii heya wo sagashi teirunodesuga."
+    english = "Excuse me, I am looking for a new room."
+
+    [[activities.nodes.choices]]
+    id = "choice-correct"
+    feedback = "Correct. This uses the grammar point (といった) effectively."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "駅に近い物件といった条件でお願いします。"
+      hiragana = "えきちかいぶっけんといったじょうけんでおねがいします。"
+      romaji = "eki ni chikai bukken toitta jouken deo negai shimasu."
+      english = "I'd like conditions such as properties near the station."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-wrong"
+    feedback = "While grammatically correct, it's less descriptive than using (といった)."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "駅に近い物件はありますか。"
+      hiragana = "えきちかいぶっけんはありますか。"
+      romaji = "eki ni chikai bukken haarimasuka."
+      english = "Is there a property near the station?"
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Staff"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "はい、少々お待ちください。"
+    hiragana = "はい、しょうしょうおまちください。"
+    romaji = "hai , shoushou o machi kudasai."
+    english = "Yes, please wait a moment."
+
+[[activities]]
+id = "n3-01-surroundings-matrix"
+type = "reading_matrix"
+prompt = "Match the term to its definition."
+
+  [[activities.passage]]
+  kanji = "部屋の周りに公園やスーパーがあるかどうかを確認します。"
+  hiragana = "へやのまわりにこうえんやスーパーがあるかどうかをかくにんします。"
+  romaji = "tbd"
+  english = "Check whether there are parks or supermarkets around the room."
+
+  [[activities.passage]]
+  kanji = "毎月払う家賃とは別に、管理会社に払うお金です。"
+  hiragana = "まいつきはらうやちんとはべつに、かんりがいしゃにはらうおかねです。"
+  romaji = "tbd"
+  english = "Money paid to the management company separately from the monthly rent."
+
+  [[activities.questions]]
+  id = "q-surroundings"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "周辺環境"
+    hiragana = "しゅうへんかんきょう"
+    romaji = "tbd"
+    english = "Surrounding environment"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = true
+    feedback = "Correct."
+
+      [activities.questions.options.choice]
+      kanji = "部屋の周りに公園やスーパーがあるかどうかを確認します。"
+      hiragana = "へやのまわりにこうえんやスーパーがあるかどうかをかくにんします。"
+      romaji = "tbd"
+      english = "Check whether there are parks or supermarkets around the room."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "毎月払う家賃とは別に、管理会社に払うお金です。"
+      hiragana = "まいつきはらうやちんとはべつに、かんりがいしゃにはらうおかねです。"
+      romaji = "tbd"
+      english = "Money paid to the management company separately from the monthly rent."
+
+  [[activities.questions]]
+  id = "q-management-fee"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "管理費"
+    hiragana = "かんりひ"
+    romaji = "tbd"
+    english = "Management fee"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "部屋の周りに公園やスーパーがあるかどうかを確認します。"
+      hiragana = "へやのまわりにこうえんやスーパーがあるかどうかをかくにんします。"
+      romaji = "tbd"
+      english = "Check whether there are parks or supermarkets around the room."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = true
+    feedback = "Correct."
+
+      [activities.questions.options.choice]
+      kanji = "毎月払う家賃とは別に、管理会社に払うお金です。"
+      hiragana = "まいつきはらうやちんとはべつに、かんりがいしゃにはらうおかねです。"
+      romaji = "tbd"
+      english = "Money paid to the management company separately from the monthly rent."
+
+[[activities]]
+id = "n3-01-contrast-mc"
+type = "multiple_choice"
+prompt = "Choose the best way to say (In contrast to my previous room, this one is big)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = false
+  feedback = "This is a run-on sentence and not natural."
+
+    [activities.options.choice]
+    kanji = "前の部屋は、ここは大きいです。"
+    hiragana = "まえのへやは、ここはおおきいです。"
+    romaji = "tbd"
+    english = "My previous room is, this one is big."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = true
+  feedback = "Correct. (に対して) is used for comparison/contrast."
+
+    [activities.options.choice]
+    kanji = "前の部屋に対して、ここは大きいです。"
+    hiragana = "まえのへやにたいして、ここは大きいです。"
+    romaji = "tbd"
+    english = "In contrast to my previous room, this one is big."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This doesn't express contrast."
+
+    [activities.options.choice]
+    kanji = "前の部屋で、ここは大きいです。"
+    hiragana = "まえのへやで、ここはおおきいです。"
+    romaji = "tbd"
+    english = "In my previous room, this one is big."
+
+[[activities]]
+id = "n3-01-property-type-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I want a property like a condo or an apartment)."
+solutionTokenIds = [
+  "manshon-ya-apaato",
+  "toitta",
+  "bukken-wo",
+  "kibou-shiteimasu"
+]
+feedback = "Correct. (A to itta B) means (B such as A)."
+
+  [activities.target]
+  kanji = "マンションやアパートといった物件を希望しています。"
+  hiragana = "まんしょんやあぱーとといったぶっけんをきぼうしています。"
+  romaji = "tbd"
+  english = "I want a property like a condo or an apartment."
+
+  [[activities.tokens]]
+  id = "manshon-ya-apaato"
+
+    [activities.tokens.line]
+    kanji = "マンションやアパート"
+    hiragana = "まんしょんやあぱーと"
+    romaji = "tbd"
+    english = "condo or apartment"
+
+  [[activities.tokens]]
+  id = "toitta"
+
+    [activities.tokens.line]
+    kanji = "といった"
+    hiragana = "といった"
+    romaji = "tbd"
+    english = "such as"
+
+  [[activities.tokens]]
+  id = "bukken-wo"
+
+    [activities.tokens.line]
+    kanji = "物件を"
+    hiragana = "ぶっけんを"
+    romaji = "tbd"
+    english = "property (object)"
+
+  [[activities.tokens]]
+  id = "kibou-shiteimasu"
+
+    [activities.tokens.line]
+    kanji = "希望しています"
+    hiragana = "きぼうしています"
+    romaji = "tbd"
+    english = "am hoping for"
+
+[[activities]]
+id = "n3-01-agent-fee-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle (Brokerage fee [gap] かかります)."
+
+  [activities.target]
+  kanji = "仲介手数料はかかります。"
+  hiragana = "ちゅうかいてすうりょうはかかります。"
+  romaji = "tbd"
+  english = "Brokerage fee incurs a cost."
+
+  [activities.beforeGap]
+  kanji = "仲介手数料"
+  hiragana = "ちゅうかいてすうりょう"
+  romaji = "tbd"
+  english = "brokerage fee"
+
+  [activities.afterGap]
+  kanji = "かかります"
+  hiragana = "かかります"
+  romaji = "tbd"
+  english = "incurs a cost"
+
+  [[activities.choices]]
+  id = "opt-wa"
+  particle = "は"
+  romaji = "ha"
+  isCorrect = true
+  explanation = "は marks the topic."
+  feedback = "Correct."
+
+  [[activities.choices]]
+  id = "opt-ni"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に is a direction/target."
+  feedback = "Incorrect."
+
+  [[activities.choices]]
+  id = "opt-wo"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = false
+  explanation = "を marks the object."
+  feedback = "Incorrect."
+
+[[activities]]
+id = "n3-01-rent-comparison-mc"
+type = "multiple_choice"
+prompt = "Which sentence uses (に対して) correctly?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. Here it indicates the target of an action."
+
+    [activities.options.choice]
+    kanji = "先生に対して、敬語を使います。"
+    hiragana = "せんせいにたいして、けいごをつかいます。"
+    romaji = "tbd"
+    english = "Use honorifics towards the teacher."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = 'This is a simple statement, not expressing "towards".'
+
+    [activities.options.choice]
+    kanji = "先生は、敬語を使います。"
+    hiragana = "せんせいは、けいごをつかいます。"
+    romaji = "tbd"
+    english = "The teacher uses honorifics."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "While not wrong, (に対して) is more formal and emphasizes the target."
+
+    [activities.options.choice]
+    kanji = "先生に、敬語を使います。"
+    hiragana = "せんせいに、けいごをつかいます。"
+    romaji = "tbd"
+    english = "I use honorifics to the teacher."
+
+[[activities]]
+id = "n3-01-viewing-time-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I'll decide while I'm viewing the room)."
+solutionTokenIds = [ "naiken-wo-suru", "uchini", "kime-masu" ]
+feedback = 'Correct. (Verb dictionary form + うちに) means "while doing [verb]".'
+
+  [activities.target]
+  kanji = "内見をするうちに、決めます。"
+  hiragana = "ないけんをするうちに、きめます。"
+  romaji = "tbd"
+  english = "I'll decide while I'm viewing the room."
+
+  [[activities.tokens]]
+  id = "naiken-wo-suru"
+
+    [activities.tokens.line]
+    kanji = "内見をする"
+    hiragana = "ないけんをする"
+    romaji = "tbd"
+    english = "while viewing"
+
+  [[activities.tokens]]
+  id = "uchini"
+
+    [activities.tokens.line]
+    kanji = "うちに"
+    hiragana = "うちに"
+    romaji = "tbd"
+    english = "while"
+
+  [[activities.tokens]]
+  id = "kime-masu"
+
+    [activities.tokens.line]
+    kanji = "決めます。"
+    hiragana = "きめます。"
+    romaji = "tbd"
+    english = "will decide"
+
+[[grammarDetails]]
+pattern = "～といった"
+meaning = "Used to list examples that represent a category."
+
+  [grammarDetails.example]
+  kanji = "駅に近い物件といった条件を探しています。"
+  hiragana = "えきちかいぶっけんといったじょうけんをさがしています。"
+  romaji = "tbd"
+  english = "I am looking for conditions such as properties close to the station."
+
+[[grammarDetails]]
+pattern = "～に対して"
+meaning = "Used to express contrast or to indicate a target of an action."
+
+  [grammarDetails.example]
+  kanji = "前の部屋に対して、ここはとても広いです。"
+  hiragana = "まえのへやにたいして、ここはとてもひろいです。"
+  romaji = "tbd"
+  english = "In contrast to my previous room, this one is very spacious."
+
+[[grammarDetails]]
+pattern = "～うちに"
+meaning = "Indicates doing something while a certain state exists."
+
+  [grammarDetails.example]
+  kanji = "内見をするうちに、この部屋が好きになりました。"
+  hiragana = "ないけんをするうちに、このへやがすきになりました。"
+  romaji = "tbd"
+  english = "While I was viewing the room, I grew to like it."
+
+[[practiceLines]]
+kanji = "駅に近い物件を探しています。"
+hiragana = "えきちかいぶっけんをさがしています。"
+romaji = "tbd"
+english = "I am looking for properties close to the station."
+
+[[practiceLines]]
+kanji = "家賃と管理費はいくらですか。"
+hiragana = "やちんとかんりひはいくらですか。"
+romaji = "tbd"
+english = "How much is the rent and the management fee?"
+
+[[practiceLines]]
+kanji = "敷金と礼金は必要ですか。"
+hiragana = "しききんとりいきんはひつようですか。"
+romaji = "tbd"
+english = "Are the deposit and key money required?"
+
+[[practiceLines]]
+kanji = "駅から徒歩で五分くらいの物件がいいです。"
+hiragana = "えきからとほでごふんくらいのぶっけんがいいです。"
+romaji = "tbd"
+english = "I would like a property that is about a five-minute walk from the station."
+
+[[practiceLines]]
+kanji = "部屋の周辺環境はどうですか。"
+hiragana = "へやのしゅうへんかんきょうはどうですか。"
+romaji = "tbd"
+english = "How is the surrounding environment of the room?"
+
+[[practiceLines]]
+kanji = "内見の予約をお願いします。"
+hiragana = "ないけんのよやくをおねがいします。"
+romaji = "tbd"
+english = "Please make an appointment for a viewing."
+
+[[practiceLines]]
+kanji = "更新料がいくらか知りたいです。"
+hiragana = "こうしんりょうがいくらかしりたいです。"
+romaji = "tbd"
+english = "I want to know how much the renewal fee is."
+
+[[practiceLines]]
+kanji = "仲介手数料はかかりますか。"
+hiragana = "ちゅうかいてすうりょうはかかりますか。"
+romaji = "tbd"
+english = "Will there be a brokerage fee?"
+
+[[practiceLines]]
+kanji = "日当たりがいい部屋を希望します。"
+hiragana = "ひあたりがいいへやをきぼうします。"
+romaji = "tbd"
+english = "I hope for a room with good sunlight."
+
+[[practiceLines]]
+kanji = "騒音がない静かな場所がいいです。"
+hiragana = "そうおんがないしずかなばしょがいいです。"
+romaji = "tbd"
+english = "I would like a quiet place without noise."

@@ -1,0 +1,589 @@
+id = "N4-15"
+level = "N4"
+title = "Group Ordering (グループ注文)"
+scenario = "Coordinating food and billing with friends or a group during a meal."
+canDoStatements = [ "List actions using ～たり～たりします.", "Request separate bills." ]
+culturalNotes = [
+  "In Japan, \"betsubetsu\" (separate bills) is becoming more common, but it is still polite to confirm how you will pay before ordering."
+]
+grammarPoints = [ "～たり～たりします" ]
+
+[[vocabulary]]
+kanji = "人数"
+hiragana = "にんずう"
+romaji = "tbd"
+english = "number of people"
+
+[[vocabulary]]
+kanji = "注文"
+hiragana = "ちゅうもん"
+romaji = "tbd"
+english = "order"
+
+[[vocabulary]]
+kanji = "取り分ける"
+hiragana = "とりわける"
+romaji = "tbd"
+english = "to divide / to share"
+
+[[vocabulary]]
+kanji = "追加"
+hiragana = "ついか"
+romaji = "tbd"
+english = "addition / extra"
+
+[[vocabulary]]
+kanji = "別々"
+hiragana = "べつべつ"
+romaji = "tbd"
+english = "separately"
+
+[[vocabulary]]
+kanji = "会計"
+hiragana = "かいけい"
+romaji = "tbd"
+english = "bill / check"
+
+[[vocabulary]]
+kanji = "食べる"
+hiragana = "たべる"
+romaji = "tbd"
+english = "to eat"
+
+[[vocabulary]]
+kanji = "飲む"
+hiragana = "のむ"
+romaji = "tbd"
+english = "to drink"
+
+[[vocabulary]]
+kanji = "話す"
+hiragana = "はなす"
+romaji = "tbd"
+english = "to talk"
+
+[[vocabulary]]
+kanji = "注文する"
+hiragana = "ちゅうもんする"
+romaji = "tbd"
+english = "to order"
+
+[[activities]]
+id = "n4-15-group-builder"
+type = "sentence_builder"
+prompt = "Build_ We do things like eating and drinking."
+solutionTokenIds = [ "n4-15-gr-1", "n4-15-gr-2", "n4-15-gr-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "食べたり飲んだりします。"
+  hiragana = "たべたりのんだりします。"
+  romaji = "tbd"
+  english = "We do things like eating and drinking."
+
+  [[activities.tokens]]
+  id = "n4-15-gr-1"
+
+    [activities.tokens.line]
+    kanji = "食べたり"
+    hiragana = "たべたり"
+    romaji = "tbd"
+    english = "eating (and...)"
+
+  [[activities.tokens]]
+  id = "n4-15-gr-2"
+
+    [activities.tokens.line]
+    kanji = "飲んだり"
+    hiragana = "のんだり"
+    romaji = "tbd"
+    english = "drinking (and...)"
+
+  [[activities.tokens]]
+  id = "n4-15-gr-3"
+
+    [activities.tokens.line]
+    kanji = "します。"
+    hiragana = "します。"
+    romaji = "tbd"
+    english = "do."
+
+  [[activities.tokens]]
+  id = "n4-15-gr-x"
+
+    [activities.tokens.line]
+    kanji = "します。"
+    hiragana = "します。"
+    romaji = "tbd"
+    english = "do."
+
+[[activities]]
+id = "n4-15-bl-builder"
+type = "sentence_builder"
+prompt = "Build_ Please make the bill separate."
+solutionTokenIds = [ "n4-15-bl-1", "n4-15-bl-2", "n4-15-bl-3" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "会計は別々にお願いします。"
+  hiragana = "かいけいはべつべつにおねがいします。"
+  romaji = "tbd"
+  english = "Please make the bill separate."
+
+  [[activities.tokens]]
+  id = "n4-15-bl-1"
+
+    [activities.tokens.line]
+    kanji = "会計は"
+    hiragana = "かいけいは"
+    romaji = "tbd"
+    english = "the bill (topic)"
+
+  [[activities.tokens]]
+  id = "n4-15-bl-2"
+
+    [activities.tokens.line]
+    kanji = "別々に"
+    hiragana = "べつべつに"
+    romaji = "tbd"
+    english = "separately"
+
+  [[activities.tokens]]
+  id = "n4-15-bl-3"
+
+    [activities.tokens.line]
+    kanji = "お願いします。"
+    hiragana = "おねがいします。"
+    romaji = "tbd"
+    english = "please."
+
+  [[activities.tokens]]
+  id = "n4-15-bl-x"
+
+    [activities.tokens.line]
+    kanji = "ください。"
+    hiragana = "ください。"
+    romaji = "tbd"
+    english = "please."
+
+[[activities]]
+id = "n4-15-order-particle"
+type = "particle_sniper"
+prompt = "Choose the particle: I'd like to order [ ] food."
+
+  [activities.target]
+  kanji = "注文をお願いします。"
+  hiragana = "ちゅうもんをおねがいします。"
+  romaji = "tbd"
+  english = "I'd like to order, please."
+
+  [activities.beforeGap]
+  kanji = "注文"
+  hiragana = "ちゅうもん"
+  romaji = "tbd"
+  english = "order"
+
+  [activities.afterGap]
+  kanji = "をお願いします。"
+  hiragana = "をおねがいします。"
+  romaji = "tbd"
+  english = "please (request)."
+
+  [[activities.choices]]
+  id = "n4-15-or-p-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-15-or-p-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-15-or-p-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に marks destination/time."
+  feedback = "N/A"
+
+[[activities]]
+id = "n4-15-extra-choice"
+type = "multiple_choice"
+prompt = "Which phrase means 'I will add to the order'?"
+
+  [[activities.options]]
+  id = "n4-15-ex-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "注文を追加します。"
+    hiragana = "ちゅうもんをついかします。"
+    romaji = "tbd"
+    english = "I will add to the order."
+
+  [[activities.options]]
+  id = "n4-15-ex-c-1"
+  isCorrect = false
+  feedback = "This doesn't mention adding."
+
+    [activities.options.choice]
+    kanji = "注文をします。"
+    hiragana = "ちゅうもんをします。"
+    romaji = "tbd"
+    english = "I will order."
+
+  [[activities.options]]
+  id = "n4-15-ex-c-2"
+  isCorrect = false
+  feedback = "This is past tense."
+
+    [activities.options.choice]
+    kanji = "注文をしました。"
+    hiragana = "ちゅうもんをしました。"
+    romaji = "tbd"
+    english = "I ordered."
+
+  [activities.listeningCue]
+  kanji = "注文を追加します。"
+  hiragana = "ちゅうもんをついかします。"
+  romaji = "tbd"
+  english = "I will add to the order."
+
+[[activities]]
+id = "n4-15-people-builder"
+type = "sentence_builder"
+prompt = "Build_ There are four people."
+solutionTokenIds = [ "n4-15-pp-1", "n4-15-pp-2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "人数は四人です。"
+  hiragana = "にんずうはよにんです。"
+  romaji = "tbd"
+  english = "There are four people."
+
+  [[activities.tokens]]
+  id = "n4-15-pp-1"
+
+    [activities.tokens.line]
+    kanji = "人数は"
+    hiragana = "にんずうは"
+    romaji = "tbd"
+    english = "number of people (topic)"
+
+  [[activities.tokens]]
+  id = "n4-15-pp-2"
+
+    [activities.tokens.line]
+    kanji = "四人です。"
+    hiragana = "よにんです。"
+    romaji = "tbd"
+    english = "are four people."
+
+  [[activities.tokens]]
+  id = "n4-15-pp-x"
+
+    [activities.tokens.line]
+    kanji = "四人です。"
+    hiragana = "よにんです。"
+    romaji = "tbd"
+    english = "are four people."
+
+[[activities]]
+id = "n4-15-share-choice"
+type = "multiple_choice"
+prompt = "Which phrase means 'I will divide the food'?"
+
+  [[activities.options]]
+  id = "n4-15-sh-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "料理を取り分けます。"
+    hiragana = "りょうりをとりわけます。"
+    romaji = "tbd"
+    english = "I will divide the food."
+
+  [[activities.options]]
+  id = "n4-15-sh-c-1"
+  isCorrect = false
+  feedback = "While similar, toriwakemasu is more common for sharing."
+
+    [activities.options.choice]
+    kanji = "料理を分けます。"
+    hiragana = "りょうりをわけます。"
+    romaji = "tbd"
+    english = "I will divide the food."
+
+  [[activities.options]]
+  id = "n4-15-sh-c-2"
+  isCorrect = false
+  feedback = "This is past tense."
+
+    [activities.options.choice]
+    kanji = "料理を分けました。"
+    hiragana = "りょうりをわけました。"
+    romaji = "tbd"
+    english = "I divided the food."
+
+  [activities.listeningCue]
+  kanji = "料理を取り分けます。"
+  hiragana = "りょうりをとりわけます。"
+  romaji = "tbd"
+  english = "I will divide the food."
+
+[[activities]]
+id = "n4-15-talk-builder"
+type = "sentence_builder"
+prompt = "Build_ We do things like talking with friends."
+solutionTokenIds = [ "n4-15-tk-1", "n4-15-tk-2", "n4-15-tk-3" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "友達と話したりします。"
+  hiragana = "ともだちとはなしたりします。"
+  romaji = "tbd"
+  english = "I do things like talking with friends."
+
+  [[activities.tokens]]
+  id = "n4-15-tk-1"
+
+    [activities.tokens.line]
+    kanji = "友達と"
+    hiragana = "ともだちと"
+    romaji = "tbd"
+    english = "with friends"
+
+  [[activities.tokens]]
+  id = "n4-15-tk-2"
+
+    [activities.tokens.line]
+    kanji = "話したり"
+    hiragana = "はなしたり"
+    romaji = "tbd"
+    english = "talking (and...)"
+
+  [[activities.tokens]]
+  id = "n4-15-tk-3"
+
+    [activities.tokens.line]
+    kanji = "します。"
+    hiragana = "します。"
+    romaji = "tbd"
+    english = "do."
+
+  [[activities.tokens]]
+  id = "n4-15-tk-x"
+
+    [activities.tokens.line]
+    kanji = "します。"
+    hiragana = "します。"
+    romaji = "tbd"
+    english = "do."
+
+[[activities]]
+id = "n4-15-alcohol-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'We do things like drinking alcohol'?"
+
+  [[activities.options]]
+  id = "n4-15-al-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "お酒を飲んだりします。"
+    hiragana = "おさけをのんだりします。"
+    romaji = "tbd"
+    english = "We do things like drinking alcohol."
+
+  [[activities.options]]
+  id = "n4-15-al-c-1"
+  isCorrect = false
+  feedback = "This is a simple statement, not listing actions."
+
+    [activities.options.choice]
+    kanji = "お酒を飲みます。"
+    hiragana = "おさけをのみます。"
+    romaji = "tbd"
+    english = "I will drink alcohol."
+
+  [[activities.options]]
+  id = "n4-15-al-c-2"
+  isCorrect = false
+  feedback = "This is past tense."
+
+    [activities.options.choice]
+    kanji = "お酒を飲みました。"
+    hiragana = "おさけをのみました。"
+    romaji = "tbd"
+    english = "I drank alcohol."
+
+  [activities.listeningCue]
+  kanji = "お酒を飲んだりします。"
+  hiragana = "おさけをのんだりします。"
+  romaji = "tbd"
+  english = "We do things like drinking alcohol."
+
+[[activities]]
+id = "n4-15-kaikei-builder"
+type = "sentence_builder"
+prompt = "Build_ The bill, please."
+solutionTokenIds = [ "n4-15-ka-1", "n4-15-ka-2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "会計をお願いします。"
+  hiragana = "かいけいをおねがいします。"
+  romaji = "tbd"
+  english = "The bill, please."
+
+  [[activities.tokens]]
+  id = "n4-15-ka-1"
+
+    [activities.tokens.line]
+    kanji = "会計を"
+    hiragana = "かいけいを"
+    romaji = "tbd"
+    english = "bill (object)"
+
+  [[activities.tokens]]
+  id = "n4-15-ka-2"
+
+    [activities.tokens.line]
+    kanji = "お願いします。"
+    hiragana = "おねがいします。"
+    romaji = "tbd"
+    english = "please."
+
+  [[activities.tokens]]
+  id = "n4-15-ka-x"
+
+    [activities.tokens.line]
+    kanji = "します。"
+    hiragana = "します。"
+    romaji = "tbd"
+    english = "do."
+
+[[activities]]
+id = "n4-15-order-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I will order'?"
+
+  [[activities.options]]
+  id = "n4-15-or-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "注文をします。"
+    hiragana = "ちゅうもんをします。"
+    romaji = "tbd"
+    english = "I will order."
+
+  [[activities.options]]
+  id = "n4-15-or-c-1"
+  isCorrect = false
+  feedback = "This is past tense."
+
+    [activities.options.choice]
+    kanji = "注文をしました。"
+    hiragana = "ちゅうもんをしました。"
+    romaji = "tbd"
+    english = "I ordered."
+
+  [[activities.options]]
+  id = "n4-15-or-c-2"
+  isCorrect = false
+  feedback = "This is a question."
+
+    [activities.options.choice]
+    kanji = "注文をしますか。"
+    hiragana = "ちゅうもんをしますか。"
+    romaji = "tbd"
+    english = "Will you order?"
+
+  [activities.listeningCue]
+  kanji = "注文をします。"
+  hiragana = "ちゅうもんをします。"
+  romaji = "tbd"
+  english = "I will order."
+
+[[grammarDetails]]
+pattern = "～たり～たりします"
+meaning = "Doing things like [A] and [B] (listing non-sequential actions)."
+
+  [grammarDetails.example]
+  kanji = "食べたり飲んだりします。"
+  hiragana = "たべたりのんだりします。"
+  romaji = "tbd"
+  english = "We do things like eating and drinking."
+
+[[practiceLines]]
+kanji = "食べたり飲んだりします。"
+hiragana = "たべたりのんだりします。"
+romaji = "tbd"
+english = "We do things like eating and drinking."
+
+[[practiceLines]]
+kanji = "話したり食べたりします。"
+hiragana = "はなしたりたべたりします。"
+romaji = "tbd"
+english = "We do things like talking and eating."
+
+[[practiceLines]]
+kanji = "会計は別々にお願いします。"
+hiragana = "かいけいはべつべつにおねがいします。"
+romaji = "tbd"
+english = "Please make the bill separate."
+
+[[practiceLines]]
+kanji = "注文を追加します。"
+hiragana = "ちゅうもんをついかします。"
+romaji = "tbd"
+english = "I will add to the order."
+
+[[practiceLines]]
+kanji = "人数は四人です。"
+hiragana = "にんずうはよにんです。"
+romaji = "tbd"
+english = "There are four people."
+
+[[practiceLines]]
+kanji = "料理を取り分けます。"
+hiragana = "りょうりをとりわけます。"
+romaji = "tbd"
+english = "I will divide the food."
+
+[[practiceLines]]
+kanji = "注文をしたりします。"
+hiragana = "ちゅうもんをしたりします。"
+romaji = "tbd"
+english = "We do things like ordering."
+
+[[practiceLines]]
+kanji = "お酒を飲んだりします。"
+hiragana = "おさけをのんだりします。"
+romaji = "tbd"
+english = "We do things like drinking alcohol."
+
+[[practiceLines]]
+kanji = "会計をお願いします。"
+hiragana = "かいけいをおねがいします。"
+romaji = "tbd"
+english = "The bill, please."
+
+[[practiceLines]]
+kanji = "友達と話したりします。"
+hiragana = "ともだちとはなしたりします。"
+romaji = "tbd"
+english = "I do things like talking with friends."

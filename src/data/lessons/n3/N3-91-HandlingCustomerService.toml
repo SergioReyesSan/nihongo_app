@@ -1,0 +1,438 @@
+id = "N3-91"
+level = "N3"
+title = "Handling Customer Service"
+scenario = "A learner is dealing with customer service issues, discussing problems with a representative and seeking solutions."
+canDoStatements = [
+  "Discuss customer service issues with a representative or colleague.",
+  "Propose solutions to customer service problems.",
+  "Seek resolution or improvement in customer service.",
+  "Express your opinions and concerns regarding customer service."
+]
+culturalNotes = [
+  "In Japan, customer service is highly valued and approached with respect and patience.",
+  "It's important to maintain proper communication and politeness when discussing customer service issues.",
+  "The concept of \"omotenashi\" (hospitality) is central to Japanese customer service."
+]
+grammarPoints = [ "～なくてもかまわない" ]
+
+[[vocabulary]]
+kanji = "連絡"
+hiragana = "れんらく"
+romaji = "tbd"
+english = "contact, communication"
+
+[[vocabulary]]
+kanji = "問題"
+hiragana = "もんだい"
+romaji = "tbd"
+english = "problem, issue"
+
+[[vocabulary]]
+kanji = "解決"
+hiragana = "かいけつ"
+romaji = "tbd"
+english = "resolution, solution"
+
+[[vocabulary]]
+kanji = "対応"
+hiragana = "たいおう"
+romaji = "tbd"
+english = "response, handling"
+
+[[vocabulary]]
+kanji = "お願い"
+hiragana = "おねがい"
+romaji = "tbd"
+english = "request, favor"
+
+[[vocabulary]]
+kanji = "責任"
+hiragana = "せきにん"
+romaji = "tbd"
+english = "responsibility"
+
+[[vocabulary]]
+kanji = "結果"
+hiragana = "けっか"
+romaji = "tbd"
+english = "result"
+
+[[vocabulary]]
+kanji = "時間"
+hiragana = "じかん"
+romaji = "tbd"
+english = "time"
+
+[[vocabulary]]
+kanji = "重要"
+hiragana = "じゅうよう"
+romaji = "tbd"
+english = "important"
+
+[[vocabulary]]
+kanji = "希望"
+hiragana = "きぼう"
+romaji = "tbd"
+english = "hope, wish"
+
+[[vocabulary]]
+kanji = "提案"
+hiragana = "ていあん"
+romaji = "tbd"
+english = "proposal"
+
+[[vocabulary]]
+kanji = "変更"
+hiragana = "へんこう"
+romaji = "tbd"
+english = "change"
+
+[[vocabulary]]
+kanji = "手段"
+hiragana = "しゅだん"
+romaji = "tbd"
+english = "means, method"
+
+[[vocabulary]]
+kanji = "意見"
+hiragana = "いげん"
+romaji = "tbd"
+english = "opinion"
+
+[[vocabulary]]
+kanji = "合意"
+hiragana = "がい"
+romaji = "tbd"
+english = "agreement"
+
+[[activities]]
+id = "n3-91-customer-service-builder"
+type = "sentence_builder"
+prompt = "Build_ It's okay not to contact us."
+solutionTokenIds = [
+  "n3-91-go-renraku-wo",
+  "n3-91-shina-kute-mo",
+  "n3-91-kamain-desu"
+]
+feedback = "Correct! Using ～なくてもかまわない to express permissiveness."
+
+  [activities.target]
+  kanji = "ご連絡をしなくてもかまいません。"
+  hiragana = "ごれんらくをしなくてもかまいません。"
+  romaji = "tbd"
+  english = "It's okay not to contact us."
+
+  [[activities.tokens]]
+  id = "n3-91-go-renraku-wo"
+
+    [activities.tokens.line]
+    kanji = "ご連絡を"
+    hiragana = "ごれんらくを"
+    romaji = "tbd"
+    english = "contact (honorific)"
+
+  [[activities.tokens]]
+  id = "n3-91-shina-kute-mo"
+
+    [activities.tokens.line]
+    kanji = "しなくても"
+    hiragana = "しなくても"
+    romaji = "tbd"
+    english = "even if not doing"
+
+  [[activities.tokens]]
+  id = "n3-91-kamain-desu"
+
+    [activities.tokens.line]
+    kanji = "かまいません。"
+    hiragana = "かまいません。"
+    romaji = "tbd"
+    english = "it's okay"
+
+[[activities]]
+id = "n3-91-problem-solution"
+type = "multiple_choice"
+prompt = 'What does "問題を解決する" mean?'
+
+  [[activities.options]]
+  id = "n3-91-solution-correct"
+  isCorrect = true
+  feedback = 'Correct! "解決する" means to resolve or solve.'
+
+    [activities.options.choice]
+    kanji = "解決する"
+    hiragana = "かいけつする"
+    romaji = "tbd"
+    english = "to resolve"
+
+  [[activities.options]]
+  id = "n3-91-solution-distractor-1"
+  isCorrect = false
+  feedback = "That means to contact."
+
+    [activities.options.choice]
+    kanji = "連絡する"
+    hiragana = "れんらくする"
+    romaji = "tbd"
+    english = "to contact"
+
+  [[activities.options]]
+  id = "n3-91-solution-distractor-2"
+  isCorrect = false
+  feedback = "That means to respond."
+
+    [activities.options.choice]
+    kanji = "対応する"
+    hiragana = "たいおうする"
+    romaji = "tbd"
+    english = "to respond"
+
+  [activities.listeningCue]
+  kanji = "問題を解決する"
+  hiragana = "もんだいをかいけつする"
+  romaji = "tbd"
+  english = "to resolve a problem"
+
+[[activities]]
+id = "n3-91-customer-service-particle"
+type = "particle_sniper"
+prompt = 'Complete the sentence "Contact is necessary."'
+
+  [activities.target]
+  kanji = "連絡が必要です。"
+  hiragana = "れんらくがひつようです。"
+  romaji = "tbd"
+  english = "Contact is necessary."
+
+  [activities.beforeGap]
+  kanji = "連絡"
+  hiragana = "れんらく"
+  romaji = "tbd"
+  english = "contact"
+
+  [activities.afterGap]
+  kanji = "が必要です。"
+  hiragana = "がひつようです。"
+  romaji = "tbd"
+  english = "is necessary."
+
+  [[activities.choices]]
+  id = "n3-91-particle-choice-0"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = true
+  explanation = "Correct! が is used to mark the subject of a sentence with necessity."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n3-91-particle-choice-1"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = false
+  explanation = "を is not used for necessity expressions."
+  feedback = "Try again."
+
+[[activities]]
+id = "n3-91-customer-service-dialogue"
+type = "dialogue_branch"
+prompt = "Select the appropriate response to a customer service issue."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "A"
+
+    [activities.nodes.line]
+    kanji = "お客様の問題を解決するために、時間をかかることはありますか。"
+    hiragana = "おきゃくさまのもんだいをかいけつするために、じかんをかかることはありますか。"
+    romaji = "okyaku-sama no mondai wo kaiketsu suru tame ni, jikan wo kakaru koto wa arimasu ka."
+    english = "Is it possible that resolving the customer's issue will take time?"
+
+    [[activities.nodes.choices]]
+    id = "choice-yes"
+    feedback = "Correct! Acknowledging the time needed."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "はい、問題を解決するのに時間がかかります。"
+      hiragana = "はい、もんだいをかいけつするのにじかんがかかります。"
+      romaji = "hai, mondai wo kaiketsu suru no ni jikan ga kakimasu."
+      english = "Yes, resolving the issue will take time."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-no"
+    feedback = "That would be ideal, but it sometimes takes time."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "いいえ、すぐに解決できます。"
+      hiragana = "いいえ、すぐにかいけつできます。"
+      romaji = "iie, sugu ni kaiketsu dekimasu."
+      english = "No, it can be resolved immediately."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "B"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "かしこまりました。対応を進めます。"
+    hiragana = "かしこまりました。たいおうをすすめます。"
+    romaji = "kashikomarimashita. taiou wo susumemasu."
+    english = "Understood. We will proceed with the response."
+
+[[activities]]
+id = "n3-91-service-importance"
+type = "reading_matrix"
+prompt = "Read about customer service importance and answer questions."
+
+  [[activities.passage]]
+  kanji = "日本の企業では、お客様への対応が非常に重要です。"
+  hiragana = "にほんのきぎょうでは、おきゃくさまへのたいおうがひじょうにじゅうようです。"
+  romaji = "tbd"
+  english = "In Japanese companies, responding to customers is extremely important."
+
+  [[activities.passage]]
+  kanji = "お客様の問題を解決するために、時間をかけます。"
+  hiragana = "おきゃくさまのもんだいをかいけつするために、じかんをかけます。"
+  romaji = "tbd"
+  english = "We spend time to resolve the customer's issues."
+
+  [[activities.passage]]
+  kanji = "連絡が必要な場合は、早めにご連絡ください。"
+  hiragana = "れんらくがひつようなばあいは、はやめにごれんらくください。"
+  romaji = "tbd"
+  english = "If contact is necessary, please contact us early."
+
+  [[activities.questions]]
+  id = "n3-91-why-important"
+  prompt = "Why is customer response important in Japanese companies?"
+
+    [activities.questions.line]
+    kanji = "なぜお客様への対応が重要なのでしょうか。"
+    hiragana = "なぜおきゃくさまへのたいおうがじゅうようですか。"
+    romaji = "tbd"
+    english = "Why is responding to customers important?"
+
+    [[activities.questions.options]]
+    id = "n3-91-importance-1"
+    isCorrect = true
+    feedback = "Correct! This is a key reason."
+
+      [activities.questions.options.choice]
+      kanji = "お客様の満足を求めるため"
+      hiragana = "おきゃくさまのまんそくをもとめるため"
+      romaji = "tbd"
+      english = "To achieve customer satisfaction"
+
+    [[activities.questions.options]]
+    id = "n3-91-importance-2"
+    isCorrect = false
+    feedback = "While important, satisfaction is the primary focus."
+
+      [activities.questions.options.choice]
+      kanji = "売上を増やすため"
+      hiragana = "うりょうをふやすため"
+      romaji = "tbd"
+      english = "To increase sales"
+
+    [[activities.questions.options]]
+    id = "n3-91-importance-3"
+    isCorrect = false
+    feedback = "Customer satisfaction is the priority."
+
+      [activities.questions.options.choice]
+      kanji = "経営者の満足を求めるため"
+      hiragana = "けいえいしゃのまんそくをもとめるため"
+      romaji = "tbd"
+      english = "To satisfy management"
+
+[[grammarDetails]]
+pattern = "～なくてもかまわない"
+meaning = "It doesn't matter if X; it's okay not to do X (more casual)"
+
+  [grammarDetails.example]
+  kanji = "ご連絡をしなくてもかまいません。"
+  hiragana = "ごれんらくをしなくてもかまいません。"
+  romaji = "tbd"
+  english = "It's okay not to contact us."
+
+[[practiceLines]]
+kanji = "お客様にご連絡をしなくてもかまいません。"
+hiragana = "おきゃくさまにごれんらくをしなくてもかまいません。"
+romaji = "tbd"
+english = "It's okay not to contact the customer."
+
+[[practiceLines]]
+kanji = "問題を解決するのに時間がかかります。"
+hiragana = "もんだいをかいけつするのにじかんがかかります。"
+romaji = "tbd"
+english = "It takes time to resolve the issue."
+
+[[practiceLines]]
+kanji = "対応が必要です。"
+hiragana = "たいおうがひつようです。"
+romaji = "tbd"
+english = "Response is necessary."
+
+[[practiceLines]]
+kanji = "お願いします。"
+hiragana = "おねがいします。"
+romaji = "tbd"
+english = "Please."
+
+[[practiceLines]]
+kanji = "責任を負う必要があります。"
+hiragana = "せきにんをおうひつようです。"
+romaji = "tbd"
+english = "Responsibility needs to be taken."
+
+[[practiceLines]]
+kanji = "結果がよくありません。"
+hiragana = "けっかがよくありません。"
+romaji = "tbd"
+english = "The result is not good."
+
+[[practiceLines]]
+kanji = "重要です。"
+hiragana = "じゅうようです。"
+romaji = "tbd"
+english = "It is important."
+
+[[practiceLines]]
+kanji = "希望を示しました。"
+hiragana = "きぼうをしめしました。"
+romaji = "tbd"
+english = "I expressed my hope."
+
+[[practiceLines]]
+kanji = "提案を受けています。"
+hiragana = "ていあんをうけています。"
+romaji = "tbd"
+english = "We are receiving proposals."
+
+[[practiceLines]]
+kanji = "変更を申し出てください。"
+hiragana = "へんこうをもうしだしてくださいます。"
+romaji = "tbd"
+english = "Please submit a change request."
+
+[[practiceLines]]
+kanji = "手段を検討します。"
+hiragana = "しゅだんをけんとうします。"
+romaji = "tbd"
+english = "We will consider the means."
+
+[[practiceLines]]
+kanji = "意見を述べます。"
+hiragana = "いげんをのべます。"
+romaji = "tbd"
+english = "I will state my opinion."

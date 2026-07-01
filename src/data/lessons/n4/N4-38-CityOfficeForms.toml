@@ -1,0 +1,610 @@
+id = "N4-38"
+level = "N4"
+title = "City Office Forms (役所の書類)"
+scenario = "A resident visiting the local city office to complete necessary paperwork for a residency application."
+canDoStatements = [
+  "Understand common terms on city office forms.",
+  "Complete a basic application form with correct information.",
+  "Ask for clarification on how to fill out a form."
+]
+culturalNotes = [
+  "In Japan, many administrative procedures require physical forms and sometimes an inkan (personal seal) or a signature."
+]
+grammarPoints = [ "～なければなりません", "～てください" ]
+
+[[vocabulary]]
+kanji = "申請書"
+hiragana = "しんせいしょ"
+romaji = "tbd"
+english = "application form"
+
+[[vocabulary]]
+kanji = "住所"
+hiragana = "じゅうしょ"
+romaji = "tbd"
+english = "address"
+
+[[vocabulary]]
+kanji = "氏名"
+hiragana = "しめい"
+romaji = "tbd"
+english = "full name"
+
+[[vocabulary]]
+kanji = "生年月日"
+hiragana = "せいねんがっぴ"
+romaji = "tbd"
+english = "date of birth"
+
+[[vocabulary]]
+kanji = "記入"
+hiragana = "きにゅう"
+romaji = "tbd"
+english = "filling in"
+
+[[vocabulary]]
+kanji = "提出"
+hiragana = "ていしゅつ"
+romaji = "tbd"
+english = "submitting"
+
+[[vocabulary]]
+kanji = "窓口"
+hiragana = "まどぐち"
+romaji = "tbd"
+english = "counter/window"
+
+[[vocabulary]]
+kanji = "役所"
+hiragana = "やくしょ"
+romaji = "tbd"
+english = "city office"
+
+[[vocabulary]]
+kanji = "書類"
+hiragana = "しょるい"
+romaji = "tbd"
+english = "documents"
+
+[[vocabulary]]
+kanji = "名前"
+hiragana = "なまえ"
+romaji = "tbd"
+english = "name"
+
+[[activities]]
+id = "n4-38-form-filling-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I must submit the application form."'
+solutionTokenIds = [ "shinseisho-o", "teishutsu-shinakereba", "narimasen" ]
+feedback = "Great! ～なければなりません expresses obligation."
+
+  [activities.target]
+  kanji = "申請書を提出しなければなりません。"
+  hiragana = "しんせいしょをていしゅつしなければなりません。"
+  romaji = "tbd"
+  english = "I must submit the application form."
+
+  [[activities.tokens]]
+  id = "shinseisho-o"
+
+    [activities.tokens.line]
+    kanji = "申請書を"
+    hiragana = "しんせいしょを"
+    romaji = "tbd"
+    english = "application form (object)"
+
+  [[activities.tokens]]
+  id = "teishutsu-shinakereba"
+
+    [activities.tokens.line]
+    kanji = "提出しなければ"
+    hiragana = "ていしゅつしなければ"
+    romaji = "tbd"
+    english = "must submit"
+
+  [[activities.tokens]]
+  id = "narimasen"
+
+    [activities.tokens.line]
+    kanji = "なりません。"
+    hiragana = "なりません。"
+    romaji = "tbd"
+    english = "it doesn't become (must)."
+
+[[activities]]
+id = "n4-38-address-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for 'fill in the address'."
+
+  [activities.target]
+  kanji = "住所を記入してください。"
+  hiragana = "じゅうしょをきにゅうしてください。"
+  romaji = "tbd"
+  english = "Please fill in the address."
+
+  [activities.beforeGap]
+  kanji = "住所"
+  hiragana = "じゅうしょ"
+  romaji = "tbd"
+  english = "address"
+
+  [activities.afterGap]
+  kanji = "記入してください。"
+  hiragana = "きにゅうしてください。"
+  romaji = "tbd"
+  english = "please fill in."
+
+  [[activities.choices]]
+  id = "n4-38-addr-sniper-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! を marks the object (address) being filled in."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-38-addr-sniper-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject, but address is the object of 'fill in'."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n4-38-addr-sniper-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に is used for time or destination."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-38-office-choice"
+type = "multiple_choice"
+prompt = "Where should you submit your documents?"
+
+  [[activities.options]]
+  id = "n4-38-office-correct"
+  isCorrect = true
+  feedback = "Correct! The counter (madoguchi) is where you handle paperwork."
+
+    [activities.options.choice]
+    kanji = "窓口で提出します。"
+    hiragana = "まどぐちでていしゅつします。"
+    romaji = "tbd"
+    english = "Submit at the counter."
+
+  [[activities.options]]
+  id = "n4-38-office-distractor-1"
+  isCorrect = false
+  feedback = "The park is not an administrative office."
+
+    [activities.options.choice]
+    kanji = "公園で提出します。"
+    hiragana = "こうえんでていしゅつします。"
+    romaji = "tbd"
+    english = "Submit at the park."
+
+  [[activities.options]]
+  id = "n4-38-office-distractor-2"
+  isCorrect = false
+  feedback = "You usually need to go to the office to submit forms."
+
+    [activities.options.choice]
+    kanji = "家で提出します。"
+    hiragana = "いえでていしゅつします。"
+    romaji = "tbd"
+    english = "Submit at home."
+
+[[activities]]
+id = "n4-38-name-builder"
+type = "sentence_builder"
+prompt = 'Build_ "Please write your name."'
+solutionTokenIds = [ "namae-o", "kinyuu-shite-kudasai" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "名前を記入してください。"
+  hiragana = "なまえをきにゅうしてください。"
+  romaji = "tbd"
+  english = "Please fill in your name."
+
+  [[activities.tokens]]
+  id = "namae-o"
+
+    [activities.tokens.line]
+    kanji = "名前を"
+    hiragana = "なまえを"
+    romaji = "tbd"
+    english = "name (object)"
+
+  [[activities.tokens]]
+  id = "kinyuu-shite-kudasai"
+
+    [activities.tokens.line]
+    kanji = "記入してください。"
+    hiragana = "きにゅうしてください。"
+    romaji = "tbd"
+    english = "please fill in."
+
+[[activities]]
+id = "n4-38-must-do-choice"
+type = "multiple_choice"
+prompt = "Choose the correct way to express 'must do' (obligation)."
+
+  [[activities.options]]
+  id = "n4-38-must-correct"
+  isCorrect = true
+  feedback = "Correct! ～なければなりません is the standard way to express obligation."
+
+    [activities.options.choice]
+    kanji = "書かなければなりません。"
+    hiragana = "かかなければなりません。"
+    romaji = "tbd"
+    english = "Must write."
+
+  [[activities.options]]
+  id = "n4-38-must-distractor-1"
+  isCorrect = false
+  feedback = "This is just a simple statement of future action, not obligation."
+
+    [activities.options.choice]
+    kanji = "書きます。"
+    hiragana = "かきます。"
+    romaji = "tbd"
+    english = "Will write."
+
+  [[activities.options]]
+  id = "n4-38-must-distractor-2"
+  isCorrect = false
+  feedback = "This is a request, not a statement of obligation."
+
+    [activities.options.choice]
+    kanji = "書いてください。"
+    hiragana = "かいてください。"
+    romaji = "tbd"
+    english = "Please write."
+
+[[activities]]
+id = "n4-38-counter-dialogue"
+type = "dialogue_branch"
+prompt = "Ask the clerk how to fill out the form."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "この書類はどうやって書きますか。"
+    hiragana = "このしょるいはどうやってかきますか。"
+    romaji = "kono shorui hadouyatte kaki masuka."
+    english = "How do I write this document?"
+
+    [[activities.nodes.choices]]
+    id = "choice-ask-help"
+    feedback = "Polite and clear!"
+    nextNodeId = "node-clerk-help"
+
+      [activities.nodes.choices.response]
+      kanji = "記入の仕方を教えてください。"
+      hiragana = "きにゅうのしかたをおしえてください。"
+      romaji = "kinyuu no shikata wo oshie tekudasai."
+      english = "Please teach me how to fill it in."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-just-write"
+    feedback = "A bit too blunt for a clerk."
+    nextNodeId = "node-clerk-blunt"
+
+      [activities.nodes.choices.response]
+      kanji = "書きます。"
+      hiragana = "かきます。"
+      romaji = "kaki masu."
+      english = "I will write it."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-clerk-help"
+  speaker = "Clerk"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "ここに住所を書いてください。"
+    hiragana = "ここにじゅうしょをかいてください。"
+    romaji = "kokoni juusho wo kai tekudasai."
+    english = "Please write your address here."
+
+  [[activities.nodes]]
+  id = "node-clerk-blunt"
+  speaker = "Clerk"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "はい。じゃあ、お願いします。"
+    hiragana = "はい。じゃあ、おねがいします。"
+    romaji = "hai. jaa , o negai shimasu."
+    english = "Okay. Then, please."
+
+[[activities]]
+id = "n4-38-document-reading"
+type = "reading_matrix"
+prompt = "Read the form instructions and answer."
+
+  [[activities.passage]]
+  kanji = "申請書を記入してください。"
+  hiragana = "しんせいしょをきにゅうしてください。"
+  romaji = "tbd"
+  english = "Please fill out the application form."
+
+  [[activities.passage]]
+  kanji = "氏名と住所を書いてください。"
+  hiragana = "しめいとじゅうしょをかいてください。"
+  romaji = "tbd"
+  english = "Please write your full name and address."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "What must be written on the form?"
+
+    [activities.questions.line]
+    kanji = "何を書かなければなりませんか。"
+    hiragana = "なにをかかなければなりませんか。"
+    romaji = "tbd"
+    english = "What must be written?"
+
+    [[activities.questions.options]]
+    id = "opt-name-address"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "氏名と住所"
+      hiragana = "しめいとじゅうしょ"
+      romaji = "tbd"
+      english = "Full name and address"
+
+    [[activities.questions.options]]
+    id = "opt-date"
+    isCorrect = false
+    feedback = "The text mentions name and address, not birth date (though it's common)."
+
+      [activities.questions.options.choice]
+      kanji = "生年月日"
+      hiragana = "せいねんがっぴ"
+      romaji = "tbd"
+      english = "Date of birth"
+
+    [[activities.questions.options]]
+    id = "opt-phone"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "電話番号"
+      hiragana = "でんわばんごう"
+      romaji = "tbd"
+      english = "Phone number"
+
+[[activities]]
+id = "n4-38-birth-date-builder"
+type = "sentence_builder"
+prompt = 'Build_ "Please write the date of birth."'
+solutionTokenIds = [ "seinen-gappi-o", "kaite-kudasai" ]
+feedback = "Perfect!"
+
+  [activities.target]
+  kanji = "生年月日を書いてください。"
+  hiragana = "せいねんがっぴをかいてください。"
+  romaji = "tbd"
+  english = "Please write the date of birth."
+
+  [[activities.tokens]]
+  id = "seinen-gappi-o"
+
+    [activities.tokens.line]
+    kanji = "生年月日を"
+    hiragana = "せいねんがっぴを"
+    romaji = "tbd"
+    english = "date of birth (object)"
+
+  [[activities.tokens]]
+  id = "kaite-kudasai"
+
+    [activities.tokens.line]
+    kanji = "書いてください。"
+    hiragana = "かいてください。"
+    romaji = "tbd"
+    english = "please write."
+
+[[activities]]
+id = "n4-38-form-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for 'submit the application form'."
+
+  [activities.target]
+  kanji = "申請書を提出します。"
+  hiragana = "しんせいしょをていしゅつします。"
+  romaji = "tbd"
+  english = "I will submit the application form."
+
+  [activities.beforeGap]
+  kanji = "申請書"
+  hiragana = "しんせいしょ"
+  romaji = "tbd"
+  english = "application form"
+
+  [activities.afterGap]
+  kanji = "提出します。"
+  hiragana = "ていしゅつします。"
+  romaji = "tbd"
+  english = "will submit."
+
+  [[activities.choices]]
+  id = "n4-38-form-sniper-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! を marks the object (application form)."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-38-form-sniper-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n4-38-form-sniper-2"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に is for direction or time."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-38-clerk-dialogue"
+type = "dialogue_branch"
+prompt = "The clerk gives you instructions."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "Clerk"
+
+    [activities.nodes.line]
+    kanji = "ここに名前を書いてください。"
+    hiragana = "ここになまえをかいてください。"
+    romaji = "kokoni namae wo kai tekudasai."
+    english = "Please write your name here."
+
+    [[activities.nodes.choices]]
+    id = "choice-ok"
+    feedback = "Polite response!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "はい、わかりました。"
+      hiragana = "はい、わかりました。"
+      romaji = "hai , wakarimashita."
+      english = "Yes, I understand."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+    [[activities.nodes.choices]]
+    id = "choice-question"
+    feedback = "Good to ask if unsure."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "これは何ですか。"
+      hiragana = "これはなんですか。"
+      romaji = "koreha nande suka."
+      english = "What is this?"
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Clerk"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "お願いします。"
+    hiragana = "おねがいします。"
+    romaji = "o negai shimasu."
+    english = "Please (go ahead)."
+
+[[grammarDetails]]
+pattern = "～なければなりません"
+meaning = "Indicates obligation (must do)."
+
+  [grammarDetails.example]
+  kanji = "申請書を提出しなければなりません。"
+  hiragana = "しんせいしょをていしゅつしなければなりません。"
+  romaji = "tbd"
+  english = "I must submit the application form."
+
+[[grammarDetails]]
+pattern = "～てください"
+meaning = "Polite request (please do)."
+
+  [grammarDetails.example]
+  kanji = "住所を記入してください。"
+  hiragana = "じゅうしょをきにゅうしてください。"
+  romaji = "tbd"
+  english = "Please fill in the address."
+
+[[practiceLines]]
+kanji = "申請書を提出しなければなりません。"
+hiragana = "しんせいしょをていしゅつしなければなりません。"
+romaji = "tbd"
+english = "I must submit the application form."
+
+[[practiceLines]]
+kanji = "住所を記入してください。"
+hiragana = "じゅうしょをきにゅうしてください。"
+romaji = "tbd"
+english = "Please fill in the address."
+
+[[practiceLines]]
+kanji = "窓口で書類を出します。"
+hiragana = "まどぐちでしょるいをだします。"
+romaji = "tbd"
+english = "I will submit documents at the counter."
+
+[[practiceLines]]
+kanji = "氏名と生年月日を書きます。"
+hiragana = "しめいとせいねんがっぴをかきます。"
+romaji = "tbd"
+english = "I will write my full name and date of birth."
+
+[[practiceLines]]
+kanji = "役所へ行かなければなりません。"
+hiragana = "やくしょへいかなければなりません。"
+romaji = "tbd"
+english = "I must go to the city office."
+
+[[practiceLines]]
+kanji = "書類を書いてください。"
+hiragana = "しょるいをかいてください。"
+romaji = "tbd"
+english = "Please fill out the documents."
+
+[[practiceLines]]
+kanji = "名前を記入しなければなりません。"
+hiragana = "なまえをきにゅうしなければなりません。"
+romaji = "tbd"
+english = "I must fill in my name."
+
+[[practiceLines]]
+kanji = "窓口で質問してください。"
+hiragana = "まどぐちでしつもんしてください。"
+romaji = "tbd"
+english = "Please ask questions at the counter."
+
+[[practiceLines]]
+kanji = "住所を書いてください。"
+hiragana = "じゅうしょをかいてください。"
+romaji = "tbd"
+english = "Please write your address."
+
+[[practiceLines]]
+kanji = "書類を提出しなければなりません。"
+hiragana = "しょるいをていしゅつしなければなりません。"
+romaji = "tbd"
+english = "I must submit the documents."

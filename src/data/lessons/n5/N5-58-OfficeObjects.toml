@@ -1,0 +1,555 @@
+id = "N5-58"
+level = "N5"
+title = "Office Objects (会社の物)"
+scenario = "Asking for the location of various objects in the office."
+canDoStatements = [
+  "Ask where an object is located.",
+  "Use the (~wa doko desu ka) pattern to locate items."
+]
+culturalNotes = [
+  "In a Japanese office, asking for things politely is important to maintain good relations with colleagues."
+]
+grammarPoints = [ "～はどこですか" ]
+
+[[vocabulary]]
+kanji = "机"
+hiragana = "つくえ"
+romaji = "tsukue"
+english = "desk"
+
+[[vocabulary]]
+kanji = "椅子"
+hiragana = "いす"
+romaji = "isu"
+english = "chair"
+
+[[vocabulary]]
+kanji = "パソコン"
+hiragana = "ぱそこん"
+romaji = "pasokon"
+english = "computer"
+
+[[vocabulary]]
+kanji = "電話"
+hiragana = "でんわ"
+romaji = "denwa"
+english = "telephone"
+
+[[vocabulary]]
+kanji = "時計"
+hiragana = "とけい"
+romaji = "tokei"
+english = "clock"
+
+[[vocabulary]]
+kanji = "本"
+hiragana = "ほん"
+romaji = "hon"
+english = "book"
+
+[[vocabulary]]
+kanji = "ペン"
+hiragana = "ぺん"
+romaji = "pen"
+english = "pen"
+
+[[vocabulary]]
+kanji = "ノート"
+hiragana = "のーと"
+romaji = "nooto"
+english = "notebook"
+
+[[vocabulary]]
+kanji = "カレンダー"
+hiragana = "かれんだー"
+romaji = "karendaa"
+english = "calendar"
+
+[[vocabulary]]
+kanji = "ゴミ箱"
+hiragana = "ごみばこ"
+romaji = "gomi hako"
+english = "trash can"
+
+[[vocabulary]]
+kanji = "鍵"
+hiragana = "かぎ"
+romaji = "kagi"
+english = "key"
+
+[[vocabulary]]
+kanji = "どこ"
+hiragana = "どこ"
+romaji = "doko"
+english = "where"
+
+[[activities]]
+id = "n5-58-location-choice"
+type = "multiple_choice"
+prompt = 'How do you say "Where is the desk?"'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "机はどこですか。"
+    hiragana = "つくえはどこですか。"
+    romaji = "tsukue hadokodesuka."
+    english = "Where is the desk?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. This is a statement."
+
+    [activities.options.choice]
+    kanji = "机です。"
+    hiragana = "つくえです。"
+    romaji = "tsukue desu."
+    english = "It is a desk."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. This means there is a desk."
+
+    [activities.options.choice]
+    kanji = "机があります。"
+    hiragana = "つくえがあります。"
+    romaji = "tsukue gaarimasu."
+    english = "There is a desk."
+
+[[activities]]
+id = "n5-58-clock-builder"
+type = "sentence_builder"
+prompt = 'Build "Where is the clock?"'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "時計はどこですか。"
+  hiragana = "とけいはどこですか。"
+  romaji = "tokei hadokodesuka."
+  english = "Where is the clock?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "時計は"
+    hiragana = "とけいは"
+    romaji = "tokei ha"
+    english = "clock (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "どこですか。"
+    hiragana = "どこですか。"
+    romaji = "dokodesuka."
+    english = "where is it?"
+
+[[activities]]
+id = "n5-58-pen-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "Where is the pen?"'
+
+  [activities.target]
+  kanji = "ペンはどこですか。"
+  hiragana = "ぺんはどこですか。"
+  romaji = "pen hadokodesuka."
+  english = "Where is the pen?"
+
+  [activities.beforeGap]
+  kanji = "ペン"
+  hiragana = "ぺん"
+  romaji = "pen"
+  english = "pen"
+
+  [activities.afterGap]
+  kanji = "どこですか。"
+  hiragana = "どこですか。"
+  romaji = "dokodesuka."
+  english = "where is it?"
+
+  [[activities.choices]]
+  id = "n5-58-p1-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-58-p1-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-58-p1-2"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-58-computer-choice"
+type = "multiple_choice"
+prompt = 'Which sentence means "Where is the computer?"'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "パソコンはどこですか。"
+    hiragana = "ぱそこんはどこですか。"
+    romaji = "pasokon hadokodesuka."
+    english = "Where is the computer?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. This means there is a computer."
+
+    [activities.options.choice]
+    kanji = "パソコンがあります。"
+    hiragana = "ぱそこんがあります。"
+    romaji = "pasokon gaarimasu."
+    english = "There is a computer."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. This means I use a computer."
+
+    [activities.options.choice]
+    kanji = "パソコンをします。"
+    hiragana = "ぱそこんをします。"
+    romaji = "pasokon woshimasu."
+    english = "I use a computer."
+
+[[activities]]
+id = "n5-58-key-builder"
+type = "sentence_builder"
+prompt = 'Build "Where is the key?"'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "鍵はどこですか。"
+  hiragana = "かぎはどこですか。"
+  romaji = "kagi hadokodesuka."
+  english = "Where is the key?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "鍵は"
+    hiragana = "かぎは"
+    romaji = "kagi ha"
+    english = "key (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "どこですか。"
+    hiragana = "どこですか。"
+    romaji = "dokodesuka."
+    english = "where is it?"
+
+[[activities]]
+id = "n5-58-phone-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "Where is the telephone?"'
+
+  [activities.target]
+  kanji = "電話はどこですか。"
+  hiragana = "でんわはどこですか。"
+  romaji = "denwa hadokodesuka."
+  english = "Where is the telephone?"
+
+  [activities.beforeGap]
+  kanji = "電話"
+  hiragana = "でんわ"
+  romaji = "denwa"
+  english = "telephone"
+
+  [activities.afterGap]
+  kanji = "どこですか。"
+  hiragana = "どこですか。"
+  romaji = "dokodesuka."
+  english = "where is it?"
+
+  [[activities.choices]]
+  id = "n5-58-p2-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-58-p2-1"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に (ni) marks a location."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-58-p2-2"
+  particle = "も"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "も (mo) means also."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-58-notebook-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that says "Where is the notebook?"'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "ノートはどこですか。"
+    hiragana = "のーとはどこですか。"
+    romaji = "nooto hadokodesuka."
+    english = "Where is the notebook?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. This means there is a notebook."
+
+    [activities.options.choice]
+    kanji = "ノートがあります。"
+    hiragana = "のーとがあります。"
+    romaji = "nooto gaarimasu."
+    english = "There is a notebook."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. This is a request."
+
+    [activities.options.choice]
+    kanji = "ノートをください。"
+    hiragana = "のーとをください。"
+    romaji = "nooto wokudasai."
+    english = "Please give me the notebook."
+
+[[activities]]
+id = "n5-58-calendar-builder"
+type = "sentence_builder"
+prompt = 'Build "Where is the calendar?"'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "カレンダーはどこですか。"
+  hiragana = "かれんだーはどこですか。"
+  romaji = "karendaa hadokodesuka."
+  english = "Where is the calendar?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "カレンダーは"
+    hiragana = "かれんだーは"
+    romaji = "karendaa ha"
+    english = "calendar (topic)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "どこですか。"
+    hiragana = "どこですか。"
+    romaji = "dokodesuka."
+    english = "where is it?"
+
+[[activities]]
+id = "n5-58-trash-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "Where is the trash can?"'
+
+  [activities.target]
+  kanji = "ゴミ箱はどこですか。"
+  hiragana = "ごみばこはどこですか。"
+  romaji = "gomi hako hadokodesuka."
+  english = "Where is the trash can?"
+
+  [activities.beforeGap]
+  kanji = "ゴミ箱"
+  hiragana = "ごみばこ"
+  romaji = "gomi hako"
+  english = "trash can"
+
+  [activities.afterGap]
+  kanji = "どこですか。"
+  hiragana = "どこですか。"
+  romaji = "dokodesuka."
+  english = "where is it?"
+
+  [[activities.choices]]
+  id = "n5-58-p3-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-58-p3-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-58-p3-2"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-58-chair-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "Where is the chair?"'
+
+  [activities.target]
+  kanji = "椅子はどこですか。"
+  hiragana = "いすはどこですか。"
+  romaji = "isu hadokodesuka."
+  english = "Where is the chair?"
+
+  [activities.beforeGap]
+  kanji = "椅子"
+  hiragana = "いす"
+  romaji = "isu"
+  english = "chair"
+
+  [activities.afterGap]
+  kanji = "どこですか。"
+  hiragana = "どこですか。"
+  romaji = "dokodesuka."
+  english = "where is it?"
+
+  [[activities.choices]]
+  id = "n5-58-p4-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-58-p4-1"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に (ni) marks a location."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-58-p4-2"
+  particle = "も"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "も (mo) means also."
+  feedback = "N/A"
+
+[[grammarDetails]]
+pattern = "～はどこですか"
+meaning = "Where is...?"
+
+  [grammarDetails.example]
+  kanji = "机はどこですか。"
+  hiragana = "つくえはどこですか。"
+  romaji = "tsukue hadokodesuka."
+  english = "Where is the desk?"
+
+[[practiceLines]]
+kanji = "机はどこですか。"
+hiragana = "つくえはどこですか。"
+romaji = "tsukue hadokodesuka."
+english = "Where is the desk?"
+
+[[practiceLines]]
+kanji = "椅子はどこですか。"
+hiragana = "いすはどこですか。"
+romaji = "isu hadokodesuka."
+english = "Where is the chair?"
+
+[[practiceLines]]
+kanji = "パソコンはどこですか。"
+hiragana = "ぱそこんはどこですか。"
+romaji = "pasokon hadokodesuka."
+english = "Where is the computer?"
+
+[[practiceLines]]
+kanji = "電話はどこですか。"
+hiragana = "でんわはどこですか。"
+romaji = "denwa hadokodesuka."
+english = "Where is the telephone?"
+
+[[practiceLines]]
+kanji = "時計はどこですか。"
+hiragana = "とけいはどこですか。"
+romaji = "tokei hadokodesuka."
+english = "Where is the clock?"
+
+[[practiceLines]]
+kanji = "本はどこですか。"
+hiragana = "ほんはどこですか。"
+romaji = "hon hadokodesuka."
+english = "Where is the book?"
+
+[[practiceLines]]
+kanji = "ペンはどこですか。"
+hiragana = "ぺんはどこですか。"
+romaji = "pen hadokodesuka."
+english = "Where is the pen?"
+
+[[practiceLines]]
+kanji = "ノートはどこですか。"
+hiragana = "のーとはどこですか。"
+romaji = "nooto hadokodesuka."
+english = "Where is the notebook?"
+
+[[practiceLines]]
+kanji = "カレンダーはどこですか。"
+hiragana = "かれんだーはどこですか。"
+romaji = "karendaa hadokodesuka."
+english = "Where is the calendar?"
+
+[[practiceLines]]
+kanji = "ゴミ箱はどこですか。"
+hiragana = "ごみばこはどこですか。"
+romaji = "gomi hako hadokodesuka."
+english = "Where is the trash can?"
+
+[[practiceLines]]
+kanji = "鍵はどこですか。"
+hiragana = "かぎはどこですか。"
+romaji = "kagi hadokodesuka."
+english = "Where is the key?"

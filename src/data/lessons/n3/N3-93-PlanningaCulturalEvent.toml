@@ -1,0 +1,1330 @@
+id = "N3-93"
+level = "N3"
+title = "Planning a Cultural Event (文化行事の企画)"
+scenario = "You are organizing a cultural event in your community or company, such as a festival or celebration, and need to plan the details including venue, activities, and participants."
+canDoStatements = [
+  "Plan the details of a cultural event.",
+  "Coordinate with participants and volunteers.",
+  "Select appropriate activities and entertainment for the event.",
+  "Communicate about event schedules and expectations.",
+  "Manage event logistics and resources."
+]
+culturalNotes = [
+  "Cultural events in Japan often emphasize community participation and group harmony.",
+  "Events may include traditional activities, food, music, and cultural displays.",
+  "It's common to have multiple volunteers involved in organizing cultural events.",
+  "The concept of \"omotenashi\" (hospitality) is important in planning these events."
+]
+
+[[vocabulary]]
+kanji = "企画"
+hiragana = "きかく"
+romaji = "tbd"
+english = "planning/organization"
+
+[[vocabulary]]
+kanji = "行事"
+hiragana = "こうじ"
+romaji = "tbd"
+english = "event/activity"
+
+[[vocabulary]]
+kanji = "文化"
+hiragana = "ぶんか"
+romaji = "tbd"
+english = "culture"
+
+[[vocabulary]]
+kanji = "集合"
+hiragana = "しゅうごう"
+romaji = "tbd"
+english = "gathering"
+
+[[vocabulary]]
+kanji = "参加"
+hiragana = "さんか"
+romaji = "tbd"
+english = "participation"
+
+[[vocabulary]]
+kanji = "会場"
+hiragana = "かいじょう"
+romaji = "tbd"
+english = "venue"
+
+[[vocabulary]]
+kanji = "活動"
+hiragana = "かつどう"
+romaji = "tbd"
+english = "activity"
+
+[[vocabulary]]
+kanji = "計画"
+hiragana = "けいかく"
+romaji = "tbd"
+english = "plan"
+
+[[vocabulary]]
+kanji = "準備"
+hiragana = "じゅんび"
+romaji = "tbd"
+english = "preparation"
+
+[[vocabulary]]
+kanji = "応募"
+hiragana = "おうぼ"
+romaji = "tbd"
+english = "application/entry"
+
+[[vocabulary]]
+kanji = "意見"
+hiragana = "いけん"
+romaji = "tbd"
+english = "opinion"
+
+[[vocabulary]]
+kanji = "実施"
+hiragana = "じっし"
+romaji = "tbd"
+english = "implementation"
+
+[[vocabulary]]
+kanji = "募集"
+hiragana = "ぼうしゅう"
+romaji = "tbd"
+english = "recruitment"
+
+[[vocabulary]]
+kanji = "詳細"
+hiragana = "しょうさい"
+romaji = "tbd"
+english = "details"
+
+[[vocabulary]]
+kanji = "場所"
+hiragana = "ばしょ"
+romaji = "tbd"
+english = "place"
+
+[[vocabulary]]
+kanji = "伝統"
+hiragana = "でんとう"
+romaji = "tbd"
+english = "tradition"
+
+[[activities]]
+id = "n3-93-planning-mc"
+type = "multiple_choice"
+prompt = "Choose the correct way to say (It's okay if you don't come)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This uses the ～なくてもかまわない pattern for indicating leniency."
+
+    [activities.options.choice]
+    kanji = "あなたが来なくてもかまいません。"
+    hiragana = "あなたがこなくてもかまいません。"
+    romaji = "tbd"
+    english = "It's okay if you don't come."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is correct but uses ～なくてもいいです instead of ～なくてもかまわない."
+
+    [activities.options.choice]
+    kanji = "あなたが来なくてもいいです。"
+    hiragana = "あなたがこなくてもいいです。"
+    romaji = "tbd"
+    english = "You don't have to come."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This indicates necessity, which contradicts the meaning."
+
+    [activities.options.choice]
+    kanji = "あなたが来なくてもなりません。"
+    hiragana = "あなたがこなくてもなりません。"
+    romaji = "tbd"
+    english = "You must come."
+
+[[activities]]
+id = "n3-93-event-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (Let's begin planning the cultural event)."
+solutionTokenIds = [ "bunka-kouji-no-kikaku-wo", "hajimemashou", "", "" ]
+feedback = "Correct. This uses the ～てはいけません structure for suggestion."
+
+  [activities.target]
+  kanji = "文化行事の企画を始めましょう。"
+  hiragana = "ぶんかこうじのきかくをはじめましょう。"
+  romaji = "tbd"
+  english = "Let's begin planning the cultural event."
+
+  [[activities.tokens]]
+  id = "bunka-kouji-no-kikaku-wo"
+
+    [activities.tokens.line]
+    kanji = "文化行事の企画を"
+    hiragana = "ぶんかこうじのきかくを"
+    romaji = "tbd"
+    english = "cultural event planning (object)"
+
+  [[activities.tokens]]
+  id = "hajimemashou"
+
+    [activities.tokens.line]
+    kanji = "始めましょう"
+    hiragana = "はじめましょう"
+    romaji = "tbd"
+    english = "let's begin"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[activities]]
+id = "n3-93-particle-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Important information [gap] must not be misreported)."
+
+  [activities.target]
+  kanji = "重要な情報を誤ってはいけません。"
+  hiragana = "じゅうようなじょうほうをあやってはいけません。"
+  romaji = "tbd"
+  english = "Important information must not be misreported."
+
+  [activities.beforeGap]
+  kanji = "重要な情報"
+  hiragana = "じゅうようなじょうほう"
+  romaji = "tbd"
+  english = "important information"
+
+  [activities.afterGap]
+  kanji = "誤ってはいけません。"
+  hiragana = "あやってはいけません。"
+  romaji = "tbd"
+  english = "must not be misreported"
+
+  [[activities.choices]]
+  id = "opt-wo"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object of the action."
+  feedback = "Correct. 重要な情報を誤ってはいけません - important information is the object being misreported."
+
+  [[activities.choices]]
+  id = "opt-ga"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is misreported, not what must not be misreported."
+
+  [[activities.choices]]
+  id = "opt-wa"
+  particle = "は"
+  romaji = "wa"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Incorrect. は is not used to indicate the object of misreporting."
+
+[[activities]]
+id = "n3-93-dialogue-branch"
+type = "dialogue_branch"
+prompt = "You are planning a cultural event. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "一緒にやったらどうですか。"
+    hiragana = "いっしょにやったらどうですか。"
+    romaji = "issho ni yattara dou desu ka."
+    english = "What if we do it together?"
+
+    [[activities.nodes.choices]]
+    id = "choice-correct"
+    feedback = "Good suggestion using ～たらどうですか and ～てはいけません pattern."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "一緒にやったらどうですか。一緒に協力して企画を進めましょう。"
+      hiragana = "いっしょにやったらどうですか。いっしょにきょうりょくしてきかくをすすめましょう。"
+      romaji = "issho ni yattara dou desu ka. issho ni kyouryoku shite kikaku wo susumemashou."
+      english = "What if we do it together? Let's move forward with the plan by working together."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-wrong"
+    feedback = "This is about attendance, not event planning."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "あなたが来なくてもかまいません。"
+      hiragana = "あなたがこなくてもかまいません。"
+      romaji = "anata ga konakute mo kamai masen."
+      english = "It's okay if you don't come."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Planner"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "いい考えですね。一緒にやろう。"
+    hiragana = "いいかんがえですね。いっしょにやろう。"
+    romaji = "ii kanga e desu ne. issho ni yarou."
+    english = "That's a good idea. Let's do it together."
+
+[[activities]]
+id = "n3-93-reading-matrix"
+type = "reading_matrix"
+prompt = "Match the term to its definition."
+
+  [[activities.passage]]
+  kanji = "文化行事の企画を始めましょう。"
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = "ぶんかこうじのきかくをはじめましょう。"
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = "Let's begin planning the cultural event."
+
+  [[activities.passage]]
+  kanji = "会場の準備をします。"
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = "かいじょうのじゅんびをします。"
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = "I will prepare for the venue."
+
+  [[activities.questions]]
+  id = "q-planning"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "企画"
+    hiragana = "きかく"
+    romaji = "tbd"
+    english = "planning/organization"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = true
+    feedback = "Correct. Planning involves organizing an event."
+
+      [activities.questions.options.choice]
+      kanji = "文化行事の企画を始めましょう。"
+      hiragana = "ぶんかこうじのきかくをはじめましょう。"
+      romaji = "tbd"
+      english = "Let's begin planning the cultural event."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = false
+    feedback = "This is about preparation, not planning."
+
+      [activities.questions.options.choice]
+      kanji = "会場の準備をします。"
+      hiragana = "かいじょうのじゅんびをします。"
+      romaji = "tbd"
+      english = "I will prepare for the venue."
+
+  [[activities.questions]]
+  id = "q-venue"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "会場"
+    hiragana = "かいじょう"
+    romaji = "tbd"
+    english = "venue"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = false
+    feedback = "This is about planning, not venue."
+
+      [activities.questions.options.choice]
+      kanji = "文化行事の企画を始めましょう。"
+      hiragana = "ぶんかこうじのきかくをはじめましょう。"
+      romaji = "tbd"
+      english = "Let's begin planning the cultural event."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = true
+    feedback = "Correct. Venue refers to the location for the event."
+
+      [activities.questions.options.choice]
+      kanji = "会場の準備をします。"
+      hiragana = "かいじょうのじゅんびをします。"
+      romaji = "tbd"
+      english = "I will prepare for the venue."
+
+[[activities]]
+id = "n3-93-suggestion-mc"
+type = "multiple_choice"
+prompt = "Choose the best way to say (What if we do it together?)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This uses the ～たらどうですか pattern for suggestion."
+
+    [activities.options.choice]
+    kanji = "一緒にやったらどうですか。"
+    hiragana = "いっしょにやったらどうですか。"
+    romaji = "tbd"
+    english = "What if we do it together?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is a definite statement, not a suggestion."
+
+    [activities.options.choice]
+    kanji = "一緒にやります。"
+    hiragana = "いっしょにやります。"
+    romaji = "tbd"
+    english = "I will do it together."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is an obligation, not a suggestion."
+
+    [activities.options.choice]
+    kanji = "一緒にやらないといけません。"
+    hiragana = "いっしょにやらないといけません。"
+    romaji = "tbd"
+    english = "We must do it together."
+
+[[activities]]
+id = "n3-93-preparation-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I will prepare for the venue)."
+solutionTokenIds = [ "kaijou-no-junbi-wo", "shimasu", "", "" ]
+feedback = "Correct. This uses the standard form for expressing an action."
+
+  [activities.target]
+  kanji = "会場の準備をします。"
+  hiragana = "かいじょうのじゅんびをします。"
+  romaji = "tbd"
+  english = "I will prepare for the venue."
+
+  [[activities.tokens]]
+  id = "kaijou-no-junbi-wo"
+
+    [activities.tokens.line]
+    kanji = "会場の準備を"
+    hiragana = "かいじょうのじゅんびを"
+    romaji = "tbd"
+    english = "venue preparation (object)"
+
+  [[activities.tokens]]
+  id = "shimasu"
+
+    [activities.tokens.line]
+    kanji = "します"
+    hiragana = "します"
+    romaji = "tbd"
+    english = "I will do"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[activities]]
+id = "n3-93-particle2-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Participants [gap] should be recruited)."
+
+  [activities.target]
+  kanji = "参加者を募ります。"
+  hiragana = "さんかしゃをぼうります。"
+  romaji = "tbd"
+  english = "Participants should be recruited."
+
+  [activities.beforeGap]
+  kanji = "参加者"
+  hiragana = "さんかしゃ"
+  romaji = "tbd"
+  english = "participants"
+
+  [activities.afterGap]
+  kanji = "募ります。"
+  hiragana = "ぼうります。"
+  romaji = "tbd"
+  english = "will be recruited"
+
+  [[activities.choices]]
+  id = "opt-wo"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object of the action."
+  feedback = "Correct. 参加者を募ります - participants are the object being recruited."
+
+  [[activities.choices]]
+  id = "opt-ga"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is being recruited."
+
+  [[activities.choices]]
+  id = "opt-wa"
+  particle = "は"
+  romaji = "wa"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Incorrect. は is not used to indicate the object being recruited."
+
+[[activities]]
+id = "n3-93-activity-mc"
+type = "multiple_choice"
+prompt = "Which sentence uses ～てはいけません correctly?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This uses ～てはいけません for prohibition."
+
+    [activities.options.choice]
+    kanji = "重要な情報を誤ってはいけません。"
+    hiragana = "じゅうようなじょうほうをあやってはいけません。"
+    romaji = "tbd"
+    english = "You must not misreport important information."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This indicates it's acceptable to misreport, which is not correct."
+
+    [activities.options.choice]
+    kanji = "重要な情報を誤ってもかまいません。"
+    hiragana = "じゅうようなじょうほうをあってもかまいません。"
+    romaji = "tbd"
+    english = "It's okay to misreport important information."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This indicates it's acceptable to misreport, which is not correct."
+
+    [activities.options.choice]
+    kanji = "重要な情報を誤ってもいいです。"
+    hiragana = "じゅうようなじょうほうをあってもいいです。"
+    romaji = "tbd"
+    english = "It's okay to misreport important information."
+
+[[activities]]
+id = "n3-93-planning-method-mc"
+type = "multiple_choice"
+prompt = "Choose the correct way to say (Let's move forward with the plan by working together)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This combines ～てはいけません structure with a suggestion."
+
+    [activities.options.choice]
+    kanji = "一緒に協力して企画を進めましょう。"
+    hiragana = "いっしょにきょうりょくしてきかくをすすめましょう。"
+    romaji = "tbd"
+    english = "Let's move forward with the plan by working together."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is a suggestion but doesn't mention the plan."
+
+    [activities.options.choice]
+    kanji = "一緒にやったらどうですか。"
+    hiragana = "いっしょにやったらどうですか。"
+    romaji = "tbd"
+    english = "What if we do it together?"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is a statement of fact, not a suggestion or proposal."
+
+    [activities.options.choice]
+    kanji = "一緒にやります。"
+    hiragana = "いっしょにやります。"
+    romaji = "tbd"
+    english = "I will do it together."
+
+[[activities]]
+id = "n3-93-organize-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I will plan activities)."
+solutionTokenIds = [ "katsudou-wo-keikaku-shimasu", "katsudou-wo", "" ]
+feedback = "Correct. This uses the standard form for expressing an action."
+
+  [activities.target]
+  kanji = "活動を計画します。"
+  hiragana = "かつどうをけいかくします。"
+  romaji = "tbd"
+  english = "I will plan activities."
+
+  [[activities.tokens]]
+  id = "katsudou-wo-keikaku-shimasu"
+
+    [activities.tokens.line]
+    kanji = "活動を計画します"
+    hiragana = "かつどうをけいかくします"
+    romaji = "tbd"
+    english = "plan activities"
+
+  [[activities.tokens]]
+  id = "katsudou-wo"
+
+    [activities.tokens.line]
+    kanji = "活動を"
+    hiragana = "かつどうを"
+    romaji = "tbd"
+    english = "activities (object)"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[activities]]
+id = "n3-93-no-need-mc"
+type = "multiple_choice"
+prompt = "Choose the correct way to say (It's okay if you don't come)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This uses ～なくてもかまわない for indicating leniency."
+
+    [activities.options.choice]
+    kanji = "あなたが来なくてもかまいません。"
+    hiragana = "あなたがこなくてもかまいません。"
+    romaji = "tbd"
+    english = "It's okay if you don't come."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is correct but uses ～なくてもいいです instead of ～なくてもかまわない."
+
+    [activities.options.choice]
+    kanji = "あなたが来なくてもいいです。"
+    hiragana = "あなたがこなくてもいいです。"
+    romaji = "tbd"
+    english = "You don't have to come."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This indicates necessity, which contradicts the meaning."
+
+    [activities.options.choice]
+    kanji = "あなたが来なくてもなりません。"
+    hiragana = "あなたがこなくてもなりません。"
+    romaji = "tbd"
+    english = "You must come."
+
+[[activities]]
+id = "n3-93-details-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (Please confirm the details of the cultural event)."
+solutionTokenIds = [
+  "bunka-ibento-no-shousai-wo",
+  "kakunin-shite-kudasai",
+  "",
+  ""
+]
+feedback = "Correct. This uses polite request form."
+
+  [activities.target]
+  kanji = "文化イベントの詳細を確認してください。"
+  hiragana = "ぶんかいべんとのしょうさいをかくにんしてください。"
+  romaji = "tbd"
+  english = "Please confirm the details of the cultural event."
+
+  [[activities.tokens]]
+  id = "bunka-ibento-no-shousai-wo"
+
+    [activities.tokens.line]
+    kanji = "文化イベントの詳細を"
+    hiragana = "ぶんかいべんとのしょうさいを"
+    romaji = "tbd"
+    english = "cultural event details (object)"
+
+  [[activities.tokens]]
+  id = "kakunin-shite-kudasai"
+
+    [activities.tokens.line]
+    kanji = "確認してください"
+    hiragana = "かくにんしてください"
+    romaji = "tbd"
+    english = "please confirm"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[activities]]
+id = "n3-93-venue-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Venue [gap] should be decided)."
+
+  [activities.target]
+  kanji = "会場を決定しました。"
+  hiragana = "かいじょうをけっていしました。"
+  romaji = "tbd"
+  english = "The venue has been decided."
+
+  [activities.beforeGap]
+  kanji = "会場"
+  hiragana = "かいじょう"
+  romaji = "tbd"
+  english = "venue"
+
+  [activities.afterGap]
+  kanji = "決定しました。"
+  hiragana = "けっていしました。"
+  romaji = "tbd"
+  english = "has been decided"
+
+  [[activities.choices]]
+  id = "opt-wo"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object of the action."
+  feedback = "Correct. 会場を決定しました - the venue is the object being decided."
+
+  [[activities.choices]]
+  id = "opt-ga"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is being decided."
+
+  [[activities.choices]]
+  id = "opt-wa"
+  particle = "は"
+  romaji = "wa"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Incorrect. は is not used to indicate the object being decided."
+
+[[activities]]
+id = "n3-93-planning-method2-mc"
+type = "multiple_choice"
+prompt = "Which sentence best expresses \"Let's begin planning the cultural event\"?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This directly expresses the planning action."
+
+    [activities.options.choice]
+    kanji = "文化行事の企画を始めましょう。"
+    hiragana = "ぶんかこうじのきかくをはじめましょう。"
+    romaji = "tbd"
+    english = "Let's begin planning the cultural event."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is a statement of fact, not a suggestion or proposal."
+
+    [activities.options.choice]
+    kanji = "文化行事の企画をします。"
+    hiragana = "ぶんかこうじのきかくをします。"
+    romaji = "tbd"
+    english = "I will plan the cultural event."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is just a noun, not a sentence."
+
+    [activities.options.choice]
+    kanji = "文化行事の企画。"
+    hiragana = "ぶんかこうじのきかく。"
+    romaji = "tbd"
+    english = "Cultural event planning."
+
+[[activities]]
+id = "n3-93-approach-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I will implement traditional activities)."
+solutionTokenIds = [
+  "dentouteki-kouji-wo-jissi-shimasu",
+  "dentouteki-kouji-wo",
+  ""
+]
+feedback = "Correct. This uses the standard form for expressing an action."
+
+  [activities.target]
+  kanji = "伝統的行事を実施します。"
+  hiragana = "でんとうてきこうじをじっしします。"
+  romaji = "tbd"
+  english = "I will implement traditional activities."
+
+  [[activities.tokens]]
+  id = "dentouteki-kouji-wo-jissi-shimasu"
+
+    [activities.tokens.line]
+    kanji = "伝統的行事を実施します"
+    hiragana = "でんとうてきこうじをじっしします"
+    romaji = "tbd"
+    english = "implement traditional activities"
+
+  [[activities.tokens]]
+  id = "dentouteki-kouji-wo"
+
+    [activities.tokens.line]
+    kanji = "伝統的行事を"
+    hiragana = "でんとうてきこうじを"
+    romaji = "tbd"
+    english = "traditional activities (object)"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[grammarDetails]]
+pattern = "～なくてもかまわない"
+meaning = "Indicates that it's acceptable to not do something, showing leniency."
+
+  [grammarDetails.example]
+  kanji = "あなたが来なくてもかまいません。"
+  hiragana = "あなたがこなくてもかまいません。"
+  romaji = "tbd"
+  english = "It's okay if you don't come."
+
+[[grammarDetails]]
+pattern = "～てはいけない"
+meaning = "Indicates a prohibition or what should not be done."
+
+  [grammarDetails.example]
+  kanji = "重要な情報を誤ってはいけません。"
+  hiragana = "じゅうようなじょうほうをあやってはいけません。"
+  romaji = "tbd"
+  english = "You must not misreport important information."
+
+[[grammarDetails]]
+pattern = "～たらどうですか"
+meaning = 'Suggests an idea or proposal using "what if we...?"'
+
+  [grammarDetails.example]
+  kanji = "一緒にやったらどうですか。"
+  hiragana = "いっしょにやったらどうですか。"
+  romaji = "tbd"
+  english = "What if we do it together?"
+
+[[practiceLines]]
+kanji = "重要な情報を誤ってはいけません。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "じゅうようなじょうほうをあやってはいけません。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "You must not misreport important information."
+
+[[practiceLines]]
+kanji = "一緒にやったらどうですか。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "いっしょにやったらどうですか。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "What if we do it together?"
+
+[[practiceLines]]
+kanji = "あなたが来なくてもかまいません。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "あなたがこなくてもかまいません。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "It's okay if you don't come."
+
+[[practiceLines]]
+kanji = "文化行事の企画を始めましょう。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "ぶんかこうじのきかくをはじめましょう。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Let's begin planning the cultural event."
+
+[[practiceLines]]
+kanji = "会場の準備をします。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "かいじょうのじゅんびをします。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I will prepare for the venue."
+
+[[practiceLines]]
+kanji = "参加者を募ります。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "さんかしゃをぼうります。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I will recruit participants."
+
+[[practiceLines]]
+kanji = "活動を計画します。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "かつどうをけいかくします。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I will plan activities."
+
+[[practiceLines]]
+kanji = "伝統的行事を実施します。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "でんとうてきこうじをじっしします。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I will implement traditional activities."
+
+[[practiceLines]]
+kanji = "文化イベントの詳細を確認してください。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "ぶんかいべんとのしょうさいをかくにんしてください。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Please confirm the details of the cultural event."
+
+[[practiceLines]]
+kanji = "会場を決定しました。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "かいじょうをけっていしました。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "The venue has been decided."
+
+[[practiceLines]]
+kanji = "活動内容を調整しました。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "かつどうないようをちょうせいしました。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "The activity content has been adjusted."
+
+[[practiceLines]]
+kanji = "企画の準備をします。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "きかくのじゅんびをします。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I will prepare for the plan."
+
+[[practiceLines]]
+kanji = "会場の場所を確認します。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "かいじょうのばしょをかくにんします。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I will confirm the venue location."
+
+[[practiceLines]]
+kanji = "参加者に連絡しました。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "さんかしゃにれんらくしました。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I have contacted the participants."
+
+[[practiceLines]]
+kanji = "活動の実施を計画します。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "かつどうのじっしをけいかくします。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I will plan the implementation of activities."
+
+[[practiceLines]]
+kanji = "伝統的イベントを実施します。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "でんとうてきいべんとをじっしします。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I will implement traditional events."
+
+[[practiceLines]]
+kanji = "文化行事の予定を確認してください。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "ぶんかこうじのよていをかくにんしてください。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Please confirm the schedule of the cultural event."

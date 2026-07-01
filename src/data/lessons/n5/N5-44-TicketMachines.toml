@@ -1,0 +1,517 @@
+id = "N5-44"
+level = "N5"
+title = "Ticket Machines (券売機)"
+scenario = "Using a ticket machine at a station to purchase a ticket."
+canDoStatements = [
+  "Buy a ticket using a machine.",
+  "Understand basic ticket types like one-way and round-trip."
+]
+culturalNotes = [ "Most Japanese stations have automated ticket machines." ]
+grammarPoints = [ "～を買います" ]
+
+[[vocabulary]]
+kanji = "切符"
+hiragana = "きっぷ"
+romaji = "kippu"
+english = "ticket"
+
+[[vocabulary]]
+kanji = "ボタン"
+hiragana = "ぼたん"
+romaji = "botan"
+english = "button"
+
+[[vocabulary]]
+kanji = "画面"
+hiragana = "がめん"
+romaji = "gamen"
+english = "screen"
+
+[[vocabulary]]
+kanji = "買う"
+hiragana = "かう"
+romaji = "kau"
+english = "to buy"
+
+[[vocabulary]]
+kanji = "片道"
+hiragana = "かたみち"
+romaji = "katamichi"
+english = "one-way"
+
+[[vocabulary]]
+kanji = "往復"
+hiragana = "おうふく"
+romaji = "oufuku"
+english = "round-trip"
+
+[[vocabulary]]
+kanji = "駅"
+hiragana = "えき"
+romaji = "eki"
+english = "station"
+
+[[vocabulary]]
+kanji = "いくら"
+hiragana = "いくら"
+romaji = "ikura"
+english = "how much"
+
+[[vocabulary]]
+kanji = "押す"
+hiragana = "おす"
+romaji = "osu"
+english = "to press"
+
+[[vocabulary]]
+kanji = "選ぶ"
+hiragana = "えらぶ"
+romaji = "erabu"
+english = "to choose"
+
+[[activities]]
+id = "n5-44-ticket-type-choice"
+type = "multiple_choice"
+prompt = 'Choose the correct word for "one-way".'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct! 片道 (katamichi) is one-way."
+
+    [activities.options.choice]
+    kanji = "片道"
+    hiragana = "かたみち"
+    romaji = "katamichi"
+    english = "one-way"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. 往復 (ofuku) is round-trip."
+
+    [activities.options.choice]
+    kanji = "往復"
+    hiragana = "おうふく"
+    romaji = "oufuku"
+    english = "round-trip"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. 切符 (kippu) is ticket."
+
+    [activities.options.choice]
+    kanji = "切符"
+    hiragana = "きっぷ"
+    romaji = "kippu"
+    english = "ticket"
+
+[[activities]]
+id = "n5-44-button-press-builder"
+type = "sentence_builder"
+prompt = "Build_  Press the button."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "ボタンを押します。"
+  hiragana = "ぼたんをおします。"
+  romaji = "botan wo oshi masu."
+  english = "Press the button."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "ボタンを"
+    hiragana = "ぼたんを"
+    romaji = "botan wo"
+    english = "the button"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "押します。"
+    hiragana = "おします。"
+    romaji = "oshi masu."
+    english = "press."
+
+[[activities]]
+id = "n5-44-screen-look-choice"
+type = "multiple_choice"
+prompt = 'Which sentence means "Look at the screen"?'
+
+  [[activities.options]]
+  id = "n5-44-screen-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "画面を見ます。"
+    hiragana = "がめんをみます。"
+    romaji = "gamen wo mima su."
+    english = "Look at the screen."
+
+  [[activities.options]]
+  id = "n5-44-screen-distractor-1"
+  isCorrect = false
+  feedback = "You don't buy the screen!"
+
+    [activities.options.choice]
+    kanji = "画面を買います。"
+    hiragana = "がめんをかいます。"
+    romaji = "gamen wo kai masu."
+    english = "Buy the screen."
+
+  [[activities.options]]
+  id = "n5-44-screen-distractor-2"
+  isCorrect = false
+  feedback = 'While you might touch it, "look at" is 見ます.'
+
+    [activities.options.choice]
+    kanji = "画面を押します。"
+    hiragana = "がめんをおします。"
+    romaji = "gamen wo oshi masu."
+    english = "Press the screen."
+
+[[activities]]
+id = "n5-44-ticket-price-particle"
+type = "particle_sniper"
+prompt = 'Choose the particle for "How much is the ticket?".'
+
+  [activities.target]
+  kanji = "切符はいくらですか。"
+  hiragana = "きっぷはいくらですか。"
+  romaji = "kippu haikuradesuka."
+  english = "How much is the ticket?"
+
+  [activities.beforeGap]
+  kanji = "切符"
+  hiragana = "きっぷ"
+  romaji = "kippu"
+  english = "ticket"
+
+  [activities.afterGap]
+  kanji = "いくらですか。"
+  hiragana = "いくらですか。"
+  romaji = "ikuradesuka."
+  english = "how much is it?"
+
+  [[activities.choices]]
+  id = "n5-44-wa"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は marks the topic."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n5-44-o"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is for direct objects."
+  feedback = "Incorrect."
+
+  [[activities.choices]]
+  id = "n5-44-ni"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に is for time or location."
+  feedback = "Incorrect."
+
+[[activities]]
+id = "n5-44-buy-ticket-choice"
+type = "multiple_choice"
+prompt = 'Choose "I buy a ticket."'
+
+  [[activities.options]]
+  id = "n5-44-buy-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "切符を買います。"
+    hiragana = "きっぷをかいます。"
+    romaji = "kippu wo kai masu."
+    english = "I buy a ticket."
+
+  [[activities.options]]
+  id = "n5-44-buy-distractor-1"
+  isCorrect = false
+  feedback = "While grammatically possible, を is the standard object marker here."
+
+    [activities.options.choice]
+    kanji = "切符を買います。"
+    hiragana = "きっぷはかいます。"
+    romaji = "kippu wo kai masu."
+    english = "As for the ticket, I buy."
+
+  [[activities.options]]
+  id = "n5-44-buy-distractor-2"
+  isCorrect = false
+  feedback = "Incorrect particle."
+
+    [activities.options.choice]
+    kanji = "切符を買います。"
+    hiragana = "きっぷに買います。"
+    romaji = "kippu wo kai masu."
+    english = "I buy with a ticket."
+
+[[activities]]
+id = "n5-44-roundtrip-choice"
+type = "multiple_choice"
+prompt = 'How do you say "round-trip"?'
+
+  [[activities.options]]
+  id = "n5-44-roundtrip-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "往復"
+    hiragana = "おうふく"
+    romaji = "oufuku"
+    english = "round-trip"
+
+  [[activities.options]]
+  id = "n5-44-roundtrip-distractor-1"
+  isCorrect = false
+  feedback = "That is one-way."
+
+    [activities.options.choice]
+    kanji = "片道"
+    hiragana = "かたみち"
+    romaji = "katamichi"
+    english = "one-way"
+
+  [[activities.options]]
+  id = "n5-44-roundtrip-distractor-2"
+  isCorrect = false
+  feedback = "That is ticket."
+
+    [activities.options.choice]
+    kanji = "切符"
+    hiragana = "きっぷ"
+    romaji = "kippu"
+    english = "ticket"
+
+[[activities]]
+id = "n5-44-station-choice"
+type = "multiple_choice"
+prompt = 'What is "station"?'
+
+  [[activities.options]]
+  id = "n5-44-station-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "駅"
+    hiragana = "えき"
+    romaji = "eki"
+    english = "station"
+
+  [[activities.options]]
+  id = "n5-44-station-distractor-1"
+  isCorrect = false
+  feedback = "That is company."
+
+    [activities.options.choice]
+    kanji = "会社"
+    hiragana = "かいしゃ"
+    romaji = "kaisha"
+    english = "company"
+
+  [[activities.options]]
+  id = "n5-44-station-distractor-2"
+  isCorrect = false
+  feedback = "That is school."
+
+    [activities.options.choice]
+    kanji = "学校"
+    hiragana = "がっこう"
+    romaji = "gakkou"
+    english = "school"
+
+[[activities]]
+id = "n5-44-choose-builder"
+type = "sentence_builder"
+prompt = "Build_  I choose a ticket."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "切符を選びます。"
+  hiragana = "きっぷをえらびます。"
+  romaji = "kippu wo erabi masu."
+  english = "I choose a ticket."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "切符を"
+    hiragana = "きっぷを"
+    romaji = "kippu wo"
+    english = "a ticket"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "選びます。"
+    hiragana = "えらびます。"
+    romaji = "erabi masu."
+    english = "choose."
+
+[[activities]]
+id = "n5-44-how-much-choice"
+type = "multiple_choice"
+prompt = 'Choose "How much?".'
+
+  [[activities.options]]
+  id = "n5-44-howmuch-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "いくら"
+    hiragana = "いくら"
+    romaji = "ikura"
+    english = "how much"
+
+  [[activities.options]]
+  id = "n5-44-howmuch-distractor-1"
+  isCorrect = false
+  feedback = 'That is "what".'
+
+    [activities.options.choice]
+    kanji = "何"
+    hiragana = "なに"
+    romaji = "nani"
+    english = "what"
+
+  [[activities.options]]
+  id = "n5-44-howmuch-distractor-2"
+  isCorrect = false
+  feedback = 'That is "who".'
+
+    [activities.options.choice]
+    kanji = "誰"
+    hiragana = "だれ"
+    romaji = "dare"
+    english = "who"
+
+[[activities]]
+id = "n5-44-one-way-builder"
+type = "sentence_builder"
+prompt = "Build_  One-way ticket."
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "片道切符です。"
+  hiragana = "かたみきっぷです。"
+  romaji = "katamichikippu desu."
+  english = "It is a one-way ticket."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "片道"
+    hiragana = "かたみち"
+    romaji = "katamichi"
+    english = "one-way"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "切符"
+    hiragana = "きっぷ"
+    romaji = "kippu"
+    english = "ticket"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "です。"
+    hiragana = "です。"
+    romaji = "desu."
+    english = "is."
+
+[[grammarDetails]]
+pattern = "～を買います"
+meaning = "To buy ~"
+
+  [grammarDetails.example]
+  kanji = "切符を買います。"
+  hiragana = "きっぷをかいます。"
+  romaji = "kippu wo kai masu."
+  english = "I buy a ticket."
+
+[[practiceLines]]
+kanji = "切符を買います。"
+hiragana = "きっぷをかいます。"
+romaji = "kippu wo kai masu."
+english = "I buy a ticket."
+
+[[practiceLines]]
+kanji = "片道切符を買います。"
+hiragana = "かたみきっぷをかいます。"
+romaji = "katamichikippu wo kai masu."
+english = "I buy a one-way ticket."
+
+[[practiceLines]]
+kanji = "往復切符を買います。"
+hiragana = "おうふくきっぷをかいます。"
+romaji = "oufukukippu wo kai masu."
+english = "I buy a round-trip ticket."
+
+[[practiceLines]]
+kanji = "ボタンを押します。"
+hiragana = "ぼたんをおします。"
+romaji = "botan wo oshi masu."
+english = "I press the button."
+
+[[practiceLines]]
+kanji = "画面を見ます。"
+hiragana = "がめんをみます。"
+romaji = "gamen wo mima su."
+english = "I look at the screen."
+
+[[practiceLines]]
+kanji = "切符はいくらですか。"
+hiragana = "きっぷはいくらですか。"
+romaji = "kippu haikuradesuka."
+english = "How much is the ticket?"
+
+[[practiceLines]]
+kanji = "駅に行きます。"
+hiragana = "えきにいきます。"
+romaji = "eki ni iki masu."
+english = "I go to the station."
+
+[[practiceLines]]
+kanji = "切符を選びます。"
+hiragana = "きっぷをえらびます。"
+romaji = "kippu wo erabi masu."
+english = "I choose a ticket."
+
+[[practiceLines]]
+kanji = "画面をタッチします。"
+hiragana = "がめんをたっちします。"
+romaji = "gamen wo tatchi shimasu."
+english = "I touch the screen."
+
+[[practiceLines]]
+kanji = "会社へ行きます。"
+hiragana = "かいしゃへいきます。"
+romaji = "kaisha he iki masu."
+english = "I go to the company."

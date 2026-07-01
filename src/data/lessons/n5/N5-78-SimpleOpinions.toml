@@ -1,0 +1,528 @@
+id = "N5-78"
+level = "N5"
+title = "Simple Opinions (簡単な意見)"
+scenario = "You are expressing your opinion about something, like a language or an app."
+canDoStatements = [
+  "Express a simple opinion using (～と思います).",
+  "State that something is good, bad, easy, or difficult."
+]
+culturalNotes = [
+  "Using (～と思います) makes your statements sound more like a personal opinion rather than an absolute fact, which is more polite and humble in Japanese."
+]
+grammarPoints = [ "～と思います" ]
+
+[[vocabulary]]
+kanji = "いい"
+hiragana = "いい"
+romaji = "ii"
+english = "good"
+
+[[vocabulary]]
+kanji = "悪い"
+hiragana = "わるい"
+romaji = "warui"
+english = "bad"
+
+[[vocabulary]]
+kanji = "面白い"
+hiragana = "おもしろい"
+romaji = "omoshiroi"
+english = "interesting"
+
+[[vocabulary]]
+kanji = "難しい"
+hiragana = "むずかしい"
+romaji = "muzukashii"
+english = "difficult"
+
+[[vocabulary]]
+kanji = "簡単"
+hiragana = "かんたん"
+romaji = "kantan"
+english = "easy"
+
+[[vocabulary]]
+kanji = "便利"
+hiragana = "べんり"
+romaji = "benri"
+english = "convenient"
+
+[[vocabulary]]
+kanji = "アプリ"
+hiragana = "あぷり"
+romaji = "apuri"
+english = "app"
+
+[[vocabulary]]
+kanji = "日本語"
+hiragana = "にほんご"
+romaji = "nihongo"
+english = "Japanese language"
+
+[[vocabulary]]
+kanji = "勉強"
+hiragana = "べんきょう"
+romaji = "benkyou"
+english = "study"
+
+[[vocabulary]]
+kanji = "思う"
+hiragana = "おもう"
+romaji = "omou"
+english = "to think"
+
+[[activities]]
+id = "n5-78-interesting-choice"
+type = "multiple_choice"
+prompt = 'Which one means "I think it is interesting"?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "面白いと思います。"
+    hiragana = "おもしろいとおもいます。"
+    romaji = "omoshiroi to omoi masu."
+    english = "I think it is interesting."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is a direct statement, not an opinion."
+
+    [activities.options.choice]
+    kanji = "面白いです。"
+    hiragana = "おもしろいです。"
+    romaji = "omoshiroi desu."
+    english = "It is interesting."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is past tense."
+
+    [activities.options.choice]
+    kanji = "面白いと思いました。"
+    hiragana = "おもしろいとおもいました。"
+    romaji = "omoshiroi to omoi mashita."
+    english = "I thought it was interesting."
+
+[[activities]]
+id = "n5-78-difficult-builder"
+type = "sentence_builder"
+prompt = 'Build "I think it is difficult."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "難しいと思います。"
+  hiragana = "むずかしいとおもいます。"
+  romaji = "muzukashii to omoi masu."
+  english = "I think it is difficult."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "難しいと"
+    hiragana = "むずかしいと"
+    romaji = "muzukashii to"
+    english = "difficult (that)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "思います。"
+    hiragana = "おもいます。"
+    romaji = "omoi masu."
+    english = "think."
+
+[[activities]]
+id = "n5-78-japanese-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "I think Japanese is interesting."'
+
+  [activities.target]
+  kanji = "日本語は面白いと思います。"
+  hiragana = "にほんごはおもしろいとおもいます。"
+  romaji = "nihongo ha omoshiroi to omoi masu."
+  english = "I think Japanese is interesting."
+
+  [activities.beforeGap]
+  kanji = "日本語"
+  hiragana = "にほんご"
+  romaji = "nihongo"
+  english = "Japanese language"
+
+  [activities.afterGap]
+  kanji = "面白いと思います。"
+  hiragana = "おもしろいとおもいます。"
+  romaji = "omoshiroi to omoi masu."
+  english = "think it is interesting."
+
+  [[activities.choices]]
+  id = "n5-78-p1-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-78-p1-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-78-p1-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks an object."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-78-easy-choice"
+type = "multiple_choice"
+prompt = 'Which one means "I think it is easy"?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct! (Note ( な-adjectives use だ before と思います))."
+
+    [activities.options.choice]
+    kanji = "簡単だと思います。"
+    hiragana = "かんたんだとおもいます。"
+    romaji = "kantan dato omoi masu."
+    english = "I think it is easy."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is a statement, not an opinion."
+
+    [activities.options.choice]
+    kanji = "簡単です。"
+    hiragana = "かんたんです。"
+    romaji = "kantan desu."
+    english = "It is easy."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Missing (だ) for the な-adjective."
+
+    [activities.options.choice]
+    kanji = "簡単と思います。"
+    hiragana = "かんたんとおもいます。"
+    romaji = "kantan to omoi masu."
+    english = "I think it is easy."
+
+[[activities]]
+id = "n5-78-convenient-builder"
+type = "sentence_builder"
+prompt = 'Build "I think it is convenient."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "便利だと思います。"
+  hiragana = "べんりだとおもいます。"
+  romaji = "benri dato omoi masu."
+  english = "I think it is convenient."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "便利だと"
+    hiragana = "べんりだと"
+    romaji = "benri dato"
+    english = "convenient (that)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "思います。"
+    hiragana = "おもいます。"
+    romaji = "omoi masu."
+    english = "think."
+
+[[activities]]
+id = "n5-78-app-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "I think this app is convenient."'
+
+  [activities.target]
+  kanji = "このアプリは便利だと思います。"
+  hiragana = "このあぷりはべんりだとおもいます。"
+  romaji = "kono apuri ha benri dato omoi masu."
+  english = "I think this app is convenient."
+
+  [activities.beforeGap]
+  kanji = "このアプリ"
+  hiragana = "このあぷり"
+  romaji = "kono apuri"
+  english = "this app"
+
+  [activities.afterGap]
+  kanji = "便利だと思います。"
+  hiragana = "べんりだとおもいます。"
+  romaji = "benri dato omoi masu."
+  english = "think it is convenient."
+
+  [[activities.choices]]
+  id = "n5-78-p2-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は (wa) marks the topic."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-78-p2-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-78-p2-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks an object."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-78-study-choice"
+type = "multiple_choice"
+prompt = 'Choose the translation for "I think studying is difficult."'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "勉強は難しいと思います。"
+    hiragana = "べんきょうはむずかしいとおもいます。"
+    romaji = "benkyou ha muzukashii to omoi masu."
+    english = "I think studying is difficult."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "While grammatically okay, (は) is more natural for the topic of study."
+
+    [activities.options.choice]
+    kanji = "勉強が難しいと思います。"
+    hiragana = "べんきょうがむずかしいとおもいます。"
+    romaji = "benkyou ga muzukashii to omoi masu."
+    english = "I think studying is difficult."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is a statement, not an opinion."
+
+    [activities.options.choice]
+    kanji = "勉強は難しいです。"
+    hiragana = "べんきょうはむずかしいです。"
+    romaji = "benkyou ha muzukashii desu."
+    english = "Studying is difficult."
+
+[[activities]]
+id = "n5-78-bad-builder"
+type = "sentence_builder"
+prompt = 'Build "I think it is bad."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "悪いと思います。"
+  hiragana = "わるいとおもいます。"
+  romaji = "warui to omoi masu."
+  english = "I think it is bad."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "悪いと"
+    hiragana = "わるいと"
+    romaji = "warui to"
+    english = "bad (that)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "思います。"
+    hiragana = "おもいます。"
+    romaji = "omoi masu."
+    english = "think."
+
+[[activities]]
+id = "n5-78-good-particle"
+type = "particle_sniper"
+prompt = 'Choose the correct particle for "I think it is good."'
+
+  [activities.target]
+  kanji = "いいと思います。"
+  hiragana = "いいとおもいます。"
+  romaji = "iito omoi masu."
+  english = "I think it is good."
+
+  [activities.beforeGap]
+  kanji = "いい"
+  hiragana = "いい"
+  romaji = "ii"
+  english = "good"
+
+  [activities.afterGap]
+  kanji = "と思います。"
+  hiragana = "とおもいます。"
+  romaji = "to omoi masu."
+  english = "think that."
+
+  [[activities.choices]]
+  id = "n5-78-p3-0"
+  particle = "と"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "と (to) is the quotation particle used with (思います)."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-78-p3-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) is a subject marker."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-78-p3-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) is an object marker."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-78-opinion-choice"
+type = "multiple_choice"
+prompt = 'Which one means "I think it is easy"?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "簡単だと思います。"
+    hiragana = "かんたんだとおもいます。"
+    romaji = "kantan dato omoi masu."
+    english = "I think it is easy."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Missing (だ) for the な-adjective."
+
+    [activities.options.choice]
+    kanji = "簡単と思います。"
+    hiragana = "かんたんとおもいます。"
+    romaji = "kantan to omoi masu."
+    english = "I think it is easy."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is a statement."
+
+    [activities.options.choice]
+    kanji = "簡単です。"
+    hiragana = "かんたんです。"
+    romaji = "kantan desu."
+    english = "It is easy."
+
+[[grammarDetails]]
+pattern = "(Plain Form) + と思います"
+meaning = "I think that ~."
+
+  [grammarDetails.example]
+  kanji = "面白いと思います。"
+  hiragana = "おもしろいとおもいます。"
+  romaji = "omoshiroi to omoi masu."
+  english = "I think it is interesting."
+
+[[practiceLines]]
+kanji = "いいと思います。"
+hiragana = "いいとおもいます。"
+romaji = "iito omoi masu."
+english = "I think it is good."
+
+[[practiceLines]]
+kanji = "悪いと思います。"
+hiragana = "わるいとおもいます。"
+romaji = "warui to omoi masu."
+english = "I think it is bad."
+
+[[practiceLines]]
+kanji = "面白いと思います。"
+hiragana = "おもしろいとおもいます。"
+romaji = "omoshiroi to omoi masu."
+english = "I think it is interesting."
+
+[[practiceLines]]
+kanji = "難しいと思います。"
+hiragana = "むずかしいとおもいます。"
+romaji = "muzukashii to omoi masu."
+english = "I think it is difficult."
+
+[[practiceLines]]
+kanji = "簡単だと思います。"
+hiragana = "かんたんだとおもいます。"
+romaji = "kantan dato omoi masu."
+english = "I think it is easy."
+
+[[practiceLines]]
+kanji = "便利だと思います。"
+hiragana = "べんりだとおもいます。"
+romaji = "benri dato omoi masu."
+english = "I think it is convenient."
+
+[[practiceLines]]
+kanji = "日本語は面白いと思います。"
+hiragana = "にほんごはおもしろいとおもいます。"
+romaji = "nihongo ha omoshiroi to omoi masu."
+english = "I think Japanese is interesting."
+
+[[practiceLines]]
+kanji = "勉強は難しいと思います。"
+hiragana = "べんきょうはむずかしいとおもいます。"
+romaji = "benkyou ha muzukashii to omoi masu."
+english = "I think studying is difficult."
+
+[[practiceLines]]
+kanji = "このアプリは便利だと思います。"
+hiragana = "このあぷりはべんりだとおもいます。"
+romaji = "kono apuri ha benri dato omoi masu."
+english = "I think this app is convenient."
+
+[[practiceLines]]
+kanji = "日本語は簡単だと思います。"
+hiragana = "にほんごはかんたんだとおもいます。"
+romaji = "nihongo ha kantan dato omoi masu."
+english = "I think Japanese is easy."

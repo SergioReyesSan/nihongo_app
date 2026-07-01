@@ -1,0 +1,740 @@
+id = "N5-101"
+level = "N5"
+title = "Colors and Descriptions (色と形容詞)"
+scenario = "Describing objects by their color and basic qualities."
+canDoStatements = [
+  "Describe colors.",
+  "Use basic adjectives to describe objects."
+]
+culturalNotes = [
+  "Colors are a fundamental part of describing the world around you."
+]
+grammarPoints = [ "～は～です" ]
+
+[[vocabulary]]
+kanji = "赤"
+hiragana = "あか"
+romaji = "aka"
+english = "red"
+
+[[vocabulary]]
+kanji = "青"
+hiragana = "あお"
+romaji = "ao"
+english = "blue"
+
+[[vocabulary]]
+kanji = "白"
+hiragana = "しろ"
+romaji = "shiro"
+english = "white"
+
+[[vocabulary]]
+kanji = "黒"
+hiragana = "くろ"
+romaji = "kuro"
+english = "black"
+
+[[vocabulary]]
+kanji = "大きい"
+hiragana = "おおきい"
+romaji = "ookii"
+english = "big"
+
+[[vocabulary]]
+kanji = "小さい"
+hiragana = "ちいさい"
+romaji = "chiisai"
+english = "small"
+
+[[vocabulary]]
+kanji = "新しい"
+hiragana = "あたらしい"
+romaji = "atarashii"
+english = "new"
+
+[[vocabulary]]
+kanji = "古い"
+hiragana = "ふるい"
+romaji = "furui"
+english = "old"
+
+[[vocabulary]]
+kanji = "黄色"
+hiragana = "きいろ"
+romaji = "kiiro"
+english = "yellow"
+
+[[vocabulary]]
+kanji = "緑"
+hiragana = "みどり"
+romaji = "midori"
+english = "green"
+
+[[vocabulary]]
+kanji = "紫"
+hiragana = "むらさき"
+romaji = "murasaki"
+english = "purple"
+
+[[vocabulary]]
+kanji = "茶色"
+hiragana = "ちゃいろ"
+romaji = "chairo"
+english = "brown"
+
+[[vocabulary]]
+kanji = "美味しい"
+hiragana = "おいしい"
+romaji = "oishii"
+english = "delicious"
+
+[[vocabulary]]
+kanji = "良い"
+hiragana = "よい"
+romaji = "yoi"
+english = "good"
+
+[[vocabulary]]
+kanji = "悪い"
+hiragana = "わるい"
+romaji = "warui"
+english = "bad"
+
+[[vocabulary]]
+kanji = "暑い"
+hiragana = "あつい"
+romaji = "atsui"
+english = "hot"
+
+[[vocabulary]]
+kanji = "寒い"
+hiragana = "さむい"
+romaji = "samui"
+english = "cold"
+
+[[vocabulary]]
+kanji = "犬"
+hiragana = "いぬ"
+romaji = "inu"
+english = "dog"
+
+[[vocabulary]]
+kanji = "猫"
+hiragana = "ねこ"
+romaji = "neko"
+english = "cat"
+
+[[vocabulary]]
+kanji = "りんご"
+hiragana = "りんご"
+romaji = "ringo"
+english = "apple"
+
+[[vocabulary]]
+kanji = "今日"
+hiragana = "きょう"
+romaji = "kyou"
+english = "today"
+
+[[activities]]
+id = "n5-101-color-choice"
+type = "multiple_choice"
+prompt = 'How do you say "blue" in Japanese?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct! 青 (ao) is blue."
+
+    [activities.options.choice]
+    kanji = "青"
+    hiragana = "あお"
+    romaji = "ao"
+    english = "blue"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. 赤 (aka) is red."
+
+    [activities.options.choice]
+    kanji = "赤"
+    hiragana = "あか"
+    romaji = "aka"
+    english = "red"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. 白 (shiro) is white."
+
+    [activities.options.choice]
+    kanji = "白"
+    hiragana = "しろ"
+    romaji = "shiro"
+    english = "white"
+
+[[activities]]
+id = "n5-101-old-book-builder"
+type = "sentence_builder"
+prompt = "Build_  This book is old."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "この本は古いです。"
+  hiragana = "このほんはふるいです。"
+  romaji = "kono hon ha furui desu."
+  english = "This book is old."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "この本は"
+    hiragana = "このほんは"
+    romaji = "kono hon ha"
+    english = "this book is"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "古いです。"
+    hiragana = "ふるいです。"
+    romaji = "furui desu."
+    english = "old."
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "新しいです。"
+    hiragana = "あたらしいです。"
+    romaji = "atarashii desu."
+    english = "is new."
+
+[[activities]]
+id = "n5-101-car-color-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for color description."
+
+  [activities.target]
+  kanji = "車は赤いです。"
+  hiragana = "くるまはあかいです。"
+  romaji = "kuruma ha akai desu."
+  english = "The car is red."
+
+  [activities.beforeGap]
+  kanji = "車"
+  hiragana = "くるま"
+  romaji = "kuruma"
+  english = "car"
+
+  [activities.afterGap]
+  kanji = "赤いです。"
+  hiragana = "あかいです。"
+  romaji = "akai desu."
+  english = "is red."
+
+  [[activities.choices]]
+  id = "n5-101-car-color-particle-choice-0"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "は marks the topic (the car)."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-101-car-color-particle-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を marks a direct object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-101-car-color-particle-choice-2"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject, but は is more natural for topic description here."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-101-big-small-choice"
+type = "multiple_choice"
+prompt = 'Choose the word for "big".'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct! 大きい (ookii) is big."
+
+    [activities.options.choice]
+    kanji = "大きい"
+    hiragana = "おおきい"
+    romaji = "ookii"
+    english = "big"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect. 小さい (chiisai) is small."
+
+    [activities.options.choice]
+    kanji = "小さい"
+    hiragana = "ちいさい"
+    romaji = "chiisai"
+    english = "small"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. 新しい (atarashii) is new."
+
+    [activities.options.choice]
+    kanji = "新しい"
+    hiragana = "あたらしい"
+    romaji = "atarashii"
+    english = "new"
+
+[[activities]]
+id = "n5-101-apple-color-builder"
+type = "sentence_builder"
+prompt = 'Build_ the sentence "The apple is red."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "りんごは赤いです。"
+  hiragana = "りんごはあかいです。"
+  romaji = "ringoha akai desu."
+  english = "The apple is red."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "りんごは"
+    hiragana = "りんごは"
+    romaji = "ringoha"
+    english = "the apple is"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "赤いです。"
+    hiragana = "あかいです。"
+    romaji = "akai desu."
+    english = "red."
+
+[[activities]]
+id = "n5-101-cat-color-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that says "The cat is white."'
+
+  [[activities.options]]
+  id = "n5-101-cat-white-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "猫は白いです。"
+    hiragana = "ねこはしろいです。"
+    romaji = "neko ha shiroi desu."
+    english = "The cat is white."
+
+  [[activities.options]]
+  id = "n5-101-cat-white-distractor-1"
+  isCorrect = false
+  feedback = "Incorrect color."
+
+    [activities.options.choice]
+    kanji = "猫は青いです。"
+    hiragana = "ねこはあおいです。"
+    romaji = "neko ha aoi desu."
+    english = "The cat is blue."
+
+  [[activities.options]]
+  id = "n5-101-cat-white-distractor-2"
+  isCorrect = false
+  feedback = "This describes size, not color."
+
+    [activities.options.choice]
+    kanji = "猫は小さいです。"
+    hiragana = "ねこはちいさいです。"
+    romaji = "neko ha chiisai desu."
+    english = "The cat is small."
+
+[[activities]]
+id = "n5-101-dog-color-builder"
+type = "sentence_builder"
+prompt = 'Build_ the sentence "The dog is black."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "犬は黒いです。"
+  hiragana = "いぬはくろいです。"
+  romaji = "inu ha kuroi desu."
+  english = "The dog is black."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "犬は"
+    hiragana = "いぬは"
+    romaji = "inu ha"
+    english = "the dog is"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "黒いです。"
+    hiragana = "くろいです。"
+    romaji = "kuroi desu."
+    english = "black."
+
+[[activities]]
+id = "n5-101-book-new-choice"
+type = "multiple_choice"
+prompt = 'Which one says "The book is new"?'
+
+  [[activities.options]]
+  id = "n5-101-book-new-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "本は新しいです。"
+    hiragana = "ほんはあたらしいです。"
+    romaji = "hon ha atarashii desu."
+    english = "The book is new."
+
+  [[activities.options]]
+  id = "n5-101-book-new-distractor-1"
+  isCorrect = false
+  feedback = "This says the book is old."
+
+    [activities.options.choice]
+    kanji = "本は古いです。"
+    hiragana = "ほんはふるいです。"
+    romaji = "hon ha furui desu."
+    english = "The book is old."
+
+  [[activities.options]]
+  id = "n5-101-book-new-distractor-2"
+  isCorrect = false
+  feedback = "This says the book is small."
+
+    [activities.options.choice]
+    kanji = "本は小さいです。"
+    hiragana = "ほんはちいさいです。"
+    romaji = "hon ha chiisai desu."
+    english = "The book is small."
+
+[[activities]]
+id = "n5-101-car-old-builder"
+type = "sentence_builder"
+prompt = 'Build_ the sentence "The car is old."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "車は古いです。"
+  hiragana = "くるまはふるいです。"
+  romaji = "kuruma ha furui desu."
+  english = "The car is old."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "車は"
+    hiragana = "くるまは"
+    romaji = "kuruma ha"
+    english = "the car is"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "古いです。"
+    hiragana = "ふるいです。"
+    romaji = "furui desu."
+    english = "old."
+
+[[activities]]
+id = "n5-101-tea-delicious-choice"
+type = "multiple_choice"
+prompt = 'Choose "The tea is delicious."'
+
+  [[activities.options]]
+  id = "n5-101-tea-delicious-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "お茶は美味しいです。"
+    hiragana = "おちゃはおいしいです。"
+    romaji = "o cha ha oishii desu."
+    english = "The tea is delicious."
+
+  [[activities.options]]
+  id = "n5-101-tea-delicious-distractor-1"
+  isCorrect = false
+  feedback = "This says the tea is bad."
+
+    [activities.options.choice]
+    kanji = "お茶は悪いです。"
+    hiragana = "おちゃはわるいです。"
+    romaji = "o cha ha warui desu."
+    english = "The tea is bad."
+
+  [[activities.options]]
+  id = "n5-101-tea-delicious-distractor-2"
+  isCorrect = false
+  feedback = "This says the tea is new."
+
+    [activities.options.choice]
+    kanji = "お茶は新しいです。"
+    hiragana = "おちゃはあたらしいです。"
+    romaji = "o cha ha atarashii desu."
+    english = "The tea is new."
+
+[[activities]]
+id = "n5-101-weather-hot-choice"
+type = "multiple_choice"
+prompt = 'Which one says "It is hot today"?'
+
+  [[activities.options]]
+  id = "n5-101-weather-hot-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "今日は暑いです。"
+    hiragana = "きょうはあついです。"
+    romaji = "konnichiha atsui desu."
+    english = "It is hot today."
+
+  [[activities.options]]
+  id = "n5-101-weather-hot-distractor-1"
+  isCorrect = false
+  feedback = "This says it is cold."
+
+    [activities.options.choice]
+    kanji = "今日は寒いです。"
+    hiragana = "きょうはさむいです。"
+    romaji = "konnichiha samui desu."
+    english = "It is cold today."
+
+  [[activities.options]]
+  id = "n5-101-weather-hot-distractor-2"
+  isCorrect = false
+  feedback = "This doesn't make much sense for weather."
+
+    [activities.options.choice]
+    kanji = "今日は青いです。"
+    hiragana = "きょうはあおいです。"
+    romaji = "konnichiha aoi desu."
+    english = "Today is blue."
+
+[[activities]]
+id = "n5-101-weather-cold-choice"
+type = "multiple_choice"
+prompt = 'Choose "It is cold today."'
+
+  [[activities.options]]
+  id = "n5-101-weather-cold-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "今日は寒いです。"
+    hiragana = "きょうはさむいです。"
+    romaji = "konnichiha samui desu."
+    english = "It is cold today."
+
+  [[activities.options]]
+  id = "n5-101-weather-cold-distractor-1"
+  isCorrect = false
+  feedback = "This says it is hot."
+
+    [activities.options.choice]
+    kanji = "今日は暑いです。"
+    hiragana = "きょうはあついです。"
+    romaji = "konnichiha atsui desu."
+    english = "It is hot today."
+
+  [[activities.options]]
+  id = "n5-101-weather-cold-distractor-2"
+  isCorrect = false
+  feedback = "This doesn't make much sense."
+
+    [activities.options.choice]
+    kanji = "今日は美味しいです。"
+    hiragana = "きょうはおいしいです。"
+    romaji = "konnichiha oishii desu."
+    english = "Today is delicious."
+
+[[activities]]
+id = "n5-101-yellow-choice"
+type = "multiple_choice"
+prompt = 'How do you say "yellow" in Japanese?'
+
+  [[activities.options]]
+  id = "n5-101-yellow-correct"
+  isCorrect = true
+  feedback = "Correct! 黄色 (kiiro) is yellow."
+
+    [activities.options.choice]
+    kanji = "黄色"
+    hiragana = "きいろ"
+    romaji = "kiiro"
+    english = "yellow"
+
+  [[activities.options]]
+  id = "n5-101-yellow-distractor-1"
+  isCorrect = false
+  feedback = "Incorrect. 青 (ao) is blue."
+
+    [activities.options.choice]
+    kanji = "青"
+    hiragana = "あお"
+    romaji = "ao"
+    english = "blue"
+
+  [[activities.options]]
+  id = "n5-101-yellow-distractor-2"
+  isCorrect = false
+  feedback = "Incorrect. 赤 (aka) is red."
+
+    [activities.options.choice]
+    kanji = "赤"
+    hiragana = "あか"
+    romaji = "aka"
+    english = "red"
+
+[[activities]]
+id = "n5-101-green-choice"
+type = "multiple_choice"
+prompt = 'How do you say "green" in Japanese?'
+
+  [[activities.options]]
+  id = "n5-101-green-correct"
+  isCorrect = true
+  feedback = "Correct! 緑 (midori) is green."
+
+    [activities.options.choice]
+    kanji = "緑"
+    hiragana = "みどり"
+    romaji = "midori"
+    english = "green"
+
+  [[activities.options]]
+  id = "n5-101-green-distractor-1"
+  isCorrect = false
+  feedback = "Incorrect. 紫 (murasaki) is purple."
+
+    [activities.options.choice]
+    kanji = "紫"
+    hiragana = "むらさき"
+    romaji = "murasaki"
+    english = "purple"
+
+  [[activities.options]]
+  id = "n5-101-green-distractor-2"
+  isCorrect = false
+  feedback = "Incorrect. 茶色 (chairo) is brown."
+
+    [activities.options.choice]
+    kanji = "茶色"
+    hiragana = "ちゃいろ"
+    romaji = "chairo"
+    english = "brown"
+
+[[grammarDetails]]
+pattern = "～は～です"
+meaning = "X is Y."
+
+  [grammarDetails.example]
+  kanji = "本は赤いです。"
+  hiragana = "ほんはあかいです。"
+  romaji = "hon ha akai desu."
+  english = "The book is red."
+
+[[grammarDetails]]
+pattern = "～は～です"
+meaning = "X is Y (adjective)."
+
+  [grammarDetails.example]
+  kanji = "車は新しいです。"
+  hiragana = "くるまはあたらしいです。"
+  romaji = "kuruma ha atarashii desu."
+  english = "The car is new."
+
+[[practiceLines]]
+kanji = "空は青いです。"
+hiragana = "そらはあおいです。"
+romaji = "sora ha aoi desu."
+english = "The sky is blue."
+
+[[practiceLines]]
+kanji = "猫は白いです。"
+hiragana = "ねこはしろいです。"
+romaji = "neko ha shiroi desu."
+english = "The cat is white."
+
+[[practiceLines]]
+kanji = "りんごは赤いです。"
+hiragana = "りんごはあかいです。"
+romaji = "ringoha akai desu."
+english = "The apple is red."
+
+[[practiceLines]]
+kanji = "犬は黒いです。"
+hiragana = "いぬはくろいです。"
+romaji = "inu ha kuroi desu."
+english = "The dog is black."
+
+[[practiceLines]]
+kanji = "本は新しいです。"
+hiragana = "ほんはあたらしいです。"
+romaji = "hon ha atarashii desu."
+english = "The book is new."
+
+[[practiceLines]]
+kanji = "車は古いです。"
+hiragana = "くるまはふるいです。"
+romaji = "kuruma ha furui desu."
+english = "The car is old."
+
+[[practiceLines]]
+kanji = "お茶は美味しいです。"
+hiragana = "おちゃはおいしいです。"
+romaji = "o cha ha oishii desu."
+english = "The tea is delicious."
+
+[[practiceLines]]
+kanji = "今日は寒いです。"
+hiragana = "きょうはさむいです。"
+romaji = "konnichiha samui desu."
+english = "Today is cold."
+
+[[practiceLines]]
+kanji = "今日は暑いです。"
+hiragana = "きょうはあついです。"
+romaji = "konnichiha atsui desu."
+english = "Today is hot."
+
+[[practiceLines]]
+kanji = "猫は大きいです。"
+hiragana = "ねこはおおきいです。"
+romaji = "neko ha ookii desu."
+english = "The cat is big."

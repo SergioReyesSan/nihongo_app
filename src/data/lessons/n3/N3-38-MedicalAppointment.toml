@@ -1,0 +1,495 @@
+id = "N3-38"
+level = "N3"
+title = "Understanding Medical Appointments (医療機関の予約)"
+scenario = "A learner is scheduling a medical appointment with a doctor or clinic, discussing symptoms, insurance coverage, and appointment timing."
+canDoStatements = [
+  "Schedule a medical appointment with a doctor or clinic.",
+  "Explain symptoms and concerns to a medical professional.",
+  "Discuss insurance coverage and costs for medical treatment.",
+  "Ask questions about treatment options and follow-up care."
+]
+culturalNotes = [
+  "In Japan, medical appointments are typically scheduled in advance, often with specific timing requirements.",
+  "It's common to have a family member or friend accompany you to appointments for support.",
+  "Medical professionals often use formal language and take time to explain procedures."
+]
+grammarPoints = [ "～てはいけません", "～てはいけない", "～てはならない" ]
+
+[[vocabulary]]
+kanji = "医療機関"
+hiragana = "いりょうきかん"
+romaji = "tbd"
+english = "medical institution"
+
+[[vocabulary]]
+kanji = "予約"
+hiragana = "よやく"
+romaji = "tbd"
+english = "reservation"
+
+[[vocabulary]]
+kanji = "症状"
+hiragana = "しょうじょう"
+romaji = "tbd"
+english = "symptoms"
+
+[[vocabulary]]
+kanji = "診察"
+hiragana = "しんさつ"
+romaji = "tbd"
+english = "examination"
+
+[[vocabulary]]
+kanji = "薬"
+hiragana = "くすり"
+romaji = "tbd"
+english = "medicine"
+
+[[vocabulary]]
+kanji = "保険"
+hiragana = "ほけん"
+romaji = "tbd"
+english = "insurance"
+
+[[vocabulary]]
+kanji = "費用"
+hiragana = "ひよう"
+romaji = "tbd"
+english = "cost, fee"
+
+[[vocabulary]]
+kanji = "休診"
+hiragana = "きゅうしん"
+romaji = "tbd"
+english = "day off from work"
+
+[[vocabulary]]
+kanji = "病院"
+hiragana = "びょういん"
+romaji = "tbd"
+english = "hospital"
+
+[[vocabulary]]
+kanji = "医師"
+hiragana = "いし"
+romaji = "tbd"
+english = "doctor"
+
+[[vocabulary]]
+kanji = "クリニック"
+hiragana = "くりにっく"
+romaji = "tbd"
+english = "clinic"
+
+[[vocabulary]]
+kanji = "連絡"
+hiragana = "れんらく"
+romaji = "tbd"
+english = "contact"
+
+[[vocabulary]]
+kanji = "対応"
+hiragana = "たいおう"
+romaji = "tbd"
+english = "response"
+
+[[vocabulary]]
+kanji = "帰宅"
+hiragana = "きたく"
+romaji = "tbd"
+english = "returning home"
+
+[[vocabulary]]
+kanji = "終了"
+hiragana = "しゅうりょう"
+romaji = "tbd"
+english = "ending"
+
+[[activities]]
+id = "n3-medical-appointment-builder-1"
+type = "sentence_builder"
+prompt = "Build_  You must not eat before the examination."
+solutionTokenIds = [ "n3-medical-appointment-1-1" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "食事は診察の前にはいけません。"
+  hiragana = "しょくじはしんさつのまえにはいけません。"
+  romaji = "tbd"
+  english = "You must not eat before the examination."
+
+  [[activities.tokens]]
+  id = "n3-medical-appointment-1-1"
+
+    [activities.tokens.line]
+    kanji = "食事は診察の前にはいけません。"
+    hiragana = "しょくじはしんさつのまえにはいけません。"
+    romaji = "tbd"
+    english = "You must not eat before the examination"
+
+  [[activities.tokens]]
+  id = "n3-medical-appointment-1-2"
+
+    [activities.tokens.line]
+    kanji = "食事は診察の前にはいけない。"
+    hiragana = "しょくじはしんさつのまえにはいけない。"
+    romaji = "tbd"
+    english = "You must not eat before the examination"
+
+  [[activities.tokens]]
+  id = "n3-medical-appointment-1-3"
+
+    [activities.tokens.line]
+    kanji = "食事は診察の前にはならない。"
+    hiragana = "しょくじはしんさつのまえにはならない。"
+    romaji = "tbd"
+    english = "You must not eat before the examination"
+
+  [[activities.tokens]]
+  id = "n3-medical-appointment-1-x"
+
+    [activities.tokens.line]
+    kanji = "食事をする"
+    hiragana = "しょくじをする"
+    romaji = "tbd"
+    english = "to eat"
+
+[[activities]]
+id = "n3-medical-appointment-builder-2"
+type = "sentence_builder"
+prompt = "Build_  Please explain the symptoms."
+solutionTokenIds = [ "n3-medical-appointment-2-1" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "症状を説明してください。"
+  hiragana = "しょうじょうをせつめいしてください。"
+  romaji = "tbd"
+  english = "Please explain the symptoms."
+
+  [[activities.tokens]]
+  id = "n3-medical-appointment-2-1"
+
+    [activities.tokens.line]
+    kanji = "症状を説明してください。"
+    hiragana = "しょうじょうをせつめいしてください。"
+    romaji = "tbd"
+    english = "Please explain the symptoms"
+
+  [[activities.tokens]]
+  id = "n3-medical-appointment-2-2"
+
+    [activities.tokens.line]
+    kanji = "症状を知らせる"
+    hiragana = "しょうじょうをしらせる"
+    romaji = "tbd"
+    english = "to tell about symptoms"
+
+  [[activities.tokens]]
+  id = "n3-medical-appointment-2-3"
+
+    [activities.tokens.line]
+    kanji = "症状を聞く"
+    hiragana = "しょうじょうをきく"
+    romaji = "tbd"
+    english = "to ask about symptoms"
+
+  [[activities.tokens]]
+  id = "n3-medical-appointment-2-x"
+
+    [activities.tokens.line]
+    kanji = "症状を変える"
+    hiragana = "しょうじょうをかえる"
+    romaji = "tbd"
+    english = "to change symptoms"
+
+[[activities]]
+id = "n3-medical-appointment-particle-1"
+type = "particle_sniper"
+prompt = 'Choose the particle for the object of "to eat".'
+
+  [activities.target]
+  kanji = "食事は診察の前にはいけません。"
+  hiragana = "しょくじはしんさつのまえにはいけません。"
+  romaji = "tbd"
+  english = "You must not eat before the examination."
+
+  [activities.beforeGap]
+  kanji = "食事"
+  hiragana = "しょくじ"
+  romaji = "tbd"
+  english = "food"
+
+  [activities.afterGap]
+  kanji = "は診察の前にはいけません。"
+  hiragana = "はしんさつのまえにはいけません。"
+  romaji = "tbd"
+  english = "before the examination"
+
+  [[activities.choices]]
+  id = "n3-medical-appointment-particle-1-choice-0"
+  particle = "は"
+  romaji = "wa"
+  isCorrect = true
+  explanation = "は marks the topic of the sentence."
+  feedback = "Correct. は marks the topic (food)."
+
+  [[activities.choices]]
+  id = "n3-medical-appointment-particle-1-choice-1"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = false
+  explanation = "を would mark the direct object, but here we're marking the topic."
+  feedback = "This marks the direct object, not the topic."
+
+  [[activities.choices]]
+  id = "n3-medical-appointment-particle-1-choice-2"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が would mark the subject, but here we're marking the topic."
+  feedback = "This marks the subject, not the topic."
+
+[[activities]]
+id = "n3-medical-appointment-particle-2"
+type = "particle_sniper"
+prompt = "Choose the particle for the time."
+
+  [activities.target]
+  kanji = "食事は診察の前にはいけません。"
+  hiragana = "しょくじはしんさつのまえにはいけません。"
+  romaji = "tbd"
+  english = "You must not eat before the examination."
+
+  [activities.beforeGap]
+  kanji = "食事は診察の前"
+  hiragana = "しょくじはしんさつのまえ"
+  romaji = "tbd"
+  english = "before the examination"
+
+  [activities.afterGap]
+  kanji = "にはいけません。"
+  hiragana = "にはいけません。"
+  romaji = "tbd"
+  english = "you must not eat"
+
+  [[activities.choices]]
+  id = "n3-medical-appointment-particle-2-choice-0"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = true
+  explanation = "に marks the time when the prohibition occurs."
+  feedback = "Correct. に marks the time when the prohibition occurs."
+
+  [[activities.choices]]
+  id = "n3-medical-appointment-particle-2-choice-1"
+  particle = "で"
+  romaji = "de"
+  isCorrect = false
+  explanation = "で would mark a place or means, not a time."
+  feedback = "This marks a place or means, not time."
+
+  [[activities.choices]]
+  id = "n3-medical-appointment-particle-2-choice-2"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が would mark the subject, but here we're marking the time."
+  feedback = "This marks the subject, not the time."
+
+[[activities]]
+id = "n3-medical-appointment-choice-1"
+type = "multiple_choice"
+prompt = 'Choose the natural way to say "You must not eat before the examination."'
+
+  [[activities.options]]
+  id = "n3-medical-appointment-choice-1-correct"
+  isCorrect = true
+  feedback = "Correct. This expresses a strong prohibition."
+
+    [activities.options.choice]
+    kanji = "食事は診察の前にはいけません。"
+    hiragana = "しょくじはしんさつのまえにはいけません。"
+    romaji = "tbd"
+    english = "You must not eat before the examination."
+
+  [[activities.options]]
+  id = "n3-medical-appointment-choice-1-distractor-1"
+  isCorrect = false
+  feedback = "This is similar but uses a slightly less formal structure."
+
+    [activities.options.choice]
+    kanji = "食事は診察の前にはいけない。"
+    hiragana = "しょくじはしんさつのまえにはいけない。"
+    romaji = "tbd"
+    english = "You must not eat before the examination."
+
+  [[activities.options]]
+  id = "n3-medical-appointment-choice-1-distractor-2"
+  isCorrect = false
+  feedback = "This is grammatically incorrect for expressing prohibition."
+
+    [activities.options.choice]
+    kanji = "食事は診察の前にはならない。"
+    hiragana = "しょくじはしんさつのまえにはならない。"
+    romaji = "tbd"
+    english = "You must not eat before the examination."
+
+  [activities.listeningCue]
+  kanji = "食事は診察の前にはいけません。"
+  hiragana = "しょくじはしんさつのまえにはいけません。"
+  romaji = "tbd"
+  english = "You must not eat before the examination."
+
+[[activities]]
+id = "n3-medical-appointment-choice-2"
+type = "multiple_choice"
+prompt = 'Choose the natural way to say "Please explain the symptoms."'
+
+  [[activities.options]]
+  id = "n3-medical-appointment-choice-2-correct"
+  isCorrect = true
+  feedback = "Correct. This is a polite request to explain symptoms."
+
+    [activities.options.choice]
+    kanji = "症状を説明してください。"
+    hiragana = "しょうじょうをせつめいしてください。"
+    romaji = "tbd"
+    english = "Please explain the symptoms."
+
+  [[activities.options]]
+  id = "n3-medical-appointment-choice-2-distractor-1"
+  isCorrect = false
+  feedback = "This is a different verb (to ask) rather than explain."
+
+    [activities.options.choice]
+    kanji = "症状を聞く"
+    hiragana = "しょうじょうをきく"
+    romaji = "tbd"
+    english = "to ask about symptoms"
+
+  [[activities.options]]
+  id = "n3-medical-appointment-choice-2-distractor-2"
+  isCorrect = false
+  feedback = "This expresses telling rather than explaining."
+
+    [activities.options.choice]
+    kanji = "症状を知らせる"
+    hiragana = "しょうじょうをしらせる"
+    romaji = "tbd"
+    english = "to tell about symptoms"
+
+  [activities.listeningCue]
+  kanji = "症状を説明してください。"
+  hiragana = "しょうじょうをせつめいしてください。"
+  romaji = "tbd"
+  english = "Please explain the symptoms."
+
+[[activities]]
+id = "n3-medical-appointment-dialogue"
+type = "dialogue_branch"
+prompt = "Discussing medical appointment details with a clinic"
+openingNodeId = ""
+nodes = [ ]
+
+[[grammarDetails]]
+pattern = "～てはいけません"
+meaning = "Must not do something; prohibition"
+
+  [grammarDetails.example]
+  kanji = "食事は診察の前にはいけません。"
+  hiragana = "しょくじはしんさつのまえにはいけません。"
+  romaji = "tbd"
+  english = "You must not eat before the examination."
+
+[[grammarDetails]]
+pattern = "～てはいけない"
+meaning = "It's not allowed to do something; prohibition"
+
+  [grammarDetails.example]
+  kanji = "服用は指示に従ってはいけない。"
+  hiragana = "ふくようはしじにしたがってはいけない。"
+  romaji = "tbd"
+  english = "You must not take medication according to the instructions."
+
+[[grammarDetails]]
+pattern = "～てはならない"
+meaning = "It is not permitted to do something; strong prohibition"
+
+  [grammarDetails.example]
+  kanji = "服は診察室に入るのはしてはならない。"
+  hiragana = "ふくはしんさつしつにいるのはしてはならない。"
+  romaji = "tbd"
+  english = "It is not permitted to enter the examination room wearing clothes."
+
+[[practiceLines]]
+kanji = "食事は診察の前にはいけません。"
+hiragana = "しょくじはしんさつのまえにはいけません。"
+romaji = "tbd"
+english = "You must not eat before the examination."
+
+[[practiceLines]]
+kanji = "服用は指示に従ってはいけない。"
+hiragana = "ふくようはしじにしたがってはいけない。"
+romaji = "tbd"
+english = "You must not take medication according to the instructions."
+
+[[practiceLines]]
+kanji = "服は診察室に入るのはしてはならない。"
+hiragana = "ふくはしんさつしつにいるのはしてはならない。"
+romaji = "tbd"
+english = "It is not permitted to enter the examination room wearing clothes."
+
+[[practiceLines]]
+kanji = "症状を説明してください。"
+hiragana = "しょうじょうをせつめいしてください。"
+romaji = "tbd"
+english = "Please explain the symptoms."
+
+[[practiceLines]]
+kanji = "保険の適用範囲を教えてください。"
+hiragana = "ほけんの适用はんいをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the scope of insurance coverage."
+
+[[practiceLines]]
+kanji = "医療機関の予約が可能です。"
+hiragana = "いりょうきかんのよやくができます。"
+romaji = "tbd"
+english = "Medical institution reservation is possible."
+
+[[practiceLines]]
+kanji = "診察の時間は15分間です。"
+hiragana = "しんさつのじかんは15ふんかんです。"
+romaji = "tbd"
+english = "The examination time is 15 minutes."
+
+[[practiceLines]]
+kanji = "薬を飲むのは指示に従ってください。"
+hiragana = "くすりをのむのはしじにしたがってください。"
+romaji = "tbd"
+english = "Please follow the instructions when taking medicine."
+
+[[practiceLines]]
+kanji = "連絡は電話でお願いします。"
+hiragana = "れんらくはでんわでおねがいします。"
+romaji = "tbd"
+english = "Please contact by phone."
+
+[[practiceLines]]
+kanji = "対応できる範囲について説明します。"
+hiragana = "たいおうできるはんいについてせつめいします。"
+romaji = "tbd"
+english = "I will explain the scope that can be responded to."
+
+[[practiceLines]]
+kanji = "休診の日程を確認してください。"
+hiragana = "きゅうしんのにちていをかくにんしてください。"
+romaji = "tbd"
+english = "Please check the days off schedule."
+
+[[practiceLines]]
+kanji = "終了の時間は午後5時です。"
+hiragana = "しゅうりょうのじかんはごご5じです。"
+romaji = "tbd"
+english = "The end time is 5 PM."

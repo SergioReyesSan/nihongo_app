@@ -1,0 +1,702 @@
+id = "N3-33"
+level = "N3"
+title = "Making a Phone Call (電話をかける)"
+scenario = "A learner is making a phone call, asking for information, requesting services, and communicating with different people."
+canDoStatements = [
+  "Make a phone call to someone.",
+  "Ask for information or assistance over the phone.",
+  "Request specific services or actions.",
+  "Communicate politely during a phone conversation.",
+  "Follow up on phone calls or requests."
+]
+culturalNotes = [
+  "In Japan, people often use polite language during phone conversations.",
+  "It's common to identify yourself at the beginning of a phone call.",
+  "People may ask for the caller's name and purpose of the call.",
+  "Phone etiquette includes speaking clearly and politely.",
+  "It's polite to wait for the other person to hang up."
+]
+
+[[vocabulary]]
+kanji = "電話"
+hiragana = "でんわ"
+romaji = "tbd"
+english = "phone call"
+
+[[vocabulary]]
+kanji = "電話番号"
+hiragana = "でんわばんごう"
+romaji = "tbd"
+english = "phone number"
+
+[[vocabulary]]
+kanji = "電話機"
+hiragana = "でんわき"
+romaji = "tbd"
+english = "telephone"
+
+[[vocabulary]]
+kanji = "かける"
+hiragana = "かける"
+romaji = "tbd"
+english = "to make a call"
+
+[[vocabulary]]
+kanji = "話す"
+hiragana = "はなす"
+romaji = "tbd"
+english = "to talk"
+
+[[vocabulary]]
+kanji = "聞く"
+hiragana = "きく"
+romaji = "tbd"
+english = "to listen"
+
+[[vocabulary]]
+kanji = "連絡"
+hiragana = "れんらく"
+romaji = "tbd"
+english = "contact"
+
+[[vocabulary]]
+kanji = "連絡先"
+hiragana = "れんらくさき"
+romaji = "tbd"
+english = "contact information"
+
+[[vocabulary]]
+kanji = "申し訳"
+hiragana = "もうしわけ"
+romaji = "tbd"
+english = "apology"
+
+[[vocabulary]]
+kanji = "申し訳ありません"
+hiragana = "もうしわけありません"
+romaji = "tbd"
+english = "I'm sorry (polite)"
+
+[[vocabulary]]
+kanji = "お願い"
+hiragana = "おねがい"
+romaji = "tbd"
+english = "please"
+
+[[vocabulary]]
+kanji = "お願いします"
+hiragana = "おねがいします"
+romaji = "tbd"
+english = "please (polite)"
+
+[[vocabulary]]
+kanji = "お疲れ様"
+hiragana = "おつかれさま"
+romaji = "tbd"
+english = "thank you for your work"
+
+[[vocabulary]]
+kanji = "お疲れ様です"
+hiragana = "おつかれさまです"
+romaji = "tbd"
+english = "thank you for your work (polite)"
+
+[[vocabulary]]
+kanji = "お邪魔します"
+hiragana = "おじゃまします"
+romaji = "tbd"
+english = "I'm disturbing you (polite)"
+
+[[activities]]
+id = "n3-33-phone-call-mc"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "After making a phone call, I talk."'
+
+  [[activities.options]]
+  id = "opt-correct"
+  isCorrect = true
+  feedback = "Correct. ～てから indicates sequence of actions."
+
+    [activities.options.choice]
+    kanji = "電話をかけてから、話します。"
+    hiragana = "でんわをかけてから、はなします。"
+    romaji = "tbd"
+    english = "After making a phone call, I talk."
+
+  [[activities.options]]
+  id = "opt-distractor-1"
+  isCorrect = false
+  feedback = "This is just a simple statement without showing the sequence."
+
+    [activities.options.choice]
+    kanji = "電話します。"
+    hiragana = "でんわします。"
+    romaji = "tbd"
+    english = "I make a phone call."
+
+  [[activities.options]]
+  id = "opt-distractor-2"
+  isCorrect = false
+  feedback = "This doesn't use the correct ～てから pattern."
+
+    [activities.options.choice]
+    kanji = "電話をかけます。"
+    hiragana = "でんわをかけます。"
+    romaji = "tbd"
+    english = "I make a phone call."
+
+[[activities]]
+id = "n3-33-phone-number-sb"
+type = "sentence_builder"
+prompt = 'Build a sentence meaning "Please tell me the phone number."'
+solutionTokenIds = [ "denwabangou-wo", "oshiete-kudasai" ]
+feedback = "Perfect! This uses the proper request pattern."
+
+  [activities.target]
+  kanji = "電話番号を教えてください。"
+  hiragana = "でんわばんごうをおしえてください。"
+  romaji = "tbd"
+  english = "Please tell me the phone number."
+
+  [[activities.tokens]]
+  id = "denwabangou-wo"
+
+    [activities.tokens.line]
+    kanji = "電話番号を"
+    hiragana = "でんわばんごうを"
+    romaji = "tbd"
+    english = "phone number (object)"
+
+  [[activities.tokens]]
+  id = "oshiete-kudasai"
+
+    [activities.tokens.line]
+    kanji = "教えてください"
+    hiragana = "おしえてください"
+    romaji = "tbd"
+    english = "please tell me"
+
+[[activities]]
+id = "n3-33-phone-prohibition-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Phone [gap] to listen)."
+
+  [activities.target]
+  kanji = "電話を聞いてはいけません。"
+  hiragana = "でんわをきいてはいけません。"
+  romaji = "tbd"
+  english = "You must not listen to the phone call."
+
+  [activities.beforeGap]
+  kanji = "電話"
+  hiragana = "でんわ"
+  romaji = "tbd"
+  english = "phone"
+
+  [activities.afterGap]
+  kanji = "を聞いてはいけません。"
+  hiragana = "をきいてはいけません。"
+  romaji = "tbd"
+  english = "listen to (forbidden)"
+
+  [[activities.choices]]
+  id = "n3-33-phone-prohibition-ps-choice-0"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object of the action."
+  feedback = "Correct! ～を is used for the object being listened to."
+
+  [[activities.choices]]
+  id = "n3-33-phone-prohibition-ps-choice-1"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is listening, not what is being listened to."
+
+  [[activities.choices]]
+  id = "n3-33-phone-prohibition-ps-choice-2"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に marks direction or target."
+  feedback = "Incorrect. に would indicate direction or target of the action."
+
+[[activities]]
+id = "n3-33-make-call-dialogue"
+type = "dialogue_branch"
+prompt = "You are making a phone call. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "電話をかけてから、話します。"
+    hiragana = "でんわをかけてから、はなします。"
+    romaji = "denwa wo kakete kara, hanasimasu."
+    english = "After making a phone call, I talk."
+
+    [[activities.nodes.choices]]
+    id = "choice-call"
+    feedback = "Good! You're making the call."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "電話します。"
+      hiragana = "でんわします。"
+      romaji = "denwa shimasu."
+      english = "I make a phone call."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+    [[activities.nodes.choices]]
+    id = "choice-please"
+    feedback = "Good! You're being polite."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "お願いします。"
+      hiragana = "おねがいします。"
+      romaji = "onegai shimasu."
+      english = "Please."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Person on phone"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "お疲れ様です。何かご用件でしょうか？"
+    hiragana = "おつかれさまです。なにかごようけんでしょうか？"
+    romaji = "otsukaresama desu. nanika goyouken deshou ka?"
+    english = "Thank you for your work. Is there anything I can help you with?"
+
+[[activities]]
+id = "n3-33-call-sequence-mc"
+type = "multiple_choice"
+prompt = "Which sentence correctly uses ～てから?"
+
+  [[activities.options]]
+  id = "opt-correct"
+  isCorrect = true
+  feedback = "Correct! ～てから indicates sequence of actions."
+
+    [activities.options.choice]
+    kanji = "電話をかけてから、話します。"
+    hiragana = "でんわをかけてから、はなします。"
+    romaji = "tbd"
+    english = "After making a phone call, I talk."
+
+  [[activities.options]]
+  id = "opt-distractor-1"
+  isCorrect = false
+  feedback = "This is just a simple statement without showing the sequence."
+
+    [activities.options.choice]
+    kanji = "電話します。"
+    hiragana = "でんわします。"
+    romaji = "tbd"
+    english = "I make a phone call."
+
+  [[activities.options]]
+  id = "opt-distractor-2"
+  isCorrect = false
+  feedback = "This doesn't use the correct ～てから pattern."
+
+    [activities.options.choice]
+    kanji = "電話をかけます。"
+    hiragana = "でんわをかけます。"
+    romaji = "tbd"
+    english = "I make a phone call."
+
+[[activities]]
+id = "n3-33-ask-phone-dialogue"
+type = "dialogue_branch"
+prompt = "You are asking about phone information. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "電話番号を教えてください。"
+    hiragana = "でんわばんごうをおしえてください。"
+    romaji = "denwabangou wo oshiete kudasai."
+    english = "Please tell me the phone number."
+
+    [[activities.nodes.choices]]
+    id = "choice-number"
+    feedback = "Good! You're asking for contact information."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "連絡先を教えてください。"
+      hiragana = "れんらくさきをおしえてください。"
+      romaji = "renrakusaki wo oshiete kudasai."
+      english = "Please tell me the contact information."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-time"
+    feedback = "Good! You're asking for calling instructions."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "電話のかけ方を教えてください。"
+      hiragana = "でんわのかけかたをおしえてください。"
+      romaji = "denwa no kakekata wo oshiete kudasai."
+      english = "Please tell me how to make a phone call."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Person on phone"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "電話番号は0120-123-456です。"
+    hiragana = "でんわばんごうは0120-123-456です。"
+    romaji = "denwabangou wa 0120-123-456 desu."
+    english = "The phone number is 0120-123-456."
+
+[[activities]]
+id = "n3-33-phone-sb"
+type = "sentence_builder"
+prompt = 'Build a sentence meaning "I make a phone call."'
+solutionTokenIds = [ "denwa-shimasu" ]
+feedback = "Perfect! This is the basic form for making a phone call."
+
+  [activities.target]
+  kanji = "電話します。"
+  hiragana = "でんわします。"
+  romaji = "tbd"
+  english = "I make a phone call."
+
+  [[activities.tokens]]
+  id = "denwa-shimasu"
+
+    [activities.tokens.line]
+    kanji = "電話します"
+    hiragana = "でんわします"
+    romaji = "tbd"
+    english = "I make a phone call"
+
+[[activities]]
+id = "n3-33-phone-reading-rm"
+type = "reading_matrix"
+prompt = "Match the terms with their descriptions."
+
+  [[activities.passage]]
+  kanji = "電話をかけてから、話します。"
+  hiragana = "でんわをかけてから、はなします。"
+  romaji = "tbd"
+  english = "After making a phone call, I talk."
+
+  [[activities.passage]]
+  kanji = "これも食べてもいいです。"
+  hiragana = "これもたべてもいいです。"
+  romaji = "tbd"
+  english = "It is okay to eat this too."
+
+  [[activities.passage]]
+  kanji = "電話を聞いてはいけません。"
+  hiragana = "でんわをきいてはいけません。"
+  romaji = "tbd"
+  english = "You must not listen to the phone call."
+
+  [[activities.passage]]
+  kanji = "電話番号を教えてください。"
+  hiragana = "でんわばんごうをおしえてください。"
+  romaji = "tbd"
+  english = "Please tell me the phone number."
+
+  [[activities.questions]]
+  id = "q-phone-call"
+  prompt = "Which term refers to making a phone call?"
+
+    [activities.questions.line]
+    kanji = "電話をかけてから、話します。"
+    hiragana = "でんわをかけてから、はなします。"
+    romaji = "tbd"
+    english = "After making a phone call, I talk."
+
+    [[activities.questions.options]]
+    id = "opt-phone-call"
+    isCorrect = true
+    feedback = "Correct! This refers to making a phone call."
+
+      [activities.questions.options.choice]
+      kanji = "電話をかけてから、話します。"
+      hiragana = "でんわをかけてから、はなします。"
+      romaji = "tbd"
+      english = "After making a phone call, I talk."
+
+    [[activities.questions.options]]
+    id = "opt-permission"
+    isCorrect = false
+    feedback = "This refers to permission, not making a phone call."
+
+      [activities.questions.options.choice]
+      kanji = "これも食べてもいいです。"
+      hiragana = "これもたべてもいいです。"
+      romaji = "tbd"
+      english = "It is okay to eat this too."
+
+  [[activities.questions]]
+  id = "q-phone-number"
+  prompt = "Which term expresses phone number inquiry?"
+
+    [activities.questions.line]
+    kanji = "電話番号を教えてください。"
+    hiragana = "でんわばんごうをおしえてください。"
+    romaji = "tbd"
+    english = "Please tell me the phone number."
+
+    [[activities.questions.options]]
+    id = "opt-phone-number"
+    isCorrect = true
+    feedback = "Correct! This expresses asking for the phone number."
+
+      [activities.questions.options.choice]
+      kanji = "電話番号を教えてください。"
+      hiragana = "でんわばんごうをおしえてください。"
+      romaji = "tbd"
+      english = "Please tell me the phone number."
+
+    [[activities.questions.options]]
+    id = "opt-call"
+    isCorrect = false
+    feedback = "This expresses making a call, not asking for the number."
+
+      [activities.questions.options.choice]
+      kanji = "電話します。"
+      hiragana = "でんわします。"
+      romaji = "tbd"
+      english = "I make a phone call."
+
+[[activities]]
+id = "n3-33-ask-number-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Phone number [gap] to tell)."
+
+  [activities.target]
+  kanji = "電話番号を教えてください。"
+  hiragana = "でんわばんごうをおしえてください。"
+  romaji = "tbd"
+  english = "Please tell me the phone number."
+
+  [activities.beforeGap]
+  kanji = "電話番号"
+  hiragana = "でんわばんごう"
+  romaji = "tbd"
+  english = "phone number"
+
+  [activities.afterGap]
+  kanji = "を教えてください。"
+  hiragana = "をおしえてください。"
+  romaji = "tbd"
+  english = "tell me (polite)"
+
+  [[activities.choices]]
+  id = "n3-33-ask-number-ps-choice-0"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object of the action."
+  feedback = "Correct! ～を is used for the object being told."
+
+  [[activities.choices]]
+  id = "n3-33-ask-number-ps-choice-1"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is telling, not what is being told."
+
+  [[activities.choices]]
+  id = "n3-33-ask-number-ps-choice-2"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に marks direction or target."
+  feedback = "Incorrect. に would indicate direction or target of the action."
+
+[[activities]]
+id = "n3-33-ask-contact-mc"
+type = "multiple_choice"
+prompt = "What does 電話番号を教えてください mean?"
+
+  [[activities.options]]
+  id = "opt-number"
+  isCorrect = true
+  feedback = "Correct! This expresses asking for the phone number."
+
+    [activities.options.choice]
+    kanji = "電話番号を教えてください"
+    hiragana = "でんわばんごうをおしえてください"
+    romaji = "tbd"
+    english = "Please tell me the phone number"
+
+  [[activities.options]]
+  id = "opt-call"
+  isCorrect = false
+  feedback = "This expresses making a call, not asking for the number."
+
+    [activities.options.choice]
+    kanji = "電話します"
+    hiragana = "でんわします"
+    romaji = "tbd"
+    english = "I make a phone call"
+
+  [[activities.options]]
+  id = "opt-contact"
+  isCorrect = false
+  feedback = "This expresses asking for contact information, not phone number."
+
+    [activities.options.choice]
+    kanji = "連絡先を教えてください"
+    hiragana = "れんらくさきをおしえてください"
+    romaji = "tbd"
+    english = "Please tell me the contact information"
+
+[[grammarDetails]]
+pattern = "～てはいけません"
+meaning = "Used to express that an action is not allowed or forbidden."
+
+  [grammarDetails.example]
+  kanji = "電話を聞いてはいけません。"
+  hiragana = "でんわをきいてはいけません。"
+  romaji = "tbd"
+  english = "You must not listen to the phone call."
+
+[[grammarDetails]]
+pattern = "～てもいいです"
+meaning = "Indicates permission to do something."
+
+  [grammarDetails.example]
+  kanji = "これも食べてもいいです。"
+  hiragana = "これもたべてもいいです。"
+  romaji = "tbd"
+  english = "It is okay to eat this too."
+
+[[grammarDetails]]
+pattern = "～てから"
+meaning = "Indicates that one action happens after another action."
+
+  [grammarDetails.example]
+  kanji = "電話をかけてから、話します。"
+  hiragana = "でんわをかけてから、はなします。"
+  romaji = "tbd"
+  english = "After making a phone call, I talk."
+
+[[practiceLines]]
+kanji = "電話をかけてから、話します。"
+hiragana = "でんわをかけてから、はなします。"
+romaji = "tbd"
+english = "After making a phone call, I talk."
+
+[[practiceLines]]
+kanji = "これも食べてもいいです。"
+hiragana = "これもたべてもいいです。"
+romaji = "tbd"
+english = "It is okay to eat this too."
+
+[[practiceLines]]
+kanji = "電話を聞いてはいけません。"
+hiragana = "でんわをきいてはいけません。"
+romaji = "tbd"
+english = "You must not listen to the phone call."
+
+[[practiceLines]]
+kanji = "電話番号を教えてください。"
+hiragana = "でんわばんごうをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the phone number."
+
+[[practiceLines]]
+kanji = "連絡先を教えてください。"
+hiragana = "れんらくさきをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the contact information."
+
+[[practiceLines]]
+kanji = "連絡をします。"
+hiragana = "れんらくをします。"
+romaji = "tbd"
+english = "I make contact."
+
+[[practiceLines]]
+kanji = "お願いします。"
+hiragana = "おねがいします。"
+romaji = "tbd"
+english = "Please (polite)."
+
+[[practiceLines]]
+kanji = "申し訳ありません。"
+hiragana = "もうしわけありません。"
+romaji = "tbd"
+english = "I'm sorry (polite)."
+
+[[practiceLines]]
+kanji = "お疲れ様です。"
+hiragana = "おつかれさまです。"
+romaji = "tbd"
+english = "Thank you for your work (polite)."
+
+[[practiceLines]]
+kanji = "お邪魔します。"
+hiragana = "おじゃまします。"
+romaji = "tbd"
+english = "I'm disturbing you (polite)."
+
+[[practiceLines]]
+kanji = "電話機を教えてください。"
+hiragana = "でんわきをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the telephone."
+
+[[practiceLines]]
+kanji = "電話の種類を教えてください。"
+hiragana = "でんわのしゅるいをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the type of phone."
+
+[[practiceLines]]
+kanji = "電話のかけ方を教えてください。"
+hiragana = "でんわのかけかたをおしえてください。"
+romaji = "tbd"
+english = "Please tell me how to make a phone call."
+
+[[practiceLines]]
+kanji = "電話のかけ方を教えてください。"
+hiragana = "でんわのかけかたをおしえてください。"
+romaji = "tbd"
+english = "Please tell me how to make a phone call."
+
+[[practiceLines]]
+kanji = "電話のかけ方を教えてください。"
+hiragana = "でんわのかけかたをおしえてください。"
+romaji = "tbd"
+english = "Please tell me how to make a phone call."
+
+[[practiceLines]]
+kanji = "電話のかけ方を教えてください。"
+hiragana = "でんわのかけかたをおしえてください。"
+romaji = "tbd"
+english = "Please tell me how to make a phone call."

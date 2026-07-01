@@ -1,0 +1,549 @@
+id = "N5-15"
+level = "N5"
+title = "Possession & Belongings (持ち物)"
+scenario = "Talking about the items you carry with you."
+canDoStatements = [
+  "Use the particle \"の\" to indicate possession.",
+  "Identify common everyday objects."
+]
+culturalNotes = [
+  "The particle \"の\" is used to link nouns, showing possession, location, or relationship."
+]
+grammarPoints = [ "～の" ]
+
+[[vocabulary]]
+kanji = "かばん"
+hiragana = "かばん"
+romaji = "kaban"
+english = "bag"
+
+[[vocabulary]]
+kanji = "財布"
+hiragana = "さいふ"
+romaji = "saifu"
+english = "wallet"
+
+[[vocabulary]]
+kanji = "鍵"
+hiragana = "かぎ"
+romaji = "kagi"
+english = "key"
+
+[[vocabulary]]
+kanji = "携帯"
+hiragana = "けいたい"
+romaji = "keitai"
+english = "mobile phone"
+
+[[vocabulary]]
+kanji = "本"
+hiragana = "ほん"
+romaji = "hon"
+english = "book"
+
+[[vocabulary]]
+kanji = "傘"
+hiragana = "かさ"
+romaji = "kasa"
+english = "umbrella"
+
+[[vocabulary]]
+kanji = "時計"
+hiragana = "とけい"
+romaji = "tokei"
+english = "watch/clock"
+
+[[vocabulary]]
+kanji = "筆箱"
+hiragana = "ふでばこ"
+romaji = "fudebako"
+english = "pencil case"
+
+[[vocabulary]]
+kanji = "ノート"
+hiragana = "のーと"
+romaji = "nooto"
+english = "notebook"
+
+[[vocabulary]]
+kanji = "ペン"
+hiragana = "ぺん"
+romaji = "pen"
+english = "pen"
+
+[[activities]]
+id = "n5-15-possession-sniper"
+type = "particle_sniper"
+prompt = 'Complete the sentence "This is my bag."'
+
+  [activities.target]
+  kanji = "これは私のかばんです。"
+  hiragana = "これはわたしのかばんです。"
+  romaji = "koreha watashi nokabandesu."
+  english = "This is my bag."
+
+  [activities.beforeGap]
+  kanji = "これは私"
+  hiragana = "これはわたし"
+  romaji = "koreha watashi"
+  english = "this is me"
+
+  [activities.afterGap]
+  kanji = "かばんです。"
+  hiragana = "かばんです。"
+  romaji = "kabandesu."
+  english = "is a bag."
+
+  [[activities.choices]]
+  id = "no-correct"
+  particle = "の"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "The particle no connects watashi and kaban."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "wa-distractor"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "wa marks the topic but no is needed for possession."
+  feedback = "Incorrect."
+
+[[activities]]
+id = "n5-15-item-mc"
+type = "multiple_choice"
+prompt = 'Which word means "wallet"?'
+
+  [[activities.options]]
+  id = "saifu-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "財布"
+    hiragana = "さいふ"
+    romaji = "saifu"
+    english = "wallet"
+
+  [[activities.options]]
+  id = "kaban-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is a bag."
+
+    [activities.options.choice]
+    kanji = "かばん"
+    hiragana = "かばん"
+    romaji = "kaban"
+    english = "bag"
+
+  [[activities.options]]
+  id = "kagi-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is a key."
+
+    [activities.options.choice]
+    kanji = "鍵"
+    hiragana = "かぎ"
+    romaji = "kagi"
+    english = "key"
+
+[[activities]]
+id = "n5-15-possession-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "That is my book."'
+solutionTokenIds = [ "t1", "t2", "t3", "t4" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "それは私の本です。"
+  hiragana = "それはわたしのほんです。"
+  romaji = "soreha watashi no hon desu."
+  english = "That is my book."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "それは"
+    hiragana = "それは"
+    romaji = "soreha"
+    english = "That is"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "私の"
+    hiragana = "わたしの"
+    romaji = "watashi no"
+    english = "my"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "本"
+    hiragana = "ほん"
+    romaji = "hon"
+    english = "book"
+
+  [[activities.tokens]]
+  id = "t4"
+
+    [activities.tokens.line]
+    kanji = "です。"
+    hiragana = "です。"
+    romaji = "desu."
+    english = "is."
+
+[[activities]]
+id = "n5-15-whose-mc"
+type = "multiple_choice"
+prompt = 'Choose "Whose".'
+
+  [[activities.options]]
+  id = "dare-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "誰の"
+    hiragana = "だれの"
+    romaji = "dare no"
+    english = "whose"
+
+  [[activities.options]]
+  id = "dare-distractor"
+  isCorrect = false
+  feedback = 'Incorrect. That is "who".'
+
+    [activities.options.choice]
+    kanji = "誰"
+    hiragana = "だれ"
+    romaji = "dare"
+    english = "who"
+
+  [[activities.options]]
+  id = "kono-distractor"
+  isCorrect = false
+  feedback = 'Incorrect. That is "this".'
+
+    [activities.options.choice]
+    kanji = "この"
+    hiragana = "この"
+    romaji = "kono"
+    english = "this"
+
+[[activities]]
+id = "n5-15-item-choice"
+type = "multiple_choice"
+prompt = 'Which word means "umbrella"?'
+
+  [[activities.options]]
+  id = "kasa-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "傘"
+    hiragana = "かさ"
+    romaji = "kasa"
+    english = "umbrella"
+
+  [[activities.options]]
+  id = "hon-distractor"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "本"
+    hiragana = "ほん"
+    romaji = "hon"
+    english = "book"
+
+  [[activities.options]]
+  id = "kagi-distractor"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "鍵"
+    hiragana = "かぎ"
+    romaji = "kagi"
+    english = "key"
+
+[[activities]]
+id = "n5-15-watch-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "It is my watch."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "私の時計です。"
+  hiragana = "わたしのとけいです。"
+  romaji = "watashi no tokei desu."
+  english = "It is my watch."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "私の"
+    hiragana = "わたしの"
+    romaji = "watashi no"
+    english = "my"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "時計"
+    hiragana = "とけい"
+    romaji = "tokei"
+    english = "watch"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "です。"
+    hiragana = "です。"
+    romaji = "desu."
+    english = "is."
+
+[[activities]]
+id = "n5-15-pen-choice"
+type = "multiple_choice"
+prompt = 'Choose "pen".'
+
+  [[activities.options]]
+  id = "pen-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "ペン"
+    hiragana = "ぺん"
+    romaji = "pen"
+    english = "pen"
+
+  [[activities.options]]
+  id = "noto-distractor"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "ノート"
+    hiragana = "のーと"
+    romaji = "nooto"
+    english = "notebook"
+
+  [[activities.options]]
+  id = "fudebako-distractor"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "筆箱"
+    hiragana = "ふでばこ"
+    romaji = "fudebako"
+    english = "pencil case"
+
+[[activities]]
+id = "n5-15-notebook-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "That is a notebook."'
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "それはノートです。"
+  hiragana = "それはのーとです。"
+  romaji = "soreha nooto desu."
+  english = "That is a notebook."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "それは"
+    hiragana = "それは"
+    romaji = "soreha"
+    english = "That is"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "ノート"
+    hiragana = "のーと"
+    romaji = "nooto"
+    english = "notebook"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "です。"
+    hiragana = "です。"
+    romaji = "desu."
+    english = "is."
+
+[[activities]]
+id = "n5-15-wallet-mc"
+type = "multiple_choice"
+prompt = 'Choose "wallet".'
+
+  [[activities.options]]
+  id = "saifu-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "財布"
+    hiragana = "さいふ"
+    romaji = "saifu"
+    english = "wallet"
+
+  [[activities.options]]
+  id = "kaban-distractor"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "かばん"
+    hiragana = "かばん"
+    romaji = "kaban"
+    english = "bag"
+
+  [[activities.options]]
+  id = "keitai-distractor"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "携帯"
+    hiragana = "けいたい"
+    romaji = "keitai"
+    english = "mobile phone"
+
+[[activities]]
+id = "n5-15-key-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "This is a key."'
+solutionTokenIds = [ "t1", "t2", "t3", "t4" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "これは鍵です。"
+  hiragana = "これはかぎです。"
+  romaji = "koreha kagi desu."
+  english = "This is a key."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "これ"
+    hiragana = "これ"
+    romaji = "kore"
+    english = "this"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "は"
+    hiragana = "は"
+    romaji = "ha"
+    english = "is"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "鍵"
+    hiragana = "かぎ"
+    romaji = "kagi"
+    english = "key"
+
+  [[activities.tokens]]
+  id = "t4"
+
+    [activities.tokens.line]
+    kanji = "です。"
+    hiragana = "です。"
+    romaji = "desu."
+    english = "is."
+
+[[grammarDetails]]
+pattern = "～の～"
+meaning = "Possessive particle (A's B)."
+
+  [grammarDetails.example]
+  kanji = "私の本です。"
+  hiragana = "わたしのほんです。"
+  romaji = "watashi no hon desu."
+  english = "It is my book."
+
+[[practiceLines]]
+kanji = "私の傘です。"
+hiragana = "わたしのかさです。"
+romaji = "watashi no kasa desu."
+english = "It is my umbrella."
+
+[[practiceLines]]
+kanji = "これは鍵です。"
+hiragana = "これはかぎです。"
+romaji = "koreha kagi desu."
+english = "This is a key."
+
+[[practiceLines]]
+kanji = "それは私の本です。"
+hiragana = "それはわたしのほんです。"
+romaji = "soreha watashi no hon desu."
+english = "That is my book."
+
+[[practiceLines]]
+kanji = "これは私の財布です。"
+hiragana = "これはわたしのさいふです。"
+romaji = "koreha watashi no saifu desu."
+english = "This is my wallet."
+
+[[practiceLines]]
+kanji = "彼の携帯です。"
+hiragana = "かれのけいたいです。"
+romaji = "kano keitai desu."
+english = "It is his mobile phone."
+
+[[practiceLines]]
+kanji = "私の時計です。"
+hiragana = "わたしのとけいです。"
+romaji = "watashi no tokei desu."
+english = "It is my watch."
+
+[[practiceLines]]
+kanji = "これはペンです。"
+hiragana = "これはぺんです。"
+romaji = "koreha pen desu."
+english = "This is a pen."
+
+[[practiceLines]]
+kanji = "それはノートです。"
+hiragana = "それはのーとです。"
+romaji = "soreha nooto desu."
+english = "That is a notebook."
+
+[[practiceLines]]
+kanji = "私のかばんです。"
+hiragana = "わたしのかばんです。"
+romaji = "watashi nokabandesu."
+english = "It is my bag."
+
+[[practiceLines]]
+kanji = "誰の鍵ですか。"
+hiragana = "だれのきですか。"
+romaji = "dare no kagi desuka."
+english = "Whose key is it?"

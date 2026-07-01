@@ -1,0 +1,524 @@
+id = "N5-89"
+level = "N5"
+title = "City Office Basics (役所の基本)"
+scenario = "You are at the city office to complete some paperwork."
+canDoStatements = [
+  "Ask someone to write something.",
+  "Understand basic administrative instructions."
+]
+culturalNotes = [
+  "In Japanese government offices, you will often be asked to (記入してください - kinyu shite kudasai) to fill out forms."
+]
+grammarPoints = [ "～を書いてください" ]
+
+[[vocabulary]]
+kanji = "役所"
+hiragana = "やくしょ"
+romaji = "yakusho"
+english = "city office"
+
+[[vocabulary]]
+kanji = "書きます"
+hiragana = "かきます"
+romaji = "kaki masu"
+english = "to write"
+
+[[vocabulary]]
+kanji = "書いてください"
+hiragana = "かいてください"
+romaji = "kai tekudasai"
+english = "please write"
+
+[[vocabulary]]
+kanji = "名前"
+hiragana = "なまえ"
+romaji = "namae"
+english = "name"
+
+[[vocabulary]]
+kanji = "住所"
+hiragana = "じゅうしょ"
+romaji = "juusho"
+english = "address"
+
+[[vocabulary]]
+kanji = "記入"
+hiragana = "きにゅう"
+romaji = "kinyuu"
+english = "entry/filling out"
+
+[[vocabulary]]
+kanji = "窓口"
+hiragana = "まどぐち"
+romaji = "madoguchi"
+english = "counter/window"
+
+[[vocabulary]]
+kanji = "紙"
+hiragana = "かみ"
+romaji = "kami"
+english = "paper"
+
+[[vocabulary]]
+kanji = "署名"
+hiragana = "しょめい"
+romaji = "shomei"
+english = "signature"
+
+[[vocabulary]]
+kanji = "住民票"
+hiragana = "じゅうみんひょう"
+romaji = "juuminhyou"
+english = "residency certificate"
+
+[[vocabulary]]
+kanji = "印鑑"
+hiragana = "いんかん"
+romaji = "inkan"
+english = "seal/stamp"
+
+[[vocabulary]]
+kanji = "職員"
+hiragana = "しょくいん"
+romaji = "shokuin"
+english = "staff/official"
+
+[[activities]]
+id = "n5-89-name-choice"
+type = "multiple_choice"
+prompt = "Which one means (Please write your name)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "名前を書いてください。"
+    hiragana = "なまえをかいてください。"
+    romaji = "namae wo kai tekudasai."
+    english = "Please write your name."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is (I will write my name)."
+
+    [activities.options.choice]
+    kanji = "名前を書きます。"
+    hiragana = "なまえをかきます。"
+    romaji = "namae wo kaki masu."
+    english = "I will write my name."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is (There is a name)."
+
+    [activities.options.choice]
+    kanji = "名前があります。"
+    hiragana = "なまえがあります。"
+    romaji = "namae gaarimasu."
+    english = "There is a name."
+
+[[activities]]
+id = "n5-89-address-builder"
+type = "sentence_builder"
+prompt = "Build (Please write your address)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "住所を書いてください。"
+  hiragana = "じゅうしょをかいてください。"
+  romaji = "juusho wo kai tekudasai."
+  english = "Please write your address."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "住所を"
+    hiragana = "じゅうしょを"
+    romaji = "juusho wo"
+    english = "address (object marker)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "書いてください。"
+    hiragana = "かいてください。"
+    romaji = "kai tekudasai."
+    english = "please write."
+
+[[activities]]
+id = "n5-89-paper-particle"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (I will write on paper)."
+
+  [activities.target]
+  kanji = "紙に書きます。"
+  hiragana = "かみにかきます。"
+  romaji = "kami ni kaki masu."
+  english = "I will write on paper."
+
+  [activities.beforeGap]
+  kanji = "紙"
+  hiragana = "かみ"
+  romaji = "kami"
+  english = "paper"
+
+  [activities.afterGap]
+  kanji = "書きます。"
+  hiragana = "かきます。"
+  romaji = "kaki masu."
+  english = "write (location marker)"
+
+  [[activities.choices]]
+  id = "n5-89-p1-0"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "に (ni) marks the surface/location of writing."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-89-p1-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-89-p1-2"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が (ga) marks the subject."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-89-sign-choice"
+type = "multiple_choice"
+prompt = "Which one means (Signature, please)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "署名をお願いします。"
+    hiragana = "しょめいをおねがいします。"
+    romaji = "shomei woo negai shimasu."
+    english = "Signature, please."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is (There is a signature)."
+
+    [activities.options.choice]
+    kanji = "署名があります。"
+    hiragana = "しょめいがあります。"
+    romaji = "shomei gaarimasu."
+    english = "There is a signature."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is incorrect."
+
+    [activities.options.choice]
+    kanji = "署名をします。"
+    hiragana = "しょめいをします。"
+    romaji = "shomei woshimasu."
+    english = "I will do a signature."
+
+[[activities]]
+id = "n5-89-office-builder"
+type = "sentence_builder"
+prompt = "Build (I will go to the city office)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "役所へ行きます。"
+  hiragana = "やくしょへいきます。"
+  romaji = "yakusho he iki masu."
+  english = "I will go to the city office."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "役所へ"
+    hiragana = "やくしょへ"
+    romaji = "yakusho he"
+    english = "city office (direction marker)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "行きます。"
+    hiragana = "いきます。"
+    romaji = "iki masu."
+    english = "to go."
+
+[[activities]]
+id = "n5-89-counter-particle"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (I will talk at the counter)."
+
+  [activities.target]
+  kanji = "窓口で話します。"
+  hiragana = "まどぐちではなします。"
+  romaji = "madoguchi de hanashi masu."
+  english = "I will talk at the counter."
+
+  [activities.beforeGap]
+  kanji = "窓口"
+  hiragana = "まどぐち"
+  romaji = "madoguchi"
+  english = "counter"
+
+  [activities.afterGap]
+  kanji = "で話します。"
+  hiragana = "ではなします。"
+  romaji = "de hanashi masu."
+  english = "talk (location marker)"
+
+  [[activities.choices]]
+  id = "n5-89-p2-0"
+  particle = "で"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "で (de) marks the place of action."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-89-p2-1"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に (ni) marks destination."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-89-p2-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を (o) marks the object."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-89-resident-choice"
+type = "multiple_choice"
+prompt = "Which one means (I will get a residency certificate)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "住民票をもらいます。"
+    hiragana = "じゅうみんひょうをもらいます。"
+    romaji = "juuminhyou womoraimasu."
+    english = "I will get a residency certificate."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is (There is a residency certificate)."
+
+    [activities.options.choice]
+    kanji = "住民票があります。"
+    hiragana = "じゅうみんひょうがあります。"
+    romaji = "juuminhyou gaarimasu."
+    english = "There is a residency certificate."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is incorrect."
+
+    [activities.options.choice]
+    kanji = "住民票をします。"
+    hiragana = "じゅうみんひょうをします。"
+    romaji = "juuminhyou woshimasu."
+    english = "(Incorrect grammar)"
+
+[[activities]]
+id = "n5-89-fill-builder"
+type = "sentence_builder"
+prompt = "Build (Please fill it out)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "記入してください。"
+  hiragana = "きにゅうしてください。"
+  romaji = "kinyuu shitekudasai."
+  english = "Please fill it out."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "記入"
+    hiragana = "きにゅう"
+    romaji = "kinyuu"
+    english = "entry/filling out"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "してください。"
+    hiragana = "してください。"
+    romaji = "shitekudasai."
+    english = "please do."
+
+[[activities]]
+id = "n5-89-staff-choice"
+type = "multiple_choice"
+prompt = "Which one means (Where is the staff?)"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "職員はどこですか。"
+    hiragana = "しょくいんはどこですか。"
+    romaji = "shokuin hadokodesuka."
+    english = "Where is the staff?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is (There is staff)."
+
+    [activities.options.choice]
+    kanji = "職員がいます。"
+    hiragana = "しょくいんがいます。"
+    romaji = "shokuin gaimasu."
+    english = "There is staff."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is incorrect."
+
+    [activities.options.choice]
+    kanji = "職員をします。"
+    hiragana = "しょくいんをします。"
+    romaji = "shokuin woshimasu."
+    english = "(Incorrect grammar)"
+
+[[activities]]
+id = "n5-89-name-builder"
+type = "sentence_builder"
+prompt = "Build (I will write my name)."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "名前を書きます。"
+  hiragana = "なまえをかきます。"
+  romaji = "namae wo kaki masu."
+  english = "I will write my name."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "名前を"
+    hiragana = "なまえを"
+    romaji = "namae wo"
+    english = "name (object marker)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "書きます。"
+    hiragana = "かきます。"
+    romaji = "kaki masu."
+    english = "to write."
+
+[[grammarDetails]]
+pattern = "(Noun) + を + 書いてください"
+meaning = "Please write (Noun)."
+
+  [grammarDetails.example]
+  kanji = "名前を書いてください。"
+  hiragana = "なまえをかいてください。"
+  romaji = "namae wo kai tekudasai."
+  english = "Please write your name."
+
+[[practiceLines]]
+kanji = "名前を書いてください。"
+hiragana = "なまえをかいてください。"
+romaji = "namae wo kai tekudasai."
+english = "Please write your name."
+
+[[practiceLines]]
+kanji = "住所を書いてください。"
+hiragana = "じゅうしょをかいてください。"
+romaji = "juusho wo kai tekudasai."
+english = "Please write your address."
+
+[[practiceLines]]
+kanji = "役所へ行きます。"
+hiragana = "やくしょへいきます。"
+romaji = "yakusho he iki masu."
+english = "I will go to the city office."
+
+[[practiceLines]]
+kanji = "窓口で話します。"
+hiragana = "まどぐちではなします。"
+romaji = "madoguchi de hanashi masu."
+english = "I will talk at the counter."
+
+[[practiceLines]]
+kanji = "紙に書きます。"
+hiragana = "かみにかきます。"
+romaji = "kami ni kaki masu."
+english = "I will write on paper."
+
+[[practiceLines]]
+kanji = "署名をお願いします。"
+hiragana = "しょめいをおねがいします。"
+romaji = "shomei woo negai shimasu."
+english = "Signature, please."
+
+[[practiceLines]]
+kanji = "住民票をもらいます。"
+hiragana = "じゅうみんひょうをもらいます。"
+romaji = "juuminhyou womoraimasu."
+english = "I will get a residency certificate."
+
+[[practiceLines]]
+kanji = "記入してください。"
+hiragana = "きにゅうしてください。"
+romaji = "kinyuu shitekudasai."
+english = "Please fill it out."
+
+[[practiceLines]]
+kanji = "職員はどこですか。"
+hiragana = "しょくいんはどこですか。"
+romaji = "shokuin hadokodesuka."
+english = "Where is the staff?"
+
+[[practiceLines]]
+kanji = "名前を書きます。"
+hiragana = "なまえをかきます。"
+romaji = "namae wo kaki masu."
+english = "I will write my name."

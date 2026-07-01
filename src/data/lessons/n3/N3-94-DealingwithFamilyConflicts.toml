@@ -1,0 +1,1375 @@
+id = "N3-94"
+level = "N3"
+title = "Dealing with Family Conflicts (家族の対立への対処)"
+scenario = "You are facing disagreements or conflicts with family members and need to understand how to communicate effectively and resolve these issues while maintaining family harmony."
+canDoStatements = [
+  "Communicate effectively with family members.",
+  "Understand the root causes of family conflicts.",
+  "Express feelings and concerns about family relationships.",
+  "Find compromises to resolve family disagreements.",
+  "Maintain family harmony while addressing issues."
+]
+culturalNotes = [
+  "Family relationships in Japan often emphasize respect and harmony (和) over individual expression.",
+  "Conflicts are usually addressed indirectly, with consideration for the feelings of others.",
+  "Family members often try to find common ground and compromise rather than win arguments.",
+  "It's important to maintain respect even when disagreements arise."
+]
+
+[[vocabulary]]
+kanji = "対立"
+hiragana = "たいりつ"
+romaji = "tbd"
+english = "conflict/disagreement"
+
+[[vocabulary]]
+kanji = "和"
+hiragana = "わ"
+romaji = "tbd"
+english = "harmony"
+
+[[vocabulary]]
+kanji = "矛盾"
+hiragana = "こうとう"
+romaji = "tbd"
+english = "contradiction/disagreement"
+
+[[vocabulary]]
+kanji = "家族"
+hiragana = "かぞく"
+romaji = "tbd"
+english = "family"
+
+[[vocabulary]]
+kanji = "親"
+hiragana = "おや"
+romaji = "tbd"
+english = "parent"
+
+[[vocabulary]]
+kanji = "兄弟"
+hiragana = "けいだい"
+romaji = "tbd"
+english = "siblings"
+
+[[vocabulary]]
+kanji = "関係"
+hiragana = "かんけい"
+romaji = "tbd"
+english = "relationship"
+
+[[vocabulary]]
+kanji = "説明"
+hiragana = "せつめい"
+romaji = "tbd"
+english = "explanation"
+
+[[vocabulary]]
+kanji = "課題"
+hiragana = "かだい"
+romaji = "tbd"
+english = "task/issue"
+
+[[vocabulary]]
+kanji = "経験"
+hiragana = "けいけん"
+romaji = "tbd"
+english = "experience"
+
+[[vocabulary]]
+kanji = "言い合い"
+hiragana = "いいあい"
+romaji = "tbd"
+english = "argument/fight"
+
+[[vocabulary]]
+kanji = "認める"
+hiragana = "みとめる"
+romaji = "tbd"
+english = "to acknowledge/accept"
+
+[[vocabulary]]
+kanji = "話し合って"
+hiragana = "はなしあって"
+romaji = "tbd"
+english = "by talking together"
+
+[[vocabulary]]
+kanji = "意見"
+hiragana = "いけん"
+romaji = "tbd"
+english = "opinion"
+
+[[vocabulary]]
+kanji = "合わせる"
+hiragana = "あわせる"
+romaji = "tbd"
+english = "to coordinate/combine"
+
+[[vocabulary]]
+kanji = "お願い"
+hiragana = "おねがい"
+romaji = "tbd"
+english = "request/favor"
+
+[[vocabulary]]
+kanji = "感情"
+hiragana = "かんじょう"
+romaji = "tbd"
+english = "emotion"
+
+[[vocabulary]]
+kanji = "意思"
+hiragana = "いし"
+romaji = "tbd"
+english = "intention/decision"
+
+[[activities]]
+id = "n3-94-family-conflict-mc"
+type = "multiple_choice"
+prompt = "Choose the correct way to say (You must not hurt your colleagues)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This uses the ～てはいけません pattern for prohibition."
+
+    [activities.options.choice]
+    kanji = "仲間を傷つけてはいけません。"
+    hiragana = "なかまをやどけてはいけません。"
+    romaji = "tbd"
+    english = "You must not hurt your colleagues."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This would mean it's okay to hurt others, which is contrary to the meaning."
+
+    [activities.options.choice]
+    kanji = "仲間を傷つけてもいいです。"
+    hiragana = "なかまをやどけてもいいです。"
+    romaji = "tbd"
+    english = "It's okay to hurt your colleagues."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This indicates it's acceptable to hurt others, which is not correct."
+
+    [activities.options.choice]
+    kanji = "仲間を傷つけてもかまいません。"
+    hiragana = "なかまをやどけてもかまいません。"
+    romaji = "tbd"
+    english = "It's okay to hurt your colleagues."
+
+[[activities]]
+id = "n3-94-family-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I will value family relationships)."
+solutionTokenIds = [ "kazoku-no-kankei-wo", "taisetsu-ni-shimasu", "", "" ]
+feedback = "Correct. This uses polite form for expressing commitment."
+
+  [activities.target]
+  kanji = "家族の関係を大切にします。"
+  hiragana = "かぞくのかんけいをたいせつにします。"
+  romaji = "tbd"
+  english = "I will value family relationships."
+
+  [[activities.tokens]]
+  id = "kazoku-no-kankei-wo"
+
+    [activities.tokens.line]
+    kanji = "家族の関係を"
+    hiragana = "かぞくのかんけいを"
+    romaji = "tbd"
+    english = "family relationships (object)"
+
+  [[activities.tokens]]
+  id = "taisetsu-ni-shimasu"
+
+    [activities.tokens.line]
+    kanji = "大切にします"
+    hiragana = "たいせつにします"
+    romaji = "tbd"
+    english = "I will value"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[activities]]
+id = "n3-94-particle-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Family members [gap] should not be hurt)."
+
+  [activities.target]
+  kanji = "仲間を傷つけてはいけません。"
+  hiragana = "なかまをやどけてはいけません。"
+  romaji = "tbd"
+  english = "Family members should not be hurt."
+
+  [activities.beforeGap]
+  kanji = "仲間"
+  hiragana = "なかま"
+  romaji = "tbd"
+  english = "family members"
+
+  [activities.afterGap]
+  kanji = "傷つけてはいけません。"
+  hiragana = "やどけてはいけません。"
+  romaji = "tbd"
+  english = "should not be hurt"
+
+  [[activities.choices]]
+  id = "opt-wo"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object of the action."
+  feedback = "Correct. 仲間を傷つけてはいけません - family members are the object being hurt."
+
+  [[activities.choices]]
+  id = "opt-ga"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is being hurt, not what should not be hurt."
+
+  [[activities.choices]]
+  id = "opt-wa"
+  particle = "は"
+  romaji = "wa"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Incorrect. は is not used to indicate the object of the hurt action."
+
+[[activities]]
+id = "n3-94-dialogue-branch"
+type = "dialogue_branch"
+prompt = "You are addressing a family conflict. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "一緒にやったらどうですか。"
+    hiragana = "いっしょにやったらどうですか。"
+    romaji = "issho ni yattara dou desu ka."
+    english = "What if we do it together?"
+
+    [[activities.nodes.choices]]
+    id = "choice-correct"
+    feedback = "Good suggestion using ～たらどうですか and ～てはいけません pattern."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "一緒にやったらどうですか。一緒に協力して問題を解決しましょう。"
+      hiragana = "いっしょにやったらどうですか。いっしょにきょうりょくしてもんだいをかいけつしましょう。"
+      romaji = "issho ni yattara dou desu ka. issho ni kyouryoku shite mondai wo kaiketsu shimashou."
+      english = "What if we do it together? Let's solve problems by working together."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-wrong"
+    feedback = "This is about attendance, not family conflict resolution."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "あなたが来なくてもかまいません。"
+      hiragana = "あなたがこなくてもかまいません。"
+      romaji = "anata ga konakute mo kamai masen."
+      english = "It's okay if you don't come."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Family Member"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "いい考えですね。一緒にやろう。"
+    hiragana = "いいかんがえですね。いっしょにやろう。"
+    romaji = "ii kanga e desu ne. issho ni yarou."
+    english = "That's a good idea. Let's do it together."
+
+[[activities]]
+id = "n3-94-reading-matrix"
+type = "reading_matrix"
+prompt = "Match the term to its definition."
+
+  [[activities.passage]]
+  kanji = "家族の関係を大切にします。"
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = "かぞくのかんけいをたいせつにします。"
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = "I will value family relationships."
+
+  [[activities.passage]]
+  kanji = "家族との話し合いをします。"
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = "かぞくとのはなしあいをします。"
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.passage]]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = "I will have a family discussion."
+
+  [[activities.questions]]
+  id = "q-family"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "家族"
+    hiragana = "かぞく"
+    romaji = "tbd"
+    english = "family"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = true
+    feedback = "Correct. Family refers to family members."
+
+      [activities.questions.options.choice]
+      kanji = "家族の関係を大切にします。"
+      hiragana = "かぞくのかんけいをたいせつにします。"
+      romaji = "tbd"
+      english = "I will value family relationships."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = false
+    feedback = "This is about having a discussion, not defining family."
+
+      [activities.questions.options.choice]
+      kanji = "家族との話し合いをします。"
+      hiragana = "かぞくとのはなしあいをします。"
+      romaji = "tbd"
+      english = "I will have a family discussion."
+
+  [[activities.questions]]
+  id = "q-relationship"
+  prompt = "Which definition matches this term?"
+
+    [activities.questions.line]
+    kanji = "関係"
+    hiragana = "かんけい"
+    romaji = "tbd"
+    english = "relationship"
+
+    [[activities.questions.options]]
+    id = "opt1"
+    isCorrect = true
+    feedback = "Correct. Relationship refers to the connection between family members."
+
+      [activities.questions.options.choice]
+      kanji = "家族の関係を大切にします。"
+      hiragana = "かぞくのかんけいをたいせつにします。"
+      romaji = "tbd"
+      english = "I will value family relationships."
+
+    [[activities.questions.options]]
+    id = "opt2"
+    isCorrect = false
+    feedback = "This is about the action of discussing, not the definition of relationship."
+
+      [activities.questions.options.choice]
+      kanji = "家族との話し合いをします。"
+      hiragana = "かぞくとのはなしあいをします。"
+      romaji = "tbd"
+      english = "I will have a family discussion."
+
+[[activities]]
+id = "n3-94-suggestion-mc"
+type = "multiple_choice"
+prompt = "Choose the best way to say (What if we do it together?)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This uses the ～たらどうですか pattern for suggestion."
+
+    [activities.options.choice]
+    kanji = "一緒にやったらどうですか。"
+    hiragana = "いっしょにやったらどうですか。"
+    romaji = "tbd"
+    english = "What if we do it together?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is a definite statement, not a suggestion."
+
+    [activities.options.choice]
+    kanji = "一緒にやります。"
+    hiragana = "いっしょにやります。"
+    romaji = "tbd"
+    english = "I will do it together."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is an obligation, not a suggestion."
+
+    [activities.options.choice]
+    kanji = "一緒にやらないといけません。"
+    hiragana = "いっしょにやらないといけません。"
+    romaji = "tbd"
+    english = "We must do it together."
+
+[[activities]]
+id = "n3-94-family-discussion-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I will have a family discussion)."
+solutionTokenIds = [ "kazoku-to-no-hanashai-wo", "shimasu", "", "" ]
+feedback = "Correct. This uses the standard form for expressing an action."
+
+  [activities.target]
+  kanji = "家族との話し合いをします。"
+  hiragana = "かぞくとのはなしあいをします。"
+  romaji = "tbd"
+  english = "I will have a family discussion."
+
+  [[activities.tokens]]
+  id = "kazoku-to-no-hanashai-wo"
+
+    [activities.tokens.line]
+    kanji = "家族との話し合いを"
+    hiragana = "かぞくとのはなしあいを"
+    romaji = "tbd"
+    english = "family discussion (object)"
+
+  [[activities.tokens]]
+  id = "shimasu"
+
+    [activities.tokens.line]
+    kanji = "します"
+    hiragana = "します"
+    romaji = "tbd"
+    english = "I will do"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[activities]]
+id = "n3-94-particle2-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Important issues [gap] should be resolved)."
+
+  [activities.target]
+  kanji = "重要な課題を話し合って解決しましょう。"
+  hiragana = "じゅうようなかだいをはなしあってかいけつしましょう。"
+  romaji = "tbd"
+  english = "Important issues should be resolved by talking about them."
+
+  [activities.beforeGap]
+  kanji = "重要な課題"
+  hiragana = "じゅうようなかだい"
+  romaji = "tbd"
+  english = "important issues"
+
+  [activities.afterGap]
+  kanji = "話し合って解決しましょう。"
+  hiragana = "はなしあってかいけつしましょう。"
+  romaji = "tbd"
+  english = "by talking about them and solving"
+
+  [[activities.choices]]
+  id = "opt-wo"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object of the action."
+  feedback = "Correct. 重要な課題を話し合って解決しましょう - the issues are the object being resolved."
+
+  [[activities.choices]]
+  id = "opt-ga"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is being resolved, not what is being discussed."
+
+  [[activities.choices]]
+  id = "opt-wa"
+  particle = "は"
+  romaji = "wa"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Incorrect. は is not used to indicate the object of discussion."
+
+[[activities]]
+id = "n3-94-family-conflict-mc"
+type = "multiple_choice"
+prompt = "Which sentence uses ～てはいけません correctly?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This uses ～てはいけません for prohibition."
+
+    [activities.options.choice]
+    kanji = "仲間を傷つけてはいけません。"
+    hiragana = "なかまをやどけてはいけません。"
+    romaji = "tbd"
+    english = "You must not hurt your colleagues."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This indicates it's acceptable to hurt others, which is not correct."
+
+    [activities.options.choice]
+    kanji = "仲間を傷つけてもかまいません。"
+    hiragana = "なかまをやどけてもかまいません。"
+    romaji = "tbd"
+    english = "It's okay to hurt your colleagues."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This indicates it's acceptable to hurt others, which is not correct."
+
+    [activities.options.choice]
+    kanji = "仲間を傷つけてもいいです。"
+    hiragana = "なかまをやどけてもいいです。"
+    romaji = "tbd"
+    english = "It's okay to hurt your colleagues."
+
+[[activities]]
+id = "n3-94-family-approach-mc"
+type = "multiple_choice"
+prompt = "Choose the correct way to say (Let's resolve family conflicts)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This directly expresses the solution."
+
+    [activities.options.choice]
+    kanji = "家族の対立を解決します。"
+    hiragana = "かぞくのたいりつをかいけつします。"
+    romaji = "tbd"
+    english = "I will resolve family conflicts."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This focuses on solving problems, not specifically on resolving conflicts."
+
+    [activities.options.choice]
+    kanji = "家族と話し合って問題を解決します。"
+    hiragana = "かぞくとはなしあってもんだいをかいけつします。"
+    romaji = "tbd"
+    english = "I will solve problems by talking with family."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This focuses on improving relationships, not resolving conflicts directly."
+
+    [activities.options.choice]
+    kanji = "家族との関係を改善します。"
+    hiragana = "かぞくとのかんけいをかいぜんします。"
+    romaji = "tbd"
+    english = "I will improve family relationships."
+
+[[activities]]
+id = "n3-94-family-communication-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I will talk with my parent and exchange opinions)."
+solutionTokenIds = [ "oya-to-hanashi-atte", "iken-wo-koukan-shimasu", "", "" ]
+feedback = "Correct. This combines ～てはいけません structure with communication."
+
+  [activities.target]
+  kanji = "親と話し合って意見を交換します。"
+  hiragana = "おやとはなしあっていけんをこうかんします。"
+  romaji = "tbd"
+  english = "I will talk with my parent and exchange opinions."
+
+  [[activities.tokens]]
+  id = "oya-to-hanashi-atte"
+
+    [activities.tokens.line]
+    kanji = "親と話し合って"
+    hiragana = "おやとはなしあって"
+    romaji = "tbd"
+    english = "talk with my parent and"
+
+  [[activities.tokens]]
+  id = "iken-wo-koukan-shimasu"
+
+    [activities.tokens.line]
+    kanji = "意見を交換します"
+    hiragana = "いけんをこうかんします"
+    romaji = "tbd"
+    english = "exchange opinions"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[activities]]
+id = "n3-94-no-need-mc"
+type = "multiple_choice"
+prompt = "Choose the correct way to say (It's okay if you don't come)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This uses ～なくてもかまわない for indicating leniency."
+
+    [activities.options.choice]
+    kanji = "あなたが来なくてもかまいません。"
+    hiragana = "あなたがこなくてもかまいません。"
+    romaji = "tbd"
+    english = "It's okay if you don't come."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This is correct but uses ～なくてもいいです instead of ～なくてもかまわない."
+
+    [activities.options.choice]
+    kanji = "あなたが来なくてもいいです。"
+    hiragana = "あなたがこなくてもいいです。"
+    romaji = "tbd"
+    english = "You don't have to come."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This indicates necessity, which contradicts the meaning."
+
+    [activities.options.choice]
+    kanji = "あなたが来なくてもなりません。"
+    hiragana = "あなたがこなくてもなりません。"
+    romaji = "tbd"
+    english = "You must come."
+
+[[activities]]
+id = "n3-94-family-harmony-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I will value family harmony)."
+solutionTokenIds = [ "kazoku-no-wa-wo", "taisetsu-ni-shimasu", "", "" ]
+feedback = "Correct. This uses polite form for expressing commitment."
+
+  [activities.target]
+  kanji = "家族の和を大切にします。"
+  hiragana = "かぞくのわをたいせつにします。"
+  romaji = "tbd"
+  english = "I will value family harmony."
+
+  [[activities.tokens]]
+  id = "kazoku-no-wa-wo"
+
+    [activities.tokens.line]
+    kanji = "家族の和を"
+    hiragana = "かぞくのわを"
+    romaji = "tbd"
+    english = "family harmony (object)"
+
+  [[activities.tokens]]
+  id = "taisetsu-ni-shimasu"
+
+    [activities.tokens.line]
+    kanji = "大切にします"
+    hiragana = "たいせつにします"
+    romaji = "tbd"
+    english = "I will value"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[activities]]
+id = "n3-94-emotion-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Emotions [gap] should be controlled)."
+
+  [activities.target]
+  kanji = "感情を抑えながら話し合ってください。"
+  hiragana = "かんじょうをおさえながらはなしあってください。"
+  romaji = "tbd"
+  english = "Emotions should be controlled while talking."
+
+  [activities.beforeGap]
+  kanji = "感情"
+  hiragana = "かんじょう"
+  romaji = "tbd"
+  english = "emotions"
+
+  [activities.afterGap]
+  kanji = "抑えながら話し合ってください。"
+  hiragana = "おさえながらはなしあってください。"
+  romaji = "tbd"
+  english = "controlled while talking"
+
+  [[activities.choices]]
+  id = "opt-wo"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object of the action."
+  feedback = "Correct. 感情を抑えながら - emotions are the object being controlled."
+
+  [[activities.choices]]
+  id = "opt-ga"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is being controlled."
+
+  [[activities.choices]]
+  id = "opt-wa"
+  particle = "は"
+  romaji = "wa"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Incorrect. は is not used for the object being controlled."
+
+[[activities]]
+id = "n3-94-family-resolution-mc"
+type = "multiple_choice"
+prompt = "Which sentence best expresses \"Let's resolve family conflicts\"?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct. This directly expresses the resolution of family conflicts."
+
+    [activities.options.choice]
+    kanji = "家族の対立を解決します。"
+    hiragana = "かぞくのたいりつをかいけつします。"
+    romaji = "tbd"
+    english = "I will resolve family conflicts."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "This focuses on improvement, not direct conflict resolution."
+
+    [activities.options.choice]
+    kanji = "家族との関係を改善します。"
+    hiragana = "かぞくとのかんけいをかいぜんします。"
+    romaji = "tbd"
+    english = "I will improve family relationships."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is about solving problems, not specifically about resolving conflicts."
+
+    [activities.options.choice]
+    kanji = "家族と話し合って問題を解決します。"
+    hiragana = "かぞくとはなしあってもんだいをかいけつします。"
+    romaji = "tbd"
+    english = "I will solve problems by talking with family."
+
+[[activities]]
+id = "n3-94-family-approach-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (I will reach agreement with family members)."
+solutionTokenIds = [ "kazoku-to-hanashi-atte", "goiu-ni-tasshimasu", "", "" ]
+feedback = "Correct. This uses ～てはいけません structure for agreement."
+
+  [activities.target]
+  kanji = "家族と話し合って合意に達します。"
+  hiragana = "かぞくとはなしあってごういにたっします。"
+  romaji = "tbd"
+  english = "I will reach agreement with family members."
+
+  [[activities.tokens]]
+  id = "kazoku-to-hanashi-atte"
+
+    [activities.tokens.line]
+    kanji = "家族と話し合って"
+    hiragana = "かぞくとはなしあって"
+    romaji = "tbd"
+    english = "family members and talking"
+
+  [[activities.tokens]]
+  id = "goiu-ni-tasshimasu"
+
+    [activities.tokens.line]
+    kanji = "合意に達します"
+    hiragana = "ごういにたっします"
+    romaji = "tbd"
+    english = "reach agreement"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = ""
+    hiragana = ""
+    romaji = ""
+    english = ""
+
+[[grammarDetails]]
+pattern = "～なくてもかまわない"
+meaning = "Indicates that it's acceptable to not do something, showing leniency."
+
+  [grammarDetails.example]
+  kanji = "あなたが来なくてもかまいません。"
+  hiragana = "あなたがこなくてもかまいません。"
+  romaji = "tbd"
+  english = "It's okay if you don't come."
+
+[[grammarDetails]]
+pattern = "～てはいけない"
+meaning = "Indicates a prohibition or what should not be done."
+
+  [grammarDetails.example]
+  kanji = "仲間を傷つけてはいけません。"
+  hiragana = "なかまをやどけてはいけません。"
+  romaji = "tbd"
+  english = "You must not hurt your colleagues."
+
+[[grammarDetails]]
+pattern = "～たらどうですか"
+meaning = 'Suggests an idea or proposal using "what if we...?"'
+
+  [grammarDetails.example]
+  kanji = "一緒にやったらどうですか。"
+  hiragana = "いっしょにやったらどうですか。"
+  romaji = "tbd"
+  english = "What if we do it together?"
+
+[[practiceLines]]
+kanji = "仲間を傷つけてはいけません。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "なかまをやどけてはいけません。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "You must not hurt your colleagues."
+
+[[practiceLines]]
+kanji = "一緒にやったらどうですか。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "いっしょにやったらどうですか。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "What if we do it together?"
+
+[[practiceLines]]
+kanji = "あなたが来なくてもかまいません。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "あなたがこなくてもかまいません。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "It's okay if you don't come."
+
+[[practiceLines]]
+kanji = "家族の関係を大切にします。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "かぞくのかんけいをたいせつにします。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I will value family relationships."
+
+[[practiceLines]]
+kanji = "家族との話し合いをします。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "かぞくとのはなしあいをします。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I will have a family discussion."
+
+[[practiceLines]]
+kanji = "重要な課題を話し合って解決しましょう。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "じゅうようなかだいをはなしあってかいけつしましょう。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Let's resolve important issues by talking about them."
+
+[[practiceLines]]
+kanji = "家族の対立を解決します。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "かぞくのたいりつをかいけつします。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I will resolve family conflicts."
+
+[[practiceLines]]
+kanji = "親と話し合って意見を交換します。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "おやとはなしあっていけんをこうかんします。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I will talk with my parent and exchange opinions."
+
+[[practiceLines]]
+kanji = "家族の間で意見が違います。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "かぞくのあいだでいけんがちがいます。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "There are disagreements among family members."
+
+[[practiceLines]]
+kanji = "感情を抑えながら話し合ってください。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "かんじょうをおさえながらはなしあってください。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Please talk about it while controlling your emotions."
+
+[[practiceLines]]
+kanji = "家族の和を大切にします。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "かぞくのわをたいせつにします。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I will value family harmony."
+
+[[practiceLines]]
+kanji = "家族と話し合って合意に達します。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "かぞくとはなしあってごういにたっします。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I will reach agreement with family members."
+
+[[practiceLines]]
+kanji = "家族の関係が悪くなります。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "かぞくのかんけいがわるくなります。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Family relationships will become worse."
+
+[[practiceLines]]
+kanji = "お互いの意見を尊重してください。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "おたがいのいけんをそんちょうしてください。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Please respect each other's opinions."
+
+[[practiceLines]]
+kanji = "家族との関係を改善します。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "かぞくとのかんけいをかいぜんします。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I will improve family relationships."
+
+[[practiceLines]]
+kanji = "会話の中で意見を交換しましょう。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "かいわのなかでいけんをこうかんしましょう。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Let's exchange opinions during the conversation."
+
+[[practiceLines]]
+kanji = "家族と話し合って問題を解決します。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "かぞくとはなしあってもんだいをかいけつします。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "I will solve problems by talking with family."
+
+[[practiceLines]]
+kanji = "一緒に協力して問題を解決しましょう。"
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = "いっしょにきょうりょくしてもんだいをかいけつしましょう。"
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = ""
+
+[[practiceLines]]
+kanji = ""
+hiragana = ""
+romaji = ""
+english = "Let's solve problems by working together."

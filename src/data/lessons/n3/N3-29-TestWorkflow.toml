@@ -1,0 +1,134 @@
+id = "N3-29"
+level = "N3"
+title = "Test Lesson for Workflow (テストワークフロールーレン)"
+scenario = "A test lesson to verify the workflow for creating and validating lessons."
+canDoStatements = [
+  "Test lesson for workflow validation",
+  "Verify YAML parsing works correctly",
+  "Check that all activities are properly formatted"
+]
+culturalNotes = [
+  "This is a test lesson to verify the workflow.",
+  "All prompt fields with colons should be properly quoted.",
+  "The lesson should compile without errors."
+]
+
+[[vocabulary]]
+kanji = "テスト"
+hiragana = "テスト"
+romaji = "tbd"
+english = "test"
+
+[[vocabulary]]
+kanji = "成功"
+hiragana = "せいこう"
+romaji = "tbd"
+english = "success"
+
+[[activities]]
+id = "n3-29-test-mc"
+type = "multiple_choice"
+prompt = "Choose the correct question for 'About the test?'"
+
+  [[activities.options]]
+  id = "option-1"
+  isCorrect = true
+  feedback = "Correct. ～について is used to ask about a topic or subject."
+
+    [activities.options.choice]
+    kanji = "テストについて詳しく教えてください。"
+    hiragana = "テストについてくわしくおしえてください。"
+    romaji = "tbd"
+    english = "Please teach me in detail about the test."
+
+  [[activities.options]]
+  id = "option-2"
+  isCorrect = false
+  feedback = 'This is a direct request but not specifically about "about" the topic.'
+
+    [activities.options.choice]
+    kanji = "テストの内容を教えてください。"
+    hiragana = "テストのないようをおしえてください。"
+    romaji = "tbd"
+    english = "Please tell me the test content."
+
+[[activities]]
+id = "n3-29-test-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning 'I don't know whether the test will succeed.'"
+solutionTokenIds = [ "tesuto-ga", "seikou-suru", "ka-douka", "wakarimasen" ]
+feedback = "Correct. (Whether X will happen) uses the ～かどうか pattern."
+
+  [activities.target]
+  kanji = "テストが成功するかどうか分かりません。"
+  hiragana = "テストがせいこうするかどうかわかりません。"
+  romaji = "tbd"
+  english = "I don't know whether the test will succeed."
+
+  [[activities.tokens]]
+  id = "tesuto-ga"
+
+    [activities.tokens.line]
+    kanji = "テストが"
+    hiragana = "テストが"
+    romaji = "tbd"
+    english = "test (subject)"
+
+  [[activities.tokens]]
+  id = "seikou-suru"
+
+    [activities.tokens.line]
+    kanji = "成功する"
+    hiragana = "せいこうする"
+    romaji = "tbd"
+    english = "to succeed"
+
+  [[activities.tokens]]
+  id = "ka-douka"
+
+    [activities.tokens.line]
+    kanji = "かどうか"
+    hiragana = "かどうか"
+    romaji = "tbd"
+    english = "whether"
+
+  [[activities.tokens]]
+  id = "wakarimasen"
+
+    [activities.tokens.line]
+    kanji = "分かりません"
+    hiragana = "わかりません"
+    romaji = "tbd"
+    english = "I don't know"
+
+[[grammarDetails]]
+pattern = "～について"
+meaning = "Used to ask about a topic or subject."
+
+  [grammarDetails.example]
+  kanji = "テストについて詳しく教えてください。"
+  hiragana = "テストについてくわしくおしえてください。"
+  romaji = "tbd"
+  english = "Please teach me in detail about the test."
+
+[[grammarDetails]]
+pattern = "～かどうか"
+meaning = "Used to express uncertainty or to ask if something is true."
+
+  [grammarDetails.example]
+  kanji = "テストが成功するかどうか分かりません。"
+  hiragana = "テストがせいこうするかどうかわかりません。"
+  romaji = "tbd"
+  english = "I don't know whether the test will succeed."
+
+[[practiceLines]]
+kanji = "テストについて詳しく教えてください。"
+hiragana = "テストについてくわしくおしえてください。"
+romaji = "tbd"
+english = "Please teach me in detail about the test."
+
+[[practiceLines]]
+kanji = "テストが成功するかどうか分かりません。"
+hiragana = "テストがせいこうするかどうかわかりません。"
+romaji = "tbd"
+english = "I don't know whether the test will succeed."

@@ -1,0 +1,494 @@
+id = "N4-48"
+level = "N4"
+title = "Causative Voice (使役形 - しえきけい)"
+scenario = "Describing situations where someone makes or lets someone else do something, such as a parent making a child study or a teacher letting a student speak."
+canDoStatements = [
+  "Express that someone made or let someone do something using the causative form (～させる).",
+  "Discuss situations involving permission or coercion.",
+  "Talk about causing someone to feel an emotion."
+]
+culturalNotes = [
+  "The causative form can express both 'making someone do something' (coercion) and 'letting someone do something' (permission). The nuance depends heavily on the context and the relationship between the people involved."
+]
+grammarPoints = [ "～させる" ]
+
+[[vocabulary]]
+kanji = "させる"
+hiragana = "させる"
+romaji = "tbd"
+english = "to make/let do"
+
+[[vocabulary]]
+kanji = "行かせる"
+hiragana = "いかせる"
+romaji = "tbd"
+english = "to make/let go"
+
+[[vocabulary]]
+kanji = "食べさせる"
+hiragana = "たべさせる"
+romaji = "tbd"
+english = "to make/let eat"
+
+[[vocabulary]]
+kanji = "飲ませる"
+hiragana = "のませる"
+romaji = "tbd"
+english = "to make/let drink"
+
+[[vocabulary]]
+kanji = "勉強させる"
+hiragana = "べんきょうさせる"
+romaji = "tbd"
+english = "to make/let study"
+
+[[vocabulary]]
+kanji = "走らせる"
+hiragana = "はしらせる"
+romaji = "tbd"
+english = "to make/let run"
+
+[[vocabulary]]
+kanji = "習わせる"
+hiragana = "ならわせる"
+romaji = "tbd"
+english = "to make/let learn"
+
+[[vocabulary]]
+kanji = "待たせる"
+hiragana = "またせる"
+romaji = "tbd"
+english = "to make wait"
+
+[[vocabulary]]
+kanji = "掃除させる"
+hiragana = "そうじさせる"
+romaji = "tbd"
+english = "to make/let clean"
+
+[[vocabulary]]
+kanji = "泣かせる"
+hiragana = "なかせる"
+romaji = "tbd"
+english = "to make cry"
+
+[[vocabulary]]
+kanji = "笑わせる"
+hiragana = "わらわせる"
+romaji = "tbd"
+english = "to make laugh"
+
+[[vocabulary]]
+kanji = "子供"
+hiragana = "こども"
+romaji = "tbd"
+english = "child"
+
+[[activities]]
+id = "n4-48-study-builder"
+type = "sentence_builder"
+prompt = 'Build_ "My mother made me study."'
+solutionTokenIds = [ "haha-watashi-ni", "benkyou-sasemashita" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "母は私に勉強させました。"
+  hiragana = "はははわたしにべんきょうさせました。"
+  romaji = "tbd"
+  english = "My mother made me study."
+
+  [[activities.tokens]]
+  id = "haha-watashi-ni"
+
+    [activities.tokens.line]
+    kanji = "母は私に"
+    hiragana = "はははわたしに"
+    romaji = "tbd"
+    english = "My mother to me"
+
+  [[activities.tokens]]
+  id = "benkyou-sasemashita"
+
+    [activities.tokens.line]
+    kanji = "勉強させました。"
+    hiragana = "べんきょうさせました。"
+    romaji = "tbd"
+    english = "made to study."
+
+[[activities]]
+id = "n4-48-wait-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I made my friend wait."'
+solutionTokenIds = [ "tomodachi-o", "matasemashita" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "友達を待たせました。"
+  hiragana = "ともだちをまたせました。"
+  romaji = "tbd"
+  english = "I made my friend wait."
+
+  [[activities.tokens]]
+  id = "tomodachi-o"
+
+    [activities.tokens.line]
+    kanji = "友達を"
+    hiragana = "ともだちを"
+    romaji = "tbd"
+    english = "friend (object)"
+
+  [[activities.tokens]]
+  id = "matasemashita"
+
+    [activities.tokens.line]
+    kanji = "待たせました。"
+    hiragana = "またせました。"
+    romaji = "tbd"
+    english = "made to wait."
+
+[[activities]]
+id = "n4-48-laugh-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I made them laugh'?"
+
+  [[activities.options]]
+  id = "n4-48-laugh-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "笑わせました。"
+    hiragana = "わらわせました。"
+    romaji = "tbd"
+    english = "I made them laugh."
+
+  [[activities.options]]
+  id = "n4-48-laugh-distractor-1"
+  isCorrect = false
+  feedback = "This is active voice (I laughed), not causative (I made them laugh)."
+
+    [activities.options.choice]
+    kanji = "笑いました。"
+    hiragana = "わらいました。"
+    romaji = "tbd"
+    english = "I laughed."
+
+  [[activities.options]]
+  id = "n4-48-laugh-distractor-2"
+  isCorrect = false
+  feedback = "This is future/habitual, not past tense."
+
+    [activities.options.choice]
+    kanji = "笑わせます。"
+    hiragana = "わらわせます。"
+    romaji = "tbd"
+    english = "I will make them laugh."
+
+[[activities]]
+id = "n4-48-cry-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I made her cry."'
+solutionTokenIds = [ "kanojo-o", "nakasemashita" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "彼女を泣かせました。"
+  hiragana = "かのじょをなかせました。"
+  romaji = "tbd"
+  english = "I made her cry."
+
+  [[activities.tokens]]
+  id = "kanojo-o"
+
+    [activities.tokens.line]
+    kanji = "彼女を"
+    hiragana = "かのじょを"
+    romaji = "tbd"
+    english = "her (object)"
+
+  [[activities.tokens]]
+  id = "nakasemashita"
+
+    [activities.tokens.line]
+    kanji = "泣かせました。"
+    hiragana = "なかせました。"
+    romaji = "tbd"
+    english = "made to cry."
+
+[[activities]]
+id = "n4-48-eat-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I made the child eat vegetables."'
+solutionTokenIds = [ "kodomo-ni-yasai", "tabesasemashita" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "子供に野菜を食べさせました。"
+  hiragana = "こどもにやさいをたべさせました。"
+  romaji = "tbd"
+  english = "I made the child eat vegetables."
+
+  [[activities.tokens]]
+  id = "kodomo-ni-yasai"
+
+    [activities.tokens.line]
+    kanji = "子供に野菜を"
+    hiragana = "こどもにやさいを"
+    romaji = "tbd"
+    english = "to the child vegetables"
+
+  [[activities.tokens]]
+  id = "tabesasemashita"
+
+    [activities.tokens.line]
+    kanji = "食べさせました。"
+    hiragana = "たべさせました。"
+    romaji = "tbd"
+    english = "made to eat."
+
+[[activities]]
+id = "n4-48-go-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'The teacher let the student go'?"
+
+  [[activities.options]]
+  id = "n4-48-go-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "先生は学生を行かせました。"
+    hiragana = "せんせいはがくせいにいかせました。"
+    romaji = "tbd"
+    english = "The teacher let the student go."
+
+  [[activities.options]]
+  id = "n4-48-go-distractor-1"
+  isCorrect = false
+  feedback = "This is a simple statement, not causative."
+
+    [activities.options.choice]
+    kanji = "先生は学生が行きました。"
+    hiragana = "せんせいはがくせいがいきました。"
+    romaji = "tbd"
+    english = "The student went to the teacher."
+
+  [[activities.options]]
+  id = "n4-48-go-distractor-2"
+  isCorrect = false
+  feedback = "This is future/habitual, not past tense."
+
+    [activities.options.choice]
+    kanji = "先生は学生に行かせます。"
+    hiragana = "せんせいはがくせいにいかせます。"
+    romaji = "tbd"
+    english = "The teacher will let the student go."
+
+[[activities]]
+id = "n4-48-run-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I made the child run."'
+solutionTokenIds = [ "kodomo-ni-hashirasemashita" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "子供に走らせました。"
+  hiragana = "こどもにはしらせました。"
+  romaji = "tbd"
+  english = "I made the child run."
+
+  [[activities.tokens]]
+  id = "kodomo-ni-hashirasemashita"
+
+    [activities.tokens.line]
+    kanji = "子供に走らせました。"
+    hiragana = "こどもにはしらせました。"
+    romaji = "tbd"
+    english = "made the child run."
+
+[[activities]]
+id = "n4-48-drink-choice"
+type = "multiple_choice"
+prompt = "Which phrase means 'make/let them drink water'?"
+
+  [[activities.options]]
+  id = "n4-48-drink-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "水を飲ませる"
+    hiragana = "みずをのませる"
+    romaji = "tbd"
+    english = "to make/let drink water"
+
+  [[activities.options]]
+  id = "n4-48-drink-distractor-1"
+  isCorrect = false
+  feedback = "This is active voice, not causative."
+
+    [activities.options.choice]
+    kanji = "水を飲む"
+    hiragana = "みずをのむ"
+    romaji = "tbd"
+    english = "to drink water"
+
+  [[activities.options]]
+  id = "n4-48-drink-distractor-2"
+  isCorrect = false
+  feedback = "This is potential voice, not causative."
+
+    [activities.options.choice]
+    kanji = "水を飲める"
+    hiragana = "みずをのめる"
+    romaji = "tbd"
+    english = "can drink water"
+
+[[activities]]
+id = "n4-48-study-builder-2"
+type = "sentence_builder"
+prompt = 'Build_ "I made them learn Japanese."'
+solutionTokenIds = [ "nihongo-narawasemashita" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "日本語を習わせました。"
+  hiragana = "にほんごをならわせました。"
+  romaji = "tbd"
+  english = "I made them learn Japanese."
+
+  [[activities.tokens]]
+  id = "nihongo-narawasemashita"
+
+    [activities.tokens.line]
+    kanji = "日本語を習わせました。"
+    hiragana = "にほんごをならわせました。"
+    romaji = "tbd"
+    english = "made them learn Japanese."
+
+[[activities]]
+id = "n4-48-clean-dialogue"
+type = "dialogue_branch"
+prompt = "Discuss chores."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "A"
+
+    [activities.nodes.line]
+    kanji = "弟に掃除をさせましたか。"
+    hiragana = "おとうとにそうじをさせましたか。"
+    romaji = "otouto ni souji wosasemashitaka."
+    english = "Did you make your younger brother clean?"
+
+    [[activities.nodes.choices]]
+    id = "choice-yes"
+    feedback = "Good job teaching responsibility!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "はい、掃除をさせました。"
+      hiragana = "はい、そうじをさせました。"
+      romaji = "hai , souji wosasemashita."
+      english = "Yes, I made him clean."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-no"
+    feedback = "That's okay."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "いいえ、させませんでした。"
+      hiragana = "いいえ、させませんでした。"
+      romaji = "iie , sasemasendeshita."
+      english = "No, I didn't make him do it."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 5
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "B"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "そうですか。"
+    hiragana = "そうですか。"
+    romaji = "soudesuka."
+    english = "I see."
+
+[[grammarDetails]]
+pattern = "～させる"
+meaning = "The causative form, used to express making someone do something or letting someone do something."
+
+  [grammarDetails.example]
+  kanji = "母は私に勉強させました。"
+  hiragana = "はははわたしにべんきょうさせました。"
+  romaji = "tbd"
+  english = "My mother made me study."
+
+[[practiceLines]]
+kanji = "母は私に勉強させました。"
+hiragana = "はははわたしにべんきょうさせました。"
+romaji = "tbd"
+english = "My mother made me study."
+
+[[practiceLines]]
+kanji = "先生は学生に行かせました。"
+hiragana = "せんせいはがくせいにいかせました。"
+romaji = "tbd"
+english = "The teacher let the student go."
+
+[[practiceLines]]
+kanji = "子供に野菜を食べさせました。"
+hiragana = "こどもにやさいをたべさせました。"
+romaji = "tbd"
+english = "I made the child eat vegetables."
+
+[[practiceLines]]
+kanji = "友達を待たせました。"
+hiragana = "ともだちをまたせました。"
+romaji = "tbd"
+english = "I made my friend wait."
+
+[[practiceLines]]
+kanji = "弟に掃除をさせました。"
+hiragana = "おとうとにそうじをさせました。"
+romaji = "tbd"
+english = "I made my younger brother clean."
+
+[[practiceLines]]
+kanji = "彼女を泣かせました。"
+hiragana = "かのじょをなかせました。"
+romaji = "tbd"
+english = "I made her cry."
+
+[[practiceLines]]
+kanji = "面白い話で笑わせました。"
+hiragana = "おもしろいはなしでわらわせました。"
+romaji = "tbd"
+english = "I made them laugh with a funny story."
+
+[[practiceLines]]
+kanji = "子供に走らせました。"
+hiragana = "こどもにはしらせました。"
+romaji = "tbd"
+english = "I made the child run."
+
+[[practiceLines]]
+kanji = "水を飲ませました。"
+hiragana = "みずをのませました。"
+romaji = "tbd"
+english = "I made them drink water."
+
+[[practiceLines]]
+kanji = "日本語を習わせました。"
+hiragana = "にほんごをならわせました。"
+romaji = "tbd"
+english = "I made them learn Japanese."

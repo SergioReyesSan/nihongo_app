@@ -1,0 +1,664 @@
+id = "N3-13"
+level = "N3"
+title = "Lease Renewal Negotiation (家賃更新交渉)"
+scenario = "A tenant negotiates with a landlord or real estate agent about renewing their lease, discussing rent adjustments, repairs, and lease terms."
+canDoStatements = [
+  "Negotiate lease renewal terms with a landlord or real estate agent.",
+  "Express concerns about rent increases and property conditions.",
+  "Propose solutions for lease modifications and repairs.",
+  "Use advanced vocabulary related to lease agreements and property management."
+]
+culturalNotes = [
+  "In Japan, lease negotiations are typically conducted politely and formally, with an emphasis on maintaining good relationships.",
+  "The concept of \"kansha\" (thanks/ gratitude) is important in negotiations, even when discussing disagreements.",
+  "Tenants often emphasize their good track record as a reason for favorable terms.",
+  "Property maintenance responsibilities are usually clearly defined in Japanese rental contracts."
+]
+grammarPoints = [ "～てはいけません", "～てもいいですか", "～たほうがいいです" ]
+
+[[vocabulary]]
+kanji = "賃料"
+hiragana = "ちんりょう"
+romaji = "tbd"
+english = "rent/rental fee"
+
+[[vocabulary]]
+kanji = "更新"
+hiragana = "こうしん"
+romaji = "tbd"
+english = "renewal"
+
+[[vocabulary]]
+kanji = "交渉"
+hiragana = "こうしょう"
+romaji = "tbd"
+english = "negotiation"
+
+[[vocabulary]]
+kanji = "修理"
+hiragana = "しゅうり"
+romaji = "tbd"
+english = "repair"
+
+[[vocabulary]]
+kanji = "費用"
+hiragana = "ひよう"
+romaji = "tbd"
+english = "cost/expense"
+
+[[vocabulary]]
+kanji = "負担"
+hiragana = "ふたん"
+romaji = "tbd"
+english = "bearing (costs)"
+
+[[vocabulary]]
+kanji = "条件"
+hiragana = "じょうけん"
+romaji = "tbd"
+english = "condition/terms"
+
+[[vocabulary]]
+kanji = "細心"
+hiragana = "さいしん"
+romaji = "tbd"
+english = "careful attention"
+
+[[vocabulary]]
+kanji = "顧客"
+hiragana = "こけつ"
+romaji = "tbd"
+english = "customer/client"
+
+[[vocabulary]]
+kanji = "確認"
+hiragana = "かくにん"
+romaji = "tbd"
+english = "confirmation"
+
+[[vocabulary]]
+kanji = "お願い"
+hiragana = "おねがい"
+romaji = "tbd"
+english = "please (formal request)"
+
+[[vocabulary]]
+kanji = "お願いします"
+hiragana = "おねがいします"
+romaji = "tbd"
+english = "please (polite request)"
+
+[[vocabulary]]
+kanji = "お礼"
+hiragana = "おれい"
+romaji = "tbd"
+english = "gratitude/thanks"
+
+[[vocabulary]]
+kanji = "丁寧"
+hiragana = "ていねい"
+romaji = "tbd"
+english = "polite/courteous"
+
+[[vocabulary]]
+kanji = "規定"
+hiragana = "きてい"
+romaji = "tbd"
+english = "regulations/rules"
+
+[[activities]]
+id = "n3-13-repair-negotiation"
+type = "sentence_builder"
+prompt = "Build_ You must not neglect repairs."
+solutionTokenIds = [ "n3-13-shūri-wo", "n3-13-okutatte-wa-ikemasu" ]
+feedback = "Correct! Using ～てはいけません to express formal prohibition."
+
+  [activities.target]
+  kanji = "修理を怠ってはいけません。"
+  hiragana = "しゅうりをおくたってはいけません。"
+  romaji = "tbd"
+  english = "You must not neglect repairs."
+
+  [[activities.tokens]]
+  id = "n3-13-shūri-wo"
+
+    [activities.tokens.line]
+    kanji = "修理を"
+    hiragana = "しゅうりを"
+    romaji = "tbd"
+    english = "repair (object)"
+
+  [[activities.tokens]]
+  id = "n3-13-okutatte-wa-ikemasu"
+
+    [activities.tokens.line]
+    kanji = "怠ってはいけません。"
+    hiragana = "おくたってはいけません。"
+    romaji = "tbd"
+    english = "must not neglect."
+
+[[activities]]
+id = "n3-13-repair-costs"
+type = "multiple_choice"
+prompt = "Which phrase means 'repair costs'?"
+
+  [[activities.options]]
+  id = "n3-13-shūri-hiyou-correct"
+  isCorrect = true
+  feedback = "Correct! This is the standard way to express repair costs."
+
+    [activities.options.choice]
+    kanji = "修理の費用"
+    hiragana = "しゅうりのひよう"
+    romaji = "tbd"
+    english = "repair costs"
+
+  [[activities.options]]
+  id = "n3-13-shūri-hiyou-distractor-1"
+  isCorrect = false
+  feedback = "This refers to the burden/承担 of repair costs, not the cost itself."
+
+    [activities.options.choice]
+    kanji = "修理の負担"
+    hiragana = "しゅうりのふたん"
+    romaji = "tbd"
+    english = "repair burden"
+
+  [[activities.options]]
+  id = "n3-13-shūri-hiyou-distractor-2"
+  isCorrect = false
+  feedback = "This refers to the conditions for repairs, not the costs."
+
+    [activities.options.choice]
+    kanji = "修理の条件"
+    hiragana = "しゅうりのじょうけん"
+    romaji = "tbd"
+    english = "repair conditions"
+
+[[activities]]
+id = "n3-13-better-rent"
+type = "sentence_builder"
+prompt = "Build_ It would be better to lower the rent next time."
+solutionTokenIds = [
+  "n3-13-kondo-wa-chinryou-wo",
+  "n3-13-hikisageta-houga-ii-desu"
+]
+feedback = "Correct! Using ～たほうがいいです for giving advice."
+
+  [activities.target]
+  kanji = "今度は賃料を引き下げたほうがいいです。"
+  hiragana = "こんどはちんりょうをひきさげたほうがいいです。"
+  romaji = "tbd"
+  english = "It would be better to lower the rent next time."
+
+  [[activities.tokens]]
+  id = "n3-13-kondo-wa-chinryou-wo"
+
+    [activities.tokens.line]
+    kanji = "今度は賃料を"
+    hiragana = "こんどはちんりょうを"
+    romaji = "tbd"
+    english = "next time the rent"
+
+  [[activities.tokens]]
+  id = "n3-13-hikisageta-houga-ii-desu"
+
+    [activities.tokens.line]
+    kanji = "引き下げたほうがいいです。"
+    hiragana = "ひきさげたほうがいいです。"
+    romaji = "tbd"
+    english = "would be better to lower."
+
+[[activities]]
+id = "n3-13-repair-costs-request"
+type = "particle_sniper"
+prompt = "Complete the sentence Is it okay if I bear the repair costs?"
+
+  [activities.target]
+  kanji = "修理の費用を負担してもいいですか。"
+  hiragana = "しゅうりのひようをふたんしてもいいですか。"
+  romaji = "tbd"
+  english = "Is it okay if I bear the repair costs?"
+
+  [activities.beforeGap]
+  kanji = "修理の費用を"
+  hiragana = "しゅうりのひようを"
+  romaji = "tbd"
+  english = "the repair costs"
+
+  [activities.afterGap]
+  kanji = "してもいいですか。"
+  hiragana = "してもいいですか。"
+  romaji = "tbd"
+  english = "is it okay?"
+
+  [[activities.choices]]
+  id = "n3-13-repair-costs-choice-0"
+  particle = "てもいいですか"
+  romaji = "tte mo ii desuka"
+  isCorrect = true
+  explanation = "Correct! ～てもいいですか is used for asking permission for an action."
+  feedback = "Correct! This is the polite request form for asking permission to do something."
+
+  [[activities.choices]]
+  id = "n3-13-repair-costs-choice-1"
+  particle = "てはいけません"
+  romaji = "te wa ikemasu"
+  isCorrect = false
+  explanation = "～てはいけません expresses prohibition, not permission."
+  feedback = "This expresses prohibition, not asking for permission."
+
+[[activities]]
+id = "n3-13-lease-terms"
+type = "sentence_builder"
+prompt = "Build_ Please confirm all conditions."
+solutionTokenIds = [ "n3-13-subete-no-jōken-wo", "n3-13-kakunin-shite-kudasai" ]
+feedback = "Correct! Using ～てください for a polite request."
+
+  [activities.target]
+  kanji = "すべての条件を確認してください。"
+  hiragana = "すべてのじょうけんをかくにんしてください。"
+  romaji = "tbd"
+  english = "Please confirm all conditions."
+
+  [[activities.tokens]]
+  id = "n3-13-subete-no-jōken-wo"
+
+    [activities.tokens.line]
+    kanji = "すべての条件を"
+    hiragana = "すべてのじょうけんを"
+    romaji = "tbd"
+    english = "all conditions"
+
+  [[activities.tokens]]
+  id = "n3-13-kakunin-shite-kudasai"
+
+    [activities.tokens.line]
+    kanji = "確認してください。"
+    hiragana = "かくにんしてください。"
+    romaji = "tbd"
+    english = "please confirm."
+
+[[activities]]
+id = "n3-13-patient-negotiation"
+type = "reading_matrix"
+prompt = "Read the negotiation scenario and answer questions."
+
+  [[activities.passage]]
+  kanji = "顧客は、家賃の更新交渉をしました。"
+  hiragana = "こけつは、やちんのこうしんこうしょうをしました。"
+  romaji = "tbd"
+  english = "The client negotiated the rent renewal."
+
+  [[activities.passage]]
+  kanji = "丁寧に交渉し、すべての条件を確認しました。"
+  hiragana = "ていねいにこうしょうし、すべてのじょうけんをかくにんしました。"
+  romaji = "tbd"
+  english = "He negotiated politely and confirmed all conditions."
+
+  [[activities.passage]]
+  kanji = "修理の費用は賃貸業者に負担してもらいます。"
+  hiragana = "しゅうりのひようはちんたいぎょうしゃにふたんしてもらいます。"
+  romaji = "tbd"
+  english = "The repair costs will be borne by the landlord."
+
+  [[activities.passage]]
+  kanji = "賃料の更新交渉は難しいです。"
+  hiragana = "ちんりょうのこうしんこうしょうはむずかしいです。"
+  romaji = "tbd"
+  english = "Lease renewal negotiation is difficult."
+
+  [[activities.passage]]
+  kanji = "丁寧な態度で交渉してください。"
+  hiragana = "ていねいなたいどでこうしょうしてください。"
+  romaji = "tbd"
+  english = "Please negotiate with a polite attitude."
+
+  [[activities.questions]]
+  id = "n3-13-negotiation-difficult"
+  prompt = "What is difficult about lease renewal negotiation?"
+
+    [activities.questions.line]
+    kanji = "賃料の更新交渉は難しいです。"
+    hiragana = "ちんりょうのこうしんこうしょうはむずかしいです。"
+    romaji = "tbd"
+    english = "Lease renewal negotiation is difficult."
+
+    [[activities.questions.options]]
+    id = "n3-13-negotiation-difficult-correct"
+    isCorrect = true
+    feedback = "Correct! The passage says that negotiating rent renewal is difficult."
+
+      [activities.questions.options.choice]
+      kanji = "賃料の更新"
+      hiragana = "ちんりょうのこうしん"
+      romaji = "tbd"
+      english = "rent renewal"
+
+    [[activities.questions.options]]
+    id = "n3-13-negotiation-difficult-distractor-1"
+    isCorrect = false
+    feedback = "The passage mentions repair costs, but not that they make negotiations difficult."
+
+      [activities.questions.options.choice]
+      kanji = "修理の費用"
+      hiragana = "しゅうりのひよう"
+      romaji = "tbd"
+      english = "repair costs"
+
+    [[activities.questions.options]]
+    id = "n3-13-negotiation-difficult-distractor-2"
+    isCorrect = false
+    feedback = "This is what one should use for negotiation, but not what makes it difficult."
+
+      [activities.questions.options.choice]
+      kanji = "丁寧な態度"
+      hiragana = "ていねいなたいど"
+      romaji = "tbd"
+      english = "polite attitude"
+
+[[activities]]
+id = "n3-13-lease-negotiation"
+type = "dialogue_branch"
+prompt = "Negotiate a lease renewal with a landlord."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "A"
+
+    [activities.nodes.line]
+    kanji = "今度は家賃を引き下げたほうがいいです。"
+    hiragana = "こんどはやちんをひきさげたほうがいいです。"
+    romaji = "kondo wa yachin wo hikisageta houga ii desu."
+    english = "It would be better to lower the rent next time."
+
+    [[activities.nodes.choices]]
+    id = "choice-lower-rent"
+    feedback = "Good! You're suggesting a solution."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "それは良い考えです。しかし、修理の費用は賃貸業者に負担してもらいます。"
+      hiragana = "それはじいこういです。しかし、しゅうりのひようはちんたいぎょうしゃにふたんしてもらいます。"
+      romaji = "sore wa ii kangae desu. shikashi , shūri no hiyou ha chin tai gyou sha ni futan shite moraimasu."
+      english = "That's a good idea. However, the repair costs will be borne by the landlord."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 20
+
+    [[activities.nodes.choices]]
+    id = "choice-keep-rent"
+    feedback = "This is a polite refusal."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "申し訳ありませんが、家賃を引き下げることはできません。"
+      hiragana = "もうしわけありませんが、やちんをひきさげることはできません。"
+      romaji = "moushiwake arimasen ga , yachin wo hikisageru koto wa dekimasen."
+      english = "I'm sorry, but I cannot lower the rent."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "B"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "ありがとうございます。丁寧に交渉してください。"
+    hiragana = "ありがとうございます。ていねいにこうしょうしてください。"
+    romaji = "arigatou gozaimasu. teinei ni koushou shite kudasai."
+    english = "Thank you very much. Please negotiate politely."
+
+[[activities]]
+id = "n3-13-petition-request"
+type = "sentence_builder"
+prompt = "Build_ Please negotiate politely."
+solutionTokenIds = [ "n3-13-teinei-ni", "n3-13-koushou-shite-kudasai" ]
+feedback = "Correct! Using ～てください for a polite request."
+
+  [activities.target]
+  kanji = "丁寧に交渉してください。"
+  hiragana = "ていねいにこうしょうしてください。"
+  romaji = "tbd"
+  english = "Please negotiate politely."
+
+  [[activities.tokens]]
+  id = "n3-13-teinei-ni"
+
+    [activities.tokens.line]
+    kanji = "丁寧に"
+    hiragana = "ていねいに"
+    romaji = "tbd"
+    english = "politely"
+
+  [[activities.tokens]]
+  id = "n3-13-koushou-shite-kudasai"
+
+    [activities.tokens.line]
+    kanji = "交渉してください。"
+    hiragana = "こうしょうしてください。"
+    romaji = "tbd"
+    english = "please negotiate."
+
+[[activities]]
+id = "n3-13-gratitude"
+type = "multiple_choice"
+prompt = "How do you say 'I would like to express my gratitude' in Japanese?"
+
+  [[activities.options]]
+  id = "n3-13-orei-moushiagemasu-correct"
+  isCorrect = true
+  feedback = "Correct! This is a formal way to express gratitude."
+
+    [activities.options.choice]
+    kanji = "お礼を申し上げます。"
+    hiragana = "おれいをもうしあげます。"
+    romaji = "tbd"
+    english = "I would like to express my gratitude."
+
+  [[activities.options]]
+  id = "n3-13-orei-moushiagemasu-distractor-1"
+  isCorrect = false
+  feedback = "This is a polite request, not an expression of gratitude."
+
+    [activities.options.choice]
+    kanji = "お願いします。"
+    hiragana = "おねがいします。"
+    romaji = "tbd"
+    english = "Please (polite request)."
+
+  [[activities.options]]
+  id = "n3-13-orei-moushiagemasu-distractor-2"
+  isCorrect = false
+  feedback = "This is a request to negotiate politely, not an expression of gratitude."
+
+    [activities.options.choice]
+    kanji = "丁寧に交渉してください。"
+    hiragana = "ていねいにこうしょうしてください。"
+    romaji = "tbd"
+    english = "Please negotiate politely."
+
+[[activities]]
+id = "n3-13-repair-costs-confirmation"
+type = "reading_matrix"
+prompt = "Read the lease renewal details and identify who pays for repairs."
+
+  [[activities.passage]]
+  kanji = "顧客は、家賃の更新交渉をしました。"
+  hiragana = "こけつは、やちんのこうしんこうしょうをしました。"
+  romaji = "tbd"
+  english = "The client negotiated the rent renewal."
+
+  [[activities.passage]]
+  kanji = "丁寧に交渉し、すべての条件を確認しました。"
+  hiragana = "ていねいにこうしょうし、すべてのじょうけんをかくにんしました。"
+  romaji = "tbd"
+  english = "He negotiated politely and confirmed all conditions."
+
+  [[activities.passage]]
+  kanji = "修理の費用は賃貸業者に負担してもらいます。"
+  hiragana = "しゅうりのひようはちんたいぎょうしゃにふたんしてもらいます。"
+  romaji = "tbd"
+  english = "The repair costs will be borne by the landlord."
+
+  [[activities.passage]]
+  kanji = "賃料の更新交渉は難しいです。"
+  hiragana = "ちんりょうのこうしんこうしょうはむずかしいです。"
+  romaji = "tbd"
+  english = "Lease renewal negotiation is difficult."
+
+  [[activities.passage]]
+  kanji = "丁寧な態度で交渉してください。"
+  hiragana = "ていねいなたいどでこうしょうしてください。"
+  romaji = "tbd"
+  english = "Please negotiate with a polite attitude."
+
+  [[activities.questions]]
+  id = "n3-13-repair-payer"
+  prompt = "Who is responsible for paying repair costs?"
+
+    [activities.questions.line]
+    kanji = "修理の費用は誰に負担してもらいますか。"
+    hiragana = "しゅうりのひようはだれにふたんしてもらいますか。"
+    romaji = "tbd"
+    english = "Who is responsible for paying repair costs?"
+
+    [[activities.questions.options]]
+    id = "n3-13-repair-payer-correct"
+    isCorrect = true
+    feedback = "Correct! The passage states that repair costs will be borne by the landlord."
+
+      [activities.questions.options.choice]
+      kanji = "賃貸業者"
+      hiragana = "ちんたいぎょうしゃ"
+      romaji = "tbd"
+      english = "landlord/property manager"
+
+    [[activities.questions.options]]
+    id = "n3-13-repair-payer-distractor-1"
+    isCorrect = false
+    feedback = "The client is the tenant, not the one paying for repairs."
+
+      [activities.questions.options.choice]
+      kanji = "顧客"
+      hiragana = "こけつ"
+      romaji = "tbd"
+      english = "client"
+
+    [[activities.questions.options]]
+    id = "n3-13-repair-payer-distractor-2"
+    isCorrect = false
+    feedback = "While a manager might be involved, the passage specifically mentions the landlord."
+
+      [activities.questions.options.choice]
+      kanji = "管理人"
+      hiragana = "かんりにん"
+      romaji = "tbd"
+      english = "manager"
+
+[[grammarDetails]]
+pattern = "～てはいけません"
+meaning = "Cannot do (formal prohibition)"
+
+  [grammarDetails.example]
+  kanji = "修理を怠ってはいけません。"
+  hiragana = "しゅうりをおくたってはいけません。"
+  romaji = "tbd"
+  english = "You must not neglect repairs."
+
+[[grammarDetails]]
+pattern = "～てもいいですか"
+meaning = "Is it okay if I...? (polite request)"
+
+  [grammarDetails.example]
+  kanji = "修理の費用を負担してもいいですか。"
+  hiragana = "しゅうりのひようをふたんしてもいいですか。"
+  romaji = "tbd"
+  english = "Is it okay if I bear the repair costs?"
+
+[[grammarDetails]]
+pattern = "～たほうがいいです"
+meaning = "It would be better to do (advice)"
+
+  [grammarDetails.example]
+  kanji = "今度は賃料を引き下げたほうがいいです。"
+  hiragana = "こんどはちんりょうをひきさげたほうがいいです。"
+  romaji = "tbd"
+  english = "It would be better to lower the rent next time."
+
+[[practiceLines]]
+kanji = "修理を怠ってはいけません。"
+hiragana = "しゅうりをおくたってはいけません。"
+romaji = "tbd"
+english = "You must not neglect repairs."
+
+[[practiceLines]]
+kanji = "修理の費用を負担してもいいですか。"
+hiragana = "しゅうりのひようをふたんしてもいいですか。"
+romaji = "tbd"
+english = "Is it okay if I bear the repair costs?"
+
+[[practiceLines]]
+kanji = "今度は賃料を引き下げたほうがいいです。"
+hiragana = "こんどはちんりょうをひきさげたほうがいいです。"
+romaji = "tbd"
+english = "It would be better to lower the rent next time."
+
+[[practiceLines]]
+kanji = "すべての条件を確認してください。"
+hiragana = "すべてのじょうけんをかくにんしてください。"
+romaji = "tbd"
+english = "Please confirm all conditions."
+
+[[practiceLines]]
+kanji = "丁寧に交渉してください。"
+hiragana = "ていねいにこうしょうしてください。"
+romaji = "tbd"
+english = "Please negotiate politely."
+
+[[practiceLines]]
+kanji = "お願いします。"
+hiragana = "おねがいします。"
+romaji = "tbd"
+english = "Please (polite request)."
+
+[[practiceLines]]
+kanji = "お礼を申し上げます。"
+hiragana = "おれいをもうしあげます。"
+romaji = "tbd"
+english = "I would like to express my gratitude."
+
+[[practiceLines]]
+kanji = "細心の注意を払ってください。"
+hiragana = "さいしんのちゅういをふらないでください。"
+romaji = "tbd"
+english = "Please pay careful attention."
+
+[[practiceLines]]
+kanji = "条件の変更は可能です。"
+hiragana = "じょうけんのへんこうはできます。"
+romaji = "tbd"
+english = "Changes to the conditions are possible."
+
+[[practiceLines]]
+kanji = "修理の費用は賃貸業者に負担してもらいます。"
+hiragana = "しゅうりのひようはちんたいぎょうしゃにふたんしてもらいます。"
+romaji = "tbd"
+english = "The repair costs will be borne by the landlord."
+
+[[practiceLines]]
+kanji = "賃料の更新交渉は難しいです。"
+hiragana = "ちんりょうのこうしんこうしょうはむずかしいです。"
+romaji = "tbd"
+english = "Lease renewal negotiation is difficult."
+
+[[practiceLines]]
+kanji = "丁寧な態度で交渉してください。"
+hiragana = "ていねいなたいどでこうしょうしてください。"
+romaji = "tbd"
+english = "Please negotiate with a polite attitude."

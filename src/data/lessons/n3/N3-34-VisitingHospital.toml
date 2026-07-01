@@ -1,0 +1,726 @@
+id = "N3-34"
+level = "N3"
+title = "Visiting a Hospital (病院に訪問する)"
+scenario = "A learner is visiting a hospital, asking for medical assistance, explaining symptoms, and communicating with healthcare professionals."
+canDoStatements = [
+  "Visit a hospital and seek medical assistance.",
+  "Explain symptoms and medical conditions to healthcare professionals.",
+  "Ask questions about medical procedures and treatments.",
+  "Request information about medications and prescriptions.",
+  "Communicate with healthcare staff during a hospital visit."
+]
+culturalNotes = [
+  "In Japan, hospitals often have a formal and polite communication style.",
+  "It's common to be asked about your symptoms and medical history.",
+  "Patients may be given forms to fill out before seeing a doctor.",
+  "Medical staff may ask detailed questions about the patient's condition.",
+  "It's polite to be clear and honest when explaining symptoms."
+]
+
+[[vocabulary]]
+kanji = "病院"
+hiragana = "びょういん"
+romaji = "tbd"
+english = "hospital"
+
+[[vocabulary]]
+kanji = "診察"
+hiragana = "しんさつ"
+romaji = "tbd"
+english = "examination"
+
+[[vocabulary]]
+kanji = "医者"
+hiragana = "いしゃ"
+romaji = "tbd"
+english = "doctor"
+
+[[vocabulary]]
+kanji = "症状"
+hiragana = "しょうじょう"
+romaji = "tbd"
+english = "symptom"
+
+[[vocabulary]]
+kanji = "薬"
+hiragana = "くすり"
+romaji = "tbd"
+english = "medicine"
+
+[[vocabulary]]
+kanji = "処方"
+hiragana = "しょほう"
+romaji = "tbd"
+english = "prescription"
+
+[[vocabulary]]
+kanji = "服"
+hiragana = "ふく"
+romaji = "tbd"
+english = "clothing"
+
+[[vocabulary]]
+kanji = "服を着る"
+hiragana = "ふくをきる"
+romaji = "tbd"
+english = "to put on clothes"
+
+[[vocabulary]]
+kanji = "服を脱ぐ"
+hiragana = "ふくをぬぐ"
+romaji = "tbd"
+english = "to take off clothes"
+
+[[vocabulary]]
+kanji = "服を着せる"
+hiragana = "ふくをきせる"
+romaji = "tbd"
+english = "to put on clothes (for others)"
+
+[[vocabulary]]
+kanji = "服を脱がす"
+hiragana = "ふくをぬがす"
+romaji = "tbd"
+english = "to take off clothes (for others)"
+
+[[vocabulary]]
+kanji = "服を着替える"
+hiragana = "ふくをきかえる"
+romaji = "tbd"
+english = "to change clothes"
+
+[[vocabulary]]
+kanji = "病気"
+hiragana = "びょうき"
+romaji = "tbd"
+english = "illness"
+
+[[vocabulary]]
+kanji = "お医者さん"
+hiragana = "おいしゃさん"
+romaji = "tbd"
+english = "doctor (honorific)"
+
+[[vocabulary]]
+kanji = "医療機関"
+hiragana = "いりょうきかん"
+romaji = "tbd"
+english = "medical institution"
+
+[[activities]]
+id = "n3-34-hospital-mc"
+type = "multiple_choice"
+prompt = 'Choose the sentence that means "After examining, I prescribe medicine."'
+
+  [[activities.options]]
+  id = "opt-correct"
+  isCorrect = true
+  feedback = "Correct. ～てから indicates sequence of actions."
+
+    [activities.options.choice]
+    kanji = "診察してから、薬を処方します。"
+    hiragana = "しんさつしてから、くすりをしょほうします。"
+    romaji = "tbd"
+    english = "After examining, I prescribe medicine."
+
+  [[activities.options]]
+  id = "opt-distractor-1"
+  isCorrect = false
+  feedback = "This is just a simple statement without showing the sequence."
+
+    [activities.options.choice]
+    kanji = "診察します。"
+    hiragana = "しんさつします。"
+    romaji = "tbd"
+    english = "I examine."
+
+  [[activities.options]]
+  id = "opt-distractor-2"
+  isCorrect = false
+  feedback = "This doesn't use the correct ～てから pattern."
+
+    [activities.options.choice]
+    kanji = "診察して薬を処方します。"
+    hiragana = "しんさつしてくすりをしょほうします。"
+    romaji = "tbd"
+    english = "Examining and prescribing medicine."
+
+[[activities]]
+id = "n3-34-symptoms-sb"
+type = "sentence_builder"
+prompt = 'Build a sentence meaning "Please tell me the symptoms."'
+solutionTokenIds = [ "shoujou-wo", "oshiete-kudasai" ]
+feedback = "Perfect! This uses the proper request pattern."
+
+  [activities.target]
+  kanji = "症状を教えてください。"
+  hiragana = "しょうじょうをおしえてください。"
+  romaji = "tbd"
+  english = "Please tell me the symptoms."
+
+  [[activities.tokens]]
+  id = "shoujou-wo"
+
+    [activities.tokens.line]
+    kanji = "症状を"
+    hiragana = "しょうじょうを"
+    romaji = "tbd"
+    english = "symptoms (object)"
+
+  [[activities.tokens]]
+  id = "oshiete-kudasai"
+
+    [activities.tokens.line]
+    kanji = "教えてください"
+    hiragana = "おしえてください"
+    romaji = "tbd"
+    english = "please tell me"
+
+[[activities]]
+id = "n3-34-hospital-prohibition-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Eat [gap] not to eat)."
+
+  [activities.target]
+  kanji = "食べてはいけません。"
+  hiragana = "たべてはいけません。"
+  romaji = "tbd"
+  english = "You must not eat."
+
+  [activities.beforeGap]
+  kanji = "食べ"
+  hiragana = "たべ"
+  romaji = "tbd"
+  english = "eat"
+
+  [activities.afterGap]
+  kanji = "てはいけません。"
+  hiragana = "てはいけません。"
+  romaji = "tbd"
+  english = "must not do"
+
+  [[activities.choices]]
+  id = "n3-34-hospital-prohibition-ps-choice-0"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object of the action."
+  feedback = "Correct! ～を is used for the object being eaten."
+
+  [[activities.choices]]
+  id = "n3-34-hospital-prohibition-ps-choice-1"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is eating, not what is eaten."
+
+  [[activities.choices]]
+  id = "n3-34-hospital-prohibition-ps-choice-2"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に marks direction or target."
+  feedback = "Incorrect. に would indicate direction or target of the action."
+
+[[activities]]
+id = "n3-34-visit-hospital-dialogue"
+type = "dialogue_branch"
+prompt = "You are visiting a hospital. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "診察してから、薬を処方します。"
+    hiragana = "しんさつしてから、くすりをしょほうします。"
+    romaji = "shinsatsu shite kara, kusuri wo shohou shimasu."
+    english = "After examining, I prescribe medicine."
+
+    [[activities.nodes.choices]]
+    id = "choice-examine"
+    feedback = "Good! You're getting examined."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "診察します。"
+      hiragana = "しんさつします。"
+      romaji = "shinsatsu shimasu."
+      english = "I examine."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+    [[activities.nodes.choices]]
+    id = "choice-please"
+    feedback = "Good! You're being polite."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "お願いします。"
+      hiragana = "おねがいします。"
+      romaji = "onegai shimasu."
+      english = "Please."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Doctor"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "症状を教えてください。"
+    hiragana = "しょうじょうをおしえてください。"
+    romaji = "shoujou wo oshiete kudasai."
+    english = "Please tell me the symptoms."
+
+[[activities]]
+id = "n3-34-examination-sequence-mc"
+type = "multiple_choice"
+prompt = "Which sentence correctly uses ～てから?"
+
+  [[activities.options]]
+  id = "opt-correct"
+  isCorrect = true
+  feedback = "Correct! ～てから indicates sequence of actions."
+
+    [activities.options.choice]
+    kanji = "診察してから、薬を処方します。"
+    hiragana = "しんさつしてから、くすりをしょほうします。"
+    romaji = "tbd"
+    english = "After examining, I prescribe medicine."
+
+  [[activities.options]]
+  id = "opt-distractor-1"
+  isCorrect = false
+  feedback = "This is just a simple statement without showing the sequence."
+
+    [activities.options.choice]
+    kanji = "診察します。"
+    hiragana = "しんさつします。"
+    romaji = "tbd"
+    english = "I examine."
+
+  [[activities.options]]
+  id = "opt-distractor-2"
+  isCorrect = false
+  feedback = "This doesn't use the correct ～てから pattern."
+
+    [activities.options.choice]
+    kanji = "診察して薬を処方します。"
+    hiragana = "しんさつしてくすりをしょほうします。"
+    romaji = "tbd"
+    english = "Examining and prescribing medicine."
+
+[[activities]]
+id = "n3-34-ask-symptoms-dialogue"
+type = "dialogue_branch"
+prompt = "You are explaining your symptoms. What should you say?"
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "You"
+
+    [activities.nodes.line]
+    kanji = "症状を教えてください。"
+    hiragana = "しょうじょうをおしえてください。"
+    romaji = "shoujou wo oshiete kudasai."
+    english = "Please tell me the symptoms."
+
+    [[activities.nodes.choices]]
+    id = "choice-symptom"
+    feedback = "Good! You're asking for medication."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "薬を処方してください。"
+      hiragana = "くすりをしょほうしてください。"
+      romaji = "kusuri wo shohou shite kudasai."
+      english = "Please prescribe medicine."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-doctor"
+    feedback = "Good! You're identifying who you met."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "お医者さんにお会いしました。"
+      hiragana = "おいしゃさんにおあいしました。"
+      romaji = "oisha-san ni oai shimashita."
+      english = "I met the doctor."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Doctor"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "お薬を飲んでください。"
+    hiragana = "おくすりをのんでください。"
+    romaji = "okusuri wo nonde kudasai."
+    english = "Please take the medicine."
+
+[[activities]]
+id = "n3-34-hospital-sb"
+type = "sentence_builder"
+prompt = 'Build a sentence meaning "I examine."'
+solutionTokenIds = [ "shinsatsu-shimasu" ]
+feedback = "Perfect! This is the basic form for examining."
+
+  [activities.target]
+  kanji = "診察します。"
+  hiragana = "しんさつします。"
+  romaji = "tbd"
+  english = "I examine."
+
+  [[activities.tokens]]
+  id = "shinsatsu-shimasu"
+
+    [activities.tokens.line]
+    kanji = "診察します"
+    hiragana = "しんさつします"
+    romaji = "tbd"
+    english = "I examine"
+
+[[activities]]
+id = "n3-34-hospital-reading-rm"
+type = "reading_matrix"
+prompt = "Match the terms with their descriptions."
+
+  [[activities.passage]]
+  kanji = "診察してから、薬を処方します。"
+  hiragana = "しんさつしてから、くすりをしょほうします。"
+  romaji = "tbd"
+  english = "After examining, I prescribe medicine."
+
+  [[activities.passage]]
+  kanji = "これも食べてもいいです。"
+  hiragana = "これもたべてもいいです。"
+  romaji = "tbd"
+  english = "It is okay to eat this too."
+
+  [[activities.passage]]
+  kanji = "食べてはいけません。"
+  hiragana = "たべてはいけません。"
+  romaji = "tbd"
+  english = "You must not eat."
+
+  [[activities.passage]]
+  kanji = "症状を教えてください。"
+  hiragana = "しょうじょうをおしえてください。"
+  romaji = "tbd"
+  english = "Please tell me the symptoms."
+
+  [[activities.questions]]
+  id = "q-examination"
+  prompt = "Which term refers to examination?"
+
+    [activities.questions.line]
+    kanji = "診察してから、薬を処方します。"
+    hiragana = "しんさつしてから、くすりをしょほうします。"
+    romaji = "tbd"
+    english = "After examining, I prescribe medicine."
+
+    [[activities.questions.options]]
+    id = "opt-examination"
+    isCorrect = true
+    feedback = "Correct! This refers to the examination process."
+
+      [activities.questions.options.choice]
+      kanji = "診察してから、薬を処方します。"
+      hiragana = "しんさつしてから、くすりをしょほうします。"
+      romaji = "tbd"
+      english = "After examining, I prescribe medicine."
+
+    [[activities.questions.options]]
+    id = "opt-permission"
+    isCorrect = false
+    feedback = "This refers to permission, not examination."
+
+      [activities.questions.options.choice]
+      kanji = "これも食べてもいいです。"
+      hiragana = "これもたべてもいいです。"
+      romaji = "tbd"
+      english = "It is okay to eat this too."
+
+  [[activities.questions]]
+  id = "q-symptoms"
+  prompt = "Which term expresses symptom inquiry?"
+
+    [activities.questions.line]
+    kanji = "症状を教えてください。"
+    hiragana = "しょうじょうをおしえてください。"
+    romaji = "tbd"
+    english = "Please tell me the symptoms."
+
+    [[activities.questions.options]]
+    id = "opt-symptoms"
+    isCorrect = true
+    feedback = "Correct! This expresses asking about symptoms."
+
+      [activities.questions.options.choice]
+      kanji = "症状を教えてください。"
+      hiragana = "しょうじょうをおしえてください。"
+      romaji = "tbd"
+      english = "Please tell me the symptoms."
+
+    [[activities.questions.options]]
+    id = "opt-medicine"
+    isCorrect = false
+    feedback = "This expresses asking for medicine, not symptoms."
+
+      [activities.questions.options.choice]
+      kanji = "薬を処方してください。"
+      hiragana = "くすりをしょほうしてください。"
+      romaji = "tbd"
+      english = "Please prescribe medicine."
+
+[[activities]]
+id = "n3-34-ask-symptom-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle for (Symptoms [gap] to tell)."
+
+  [activities.target]
+  kanji = "症状を教えてください。"
+  hiragana = "しょうじょうをおしえてください。"
+  romaji = "tbd"
+  english = "Please tell me the symptoms."
+
+  [activities.beforeGap]
+  kanji = "症状"
+  hiragana = "しょうじょう"
+  romaji = "tbd"
+  english = "symptoms"
+
+  [activities.afterGap]
+  kanji = "を教えてください。"
+  hiragana = "をおしえてください。"
+  romaji = "tbd"
+  english = "tell me (polite)"
+
+  [[activities.choices]]
+  id = "n3-34-ask-symptom-ps-choice-0"
+  particle = "を"
+  romaji = "wo"
+  isCorrect = true
+  explanation = "を marks the direct object of the action."
+  feedback = "Correct! ～を is used for the object being told."
+
+  [[activities.choices]]
+  id = "n3-34-ask-symptom-ps-choice-1"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Incorrect. が would indicate what is telling, not what is being told."
+
+  [[activities.choices]]
+  id = "n3-34-ask-symptom-ps-choice-2"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に marks direction or target."
+  feedback = "Incorrect. に would indicate direction or target of the action."
+
+[[activities]]
+id = "n3-34-ask-medication-mc"
+type = "multiple_choice"
+prompt = "What does 症状を教えてください mean?"
+
+  [[activities.options]]
+  id = "opt-symptoms"
+  isCorrect = true
+  feedback = "Correct! This expresses asking about symptoms."
+
+    [activities.options.choice]
+    kanji = "症状を教えてください"
+    hiragana = "しょうじょうをおしえてください"
+    romaji = "tbd"
+    english = "Please tell me the symptoms"
+
+  [[activities.options]]
+  id = "opt-examine"
+  isCorrect = false
+  feedback = "This expresses examining, not asking for symptoms."
+
+    [activities.options.choice]
+    kanji = "診察します"
+    hiragana = "しんさつします"
+    romaji = "tbd"
+    english = "I examine"
+
+  [[activities.options]]
+  id = "opt-medicine"
+  isCorrect = false
+  feedback = "This expresses asking for medicine, not symptoms."
+
+    [activities.options.choice]
+    kanji = "薬を処方してください"
+    hiragana = "くすりをしょほうしてください"
+    romaji = "tbd"
+    english = "Please prescribe medicine"
+
+[[grammarDetails]]
+pattern = "～てはいけません"
+meaning = "Used to express that an action is not allowed or forbidden."
+
+  [grammarDetails.example]
+  kanji = "食べてはいけません。"
+  hiragana = "たべてはいけません。"
+  romaji = "tbd"
+  english = "You must not eat."
+
+[[grammarDetails]]
+pattern = "～てもいいです"
+meaning = "Indicates permission to do something."
+
+  [grammarDetails.example]
+  kanji = "これも食べてもいいです。"
+  hiragana = "これもたべてもいいです。"
+  romaji = "tbd"
+  english = "It is okay to eat this too."
+
+[[grammarDetails]]
+pattern = "～てから"
+meaning = "Indicates that one action happens after another action."
+
+  [grammarDetails.example]
+  kanji = "診察してから、薬を処方します。"
+  hiragana = "しんさつしてから、くすりをしょほうします。"
+  romaji = "tbd"
+  english = "After examining, I prescribe medicine."
+
+[[practiceLines]]
+kanji = "診察してから、薬を処方します。"
+hiragana = "しんさつしてから、くすりをしょほうします。"
+romaji = "tbd"
+english = "After examining, I prescribe medicine."
+
+[[practiceLines]]
+kanji = "これも食べてもいいです。"
+hiragana = "これもたべてもいいです。"
+romaji = "tbd"
+english = "It is okay to eat this too."
+
+[[practiceLines]]
+kanji = "食べてはいけません。"
+hiragana = "たべてはいけません。"
+romaji = "tbd"
+english = "You must not eat."
+
+[[practiceLines]]
+kanji = "症状を教えてください。"
+hiragana = "しょうじょうをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the symptoms."
+
+[[practiceLines]]
+kanji = "薬を処方してください。"
+hiragana = "くすりをしょほうしてください。"
+romaji = "tbd"
+english = "Please prescribe medicine."
+
+[[practiceLines]]
+kanji = "医者に会いました。"
+hiragana = "いしゃにあいました。"
+romaji = "tbd"
+english = "I met the doctor."
+
+[[practiceLines]]
+kanji = "お医者さんにお会いしました。"
+hiragana = "おいしゃさんにおあいしました。"
+romaji = "tbd"
+english = "I met the doctor (honorific)."
+
+[[practiceLines]]
+kanji = "病院に来ました。"
+hiragana = "びょういんにきました。"
+romaji = "tbd"
+english = "I came to the hospital."
+
+[[practiceLines]]
+kanji = "お薬を飲みました。"
+hiragana = "おくすりをのみました。"
+romaji = "tbd"
+english = "I took medicine."
+
+[[practiceLines]]
+kanji = "お薬を飲む時間はいつですか。"
+hiragana = "おくすりをのむじかんはいつですか。"
+romaji = "tbd"
+english = "When is the time to take medicine?"
+
+[[practiceLines]]
+kanji = "お薬を飲む方法を教えてください。"
+hiragana = "おくすりをのむほうほうをおしえてください。"
+romaji = "tbd"
+english = "Please tell me how to take medicine."
+
+[[practiceLines]]
+kanji = "お薬の副作用を教えてください。"
+hiragana = "おくすりのふくさようをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the side effects of the medicine."
+
+[[practiceLines]]
+kanji = "お薬の服用方法を教えてください。"
+hiragana = "おくすりのふくふんほうほうをおしえてください。"
+romaji = "tbd"
+english = "Please tell me the method of taking medicine."
+
+[[practiceLines]]
+kanji = "お薬を飲む前に準備してください。"
+hiragana = "おくすりをのむまえにじゅんびしてください。"
+romaji = "tbd"
+english = "Please prepare before taking medicine."
+
+[[practiceLines]]
+kanji = "お薬を飲む後には注意してください。"
+hiragana = "おくすりをのむあとにはちゅういしてください。"
+romaji = "tbd"
+english = "Please be careful after taking medicine."
+
+[[practiceLines]]
+kanji = "お薬を飲む前には注意してください。"
+hiragana = "おくすりをのむまえにはちゅういしてください。"
+romaji = "tbd"
+english = "Please be careful before taking medicine."
+
+[[practiceLines]]
+kanji = "お薬を飲む時間に注意してください。"
+hiragana = "おくすりをのむじかんにちゅういしてください。"
+romaji = "tbd"
+english = "Please be careful at the time of taking medicine."
+
+[[practiceLines]]
+kanji = "お薬を飲む時間はいつですか。"
+hiragana = "おくすりをのむじかんはいつですか。"
+romaji = "tbd"
+english = "When is the time to take medicine?"
+
+[[practiceLines]]
+kanji = "お薬を飲む時間はいつですか。"
+hiragana = "おくすりをのむじかんはいつですか。"
+romaji = "tbd"
+english = "When is the time to take medicine?"
+
+[[practiceLines]]
+kanji = "お薬を飲む時間はいつですか。"
+hiragana = "おくすりをのむじかんはいつですか。"
+romaji = "tbd"
+english = "When is the time to take medicine?"

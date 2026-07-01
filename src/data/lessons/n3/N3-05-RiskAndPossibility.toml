@@ -1,0 +1,443 @@
+id = "N3-05"
+level = "N3"
+title = "Risk & Possibility (リスクと可能性)"
+scenario = "You are discussing potential risks, outcomes, or possibilities in a professional or serious personal situation."
+canDoStatements = [
+  "Discuss the likelihood of an event occurring.",
+  "Express concerns about potential risks.",
+  "Suggest precautions to mitigate risk."
+]
+grammarPoints = [ "～恐れがある", "～可能性がある", "～おそれがない" ]
+
+[[vocabulary]]
+kanji = "リスク"
+hiragana = "りすく"
+romaji = "tbd"
+english = "risk"
+
+[[vocabulary]]
+kanji = "可能性"
+hiragana = "かのうせい"
+romaji = "tbd"
+english = "possibility"
+
+[[vocabulary]]
+kanji = "危険"
+hiragana = "きけん"
+romaji = "tbd"
+english = "danger"
+
+[[vocabulary]]
+kanji = "対策"
+hiragana = "たいさく"
+romaji = "tbd"
+english = "countermeasure"
+
+[[vocabulary]]
+kanji = "予測"
+hiragana = "よそく"
+romaji = "tbd"
+english = "prediction"
+
+[[vocabulary]]
+kanji = "影響"
+hiragana = "えいきょう"
+romaji = "tbd"
+english = "influence/effect"
+
+[[vocabulary]]
+kanji = "確率"
+hiragana = "かくりつ"
+romaji = "tbd"
+english = "probability"
+
+[[vocabulary]]
+kanji = "未知"
+hiragana = "みち"
+romaji = "tbd"
+english = "unknown"
+
+[[vocabulary]]
+kanji = "避ける"
+hiragana = "さける"
+romaji = "tbd"
+english = "to avoid"
+
+[[vocabulary]]
+kanji = "慎重"
+hiragana = "しんちょう"
+romaji = "tbd"
+english = "cautious"
+
+[[activities]]
+id = "n3-05-possibility-mc"
+type = "multiple_choice"
+prompt = "Choose the correct way to say (There is a possibility)."
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct."
+
+    [activities.options.choice]
+    kanji = "可能性があります。"
+    hiragana = "かのうせいがあります。"
+    romaji = "tbd"
+    english = "There is a possibility."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = 'Less natural for "there is a possibility".'
+
+    [activities.options.choice]
+    kanji = "可能性です。"
+    hiragana = "かのうせいです。"
+    romaji = "tbd"
+    english = "It is a possibility."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "This is a question."
+
+    [activities.options.choice]
+    kanji = "可能性がありますか。"
+    hiragana = "かのうせいがありますか。"
+    romaji = "tbd"
+    english = "Is there a possibility?"
+
+[[activities]]
+id = "n3-05-rain-risk-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (There is a fear that it will rain)."
+solutionTokenIds = [ "", "", "", "" ]
+feedback = "Correct."
+
+  [activities.target]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "雨が"
+    hiragana = "あめが"
+    romaji = "tbd"
+    english = "rain"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "降る"
+    hiragana = "ふる"
+    romaji = "tbd"
+    english = "falls"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "恐れが"
+    hiragana = "おそれが"
+    romaji = "tbd"
+    english = "fear/risk"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "あります。"
+    hiragana = "あります。"
+    romaji = "tbd"
+    english = "there is."
+
+[[activities]]
+id = "n3-05-countermeasure-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle (About [gap] countermeasures)."
+choices = [ ]
+
+  [activities.target]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [activities.beforeGap]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [activities.afterGap]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+[[activities]]
+id = "n3-05-risk-discussion-dialogue"
+type = "dialogue_branch"
+prompt = "Discuss the risk of a new project."
+openingNodeId = ""
+nodes = [ ]
+
+[[activities]]
+id = "n3-05-prediction-matrix"
+type = "reading_matrix"
+prompt = "Match the term to its definition."
+questions = [ ]
+
+  [[activities.passage]]
+  kanji = "将来の予測を立てる。"
+  hiragana = "しょうらいのよそくをたてる。"
+  romaji = "tbd"
+  english = "Make a prediction for the future."
+
+  [[activities.passage]]
+  kanji = "環境への影響を考える。"
+  hiragana = "かんきょうへのえいきょうをかんがえる。"
+  romaji = "tbd"
+  english = "Consider the influence on the environment."
+
+[[activities]]
+id = "n3-05-fear-mc"
+type = "multiple_choice"
+prompt = "Which sentence means (There is a risk that an accident will occur)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct."
+
+    [activities.options.choice]
+    kanji = "事故が起きる恐れがあります。"
+    hiragana = "じこがおきるとおそれがあります。"
+    romaji = "tbd"
+    english = "There is a fear that an accident will occur."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = 'This is possible, but "osore" is more specific to "fear/risk".'
+
+    [activities.options.choice]
+    kanji = "事故が起きる可能性があります。"
+    hiragana = "じこがおきるかのうせいがあります。"
+    romaji = "tbd"
+    english = "There is a possibility that an accident will occur."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = 'This is also correct but less formal/specific than "osore".'
+
+    [activities.options.choice]
+    kanji = "事故が起きるかもしれない。"
+    hiragana = "じこがおきるかもしれない。"
+    romaji = "tbd"
+    english = "An accident might occur."
+
+[[activities]]
+id = "n3-05-avoid-sb"
+type = "sentence_builder"
+prompt = "Build a sentence meaning (We should avoid the risk)."
+solutionTokenIds = [ "", "", "" ]
+feedback = "Correct."
+
+  [activities.target]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "リスクを"
+    hiragana = "りすくを"
+    romaji = "tbd"
+    english = "risk (object)"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "避ける"
+    hiragana = "さける"
+    romaji = "tbd"
+    english = "avoid"
+
+  [[activities.tokens]]
+  id = ""
+
+    [activities.tokens.line]
+    kanji = "べきです。"
+    hiragana = "べきです。"
+    romaji = "tbd"
+    english = "should."
+
+[[activities]]
+id = "n3-05-probability-ps"
+type = "particle_sniper"
+prompt = "Choose the correct particle (Probability [gap] high)."
+choices = [ ]
+
+  [activities.target]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [activities.beforeGap]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+  [activities.afterGap]
+  kanji = ""
+  hiragana = ""
+  romaji = ""
+  english = ""
+
+[[activities]]
+id = "n3-05-probability-dialogue"
+type = "dialogue_branch"
+prompt = "Discuss the probability of success."
+openingNodeId = ""
+nodes = [ ]
+
+[[activities]]
+id = "n3-05-no-fear-mc"
+type = "multiple_choice"
+prompt = "Which sentence means (There is no fear that it will happen)?"
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct."
+
+    [activities.options.choice]
+    kanji = "起きるおそれはありません。"
+    hiragana = "おきるおそれはありません。"
+    romaji = "tbd"
+    english = "There is no fear that it will occur."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Double negative, confusing."
+
+    [activities.options.choice]
+    kanji = "起きないおそれはありません。"
+    hiragana = "おきないおそれはありません。"
+    romaji = "tbd"
+    english = "There is no fear that it won't occur."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Different meaning."
+
+    [activities.options.choice]
+    kanji = "起きないはずです。"
+    hiragana = "おきないはずです。"
+    romaji = "tbd"
+    english = "It shouldn't occur."
+
+[[grammarDetails]]
+pattern = "～恐れがある"
+meaning = "Indicates a fear or risk of a negative event occurring."
+
+  [grammarDetails.example]
+  kanji = "台風が来る恐れがあります。"
+  hiragana = "たいふうがくるおそれがあります。"
+  romaji = "tbd"
+  english = "There is a fear that a typhoon will come."
+
+[[grammarDetails]]
+pattern = "～可能性がある"
+meaning = "Indicates that there is a possibility of something happening."
+
+  [grammarDetails.example]
+  kanji = "雨が降る可能性があります。"
+  hiragana = "あめがふるかのうせいがあります。"
+  romaji = "tbd"
+  english = "There is a possibility that it will rain."
+
+[[grammarDetails]]
+pattern = "～おそれがない"
+meaning = "Indicates that there is no risk or fear of something happening."
+
+  [grammarDetails.example]
+  kanji = "事故が起きるおそれはありません。"
+  hiragana = "じこがおきるおそれはありません。"
+  romaji = "tbd"
+  english = "There is no fear that an accident will occur."
+
+[[practiceLines]]
+kanji = "リスクがあります。"
+hiragana = "りすくがあります。"
+romaji = "tbd"
+english = "There is a risk."
+
+[[practiceLines]]
+kanji = "可能性があります。"
+hiragana = "かのうせいがあります。"
+romaji = "tbd"
+english = "There is a possibility."
+
+[[practiceLines]]
+kanji = "危険な恐れがあります。"
+hiragana = "きけんなおそれがあります。"
+romaji = "tbd"
+english = "There is a danger/risk."
+
+[[practiceLines]]
+kanji = "対策を立てましょう。"
+hiragana = "たいさくをたてましょう。"
+romaji = "tbd"
+english = "Let's make countermeasures."
+
+[[practiceLines]]
+kanji = "影響が出るかもしれません。"
+hiragana = "えいきょうがでるかもしれません。"
+romaji = "tbd"
+english = "It might have an effect."
+
+[[practiceLines]]
+kanji = "予測が難しいです。"
+hiragana = "よそくがむずかしいです。"
+romaji = "tbd"
+english = "Prediction is difficult."
+
+[[practiceLines]]
+kanji = "確率が低いです。"
+hiragana = "かくりつがひくいです。"
+romaji = "tbd"
+english = "The probability is low."
+
+[[practiceLines]]
+kanji = "避けるべきです。"
+hiragana = "さけるべきです。"
+romaji = "tbd"
+english = "You should avoid it."
+
+[[practiceLines]]
+kanji = "慎重に判断してください。"
+hiragana = "しんちょうにはんだんしてください。"
+romaji = "tbd"
+english = "Please judge cautiously."
+
+[[practiceLines]]
+kanji = "恐れはありません。"
+hiragana = "おそれはありません。"
+romaji = "tbd"
+english = "There is no fear/risk."

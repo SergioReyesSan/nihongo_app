@@ -1,0 +1,621 @@
+id = "N4-06"
+level = "N4"
+title = "Regret & Accidents (後悔と失敗)"
+scenario = "Expressing regret about mistakes or accidents, such as forgetting an item, losing something, or being late."
+canDoStatements = [
+  "Express regret using ～てしまいました.",
+  "Express what should have been done using ～ばよかった."
+]
+culturalNotes = [
+  "～てしまいました conveys a sense of regret or that something happened accidentally."
+]
+grammarPoints = [ "～てしまいました", "～ばよかった" ]
+
+[[vocabulary]]
+kanji = "忘れる"
+hiragana = "わすれる"
+romaji = "tbd"
+english = "to forget"
+
+[[vocabulary]]
+kanji = "落とす"
+hiragana = "おとす"
+romaji = "tbd"
+english = "to drop / to lose"
+
+[[vocabulary]]
+kanji = "間違える"
+hiragana = "まちがえる"
+romaji = "tbd"
+english = "to make a mistake"
+
+[[vocabulary]]
+kanji = "遅れる"
+hiragana = "おくれる"
+romaji = "tbd"
+english = "to be late"
+
+[[vocabulary]]
+kanji = "残念"
+hiragana = "ざんねん"
+romaji = "tbd"
+english = "regrettable / unfortunate"
+
+[[vocabulary]]
+kanji = "財布"
+hiragana = "さいふ"
+romaji = "tbd"
+english = "wallet"
+
+[[vocabulary]]
+kanji = "傘"
+hiragana = "かさ"
+romaji = "tbd"
+english = "umbrella"
+
+[[vocabulary]]
+kanji = "鍵"
+hiragana = "かぎ"
+romaji = "tbd"
+english = "key"
+
+[[vocabulary]]
+kanji = "宿題"
+hiragana = "しゅくだい"
+romaji = "tbd"
+english = "homework"
+
+[[vocabulary]]
+kanji = "電車"
+hiragana = "でんしゃ"
+romaji = "tbd"
+english = "train"
+
+[[activities]]
+id = "n4-06-umbrella-builder"
+type = "sentence_builder"
+prompt = "Build_ I accidentally forgot my umbrella."
+solutionTokenIds = [ "n4-06-umb-1", "n4-06-umb-2", "n4-06-umb-3" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "傘を忘れてしまいました。"
+  hiragana = "かさをわすれてしまいました。"
+  romaji = "tbd"
+  english = "I accidentally forgot my umbrella."
+
+  [[activities.tokens]]
+  id = "n4-06-umb-1"
+
+    [activities.tokens.line]
+    kanji = "傘を"
+    hiragana = "かさを"
+    romaji = "tbd"
+    english = "umbrella (object)"
+
+  [[activities.tokens]]
+  id = "n4-06-umb-2"
+
+    [activities.tokens.line]
+    kanji = "忘れて"
+    hiragana = "わすれて"
+    romaji = "tbd"
+    english = "forgetting"
+
+  [[activities.tokens]]
+  id = "n4-06-umb-3"
+
+    [activities.tokens.line]
+    kanji = "しまいました。"
+    hiragana = "しまいました。"
+    romaji = "tbd"
+    english = "accidentally/regrettably."
+
+  [[activities.tokens]]
+  id = "n4-06-umb-x"
+
+    [activities.tokens.line]
+    kanji = "わすれました。"
+    hiragana = "わすれました。"
+    romaji = "tbd"
+    english = "forgot."
+
+[[activities]]
+id = "n4-06-wallet-builder"
+type = "sentence_builder"
+prompt = "Build_ I accidentally dropped my wallet."
+solutionTokenIds = [ "n4-06-wal-1", "n4-06-wal-2", "n4-06-wal-3" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "財布を落としてしまいました。"
+  hiragana = "さいふをおとしてしまいました。"
+  romaji = "tbd"
+  english = "I accidentally dropped my wallet."
+
+  [[activities.tokens]]
+  id = "n4-06-wal-1"
+
+    [activities.tokens.line]
+    kanji = "財布を"
+    hiragana = "さいふを"
+    romaji = "tbd"
+    english = "wallet (object)"
+
+  [[activities.tokens]]
+  id = "n4-06-wal-2"
+
+    [activities.tokens.line]
+    kanji = "落として"
+    hiragana = "おとして"
+    romaji = "tbd"
+    english = "dropping"
+
+  [[activities.tokens]]
+  id = "n4-06-wal-3"
+
+    [activities.tokens.line]
+    kanji = "しまいました。"
+    hiragana = "しまいました。"
+    romaji = "tbd"
+    english = "accidentally/regrettably."
+
+  [[activities.tokens]]
+  id = "n4-06-wal-x"
+
+    [activities.tokens.line]
+    kanji = "おとしました。"
+    hiragana = "おとしました。"
+    romaji = "tbd"
+    english = "dropped."
+
+[[activities]]
+id = "n4-06-train-particle"
+type = "particle_sniper"
+prompt = "Choose the particle: I was late [ ] the train."
+
+  [activities.target]
+  kanji = "電車に遅れてしまいました。"
+  hiragana = "でんしゃにおくれてしまいました。"
+  romaji = "tbd"
+  english = "I was late for the train."
+
+  [activities.beforeGap]
+  kanji = "電車"
+  hiragana = "でんしゃ"
+  romaji = "tbd"
+  english = "train"
+
+  [activities.afterGap]
+  kanji = "遅れてしまいました。"
+  hiragana = "おくれてしまいました。"
+  romaji = "tbd"
+  english = "was late."
+
+  [[activities.choices]]
+  id = "n4-06-tr-p-0"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "に marks the target of being late."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-06-tr-p-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is an object marker."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-06-tr-p-2"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が is a subject marker."
+  feedback = "N/A"
+
+[[activities]]
+id = "n4-06-umbrella-particle"
+type = "particle_sniper"
+prompt = "Choose the particle: I forgot [ ] my umbrella."
+
+  [activities.target]
+  kanji = "傘を忘れてしまいました。"
+  hiragana = "かさをわすれてしまいました。"
+  romaji = "tbd"
+  english = "I accidentally forgot my umbrella."
+
+  [activities.beforeGap]
+  kanji = "傘"
+  hiragana = "かさ"
+  romaji = "tbd"
+  english = "umbrella"
+
+  [activities.afterGap]
+  kanji = "忘れてしまいました。"
+  hiragana = "わすれてしまいました。"
+  romaji = "tbd"
+  english = "forgot."
+
+  [[activities.choices]]
+  id = "n4-06-ub-p-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the object of the verb."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-06-ub-p-1"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に marks destination/time."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-06-ub-p-2"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+[[activities]]
+id = "n4-06-train-choice"
+type = "multiple_choice"
+prompt = "Which is the best way to express regret for being late for the train?"
+
+  [[activities.options]]
+  id = "n4-06-tr-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "電車に遅れてしまいました。"
+    hiragana = "でんしゃにおくれてしまいました。"
+    romaji = "tbd"
+    english = "I was late for the train (with regret)."
+
+  [[activities.options]]
+  id = "n4-06-tr-c-1"
+  isCorrect = false
+  feedback = "This is future tense, not regret."
+
+    [activities.options.choice]
+    kanji = "電車に遅れます。"
+    hiragana = "でんしゃにおくれます。"
+    romaji = "tbd"
+    english = "I will be late for the train."
+
+  [[activities.options]]
+  id = "n4-06-tr-c-2"
+  isCorrect = false
+  feedback = "This is a simple past tense, it lacks the sense of regret."
+
+    [activities.options.choice]
+    kanji = "電車に遅れました。"
+    hiragana = "でんしゃにおくれました。"
+    romaji = "tbd"
+    english = "I was late for the train."
+
+  [activities.listeningCue]
+  kanji = "電車に遅れてしまいました。"
+  hiragana = "でんしゃにおくれてしまいました。"
+  romaji = "tbd"
+  english = "I was late for the train (with regret)."
+
+[[activities]]
+id = "n4-06-study-choice"
+type = "multiple_choice"
+prompt = "How do you say 'I should have studied'?"
+
+  [[activities.options]]
+  id = "n4-06-st-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "勉強すればよかった。"
+    hiragana = "べんきょうすればよかった。"
+    romaji = "tbd"
+    english = "I should have studied."
+
+  [[activities.options]]
+  id = "n4-06-st-c-1"
+  isCorrect = false
+  feedback = "This is future tense."
+
+    [activities.options.choice]
+    kanji = "勉強します。"
+    hiragana = "べんきょうします。"
+    romaji = "tbd"
+    english = "I will study."
+
+  [[activities.options]]
+  id = "n4-06-st-c-2"
+  isCorrect = false
+  feedback = "This is simple past tense."
+
+    [activities.options.choice]
+    kanji = "勉強しました。"
+    hiragana = "べんきょうしました。"
+    romaji = "tbd"
+    english = "I studied."
+
+  [activities.listeningCue]
+  kanji = "勉強すればよかった。"
+  hiragana = "べんきょうすればよかった。"
+  romaji = "tbd"
+  english = "I should have studied."
+
+[[activities]]
+id = "n4-06-early-builder"
+type = "sentence_builder"
+prompt = "Build_ I should have come earlier."
+solutionTokenIds = [ "n4-06-ea-1", "n4-06-ea-2", "n4-06-ea-3" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "もっと早く来ればよかった。"
+  hiragana = "もっとはやくくればよかった。"
+  romaji = "tbd"
+  english = "I should have come earlier."
+
+  [[activities.tokens]]
+  id = "n4-06-ea-1"
+
+    [activities.tokens.line]
+    kanji = "もっと早く"
+    hiragana = "もっとはやく"
+    romaji = "tbd"
+    english = "earlier"
+
+  [[activities.tokens]]
+  id = "n4-06-ea-2"
+
+    [activities.tokens.line]
+    kanji = "来れば"
+    hiragana = "くれば"
+    romaji = "tbd"
+    english = "if I come"
+
+  [[activities.tokens]]
+  id = "n4-06-ea-3"
+
+    [activities.tokens.line]
+    kanji = "よかった。"
+    hiragana = "よかった。"
+    romaji = "tbd"
+    english = "it would have been good."
+
+  [[activities.tokens]]
+  id = "n4-06-ea-x"
+
+    [activities.tokens.line]
+    kanji = "来ます。"
+    hiragana = "きます。"
+    romaji = "tbd"
+    english = "will come."
+
+[[activities]]
+id = "n4-06-mistake-particle"
+type = "particle_sniper"
+prompt = "Choose the particle: I made a mistake [ ] the answer."
+
+  [activities.target]
+  kanji = "間違いをしました。"
+  hiragana = "まちがいをしました。"
+  romaji = "tbd"
+  english = "I made a mistake."
+
+  [activities.beforeGap]
+  kanji = "間違い"
+  hiragana = "まちがい"
+  romaji = "tbd"
+  english = "mistake"
+
+  [activities.afterGap]
+  kanji = "をしました。"
+  hiragana = "をしました。"
+  romaji = "tbd"
+  english = "did."
+
+  [[activities.choices]]
+  id = "n4-06-mi-p-0"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "を marks the object."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-06-mi-p-1"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "に marks destination/time."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n4-06-mi-p-2"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "N/A"
+
+[[activities]]
+id = "n4-06-key-choice"
+type = "multiple_choice"
+prompt = "Which phrase expresses regret about losing keys?"
+
+  [[activities.options]]
+  id = "n4-06-ky-c-0"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "鍵をなくしてしまいました。"
+    hiragana = "かぎをなくしてしまいました。"
+    romaji = "tbd"
+    english = "I lost my keys (with regret)."
+
+  [[activities.options]]
+  id = "n4-06-ky-c-1"
+  isCorrect = false
+  feedback = "This is future tense."
+
+    [activities.options.choice]
+    kanji = "鍵をなくします。"
+    hiragana = "かぎをなくします。"
+    romaji = "tbd"
+    english = "I will lose my keys."
+
+  [[activities.options]]
+  id = "n4-06-ky-c-2"
+  isCorrect = false
+  feedback = "This is grammatically incorrect."
+
+    [activities.options.choice]
+    kanji = "鍵をなくしたです。"
+    hiragana = "かぎをなくしたです。"
+    romaji = "tbd"
+    english = "I lost my keys (incorrect grammar)."
+
+  [activities.listeningCue]
+  kanji = "鍵をなくしてしまいました。"
+  hiragana = "かぎをなくしてしまいました。"
+  romaji = "tbd"
+  english = "I lost my keys (with regret)."
+
+[[activities]]
+id = "n4-06-wallet-lost-builder"
+type = "sentence_builder"
+prompt = "Build_ I lost my wallet."
+solutionTokenIds = [ "n4-06-wl-1", "n4-06-wl-2", "n4-06-wl-3" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "財布をなくしてしまいました。"
+  hiragana = "さいふをなくしてしまいました。"
+  romaji = "tbd"
+  english = "I lost my wallet."
+
+  [[activities.tokens]]
+  id = "n4-06-wl-1"
+
+    [activities.tokens.line]
+    kanji = "財布を"
+    hiragana = "さいふを"
+    romaji = "tbd"
+    english = "wallet (object)"
+
+  [[activities.tokens]]
+  id = "n4-06-wl-2"
+
+    [activities.tokens.line]
+    kanji = "なくして"
+    hiragana = "なくして"
+    romaji = "tbd"
+    english = "losing"
+
+  [[activities.tokens]]
+  id = "n4-06-wl-3"
+
+    [activities.tokens.line]
+    kanji = "しまいました。"
+    hiragana = "しまいました。"
+    romaji = "tbd"
+    english = "accidentally/regrettably."
+
+  [[activities.tokens]]
+  id = "n4-06-wl-x"
+
+    [activities.tokens.line]
+    kanji = "なくしました。"
+    hiragana = "なくしました。"
+    romaji = "tbd"
+    english = "lost."
+
+[[grammarDetails]]
+pattern = "～てしまいました"
+meaning = "Accidental or regrettable completion of an action."
+
+  [grammarDetails.example]
+  kanji = "傘を忘れてしまいました。"
+  hiragana = "かさをわすれてしまいました。"
+  romaji = "tbd"
+  english = "I accidentally forgot my umbrella."
+
+[[grammarDetails]]
+pattern = "～ばよかった"
+meaning = "Should have (expressing regret about a past action)."
+
+  [grammarDetails.example]
+  kanji = "もっと早く来ればよかった。"
+  hiragana = "もっとはやくくればよかった。"
+  romaji = "tbd"
+  english = "I should have come earlier."
+
+[[practiceLines]]
+kanji = "傘を忘れてしまいました。"
+hiragana = "かさをわすれてしまいました。"
+romaji = "tbd"
+english = "I accidentally forgot my umbrella."
+
+[[practiceLines]]
+kanji = "財布を落としてしまいました。"
+hiragana = "さいふをおとしてしまいました。"
+romaji = "tbd"
+english = "I accidentally dropped my wallet."
+
+[[practiceLines]]
+kanji = "電車に遅れてしまいました。"
+hiragana = "でんしゃにおくれてしまいました。"
+romaji = "tbd"
+english = "I was late for the train."
+
+[[practiceLines]]
+kanji = "間違いをしました。"
+hiragana = "まちがいをしました。"
+romaji = "tbd"
+english = "I made a mistake."
+
+[[practiceLines]]
+kanji = "もっと早く来ればよかった。"
+hiragana = "もっとはやくくればよかった。"
+romaji = "tbd"
+english = "I should have come earlier."
+
+[[practiceLines]]
+kanji = "勉強すればよかった。"
+hiragana = "べんきょうすればよかった。"
+romaji = "tbd"
+english = "I should have studied."
+
+[[practiceLines]]
+kanji = "鍵をなくしてしまいました。"
+hiragana = "かぎをなくしてしまいました。"
+romaji = "tbd"
+english = "I lost my keys."
+
+[[practiceLines]]
+kanji = "宿題を忘れてしまいました。"
+hiragana = "しゅくだいをわすれてしまいました。"
+romaji = "tbd"
+english = "I forgot my homework."
+
+[[practiceLines]]
+kanji = "早めに準備すればよかった。"
+hiragana = "はやめにじゅんびすればよかった。"
+romaji = "tbd"
+english = "I should have prepared early."
+
+[[practiceLines]]
+kanji = "残念ですが、行けません。"
+hiragana = "ざんねんですが、いけません。"
+romaji = "tbd"
+english = "It's a shame, but I can't go."

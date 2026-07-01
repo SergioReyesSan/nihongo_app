@@ -1,0 +1,561 @@
+id = "N4-35"
+level = "N4"
+title = "Describing Changes and Transitions (時間の経過に伴う変化)"
+scenario = "Discussing how things change over time, such as weather changes, improvements in skills, or shifts in preferences."
+canDoStatements = [
+  "Describe a change in state using ～くなります/なります.",
+  "Describe a change in ability or habit using ～ようになります.",
+  "Describe the direction of change using ～てきます/いきます."
+]
+culturalNotes = [
+  "In Japan, describing progress and changes is a common way to encourage others (e.g., 'you are becoming better')."
+]
+grammarPoints = [ "～くなります/なります", "～ようになります", "～てきます/いきます" ]
+
+[[vocabulary]]
+kanji = "変化"
+hiragana = "へんか"
+romaji = "tbd"
+english = "change"
+
+[[vocabulary]]
+kanji = "暑い"
+hiragana = "あつい"
+romaji = "tbd"
+english = "hot"
+
+[[vocabulary]]
+kanji = "寒い"
+hiragana = "さむい"
+romaji = "tbd"
+english = "cold"
+
+[[vocabulary]]
+kanji = "上手"
+hiragana = "じょうず"
+romaji = "tbd"
+english = "skillful"
+
+[[vocabulary]]
+kanji = "下手"
+hiragana = "へた"
+romaji = "tbd"
+english = "unskillful"
+
+[[vocabulary]]
+kanji = "好き"
+hiragana = "すき"
+romaji = "tbd"
+english = "like"
+
+[[vocabulary]]
+kanji = "嫌い"
+hiragana = "きらい"
+romaji = "tbd"
+english = "dislike"
+
+[[vocabulary]]
+kanji = "言える"
+hiragana = "いえる"
+romaji = "tbd"
+english = "can say"
+
+[[vocabulary]]
+kanji = "話せる"
+hiragana = "はなせる"
+romaji = "tbd"
+english = "can speak"
+
+[[vocabulary]]
+kanji = "泳げる"
+hiragana = "およげる"
+romaji = "tbd"
+english = "can swim"
+
+[[vocabulary]]
+kanji = "変わる"
+hiragana = "かわる"
+romaji = "tbd"
+english = "to change"
+
+[[vocabulary]]
+kanji = "成長"
+hiragana = "せいちょう"
+romaji = "tbd"
+english = "growth"
+
+[[vocabulary]]
+kanji = "だんだん"
+hiragana = "だんだん"
+romaji = "tbd"
+english = "gradually"
+
+[[vocabulary]]
+kanji = "とても"
+hiragana = "とても"
+romaji = "tbd"
+english = "very"
+
+[[activities]]
+id = "n4-35-hot-builder"
+type = "sentence_builder"
+prompt = 'Build_ "The room has become hot."'
+solutionTokenIds = [ "heya-ga-atsuku", "narimashita" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "部屋が暑くなりました。"
+  hiragana = "へやがあつくなりました。"
+  romaji = "tbd"
+  english = "The room has become hot."
+
+  [[activities.tokens]]
+  id = "heya-ga-atsuku"
+
+    [activities.tokens.line]
+    kanji = "部屋が暑く"
+    hiragana = "へやがあつく"
+    romaji = "tbd"
+    english = "the room hot"
+
+  [[activities.tokens]]
+  id = "narimashita"
+
+    [activities.tokens.line]
+    kanji = "なりました。"
+    hiragana = "なりました。"
+    romaji = "tbd"
+    english = "became."
+
+[[activities]]
+id = "n4-35-ability-choice"
+type = "multiple_choice"
+prompt = 'Choose the correct way to say "I have come to be able to speak Japanese."'
+
+  [[activities.options]]
+  id = "n4-35-ability-correct"
+  isCorrect = true
+  feedback = "Correct! ～ようになります describes a change in ability/habit."
+
+    [activities.options.choice]
+    kanji = "日本語が話せるようになりました。"
+    hiragana = "にほんごがはなせるようになりました。"
+    romaji = "tbd"
+    english = "I have come to be able to speak Japanese."
+
+  [[activities.options]]
+  id = "n4-35-ability-distractor-1"
+  isCorrect = false
+  feedback = "This is just current ability, not the change to it."
+
+    [activities.options.choice]
+    kanji = "日本語が話せます。"
+    hiragana = "にほんごがはなせます。"
+    romaji = "tbd"
+    english = "I can speak Japanese."
+
+  [[activities.options]]
+  id = "n4-35-ability-distractor-2"
+  isCorrect = false
+  feedback = "For change in ability, you should use the potential form (話せる)."
+
+    [activities.options.choice]
+    kanji = "日本語が話すようになりました。"
+    hiragana = "にほんごがはなすようになりました。"
+    romaji = "tbd"
+    english = "I have come to speak Japanese (dictionary form)."
+
+  [activities.listeningCue]
+  kanji = "日本語が話せるようになりました。"
+  hiragana = "にほんごがはなせるようになりました。"
+  romaji = "tbd"
+  english = "I have come to be able to speak Japanese."
+
+[[activities]]
+id = "n4-35-skill-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle for 'become skillful'."
+
+  [activities.target]
+  kanji = "日本語が上手になりました。"
+  hiragana = "にほんごがじょうずになりました。"
+  romaji = "tbd"
+  english = "I have become good at Japanese."
+
+  [activities.beforeGap]
+  kanji = "上手"
+  hiragana = "じょうず"
+  romaji = "tbd"
+  english = "skillful"
+
+  [activities.afterGap]
+  kanji = "なりました。"
+  hiragana = "なりました。"
+  romaji = "tbd"
+  english = "became."
+
+  [[activities.choices]]
+  id = "n4-35-skill-sniper-0"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "Correct! な-adjectives (and nouns) use に with なる."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n4-35-skill-sniper-1"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "が is used to mark the subject, but the particle for 'become' with な-adjectives is に."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n4-35-skill-sniper-2"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is for direct objects."
+  feedback = "Try again."
+
+[[activities]]
+id = "n4-35-weather-dialogue"
+type = "dialogue_branch"
+prompt = "Discuss how the weather is changing."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "Miki"
+
+    [activities.nodes.line]
+    kanji = "最近、寒くなってきたと思いませんか。"
+    hiragana = "さいきん、さむくなってきたとおもいませんか。"
+    romaji = "saikin , samuku nattekitato omoi masenka."
+    english = "Don't you think it has become cold lately?"
+
+    [[activities.nodes.choices]]
+    id = "choice-agree"
+    feedback = "Agreeing with the change."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "そうですね。だんだん寒くなってきました。"
+      hiragana = "そうですね。だんだんさむくなってきました。"
+      romaji = "soudesune. dandan samuku nattekimashita."
+      english = "True. It has gradually become cold."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-disagree"
+    feedback = "Disagreeing politely."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "いいえ、あまり寒くないと思います。"
+      hiragana = "いいえ、あまりさむくないとおもいます。"
+      romaji = "iie , amari samuku naito omoi masu."
+      english = "No, I don't think it's very cold."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Miki"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "そうですね。"
+    hiragana = "そうですね。"
+    romaji = "soudesune."
+    english = "I see."
+
+[[activities]]
+id = "n4-35-change-reading"
+type = "reading_matrix"
+prompt = "Read the passage and answer the question."
+
+  [[activities.passage]]
+  kanji = "私は日本語が上手になりました。"
+  hiragana = "わたしはにほんごがじょうずになりました。"
+  romaji = "tbd"
+  english = "I have become good at Japanese."
+
+  [[activities.passage]]
+  kanji = "毎日、たくさん練習しています。"
+  hiragana = "まいにち、たくさんれんしゅうしています。"
+  romaji = "tbd"
+  english = "I am practicing a lot every day."
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "How did the person's Japanese change?"
+
+    [activities.questions.line]
+    kanji = "日本語はどうなりましたか。"
+    hiragana = "にほんごはどうなりましたか。"
+    romaji = "tbd"
+    english = "How has their Japanese become?"
+
+    [[activities.questions.options]]
+    id = "opt-better"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "上手になった"
+      hiragana = "じょうずになった"
+      romaji = "tbd"
+      english = "became skillful"
+
+    [[activities.questions.options]]
+    id = "opt-worse"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "下手になった"
+      hiragana = "へたになった"
+      romaji = "tbd"
+      english = "became unskillful"
+
+    [[activities.questions.options]]
+    id = "opt-same"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "変わらない"
+      hiragana = "かわらない"
+      romaji = "tbd"
+      english = "did not change"
+
+[[activities]]
+id = "n4-35-skill-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I have become good at swimming."'
+solutionTokenIds = [ "oyogeru-you-ni", "narimashita" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "泳げるようになりました。"
+  hiragana = "およげるようになりました。"
+  romaji = "tbd"
+  english = "I have come to be able to swim."
+
+  [[activities.tokens]]
+  id = "oyogeru-you-ni"
+
+    [activities.tokens.line]
+    kanji = "泳げるように"
+    hiragana = "およげるように"
+    romaji = "tbd"
+    english = "come to be able to swim"
+
+  [[activities.tokens]]
+  id = "narimashita"
+
+    [activities.tokens.line]
+    kanji = "なりました。"
+    hiragana = "なりました。"
+    romaji = "tbd"
+    english = "became."
+
+[[activities]]
+id = "n4-35-change-builder"
+type = "sentence_builder"
+prompt = 'Build_ "It has become cold."'
+solutionTokenIds = [ "samuku-narimashita" ]
+feedback = "Perfect!"
+
+  [activities.target]
+  kanji = "寒くなりました。"
+  hiragana = "さむくなりました。"
+  romaji = "tbd"
+  english = "It has become cold."
+
+  [[activities.tokens]]
+  id = "samuku-narimashita"
+
+    [activities.tokens.line]
+    kanji = "寒くなりました。"
+    hiragana = "さむくなりました。"
+    romaji = "tbd"
+    english = "became cold."
+
+[[activities]]
+id = "n4-35-become-choice-distractor"
+type = "multiple_choice"
+prompt = "Choose the sentence that describes a change in ability."
+
+  [[activities.options]]
+  id = "n4-35-ability-correct"
+  isCorrect = true
+  feedback = "Correct! ～ようになります is used for changes in ability."
+
+    [activities.options.choice]
+    kanji = "漢字が書けるようになりました。"
+    hiragana = "かんじがかけるようになりました。"
+    romaji = "tbd"
+    english = "I have come to be able to write Kanji."
+
+  [[activities.options]]
+  id = "n4-35-ability-distractor-1"
+  isCorrect = false
+  feedback = "This is just a simple action/habit, not a change."
+
+    [activities.options.choice]
+    kanji = "漢字を書きます。"
+    hiragana = "かんじをかきます。"
+    romaji = "tbd"
+    english = "I write Kanji."
+
+  [[activities.options]]
+  id = "n4-35-ability-distractor-2"
+  isCorrect = false
+  feedback = "This is just the past tense."
+
+    [activities.options.choice]
+    kanji = "漢字を書きました。"
+    hiragana = "かんじをかきました。"
+    romaji = "tbd"
+    english = "I wrote Kanji."
+
+[[activities]]
+id = "n4-35-skill-builder-2"
+type = "sentence_builder"
+prompt = 'Build_ "I became skillful."'
+solutionTokenIds = [ "jouzu-ni-narimashita" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "上手になりました。"
+  hiragana = "じょうずになりました。"
+  romaji = "tbd"
+  english = "I became skillful."
+
+  [[activities.tokens]]
+  id = "jouzu-ni-narimashita"
+
+    [activities.tokens.line]
+    kanji = "上手になりました。"
+    hiragana = "じょうずになりました。"
+    romaji = "tbd"
+    english = "became skillful."
+
+[[activities]]
+id = "n4-35-change-builder-2"
+type = "sentence_builder"
+prompt = 'Build_ "The scenery changed."'
+solutionTokenIds = [ "keshiki-ga-kawarimashita" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "景色が変わりました。"
+  hiragana = "けしきがかわりました。"
+  romaji = "tbd"
+  english = "The scenery changed."
+
+  [[activities.tokens]]
+  id = "keshiki-ga-kawarimashita"
+
+    [activities.tokens.line]
+    kanji = "景色が変わりました。"
+    hiragana = "けしきがかわりました。"
+    romaji = "tbd"
+    english = "The scenery changed."
+
+[[grammarDetails]]
+pattern = "～くなります/なります"
+meaning = "Indicates a change in state (become...)."
+
+  [grammarDetails.example]
+  kanji = "部屋が暑くなりました。"
+  hiragana = "へやがあつくなりました。"
+  romaji = "tbd"
+  english = "The room has become hot."
+
+[[grammarDetails]]
+pattern = "～ようになります"
+meaning = "Indicates a change in ability or a new habit forming (come to...)."
+
+  [grammarDetails.example]
+  kanji = "日本語が話せるようになりました。"
+  hiragana = "にほんごがはなせるようになりました。"
+  romaji = "tbd"
+  english = "I have come to be able to speak Japanese."
+
+[[grammarDetails]]
+pattern = "～てきます/いきます"
+meaning = "Describes a change moving towards or away from the speaker/current state."
+
+  [grammarDetails.example]
+  kanji = "だんだん寒くなってきました。"
+  hiragana = "だんだんさむくなってきました。"
+  romaji = "tbd"
+  english = "It has gradually become cold."
+
+[[practiceLines]]
+kanji = "部屋が暑くなりました。"
+hiragana = "へやがあつくなりました。"
+romaji = "tbd"
+english = "The room has become hot."
+
+[[practiceLines]]
+kanji = "日本語が話せるようになりました。"
+hiragana = "にほんごがはなせるようになりました。"
+romaji = "tbd"
+english = "I have come to be able to speak Japanese."
+
+[[practiceLines]]
+kanji = "だんだん寒くなってきました。"
+hiragana = "だんだんさむくなってきました。"
+romaji = "tbd"
+english = "It has gradually become cold."
+
+[[practiceLines]]
+kanji = "日本語が上手になりました。"
+hiragana = "にほんごがじょうずになりました。"
+romaji = "tbd"
+english = "I have become good at Japanese."
+
+[[practiceLines]]
+kanji = "景色が変わりました。"
+hiragana = "けしきがかわりました。"
+romaji = "tbd"
+english = "The scenery changed."
+
+[[practiceLines]]
+kanji = "泳げるようになりました。"
+hiragana = "およげるようになりました。"
+romaji = "tbd"
+english = "I have come to be able to swim."
+
+[[practiceLines]]
+kanji = "少しずつ上手になってきました。"
+hiragana = "すこしずつじょうずになってきました。"
+romaji = "tbd"
+english = "I have gradually become skillful."
+
+[[practiceLines]]
+kanji = "嫌いになりました。"
+hiragana = "きらいになりました。"
+romaji = "tbd"
+english = "I have come to dislike it."
+
+[[practiceLines]]
+kanji = "春になって、暖かくなりました。"
+hiragana = "はるになって、あたたかくなりました。"
+romaji = "tbd"
+english = "Spring has come, and it has become warm."
+
+[[practiceLines]]
+kanji = "もっと上手になりたいです。"
+hiragana = "もっとじょうずになりたいです。"
+romaji = "tbd"
+english = "I want to become more skillful."

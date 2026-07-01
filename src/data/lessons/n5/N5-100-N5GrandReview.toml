@@ -1,0 +1,522 @@
+id = "N5-100"
+level = "N5"
+title = "N5 Grand Review (N5総復習)"
+scenario = "A comprehensive review of all N5 concepts to prepare for the next level."
+canDoStatements = [
+  "Review all N5 grammar and vocabulary.",
+  "Demonstrate mastery of N5 survival Japanese."
+]
+culturalNotes = [ "Completing N5 is a major milestone in Japanese learning." ]
+grammarPoints = [ "All N5 patterns" ]
+
+[[vocabulary]]
+kanji = "私"
+hiragana = "わたし"
+romaji = "watashi"
+english = "I"
+
+[[vocabulary]]
+kanji = "学生"
+hiragana = "がくせい"
+romaji = "gakusei"
+english = "student"
+
+[[vocabulary]]
+kanji = "切符"
+hiragana = "きっぷ"
+romaji = "kippu"
+english = "ticket"
+
+[[vocabulary]]
+kanji = "買い物"
+hiragana = "かいもの"
+romaji = "kaimono"
+english = "shopping"
+
+[[vocabulary]]
+kanji = "食べる"
+hiragana = "たべる"
+romaji = "tabe ru"
+english = "to eat"
+
+[[vocabulary]]
+kanji = "行く"
+hiragana = "いく"
+romaji = "iku"
+english = "to go"
+
+[[vocabulary]]
+kanji = "暑い"
+hiragana = "あつい"
+romaji = "atsui"
+english = "hot"
+
+[[vocabulary]]
+kanji = "寒い"
+hiragana = "さむい"
+romaji = "samui"
+english = "cold"
+
+[[vocabulary]]
+kanji = "好き"
+hiragana = "すき"
+romaji = "suki"
+english = "like"
+
+[[vocabulary]]
+kanji = "どこ"
+hiragana = "どこ"
+romaji = "doko"
+english = "where"
+
+[[activities]]
+id = "n5-100-grand-choice"
+type = "multiple_choice"
+prompt = 'Choose the correct translation for "I am a student."'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "私は学生です。"
+    hiragana = "わたしはがくせいです。"
+    romaji = "watashi ha gakusei desu."
+    english = "I am a student."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "私は先生です。"
+    hiragana = "わたしはせんせいです。"
+    romaji = "watashi ha sensei desu."
+    english = "I am a teacher."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "私は会社員です。"
+    hiragana = "わたしはかいしゃいんです。"
+    romaji = "watashi ha kaishain desu."
+    english = "I am a company employee."
+
+[[activities]]
+id = "n5-100-grand-builder"
+type = "sentence_builder"
+prompt = "Build_  I study Japanese."
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "日本語を勉強します。"
+  hiragana = "にほんごをべんきょうします。"
+  romaji = "nihongo wo benkyou shimasu."
+  english = "I study Japanese."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "日本語を"
+    hiragana = "にほんごを"
+    romaji = "nihongo wo"
+    english = "Japanese"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "勉強します。"
+    hiragana = "べんきょうします。"
+    romaji = "benkyou shimasu."
+    english = "study."
+
+[[activities]]
+id = "n5-100-grand-sniper"
+type = "particle_sniper"
+prompt = "Select the correct particle."
+
+  [activities.target]
+  kanji = "友達に会います。"
+  hiragana = "ともだちにあいます。"
+  romaji = "tomodachi ni ai masu."
+  english = "I meet a friend."
+
+  [activities.beforeGap]
+  kanji = "友達"
+  hiragana = "ともだち"
+  romaji = "tomodachi"
+  english = "friend"
+
+  [activities.afterGap]
+  kanji = "会います。"
+  hiragana = "あいます。"
+  romaji = "ai masu."
+  english = "meet."
+
+  [[activities.choices]]
+  id = "n5-100-ni"
+  particle = "に"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "に is used with 会う."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n5-100-o"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is for direct objects."
+  feedback = "Incorrect."
+
+  [[activities.choices]]
+  id = "n5-100-wa"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は is for topics."
+  feedback = "Incorrect."
+
+[[activities]]
+id = "n5-100-grand-choice-2"
+type = "multiple_choice"
+prompt = 'Choose "Where is it?".'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "どこですか。"
+    hiragana = "どこですか。"
+    romaji = "dokodesuka."
+    english = "Where is it?"
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "何ですか。"
+    hiragana = "なんですか。"
+    romaji = "nande suka."
+    english = "What is it?"
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "いつですか。"
+    hiragana = "いつですか。"
+    romaji = "itsudesuka."
+    english = "When is it?"
+
+[[activities]]
+id = "n5-100-grand-choice-3"
+type = "multiple_choice"
+prompt = 'Choose "I like eating."'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "食べることが好きです。"
+    hiragana = "たべることがすきです。"
+    romaji = "tabe rukotoga suki desu."
+    english = "I like eating."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "食べます。"
+    hiragana = "たべます。"
+    romaji = "tabe masu."
+    english = "I eat."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "食べたいです。"
+    hiragana = "たべたいです。"
+    romaji = "tabeta idesu."
+    english = "I want to eat."
+
+[[activities]]
+id = "n5-100-grand-choice-4"
+type = "multiple_choice"
+prompt = 'Choose "It is hot today."'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "今日は暑いです。"
+    hiragana = "きょうはあついです。"
+    romaji = "konnichiha atsui desu."
+    english = "Today is hot."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "今日は寒いです。"
+    hiragana = "きょうはさむいです。"
+    romaji = "konnichiha samui desu."
+    english = "Today is cold."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "明日は暑いです。"
+    hiragana = "あしたはあついです。"
+    romaji = "ashita ha atsui desu."
+    english = "Tomorrow is hot."
+
+[[activities]]
+id = "n5-100-grand-choice-5"
+type = "multiple_choice"
+prompt = 'Choose "I buy a ticket."'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "切符を買います。"
+    hiragana = "きっぷをかいます。"
+    romaji = "kippu wo kai masu."
+    english = "I buy a ticket."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "切符があります。"
+    hiragana = "きっぷがあります。"
+    romaji = "kippu gaarimasu."
+    english = "There is a ticket."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "切符をください。"
+    hiragana = "きっぷをください。"
+    romaji = "kippu wokudasai."
+    english = "Please give me a ticket."
+
+[[activities]]
+id = "n5-100-grand-choice-6"
+type = "multiple_choice"
+prompt = 'Choose "I like autumn."'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "秋が好きです。"
+    hiragana = "あきがすきです。"
+    romaji = "aki ga suki desu."
+    english = "I like autumn."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "秋は楽しいです。"
+    hiragana = "あきはたのしいです。"
+    romaji = "aki ha tanoshii desu."
+    english = "Autumn is fun."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "秋に行きます。"
+    hiragana = "あきにいきます。"
+    romaji = "aki ni iki masu."
+    english = "I go in autumn."
+
+[[activities]]
+id = "n5-100-grand-choice-7"
+type = "multiple_choice"
+prompt = 'Choose "Winter is cold."'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "冬は寒いです。"
+    hiragana = "ふゆはさむいです。"
+    romaji = "fuyu ha samui desu."
+    english = "Winter is cold."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "冬は暑いです。"
+    hiragana = "ふゆはあついです。"
+    romaji = "fuyu ha atsui desu."
+    english = "Winter is hot."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "夏は寒いです。"
+    hiragana = "なつはさむいです。"
+    romaji = "natsu ha samui desu."
+    english = "Summer is cold."
+
+[[activities]]
+id = "n5-100-grand-choice-8"
+type = "multiple_choice"
+prompt = 'Choose "I go shopping."'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "買い物に行きます。"
+    hiragana = "かいものにいきます。"
+    romaji = "kaimono ni iki masu."
+    english = "I go shopping."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "買い物があります。"
+    hiragana = "かいものがあります。"
+    romaji = "kaimono gaarimasu."
+    english = "There is shopping."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "買い物したいです。"
+    hiragana = "かいもちたいです。"
+    romaji = "kaimono shitaidesu."
+    english = "I want to shop."
+
+[[grammarDetails]]
+pattern = "Review of all N5 patterns"
+meaning = "Comprehensive review."
+
+  [grammarDetails.example]
+  kanji = "私は学生です。"
+  hiragana = "わたしはがくせいです。"
+  romaji = "watashi ha gakusei desu."
+  english = "I am a student."
+
+[[practiceLines]]
+kanji = "私は学生です。"
+hiragana = "わたしはがくせいです。"
+romaji = "watashi ha gakusei desu."
+english = "I am a student."
+
+[[practiceLines]]
+kanji = "切符を買います。"
+hiragana = "きっぷをかいます。"
+romaji = "kippu wo kai masu."
+english = "I buy a ticket."
+
+[[practiceLines]]
+kanji = "買い物に行きます。"
+hiragana = "かいものにいきます。"
+romaji = "kaimono ni iki masu."
+english = "I go shopping."
+
+[[practiceLines]]
+kanji = "食べることが好きです。"
+hiragana = "たべることがすきです。"
+romaji = "tabe rukotoga suki desu."
+english = "I like eating."
+
+[[practiceLines]]
+kanji = "どこですか。"
+hiragana = "どこですか。"
+romaji = "dokodesuka."
+english = "Where is it?"
+
+[[practiceLines]]
+kanji = "今日は暑いです。"
+hiragana = "きょうはあついです。"
+romaji = "konnichiha atsui desu."
+english = "Today is hot."
+
+[[practiceLines]]
+kanji = "冬は寒いです。"
+hiragana = "ふゆはさむいです。"
+romaji = "fuyu ha samui desu."
+english = "Winter is cold."
+
+[[practiceLines]]
+kanji = "友達に会います。"
+hiragana = "ともだちにあいます。"
+romaji = "tomodachi ni ai masu."
+english = "I meet a friend."
+
+[[practiceLines]]
+kanji = "日本語を勉強します。"
+hiragana = "にほんごをべんきょうします。"
+romaji = "nihongo wo benkyou shimasu."
+english = "I study Japanese."
+
+[[practiceLines]]
+kanji = "お名前は何ですか。"
+hiragana = "おなまえはなんですか。"
+romaji = "o namae ha nande suka."
+english = "What is your name?"

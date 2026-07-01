@@ -1,0 +1,510 @@
+id = "N5-50"
+level = "N5"
+title = "Weather Questions (天気の質問)"
+scenario = "Asking friends or checking forecasts about the weather."
+canDoStatements = [
+  "Ask about the weather.",
+  "Understand basic weather terms and forecasts."
+]
+culturalNotes = [
+  "Checking the weather is a standard daily conversation starter in Japan."
+]
+grammarPoints = [ "明日は～ですか" ]
+
+[[vocabulary]]
+kanji = "明日"
+hiragana = "あした"
+romaji = "ashita"
+english = "tomorrow"
+
+[[vocabulary]]
+kanji = "天気"
+hiragana = "てんき"
+romaji = "tenki"
+english = "weather"
+
+[[vocabulary]]
+kanji = "どう"
+hiragana = "どう"
+romaji = "dou"
+english = "how"
+
+[[vocabulary]]
+kanji = "雨"
+hiragana = "あめ"
+romaji = "ame"
+english = "rain"
+
+[[vocabulary]]
+kanji = "晴れ"
+hiragana = "はれ"
+romaji = "hare"
+english = "sunny"
+
+[[vocabulary]]
+kanji = "予報"
+hiragana = "よほう"
+romaji = "yohou"
+english = "forecast"
+
+[[vocabulary]]
+kanji = "曇り"
+hiragana = "くもり"
+romaji = "kumori"
+english = "cloudy"
+
+[[vocabulary]]
+kanji = "雪"
+hiragana = "ゆき"
+romaji = "yuki"
+english = "snow"
+
+[[vocabulary]]
+kanji = "降る"
+hiragana = "ふる"
+romaji = "furu"
+english = "to fall (rain/snow)"
+
+[[vocabulary]]
+kanji = "知る"
+hiragana = "しる"
+romaji = "shiru"
+english = "to know"
+
+[[activities]]
+id = "n5-50-weather-question-choice"
+type = "multiple_choice"
+prompt = 'Choose "How is the weather?".'
+
+  [[activities.options]]
+  id = "opt-weather-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "天気はどうですか。"
+    hiragana = "てんきはどうですか。"
+    romaji = "tenki hadoudesuka."
+    english = "How is the weather?"
+
+  [[activities.options]]
+  id = "opt-weather-distractor-1"
+  isCorrect = false
+  feedback = 'That asks "What is tomorrow?".'
+
+    [activities.options.choice]
+    kanji = "明日は何ですか。"
+    hiragana = "あしたはなんですか。"
+    romaji = "ashita ha nande suka."
+    english = "What is tomorrow?"
+
+  [[activities.options]]
+  id = "opt-weather-distractor-2"
+  isCorrect = false
+  feedback = "You can't buy weather!"
+
+    [activities.options.choice]
+    kanji = "天気はいくらですか。"
+    hiragana = "てんきはいくらですか。"
+    romaji = "tenki haikuradesuka."
+    english = "How much is the weather?"
+
+[[activities]]
+id = "n5-50-tomorrow-sunny-builder"
+type = "sentence_builder"
+prompt = "Build_  Is it sunny tomorrow?"
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "明日は晴れですか。"
+  hiragana = "あしたははれですか。"
+  romaji = "ashita ha hare desuka."
+  english = "Is it sunny tomorrow?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "明日は"
+    hiragana = "あしたは"
+    romaji = "ashita ha"
+    english = "as for tomorrow"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "晴れですか。"
+    hiragana = "はれですか。"
+    romaji = "hare desuka."
+    english = "is it sunny?"
+
+[[activities]]
+id = "n5-50-forecast-choice"
+type = "multiple_choice"
+prompt = 'Choose "forecast".'
+
+  [[activities.options]]
+  id = "opt-forecast-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "予報"
+    hiragana = "よほう"
+    romaji = "yohou"
+    english = "forecast"
+
+  [[activities.options]]
+  id = "opt-forecast-distractor-1"
+  isCorrect = false
+  feedback = "That is weather."
+
+    [activities.options.choice]
+    kanji = "天気"
+    hiragana = "てんき"
+    romaji = "tenki"
+    english = "weather"
+
+  [[activities.options]]
+  id = "opt-forecast-distractor-2"
+  isCorrect = false
+  feedback = "That is tomorrow."
+
+    [activities.options.choice]
+    kanji = "明日"
+    hiragana = "あした"
+    romaji = "ashita"
+    english = "tomorrow"
+
+[[activities]]
+id = "n5-50-tomorrow-rainy-choice"
+type = "multiple_choice"
+prompt = 'Which one means "Tomorrow is rainy."?'
+
+  [[activities.options]]
+  id = "n5-50-tomorrow-rainy-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "明日は雨です。"
+    hiragana = "あしたはあめです。"
+    romaji = "ashita ha ame desu."
+    english = "Tomorrow is rainy."
+
+  [[activities.options]]
+  id = "n5-50-tomorrow-rainy-distractor-1"
+  isCorrect = false
+  feedback = 'This says "today".'
+
+    [activities.options.choice]
+    kanji = "今日は雨です。"
+    hiragana = "きょうはあめです。"
+    romaji = "konnichiha ame desu."
+    english = "Today is rainy."
+
+  [[activities.options]]
+  id = "n5-50-tomorrow-rainy-distractor-2"
+  isCorrect = false
+  feedback = 'This says "sunny".'
+
+    [activities.options.choice]
+    kanji = "明日は晴れです。"
+    hiragana = "あしたははれです。"
+    romaji = "ashita ha hare desu."
+    english = "Tomorrow is sunny."
+
+[[activities]]
+id = "n5-50-how-is-weather-builder"
+type = "sentence_builder"
+prompt = "Build_  How is the weather?"
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "天気はどうですか。"
+  hiragana = "てんきはどうですか。"
+  romaji = "tenki hadoudesuka."
+  english = "How is the weather?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "天気は"
+    hiragana = "てんきは"
+    romaji = "tenki ha"
+    english = "as for the weather"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "どうですか。"
+    hiragana = "どうですか。"
+    romaji = "doudesuka."
+    english = "how is it?"
+
+[[activities]]
+id = "n5-50-snowy-choice"
+type = "multiple_choice"
+prompt = 'Choose "snow".'
+
+  [[activities.options]]
+  id = "opt-snow-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "雪"
+    hiragana = "ゆき"
+    romaji = "yuki"
+    english = "snow"
+
+  [[activities.options]]
+  id = "opt-snow-distractor-1"
+  isCorrect = false
+  feedback = "That is rain."
+
+    [activities.options.choice]
+    kanji = "雨"
+    hiragana = "あめ"
+    romaji = "ame"
+    english = "rain"
+
+  [[activities.options]]
+  id = "opt-snow-distractor-2"
+  isCorrect = false
+  feedback = "That is sunny."
+
+    [activities.options.choice]
+    kanji = "晴れ"
+    hiragana = "はれ"
+    romaji = "hare"
+    english = "sunny"
+
+[[activities]]
+id = "n5-50-sunny-choice"
+type = "multiple_choice"
+prompt = 'Choose "sunny".'
+
+  [[activities.options]]
+  id = "opt-sunny-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "晴れ"
+    hiragana = "はれ"
+    romaji = "hare"
+    english = "sunny"
+
+  [[activities.options]]
+  id = "opt-sunny-distractor-1"
+  isCorrect = false
+  feedback = "That is cloudy."
+
+    [activities.options.choice]
+    kanji = "曇り"
+    hiragana = "くもり"
+    romaji = "kumori"
+    english = "cloudy"
+
+  [[activities.options]]
+  id = "opt-sunny-distractor-2"
+  isCorrect = false
+  feedback = "That is rain."
+
+    [activities.options.choice]
+    kanji = "雨"
+    hiragana = "あめ"
+    romaji = "ame"
+    english = "rain"
+
+[[activities]]
+id = "n5-50-forecast-rain-choice"
+type = "multiple_choice"
+prompt = 'Choose "It is a rain forecast."'
+
+  [[activities.options]]
+  id = "n5-50-forecast-rain-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "雨の予報です。"
+    hiragana = "あめのよほうです。"
+    romaji = "ame no yohou desu."
+    english = "It is a rain forecast."
+
+  [[activities.options]]
+  id = "n5-50-forecast-rain-distractor-1"
+  isCorrect = false
+  feedback = "This doesn't mention the forecast."
+
+    [activities.options.choice]
+    kanji = "雨です。"
+    hiragana = "あめです。"
+    romaji = "ame desu."
+    english = "It is rain."
+
+  [[activities.options]]
+  id = "n5-50-forecast-rain-distractor-2"
+  isCorrect = false
+  feedback = 'This says "sunny".'
+
+    [activities.options.choice]
+    kanji = "晴れの予報です。"
+    hiragana = "はれのよほうです。"
+    romaji = "hare no yohou desu."
+    english = "It is a sunny forecast."
+
+[[activities]]
+id = "n5-50-cloudy-choice"
+type = "multiple_choice"
+prompt = 'Choose "cloudy".'
+
+  [[activities.options]]
+  id = "opt-cloudy-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "曇り"
+    hiragana = "くもり"
+    romaji = "kumori"
+    english = "cloudy"
+
+  [[activities.options]]
+  id = "opt-cloudy-distractor-1"
+  isCorrect = false
+  feedback = "That is sunny."
+
+    [activities.options.choice]
+    kanji = "晴れ"
+    hiragana = "はれ"
+    romaji = "hare"
+    english = "sunny"
+
+  [[activities.options]]
+  id = "opt-cloudy-distractor-2"
+  isCorrect = false
+  feedback = "That is rain."
+
+    [activities.options.choice]
+    kanji = "雨"
+    hiragana = "あめ"
+    romaji = "ame"
+    english = "rain"
+
+[[activities]]
+id = "n5-50-tomorrow-weather-builder"
+type = "sentence_builder"
+prompt = "Build_  How is tomorrow's weather?"
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Well done!"
+
+  [activities.target]
+  kanji = "明日の天気はどうですか。"
+  hiragana = "あしたのてんきはどうですか。"
+  romaji = "ashita no tenki hadoudesuka."
+  english = "How is tomorrow's weather?"
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "明日の"
+    hiragana = "あしたの"
+    romaji = "ashita no"
+    english = "tomorrow's"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "天気は"
+    hiragana = "てんきは"
+    romaji = "tenki ha"
+    english = "weather is"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "どうですか。"
+    hiragana = "どうですか。"
+    romaji = "doudesuka."
+    english = "how?"
+
+[[grammarDetails]]
+pattern = "明日は～ですか"
+meaning = "Is tomorrow ~?"
+
+  [grammarDetails.example]
+  kanji = "明日は晴れですか。"
+  hiragana = "あしたははれですか。"
+  romaji = "ashita ha hare desuka."
+  english = "Is it sunny tomorrow?"
+
+[[practiceLines]]
+kanji = "明日は晴れですか。"
+hiragana = "あしたははれですか。"
+romaji = "ashita ha hare desuka."
+english = "Is it sunny tomorrow?"
+
+[[practiceLines]]
+kanji = "天気はどうですか。"
+hiragana = "てんきはどうですか。"
+romaji = "tenki hadoudesuka."
+english = "How is the weather?"
+
+[[practiceLines]]
+kanji = "明日は雨です。"
+hiragana = "あしたはあめです。"
+romaji = "ashita ha ame desu."
+english = "Tomorrow is rainy."
+
+[[practiceLines]]
+kanji = "予報は晴れです。"
+hiragana = "よほうははれです。"
+romaji = "yohou ha hare desu."
+english = "The forecast is sunny."
+
+[[practiceLines]]
+kanji = "明日は雪ですか。"
+hiragana = "あしたはゆきですか。"
+romaji = "ashita ha yuki desuka."
+english = "Is it snowy tomorrow?"
+
+[[practiceLines]]
+kanji = "今日は曇りです。"
+hiragana = "きょうはくもりです。"
+romaji = "konnichiha kumori desu."
+english = "Today is cloudy."
+
+[[practiceLines]]
+kanji = "天気がいいです。"
+hiragana = "てんきがいいです。"
+romaji = "tenki gaiidesu."
+english = "The weather is good."
+
+[[practiceLines]]
+kanji = "明日の天気はどうですか。"
+hiragana = "あしたのてんきはどうですか。"
+romaji = "ashita no tenki hadoudesuka."
+english = "How is tomorrow's weather?"
+
+[[practiceLines]]
+kanji = "雨の予報です。"
+hiragana = "あめのよほうです。"
+romaji = "ame no yohou desu."
+english = "It is a rain forecast."
+
+[[practiceLines]]
+kanji = "晴れになりそうです。"
+hiragana = "はれになりそうです。"
+romaji = "hare ninarisoudesu."
+english = "It looks like it will be sunny."

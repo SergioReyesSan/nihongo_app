@@ -1,0 +1,512 @@
+id = "N4-47"
+level = "N4"
+title = "Passive Voice (受身形 - うけみけい)"
+scenario = "Describing situations where an action is performed on a subject, often used when the subject is affected by the action (e.g., being scolded, having something stolen)."
+canDoStatements = [
+  "Express that something was done to you or someone else using the passive form (～られる).",
+  "Discuss being affected by someone else's actions.",
+  "Describe being praised, scolded, or having something taken."
+]
+culturalNotes = [
+  "In Japanese, the passive voice is frequently used to express that the speaker was negatively affected by someone else's action (the 'suffering passive')."
+]
+grammarPoints = [ "～られる" ]
+
+[[vocabulary]]
+kanji = "褒められる"
+hiragana = "ほめられる"
+romaji = "tbd"
+english = "to be praised"
+
+[[vocabulary]]
+kanji = "叱られる"
+hiragana = "しかられる"
+romaji = "tbd"
+english = "to be scolded"
+
+[[vocabulary]]
+kanji = "頼まれる"
+hiragana = "たのまれる"
+romaji = "tbd"
+english = "to be asked/requested"
+
+[[vocabulary]]
+kanji = "呼ばれる"
+hiragana = "よばれる"
+romaji = "tbd"
+english = "to be called"
+
+[[vocabulary]]
+kanji = "盗まれる"
+hiragana = "ぬすまれる"
+romaji = "tbd"
+english = "to be stolen"
+
+[[vocabulary]]
+kanji = "壊される"
+hiragana = "こわされる"
+romaji = "tbd"
+english = "to be broken"
+
+[[vocabulary]]
+kanji = "食べられる"
+hiragana = "たべられる"
+romaji = "tbd"
+english = "to be eaten"
+
+[[vocabulary]]
+kanji = "褒める"
+hiragana = "ほめる"
+romaji = "tbd"
+english = "to praise"
+
+[[vocabulary]]
+kanji = "叱る"
+hiragana = "しかる"
+romaji = "tbd"
+english = "to scold"
+
+[[vocabulary]]
+kanji = "頼む"
+hiragana = "たのむ"
+romaji = "tbd"
+english = "to ask/request"
+
+[[vocabulary]]
+kanji = "呼ぶ"
+hiragana = "よぶ"
+romaji = "tbd"
+english = "to call"
+
+[[vocabulary]]
+kanji = "盗む"
+hiragana = "ぬすむ"
+romaji = "tbd"
+english = "to steal"
+
+[[activities]]
+id = "n4-47-praise-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I was praised by the teacher."'
+solutionTokenIds = [ "sensei-ni", "homeraremashita" ]
+feedback = "Excellent!"
+
+  [activities.target]
+  kanji = "先生に褒められました。"
+  hiragana = "せんせいにほめられました。"
+  romaji = "tbd"
+  english = "I was praised by the teacher."
+
+  [[activities.tokens]]
+  id = "sensei-ni"
+
+    [activities.tokens.line]
+    kanji = "先生に"
+    hiragana = "せんせいに"
+    romaji = "tbd"
+    english = "by the teacher"
+
+  [[activities.tokens]]
+  id = "homeraremashita"
+
+    [activities.tokens.line]
+    kanji = "褒められました。"
+    hiragana = "ほめられました。"
+    romaji = "tbd"
+    english = "was praised."
+
+[[activities]]
+id = "n4-47-scold-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I was scolded by my mother."'
+solutionTokenIds = [ "haha-ni", "shikararemashita" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "母に叱られました。"
+  hiragana = "ははにしかられました。"
+  romaji = "tbd"
+  english = "I was scolded by my mother."
+
+  [[activities.tokens]]
+  id = "haha-ni"
+
+    [activities.tokens.line]
+    kanji = "母に"
+    hiragana = "ははに"
+    romaji = "tbd"
+    english = "by my mother"
+
+  [[activities.tokens]]
+  id = "shikararemashita"
+
+    [activities.tokens.line]
+    kanji = "叱られました。"
+    hiragana = "しかられました。"
+    romaji = "tbd"
+    english = "was scolded."
+
+[[activities]]
+id = "n4-47-stolen-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'My wallet was stolen'?"
+
+  [[activities.options]]
+  id = "n4-47-stolen-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "財布を盗まれました。"
+    hiragana = "さいふをぬすまれました。"
+    romaji = "tbd"
+    english = "My wallet was stolen."
+
+  [[activities.options]]
+  id = "n4-47-stolen-distractor-1"
+  isCorrect = false
+  feedback = "This means you stole it, not that it was stolen from you."
+
+    [activities.options.choice]
+    kanji = "財布を盗みました。"
+    hiragana = "さいふをぬすみました。"
+    romaji = "tbd"
+    english = "I stole a wallet."
+
+  [[activities.options]]
+  id = "n4-47-stolen-distractor-2"
+  isCorrect = false
+  feedback = "This is a statement of intent, not a passive occurrence."
+
+    [activities.options.choice]
+    kanji = "財布を盗みます。"
+    hiragana = "さいふをぬすみます。"
+    romaji = "tbd"
+    english = "I will steal a wallet."
+
+[[activities]]
+id = "n4-47-broken-builder"
+type = "sentence_builder"
+prompt = 'Build_ "My window was broken."'
+solutionTokenIds = [ "mado-o", "kowasaremashita" ]
+feedback = "Nice!"
+
+  [activities.target]
+  kanji = "窓を壊されました。"
+  hiragana = "まどをこわされました。"
+  romaji = "tbd"
+  english = "My window was broken."
+
+  [[activities.tokens]]
+  id = "mado-o"
+
+    [activities.tokens.line]
+    kanji = "窓を"
+    hiragana = "まどを"
+    romaji = "tbd"
+    english = "the window (object)"
+
+  [[activities.tokens]]
+  id = "kowasaremashita"
+
+    [activities.tokens.line]
+    kanji = "壊されました。"
+    hiragana = "こわされました。"
+    romaji = "tbd"
+    english = "was broken."
+
+[[activities]]
+id = "n4-47-asked-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I was asked by a friend."'
+solutionTokenIds = [ "tomodachi-ni", "tanomaremashita" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "友達に頼まれました。"
+  hiragana = "ともだちにたのまれました。"
+  romaji = "tbd"
+  english = "I was asked by my friend."
+
+  [[activities.tokens]]
+  id = "tomodachi-ni"
+
+    [activities.tokens.line]
+    kanji = "友達に"
+    hiragana = "ともだちに"
+    romaji = "tbd"
+    english = "by a friend"
+
+  [[activities.tokens]]
+  id = "tanomaremashita"
+
+    [activities.tokens.line]
+    kanji = "頼まれました。"
+    hiragana = "たのまれました。"
+    romaji = "tbd"
+    english = "was asked."
+
+[[activities]]
+id = "n4-47-called-choice"
+type = "multiple_choice"
+prompt = "Which sentence means 'I was called by my name'?"
+
+  [[activities.options]]
+  id = "n4-47-called-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "名前を呼ばれました。"
+    hiragana = "なまえをよばれました。"
+    romaji = "tbd"
+    english = "I was called by my name."
+
+  [[activities.options]]
+  id = "n4-47-called-distractor-1"
+  isCorrect = false
+  feedback = "This is an active voice sentence."
+
+    [activities.options.choice]
+    kanji = "名前を呼びます。"
+    hiragana = "なまえをよびます。"
+    romaji = "tbd"
+    english = "I call a name."
+
+  [[activities.options]]
+  id = "n4-47-called-distractor-2"
+  isCorrect = false
+  feedback = "This is a request, not a passive sentence."
+
+    [activities.options.choice]
+    kanji = "名前を呼んでください。"
+    hiragana = "なまえをよんでください。"
+    romaji = "tbd"
+    english = "Please call my name."
+
+[[activities]]
+id = "n4-47-eaten-builder"
+type = "sentence_builder"
+prompt = 'Build_ "My cake was eaten."'
+solutionTokenIds = [ "keeki-o", "taberaremashita" ]
+feedback = "Great!"
+
+  [activities.target]
+  kanji = "ケーキを食べられました。"
+  hiragana = "けーきをたべられました。"
+  romaji = "tbd"
+  english = "My cake was eaten."
+
+  [[activities.tokens]]
+  id = "keeki-o"
+
+    [activities.tokens.line]
+    kanji = "ケーキを"
+    hiragana = "けーきを"
+    romaji = "tbd"
+    english = "the cake (object)"
+
+  [[activities.tokens]]
+  id = "taberaremashita"
+
+    [activities.tokens.line]
+    kanji = "食べられました。"
+    hiragana = "たべられました。"
+    romaji = "tbd"
+    english = "was eaten."
+
+[[activities]]
+id = "n4-47-praised-choice"
+type = "multiple_choice"
+prompt = "Which sentence expresses being happy because you were praised?"
+
+  [[activities.options]]
+  id = "n4-47-praised-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "褒められて、うれしかったです。"
+    hiragana = "ほめられて、うれしかったです。"
+    romaji = "tbd"
+    english = "I was happy to be praised."
+
+  [[activities.options]]
+  id = "n4-47-praised-distractor-1"
+  isCorrect = false
+  feedback = "This is active voice (I praised someone)."
+
+    [activities.options.choice]
+    kanji = "褒めて、うれしかったです。"
+    hiragana = "ほめて、うれしかったです。"
+    romaji = "tbd"
+    english = "I praised and was happy."
+
+  [[activities.options]]
+  id = "n4-47-praised-distractor-2"
+  isCorrect = false
+  feedback = "This is a simple future statement."
+
+    [activities.options.choice]
+    kanji = "褒めます。"
+    hiragana = "ほめます。"
+    romaji = "tbd"
+    english = "I will praise."
+
+[[activities]]
+id = "n4-47-scolded-builder"
+type = "sentence_builder"
+prompt = 'Build_ "I was sad to be scolded."'
+solutionTokenIds = [ "shikararete", "kanashikatta-desu" ]
+feedback = "Good job!"
+
+  [activities.target]
+  kanji = "叱られて、悲しかったです。"
+  hiragana = "しかられて、かなしかったです。"
+  romaji = "tbd"
+  english = "I was sad to be scolded."
+
+  [[activities.tokens]]
+  id = "shikararete"
+
+    [activities.tokens.line]
+    kanji = "叱られて"
+    hiragana = "しかられて"
+    romaji = "tbd"
+    english = "being scolded"
+
+  [[activities.tokens]]
+  id = "kanashikatta-desu"
+
+    [activities.tokens.line]
+    kanji = "悲しかったです。"
+    hiragana = "かなしかったです。"
+    romaji = "tbd"
+    english = "was sad."
+
+[[activities]]
+id = "n4-47-help-dialogue"
+type = "dialogue_branch"
+prompt = "Talk about a situation where someone helped you."
+openingNodeId = "node-start"
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "A"
+
+    [activities.nodes.line]
+    kanji = "誰に助けられましたか。"
+    hiragana = "だれにたすけられましたか。"
+    romaji = "dare ni tasuke raremashitaka."
+    english = "Who helped you (were you helped by whom)?"
+
+    [[activities.nodes.choices]]
+    id = "choice-teacher"
+    feedback = "That's great!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "先生に助けられました。"
+      hiragana = "せんせいにたすけられました。"
+      romaji = "sensei ni tasuke raremashita."
+      english = "I was helped by the teacher."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+    [[activities.nodes.choices]]
+    id = "choice-friend"
+    feedback = "Friends are wonderful!"
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "友達に助けられました。"
+      hiragana = "ともだちにたすけられました。"
+      romaji = "tomodachi ni tasuke raremashita."
+      english = "I was helped by my friend."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 1
+      xp = 15
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "A"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "よかったですね。"
+    hiragana = "よかったですね。"
+    romaji = "yokattadesune."
+    english = "That's good."
+
+[[grammarDetails]]
+pattern = "～られる"
+meaning = "The passive form of a verb, indicating that the subject is the recipient of the action."
+
+  [grammarDetails.example]
+  kanji = "先生に褒められました。"
+  hiragana = "せんせいにほめられました。"
+  romaji = "tbd"
+  english = "I was praised by the teacher."
+
+[[practiceLines]]
+kanji = "先生に褒められました。"
+hiragana = "せんせいにほめられました。"
+romaji = "tbd"
+english = "I was praised by the teacher."
+
+[[practiceLines]]
+kanji = "母に叱られました。"
+hiragana = "ははにしかられました。"
+romaji = "tbd"
+english = "I was scolded by my mother."
+
+[[practiceLines]]
+kanji = "友達に頼まれました。"
+hiragana = "ともだちにたのまれました。"
+romaji = "tbd"
+english = "I was asked by my friend."
+
+[[practiceLines]]
+kanji = "名前を呼ばれました。"
+hiragana = "なまえをよばれました。"
+romaji = "tbd"
+english = "I was called by my name."
+
+[[practiceLines]]
+kanji = "財布を盗まれました。"
+hiragana = "さいふをぬすまれました。"
+romaji = "tbd"
+english = "My wallet was stolen."
+
+[[practiceLines]]
+kanji = "窓を壊されました。"
+hiragana = "まどをこわされました。"
+romaji = "tbd"
+english = "My window was broken."
+
+[[practiceLines]]
+kanji = "ケーキを食べられました。"
+hiragana = "けーきをたべられました。"
+romaji = "tbd"
+english = "My cake was eaten."
+
+[[practiceLines]]
+kanji = "褒められて、うれしかったです。"
+hiragana = "ほめられて、うれしかったです。"
+romaji = "tbd"
+english = "I was happy to be praised."
+
+[[practiceLines]]
+kanji = "叱られて、悲しかったです。"
+hiragana = "しかられて、かなしかったです。"
+romaji = "tbd"
+english = "I was sad to be scolded."
+
+[[practiceLines]]
+kanji = "友達に頼まれて、手伝いました。"
+hiragana = "ともだちにたのまれて、てつだいました。"
+romaji = "tbd"
+english = "I helped because I was asked by a friend."

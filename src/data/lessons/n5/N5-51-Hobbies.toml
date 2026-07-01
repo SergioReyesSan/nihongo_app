@@ -1,0 +1,525 @@
+id = "N5-51"
+level = "N5"
+title = "Hobbies and Interests (趣味と興味)"
+scenario = "Talking about what you like to do in your free time and your hobbies."
+canDoStatements = [
+  "Talk about your hobbies.",
+  "Use \"suki desu\" to express likes."
+]
+culturalNotes = [
+  "In Japan, talking about hobbies is a common way to start a conversation and get to know someone."
+]
+grammarPoints = [ "～が好きです", "～をします" ]
+
+[[vocabulary]]
+kanji = "趣味"
+hiragana = "しゅみ"
+romaji = "shumi"
+english = "hobby"
+
+[[vocabulary]]
+kanji = "好き"
+hiragana = "すき"
+romaji = "suki"
+english = "like"
+
+[[vocabulary]]
+kanji = "音楽"
+hiragana = "おんがく"
+romaji = "ongaku"
+english = "music"
+
+[[vocabulary]]
+kanji = "映画"
+hiragana = "えいが"
+romaji = "eiga"
+english = "movie"
+
+[[vocabulary]]
+kanji = "読書"
+hiragana = "どくしょ"
+romaji = "dokusho"
+english = "reading"
+
+[[vocabulary]]
+kanji = "旅行"
+hiragana = "りょこう"
+romaji = "ryokou"
+english = "travel"
+
+[[vocabulary]]
+kanji = "スポーツ"
+hiragana = "すぽーつ"
+romaji = "supootsu"
+english = "sports"
+
+[[vocabulary]]
+kanji = "料理"
+hiragana = "りょうり"
+romaji = "ryouri"
+english = "cooking"
+
+[[activities]]
+id = "n5-51-hobby-choice"
+type = "multiple_choice"
+prompt = 'How do you say "I like music"?'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct! 音楽 (ongaku) is music and 好き (suki) is like."
+
+    [activities.options.choice]
+    kanji = "音楽が好きです。"
+    hiragana = "おんがくがすきです。"
+    romaji = "ongaku ga suki desu."
+    english = "I like music."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = 'Incorrect. While understandable, "ongaku ga suki desu" is the standard way to express liking music.'
+
+    [activities.options.choice]
+    kanji = "音楽をします。"
+    hiragana = "おんがくをします。"
+    romaji = "ongaku woshimasu."
+    english = "I do music."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = "Incorrect. This is grammatically incomplete."
+
+    [activities.options.choice]
+    kanji = "音楽がです。"
+    hiragana = "おんがくがです。"
+    romaji = "ongaku gadesu."
+    english = "Music is..."
+
+[[activities]]
+id = "n5-51-hobby-builder"
+type = "sentence_builder"
+prompt = "Build_  My hobby is travel."
+solutionTokenIds = [ "t1", "t2", "t3" ]
+feedback = "Great job!"
+
+  [activities.target]
+  kanji = "私の趣味は旅行です。"
+  hiragana = "わたしのしゅみはりょこうです。"
+  romaji = "watashi no shumi ha ryokou desu."
+  english = "My hobby is travel."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "私の"
+    hiragana = "わたしの"
+    romaji = "watashi no"
+    english = "my"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "趣味は"
+    hiragana = "しゅみは"
+    romaji = "shumi ha"
+    english = "hobby is"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "旅行です。"
+    hiragana = "りょこうです。"
+    romaji = "ryokou desu."
+    english = "travel."
+
+  [[activities.tokens]]
+  id = "t4"
+
+    [activities.tokens.line]
+    kanji = "料理です。"
+    hiragana = "りょうりです。"
+    romaji = "ryouri desu."
+    english = "cooking."
+
+[[activities]]
+id = "n5-51-like-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for expressing likes."
+
+  [activities.target]
+  kanji = "スポーツが好きです。"
+  hiragana = "すぽーつがすきです。"
+  romaji = "supootsu ga suki desu."
+  english = "I like sports."
+
+  [activities.beforeGap]
+  kanji = "スポーツ"
+  hiragana = "すぽーつ"
+  romaji = "supootsu"
+  english = "sports"
+
+  [activities.afterGap]
+  kanji = "が好きです。"
+  hiragana = "がすきです。"
+  romaji = "ga suki desu."
+  english = "is liked."
+
+  [[activities.choices]]
+  id = "n5-51-like-particle-choice-0"
+  particle = "が"
+  romaji = "tbd"
+  isCorrect = true
+  explanation = "が marks the object of interest with 好きです."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-51-like-particle-choice-1"
+  particle = "を"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "を is for direct objects of transitive verbs, but 好き is an adjective."
+  feedback = "N/A"
+
+  [[activities.choices]]
+  id = "n5-51-like-particle-choice-2"
+  particle = "は"
+  romaji = "tbd"
+  isCorrect = false
+  explanation = "は marks the topic, but が is used for the object of liking."
+  feedback = "N/A"
+
+[[activities]]
+id = "n5-51-hobby-listening"
+type = "multiple_choice"
+prompt = 'Choose the natural answer to "What is your hobby?".'
+
+  [[activities.options]]
+  id = "opt-1"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "読書です。"
+    hiragana = "どくしょです。"
+    romaji = "dokusho desu."
+    english = "It is reading."
+
+  [[activities.options]]
+  id = "opt-2"
+  isCorrect = false
+  feedback = 'Incorrect. That answers "What are you?", not "What is your hobby?".'
+
+    [activities.options.choice]
+    kanji = "学生です。"
+    hiragana = "がくせいです。"
+    romaji = "gakusei desu."
+    english = "I am a student."
+
+  [[activities.options]]
+  id = "opt-3"
+  isCorrect = false
+  feedback = 'Incorrect. This is a yes/no answer, but the question asks "What".'
+
+    [activities.options.choice]
+    kanji = "はい、好きです。"
+    hiragana = "はい、すきです。"
+    romaji = "hai , suki desu."
+    english = "Yes, I like it."
+
+  [activities.listeningCue]
+  kanji = "趣味は何ですか。"
+  hiragana = "しゅみはなんですか。"
+  romaji = "shumi ha nande suka."
+  english = "What is your hobby?"
+
+[[activities]]
+id = "n5-51-cooking-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I do cooking."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "料理をします。"
+  hiragana = "りょうりをします。"
+  romaji = "ryouri woshimasu."
+  english = "I do cooking."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "料理を"
+    hiragana = "りょうりを"
+    romaji = "ryouri wo"
+    english = "cooking (object)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "します"
+    hiragana = "します"
+    romaji = "shimasu"
+    english = "do."
+
+[[activities]]
+id = "n5-51-sports-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that says "I do sports."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "スポーツをします。"
+    hiragana = "すぽーつをします。"
+    romaji = "supootsu woshimasu."
+    english = "I do sports."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = 'Incorrect. The prompt asks for "do".'
+
+    [activities.options.choice]
+    kanji = "スポーツが好きです。"
+    hiragana = "すぽーつがすきです。"
+    romaji = "supootsu ga suki desu."
+    english = "I like sports."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "スポーツがです。"
+    hiragana = "すぽーつがです。"
+    romaji = "supootsu gadesu."
+    english = "Sports is..."
+
+[[activities]]
+id = "n5-51-travel-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I like travel."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "旅行が好きです。"
+  hiragana = "りょこうがすきです。"
+  romaji = "ryokou ga suki desu."
+  english = "I like travel."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "旅行が"
+    hiragana = "りょこうが"
+    romaji = "ryokou ga"
+    english = "travel (subject of like)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "好きです"
+    hiragana = "すきです"
+    romaji = "suki desu"
+    english = "is liked."
+
+[[activities]]
+id = "n5-51-music-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that says "I like music."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "音楽が好きです。"
+    hiragana = "おんがくがすきです。"
+    romaji = "ongaku ga suki desu."
+    english = "I like music."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "音楽をします。"
+    hiragana = "おんがくをします。"
+    romaji = "ongaku woshimasu."
+    english = "I do music."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "音楽がです。"
+    hiragana = "おんがくがです。"
+    romaji = "ongaku gadesu."
+    english = "Music is..."
+
+[[activities]]
+id = "n5-51-reading-choice"
+type = "multiple_choice"
+prompt = 'Choose the sentence that says "I like reading."'
+
+  [[activities.options]]
+  id = "correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "読書が好きです。"
+    hiragana = "どくしょがすきです。"
+    romaji = "dokusho ga suki desu."
+    english = "I like reading."
+
+  [[activities.options]]
+  id = "distractor1"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "読書をします。"
+    hiragana = "どくしょをします。"
+    romaji = "dokusho woshimasu."
+    english = "I do reading."
+
+  [[activities.options]]
+  id = "distractor2"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "読書です。"
+    hiragana = "どくしょです。"
+    romaji = "dokusho desu."
+    english = "It is reading."
+
+[[activities]]
+id = "n5-51-movie-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I like movies."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "映画が好きです。"
+  hiragana = "えいががすきです。"
+  romaji = "eiga ga suki desu."
+  english = "I like movies."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "映画が"
+    hiragana = "えいがが"
+    romaji = "eiga ga"
+    english = "movie (subject of like)"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "好きです"
+    hiragana = "すきです"
+    romaji = "suki desu"
+    english = "is liked."
+
+[[grammarDetails]]
+pattern = "～が好きです"
+meaning = "To like something."
+
+  [grammarDetails.example]
+  kanji = "音楽が好きです。"
+  hiragana = "おんがくがすきです。"
+  romaji = "ongaku ga suki desu."
+  english = "I like music."
+
+[[grammarDetails]]
+pattern = "～をします"
+meaning = "To do an activity."
+
+  [grammarDetails.example]
+  kanji = "テニスをします。"
+  hiragana = "てにすをします。"
+  romaji = "tenisu woshimasu."
+  english = "I play tennis."
+
+[[practiceLines]]
+kanji = "私の趣味は読書です。"
+hiragana = "わたしのしゅみはどくしょです。"
+romaji = "watashi no shumi ha dokusho desu."
+english = "My hobby is reading."
+
+[[practiceLines]]
+kanji = "私は映画が好きです。"
+hiragana = "わたしはえいががすきです。"
+romaji = "watashi ha eiga ga suki desu."
+english = "I like movies."
+
+[[practiceLines]]
+kanji = "料理が好きです。"
+hiragana = "りょうりがすきです。"
+romaji = "ryouri ga suki desu."
+english = "I like cooking."
+
+[[practiceLines]]
+kanji = "スポーツをします。"
+hiragana = "すぽーつをします。"
+romaji = "supootsu woshimasu."
+english = "I do sports."
+
+[[practiceLines]]
+kanji = "音楽が好きです。"
+hiragana = "おんがくがすきです。"
+romaji = "ongaku ga suki desu."
+english = "I like music."
+
+[[practiceLines]]
+kanji = "旅行が好きです。"
+hiragana = "りょこうがすきです。"
+romaji = "ryokou ga suki desu."
+english = "I like travel."
+
+[[practiceLines]]
+kanji = "料理をします。"
+hiragana = "りょうりをします。"
+romaji = "ryouri woshimasu."
+english = "I do cooking."
+
+[[practiceLines]]
+kanji = "読書をします。"
+hiragana = "どくしょをします。"
+romaji = "dokusho woshimasu."
+english = "I do reading."
+
+[[practiceLines]]
+kanji = "スポーツが好きです。"
+hiragana = "すぽーつがすきです。"
+romaji = "supootsu ga suki desu."
+english = "I like sports."
+
+[[practiceLines]]
+kanji = "映画が好きです。"
+hiragana = "えいががすきです。"
+romaji = "eiga ga suki desu."
+english = "I like movies."

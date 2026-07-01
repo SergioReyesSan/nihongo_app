@@ -1,0 +1,541 @@
+id = "N5-16"
+level = "N5"
+title = "Morning Schedule (朝の予定)"
+scenario = "Describing your typical morning routine."
+canDoStatements = [
+  "State the time of an action using \"～時に\".",
+  "Describe simple morning actions."
+]
+culturalNotes = [
+  "Japanese speakers often use specific time markers like \"朝\" (asa - morning) to set the context of a routine."
+]
+grammarPoints = [ "～時に" ]
+
+[[vocabulary]]
+kanji = "起きる"
+hiragana = "おきる"
+romaji = "oki ru"
+english = "to wake up"
+
+[[vocabulary]]
+kanji = "食べる"
+hiragana = "たべる"
+romaji = "tabe ru"
+english = "to eat"
+
+[[vocabulary]]
+kanji = "飲む"
+hiragana = "のむ"
+romaji = "nomu"
+english = "to drink"
+
+[[vocabulary]]
+kanji = "行く"
+hiragana = "いく"
+romaji = "iku"
+english = "to go"
+
+[[vocabulary]]
+kanji = "学校"
+hiragana = "がっこう"
+romaji = "gakkou"
+english = "school"
+
+[[vocabulary]]
+kanji = "会社"
+hiragana = "かいしゃ"
+romaji = "kaisha"
+english = "company"
+
+[[vocabulary]]
+kanji = "朝ごはん"
+hiragana = "あさごはん"
+romaji = "asagohan"
+english = "breakfast"
+
+[[vocabulary]]
+kanji = "昼ごはん"
+hiragana = "ひるごはん"
+romaji = "hiru gohan"
+english = "lunch"
+
+[[vocabulary]]
+kanji = "晩ごはん"
+hiragana = "ばんごはん"
+romaji = "ban gohan"
+english = "dinner"
+
+[[vocabulary]]
+kanji = "コーヒー"
+hiragana = "こーひー"
+romaji = "koohii"
+english = "coffee"
+
+[[vocabulary]]
+kanji = "水"
+hiragana = "みず"
+romaji = "mizu"
+english = "water"
+
+[[vocabulary]]
+kanji = "パン"
+hiragana = "ぱん"
+romaji = "pan"
+english = "bread"
+
+[[vocabulary]]
+kanji = "七時"
+hiragana = "しちじ"
+romaji = "shichiji"
+english = "420"
+
+[[vocabulary]]
+kanji = "八時"
+hiragana = "はちじ"
+romaji = "hachi toki"
+english = "480"
+
+[[vocabulary]]
+kanji = "九時"
+hiragana = "くじ"
+romaji = "kuji"
+english = "540"
+
+[[vocabulary]]
+kanji = "十時"
+hiragana = "じゅうじ"
+romaji = "totoki"
+english = "600"
+
+[[activities]]
+id = "n5-16-morning-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I go to school at 8:00."'
+solutionTokenIds = [ "t1", "t2", "t3", "t4" ]
+feedback = 'Correct! "八時に" correctly uses the time particle "に".'
+
+  [activities.target]
+  kanji = "八時に学校へ行きます。"
+  hiragana = "はちじにがっこうへいきます。"
+  romaji = "hachi tokini gakkou he iki masu."
+  english = "I go to school at 8:00."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "私は"
+    hiragana = "わたしは"
+    romaji = "watashi ha"
+    english = "I"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "八時に"
+    hiragana = "はちじに"
+    romaji = "hachi tokini"
+    english = "at 8:00"
+
+  [[activities.tokens]]
+  id = "t3"
+
+    [activities.tokens.line]
+    kanji = "学校へ"
+    hiragana = "がっこうへ"
+    romaji = "gakkou he"
+    english = "to school"
+
+  [[activities.tokens]]
+  id = "t4"
+
+    [activities.tokens.line]
+    kanji = "行きます"
+    hiragana = "いきます"
+    romaji = "iki masu"
+    english = "go"
+
+[[activities]]
+id = "n5-16-time-mc"
+type = "multiple_choice"
+prompt = 'Which time is "9:00"?'
+
+  [[activities.options]]
+  id = "kuji-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "九時"
+    hiragana = "くじ"
+    romaji = "kuji"
+    english = "540"
+
+  [[activities.options]]
+  id = "shichiji-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is 7:00."
+
+    [activities.options.choice]
+    kanji = "七時"
+    hiragana = "しちじ"
+    romaji = "shichiji"
+    english = "420"
+
+  [[activities.options]]
+  id = "hachiji-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is 8:00."
+
+    [activities.options.choice]
+    kanji = "八時"
+    hiragana = "はちじ"
+    romaji = "hachi toki"
+    english = "480"
+
+[[activities]]
+id = "n5-16-breakfast-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I eat breakfast."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "朝ごはんを食べます。"
+  hiragana = "あさごはんをたべます。"
+  romaji = "asagohan wo tabe masu."
+  english = "I eat breakfast."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "朝ごはんを"
+    hiragana = "あさごはんを"
+    romaji = "asagohan wo"
+    english = "breakfast"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "食べます。"
+    hiragana = "たべます。"
+    romaji = "tabe masu."
+    english = "eat."
+
+[[activities]]
+id = "n5-16-coffee-choice"
+type = "multiple_choice"
+prompt = 'Choose "coffee".'
+
+  [[activities.options]]
+  id = "koohii-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "コーヒー"
+    hiragana = "こーひー"
+    romaji = "koohii"
+    english = "coffee"
+
+  [[activities.options]]
+  id = "mizu-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is water."
+
+    [activities.options.choice]
+    kanji = "水"
+    hiragana = "みず"
+    romaji = "mizu"
+    english = "water"
+
+  [[activities.options]]
+  id = "pan-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is bread."
+
+    [activities.options.choice]
+    kanji = "パン"
+    hiragana = "ぱん"
+    romaji = "pan"
+    english = "bread"
+
+[[activities]]
+id = "n5-16-school-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I go to school."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "学校へ行きます。"
+  hiragana = "がっこうへいきます。"
+  romaji = "gakkou he iki masu."
+  english = "I go to school."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "学校へ"
+    hiragana = "がっこうへ"
+    romaji = "gakkou he"
+    english = "to school"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "行きます。"
+    hiragana = "いきます。"
+    romaji = "iki masu."
+    english = "go."
+
+[[activities]]
+id = "n5-16-company-mc"
+type = "multiple_choice"
+prompt = 'Which word means "company"?'
+
+  [[activities.options]]
+  id = "kaisha-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "会社"
+    hiragana = "かいしゃ"
+    romaji = "kaisha"
+    english = "company"
+
+  [[activities.options]]
+  id = "gakkou-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is school."
+
+    [activities.options.choice]
+    kanji = "学校"
+    hiragana = "がっこう"
+    romaji = "gakkou"
+    english = "school"
+
+  [[activities.options]]
+  id = "ashita-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is tomorrow."
+
+    [activities.options.choice]
+    kanji = "明日"
+    hiragana = "あした"
+    romaji = "ashita"
+    english = "tomorrow"
+
+[[activities]]
+id = "n5-16-lunch-choice"
+type = "multiple_choice"
+prompt = 'Choose "lunch".'
+
+  [[activities.options]]
+  id = "hirugohan-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "昼ごはん"
+    hiragana = "ひるごはん"
+    romaji = "hiru gohan"
+    english = "lunch"
+
+  [[activities.options]]
+  id = "asagohan-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is breakfast."
+
+    [activities.options.choice]
+    kanji = "朝ごはん"
+    hiragana = "あさごはん"
+    romaji = "asagohan"
+    english = "breakfast"
+
+  [[activities.options]]
+  id = "bangohan-distractor"
+  isCorrect = false
+  feedback = "Incorrect. That is dinner."
+
+    [activities.options.choice]
+    kanji = "晩ごはん"
+    hiragana = "ばんごはん"
+    romaji = "ban gohan"
+    english = "dinner"
+
+[[activities]]
+id = "n5-16-dinner-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I eat dinner."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Good!"
+
+  [activities.target]
+  kanji = "晩ごはんを食べます。"
+  hiragana = "ばんごはんをたべます。"
+  romaji = "ban gohanwo tabe masu."
+  english = "I eat dinner."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "晩ごはんを"
+    hiragana = "ばんごはんを"
+    romaji = "ban gohanwo"
+    english = "dinner"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "食べます。"
+    hiragana = "たべます。"
+    romaji = "tabe masu."
+    english = "eat."
+
+[[activities]]
+id = "n5-16-water-choice"
+type = "multiple_choice"
+prompt = 'Choose "water".'
+
+  [[activities.options]]
+  id = "mizu-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "水"
+    hiragana = "みず"
+    romaji = "mizu"
+    english = "water"
+
+  [[activities.options]]
+  id = "pan-distractor"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "パン"
+    hiragana = "ぱん"
+    romaji = "pan"
+    english = "bread"
+
+  [[activities.options]]
+  id = "koohii-distractor"
+  isCorrect = false
+  feedback = "Incorrect."
+
+    [activities.options.choice]
+    kanji = "コーヒー"
+    hiragana = "こーひー"
+    romaji = "koohii"
+    english = "coffee"
+
+[[activities]]
+id = "n5-16-bread-builder"
+type = "sentence_builder"
+prompt = 'Build the sentence "I eat bread."'
+solutionTokenIds = [ "t1", "t2" ]
+feedback = "Correct!"
+
+  [activities.target]
+  kanji = "パンを食べます。"
+  hiragana = "ぱんをたべます。"
+  romaji = "pan wo tabe masu."
+  english = "I eat bread."
+
+  [[activities.tokens]]
+  id = "t1"
+
+    [activities.tokens.line]
+    kanji = "パンを"
+    hiragana = "ぱんを"
+    romaji = "pan wo"
+    english = "bread"
+
+  [[activities.tokens]]
+  id = "t2"
+
+    [activities.tokens.line]
+    kanji = "食べます。"
+    hiragana = "たべます。"
+    romaji = "tabe masu."
+    english = "eat."
+
+[[grammarDetails]]
+pattern = "～時に"
+meaning = "At the time of..."
+
+  [grammarDetails.example]
+  kanji = "七時に起きます。"
+  hiragana = "しちじにおきます。"
+  romaji = "shichiji ni oki masu."
+  english = "I wake up at 7:00."
+
+[[practiceLines]]
+kanji = "七時に起きます。"
+hiragana = "しちじにおきます。"
+romaji = "shichiji ni oki masu."
+english = "I wake up at 7:00."
+
+[[practiceLines]]
+kanji = "朝ごはんを食べます。"
+hiragana = "あさごはんをたべます。"
+romaji = "asagohan wo tabe masu."
+english = "I eat breakfast."
+
+[[practiceLines]]
+kanji = "八時に学校へ行きます。"
+hiragana = "はちじにがっこうへいきます。"
+romaji = "hachi tokini gakkou he iki masu."
+english = "I go to school at 8:00."
+
+[[practiceLines]]
+kanji = "九時にコーヒーを飲みます。"
+hiragana = "くじにこーひーをのみます。"
+romaji = "kuji ni koohii wo nomi masu."
+english = "I drink coffee at 9:00."
+
+[[practiceLines]]
+kanji = "七時にパンを食べます。"
+hiragana = "しちじにぱんをたべます。"
+romaji = "shichiji ni pan wo tabe masu."
+english = "I eat bread at 7:00."
+
+[[practiceLines]]
+kanji = "八時に会社へ行きます。"
+hiragana = "はちじにかいしゃへいきます。"
+romaji = "hachi tokini kaisha he iki masu."
+english = "I go to the company at 8:00."
+
+[[practiceLines]]
+kanji = "十時に会社にいます。"
+hiragana = "じゅうじにかいしゃにいます。"
+romaji = "totoki ni kaisha niimasu."
+english = "I am at the company at 10:00."
+
+[[practiceLines]]
+kanji = "昼ごはんを食べます。"
+hiragana = "ひるごはんをたべます。"
+romaji = "hiru gohanwo tabe masu."
+english = "I eat lunch."
+
+[[practiceLines]]
+kanji = "晩ごはんを食べます。"
+hiragana = "ばんごはんをたべます。"
+romaji = "ban gohanwo tabe masu."
+english = "I eat dinner."
+
+[[practiceLines]]
+kanji = "水を飲みます。"
+hiragana = "みずをのみます。"
+romaji = "mizu wo nomi masu."
+english = "I drink water."
