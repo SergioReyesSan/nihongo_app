@@ -1,428 +1,428 @@
 id: N4-35
 level: N4
 title: Describing Changes and Transitions (時間の経過に伴う変化)
-scenario: Discussing how things change over time, such as weather changes, improvements
-  in skills, or shifts in preferences.
+scenario: Discussing how things change over time, such as weather changes,
+  improvements in skills, or shifts in preferences.
 canDoStatements:
-- Describe a change in state using ～くなります/なります.
-- Describe a change in ability or habit using ～ようになります.
-- Describe the direction of change using ～てきます/いきます.
+  - Describe a change in state using ～くなります/なります.
+  - Describe a change in ability or habit using ～ようになります.
+  - Describe the direction of change using ～てきます/いきます.
 culturalNotes:
-- In Japan, describing progress and changes is a common way to encourage others (e.g.,
-  'you are becoming better').
+  - In Japan, describing progress and changes is a common way to encourage
+    others (e.g., 'you are becoming better').
 grammarDetails:
-- pattern: ～くなります/なります
-  meaning: Indicates a change in state (become...).
-  example:
-    kanji: 部屋が暑くなりました。
-    hiragana: へやがあつくなりました。
-    english: The room has become hot.
-    romaji: heya ga atsuku narimashita.
-- pattern: ～ようになります
-  meaning: Indicates a change in ability or a new habit forming (come to...).
-  example:
-    kanji: 日本語が話せるようになりました。
-    hiragana: にほんごがはなせるようになりました。
-    english: I have come to be able to speak Japanese.
-    romaji: nihongo ga hanase ruyouninarimashita.
-- pattern: ～てきます/いきます
-  meaning: Describes a change moving towards or away from the speaker/current state.
-  example:
-    kanji: だんだん寒くなってきました。
-    hiragana: だんだんさむくなってきました。
-    english: It has gradually become cold.
-    romaji: dandan samuku nattekimashita.
-grammarPoints:
-- ～くなります/なります
-- ～ようになります
-- ～てきます/いきます
-vocabulary:
-- kanji: 変化
-  hiragana: へんか
-  english: change
-  romaji: henka
-- kanji: 暑い
-  hiragana: あつい
-  english: hot
-  romaji: atsui
-- kanji: 寒い
-  hiragana: さむい
-  english: cold
-  romaji: samui
-- kanji: 上手
-  hiragana: じょうず
-  english: skillful
-  romaji: jouzu
-- kanji: 下手
-  hiragana: へた
-  english: unskillful
-  romaji: heta
-- kanji: 好き
-  hiragana: すき
-  english: like
-  romaji: suki
-- kanji: 嫌い
-  hiragana: きらい
-  english: dislike
-  romaji: kirai
-- kanji: 言える
-  hiragana: いえる
-  english: can say
-  romaji: ie ru
-- kanji: 話せる
-  hiragana: はなせる
-  english: can speak
-  romaji: hanase ru
-- kanji: 泳げる
-  hiragana: およげる
-  english: can swim
-  romaji: oyoge ru
-- kanji: 変わる
-  hiragana: かわる
-  english: to change
-  romaji: kawa ru
-- kanji: 成長
-  hiragana: せいちょう
-  english: growth
-  romaji: seichou
-- kanji: だんだん
-  hiragana: だんだん
-  english: gradually
-  romaji: dandan
-- kanji: とても
-  hiragana: とても
-  english: very
-  romaji: totemo
-practiceLines:
-- kanji: 部屋が暑くなりました。
-  hiragana: へやがあつくなりました。
-  english: The room has become hot.
-  romaji: heya ga atsuku narimashita.
-- kanji: 日本語が話せるようになりました。
-  hiragana: にほんごがはなせるようになりました。
-  english: I have come to be able to speak Japanese.
-  romaji: nihongo ga hanase ruyouninarimashita.
-- kanji: だんだん寒くなってきました。
-  hiragana: だんだんさむくなってきました。
-  english: It has gradually become cold.
-  romaji: dandan samuku nattekimashita.
-- kanji: 日本語が上手になりました。
-  hiragana: にほんごがじょうずになりました。
-  english: I have become good at Japanese.
-  romaji: nihongo ga jouzu ninarimashita.
-- kanji: 景色が変わりました。
-  hiragana: けしきがかわりました。
-  english: The scenery changed.
-  romaji: keshiki ga kawari mashita.
-- kanji: 泳げるようになりました。
-  hiragana: およげるようになりました。
-  english: I have come to be able to swim.
-  romaji: oyoge ruyouninarimashita.
-- kanji: 少しずつ上手になってきました。
-  hiragana: すこしずつじょうずになってきました。
-  english: I have gradually become skillful.
-  romaji: sukoshi zutsu jouzu ninattekimashita.
-- kanji: 嫌いになりました。
-  hiragana: きらいになりました。
-  english: I have come to dislike it.
-  romaji: kirai ninarimashita.
-- kanji: 春になって、暖かくなりました。
-  hiragana: はるになって、あたたかくなりました。
-  english: Spring has come, and it has become warm.
-  romaji: haru ninatte , atatakaku narimashita.
-- kanji: もっと上手になりたいです。
-  hiragana: もっとじょうずになりたいです。
-  english: I want to become more skillful.
-  romaji: motto jouzu ninaritaidesu.
-activities:
-- id: n4-35-hot-builder
-  type: sentence_builder
-  prompt: Build_ "The room has become hot."
-  target:
-    kanji: 部屋が暑くなりました。
-    hiragana: へやがあつくなりました。
-    english: The room has become hot.
-    romaji: heya ga atsuku narimashita.
-  tokens:
-  - id: heya-ga-atsuku
-    line:
-      kanji: 部屋が暑く
-      hiragana: へやがあつく
-      english: the room hot
-      romaji: heya ga atsuku
-  - id: narimashita
-    line:
-      kanji: なりました。
-      hiragana: なりました。
-      english: became.
-      romaji: narimashita.
-  solutionTokenIds:
-  - heya-ga-atsuku
-  - narimashita
-  feedback: Excellent!
-- id: n4-35-ability-choice
-  type: multiple_choice
-  prompt: Choose the correct way to say "I have come to be able to speak Japanese."
-  listeningCue:
-    kanji: 日本語が話せるようになりました。
-    hiragana: にほんごがはなせるようになりました。
-    english: I have come to be able to speak Japanese.
-    romaji: nihongo ga hanase ruyouninarimashita.
-  options:
-  - id: n4-35-ability-correct
-    choice:
+  - pattern: ～くなります/なります
+    meaning: Indicates a change in state (become...).
+    example:
+      kanji: 部屋が暑くなりました。
+      hiragana: へやがあつくなりました。
+      english: The room has become hot.
+      romaji: tbd
+  - pattern: ～ようになります
+    meaning: Indicates a change in ability or a new habit forming (come to...).
+    example:
       kanji: 日本語が話せるようになりました。
       hiragana: にほんごがはなせるようになりました。
       english: I have come to be able to speak Japanese.
-      romaji: nihongo ga hanase ruyouninarimashita.
-    isCorrect: true
-    feedback: Correct! ～ようになります describes a change in ability/habit.
-  - id: n4-35-ability-distractor-1
-    choice:
-      kanji: 日本語が話せます。
-      hiragana: にほんごがはなせます。
-      english: I can speak Japanese.
-      romaji: nihongo ga hanase masu.
-    isCorrect: false
-    feedback: This is just current ability, not the change to it.
-  - id: n4-35-ability-distractor-2
-    choice:
-      kanji: 日本語が話すようになりました。
-      hiragana: にほんごがはなすようになりました。
-      english: I have come to speak Japanese (dictionary form).
-      romaji: nihongo ga hanasu youninarimashita.
-    isCorrect: false
-    feedback: For change in ability, you should use the potential form (話せる).
-- id: n4-35-skill-sniper
-  type: particle_sniper
-  prompt: Select the correct particle for 'become skillful'.
-  target:
-    kanji: 日本語が上手になりました。
-    hiragana: にほんごがじょうずになりました。
-    english: I have become good at Japanese.
-    romaji: nihongo ga jouzu ninarimashita.
-  beforeGap:
-    kanji: 上手
+      romaji: tbd
+  - pattern: ～てきます/いきます
+    meaning: Describes a change moving towards or away from the speaker/current state.
+    example:
+      kanji: だんだん寒くなってきました。
+      hiragana: だんだんさむくなってきました。
+      english: It has gradually become cold.
+      romaji: tbd
+grammarPoints:
+  - ～くなります/なります
+  - ～ようになります
+  - ～てきます/いきます
+vocabulary:
+  - kanji: 変化
+    hiragana: へんか
+    english: change
+    romaji: tbd
+  - kanji: 暑い
+    hiragana: あつい
+    english: hot
+    romaji: tbd
+  - kanji: 寒い
+    hiragana: さむい
+    english: cold
+    romaji: tbd
+  - kanji: 上手
     hiragana: じょうず
     english: skillful
-    romaji: jouzu
-  afterGap:
-    kanji: なりました。
-    hiragana: なりました。
-    english: became.
-    romaji: narimashita.
-  choices:
-  - particle: に
     romaji: tbd
-    isCorrect: true
-    explanation: Correct! な-adjectives (and nouns) use に with なる.
-    id: n4-35-skill-sniper-0
-    feedback: Correct!
-  - particle: が
+  - kanji: 下手
+    hiragana: へた
+    english: unskillful
     romaji: tbd
-    isCorrect: false
-    explanation: が is used to mark the subject, but the particle for 'become' with
-      な-adjectives is に.
-    id: n4-35-skill-sniper-1
-    feedback: Try again.
-  - particle: を
+  - kanji: 好き
+    hiragana: すき
+    english: like
     romaji: tbd
-    isCorrect: false
-    explanation: を is for direct objects.
-    id: n4-35-skill-sniper-2
-    feedback: Try again.
-- id: n4-35-weather-dialogue
-  type: dialogue_branch
-  prompt: Discuss how the weather is changing.
-  openingNodeId: node-start
-  nodes:
-  - id: node-start
-    speaker: Miki
-    line:
-      kanji: 最近、寒くなってきたと思いませんか。
-      hiragana: さいきん、さむくなってきたとおもいませんか。
-      romaji: saikin , samuku nattekitato omoi masenka.
-      english: Don't you think it has become cold lately?
-    choices:
-    - id: choice-agree
-      response:
-        kanji: そうですね。だんだん寒くなってきました。
-        hiragana: そうですね。だんだんさむくなってきました。
-        romaji: soudesune. dandan samuku nattekimashita.
-        english: True. It has gradually become cold.
-      feedback: Agreeing with the change.
-      nextNodeId: node-end
-      scoreModifier:
-        hearts: 1
-        xp: 15
-    - id: choice-disagree
-      response:
-        kanji: いいえ、あまり寒くないと思います。
-        hiragana: いいえ、あまりさむくないとおもいます。
-        romaji: iie , amari samuku naito omoi masu.
-        english: No, I don't think it's very cold.
-      feedback: Disagreeing politely.
-      nextNodeId: node-end
-      scoreModifier:
-        hearts: 0
-        xp: 10
-  - id: node-end
-    speaker: Miki
-    line:
-      kanji: そうですね。
-      hiragana: そうですね。
-      romaji: soudesune.
-      english: I see.
-    choices: []
-- id: n4-35-change-reading
-  type: reading_matrix
-  prompt: Read the passage and answer the question.
-  passage:
-  - kanji: 私は日本語が上手になりました。
-    hiragana: わたしはにほんごがじょうずになりました。
+  - kanji: 嫌い
+    hiragana: きらい
+    english: dislike
+    romaji: tbd
+  - kanji: 言える
+    hiragana: いえる
+    english: can say
+    romaji: tbd
+  - kanji: 話せる
+    hiragana: はなせる
+    english: can speak
+    romaji: tbd
+  - kanji: 泳げる
+    hiragana: およげる
+    english: can swim
+    romaji: tbd
+  - kanji: 変わる
+    hiragana: かわる
+    english: to change
+    romaji: tbd
+  - kanji: 成長
+    hiragana: せいちょう
+    english: growth
+    romaji: tbd
+  - kanji: だんだん
+    hiragana: だんだん
+    english: gradually
+    romaji: tbd
+  - kanji: とても
+    hiragana: とても
+    english: very
+    romaji: tbd
+practiceLines:
+  - kanji: 部屋が暑くなりました。
+    hiragana: へやがあつくなりました。
+    english: The room has become hot.
+    romaji: tbd
+  - kanji: 日本語が話せるようになりました。
+    hiragana: にほんごがはなせるようになりました。
+    english: I have come to be able to speak Japanese.
+    romaji: tbd
+  - kanji: だんだん寒くなってきました。
+    hiragana: だんだんさむくなってきました。
+    english: It has gradually become cold.
+    romaji: tbd
+  - kanji: 日本語が上手になりました。
+    hiragana: にほんごがじょうずになりました。
     english: I have become good at Japanese.
-    romaji: watashi ha nihongo ga jouzu ninarimashita.
-  - kanji: 毎日、たくさん練習しています。
-    hiragana: まいにち、たくさんれんしゅうしています。
-    english: I am practicing a lot every day.
-    romaji: mainichi , takusan renshuu shiteimasu.
-  questions:
-  - id: read-q1
-    prompt: How did the person's Japanese change?
-    line:
-      kanji: 日本語はどうなりましたか。
-      hiragana: にほんごはどうなりましたか。
-      english: How has their Japanese become?
-      romaji: nihongo hadounarimashitaka.
-    options:
-    - id: opt-better
-      choice:
-        kanji: 上手になった
-        hiragana: じょうずになった
-        english: became skillful
-        romaji: jouzu ninatta
-      isCorrect: true
-      feedback: Correct!
-    - id: opt-worse
-      choice:
-        kanji: 下手になった
-        hiragana: へたになった
-        english: became unskillful
-        romaji: heta ninatta
-      isCorrect: false
-      feedback: Incorrect.
-    - id: opt-same
-      choice:
-        kanji: 変わらない
-        hiragana: かわらない
-        english: did not change
-        romaji: kawa ranai
-      isCorrect: false
-      feedback: Incorrect.
-- id: n4-35-skill-builder
-  type: sentence_builder
-  prompt: Build_ "I have become good at swimming."
-  target:
-    kanji: 泳げるようになりました。
+    romaji: tbd
+  - kanji: 景色が変わりました。
+    hiragana: けしきがかわりました。
+    english: The scenery changed.
+    romaji: tbd
+  - kanji: 泳げるようになりました。
     hiragana: およげるようになりました。
     english: I have come to be able to swim.
-    romaji: oyoge ruyouninarimashita.
-  tokens:
-  - id: oyogeru-you-ni
-    line:
-      kanji: 泳げるように
-      hiragana: およげるように
-      english: come to be able to swim
-      romaji: oyoge ruyouni
-  - id: narimashita
-    line:
+    romaji: tbd
+  - kanji: 少しずつ上手になってきました。
+    hiragana: すこしずつじょうずになってきました。
+    english: I have gradually become skillful.
+    romaji: tbd
+  - kanji: 嫌いになりました。
+    hiragana: きらいになりました。
+    english: I have come to dislike it.
+    romaji: tbd
+  - kanji: 春になって、暖かくなりました。
+    hiragana: はるになって、あたたかくなりました。
+    english: Spring has come, and it has become warm.
+    romaji: tbd
+  - kanji: もっと上手になりたいです。
+    hiragana: もっとじょうずになりたいです。
+    english: I want to become more skillful.
+    romaji: tbd
+activities:
+  - id: n4-35-hot-builder
+    type: sentence_builder
+    prompt: Build_ "The room has become hot."
+    target:
+      kanji: 部屋が暑くなりました。
+      hiragana: へやがあつくなりました。
+      english: The room has become hot.
+      romaji: tbd
+    tokens:
+      - id: heya-ga-atsuku
+        line:
+          kanji: 部屋が暑く
+          hiragana: へやがあつく
+          english: the room hot
+          romaji: tbd
+      - id: narimashita
+        line:
+          kanji: なりました。
+          hiragana: なりました。
+          english: became.
+          romaji: tbd
+    solutionTokenIds:
+      - heya-ga-atsuku
+      - narimashita
+    feedback: Excellent!
+  - id: n4-35-ability-choice
+    type: multiple_choice
+    prompt: Choose the correct way to say "I have come to be able to speak Japanese."
+    listeningCue:
+      kanji: 日本語が話せるようになりました。
+      hiragana: にほんごがはなせるようになりました。
+      english: I have come to be able to speak Japanese.
+      romaji: tbd
+    options:
+      - id: n4-35-ability-correct
+        choice:
+          kanji: 日本語が話せるようになりました。
+          hiragana: にほんごがはなせるようになりました。
+          english: I have come to be able to speak Japanese.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct! ～ようになります describes a change in ability/habit.
+      - id: n4-35-ability-distractor-1
+        choice:
+          kanji: 日本語が話せます。
+          hiragana: にほんごがはなせます。
+          english: I can speak Japanese.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is just current ability, not the change to it.
+      - id: n4-35-ability-distractor-2
+        choice:
+          kanji: 日本語が話すようになりました。
+          hiragana: にほんごがはなすようになりました。
+          english: I have come to speak Japanese (dictionary form).
+          romaji: tbd
+        isCorrect: false
+        feedback: For change in ability, you should use the potential form (話せる).
+  - id: n4-35-skill-sniper
+    type: particle_sniper
+    prompt: Select the correct particle for 'become skillful'.
+    target:
+      kanji: 日本語が上手になりました。
+      hiragana: にほんごがじょうずになりました。
+      english: I have become good at Japanese.
+      romaji: tbd
+    beforeGap:
+      kanji: 上手
+      hiragana: じょうず
+      english: skillful
+      romaji: tbd
+    afterGap:
       kanji: なりました。
       hiragana: なりました。
       english: became.
-      romaji: narimashita.
-  solutionTokenIds:
-  - oyogeru-you-ni
-  - narimashita
-  feedback: Excellent!
-- id: n4-35-change-builder
-  type: sentence_builder
-  prompt: Build_ "It has become cold."
-  target:
-    kanji: 寒くなりました。
-    hiragana: さむくなりました。
-    english: It has become cold.
-    romaji: samuku narimashita.
-  tokens:
-  - id: samuku-narimashita
-    line:
+      romaji: tbd
+    choices:
+      - particle: に
+        romaji: tbd
+        isCorrect: true
+        explanation: Correct! な-adjectives (and nouns) use に with なる.
+        id: n4-35-skill-sniper-0
+        feedback: Correct!
+      - particle: が
+        romaji: tbd
+        isCorrect: false
+        explanation: が is used to mark the subject, but the particle for 'become' with
+          な-adjectives is に.
+        id: n4-35-skill-sniper-1
+        feedback: Try again.
+      - particle: を
+        romaji: tbd
+        isCorrect: false
+        explanation: を is for direct objects.
+        id: n4-35-skill-sniper-2
+        feedback: Try again.
+  - id: n4-35-weather-dialogue
+    type: dialogue_branch
+    prompt: Discuss how the weather is changing.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: Miki
+        line:
+          kanji: 最近、寒くなってきたと思いませんか。
+          hiragana: さいきん、さむくなってきたとおもいませんか。
+          romaji: saikin , samuku nattekitato omoi masenka.
+          english: Don't you think it has become cold lately?
+        choices:
+          - id: choice-agree
+            response:
+              kanji: そうですね。だんだん寒くなってきました。
+              hiragana: そうですね。だんだんさむくなってきました。
+              romaji: soudesune. dandan samuku nattekimashita.
+              english: True. It has gradually become cold.
+            feedback: Agreeing with the change.
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 15
+          - id: choice-disagree
+            response:
+              kanji: いいえ、あまり寒くないと思います。
+              hiragana: いいえ、あまりさむくないとおもいます。
+              romaji: iie , amari samuku naito omoi masu.
+              english: No, I don't think it's very cold.
+            feedback: Disagreeing politely.
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 0
+              xp: 10
+      - id: node-end
+        speaker: Miki
+        line:
+          kanji: そうですね。
+          hiragana: そうですね。
+          romaji: soudesune.
+          english: I see.
+        choices: []
+  - id: n4-35-change-reading
+    type: reading_matrix
+    prompt: Read the passage and answer the question.
+    passage:
+      - kanji: 私は日本語が上手になりました。
+        hiragana: わたしはにほんごがじょうずになりました。
+        english: I have become good at Japanese.
+        romaji: tbd
+      - kanji: 毎日、たくさん練習しています。
+        hiragana: まいにち、たくさんれんしゅうしています。
+        english: I am practicing a lot every day.
+        romaji: tbd
+    questions:
+      - id: read-q1
+        prompt: How did the person's Japanese change?
+        line:
+          kanji: 日本語はどうなりましたか。
+          hiragana: にほんごはどうなりましたか。
+          english: How has their Japanese become?
+          romaji: tbd
+        options:
+          - id: opt-better
+            choice:
+              kanji: 上手になった
+              hiragana: じょうずになった
+              english: became skillful
+              romaji: tbd
+            isCorrect: true
+            feedback: Correct!
+          - id: opt-worse
+            choice:
+              kanji: 下手になった
+              hiragana: へたになった
+              english: became unskillful
+              romaji: tbd
+            isCorrect: false
+            feedback: Incorrect.
+          - id: opt-same
+            choice:
+              kanji: 変わらない
+              hiragana: かわらない
+              english: did not change
+              romaji: tbd
+            isCorrect: false
+            feedback: Incorrect.
+  - id: n4-35-skill-builder
+    type: sentence_builder
+    prompt: Build_ "I have become good at swimming."
+    target:
+      kanji: 泳げるようになりました。
+      hiragana: およげるようになりました。
+      english: I have come to be able to swim.
+      romaji: tbd
+    tokens:
+      - id: oyogeru-you-ni
+        line:
+          kanji: 泳げるように
+          hiragana: およげるように
+          english: come to be able to swim
+          romaji: tbd
+      - id: narimashita
+        line:
+          kanji: なりました。
+          hiragana: なりました。
+          english: became.
+          romaji: tbd
+    solutionTokenIds:
+      - oyogeru-you-ni
+      - narimashita
+    feedback: Excellent!
+  - id: n4-35-change-builder
+    type: sentence_builder
+    prompt: Build_ "It has become cold."
+    target:
       kanji: 寒くなりました。
       hiragana: さむくなりました。
-      english: became cold.
-      romaji: samuku narimashita.
-  solutionTokenIds:
-  - samuku-narimashita
-  feedback: Perfect!
-- id: n4-35-become-choice-distractor
-  type: multiple_choice
-  prompt: Choose the sentence that describes a change in ability.
-  options:
-  - id: n4-35-ability-correct
-    choice:
-      kanji: 漢字が書けるようになりました。
-      hiragana: かんじがかけるようになりました。
-      english: I have come to be able to write Kanji.
-      romaji: kanji ga kake ruyouninarimashita.
-    isCorrect: true
-    feedback: Correct! ～ようになります is used for changes in ability.
-  - id: n4-35-ability-distractor-1
-    choice:
-      kanji: 漢字を書きます。
-      hiragana: かんじをかきます。
-      english: I write Kanji.
-      romaji: kanji wo kaki masu.
-    isCorrect: false
-    feedback: This is just a simple action/habit, not a change.
-  - id: n4-35-ability-distractor-2
-    choice:
-      kanji: 漢字を書きました。
-      hiragana: かんじをかきました。
-      english: I wrote Kanji.
-      romaji: kanji wo kaki mashita.
-    isCorrect: false
-    feedback: This is just the past tense.
-- id: n4-35-skill-builder-2
-  type: sentence_builder
-  prompt: Build_ "I became skillful."
-  target:
-    kanji: 上手になりました。
-    hiragana: じょうずになりました。
-    english: I became skillful.
-    romaji: jouzu ninarimashita.
-  tokens:
-  - id: jouzu-ni-narimashita
-    line:
+      english: It has become cold.
+      romaji: tbd
+    tokens:
+      - id: samuku-narimashita
+        line:
+          kanji: 寒くなりました。
+          hiragana: さむくなりました。
+          english: became cold.
+          romaji: tbd
+    solutionTokenIds:
+      - samuku-narimashita
+    feedback: Perfect!
+  - id: n4-35-become-choice-distractor
+    type: multiple_choice
+    prompt: Choose the sentence that describes a change in ability.
+    options:
+      - id: n4-35-ability-correct
+        choice:
+          kanji: 漢字が書けるようになりました。
+          hiragana: かんじがかけるようになりました。
+          english: I have come to be able to write Kanji.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct! ～ようになります is used for changes in ability.
+      - id: n4-35-ability-distractor-1
+        choice:
+          kanji: 漢字を書きます。
+          hiragana: かんじをかきます。
+          english: I write Kanji.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is just a simple action/habit, not a change.
+      - id: n4-35-ability-distractor-2
+        choice:
+          kanji: 漢字を書きました。
+          hiragana: かんじをかきました。
+          english: I wrote Kanji.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is just the past tense.
+  - id: n4-35-skill-builder-2
+    type: sentence_builder
+    prompt: Build_ "I became skillful."
+    target:
       kanji: 上手になりました。
       hiragana: じょうずになりました。
-      english: became skillful.
-      romaji: jouzu ninarimashita.
-  solutionTokenIds:
-  - jouzu-ni-narimashita
-  feedback: Good job!
-- id: n4-35-change-builder-2
-  type: sentence_builder
-  prompt: Build_ "The scenery changed."
-  target:
-    kanji: 景色が変わりました。
-    hiragana: けしきがかわりました。
-    english: The scenery changed.
-    romaji: keshiki ga kawari mashita.
-  tokens:
-  - id: keshiki-ga-kawarimashita
-    line:
+      english: I became skillful.
+      romaji: tbd
+    tokens:
+      - id: jouzu-ni-narimashita
+        line:
+          kanji: 上手になりました。
+          hiragana: じょうずになりました。
+          english: became skillful.
+          romaji: tbd
+    solutionTokenIds:
+      - jouzu-ni-narimashita
+    feedback: Good job!
+  - id: n4-35-change-builder-2
+    type: sentence_builder
+    prompt: Build_ "The scenery changed."
+    target:
       kanji: 景色が変わりました。
       hiragana: けしきがかわりました。
       english: The scenery changed.
-      romaji: keshiki ga kawari mashita.
-  solutionTokenIds:
-  - keshiki-ga-kawarimashita
-  feedback: Great!
+      romaji: tbd
+    tokens:
+      - id: keshiki-ga-kawarimashita
+        line:
+          kanji: 景色が変わりました。
+          hiragana: けしきがかわりました。
+          english: The scenery changed.
+          romaji: tbd
+    solutionTokenIds:
+      - keshiki-ga-kawarimashita
+    feedback: Great!

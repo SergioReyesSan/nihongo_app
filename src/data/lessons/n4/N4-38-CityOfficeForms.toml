@@ -15,61 +15,61 @@ grammarPoints = [ "～なければなりません", "～てください" ]
 [[vocabulary]]
 kanji = "申請書"
 hiragana = "しんせいしょ"
-romaji = "tbd"
+romaji = "shinseisho"
 english = "application form"
 
 [[vocabulary]]
 kanji = "住所"
 hiragana = "じゅうしょ"
-romaji = "tbd"
+romaji = "juusho"
 english = "address"
 
 [[vocabulary]]
 kanji = "氏名"
 hiragana = "しめい"
-romaji = "tbd"
+romaji = "shimei"
 english = "full name"
 
 [[vocabulary]]
 kanji = "生年月日"
 hiragana = "せいねんがっぴ"
-romaji = "tbd"
+romaji = "seinengappi"
 english = "date of birth"
 
 [[vocabulary]]
 kanji = "記入"
 hiragana = "きにゅう"
-romaji = "tbd"
+romaji = "kinyuu"
 english = "filling in"
 
 [[vocabulary]]
 kanji = "提出"
 hiragana = "ていしゅつ"
-romaji = "tbd"
+romaji = "teishutsu"
 english = "submitting"
 
 [[vocabulary]]
 kanji = "窓口"
 hiragana = "まどぐち"
-romaji = "tbd"
+romaji = "madoguchi"
 english = "counter/window"
 
 [[vocabulary]]
 kanji = "役所"
 hiragana = "やくしょ"
-romaji = "tbd"
+romaji = "yakusho"
 english = "city office"
 
 [[vocabulary]]
 kanji = "書類"
 hiragana = "しょるい"
-romaji = "tbd"
+romaji = "shorui"
 english = "documents"
 
 [[vocabulary]]
 kanji = "名前"
 hiragana = "なまえ"
-romaji = "tbd"
+romaji = "namae"
 english = "name"
 
 [[activities]]
@@ -82,7 +82,7 @@ feedback = "Great! ～なければなりません expresses obligation."
   [activities.target]
   kanji = "申請書を提出しなければなりません。"
   hiragana = "しんせいしょをていしゅつしなければなりません。"
-  romaji = "tbd"
+  romaji = "shinseisho o teishutsushinakerebanarimasen."
   english = "I must submit the application form."
 
   [[activities.tokens]]
@@ -91,7 +91,7 @@ feedback = "Great! ～なければなりません expresses obligation."
     [activities.tokens.line]
     kanji = "申請書を"
     hiragana = "しんせいしょを"
-    romaji = "tbd"
+    romaji = "shinseisho o"
     english = "application form (object)"
 
   [[activities.tokens]]
@@ -100,7 +100,7 @@ feedback = "Great! ～なければなりません expresses obligation."
     [activities.tokens.line]
     kanji = "提出しなければ"
     hiragana = "ていしゅつしなければ"
-    romaji = "tbd"
+    romaji = "teishutsushinakereba"
     english = "must submit"
 
   [[activities.tokens]]
@@ -109,7 +109,7 @@ feedback = "Great! ～なければなりません expresses obligation."
     [activities.tokens.line]
     kanji = "なりません。"
     hiragana = "なりません。"
-    romaji = "tbd"
+    romaji = "narimasen."
     english = "it doesn't become (must)."
 
 [[activities]]
@@ -120,25 +120,25 @@ prompt = "Select the correct particle for 'fill in the address'."
   [activities.target]
   kanji = "住所を記入してください。"
   hiragana = "じゅうしょをきにゅうしてください。"
-  romaji = "tbd"
+  romaji = "juusho o kinyuushitekudasai."
   english = "Please fill in the address."
 
   [activities.beforeGap]
   kanji = "住所"
   hiragana = "じゅうしょ"
-  romaji = "tbd"
+  romaji = "juusho"
   english = "address"
 
   [activities.afterGap]
   kanji = "記入してください。"
   hiragana = "きにゅうしてください。"
-  romaji = "tbd"
+  romaji = "kinyuushitekudasai."
   english = "please fill in."
 
   [[activities.choices]]
   id = "n4-38-addr-sniper-0"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = true
   explanation = "Correct! を marks the object (address) being filled in."
   feedback = "Correct!"
@@ -146,7 +146,7 @@ prompt = "Select the correct particle for 'fill in the address'."
   [[activities.choices]]
   id = "n4-38-addr-sniper-1"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = false
   explanation = "が marks the subject, but address is the object of 'fill in'."
   feedback = "Try again."
@@ -154,7 +154,7 @@ prompt = "Select the correct particle for 'fill in the address'."
   [[activities.choices]]
   id = "n4-38-addr-sniper-2"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = false
   explanation = "に is used for time or destination."
   feedback = "Try again."
@@ -172,7 +172,7 @@ prompt = "Where should you submit your documents?"
     [activities.options.choice]
     kanji = "窓口で提出します。"
     hiragana = "まどぐちでていしゅつします。"
-    romaji = "tbd"
+    romaji = "madoguchideteishutsushimasu."
     english = "Submit at the counter."
 
   [[activities.options]]
@@ -183,7 +183,7 @@ prompt = "Where should you submit your documents?"
     [activities.options.choice]
     kanji = "公園で提出します。"
     hiragana = "こうえんでていしゅつします。"
-    romaji = "tbd"
+    romaji = "kouendeteishutsushimasu."
     english = "Submit at the park."
 
   [[activities.options]]
@@ -194,7 +194,7 @@ prompt = "Where should you submit your documents?"
     [activities.options.choice]
     kanji = "家で提出します。"
     hiragana = "いえでていしゅつします。"
-    romaji = "tbd"
+    romaji = "iedeteishutsushimasu."
     english = "Submit at home."
 
 [[activities]]
@@ -207,7 +207,7 @@ feedback = "Well done!"
   [activities.target]
   kanji = "名前を記入してください。"
   hiragana = "なまえをきにゅうしてください。"
-  romaji = "tbd"
+  romaji = "namae o kinyuushitekudasai."
   english = "Please fill in your name."
 
   [[activities.tokens]]
@@ -216,7 +216,7 @@ feedback = "Well done!"
     [activities.tokens.line]
     kanji = "名前を"
     hiragana = "なまえを"
-    romaji = "tbd"
+    romaji = "namae o"
     english = "name (object)"
 
   [[activities.tokens]]
@@ -225,7 +225,7 @@ feedback = "Well done!"
     [activities.tokens.line]
     kanji = "記入してください。"
     hiragana = "きにゅうしてください。"
-    romaji = "tbd"
+    romaji = "kinyuushitekudasai."
     english = "please fill in."
 
 [[activities]]
@@ -241,7 +241,7 @@ prompt = "Choose the correct way to express 'must do' (obligation)."
     [activities.options.choice]
     kanji = "書かなければなりません。"
     hiragana = "かかなければなりません。"
-    romaji = "tbd"
+    romaji = "kakanakerebanarimasen."
     english = "Must write."
 
   [[activities.options]]
@@ -252,7 +252,7 @@ prompt = "Choose the correct way to express 'must do' (obligation)."
     [activities.options.choice]
     kanji = "書きます。"
     hiragana = "かきます。"
-    romaji = "tbd"
+    romaji = "kakimasu."
     english = "Will write."
 
   [[activities.options]]
@@ -263,7 +263,7 @@ prompt = "Choose the correct way to express 'must do' (obligation)."
     [activities.options.choice]
     kanji = "書いてください。"
     hiragana = "かいてください。"
-    romaji = "tbd"
+    romaji = "kaitekudasai."
     english = "Please write."
 
 [[activities]]
@@ -279,7 +279,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "この書類はどうやって書きますか。"
     hiragana = "このしょるいはどうやってかきますか。"
-    romaji = "kono shorui hadouyatte kaki masuka."
+    romaji = "kono shorui wa douyattekakimasuka."
     english = "How do I write this document?"
 
     [[activities.nodes.choices]]
@@ -290,7 +290,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "記入の仕方を教えてください。"
       hiragana = "きにゅうのしかたをおしえてください。"
-      romaji = "kinyuu no shikata wo oshie tekudasai."
+      romaji = "kinyuu no shikata o oshietekudasai."
       english = "Please teach me how to fill it in."
 
       [activities.nodes.choices.scoreModifier]
@@ -305,7 +305,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "書きます。"
       hiragana = "かきます。"
-      romaji = "kaki masu."
+      romaji = "kakimasu."
       english = "I will write it."
 
       [activities.nodes.choices.scoreModifier]
@@ -320,7 +320,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "ここに住所を書いてください。"
     hiragana = "ここにじゅうしょをかいてください。"
-    romaji = "kokoni juusho wo kai tekudasai."
+    romaji = "kokonijuusho o kaitekudasai."
     english = "Please write your address here."
 
   [[activities.nodes]]
@@ -331,7 +331,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "はい。じゃあ、お願いします。"
     hiragana = "はい。じゃあ、おねがいします。"
-    romaji = "hai. jaa , o negai shimasu."
+    romaji = "hai. jaa, onegaishimasu."
     english = "Okay. Then, please."
 
 [[activities]]
@@ -342,13 +342,13 @@ prompt = "Read the form instructions and answer."
   [[activities.passage]]
   kanji = "申請書を記入してください。"
   hiragana = "しんせいしょをきにゅうしてください。"
-  romaji = "tbd"
+  romaji = "shinseisho o kinyuushitekudasai."
   english = "Please fill out the application form."
 
   [[activities.passage]]
   kanji = "氏名と住所を書いてください。"
   hiragana = "しめいとじゅうしょをかいてください。"
-  romaji = "tbd"
+  romaji = "shimeitojuusho o kaitekudasai."
   english = "Please write your full name and address."
 
   [[activities.questions]]
@@ -358,7 +358,7 @@ prompt = "Read the form instructions and answer."
     [activities.questions.line]
     kanji = "何を書かなければなりませんか。"
     hiragana = "なにをかかなければなりませんか。"
-    romaji = "tbd"
+    romaji = "nani o kakanakerebanarimasenka."
     english = "What must be written?"
 
     [[activities.questions.options]]
@@ -369,7 +369,7 @@ prompt = "Read the form instructions and answer."
       [activities.questions.options.choice]
       kanji = "氏名と住所"
       hiragana = "しめいとじゅうしょ"
-      romaji = "tbd"
+      romaji = "shimeitojuusho"
       english = "Full name and address"
 
     [[activities.questions.options]]
@@ -380,7 +380,7 @@ prompt = "Read the form instructions and answer."
       [activities.questions.options.choice]
       kanji = "生年月日"
       hiragana = "せいねんがっぴ"
-      romaji = "tbd"
+      romaji = "seinengappi"
       english = "Date of birth"
 
     [[activities.questions.options]]
@@ -391,7 +391,7 @@ prompt = "Read the form instructions and answer."
       [activities.questions.options.choice]
       kanji = "電話番号"
       hiragana = "でんわばんごう"
-      romaji = "tbd"
+      romaji = "denwabangou"
       english = "Phone number"
 
 [[activities]]
@@ -404,7 +404,7 @@ feedback = "Perfect!"
   [activities.target]
   kanji = "生年月日を書いてください。"
   hiragana = "せいねんがっぴをかいてください。"
-  romaji = "tbd"
+  romaji = "seinengappi o kaitekudasai."
   english = "Please write the date of birth."
 
   [[activities.tokens]]
@@ -413,7 +413,7 @@ feedback = "Perfect!"
     [activities.tokens.line]
     kanji = "生年月日を"
     hiragana = "せいねんがっぴを"
-    romaji = "tbd"
+    romaji = "seinengappi o"
     english = "date of birth (object)"
 
   [[activities.tokens]]
@@ -422,7 +422,7 @@ feedback = "Perfect!"
     [activities.tokens.line]
     kanji = "書いてください。"
     hiragana = "かいてください。"
-    romaji = "tbd"
+    romaji = "kaitekudasai."
     english = "please write."
 
 [[activities]]
@@ -433,25 +433,25 @@ prompt = "Select the correct particle for 'submit the application form'."
   [activities.target]
   kanji = "申請書を提出します。"
   hiragana = "しんせいしょをていしゅつします。"
-  romaji = "tbd"
+  romaji = "shinseisho o teishutsushimasu."
   english = "I will submit the application form."
 
   [activities.beforeGap]
   kanji = "申請書"
   hiragana = "しんせいしょ"
-  romaji = "tbd"
+  romaji = "shinseisho"
   english = "application form"
 
   [activities.afterGap]
   kanji = "提出します。"
   hiragana = "ていしゅつします。"
-  romaji = "tbd"
+  romaji = "teishutsushimasu."
   english = "will submit."
 
   [[activities.choices]]
   id = "n4-38-form-sniper-0"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = true
   explanation = "Correct! を marks the object (application form)."
   feedback = "Correct!"
@@ -459,7 +459,7 @@ prompt = "Select the correct particle for 'submit the application form'."
   [[activities.choices]]
   id = "n4-38-form-sniper-1"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = false
   explanation = "が marks the subject."
   feedback = "Try again."
@@ -467,7 +467,7 @@ prompt = "Select the correct particle for 'submit the application form'."
   [[activities.choices]]
   id = "n4-38-form-sniper-2"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = false
   explanation = "に is for direction or time."
   feedback = "Try again."
@@ -485,7 +485,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "ここに名前を書いてください。"
     hiragana = "ここになまえをかいてください。"
-    romaji = "kokoni namae wo kai tekudasai."
+    romaji = "kokoninamae o kaitekudasai."
     english = "Please write your name here."
 
     [[activities.nodes.choices]]
@@ -496,7 +496,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "はい、わかりました。"
       hiragana = "はい、わかりました。"
-      romaji = "hai , wakarimashita."
+      romaji = "hai, wakarimashita."
       english = "Yes, I understand."
 
       [activities.nodes.choices.scoreModifier]
@@ -511,7 +511,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "これは何ですか。"
       hiragana = "これはなんですか。"
-      romaji = "koreha nande suka."
+      romaji = "kore wa nandesuka."
       english = "What is this?"
 
       [activities.nodes.choices.scoreModifier]
@@ -526,7 +526,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "お願いします。"
     hiragana = "おねがいします。"
-    romaji = "o negai shimasu."
+    romaji = "onegaishimasu."
     english = "Please (go ahead)."
 
 [[grammarDetails]]
@@ -536,7 +536,7 @@ meaning = "Indicates obligation (must do)."
   [grammarDetails.example]
   kanji = "申請書を提出しなければなりません。"
   hiragana = "しんせいしょをていしゅつしなければなりません。"
-  romaji = "tbd"
+  romaji = "shinseisho o teishutsushinakerebanarimasen."
   english = "I must submit the application form."
 
 [[grammarDetails]]
@@ -546,65 +546,65 @@ meaning = "Polite request (please do)."
   [grammarDetails.example]
   kanji = "住所を記入してください。"
   hiragana = "じゅうしょをきにゅうしてください。"
-  romaji = "tbd"
+  romaji = "juusho o kinyuushitekudasai."
   english = "Please fill in the address."
 
 [[practiceLines]]
 kanji = "申請書を提出しなければなりません。"
 hiragana = "しんせいしょをていしゅつしなければなりません。"
-romaji = "tbd"
+romaji = "shinseisho o teishutsushinakerebanarimasen."
 english = "I must submit the application form."
 
 [[practiceLines]]
 kanji = "住所を記入してください。"
 hiragana = "じゅうしょをきにゅうしてください。"
-romaji = "tbd"
+romaji = "juusho o kinyuushitekudasai."
 english = "Please fill in the address."
 
 [[practiceLines]]
 kanji = "窓口で書類を出します。"
 hiragana = "まどぐちでしょるいをだします。"
-romaji = "tbd"
+romaji = "madoguchideshorui o dashimasu."
 english = "I will submit documents at the counter."
 
 [[practiceLines]]
 kanji = "氏名と生年月日を書きます。"
 hiragana = "しめいとせいねんがっぴをかきます。"
-romaji = "tbd"
+romaji = "shimeitoseinengappi o kakimasu."
 english = "I will write my full name and date of birth."
 
 [[practiceLines]]
 kanji = "役所へ行かなければなりません。"
 hiragana = "やくしょへいかなければなりません。"
-romaji = "tbd"
+romaji = "yakusho e ikanakerebanarimasen."
 english = "I must go to the city office."
 
 [[practiceLines]]
 kanji = "書類を書いてください。"
 hiragana = "しょるいをかいてください。"
-romaji = "tbd"
+romaji = "shorui o kaitekudasai."
 english = "Please fill out the documents."
 
 [[practiceLines]]
 kanji = "名前を記入しなければなりません。"
 hiragana = "なまえをきにゅうしなければなりません。"
-romaji = "tbd"
+romaji = "namae o kinyuushinakerebanarimasen."
 english = "I must fill in my name."
 
 [[practiceLines]]
 kanji = "窓口で質問してください。"
 hiragana = "まどぐちでしつもんしてください。"
-romaji = "tbd"
+romaji = "madoguchideshitsumonshitekudasai."
 english = "Please ask questions at the counter."
 
 [[practiceLines]]
 kanji = "住所を書いてください。"
 hiragana = "じゅうしょをかいてください。"
-romaji = "tbd"
+romaji = "juusho o kaitekudasai."
 english = "Please write your address."
 
 [[practiceLines]]
 kanji = "書類を提出しなければなりません。"
 hiragana = "しょるいをていしゅつしなければなりません。"
-romaji = "tbd"
+romaji = "shorui o teishutsushinakerebanarimasen."
 english = "I must submit the documents."

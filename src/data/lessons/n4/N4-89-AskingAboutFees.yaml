@@ -1,408 +1,408 @@
 id: N4-89
 level: N4
 title: Asking About Fees (料金の確認)
-scenario: A review of N4 grammar and vocabulary used when inquiring about costs, additional
-  fees, discounts, and total payments.
+scenario: A review of N4 grammar and vocabulary used when inquiring about costs,
+  additional fees, discounts, and total payments.
 canDoStatements:
-- Use '～かかりますか' to ask about costs.
-- Inquire about discounts and free services.
-- Confirm the total amount for a payment.
-- Handle vocabulary related to fees and payments.
+  - Use '～かかりますか' to ask about costs.
+  - Inquire about discounts and free services.
+  - Confirm the total amount for a payment.
+  - Handle vocabulary related to fees and payments.
 culturalNotes:
-- In Japan, it's polite to confirm the total amount and any additional fees (like
-  service charges) before making a payment to avoid surprises.
+  - In Japan, it's polite to confirm the total amount and any additional fees
+    (like service charges) before making a payment to avoid surprises.
 grammarDetails:
-- pattern: '[Noun] + はいくらかかりますか / [Noun] + はいくらですか (costs/is how much)'
-  meaning: how much does it cost?
-  example:
-    kanji: 料金はいくらかかりますか。
-    hiragana: りょうきんはいくらかかりますか。
-    romaji: ryoukin haikurakakarimasuka.
-    english: How much is the fee?
+  - pattern: "[Noun] + はいくらかかりますか / [Noun] + はいくらですか (costs/is how much)"
+    meaning: how much does it cost?
+    example:
+      kanji: 料金はいくらかかりますか。
+      hiragana: りょうきんはいくらかかりますか。
+      english: How much is the fee?
+      romaji: tbd
 grammarPoints:
-- costs/prices
+  - costs/prices
 vocabulary:
-- kanji: 料金
-  hiragana: りょうきん
-  romaji: ryoukin
-  english: fee/charge
-- kanji: 追加
-  hiragana: ついか
-  romaji: tsuika
-  english: addition/extra
-- kanji: 無料
-  hiragana: むりょう
-  romaji: muryou
-  english: free of charge
-- kanji: 割引
-  hiragana: わりびき
-  romaji: waribiki
-  english: discount
-- kanji: 支払い
-  hiragana: しはらい
-  romaji: shiharai
-  english: payment
-- kanji: 合計
-  hiragana: ごうけい
-  romaji: goukei
-  english: total
-- kanji: いくら
-  hiragana: いくら
-  romaji: ikura
-  english: how much
-- kanji: 込み
-  hiragana: こみ
-  romaji: komi
-  english: included
-- kanji: サービス
-  hiragana: さーびす
-  romaji: saabisu
-  english: service
-- kanji: 確認
-  hiragana: かくにん
-  romaji: kakunin
-  english: confirmation
-practiceLines:
-- kanji: 料金はいくらかかりますか。
-  hiragana: りょうきんはいくらかかりますか。
-  romaji: ryoukin haikurakakarimasuka.
-  english: How much is the fee?
-- kanji: 合計はいくらですか。
-  hiragana: ごうけいはいくらですか。
-  romaji: goukei haikuradesuka.
-  english: How much is the total?
-- kanji: 追加料金はかかりますか。
-  hiragana: ついかりょうきんはかかりますか。
-  romaji: tsuikaryoukin hakakarimasuka.
-  english: Will there be an extra charge?
-- kanji: 割引はありますか。
-  hiragana: わりびきはありますか。
-  romaji: waribiki haarimasuka.
-  english: Is there a discount?
-- kanji: これは無料ですか。
-  hiragana: これはむりょうですか。
-  romaji: koreha muryou desuka.
-  english: Is this free?
-- kanji: 支払いはカードでできますか。
-  hiragana: しはらいはかーどでできますか。
-  romaji: shiharai ha kaado dedekimasuka.
-  english: Can I pay by card?
-- kanji: サービス料は込みですか。
-  hiragana: さーびすりょうはこみですか。
-  romaji: saabisu ryou ha komi desuka.
-  english: Is the service charge included?
-- kanji: 合計を確認してください。
-  hiragana: ごうけいをかくにんしてください。
-  romaji: goukei wo kakuninshi tekudasai.
-  english: Please confirm the total.
-- kanji: 追加でお願いします。
-  hiragana: ついかでおねがいします。
-  romaji: tsuika deo negai shimasu.
-  english: An extra, please.
-- kanji: 割引があります。
-  hiragana: わりびきがあります。
-  romaji: waribiki gaarimasu.
-  english: There is a discount.
-activities:
-- id: n4-89-cost-choice
-  type: multiple_choice
-  prompt: Which sentence asks 'How much is the total?'
-  options:
-  - id: total-correct
-    choice:
-      kanji: 合計はいくらですか。
-      hiragana: ごうけいはいくらですか。
-      romaji: goukei haikuradesuka.
-      english: How much is the total?
-    isCorrect: true
-    feedback: Correct!
-  - id: total-distractor-1
-    choice:
-      kanji: 合計はいくらかかりますか。
-      hiragana: ごうけいはいくらかかりますか。
-      romaji: goukei haikurakakarimasuka.
-      english: How much will the total cost?
-    isCorrect: false
-    feedback: While understandable, 'いくらですか' is more common for the total amount.
-  - id: total-distractor-2
-    choice:
-      kanji: 合計はありますか。
-      hiragana: ごうけいはありますか。
-      romaji: goukei haarimasuka.
-      english: Is there a total?
-    isCorrect: false
-    feedback: This doesn't ask for the amount.
-- id: n4-89-extra-builder
-  type: sentence_builder
-  prompt: Build_ "Will there be an extra charge?"
-  target:
-    kanji: 追加料金はかかりますか。
-    hiragana: ついかりょうきんはかかりますか。
-    romaji: tsuikaryoukin hakakarimasuka.
-    english: Will there be an extra charge?
-  tokens:
-  - id: tsuika-ryookin
-    line:
-      kanji: 追加料金は
-      hiragana: ついかりょうきんは
-      romaji: tsuikaryoukin ha
-      english: extra charge (topic)
-  - id: kakarimasu-ka
-    line:
-      kanji: かかりますか。
-      hiragana: かかりますか。
-      romaji: kakarimasuka.
-      english: does it cost?
-  solutionTokenIds:
-  - tsuika-ryookin
-  - kakarimasu-ka
-  feedback: Correct!
-- id: n4-89-discount-sniper
-  type: particle_sniper
-  prompt: 'Select the correct particle: ''Is there [a] discount?'''
-  target:
-    kanji: 割引はありますか。
-    hiragana: わりびきはありますか。
-    romaji: waribiki haarimasuka.
-    english: Is there a discount?
-  beforeGap:
-    kanji: 割引
+  - kanji: 料金
+    hiragana: りょうきん
+    english: fee/charge
+    romaji: tbd
+  - kanji: 追加
+    hiragana: ついか
+    english: addition/extra
+    romaji: tbd
+  - kanji: 無料
+    hiragana: むりょう
+    english: free of charge
+    romaji: tbd
+  - kanji: 割引
     hiragana: わりびき
-    romaji: waribiki
     english: discount
-  afterGap:
-    kanji: はありますか。
-    hiragana: はありますか。
-    romaji: haarimasuka.
-    english: is there?
-  choices:
-  - particle: は
     romaji: tbd
-    isCorrect: true
-    explanation: Correct! は marks the discount as the topic.
-    id: n4-89-sniper-0
-    feedback: Correct!
-  - particle: を
+  - kanji: 支払い
+    hiragana: しはらい
+    english: payment
     romaji: tbd
-    isCorrect: false
-    explanation: を marks an object.
-    id: n4-89-sniper-1
-    feedback: Try again.
-- id: n4-89-payment-dialogue
-  type: dialogue_branch
-  prompt: Paying at a restaurant.
-  openingNodeId: node-start
-  nodes:
-  - id: node-start
-    speaker: You
-    line:
-      kanji: 合計はいくらですか。
-      hiragana: ごうけいはいくらですか。
-      romaji: goukei haikuradesuka.
-      english: How much is the total?
-    choices:
-    - id: choice-ask-card
-      response:
-        kanji: カードで払えますか。
-        hiragana: かーどではらえますか。
-        romaji: kaado de harae masuka.
-        english: Can I pay by card?
-      feedback: Good question.
-      nextNodeId: node-end
-      scoreModifier:
-        hearts: 1
-        xp: 10
-    - id: choice-ask-discount
-      response:
-        kanji: 割引はありますか。
-        hiragana: わりびきはありますか。
-        romaji: waribiki haarimasuka.
-        english: Is there a discount?
-      feedback: Natural inquiry.
-      nextNodeId: node-end
-      scoreModifier:
-        hearts: 1
-        xp: 10
-  - id: node-end
-    speaker: Clerk
-    line:
-      kanji: はい、カードが使えます。
-      hiragana: はい、かーどがつかえます。
-      romaji: hai , kaado ga tsukae masu.
-      english: Yes, you can use a card.
-    choices: []
-- id: n4-89-total-reading
-  type: reading_matrix
-  prompt: Read the receipt and answer.
-  passage:
-  - kanji: 合計は五千円です。
-    hiragana: ごうけいはごせんえんです。
-    romaji: goukei ha gosen'en desu.
-    english: The total is 5,000 yen.
-  - kanji: 追加料金はかかりません。
-    hiragana: ついかりょうきんはかかりません。
-    romaji: tsuikaryoukin hakakarimasen.
-    english: There is no extra charge.
-  questions:
-  - id: read-q1
-    prompt: How much is the total?
-    line:
-      kanji: 合計はいくらですか。
-      hiragana: ごうけいはいくらですか。
-      romaji: goukei haikuradesuka.
-      english: How much is the total?
-    options:
-    - id: opt-5000
-      choice:
-        kanji: 五千円
-        hiragana: ごせんえん
-        romaji: gosen'en
-        english: 5,000 yen
-      isCorrect: true
-      feedback: Correct!
-    - id: opt-zero
-      choice:
-        kanji: 無料
-        hiragana: むりょう
-        romaji: muryou
-        english: Free
-      isCorrect: false
-      feedback: Incorrect.
-- id: n4-89-free-builder
-  type: sentence_builder
-  prompt: Build_ "Is this free?"
-  target:
-    kanji: これは無料ですか。
+  - kanji: 合計
+    hiragana: ごうけい
+    english: total
+    romaji: tbd
+  - kanji: いくら
+    hiragana: いくら
+    english: how much
+    romaji: tbd
+  - kanji: 込み
+    hiragana: こみ
+    english: included
+    romaji: tbd
+  - kanji: サービス
+    hiragana: さーびす
+    english: service
+    romaji: tbd
+  - kanji: 確認
+    hiragana: かくにん
+    english: confirmation
+    romaji: tbd
+practiceLines:
+  - kanji: 料金はいくらかかりますか。
+    hiragana: りょうきんはいくらかかりますか。
+    english: How much is the fee?
+    romaji: tbd
+  - kanji: 合計はいくらですか。
+    hiragana: ごうけいはいくらですか。
+    english: How much is the total?
+    romaji: tbd
+  - kanji: 追加料金はかかりますか。
+    hiragana: ついかりょうきんはかかりますか。
+    english: Will there be an extra charge?
+    romaji: tbd
+  - kanji: 割引はありますか。
+    hiragana: わりびきはありますか。
+    english: Is there a discount?
+    romaji: tbd
+  - kanji: これは無料ですか。
     hiragana: これはむりょうですか。
-    romaji: koreha muryou desuka.
     english: Is this free?
-  tokens:
-  - id: kore-wa
-    line:
-      kanji: これは
-      hiragana: これは
-      romaji: koreha
-      english: this (topic)
-  - id: muryou-desu-ka
-    line:
-      kanji: 無料ですか。
-      hiragana: むりょうですか。
-      romaji: muryou desuka.
-      english: is it free?
-  solutionTokenIds:
-  - kore-wa
-  - muryou-desu-ka
-  feedback: Correct!
-- id: n4-89-discount-choice
-  type: multiple_choice
-  prompt: Which sentence means 'There is a discount'?
-  options:
-  - id: discount-correct
-    choice:
-      kanji: 割引があります。
-      hiragana: わりびきがあります。
-      romaji: waribiki gaarimasu.
-      english: There is a discount.
-    isCorrect: true
-    feedback: Correct!
-  - id: discount-distractor-1
-    choice:
-      kanji: 割引をしてください。
-      hiragana: わりびきをしてください。
-      romaji: waribiki woshitekudasai.
-      english: Please give a discount.
-    isCorrect: false
-    feedback: This is a request, not a statement.
-  - id: discount-distractor-2
-    choice:
-      kanji: 割引がしたいです。
-      hiragana: わりびきがしたいです。
-      romaji: waribiki gashitaidesu.
-      english: I want to discount.
-    isCorrect: false
-    feedback: This is an intention.
-- id: n4-89-service-sniper
-  type: particle_sniper
-  prompt: 'Select the correct particle: ''Service charge [is] included.'''
-  target:
-    kanji: サービス料は込みです。
-    hiragana: さーびすりょうはこみです。
-    romaji: saabisu ryou ha komi desu.
-    english: The service charge is included.
-  beforeGap:
-    kanji: サービス料
-    hiragana: さーびすりょう
-    romaji: saabisu ryou
-    english: service charge
-  afterGap:
-    kanji: は込みです。
-    hiragana: はこみです。
-    romaji: ha komi desu.
-    english: is included.
-  choices:
-  - particle: は
     romaji: tbd
-    isCorrect: true
-    explanation: Correct! は marks the service charge as the topic.
-    id: n4-89-sniper-0
-    feedback: Correct!
-  - particle: を
+  - kanji: 支払いはカードでできますか。
+    hiragana: しはらいはかーどでできますか。
+    english: Can I pay by card?
     romaji: tbd
-    isCorrect: false
-    explanation: を marks an object.
-    id: n4-89-sniper-1
-    feedback: Try again.
-- id: n4-89-payment-builder
-  type: sentence_builder
-  prompt: Build_ "Confirm the total."
-  target:
-    kanji: 合計を確認してください。
+  - kanji: サービス料は込みですか。
+    hiragana: さーびすりょうはこみですか。
+    english: Is the service charge included?
+    romaji: tbd
+  - kanji: 合計を確認してください。
     hiragana: ごうけいをかくにんしてください。
-    romaji: goukei wo kakuninshi tekudasai.
     english: Please confirm the total.
-  tokens:
-  - id: goukei-o
-    line:
-      kanji: 合計を
-      hiragana: ごうけいを
-      romaji: goukei wo
-      english: the total (object)
-  - id: kakunin-shite-kudasai
-    line:
-      kanji: 確認してください。
-      hiragana: かくにんしてください。
-      romaji: kakuninshi tekudasai.
-      english: please confirm.
-  solutionTokenIds:
-  - goukei-o
-  - kakunin-shite-kudasai
-  feedback: Correct!
-- id: n4-89-total-choice
-  type: multiple_choice
-  prompt: Which sentence means 'How much does it cost?'
-  options:
-  - id: cost-correct
-    choice:
-      kanji: いくらかかりますか。
-      hiragana: いくらかかりますか。
-      romaji: ikurakakarimasuka.
-      english: How much does it cost?
-    isCorrect: true
+    romaji: tbd
+  - kanji: 追加でお願いします。
+    hiragana: ついかでおねがいします。
+    english: An extra, please.
+    romaji: tbd
+  - kanji: 割引があります。
+    hiragana: わりびきがあります。
+    english: There is a discount.
+    romaji: tbd
+activities:
+  - id: n4-89-cost-choice
+    type: multiple_choice
+    prompt: Which sentence asks 'How much is the total?'
+    options:
+      - id: total-correct
+        choice:
+          kanji: 合計はいくらですか。
+          hiragana: ごうけいはいくらですか。
+          english: How much is the total?
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: total-distractor-1
+        choice:
+          kanji: 合計はいくらかかりますか。
+          hiragana: ごうけいはいくらかかりますか。
+          english: How much will the total cost?
+          romaji: tbd
+        isCorrect: false
+        feedback: While understandable, 'いくらですか' is more common for the total amount.
+      - id: total-distractor-2
+        choice:
+          kanji: 合計はありますか。
+          hiragana: ごうけいはありますか。
+          english: Is there a total?
+          romaji: tbd
+        isCorrect: false
+        feedback: This doesn't ask for the amount.
+  - id: n4-89-extra-builder
+    type: sentence_builder
+    prompt: Build_ "Will there be an extra charge?"
+    target:
+      kanji: 追加料金はかかりますか。
+      hiragana: ついかりょうきんはかかりますか。
+      english: Will there be an extra charge?
+      romaji: tbd
+    tokens:
+      - id: tsuika-ryookin
+        line:
+          kanji: 追加料金は
+          hiragana: ついかりょうきんは
+          english: extra charge (topic)
+          romaji: tbd
+      - id: kakarimasu-ka
+        line:
+          kanji: かかりますか。
+          hiragana: かかりますか。
+          english: does it cost?
+          romaji: tbd
+    solutionTokenIds:
+      - tsuika-ryookin
+      - kakarimasu-ka
     feedback: Correct!
-  - id: cost-distractor-1
-    choice:
-      kanji: いくらですか。
-      hiragana: いくらですか。
-      romaji: ikuradesuka.
-      english: How much is it?
-    isCorrect: false
-    feedback: While correct, 'kakarimasu ka' specifically asks for the cost of an
-      action/service.
-  - id: cost-distractor-2
-    choice:
-      kanji: いくらありますか。
-      hiragana: いくらありますか。
-      romaji: ikuraarimasuka.
-      english: How much is there?
-    isCorrect: false
-    feedback: This asks about existence/amount.
+  - id: n4-89-discount-sniper
+    type: particle_sniper
+    prompt: "Select the correct particle: 'Is there [a] discount?'"
+    target:
+      kanji: 割引はありますか。
+      hiragana: わりびきはありますか。
+      english: Is there a discount?
+      romaji: tbd
+    beforeGap:
+      kanji: 割引
+      hiragana: わりびき
+      english: discount
+      romaji: tbd
+    afterGap:
+      kanji: はありますか。
+      hiragana: はありますか。
+      english: is there?
+      romaji: tbd
+    choices:
+      - particle: は
+        romaji: tbd
+        isCorrect: true
+        explanation: Correct! は marks the discount as the topic.
+        id: n4-89-sniper-0
+        feedback: Correct!
+      - particle: を
+        romaji: tbd
+        isCorrect: false
+        explanation: を marks an object.
+        id: n4-89-sniper-1
+        feedback: Try again.
+  - id: n4-89-payment-dialogue
+    type: dialogue_branch
+    prompt: Paying at a restaurant.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: You
+        line:
+          kanji: 合計はいくらですか。
+          hiragana: ごうけいはいくらですか。
+          romaji: goukei haikuradesuka.
+          english: How much is the total?
+        choices:
+          - id: choice-ask-card
+            response:
+              kanji: カードで払えますか。
+              hiragana: かーどではらえますか。
+              romaji: kaado de harae masuka.
+              english: Can I pay by card?
+            feedback: Good question.
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 10
+          - id: choice-ask-discount
+            response:
+              kanji: 割引はありますか。
+              hiragana: わりびきはありますか。
+              romaji: waribiki haarimasuka.
+              english: Is there a discount?
+            feedback: Natural inquiry.
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 10
+      - id: node-end
+        speaker: Clerk
+        line:
+          kanji: はい、カードが使えます。
+          hiragana: はい、かーどがつかえます。
+          romaji: hai , kaado ga tsukae masu.
+          english: Yes, you can use a card.
+        choices: []
+  - id: n4-89-total-reading
+    type: reading_matrix
+    prompt: Read the receipt and answer.
+    passage:
+      - kanji: 合計は五千円です。
+        hiragana: ごうけいはごせんえんです。
+        english: The total is 5,000 yen.
+        romaji: tbd
+      - kanji: 追加料金はかかりません。
+        hiragana: ついかりょうきんはかかりません。
+        english: There is no extra charge.
+        romaji: tbd
+    questions:
+      - id: read-q1
+        prompt: How much is the total?
+        line:
+          kanji: 合計はいくらですか。
+          hiragana: ごうけいはいくらですか。
+          english: How much is the total?
+          romaji: tbd
+        options:
+          - id: opt-5000
+            choice:
+              kanji: 五千円
+              hiragana: ごせんえん
+              english: 5,000 yen
+              romaji: tbd
+            isCorrect: true
+            feedback: Correct!
+          - id: opt-zero
+            choice:
+              kanji: 無料
+              hiragana: むりょう
+              english: Free
+              romaji: tbd
+            isCorrect: false
+            feedback: Incorrect.
+  - id: n4-89-free-builder
+    type: sentence_builder
+    prompt: Build_ "Is this free?"
+    target:
+      kanji: これは無料ですか。
+      hiragana: これはむりょうですか。
+      english: Is this free?
+      romaji: tbd
+    tokens:
+      - id: kore-wa
+        line:
+          kanji: これは
+          hiragana: これは
+          english: this (topic)
+          romaji: tbd
+      - id: muryou-desu-ka
+        line:
+          kanji: 無料ですか。
+          hiragana: むりょうですか。
+          english: is it free?
+          romaji: tbd
+    solutionTokenIds:
+      - kore-wa
+      - muryou-desu-ka
+    feedback: Correct!
+  - id: n4-89-discount-choice
+    type: multiple_choice
+    prompt: Which sentence means 'There is a discount'?
+    options:
+      - id: discount-correct
+        choice:
+          kanji: 割引があります。
+          hiragana: わりびきがあります。
+          english: There is a discount.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: discount-distractor-1
+        choice:
+          kanji: 割引をしてください。
+          hiragana: わりびきをしてください。
+          english: Please give a discount.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a request, not a statement.
+      - id: discount-distractor-2
+        choice:
+          kanji: 割引がしたいです。
+          hiragana: わりびきがしたいです。
+          english: I want to discount.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is an intention.
+  - id: n4-89-service-sniper
+    type: particle_sniper
+    prompt: "Select the correct particle: 'Service charge [is] included.'"
+    target:
+      kanji: サービス料は込みです。
+      hiragana: さーびすりょうはこみです。
+      english: The service charge is included.
+      romaji: tbd
+    beforeGap:
+      kanji: サービス料
+      hiragana: さーびすりょう
+      english: service charge
+      romaji: tbd
+    afterGap:
+      kanji: は込みです。
+      hiragana: はこみです。
+      english: is included.
+      romaji: tbd
+    choices:
+      - particle: は
+        romaji: tbd
+        isCorrect: true
+        explanation: Correct! は marks the service charge as the topic.
+        id: n4-89-sniper-0
+        feedback: Correct!
+      - particle: を
+        romaji: tbd
+        isCorrect: false
+        explanation: を marks an object.
+        id: n4-89-sniper-1
+        feedback: Try again.
+  - id: n4-89-payment-builder
+    type: sentence_builder
+    prompt: Build_ "Confirm the total."
+    target:
+      kanji: 合計を確認してください。
+      hiragana: ごうけいをかくにんしてください。
+      english: Please confirm the total.
+      romaji: tbd
+    tokens:
+      - id: goukei-o
+        line:
+          kanji: 合計を
+          hiragana: ごうけいを
+          english: the total (object)
+          romaji: tbd
+      - id: kakunin-shite-kudasai
+        line:
+          kanji: 確認してください。
+          hiragana: かくにんしてください。
+          english: please confirm.
+          romaji: tbd
+    solutionTokenIds:
+      - goukei-o
+      - kakunin-shite-kudasai
+    feedback: Correct!
+  - id: n4-89-total-choice
+    type: multiple_choice
+    prompt: Which sentence means 'How much does it cost?'
+    options:
+      - id: cost-correct
+        choice:
+          kanji: いくらかかりますか。
+          hiragana: いくらかかりますか。
+          english: How much does it cost?
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: cost-distractor-1
+        choice:
+          kanji: いくらですか。
+          hiragana: いくらですか。
+          english: How much is it?
+          romaji: tbd
+        isCorrect: false
+        feedback: While correct, 'kakarimasu ka' specifically asks for the cost of an
+          action/service.
+      - id: cost-distractor-2
+        choice:
+          kanji: いくらありますか。
+          hiragana: いくらありますか。
+          english: How much is there?
+          romaji: tbd
+        isCorrect: false
+        feedback: This asks about existence/amount.

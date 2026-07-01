@@ -15,85 +15,85 @@ grammarPoints = [ "～ている", "～てある" ]
 [[vocabulary]]
 kanji = "状況"
 hiragana = "じょうきょう"
-romaji = "tbd"
+romaji = "joukyou"
 english = "situation"
 
 [[vocabulary]]
 kanji = "状態"
 hiragana = "じょうたい"
-romaji = "tbd"
+romaji = "joutai"
 english = "state; condition"
 
 [[vocabulary]]
 kanji = "会議"
 hiragana = "かいぎ"
-romaji = "tbd"
+romaji = "kaigi"
 english = "meeting"
 
 [[vocabulary]]
 kanji = "準備"
 hiragana = "じゅんび"
-romaji = "tbd"
+romaji = "junbi"
 english = "preparation"
 
 [[vocabulary]]
 kanji = "整理"
 hiragana = "せいり"
-romaji = "tbd"
+romaji = "seiri"
 english = "organization; arrangement"
 
 [[vocabulary]]
 kanji = "満席"
 hiragana = "まんせき"
-romaji = "tbd"
+romaji = "manseki"
 english = "full (seats)"
 
 [[vocabulary]]
 kanji = "空席"
 hiragana = "くうせき"
-romaji = "tbd"
+romaji = "kuuseki"
 english = "vacant seat"
 
 [[vocabulary]]
 kanji = "故障"
 hiragana = "こしょう"
-romaji = "tbd"
+romaji = "koshou"
 english = "breakdown; malfunction"
 
 [[vocabulary]]
 kanji = "動く"
 hiragana = "うごく"
-romaji = "tbd"
+romaji = "ugoku"
 english = "to move; to work"
 
 [[vocabulary]]
 kanji = "止まる"
 hiragana = "とまる"
-romaji = "tbd"
+romaji = "tomaru"
 english = "to stop"
 
 [[vocabulary]]
 kanji = "開ける"
 hiragana = "あける"
-romaji = "tbd"
+romaji = "akeru"
 english = "to open"
 
 [[vocabulary]]
 kanji = "閉める"
 hiragana = "しめる"
-romaji = "tbd"
+romaji = "shimeru"
 english = "to close"
 
 [[vocabulary]]
 kanji = "置く"
 hiragana = "おく"
-romaji = "tbd"
+romaji = "oku"
 english = "to put; to place"
 
 [[vocabulary]]
 kanji = "書く"
 hiragana = "かく"
-romaji = "tbd"
+romaji = "kaku"
 english = "to write"
 
 [[activities]]
@@ -106,7 +106,7 @@ feedback = "Excellent!"
   [activities.target]
   kanji = "今、会議をしています。"
   hiragana = "いま、かいぎをしています。"
-  romaji = "tbd"
+  romaji = "ima, kaigi o shiteimasu."
   english = "The meeting is in progress now."
 
   [[activities.tokens]]
@@ -115,7 +115,7 @@ feedback = "Excellent!"
     [activities.tokens.line]
     kanji = "今、会議を"
     hiragana = "いま、かいぎを"
-    romaji = "tbd"
+    romaji = "ima, kaigi o"
     english = "now, the meeting"
 
   [[activities.tokens]]
@@ -124,7 +124,7 @@ feedback = "Excellent!"
     [activities.tokens.line]
     kanji = "しています。"
     hiragana = "しています。"
-    romaji = "tbd"
+    romaji = "shiteimasu."
     english = "is doing."
 
 [[activities]]
@@ -140,7 +140,7 @@ prompt = 'Choose the correct way to say "The window is open (and stays open)."'
     [activities.options.choice]
     kanji = "窓が開けてあります。"
     hiragana = "まどがあけてあります。"
-    romaji = "tbd"
+    romaji = "madogaaketearimasu."
     english = "The window has been opened."
 
   [[activities.options]]
@@ -151,7 +151,7 @@ prompt = 'Choose the correct way to say "The window is open (and stays open)."'
     [activities.options.choice]
     kanji = "窓を開けています。"
     hiragana = "まどをあけています。"
-    romaji = "tbd"
+    romaji = "mado o aketeimasu."
     english = "I am opening the window."
 
   [[activities.options]]
@@ -162,13 +162,13 @@ prompt = 'Choose the correct way to say "The window is open (and stays open)."'
     [activities.options.choice]
     kanji = "窓が開いています。"
     hiragana = "まどがあいています。"
-    romaji = "tbd"
+    romaji = "madogaaiteimasu."
     english = "The window is open (automatic state)."
 
   [activities.listeningCue]
   kanji = "窓が開けてあります。"
   hiragana = "まどがあけてあります。"
-  romaji = "tbd"
+  romaji = "madogaaketearimasu."
   english = "The window has been opened."
 
 [[activities]]
@@ -179,25 +179,25 @@ prompt = "Select the correct particle for the subject of a state."
   [activities.target]
   kanji = "パソコンが動いています。"
   hiragana = "ぱそこんがうごいています。"
-  romaji = "tbd"
+  romaji = "pasokongaugoiteimasu."
   english = "The computer is working."
 
   [activities.beforeGap]
   kanji = "パソコン"
   hiragana = "ぱそこん"
-  romaji = "tbd"
+  romaji = "pasokon"
   english = "computer"
 
   [activities.afterGap]
   kanji = "動いています。"
   hiragana = "うごいています。"
-  romaji = "tbd"
+  romaji = "ugoiteimasu."
   english = "is working."
 
   [[activities.choices]]
   id = "n4-34-status-sniper-0"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = true
   explanation = "Correct! が marks the subject in this state description."
   feedback = "Correct!"
@@ -205,7 +205,7 @@ prompt = "Select the correct particle for the subject of a state."
   [[activities.choices]]
   id = "n4-34-status-sniper-1"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "を is for direct objects."
   feedback = "Try again."
@@ -213,7 +213,7 @@ prompt = "Select the correct particle for the subject of a state."
   [[activities.choices]]
   id = "n4-34-status-sniper-2"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = false
   explanation = "に is for destination/time."
   feedback = "Try again."
@@ -231,7 +231,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "すみません、席はありますか。"
     hiragana = "すみません、せきはありますか。"
-    romaji = "sumimasen , seki haarimasuka."
+    romaji = "sumimasen, seki wa arimasuka."
     english = "Excuse me, are there any seats?"
 
     [[activities.nodes.choices]]
@@ -242,7 +242,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "すみません、満席です。"
       hiragana = "すみません、まんせきです。"
-      romaji = "sumimasen , manseki desu."
+      romaji = "sumimasen, mansekidesu."
       english = "Sorry, we are full."
 
       [activities.nodes.choices.scoreModifier]
@@ -257,7 +257,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "はい、空席があります。"
       hiragana = "はい、くうせきがあります。"
-      romaji = "hai , kuuseki gaarimasu."
+      romaji = "hai, kuusekigaarimasu."
       english = "Yes, there is a vacant seat."
 
       [activities.nodes.choices.scoreModifier]
@@ -272,7 +272,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "こちらへどうぞ。"
     hiragana = "こちらへどうぞ。"
-    romaji = "kochirahedouzo."
+    romaji = "kochira e douzo."
     english = "Please come this way."
 
 [[activities]]
@@ -283,13 +283,13 @@ prompt = "Read the passage and answer the question."
   [[activities.passage]]
   kanji = "田中さんは会議室にいます。"
   hiragana = "たなかさんはかいぎしつにいます。"
-  romaji = "tbd"
+  romaji = "tanakasan wa kaigishitsuniimasu."
   english = "Tanaka-san is in the meeting room."
 
   [[activities.passage]]
   kanji = "今、会議をしています。"
   hiragana = "いま、かいぎをしています。"
-  romaji = "tbd"
+  romaji = "ima, kaigi o shiteimasu."
   english = "A meeting is in progress now."
 
   [[activities.questions]]
@@ -299,7 +299,7 @@ prompt = "Read the passage and answer the question."
     [activities.questions.line]
     kanji = "会議室で何をしていますか。"
     hiragana = "かいぎしつでなにをしていますか。"
-    romaji = "tbd"
+    romaji = "kaigishitsudenani o shiteimasuka."
     english = "What is happening in the meeting room?"
 
     [[activities.questions.options]]
@@ -310,7 +310,7 @@ prompt = "Read the passage and answer the question."
       [activities.questions.options.choice]
       kanji = "会議"
       hiragana = "かいぎ"
-      romaji = "tbd"
+      romaji = "kaigi"
       english = "a meeting"
 
     [[activities.questions.options]]
@@ -321,7 +321,7 @@ prompt = "Read the passage and answer the question."
       [activities.questions.options.choice]
       kanji = "食事"
       hiragana = "しょくじ"
-      romaji = "tbd"
+      romaji = "shokuji"
       english = "a meal"
 
     [[activities.questions.options]]
@@ -332,7 +332,7 @@ prompt = "Read the passage and answer the question."
       [activities.questions.options.choice]
       kanji = "寝る"
       hiragana = "ねる"
-      romaji = "tbd"
+      romaji = "neru"
       english = "sleeping"
 
 [[activities]]
@@ -345,7 +345,7 @@ feedback = "Excellent!"
   [activities.target]
   kanji = "資料が準備してあります。"
   hiragana = "しりょうがじゅんびしてあります。"
-  romaji = "tbd"
+  romaji = "shiryougajunbishitearimasu."
   english = "The documents have been prepared."
 
   [[activities.tokens]]
@@ -354,7 +354,7 @@ feedback = "Excellent!"
     [activities.tokens.line]
     kanji = "資料が"
     hiragana = "しりょうが"
-    romaji = "tbd"
+    romaji = "shiryouga"
     english = "the documents"
 
   [[activities.tokens]]
@@ -363,7 +363,7 @@ feedback = "Excellent!"
     [activities.tokens.line]
     kanji = "準備してあります。"
     hiragana = "じゅんびしてあります。"
-    romaji = "tbd"
+    romaji = "junbishitearimasu."
     english = "have been prepared."
 
 [[activities]]
@@ -376,7 +376,7 @@ feedback = "Good job!"
   [activities.target]
   kanji = "パソコンが故障しています。"
   hiragana = "ぱそこんがこしょうしています。"
-  romaji = "tbd"
+  romaji = "pasokongakoshoushiteimasu."
   english = "The computer is broken."
 
   [[activities.tokens]]
@@ -385,7 +385,7 @@ feedback = "Good job!"
     [activities.tokens.line]
     kanji = "パソコンが"
     hiragana = "ぱそこんが"
-    romaji = "tbd"
+    romaji = "pasokonga"
     english = "the computer"
 
   [[activities.tokens]]
@@ -394,7 +394,7 @@ feedback = "Good job!"
     [activities.tokens.line]
     kanji = "故障しています。"
     hiragana = "こしょうしています。"
-    romaji = "tbd"
+    romaji = "koshoushiteimasu."
     english = "is broken."
 
 [[activities]]
@@ -410,7 +410,7 @@ prompt = "Choose the sentence that describes a continuous state."
     [activities.options.choice]
     kanji = "電車が止まっています。"
     hiragana = "でんしゃがとまっています。"
-    romaji = "tbd"
+    romaji = "denshagatomatteimasu."
     english = "The train is stopped."
 
   [[activities.options]]
@@ -421,7 +421,7 @@ prompt = "Choose the sentence that describes a continuous state."
     [activities.options.choice]
     kanji = "電車が止まります。"
     hiragana = "でんしゃがとまります。"
-    romaji = "tbd"
+    romaji = "denshagatomarimasu."
     english = "The train will stop."
 
   [[activities.options]]
@@ -432,7 +432,7 @@ prompt = "Choose the sentence that describes a continuous state."
     [activities.options.choice]
     kanji = "電車が止まった。"
     hiragana = "でんしゃがとまった。"
-    romaji = "tbd"
+    romaji = "denshagatomatta."
     english = "The train stopped."
 
 [[activities]]
@@ -445,7 +445,7 @@ feedback = "Well done!"
   [activities.target]
   kanji = "名前が書いてあります。"
   hiragana = "なまえがかいてあります。"
-  romaji = "tbd"
+  romaji = "namaegakaitearimasu."
   english = "The name is written."
 
   [[activities.tokens]]
@@ -454,7 +454,7 @@ feedback = "Well done!"
     [activities.tokens.line]
     kanji = "名前が"
     hiragana = "なまえが"
-    romaji = "tbd"
+    romaji = "namaega"
     english = "the name"
 
   [[activities.tokens]]
@@ -463,7 +463,7 @@ feedback = "Well done!"
     [activities.tokens.line]
     kanji = "書いてあります。"
     hiragana = "かいてあります。"
-    romaji = "tbd"
+    romaji = "kaitearimasu."
     english = "is written."
 
 [[activities]]
@@ -479,7 +479,7 @@ prompt = "Choose the correct way to say 'The shop is closed'."
     [activities.options.choice]
     kanji = "店が閉まっています。"
     hiragana = "みせがしまっています。"
-    romaji = "tbd"
+    romaji = "misegashimatteimasu."
     english = "The shop is closed."
 
   [[activities.options]]
@@ -490,7 +490,7 @@ prompt = "Choose the correct way to say 'The shop is closed'."
     [activities.options.choice]
     kanji = "店が閉めます。"
     hiragana = "みせがしめます。"
-    romaji = "tbd"
+    romaji = "misegashimemasu."
     english = "The shop closes."
 
   [[activities.options]]
@@ -501,7 +501,7 @@ prompt = "Choose the correct way to say 'The shop is closed'."
     [activities.options.choice]
     kanji = "店が閉まった。"
     hiragana = "みせがしまった。"
-    romaji = "tbd"
+    romaji = "misegashimatta."
     english = "The shop closed."
 
 [[grammarDetails]]
@@ -511,7 +511,7 @@ meaning = "Indicates an ongoing action or a continuous state."
   [grammarDetails.example]
   kanji = "今、会議をしています。"
   hiragana = "いま、かいぎをしています。"
-  romaji = "tbd"
+  romaji = "ima, kaigi o shiteimasu."
   english = "A meeting is in progress now."
 
 [[grammarDetails]]
@@ -521,7 +521,7 @@ meaning = "Indicates a state that exists as a result of an intentional action (e
   [grammarDetails.example]
   kanji = "窓が開けてあります。"
   hiragana = "まどがあけてあります。"
-  romaji = "tbd"
+  romaji = "madogaaketearimasu."
   english = "The window has been opened (and is open)."
 
 [[grammarDetails]]
@@ -531,65 +531,65 @@ meaning = "Used to describe the condition of something (e.g., broken, working)."
   [grammarDetails.example]
   kanji = "パソコンが動いています。"
   hiragana = "ぱそこんがうごいています。"
-  romaji = "tbd"
+  romaji = "pasokongaugoiteimasu."
   english = "The computer is working (moving)."
 
 [[practiceLines]]
 kanji = "今、会議をしています。"
 hiragana = "いま、かいぎをしています。"
-romaji = "tbd"
+romaji = "ima, kaigi o shiteimasu."
 english = "A meeting is in progress now."
 
 [[practiceLines]]
 kanji = "窓が開けてあります。"
 hiragana = "まどがあけてあります。"
-romaji = "tbd"
+romaji = "madogaaketearimasu."
 english = "The window has been opened."
 
 [[practiceLines]]
 kanji = "パソコンが動いています。"
 hiragana = "ぱそこんがうごいています。"
-romaji = "tbd"
+romaji = "pasokongaugoiteimasu."
 english = "The computer is working."
 
 [[practiceLines]]
 kanji = "資料が準備されています。"
 hiragana = "しりょうがじゅんびされています。"
-romaji = "tbd"
+romaji = "shiryougajunbisareteimasu."
 english = "The materials are prepared."
 
 [[practiceLines]]
 kanji = "電車が止まっています。"
 hiragana = "でんしゃがとまっています。"
-romaji = "tbd"
+romaji = "denshagatomatteimasu."
 english = "The train is stopped."
 
 [[practiceLines]]
 kanji = "名前が書いてあります。"
 hiragana = "なまえがかいてあります。"
-romaji = "tbd"
+romaji = "namaegakaitearimasu."
 english = "The name is written (on it)."
 
 [[practiceLines]]
 kanji = "店が閉まっています。"
 hiragana = "みせがしまっています。"
-romaji = "tbd"
+romaji = "misegashimatteimasu."
 english = "The shop is closed."
 
 [[practiceLines]]
 kanji = "机の上に本が置いてあります。"
 hiragana = "つくえのうえにほんがおいてあります。"
-romaji = "tbd"
+romaji = "tsukue no uenihongaoitearimasu."
 english = "A book is placed on the desk."
 
 [[practiceLines]]
 kanji = "準備が終わっています。"
 hiragana = "じゅんびがおわっています。"
-romaji = "tbd"
+romaji = "junbigaowatteimasu."
 english = "Preparation is finished."
 
 [[practiceLines]]
 kanji = "今、料理を作っています。"
 hiragana = "いま、りょうりをつくっています。"
-romaji = "tbd"
+romaji = "ima, ryouri o tsukutteimasu."
 english = "I am cooking now."

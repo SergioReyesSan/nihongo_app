@@ -1,411 +1,413 @@
 id: N4-87
 level: N4
 title: Making Polite Phone Calls (丁寧な電話)
-scenario: A review of N4 grammar used in polite phone conversations, such as speaking
-  with a representative, leaving a message, or requesting a callback.
+scenario: A review of N4 grammar used in polite phone conversations, such as
+  speaking with a representative, leaving a message, or requesting a callback.
 canDoStatements:
-- Use polite/humble forms like '～ております' and '～させていただく'.
-- Leave messages and request callbacks.
-- Handle common phone etiquette and vocabulary.
+  - Use polite/humble forms like '～ております' and '～させていただく'.
+  - Leave messages and request callbacks.
+  - Handle common phone etiquette and vocabulary.
 culturalNotes:
-- In Japanese business or formal settings, phone calls follow strict etiquette, including
-  using humble language to show respect to the person on the other end.
+  - In Japanese business or formal settings, phone calls follow strict
+    etiquette, including using humble language to show respect to the person on
+    the other end.
 grammarDetails:
-- pattern: ～ております (humble/polite), ～させていただく (humble/polite), ～ていただけませんか (polite request)
-  meaning: am doing (polite), to be allowed to do, could you please...
-  example:
-    kanji: 確認しております。
-    hiragana: かくにんしております。
-    romaji: kakuninshi teorimasu.
-    english: I am currently confirming.
-grammarPoints:
-- polite/humble forms, requests
-vocabulary:
-- kanji: 電話
-  hiragana: でんわ
-  romaji: denwa
-  english: telephone/phone
-- kanji: 担当者
-  hiragana: たんとうしゃ
-  romaji: tantousha
-  english: person in charge
-- kanji: 留守
-  hiragana: るす
-  romaji: rusu
-  english: absence (at home/office)
-- kanji: 折り返す
-  hiragana: おりかえす
-  romaji: orikaesu
-  english: to call back
-- kanji: 伝言
-  hiragana: でんごん
-  romaji: dengon
-  english: message
-- kanji: 確認
-  hiragana: かくにん
-  romaji: kakunin
-  english: confirmation
-- kanji: 申し上げる
-  hiragana: もうしあげる
-  romaji: moushiage ru
-  english: to say (humble)
-- kanji: 承る
-  hiragana: うけたまわる
-  romaji: uketamawaru
-  english: to accept/hear (humble)
-- kanji: お願い
-  hiragana: おねがい
-  romaji: o negai
-  english: request
-- kanji: 様
-  hiragana: さま
-  romaji: sama
-  english: Mr./Ms. (honorific)
-- kanji: 連絡
-  hiragana: れんらく
-  romaji: renraku
-  english: contact
-practiceLines:
-- kanji: 確認しております。
-  hiragana: かくにんしております。
-  romaji: kakuninshi teorimasu.
-  english: I am currently confirming.
-- kanji: 折り返しお電話します。
-  hiragana: おりかえしおでんわします。
-  romaji: orikaeshi o denwa shimasu.
-  english: I will call you back.
-- kanji: 伝言をお願いできますか。
-  hiragana: でんごんをおねがいできますか。
-  romaji: dengon woo negai dekimasuka.
-  english: Can I leave a message?
-- kanji: 担当者は席を外しております。
-  hiragana: たんとうしゃはせきをはずしております。
-  romaji: tantousha ha seki wo hazushi teorimasu.
-  english: The person in charge is away from their desk.
-- kanji: お名前を伺ってもよろしいですか。
-  hiragana: おなまえをうかがってもよろしいですか。
-  romaji: o namae wo ukagatsu temoyoroshiidesuka.
-  english: May I ask your name?
-- kanji: 後ほどお電話させていただきます。
-  hiragana: のちほどおでんわさせていただきます。
-  romaji: nochi hodoo denwa saseteitadakimasu.
-  english: I will call you later (humble).
-- kanji: 伝言をお願いいたします。
-  hiragana: でんごんをおねがいいたします。
-  romaji: dengon woo negai itashimasu.
-  english: I request a message (polite).
-- kanji: 申し訳ございません。
-  hiragana: もうしわけございません。
-  romaji: moushiwake gozaimasen.
-  english: I am very sorry (formal).
-- kanji: 担当者に伝えていただけますか。
-  hiragana: たんとうしゃにつたえていただけますか。
-  romaji: tantousha ni tsutae teitadakemasuka.
-  english: Could you tell the person in charge?
-- kanji: お電話ありがとうございます。
-  hiragana: おでんわありがとうございます。
-  romaji: o denwa arigatougozaimasu.
-  english: Thank you for your call.
-activities:
-- id: n4-87-polite-choice
-  type: multiple_choice
-  prompt: Which sentence is the most polite way to say "I am checking"?
-  options:
-  - id: polite-correct
-    choice:
+  - pattern: ～ております (humble/polite), ～させていただく (humble/polite), ～ていただけませんか (polite
+      request)
+    meaning: am doing (polite), to be allowed to do, could you please...
+    example:
       kanji: 確認しております。
       hiragana: かくにんしております。
-      romaji: kakuninshi teorimasu.
       english: I am currently confirming.
-    isCorrect: true
-    feedback: Correct!
-  - id: polite-distractor-1
-    choice:
-      kanji: 確認しています。
-      hiragana: かくにんしています。
-      romaji: kakuninshi teimasu.
-      english: I am checking.
-    isCorrect: false
-    feedback: This is polite, but 'orimasu' is more formal/humble.
-  - id: polite-distractor-2
-    choice:
-      kanji: 確認します。
-      hiragana: かくにんします。
-      romaji: kakuninshi masu.
-      english: I will check.
-    isCorrect: false
-    feedback: This is a simple future/present action.
-- id: n4-87-callback-builder
-  type: sentence_builder
-  prompt: Build_ "I will call you back."
-  target:
-    kanji: 折り返しお電話します。
-    hiragana: おりかえしおでんわします。
-    romaji: orikaeshi o denwa shimasu.
-    english: I will call you back.
-  tokens:
-  - id: orikaeshi-o
-    line:
-      kanji: 折り返し
-      hiragana: おりかえし
-      romaji: orikaeshi
-      english: callback (object)
-  - id: denwa-shimasu
-    line:
-      kanji: お電話します。
-      hiragana: おでんわします。
-      romaji: o denwa shimasu.
-      english: will call (polite).
-  solutionTokenIds:
-  - orikaeshi-o
-  - denwa-shimasu
-  feedback: Correct!
-- id: n4-87-message-sniper
-  type: particle_sniper
-  prompt: 'Select the correct particle: ''Leave [a] message.'''
-  target:
-    kanji: 伝言をお願いします。
-    hiragana: でんごんをおねがいします。
-    romaji: dengon woo negai shimasu.
-    english: Please leave a message.
-  beforeGap:
-    kanji: 伝言
+      romaji: tbd
+grammarPoints:
+  - polite/humble forms, requests
+vocabulary:
+  - kanji: 電話
+    hiragana: でんわ
+    english: telephone/phone
+    romaji: tbd
+  - kanji: 担当者
+    hiragana: たんとうしゃ
+    english: person in charge
+    romaji: tbd
+  - kanji: 留守
+    hiragana: るす
+    english: absence (at home/office)
+    romaji: tbd
+  - kanji: 折り返す
+    hiragana: おりかえす
+    english: to call back
+    romaji: tbd
+  - kanji: 伝言
     hiragana: でんごん
-    romaji: dengon
     english: message
-  afterGap:
-    kanji: をお願いします。
-    hiragana: をおねがいします。
-    romaji: woo negai shimasu.
-    english: please request.
-  choices:
-  - particle: を
-    romaji: wo
-    isCorrect: true
-    explanation: Correct! を marks the message as the object.
-    id: n4-87-sniper-0
-    feedback: Correct!
-  - particle: が
-    romaji: ga
-    isCorrect: false
-    explanation: が marks the subject.
-    id: n4-87-sniper-1
-    feedback: Try again.
-- id: n4-87-absence-dialogue
-  type: dialogue_branch
-  prompt: Calling someone who is not there.
-  openingNodeId: node-start
-  nodes:
-  - id: node-start
-    speaker: You
-    line:
-      kanji: 田中さんはいますか。
-      hiragana: たなかさんはいますか。
-      romaji: tanaka sanhaimasuka.
-      english: Is Mr. Tanaka there?
-    choices:
-    - id: choice-absent
-      response:
-        kanji: 田中はただいま留守です。
-        hiragana: たなかはただいまるすです。
-        romaji: tanaka hatadaima rusu desu.
-        english: Mr. Tanaka is away at the moment.
-      feedback: Good.
-      nextNodeId: node-end
-      scoreModifier:
-        hearts: 1
-        xp: 10
-    - id: choice-ask-message
-      response:
-        kanji: 伝言をお願いできますか。
-        hiragana: でんごんをおねがいできますか。
-        romaji: dengon woo negai dekimasuka.
-        english: Can I leave a message?
-      feedback: Very natural.
-      nextNodeId: node-end
-      scoreModifier:
-        hearts: 1
-        xp: 15
-  - id: node-end
-    speaker: Clerk
-    line:
-      kanji: はい、承りました。
-      hiragana: はい、うけたまわりました。
-      romaji: hai , uketamawari mashita.
-      english: Yes, I have taken it (humble).
-    choices: []
-- id: n4-87-name-reading
-  type: reading_matrix
-  prompt: Read the phone etiquette and answer.
-  passage:
+    romaji: tbd
+  - kanji: 確認
+    hiragana: かくにん
+    english: confirmation
+    romaji: tbd
+  - kanji: 申し上げる
+    hiragana: もうしあげる
+    english: to say (humble)
+    romaji: tbd
+  - kanji: 承る
+    hiragana: うけたまわる
+    english: to accept/hear (humble)
+    romaji: tbd
+  - kanji: お願い
+    hiragana: おねがい
+    english: request
+    romaji: tbd
+  - kanji: 様
+    hiragana: さま
+    english: Mr./Ms. (honorific)
+    romaji: tbd
+  - kanji: 連絡
+    hiragana: れんらく
+    english: contact
+    romaji: tbd
+practiceLines:
+  - kanji: 確認しております。
+    hiragana: かくにんしております。
+    english: I am currently confirming.
+    romaji: tbd
+  - kanji: 折り返しお電話します。
+    hiragana: おりかえしおでんわします。
+    english: I will call you back.
+    romaji: tbd
+  - kanji: 伝言をお願いできますか。
+    hiragana: でんごんをおねがいできますか。
+    english: Can I leave a message?
+    romaji: tbd
+  - kanji: 担当者は席を外しております。
+    hiragana: たんとうしゃはせきをはずしております。
+    english: The person in charge is away from their desk.
+    romaji: tbd
   - kanji: お名前を伺ってもよろしいですか。
     hiragana: おなまえをうかがってもよろしいですか。
-    romaji: o namae wo ukagatsu temoyoroshiidesuka.
     english: May I ask your name?
-  - kanji: 担当者に伝えておきます。
-    hiragana: たんとうしゃにつたえておきます。
-    romaji: tantousha ni tsutae teokimasu.
-    english: I will tell the person in charge.
-  questions:
-  - id: read-q1
-    prompt: What is being asked?
-    line:
-      kanji: 何を伺いたいですか。
-      hiragana: なにをうかがいたいですか。
-      romaji: naniwo ukagai taidesuka.
-      english: What do they want to ask?
+    romaji: tbd
+  - kanji: 後ほどお電話させていただきます。
+    hiragana: のちほどおでんわさせていただきます。
+    english: I will call you later (humble).
+    romaji: tbd
+  - kanji: 伝言をお願いいたします。
+    hiragana: でんごんをおねがいいたします。
+    english: I request a message (polite).
+    romaji: tbd
+  - kanji: 申し訳ございません。
+    hiragana: もうしわけございません。
+    english: I am very sorry (formal).
+    romaji: tbd
+  - kanji: 担当者に伝えていただけますか。
+    hiragana: たんとうしゃにつたえていただけますか。
+    english: Could you tell the person in charge?
+    romaji: tbd
+  - kanji: お電話ありがとうございます。
+    hiragana: おでんわありがとうございます。
+    english: Thank you for your call.
+    romaji: tbd
+activities:
+  - id: n4-87-polite-choice
+    type: multiple_choice
+    prompt: Which sentence is the most polite way to say "I am checking"?
     options:
-    - id: opt-name
-      choice:
-        kanji: 名前
-        hiragana: なまえ
-        romaji: namae
-        english: The name
-      isCorrect: true
-      feedback: Correct!
-    - id: opt-message
-      choice:
-        kanji: 伝言
-        hiragana: でんごん
-        romaji: dengon
-        english: A message
-      isCorrect: false
-      feedback: Incorrect.
-- id: n4-87-callback-later-builder
-  type: sentence_builder
-  prompt: Build_ "I will call back later."
-  target:
-    kanji: 後ほどお電話します。
-    hiragana: のちほどおでんわします。
-    romaji: nochi hodoo denwa shimasu.
-    english: I will call later.
-  tokens:
-  - id: nochihodo
-    line:
-      kanji: 後ほど
-      hiragana: のちほど
-      romaji: nochi hodo
-      english: later (formal)
-  - id: o-denwa-shimasu
-    line:
-      kanji: お電話します。
-      hiragana: おでんわします。
-      romaji: o denwa shimasu.
-      english: will call (polite).
-  solutionTokenIds:
-  - nochihodo
-  - o-denwa-shimasu
-  feedback: Correct!
-- id: n4-87-humble-choice
-  type: multiple_choice
-  prompt: Which sentence uses humble language to say "I will say"?
-  options:
-  - id: humble-correct
-    choice:
-      kanji: 申し上げます。
-      hiragana: もうしあげます。
-      romaji: moushiage masu.
-      english: I will say (humble).
-    isCorrect: true
+      - id: polite-correct
+        choice:
+          kanji: 確認しております。
+          hiragana: かくにんしております。
+          english: I am currently confirming.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: polite-distractor-1
+        choice:
+          kanji: 確認しています。
+          hiragana: かくにんしています。
+          english: I am checking.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is polite, but 'orimasu' is more formal/humble.
+      - id: polite-distractor-2
+        choice:
+          kanji: 確認します。
+          hiragana: かくにんします。
+          english: I will check.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a simple future/present action.
+  - id: n4-87-callback-builder
+    type: sentence_builder
+    prompt: Build_ "I will call you back."
+    target:
+      kanji: 折り返しお電話します。
+      hiragana: おりかえしおでんわします。
+      english: I will call you back.
+      romaji: tbd
+    tokens:
+      - id: orikaeshi-o
+        line:
+          kanji: 折り返し
+          hiragana: おりかえし
+          english: callback (object)
+          romaji: tbd
+      - id: denwa-shimasu
+        line:
+          kanji: お電話します。
+          hiragana: おでんわします。
+          english: will call (polite).
+          romaji: tbd
+    solutionTokenIds:
+      - orikaeshi-o
+      - denwa-shimasu
     feedback: Correct!
-  - id: humble-distractor-1
-    choice:
-      kanji: 言います。
-      hiragana: いいます。
-      romaji: ii masu.
-      english: I will say.
-    isCorrect: false
-    feedback: This is standard polite, not humble.
-  - id: humble-distractor-2
-    choice:
-      kanji: 言わせてください。
-      hiragana: いわせてください。
-      romaji: iwa setekudasai.
-      english: Please let me say.
-    isCorrect: false
-    feedback: This is a request to be allowed to say, not a humble verb.
-- id: n4-87-recipient-sniper
-  type: particle_sniper
-  prompt: 'Select the correct particle: ''Please tell [the] person in charge.'''
-  target:
-    kanji: 担当者に伝えてください。
-    hiragana: たんとうしゃにつたえてください。
-    romaji: tantousha ni tsutae tekudasai.
-    english: Please tell the person in charge.
-  beforeGap:
-    kanji: 担当者
-    hiragana: たんとうしゃ
-    romaji: tantousha
-    english: person in charge
-  afterGap:
-    kanji: に伝えてください。
-    hiragana: につたえてください。
-    romaji: ni tsutae tekudasai.
-    english: please tell.
-  choices:
-  - particle: に
-    romaji: ni
-    isCorrect: true
-    explanation: Correct! に indicates the recipient of the message.
-    id: n4-87-sniper-0
+  - id: n4-87-message-sniper
+    type: particle_sniper
+    prompt: "Select the correct particle: 'Leave [a] message.'"
+    target:
+      kanji: 伝言をお願いします。
+      hiragana: でんごんをおねがいします。
+      english: Please leave a message.
+      romaji: tbd
+    beforeGap:
+      kanji: 伝言
+      hiragana: でんごん
+      english: message
+      romaji: tbd
+    afterGap:
+      kanji: をお願いします。
+      hiragana: をおねがいします。
+      english: please request.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: wo
+        isCorrect: true
+        explanation: Correct! を marks the message as the object.
+        id: n4-87-sniper-0
+        feedback: Correct!
+      - particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n4-87-sniper-1
+        feedback: Try again.
+  - id: n4-87-absence-dialogue
+    type: dialogue_branch
+    prompt: Calling someone who is not there.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: You
+        line:
+          kanji: 田中さんはいますか。
+          hiragana: たなかさんはいますか。
+          romaji: tanaka sanhaimasuka.
+          english: Is Mr. Tanaka there?
+        choices:
+          - id: choice-absent
+            response:
+              kanji: 田中はただいま留守です。
+              hiragana: たなかはただいまるすです。
+              romaji: tanaka hatadaima rusu desu.
+              english: Mr. Tanaka is away at the moment.
+            feedback: Good.
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 10
+          - id: choice-ask-message
+            response:
+              kanji: 伝言をお願いできますか。
+              hiragana: でんごんをおねがいできますか。
+              romaji: dengon woo negai dekimasuka.
+              english: Can I leave a message?
+            feedback: Very natural.
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 15
+      - id: node-end
+        speaker: Clerk
+        line:
+          kanji: はい、承りました。
+          hiragana: はい、うけたまわりました。
+          romaji: hai , uketamawari mashita.
+          english: Yes, I have taken it (humble).
+        choices: []
+  - id: n4-87-name-reading
+    type: reading_matrix
+    prompt: Read the phone etiquette and answer.
+    passage:
+      - kanji: お名前を伺ってもよろしいですか。
+        hiragana: おなまえをうかがってもよろしいですか。
+        english: May I ask your name?
+        romaji: tbd
+      - kanji: 担当者に伝えておきます。
+        hiragana: たんとうしゃにつたえておきます。
+        english: I will tell the person in charge.
+        romaji: tbd
+    questions:
+      - id: read-q1
+        prompt: What is being asked?
+        line:
+          kanji: 何を伺いたいですか。
+          hiragana: なにをうかがいたいですか。
+          english: What do they want to ask?
+          romaji: tbd
+        options:
+          - id: opt-name
+            choice:
+              kanji: 名前
+              hiragana: なまえ
+              english: The name
+              romaji: tbd
+            isCorrect: true
+            feedback: Correct!
+          - id: opt-message
+            choice:
+              kanji: 伝言
+              hiragana: でんごん
+              english: A message
+              romaji: tbd
+            isCorrect: false
+            feedback: Incorrect.
+  - id: n4-87-callback-later-builder
+    type: sentence_builder
+    prompt: Build_ "I will call back later."
+    target:
+      kanji: 後ほどお電話します。
+      hiragana: のちほどおでんわします。
+      english: I will call later.
+      romaji: tbd
+    tokens:
+      - id: nochihodo
+        line:
+          kanji: 後ほど
+          hiragana: のちほど
+          english: later (formal)
+          romaji: tbd
+      - id: o-denwa-shimasu
+        line:
+          kanji: お電話します。
+          hiragana: おでんわします。
+          english: will call (polite).
+          romaji: tbd
+    solutionTokenIds:
+      - nochihodo
+      - o-denwa-shimasu
     feedback: Correct!
-  - particle: を
-    romaji: wo
-    isCorrect: false
-    explanation: を marks an object.
-    id: n4-87-sniper-1
-    feedback: Try again.
-- id: n4-87-polite-builder
-  type: sentence_builder
-  prompt: Build_ "I will call back."
-  target:
-    kanji: 折り返しお電話させていただきます。
-    hiragana: おりかえしおでんわさせていただきます。
-    romaji: orikaeshi o denwa saseteitadakimasu.
-    english: I will call you back (humble/polite).
-  tokens:
-  - id: orikaeshi-o
-    line:
-      kanji: 折り返し
-      hiragana: おりかえし
-      romaji: orikaeshi
-      english: callback (object)
-  - id: denwa-sasete-itadakimasu
-    line:
-      kanji: お電話させていただきます。
-      hiragana: おでんわさせていただきます。
-      romaji: o denwa saseteitadakimasu.
-      english: I will call you (humble).
-  solutionTokenIds:
-  - orikaeshi-o
-  - denwa-sasete-itadakimasu
-  feedback: Correct!
-- id: n4-87-call-choice
-  type: multiple_choice
-  prompt: Which sentence is a polite response to "Thank you for calling"?
-  options:
-  - id: call-correct
-    choice:
-      kanji: こちらこそ、ありがとうございます。
-      hiragana: こちらこそ、ありがとうございます。
-      romaji: kochirakoso , arigatougozaimasu.
-      english: Thank you, too.
-    isCorrect: true
+  - id: n4-87-humble-choice
+    type: multiple_choice
+    prompt: Which sentence uses humble language to say "I will say"?
+    options:
+      - id: humble-correct
+        choice:
+          kanji: 申し上げます。
+          hiragana: もうしあげます。
+          english: I will say (humble).
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: humble-distractor-1
+        choice:
+          kanji: 言います。
+          hiragana: いいます。
+          english: I will say.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is standard polite, not humble.
+      - id: humble-distractor-2
+        choice:
+          kanji: 言わせてください。
+          hiragana: いわせてください。
+          english: Please let me say.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a request to be allowed to say, not a humble verb.
+  - id: n4-87-recipient-sniper
+    type: particle_sniper
+    prompt: "Select the correct particle: 'Please tell [the] person in charge.'"
+    target:
+      kanji: 担当者に伝えてください。
+      hiragana: たんとうしゃにつたえてください。
+      english: Please tell the person in charge.
+      romaji: tbd
+    beforeGap:
+      kanji: 担当者
+      hiragana: たんとうしゃ
+      english: person in charge
+      romaji: tbd
+    afterGap:
+      kanji: に伝えてください。
+      hiragana: につたえてください。
+      english: please tell.
+      romaji: tbd
+    choices:
+      - particle: に
+        romaji: ni
+        isCorrect: true
+        explanation: Correct! に indicates the recipient of the message.
+        id: n4-87-sniper-0
+        feedback: Correct!
+      - particle: を
+        romaji: wo
+        isCorrect: false
+        explanation: を marks an object.
+        id: n4-87-sniper-1
+        feedback: Try again.
+  - id: n4-87-polite-builder
+    type: sentence_builder
+    prompt: Build_ "I will call back."
+    target:
+      kanji: 折り返しお電話させていただきます。
+      hiragana: おりかえしおでんわさせていただきます。
+      english: I will call you back (humble/polite).
+      romaji: tbd
+    tokens:
+      - id: orikaeshi-o
+        line:
+          kanji: 折り返し
+          hiragana: おりかえし
+          english: callback (object)
+          romaji: tbd
+      - id: denwa-sasete-itadakimasu
+        line:
+          kanji: お電話させていただきます。
+          hiragana: おでんわさせていただきます。
+          english: I will call you (humble).
+          romaji: tbd
+    solutionTokenIds:
+      - orikaeshi-o
+      - denwa-sasete-itadakimasu
     feedback: Correct!
-  - id: call-distractor-1
-    choice:
-      kanji: いいえ。
-      hiragana: いいえ。
-      romaji: iie.
-      english: No.
-    isCorrect: false
-    feedback: Too blunt for a formal call.
-  - id: call-distractor-2
-    choice:
-      kanji: どういたしまして。
-      hiragana: どういたしまして。
-      romaji: douitashimashite.
-      english: You're welcome.
-    isCorrect: false
-    feedback: This is a response to "Thank you", but in a business call, "Kochira
-      koso..." is more professional.
+  - id: n4-87-call-choice
+    type: multiple_choice
+    prompt: Which sentence is a polite response to "Thank you for calling"?
+    options:
+      - id: call-correct
+        choice:
+          kanji: こちらこそ、ありがとうございます。
+          hiragana: こちらこそ、ありがとうございます。
+          english: Thank you, too.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: call-distractor-1
+        choice:
+          kanji: いいえ。
+          hiragana: いいえ。
+          english: No.
+          romaji: tbd
+        isCorrect: false
+        feedback: Too blunt for a formal call.
+      - id: call-distractor-2
+        choice:
+          kanji: どういたしまして。
+          hiragana: どういたしまして。
+          english: You're welcome.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a response to "Thank you", but in a business call, "Kochira
+          koso..." is more professional.

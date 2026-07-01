@@ -33,7 +33,7 @@ english = "fire"
 [[vocabulary]]
 kanji = "助けて"
 hiragana = "たすけて"
-romaji = "tasuke te"
+romaji = "tasukete"
 english = "help"
 
 [[vocabulary]]
@@ -85,7 +85,7 @@ prompt = "Which sentence means (Police, please)?"
     [activities.options.choice]
     kanji = "警察をお願いします。"
     hiragana = "けいさつをおねがいします。"
-    romaji = "keisatsu woo negai shimasu."
+    romaji = "keisatsu o onegaishimasu."
     english = "Police, please."
 
   [[activities.options]]
@@ -96,7 +96,7 @@ prompt = "Which sentence means (Police, please)?"
     [activities.options.choice]
     kanji = "警察がいます。"
     hiragana = "けいさつがいます。"
-    romaji = "keisatsu gaimasu."
+    romaji = "keisatsugaimasu."
     english = "The police are here."
 
   [[activities.options]]
@@ -107,7 +107,7 @@ prompt = "Which sentence means (Police, please)?"
     [activities.options.choice]
     kanji = "警察はどこですか。"
     hiragana = "けいさつわどこですか。"
-    romaji = "keisatsu hadokodesuka."
+    romaji = "keisatsuwadokodesuka."
     english = "Where is the police?"
 
 [[activities]]
@@ -123,7 +123,7 @@ prompt = "Which sentence means (There is a fire)?"
     [activities.options.choice]
     kanji = "火事です。"
     hiragana = "かじです。"
-    romaji = "kaji desu."
+    romaji = "kajidesu."
     english = "It is a fire."
 
   [[activities.options]]
@@ -134,7 +134,7 @@ prompt = "Which sentence means (There is a fire)?"
     [activities.options.choice]
     kanji = "火事が来ます。"
     hiragana = "かじがきます。"
-    romaji = "kaji ga kima su."
+    romaji = "kajigakimasu."
     english = "A fire is coming."
 
   [[activities.options]]
@@ -145,7 +145,7 @@ prompt = "Which sentence means (There is a fire)?"
     [activities.options.choice]
     kanji = "火事があります。"
     hiragana = "かじがあります。"
-    romaji = "kaji gaarimasu."
+    romaji = "kajigaarimasu."
     english = "There is a fire."
 
 [[activities]]
@@ -158,7 +158,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "救急車をお願いします。"
   hiragana = "きゅうきゅうしゃをおねがいします。"
-  romaji = "kyuukyuusha woo negai shimasu."
+  romaji = "kyuukyuusha o onegaishimasu."
   english = "Ambulance, please."
 
   [[activities.tokens]]
@@ -167,7 +167,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "救急車を"
     hiragana = "きゅうきゅうしゃを"
-    romaji = "kyuukyuusha wo"
+    romaji = "kyuukyuusha o"
     english = "ambulance (object)"
 
   [[activities.tokens]]
@@ -176,7 +176,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "お願いします。"
     hiragana = "おねがいします。"
-    romaji = "o negai shimasu."
+    romaji = "onegaishimasu."
     english = "please."
 
 [[activities]]
@@ -187,7 +187,7 @@ prompt = "Select the correct particle for (警察 ( ) います。)"
   [activities.target]
   kanji = "警察がいます。"
   hiragana = "けいさつがいます。"
-  romaji = "keisatsu gaimasu."
+  romaji = "keisatsugaimasu."
   english = "The police are here."
 
   [activities.beforeGap]
@@ -205,7 +205,7 @@ prompt = "Select the correct particle for (警察 ( ) います。)"
   [[activities.choices]]
   id = "n5-91-police-sniper-choice-0"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = true
   explanation = "が marks the subject of the verb います."
   feedback = "N/A"
@@ -213,7 +213,7 @@ prompt = "Select the correct particle for (警察 ( ) います。)"
   [[activities.choices]]
   id = "n5-91-police-sniper-choice-1"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "を marks the object."
   feedback = "N/A"
@@ -221,7 +221,7 @@ prompt = "Select the correct particle for (警察 ( ) います。)"
   [[activities.choices]]
   id = "n5-91-police-sniper-choice-2"
   particle = "は"
-  romaji = "tbd"
+  romaji = "ha"
   isCorrect = false
   explanation = "は marks the topic."
   feedback = "N/A"
@@ -234,7 +234,7 @@ prompt = "Select the correct particle for (事故 ( ) あります。)"
   [activities.target]
   kanji = "事故があります。"
   hiragana = "じこがあります。"
-  romaji = "jiko gaarimasu."
+  romaji = "jikogaarimasu."
   english = "There is an accident."
 
   [activities.beforeGap]
@@ -252,7 +252,7 @@ prompt = "Select the correct particle for (事故 ( ) あります。)"
   [[activities.choices]]
   id = "n5-91-accident-sniper-choice-0"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = true
   explanation = "が marks the subject of existence."
   feedback = "N/A"
@@ -260,7 +260,7 @@ prompt = "Select the correct particle for (事故 ( ) あります。)"
   [[activities.choices]]
   id = "n5-91-accident-sniper-choice-1"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "を marks the object."
   feedback = "N/A"
@@ -268,7 +268,7 @@ prompt = "Select the correct particle for (事故 ( ) あります。)"
   [[activities.choices]]
   id = "n5-91-accident-sniper-choice-2"
   particle = "は"
-  romaji = "tbd"
+  romaji = "ha"
   isCorrect = false
   explanation = "は marks the topic."
   feedback = "N/A"
@@ -283,7 +283,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "助けてください。"
   hiragana = "たすけてください。"
-  romaji = "tasuke tekudasai."
+  romaji = "tasuketekudasai."
   english = "Please help me."
 
   [[activities.tokens]]
@@ -292,7 +292,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "助けて"
     hiragana = "たすけて"
-    romaji = "tasuke te"
+    romaji = "tasukete"
     english = "help (request)"
 
   [[activities.tokens]]
@@ -352,7 +352,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "事故があります。"
   hiragana = "じこがあります。"
-  romaji = "jiko gaarimasu."
+  romaji = "jikogaarimasu."
   english = "There is an accident."
 
   [[activities.tokens]]
@@ -361,7 +361,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "事故が"
     hiragana = "じこが"
-    romaji = "jiko ga"
+    romaji = "jikoga"
     english = "accident (subject)"
 
   [[activities.tokens]]
@@ -424,7 +424,7 @@ prompt = "Which sentence means (There is an incident)?"
     [activities.options.choice]
     kanji = "事件があります。"
     hiragana = "じけんがあります。"
-    romaji = "jiken gaarimasu."
+    romaji = "jikengaarimasu."
     english = "There is an incident."
 
   [[activities.options]]
@@ -435,7 +435,7 @@ prompt = "Which sentence means (There is an incident)?"
     [activities.options.choice]
     kanji = "事件です。"
     hiragana = "じけんです。"
-    romaji = "jiken desu."
+    romaji = "jikendesu."
     english = "It is an incident."
 
   [[activities.options]]
@@ -446,7 +446,7 @@ prompt = "Which sentence means (There is an incident)?"
     [activities.options.choice]
     kanji = "事件を。"
     hiragana = "じけんを。"
-    romaji = "jiken wo."
+    romaji = "jiken' o."
     english = "Incident (object)."
 
 [[grammarDetails]]
@@ -456,7 +456,7 @@ meaning = "Please (do something) or (give me something)."
   [grammarDetails.example]
   kanji = "警察をお願いします。"
   hiragana = "けいさつをおねがいします。"
-  romaji = "keisatsu woo negai shimasu."
+  romaji = "keisatsu o onegaishimasu."
   english = "Police, please."
 
 [[grammarDetails]]
@@ -466,37 +466,37 @@ meaning = "There is (something)."
   [grammarDetails.example]
   kanji = "事故があります。"
   hiragana = "じこがあります。"
-  romaji = "jiko gaarimasu."
+  romaji = "jikogaarimasu."
   english = "There is an accident."
 
 [[practiceLines]]
 kanji = "警察をお願いします。"
 hiragana = "けいさつをおねがいします。"
-romaji = "keisatsu woo negai shimasu."
+romaji = "keisatsu o onegaishimasu."
 english = "Police, please."
 
 [[practiceLines]]
 kanji = "救急車をお願いします。"
 hiragana = "きゅうきゅうしゃをおねがいします。"
-romaji = "kyuukyuusha woo negai shimasu."
+romaji = "kyuukyuusha o onegaishimasu."
 english = "Ambulance, please."
 
 [[practiceLines]]
 kanji = "火事です。"
 hiragana = "かじです。"
-romaji = "kaji desu."
+romaji = "kajidesu."
 english = "It is a fire."
 
 [[practiceLines]]
 kanji = "事故があります。"
 hiragana = "じこがあります。"
-romaji = "jiko gaarimasu."
+romaji = "jikogaarimasu."
 english = "There is an accident."
 
 [[practiceLines]]
 kanji = "助けてください。"
 hiragana = "たすけてください。"
-romaji = "tasuke tekudasai."
+romaji = "tasuketekudasai."
 english = "Please help me."
 
 [[practiceLines]]
@@ -514,17 +514,17 @@ english = "Where is it?"
 [[practiceLines]]
 kanji = "警察がいます。"
 hiragana = "けいさつがいます。"
-romaji = "keisatsu gaimasu."
+romaji = "keisatsugaimasu."
 english = "The police are here."
 
 [[practiceLines]]
 kanji = "救急車が来ます。"
 hiragana = "きゅうきゅうしゃがきます。"
-romaji = "kyuukyuusha ga kima su."
+romaji = "kyuukyuushagakimasu."
 english = "An ambulance is coming."
 
 [[practiceLines]]
 kanji = "事件があります。"
 hiragana = "じけんがあります。"
-romaji = "jiken gaarimasu."
+romaji = "jikengaarimasu."
 english = "There is an incident."

@@ -20,91 +20,91 @@ culturalNotes = [
 [[vocabulary]]
 kanji = "買い物"
 hiragana = "かいもの"
-romaji = "tbd"
+romaji = "kaimo no"
 english = "shopping"
 
 [[vocabulary]]
 kanji = "買う"
 hiragana = "かう"
-romaji = "tbd"
+romaji = "kau"
 english = "to buy"
 
 [[vocabulary]]
 kanji = "売り物"
 hiragana = "うりもの"
-romaji = "tbd"
+romaji = "urimo no"
 english = "item for sale"
 
 [[vocabulary]]
 kanji = "価格"
 hiragana = "かかく"
-romaji = "tbd"
+romaji = "kakaku"
 english = "price"
 
 [[vocabulary]]
 kanji = "値段"
 hiragana = "ねだん"
-romaji = "tbd"
+romaji = "nedan"
 english = "price"
 
 [[vocabulary]]
 kanji = "サイズ"
 hiragana = "サイズ"
-romaji = "tbd"
+romaji = "saizu"
 english = "size"
 
 [[vocabulary]]
 kanji = "色"
 hiragana = "いろ"
-romaji = "tbd"
+romaji = "iro"
 english = "color"
 
 [[vocabulary]]
 kanji = "布地"
 hiragana = "ぬのじ"
-romaji = "tbd"
+romaji = "nu no ji"
 english = "fabric"
 
 [[vocabulary]]
 kanji = "お試し"
 hiragana = "おためし"
-romaji = "tbd"
+romaji = "otameshi"
 english = "try on"
 
 [[vocabulary]]
 kanji = "お試しに"
 hiragana = "おためしに"
-romaji = "tbd"
+romaji = "otameshini"
 english = "for trying on"
 
 [[vocabulary]]
 kanji = "お試し用"
 hiragana = "おためしよう"
-romaji = "tbd"
+romaji = "otameshiyou"
 english = "for trying on"
 
 [[vocabulary]]
 kanji = "お試し用に"
 hiragana = "おためしように"
-romaji = "tbd"
+romaji = "otameshiyouni"
 english = "for trying on"
 
 [[vocabulary]]
 kanji = "お試し用に"
 hiragana = "おためしように"
-romaji = "tbd"
+romaji = "otameshiyouni"
 english = "for trying on"
 
 [[vocabulary]]
 kanji = "お試し用に"
 hiragana = "おためしように"
-romaji = "tbd"
+romaji = "otameshiyouni"
 english = "for trying on"
 
 [[vocabulary]]
 kanji = "お試し用に"
 hiragana = "おためしように"
-romaji = "tbd"
+romaji = "otameshiyouni"
 english = "for trying on"
 
 [[activities]]
@@ -120,7 +120,7 @@ prompt = 'Choose the sentence that means "After buying, I go home."'
     [activities.options.choice]
     kanji = "買ってから、帰ります。"
     hiragana = "かってから、かえります。"
-    romaji = "tbd"
+    romaji = "kattekara, kaerimasu."
     english = "After buying, I go home."
 
   [[activities.options]]
@@ -131,7 +131,7 @@ prompt = 'Choose the sentence that means "After buying, I go home."'
     [activities.options.choice]
     kanji = "買います。"
     hiragana = "かいます。"
-    romaji = "tbd"
+    romaji = "kaimasu."
     english = "I buy."
 
   [[activities.options]]
@@ -142,7 +142,7 @@ prompt = 'Choose the sentence that means "After buying, I go home."'
     [activities.options.choice]
     kanji = "買って帰ります。"
     hiragana = "かってかえります。"
-    romaji = "tbd"
+    romaji = "kattekaerimasu."
     english = "Buying and going home."
 
 [[activities]]
@@ -155,7 +155,7 @@ feedback = "Perfect! This uses the proper request pattern."
   [activities.target]
   kanji = "価格を教えてください。"
   hiragana = "かかくをおしえてください。"
-  romaji = "tbd"
+  romaji = "kakaku o oshietekudasai."
   english = "Please tell me the price."
 
   [[activities.tokens]]
@@ -164,7 +164,7 @@ feedback = "Perfect! This uses the proper request pattern."
     [activities.tokens.line]
     kanji = "価格を"
     hiragana = "かかくを"
-    romaji = "tbd"
+    romaji = "kakaku o"
     english = "price (object)"
 
   [[activities.tokens]]
@@ -173,7 +173,7 @@ feedback = "Perfect! This uses the proper request pattern."
     [activities.tokens.line]
     kanji = "教えてください"
     hiragana = "おしえてください"
-    romaji = "tbd"
+    romaji = "oshietekudasai"
     english = "please tell me"
 
 [[activities]]
@@ -184,19 +184,19 @@ prompt = "Choose the correct particle for (Price [gap] to tell)."
   [activities.target]
   kanji = "価格を教えてください。"
   hiragana = "かかくをおしえてください。"
-  romaji = "tbd"
+  romaji = "kakaku o oshietekudasai."
   english = "Please tell me the price."
 
   [activities.beforeGap]
   kanji = "価格"
   hiragana = "かかく"
-  romaji = "tbd"
+  romaji = "kakaku"
   english = "price"
 
   [activities.afterGap]
   kanji = "を教えてください。"
   hiragana = "をおしえてください。"
-  romaji = "tbd"
+  romaji = "ooshietekudasai."
   english = "tell me (polite)"
 
   [[activities.choices]]
@@ -236,7 +236,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "買ってから、帰ります。"
     hiragana = "かってから、かえります。"
-    romaji = "katte kara, kaerimasu."
+    romaji = "kattekara, kaerimasu."
     english = "After buying, I go home."
 
     [[activities.nodes.choices]]
@@ -262,7 +262,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "お願いします。"
       hiragana = "おねがいします。"
-      romaji = "onegai shimasu."
+      romaji = "onegaishimasu."
       english = "Please."
 
       [activities.nodes.choices.scoreModifier]
@@ -277,7 +277,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "了解しました。お買い上げありがとうございます。"
     hiragana = "りょうかいしました。おかいあげありがとうごさいます。"
-    romaji = "ryoukai shimashita. okaiage arigatou gozaimasu."
+    romaji = "ryoukaishimashita. okaiagearigatougosaimasu."
     english = "Understood. Thank you for your purchase."
 
 [[activities]]
@@ -293,7 +293,7 @@ prompt = "Which sentence correctly uses ～てから?"
     [activities.options.choice]
     kanji = "買ってから、帰ります。"
     hiragana = "かってから、かえります。"
-    romaji = "tbd"
+    romaji = "kattekara, kaerimasu."
     english = "After buying, I go home."
 
   [[activities.options]]
@@ -304,7 +304,7 @@ prompt = "Which sentence correctly uses ～てから?"
     [activities.options.choice]
     kanji = "買います。"
     hiragana = "かいます。"
-    romaji = "tbd"
+    romaji = "kaimasu."
     english = "I buy."
 
   [[activities.options]]
@@ -315,7 +315,7 @@ prompt = "Which sentence correctly uses ～てから?"
     [activities.options.choice]
     kanji = "買って帰ります。"
     hiragana = "かってかえります。"
-    romaji = "tbd"
+    romaji = "kattekaerimasu."
     english = "Buying and going home."
 
 [[activities]]
@@ -331,7 +331,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "価格を教えてください。"
     hiragana = "かかくをおしえてください。"
-    romaji = "kakaku wo oshiete kudasai."
+    romaji = "kakaku o oshietekudasai."
     english = "Please tell me the price."
 
     [[activities.nodes.choices]]
@@ -342,7 +342,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "サイズを教えてください。"
       hiragana = "サイズをおしえてください。"
-      romaji = "saizu wo oshiete kudasai."
+      romaji = "saizu o oshietekudasai."
       english = "Please tell me the size."
 
       [activities.nodes.choices.scoreModifier]
@@ -357,7 +357,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "色を教えてください。"
       hiragana = "いろをおしえてください。"
-      romaji = "iro wo oshiete kudasai."
+      romaji = "iro o oshietekudasai."
       english = "Please tell me the color."
 
       [activities.nodes.choices.scoreModifier]
@@ -372,7 +372,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "お探しの商品はありますか？"
     hiragana = "おさがしのしょうひんはありますか？"
-    romaji = "osagashi no shouhin wa arimasu ka?"
+    romaji = "osagashi no shouhin wa arimasuka?"
     english = "Do you have the product you're looking for?"
 
 [[activities]]
@@ -385,7 +385,7 @@ feedback = "Perfect! This is the basic form for buying."
   [activities.target]
   kanji = "買います。"
   hiragana = "かいます。"
-  romaji = "tbd"
+  romaji = "kaimasu."
   english = "I buy."
 
   [[activities.tokens]]
@@ -394,7 +394,7 @@ feedback = "Perfect! This is the basic form for buying."
     [activities.tokens.line]
     kanji = "買います"
     hiragana = "かいます"
-    romaji = "tbd"
+    romaji = "kaimasu"
     english = "I buy"
 
 [[activities]]
@@ -405,25 +405,25 @@ prompt = "Match the terms with their descriptions."
   [[activities.passage]]
   kanji = "買ってから、帰ります。"
   hiragana = "かってから、かえります。"
-  romaji = "tbd"
+  romaji = "kattekara, kaerimasu."
   english = "After buying, I go home."
 
   [[activities.passage]]
   kanji = "これも食べてもいいです。"
   hiragana = "これもたべてもいいです。"
-  romaji = "tbd"
+  romaji = "koremotabetemoiidesu."
   english = "It is okay to eat this too."
 
   [[activities.passage]]
   kanji = "食べてはいけません。"
   hiragana = "たべてはいけません。"
-  romaji = "tbd"
+  romaji = "tabete wa ikemasen."
   english = "You must not eat."
 
   [[activities.passage]]
   kanji = "価格を教えてください。"
   hiragana = "かかくをおしえてください。"
-  romaji = "tbd"
+  romaji = "kakaku o oshietekudasai."
   english = "Please tell me the price."
 
   [[activities.questions]]
@@ -433,7 +433,7 @@ prompt = "Match the terms with their descriptions."
     [activities.questions.line]
     kanji = "買ってから、帰ります。"
     hiragana = "かってから、かえります。"
-    romaji = "tbd"
+    romaji = "kattekara, kaerimasu."
     english = "After buying, I go home."
 
     [[activities.questions.options]]
@@ -444,7 +444,7 @@ prompt = "Match the terms with their descriptions."
       [activities.questions.options.choice]
       kanji = "買ってから、帰ります。"
       hiragana = "かってから、かえります。"
-      romaji = "tbd"
+      romaji = "kattekara, kaerimasu."
       english = "After buying, I go home."
 
     [[activities.questions.options]]
@@ -455,7 +455,7 @@ prompt = "Match the terms with their descriptions."
       [activities.questions.options.choice]
       kanji = "これも食べてもいいです。"
       hiragana = "これもたべてもいいです。"
-      romaji = "tbd"
+      romaji = "koremotabetemoiidesu."
       english = "It is okay to eat this too."
 
   [[activities.questions]]
@@ -465,7 +465,7 @@ prompt = "Match the terms with their descriptions."
     [activities.questions.line]
     kanji = "価格を教えてください。"
     hiragana = "かかくをおしえてください。"
-    romaji = "tbd"
+    romaji = "kakaku o oshietekudasai."
     english = "Please tell me the price."
 
     [[activities.questions.options]]
@@ -476,7 +476,7 @@ prompt = "Match the terms with their descriptions."
       [activities.questions.options.choice]
       kanji = "価格を教えてください。"
       hiragana = "かかくをおしえてください。"
-      romaji = "tbd"
+      romaji = "kakaku o oshietekudasai."
       english = "Please tell me the price."
 
     [[activities.questions.options]]
@@ -487,7 +487,7 @@ prompt = "Match the terms with their descriptions."
       [activities.questions.options.choice]
       kanji = "買います。"
       hiragana = "かいます。"
-      romaji = "tbd"
+      romaji = "kaimasu."
       english = "I buy."
 
 [[activities]]
@@ -498,19 +498,19 @@ prompt = "Choose the correct particle for (Size [gap] to tell)."
   [activities.target]
   kanji = "サイズを教えてください。"
   hiragana = "サイズをおしえてください。"
-  romaji = "tbd"
+  romaji = "saizu o oshietekudasai."
   english = "Please tell me the size."
 
   [activities.beforeGap]
   kanji = "サイズ"
   hiragana = "サイズ"
-  romaji = "tbd"
+  romaji = "saizu"
   english = "size"
 
   [activities.afterGap]
   kanji = "を教えてください。"
   hiragana = "をおしえてください。"
-  romaji = "tbd"
+  romaji = "ooshietekudasai."
   english = "tell me (polite)"
 
   [[activities.choices]]
@@ -550,7 +550,7 @@ prompt = "What does 価格を教えてください mean?"
     [activities.options.choice]
     kanji = "価格を教えてください"
     hiragana = "かかくをおしえてください"
-    romaji = "tbd"
+    romaji = "kakaku o oshietekudasai"
     english = "Please tell me the price"
 
   [[activities.options]]
@@ -561,7 +561,7 @@ prompt = "What does 価格を教えてください mean?"
     [activities.options.choice]
     kanji = "買います"
     hiragana = "かいます"
-    romaji = "tbd"
+    romaji = "kaimasu"
     english = "I buy"
 
   [[activities.options]]
@@ -572,7 +572,7 @@ prompt = "What does 価格を教えてください mean?"
     [activities.options.choice]
     kanji = "サイズを教えてください"
     hiragana = "サイズをおしえてください"
-    romaji = "tbd"
+    romaji = "saizu o oshietekudasai"
     english = "Please tell me the size"
 
 [[grammarDetails]]
@@ -582,7 +582,7 @@ meaning = "Used to express that an action is not allowed or forbidden."
   [grammarDetails.example]
   kanji = "食べてはいけません。"
   hiragana = "たべてはいけません。"
-  romaji = "tbd"
+  romaji = "tabete wa ikemasen."
   english = "You must not eat."
 
 [[grammarDetails]]
@@ -592,7 +592,7 @@ meaning = "Indicates permission to do something."
   [grammarDetails.example]
   kanji = "これも食べてもいいです。"
   hiragana = "これもたべてもいいです。"
-  romaji = "tbd"
+  romaji = "koremotabetemoiidesu."
   english = "It is okay to eat this too."
 
 [[grammarDetails]]
@@ -602,131 +602,131 @@ meaning = "Indicates that one action happens after another action."
   [grammarDetails.example]
   kanji = "買ってから、帰ります。"
   hiragana = "かってから、かえります。"
-  romaji = "tbd"
+  romaji = "kattekara, kaerimasu."
   english = "After buying, I go home."
 
 [[practiceLines]]
 kanji = "買ってから、帰ります。"
 hiragana = "かってから、かえります。"
-romaji = "tbd"
+romaji = "kattekara, kaerimasu."
 english = "After buying, I go home."
 
 [[practiceLines]]
 kanji = "これも食べてもいいです。"
 hiragana = "これもたべてもいいです。"
-romaji = "tbd"
+romaji = "koremotabetemoiidesu."
 english = "It is okay to eat this too."
 
 [[practiceLines]]
 kanji = "食べてはいけません。"
 hiragana = "たべてはいけません。"
-romaji = "tbd"
+romaji = "tabete wa ikemasen."
 english = "You must not eat."
 
 [[practiceLines]]
 kanji = "価格を教えてください。"
 hiragana = "かかくをおしえてください。"
-romaji = "tbd"
+romaji = "kakaku o oshietekudasai."
 english = "Please tell me the price."
 
 [[practiceLines]]
 kanji = "サイズを教えてください。"
 hiragana = "サイズをおしえてください。"
-romaji = "tbd"
+romaji = "saizu o oshietekudasai."
 english = "Please tell me the size."
 
 [[practiceLines]]
 kanji = "色を教えてください。"
 hiragana = "いろをおしえてください。"
-romaji = "tbd"
+romaji = "iro o oshietekudasai."
 english = "Please tell me the color."
 
 [[practiceLines]]
 kanji = "お試しにします。"
 hiragana = "おためしにします。"
-romaji = "tbd"
+romaji = "otameshinishimasu."
 english = "I will try on."
 
 [[practiceLines]]
 kanji = "お試し用にします。"
 hiragana = "おためしようにします。"
-romaji = "tbd"
+romaji = "otameshiyounishimasu."
 english = "I will try on."
 
 [[practiceLines]]
 kanji = "お試し用にします。"
 hiragana = "おためしようにします。"
-romaji = "tbd"
+romaji = "otameshiyounishimasu."
 english = "I will try on."
 
 [[practiceLines]]
 kanji = "お試し用にします。"
 hiragana = "おためしようにします。"
-romaji = "tbd"
+romaji = "otameshiyounishimasu."
 english = "I will try on."
 
 [[practiceLines]]
 kanji = "お試し用にします。"
 hiragana = "おためしようにします。"
-romaji = "tbd"
+romaji = "otameshiyounishimasu."
 english = "I will try on."
 
 [[practiceLines]]
 kanji = "お試し用にします。"
 hiragana = "おためしようにします。"
-romaji = "tbd"
+romaji = "otameshiyounishimasu."
 english = "I will try on."
 
 [[practiceLines]]
 kanji = "お試し用にします。"
 hiragana = "おためしようにします。"
-romaji = "tbd"
+romaji = "otameshiyounishimasu."
 english = "I will try on."
 
 [[practiceLines]]
 kanji = "お試し用にします。"
 hiragana = "おためしようにします。"
-romaji = "tbd"
+romaji = "otameshiyounishimasu."
 english = "I will try on."
 
 [[practiceLines]]
 kanji = "お試し用にします。"
 hiragana = "おためしようにします。"
-romaji = "tbd"
+romaji = "otameshiyounishimasu."
 english = "I will try on."
 
 [[practiceLines]]
 kanji = "お試し用にします。"
 hiragana = "おためしようにします。"
-romaji = "tbd"
+romaji = "otameshiyounishimasu."
 english = "I will try on."
 
 [[practiceLines]]
 kanji = "お試し用にします。"
 hiragana = "おためしようにします。"
-romaji = "tbd"
+romaji = "otameshiyounishimasu."
 english = "I will try on."
 
 [[practiceLines]]
 kanji = "お試し用にします。"
 hiragana = "おためしようにします。"
-romaji = "tbd"
+romaji = "otameshiyounishimasu."
 english = "I will try on."
 
 [[practiceLines]]
 kanji = "お試し用にします。"
 hiragana = "おためしようにします。"
-romaji = "tbd"
+romaji = "otameshiyounishimasu."
 english = "I will try on."
 
 [[practiceLines]]
 kanji = "お試し用にします。"
 hiragana = "おためしようにします。"
-romaji = "tbd"
+romaji = "otameshiyounishimasu."
 english = "I will try on."
 
 [[practiceLines]]
 kanji = "お試し用にします。"
 hiragana = "おためしようにします。"
-romaji = "tbd"
+romaji = "otameshiyounishimasu."
 english = "I will try on."

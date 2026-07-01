@@ -1,8 +1,11 @@
 import { useEffect, useState } from 'react'
 import type { ParticleSniperActivity, ParticleSniperChoice } from '@/types/learning'
+import type { TextDisplaySettings } from '@/types/learning'
+import { formatKanaReading } from '@/utils/japaneseText'
 
 interface ParticleSniperProps {
   activity: ParticleSniperActivity
+  display: TextDisplaySettings
   className?: string
 }
 
@@ -16,7 +19,7 @@ function getFeedbackState(choice?: ParticleSniperChoice): FeedbackState {
   return choice.isCorrect ? 'correct' : 'incorrect'
 }
 
-export function ParticleSniper({ activity, className = '' }: ParticleSniperProps) {
+export function ParticleSniper({ activity, display, className = '' }: ParticleSniperProps) {
   const [selectedChoice, setSelectedChoice] = useState<ParticleSniperChoice>()
   const feedbackState = getFeedbackState(selectedChoice)
 
@@ -56,7 +59,9 @@ export function ParticleSniper({ activity, className = '' }: ParticleSniperProps
           <span>{activity.afterGap.kanji}</span>
         </p>
         <p className="mt-3 text-sm text-slate-400">
-          {activity.beforeGap.romaji} {selectedChoice?.romaji ?? '__'} {activity.afterGap.romaji}
+          {formatKanaReading(activity.beforeGap.hiragana, display.kanaScript)}{' '}
+          {selectedChoice?.particle ?? '__'}{' '}
+          {formatKanaReading(activity.afterGap.hiragana, display.kanaScript)}
         </p>
       </div>
 

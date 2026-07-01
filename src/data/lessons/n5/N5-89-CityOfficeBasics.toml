@@ -20,13 +20,13 @@ english = "city office"
 [[vocabulary]]
 kanji = "書きます"
 hiragana = "かきます"
-romaji = "kaki masu"
+romaji = "kakimasu"
 english = "to write"
 
 [[vocabulary]]
 kanji = "書いてください"
 hiragana = "かいてください"
-romaji = "kai tekudasai"
+romaji = "kaitekudasai"
 english = "please write"
 
 [[vocabulary]]
@@ -96,7 +96,7 @@ prompt = "Which one means (Please write your name)?"
     [activities.options.choice]
     kanji = "名前を書いてください。"
     hiragana = "なまえをかいてください。"
-    romaji = "namae wo kai tekudasai."
+    romaji = "namae o kaitekudasai."
     english = "Please write your name."
 
   [[activities.options]]
@@ -107,7 +107,7 @@ prompt = "Which one means (Please write your name)?"
     [activities.options.choice]
     kanji = "名前を書きます。"
     hiragana = "なまえをかきます。"
-    romaji = "namae wo kaki masu."
+    romaji = "namae o kakimasu."
     english = "I will write my name."
 
   [[activities.options]]
@@ -118,7 +118,7 @@ prompt = "Which one means (Please write your name)?"
     [activities.options.choice]
     kanji = "名前があります。"
     hiragana = "なまえがあります。"
-    romaji = "namae gaarimasu."
+    romaji = "namaegaarimasu."
     english = "There is a name."
 
 [[activities]]
@@ -131,7 +131,7 @@ feedback = "Excellent!"
   [activities.target]
   kanji = "住所を書いてください。"
   hiragana = "じゅうしょをかいてください。"
-  romaji = "juusho wo kai tekudasai."
+  romaji = "juusho o kaitekudasai."
   english = "Please write your address."
 
   [[activities.tokens]]
@@ -140,7 +140,7 @@ feedback = "Excellent!"
     [activities.tokens.line]
     kanji = "住所を"
     hiragana = "じゅうしょを"
-    romaji = "juusho wo"
+    romaji = "juusho o"
     english = "address (object marker)"
 
   [[activities.tokens]]
@@ -149,7 +149,7 @@ feedback = "Excellent!"
     [activities.tokens.line]
     kanji = "書いてください。"
     hiragana = "かいてください。"
-    romaji = "kai tekudasai."
+    romaji = "kaitekudasai."
     english = "please write."
 
 [[activities]]
@@ -160,7 +160,7 @@ prompt = "Choose the correct particle for (I will write on paper)."
   [activities.target]
   kanji = "紙に書きます。"
   hiragana = "かみにかきます。"
-  romaji = "kami ni kaki masu."
+  romaji = "kaminikakimasu."
   english = "I will write on paper."
 
   [activities.beforeGap]
@@ -172,13 +172,13 @@ prompt = "Choose the correct particle for (I will write on paper)."
   [activities.afterGap]
   kanji = "書きます。"
   hiragana = "かきます。"
-  romaji = "kaki masu."
+  romaji = "kakimasu."
   english = "write (location marker)"
 
   [[activities.choices]]
   id = "n5-89-p1-0"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = true
   explanation = "に (ni) marks the surface/location of writing."
   feedback = "N/A"
@@ -186,7 +186,7 @@ prompt = "Choose the correct particle for (I will write on paper)."
   [[activities.choices]]
   id = "n5-89-p1-1"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "を (o) marks the object."
   feedback = "N/A"
@@ -194,7 +194,7 @@ prompt = "Choose the correct particle for (I will write on paper)."
   [[activities.choices]]
   id = "n5-89-p1-2"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = false
   explanation = "が (ga) marks the subject."
   feedback = "N/A"
@@ -212,7 +212,7 @@ prompt = "Which one means (Signature, please)?"
     [activities.options.choice]
     kanji = "署名をお願いします。"
     hiragana = "しょめいをおねがいします。"
-    romaji = "shomei woo negai shimasu."
+    romaji = "shomei o onegaishimasu."
     english = "Signature, please."
 
   [[activities.options]]
@@ -223,7 +223,7 @@ prompt = "Which one means (Signature, please)?"
     [activities.options.choice]
     kanji = "署名があります。"
     hiragana = "しょめいがあります。"
-    romaji = "shomei gaarimasu."
+    romaji = "shomeigaarimasu."
     english = "There is a signature."
 
   [[activities.options]]
@@ -234,7 +234,7 @@ prompt = "Which one means (Signature, please)?"
     [activities.options.choice]
     kanji = "署名をします。"
     hiragana = "しょめいをします。"
-    romaji = "shomei woshimasu."
+    romaji = "shomei o shimasu."
     english = "I will do a signature."
 
 [[activities]]
@@ -247,7 +247,7 @@ feedback = "Well done!"
   [activities.target]
   kanji = "役所へ行きます。"
   hiragana = "やくしょへいきます。"
-  romaji = "yakusho he iki masu."
+  romaji = "yakusho e ikimasu."
   english = "I will go to the city office."
 
   [[activities.tokens]]
@@ -256,7 +256,7 @@ feedback = "Well done!"
     [activities.tokens.line]
     kanji = "役所へ"
     hiragana = "やくしょへ"
-    romaji = "yakusho he"
+    romaji = "yakusho e"
     english = "city office (direction marker)"
 
   [[activities.tokens]]
@@ -265,7 +265,7 @@ feedback = "Well done!"
     [activities.tokens.line]
     kanji = "行きます。"
     hiragana = "いきます。"
-    romaji = "iki masu."
+    romaji = "ikimasu."
     english = "to go."
 
 [[activities]]
@@ -276,7 +276,7 @@ prompt = "Choose the correct particle for (I will talk at the counter)."
   [activities.target]
   kanji = "窓口で話します。"
   hiragana = "まどぐちではなします。"
-  romaji = "madoguchi de hanashi masu."
+  romaji = "madoguchide wa nashimasu."
   english = "I will talk at the counter."
 
   [activities.beforeGap]
@@ -288,13 +288,13 @@ prompt = "Choose the correct particle for (I will talk at the counter)."
   [activities.afterGap]
   kanji = "で話します。"
   hiragana = "ではなします。"
-  romaji = "de hanashi masu."
+  romaji = "de wa nashimasu."
   english = "talk (location marker)"
 
   [[activities.choices]]
   id = "n5-89-p2-0"
   particle = "で"
-  romaji = "tbd"
+  romaji = "de"
   isCorrect = true
   explanation = "で (de) marks the place of action."
   feedback = "N/A"
@@ -302,7 +302,7 @@ prompt = "Choose the correct particle for (I will talk at the counter)."
   [[activities.choices]]
   id = "n5-89-p2-1"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = false
   explanation = "に (ni) marks destination."
   feedback = "N/A"
@@ -310,7 +310,7 @@ prompt = "Choose the correct particle for (I will talk at the counter)."
   [[activities.choices]]
   id = "n5-89-p2-2"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "を (o) marks the object."
   feedback = "N/A"
@@ -328,7 +328,7 @@ prompt = "Which one means (I will get a residency certificate)?"
     [activities.options.choice]
     kanji = "住民票をもらいます。"
     hiragana = "じゅうみんひょうをもらいます。"
-    romaji = "juuminhyou womoraimasu."
+    romaji = "juuminhyou o moraimasu."
     english = "I will get a residency certificate."
 
   [[activities.options]]
@@ -339,7 +339,7 @@ prompt = "Which one means (I will get a residency certificate)?"
     [activities.options.choice]
     kanji = "住民票があります。"
     hiragana = "じゅうみんひょうがあります。"
-    romaji = "juuminhyou gaarimasu."
+    romaji = "juuminhyougaarimasu."
     english = "There is a residency certificate."
 
   [[activities.options]]
@@ -350,7 +350,7 @@ prompt = "Which one means (I will get a residency certificate)?"
     [activities.options.choice]
     kanji = "住民票をします。"
     hiragana = "じゅうみんひょうをします。"
-    romaji = "juuminhyou woshimasu."
+    romaji = "juuminhyou o shimasu."
     english = "(Incorrect grammar)"
 
 [[activities]]
@@ -363,7 +363,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "記入してください。"
   hiragana = "きにゅうしてください。"
-  romaji = "kinyuu shitekudasai."
+  romaji = "kinyuushitekudasai."
   english = "Please fill it out."
 
   [[activities.tokens]]
@@ -397,7 +397,7 @@ prompt = "Which one means (Where is the staff?)"
     [activities.options.choice]
     kanji = "職員はどこですか。"
     hiragana = "しょくいんはどこですか。"
-    romaji = "shokuin hadokodesuka."
+    romaji = "shokuin wa dokodesuka."
     english = "Where is the staff?"
 
   [[activities.options]]
@@ -408,7 +408,7 @@ prompt = "Which one means (Where is the staff?)"
     [activities.options.choice]
     kanji = "職員がいます。"
     hiragana = "しょくいんがいます。"
-    romaji = "shokuin gaimasu."
+    romaji = "shokuingaimasu."
     english = "There is staff."
 
   [[activities.options]]
@@ -419,7 +419,7 @@ prompt = "Which one means (Where is the staff?)"
     [activities.options.choice]
     kanji = "職員をします。"
     hiragana = "しょくいんをします。"
-    romaji = "shokuin woshimasu."
+    romaji = "shokuin' o shimasu."
     english = "(Incorrect grammar)"
 
 [[activities]]
@@ -432,7 +432,7 @@ feedback = "Well done!"
   [activities.target]
   kanji = "名前を書きます。"
   hiragana = "なまえをかきます。"
-  romaji = "namae wo kaki masu."
+  romaji = "namae o kakimasu."
   english = "I will write my name."
 
   [[activities.tokens]]
@@ -441,7 +441,7 @@ feedback = "Well done!"
     [activities.tokens.line]
     kanji = "名前を"
     hiragana = "なまえを"
-    romaji = "namae wo"
+    romaji = "namae o"
     english = "name (object marker)"
 
   [[activities.tokens]]
@@ -450,7 +450,7 @@ feedback = "Well done!"
     [activities.tokens.line]
     kanji = "書きます。"
     hiragana = "かきます。"
-    romaji = "kaki masu."
+    romaji = "kakimasu."
     english = "to write."
 
 [[grammarDetails]]
@@ -460,65 +460,65 @@ meaning = "Please write (Noun)."
   [grammarDetails.example]
   kanji = "名前を書いてください。"
   hiragana = "なまえをかいてください。"
-  romaji = "namae wo kai tekudasai."
+  romaji = "namae o kaitekudasai."
   english = "Please write your name."
 
 [[practiceLines]]
 kanji = "名前を書いてください。"
 hiragana = "なまえをかいてください。"
-romaji = "namae wo kai tekudasai."
+romaji = "namae o kaitekudasai."
 english = "Please write your name."
 
 [[practiceLines]]
 kanji = "住所を書いてください。"
 hiragana = "じゅうしょをかいてください。"
-romaji = "juusho wo kai tekudasai."
+romaji = "juusho o kaitekudasai."
 english = "Please write your address."
 
 [[practiceLines]]
 kanji = "役所へ行きます。"
 hiragana = "やくしょへいきます。"
-romaji = "yakusho he iki masu."
+romaji = "yakusho e ikimasu."
 english = "I will go to the city office."
 
 [[practiceLines]]
 kanji = "窓口で話します。"
 hiragana = "まどぐちではなします。"
-romaji = "madoguchi de hanashi masu."
+romaji = "madoguchide wa nashimasu."
 english = "I will talk at the counter."
 
 [[practiceLines]]
 kanji = "紙に書きます。"
 hiragana = "かみにかきます。"
-romaji = "kami ni kaki masu."
+romaji = "kaminikakimasu."
 english = "I will write on paper."
 
 [[practiceLines]]
 kanji = "署名をお願いします。"
 hiragana = "しょめいをおねがいします。"
-romaji = "shomei woo negai shimasu."
+romaji = "shomei o onegaishimasu."
 english = "Signature, please."
 
 [[practiceLines]]
 kanji = "住民票をもらいます。"
 hiragana = "じゅうみんひょうをもらいます。"
-romaji = "juuminhyou womoraimasu."
+romaji = "juuminhyou o moraimasu."
 english = "I will get a residency certificate."
 
 [[practiceLines]]
 kanji = "記入してください。"
 hiragana = "きにゅうしてください。"
-romaji = "kinyuu shitekudasai."
+romaji = "kinyuushitekudasai."
 english = "Please fill it out."
 
 [[practiceLines]]
 kanji = "職員はどこですか。"
 hiragana = "しょくいんはどこですか。"
-romaji = "shokuin hadokodesuka."
+romaji = "shokuin wa dokodesuka."
 english = "Where is the staff?"
 
 [[practiceLines]]
 kanji = "名前を書きます。"
 hiragana = "なまえをかきます。"
-romaji = "namae wo kaki masu."
+romaji = "namae o kakimasu."
 english = "I will write my name."

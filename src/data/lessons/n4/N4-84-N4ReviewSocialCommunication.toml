@@ -16,61 +16,61 @@ grammarPoints = [ "reasons, requests, advice" ]
 [[vocabulary]]
 kanji = "誘う"
 hiragana = "さそう"
-romaji = "tbd"
+romaji = "sasou"
 english = "to invite"
 
 [[vocabulary]]
 kanji = "断る"
 hiragana = "ことわる"
-romaji = "tbd"
+romaji = "kotowaru"
 english = "to decline/refuse"
 
 [[vocabulary]]
 kanji = "謝る"
 hiragana = "あやまる"
-romaji = "tbd"
+romaji = "ayamaru"
 english = "to apologize"
 
 [[vocabulary]]
 kanji = "相談"
 hiragana = "そうだん"
-romaji = "tbd"
+romaji = "soudan"
 english = "consultation/discussion"
 
 [[vocabulary]]
 kanji = "理由"
 hiragana = "りゆう"
-romaji = "tbd"
+romaji = "riyuu"
 english = "reason"
 
 [[vocabulary]]
 kanji = "都合"
 hiragana = "つごう"
-romaji = "tbd"
+romaji = "tsugou"
 english = "convenience/circumstances"
 
 [[vocabulary]]
 kanji = "忙しい"
 hiragana = "いそがしい"
-romaji = "tbd"
+romaji = "isogashii"
 english = "busy"
 
 [[vocabulary]]
 kanji = "助ける"
 hiragana = "たすける"
-romaji = "tbd"
+romaji = "tasukeru"
 english = "to help"
 
 [[vocabulary]]
 kanji = "相談する"
 hiragana = "そうだんする"
-romaji = "tbd"
+romaji = "soudansuru"
 english = "to consult"
 
 [[vocabulary]]
 kanji = "大事"
 hiragana = "だいじ"
-romaji = "tbd"
+romaji = "daiji"
 english = "important"
 
 [[activities]]
@@ -86,7 +86,7 @@ prompt = "Which sentence uses '～ので' to explain a reason?"
     [activities.options.choice]
     kanji = "雨が降るので、行きません。"
     hiragana = "あめがふるので、いきません。"
-    romaji = "tbd"
+    romaji = "amegafuru no de, ikimasen."
     english = "Because it is raining, I won't go."
 
   [[activities.options]]
@@ -97,7 +97,7 @@ prompt = "Which sentence uses '～ので' to explain a reason?"
     [activities.options.choice]
     kanji = "雨が降ります。"
     hiragana = "あめがふります。"
-    romaji = "tbd"
+    romaji = "amegafurimasu."
     english = "It will rain."
 
   [[activities.options]]
@@ -108,7 +108,7 @@ prompt = "Which sentence uses '～ので' to explain a reason?"
     [activities.options.choice]
     kanji = "雨が降ってください。"
     hiragana = "あめがふってください。"
-    romaji = "tbd"
+    romaji = "amegafuttekudasai."
     english = "Please let it rain."
 
 [[activities]]
@@ -121,7 +121,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "手伝ってもらえますか。"
   hiragana = "てつだってもらえますか。"
-  romaji = "tbd"
+  romaji = "tetsudattemoraemasuka."
   english = "Can you help me?"
 
   [[activities.tokens]]
@@ -130,7 +130,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "手伝って"
     hiragana = "てつだって"
-    romaji = "tbd"
+    romaji = "tetsudatte"
     english = "helping (te-form)"
 
   [[activities.tokens]]
@@ -139,7 +139,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "もらえますか。"
     hiragana = "もらえますか。"
-    romaji = "tbd"
+    romaji = "moraemasuka."
     english = "can I receive?"
 
 [[activities]]
@@ -150,19 +150,19 @@ prompt = "Select the correct particle: 'You should go [to] the hospital.'"
   [activities.target]
   kanji = "病院に行ったほうがいいです。"
   hiragana = "びょういんにいったほうがいいです。"
-  romaji = "tbd"
+  romaji = "byouinniittahougaiidesu."
   english = "You should go to the hospital."
 
   [activities.beforeGap]
   kanji = "病院"
   hiragana = "びょういん"
-  romaji = "tbd"
+  romaji = "byouin"
   english = "hospital"
 
   [activities.afterGap]
   kanji = "に行ったほうがいいです。"
   hiragana = "にいったほうがいいです。"
-  romaji = "tbd"
+  romaji = "niittahougaiidesu."
   english = "you should go to."
 
   [[activities.choices]]
@@ -194,7 +194,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "明日、パーティーに行きませんか。"
     hiragana = "あした、ぱーてぃーにいきませんか。"
-    romaji = "ashita , paateii ni iki masenka."
+    romaji = "ashita, paーtiーniikimasenka."
     english = "Why don't you come to the party tomorrow?"
 
     [[activities.nodes.choices]]
@@ -205,7 +205,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "すみません、用事があるので、行けません。"
       hiragana = "すみません、ようじがあるので、いけません。"
-      romaji = "sumimasen , youji gaarunode , ike masen."
+      romaji = "sumimasen, youjigaaru no de, ikemasen."
       english = "Sorry, because I have errands, I cannot go."
 
       [activities.nodes.choices.scoreModifier]
@@ -220,7 +220,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "はい、行きましょう！"
       hiragana = "はい、いきましょう！"
-      romaji = "hai , iki mashou!"
+      romaji = "hai, ikimashou!"
       english = "Yes, let's go!"
 
       [activities.nodes.choices.scoreModifier]
@@ -235,7 +235,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "わかりました。また今度。"
     hiragana = "わかりました。またこんど。"
-    romaji = "wakarimashita. mata kondo."
+    romaji = "wakarimashita. matakondo."
     english = "Understood. Next time."
 
 [[activities]]
@@ -246,13 +246,13 @@ prompt = "Read the reason and answer."
   [[activities.passage]]
   kanji = "用事があるので、明日は行けません。"
   hiragana = "ようじがあるので、あしたはいけません。"
-  romaji = "tbd"
+  romaji = "youjigaaru no de, ashita wa ikemasen."
   english = "Because I have errands, I cannot go tomorrow."
 
   [[activities.passage]]
   kanji = "忙しいので、今日は休みます。"
   hiragana = "いそがしいので、きょうはやすみます。"
-  romaji = "tbd"
+  romaji = "isogashii no de, kyou wa yasumimasu."
   english = "Because I am busy, I will take today off."
 
   [[activities.questions]]
@@ -262,7 +262,7 @@ prompt = "Read the reason and answer."
     [activities.questions.line]
     kanji = "どうして明日は行けませんか。"
     hiragana = "どうしてあしたはいけませんか。"
-    romaji = "tbd"
+    romaji = "doushiteashita wa ikemasenka."
     english = "Why can't they go tomorrow?"
 
     [[activities.questions.options]]
@@ -273,7 +273,7 @@ prompt = "Read the reason and answer."
       [activities.questions.options.choice]
       kanji = "用事がある"
       hiragana = "ようじがある"
-      romaji = "tbd"
+      romaji = "youjigaaru"
       english = "They have errands"
 
     [[activities.questions.options]]
@@ -284,7 +284,7 @@ prompt = "Read the reason and answer."
       [activities.questions.options.choice]
       kanji = "忙しい"
       hiragana = "いそがしい"
-      romaji = "tbd"
+      romaji = "isogashii"
       english = "They are busy"
 
 [[activities]]
@@ -297,7 +297,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "医者に行ったほうがいいです。"
   hiragana = "いしゃにいったほうがいいです。"
-  romaji = "tbd"
+  romaji = "ishaniittahougaiidesu."
   english = "You should go to the doctor."
 
   [[activities.tokens]]
@@ -306,7 +306,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "医者に"
     hiragana = "いしゃに"
-    romaji = "tbd"
+    romaji = "ishani"
     english = "to the doctor"
 
   [[activities.tokens]]
@@ -315,7 +315,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "行ったほうが"
     hiragana = "いったほうが"
-    romaji = "tbd"
+    romaji = "ittahouga"
     english = "[if you] went (advice)"
 
   [[activities.tokens]]
@@ -324,7 +324,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "いいです。"
     hiragana = "いいです。"
-    romaji = "tbd"
+    romaji = "iidesu."
     english = "is good."
 
 [[activities]]
@@ -340,7 +340,7 @@ prompt = "Which sentence is a polite request for help?"
     [activities.options.choice]
     kanji = "教えてもらえますか。"
     hiragana = "おしえてもらえますか。"
-    romaji = "tbd"
+    romaji = "oshietemoraemasuka."
     english = "Can you tell me?"
 
   [[activities.options]]
@@ -351,7 +351,7 @@ prompt = "Which sentence is a polite request for help?"
     [activities.options.choice]
     kanji = "教えてください。"
     hiragana = "おしえてください。"
-    romaji = "tbd"
+    romaji = "oshietekudasai."
     english = "Please tell me."
 
   [[activities.options]]
@@ -362,7 +362,7 @@ prompt = "Which sentence is a polite request for help?"
     [activities.options.choice]
     kanji = "教えることができますか。"
     hiragana = "おしえることができますか。"
-    romaji = "tbd"
+    romaji = "oshierukotogadekimasuka."
     english = "Are you able to tell me?"
 
 [[activities]]
@@ -373,19 +373,19 @@ prompt = "Select the correct particle: 'Please apologize [for] the mistake.'"
   [activities.target]
   kanji = "間違いを謝ってください。"
   hiragana = "まちがいをあやまってください。"
-  romaji = "tbd"
+  romaji = "machigai o ayamattekudasai."
   english = "Please apologize for the mistake."
 
   [activities.beforeGap]
   kanji = "間違い"
   hiragana = "まちがい"
-  romaji = "tbd"
+  romaji = "machigai"
   english = "mistake"
 
   [activities.afterGap]
   kanji = "を謝ってください。"
   hiragana = "をあやまってください。"
-  romaji = "tbd"
+  romaji = "oayamattekudasai."
   english = "please apologize for."
 
   [[activities.choices]]
@@ -414,7 +414,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "都合が悪いです。"
   hiragana = "つごうがわるいです。"
-  romaji = "tbd"
+  romaji = "tsugougawaruidesu."
   english = "It is inconvenient."
 
   [[activities.tokens]]
@@ -423,7 +423,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "都合が"
     hiragana = "つごうが"
-    romaji = "tbd"
+    romaji = "tsugouga"
     english = "convenience (subject)"
 
   [[activities.tokens]]
@@ -432,7 +432,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "悪いです。"
     hiragana = "わるいです。"
-    romaji = "tbd"
+    romaji = "waruidesu."
     english = "is bad."
 
 [[activities]]
@@ -448,7 +448,7 @@ prompt = "Which sentence is an invitation?"
     [activities.options.choice]
     kanji = "一緒に食べませんか。"
     hiragana = "いっしょにたべませんか。"
-    romaji = "tbd"
+    romaji = "isshonitabemasenka."
     english = "Why don't we eat together?"
 
   [[activities.options]]
@@ -459,7 +459,7 @@ prompt = "Which sentence is an invitation?"
     [activities.options.choice]
     kanji = "一緒に食べます。"
     hiragana = "いっしょにたべます。"
-    romaji = "tbd"
+    romaji = "isshonitabemasu."
     english = "I will eat together."
 
   [[activities.options]]
@@ -470,7 +470,7 @@ prompt = "Which sentence is an invitation?"
     [activities.options.choice]
     kanji = "一緒に食べましょう。"
     hiragana = "いっしょにたべましょう。"
-    romaji = "tbd"
+    romaji = "isshonitabemashou."
     english = "Let's eat together."
 
 [[grammarDetails]]
@@ -480,65 +480,65 @@ meaning = "because..., can you..., you should..."
   [grammarDetails.example]
   kanji = "忙しいので、行けません。"
   hiragana = "いそがしいので、いけません。"
-  romaji = "tbd"
+  romaji = "isogashii no de, ikemasen."
   english = "Because I am busy, I cannot go."
 
 [[practiceLines]]
 kanji = "忙しいので、行けません。"
 hiragana = "いそがしいので、いけません。"
-romaji = "tbd"
+romaji = "isogashii no de, ikemasen."
 english = "Because I am busy, I cannot go."
 
 [[practiceLines]]
 kanji = "手伝ってもらえますか。"
 hiragana = "てつだってもらえますか。"
-romaji = "tbd"
+romaji = "tetsudattemoraemasuka."
 english = "Can you help me?"
 
 [[practiceLines]]
 kanji = "病院に行ったほうがいいです。"
 hiragana = "びょういんにいったほうがいいです。"
-romaji = "tbd"
+romaji = "byouinniittahougaiidesu."
 english = "You should go to the hospital."
 
 [[practiceLines]]
 kanji = "用事があるので、断ります。"
 hiragana = "ようじがあるので、ことわります。"
-romaji = "tbd"
+romaji = "youjigaaru no de, kotowarimasu."
 english = "Because I have errands, I will decline."
 
 [[practiceLines]]
 kanji = "相談したいんですが。"
 hiragana = "そうだんしたいんですが。"
-romaji = "tbd"
+romaji = "soudanshitaindesuga."
 english = "I'd like to consult you..."
 
 [[practiceLines]]
 kanji = "謝ってください。"
 hiragana = "あやまってください。"
-romaji = "tbd"
+romaji = "ayamattekudasai."
 english = "Please apologize."
 
 [[practiceLines]]
 kanji = "都合が悪いです。"
 hiragana = "つごうがわるいです。"
-romaji = "tbd"
+romaji = "tsugougawaruidesu."
 english = "It is inconvenient."
 
 [[practiceLines]]
 kanji = "理由を教えてください。"
 hiragana = "りゆうをおしえてください。"
-romaji = "tbd"
+romaji = "riyuu o oshietekudasai."
 english = "Please tell me the reason."
 
 [[practiceLines]]
 kanji = "誘ってもらいました。"
 hiragana = "さそってもらいました。"
-romaji = "tbd"
+romaji = "sasottemoraimashita."
 english = "I was invited."
 
 [[practiceLines]]
 kanji = "早めに連絡したほうがいいです。"
 hiragana = "はやめにれんらくしたほうがいいです。"
-romaji = "tbd"
+romaji = "hayamenirenrakushitahougaiidesu."
 english = "You should contact [them] early."

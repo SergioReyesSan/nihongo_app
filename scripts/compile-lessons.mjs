@@ -20,6 +20,376 @@ function toStringValue(value) {
   return value == null ? '' : String(value)
 }
 
+const punctuationMap = {
+  '。': '.',
+  '、': ',',
+  '！': '!',
+  '？': '?',
+}
+
+const specialExactRomajiEntries = new Set([
+  'こんにちは',
+  'こんばんは',
+  'はじめまして',
+  'この',
+  'その',
+  'あの',
+  'どの',
+])
+
+const digraphMap = new Map([
+  ['きゃ', 'kya'],
+  ['きゅ', 'kyu'],
+  ['きょ', 'kyo'],
+  ['ぎゃ', 'gya'],
+  ['ぎゅ', 'gyu'],
+  ['ぎょ', 'gyo'],
+  ['しゃ', 'sha'],
+  ['しゅ', 'shu'],
+  ['しょ', 'sho'],
+  ['じゃ', 'ja'],
+  ['じゅ', 'ju'],
+  ['じょ', 'jo'],
+  ['ちゃ', 'cha'],
+  ['ちゅ', 'chu'],
+  ['ちょ', 'cho'],
+  ['にゃ', 'nya'],
+  ['にゅ', 'nyu'],
+  ['にょ', 'nyo'],
+  ['ひゃ', 'hya'],
+  ['ひゅ', 'hyu'],
+  ['ひょ', 'hyo'],
+  ['びゃ', 'bya'],
+  ['びゅ', 'byu'],
+  ['びょ', 'byo'],
+  ['ぴゃ', 'pya'],
+  ['ぴゅ', 'pyu'],
+  ['ぴょ', 'pyo'],
+  ['みゃ', 'mya'],
+  ['みゅ', 'myu'],
+  ['みょ', 'myo'],
+  ['りゃ', 'rya'],
+  ['りゅ', 'ryu'],
+  ['りょ', 'ryo'],
+  ['ふぁ', 'fa'],
+  ['ふぃ', 'fi'],
+  ['ふぇ', 'fe'],
+  ['ふぉ', 'fo'],
+  ['てぃ', 'ti'],
+  ['でぃ', 'di'],
+  ['とぅ', 'tu'],
+  ['どぅ', 'du'],
+  ['しぇ', 'she'],
+  ['ちぇ', 'che'],
+  ['じぇ', 'je'],
+  ['うぃ', 'wi'],
+  ['うぇ', 'we'],
+  ['うぉ', 'wo'],
+  ['ゔぁ', 'va'],
+  ['ゔぃ', 'vi'],
+  ['ゔぇ', 've'],
+  ['ゔぉ', 'vo'],
+  ['ゔゅ', 'vyu'],
+  ['くぁ', 'kwa'],
+  ['くぃ', 'kwi'],
+  ['くぇ', 'kwe'],
+  ['くぉ', 'kwo'],
+  ['ぐぁ', 'gwa'],
+  ['ぐぃ', 'gwi'],
+  ['ぐぇ', 'gwe'],
+  ['ぐぉ', 'gwo'],
+])
+
+const kanaMap = new Map([
+  ['あ', 'a'],
+  ['い', 'i'],
+  ['う', 'u'],
+  ['え', 'e'],
+  ['お', 'o'],
+  ['か', 'ka'],
+  ['き', 'ki'],
+  ['く', 'ku'],
+  ['け', 'ke'],
+  ['こ', 'ko'],
+  ['さ', 'sa'],
+  ['し', 'shi'],
+  ['す', 'su'],
+  ['せ', 'se'],
+  ['そ', 'so'],
+  ['た', 'ta'],
+  ['ち', 'chi'],
+  ['つ', 'tsu'],
+  ['て', 'te'],
+  ['と', 'to'],
+  ['な', 'na'],
+  ['に', 'ni'],
+  ['ぬ', 'nu'],
+  ['ね', 'ne'],
+  ['の', 'no'],
+  ['は', 'ha'],
+  ['ひ', 'hi'],
+  ['ふ', 'fu'],
+  ['へ', 'he'],
+  ['ほ', 'ho'],
+  ['ま', 'ma'],
+  ['み', 'mi'],
+  ['む', 'mu'],
+  ['め', 'me'],
+  ['も', 'mo'],
+  ['や', 'ya'],
+  ['ゆ', 'yu'],
+  ['よ', 'yo'],
+  ['ら', 'ra'],
+  ['り', 'ri'],
+  ['る', 'ru'],
+  ['れ', 're'],
+  ['ろ', 'ro'],
+  ['わ', 'wa'],
+  ['ゐ', 'wi'],
+  ['ゑ', 'we'],
+  ['を', 'o'],
+  ['ん', 'n'],
+  ['が', 'ga'],
+  ['ぎ', 'gi'],
+  ['ぐ', 'gu'],
+  ['げ', 'ge'],
+  ['ご', 'go'],
+  ['ざ', 'za'],
+  ['じ', 'ji'],
+  ['ず', 'zu'],
+  ['ぜ', 'ze'],
+  ['ぞ', 'zo'],
+  ['だ', 'da'],
+  ['ぢ', 'ji'],
+  ['づ', 'zu'],
+  ['で', 'de'],
+  ['ど', 'do'],
+  ['ば', 'ba'],
+  ['び', 'bi'],
+  ['ぶ', 'bu'],
+  ['べ', 'be'],
+  ['ぼ', 'bo'],
+  ['ぱ', 'pa'],
+  ['ぴ', 'pi'],
+  ['ぷ', 'pu'],
+  ['ぺ', 'pe'],
+  ['ぽ', 'po'],
+  ['ぁ', 'a'],
+  ['ぃ', 'i'],
+  ['ぅ', 'u'],
+  ['ぇ', 'e'],
+  ['ぉ', 'o'],
+  ['ゃ', 'ya'],
+  ['ゅ', 'yu'],
+  ['ょ', 'yo'],
+  ['ゎ', 'wa'],
+  ['ゔ', 'vu'],
+])
+
+function normalizeKanaString(text) {
+  return toStringValue(text)
+    .normalize('NFKC')
+    .replace(/[\u30a1-\u30f6]/g, (char) => String.fromCharCode(char.charCodeAt(0) - 0x60))
+    .replace(/ー/g, 'ー')
+}
+
+function isSeparator(char) {
+  return char === ' ' || char === '\n' || char === '\r' || char === '\t'
+}
+
+function isPunctuation(char) {
+  return Object.prototype.hasOwnProperty.call(punctuationMap, char)
+}
+
+function isKanaChar(char) {
+  return /[ぁ-ゖゝゞゟ゠-ヿ]/u.test(char) || char === 'ー'
+}
+
+function joinRomajiTokens(tokens) {
+  let output = ''
+
+  for (const token of tokens) {
+    if (!token) continue
+
+    if (token === '.' || token === ',' || token === '!' || token === '?') {
+      output = output.trimEnd()
+      output += token
+      output += ' '
+      continue
+    }
+
+    output += `${token} `
+  }
+
+  return output.trim()
+}
+
+function romanizeKanaChunk(chunk, { splitParticles }) {
+  const input = normalizeKanaString(chunk)
+  const tokens = []
+  let current = ''
+  let geminateNext = false
+  let i = 0
+
+  const flush = () => {
+    if (current) {
+      tokens.push(current)
+      current = ''
+    }
+  }
+
+  const isParticleStart = (index, char) => {
+    if (!splitParticles) return false
+    if (index === 0) return false
+    const prev = input[index - 1]
+    if (isSeparator(prev) || isPunctuation(prev)) return false
+    if (char === 'の') {
+      const prevPrev = input[index - 1]
+      if ('こそあど'.includes(prevPrev)) return false
+    }
+    return char === 'は' || char === 'へ' || char === 'を' || char === 'の'
+  }
+
+  while (i < input.length) {
+    const char = input[i]
+
+    if (isSeparator(char)) {
+      flush()
+      i += 1
+      continue
+    }
+
+    if (isPunctuation(char)) {
+      flush()
+      tokens.push(punctuationMap[char])
+      i += 1
+      continue
+    }
+
+    if (char === 'っ') {
+      geminateNext = true
+      i += 1
+      continue
+    }
+
+    if (isParticleStart(i, char)) {
+      flush()
+      const particleRomaji = {
+        は: 'wa',
+        へ: 'e',
+        を: 'o',
+        の: 'no',
+      }[char]
+      tokens.push(particleRomaji)
+      i += 1
+      continue
+    }
+
+    if (char === 'ん') {
+      const next = input[i + 1] ?? ''
+      const nextPair = next ? input.slice(i + 1, i + 3) : ''
+      const nextRomaji = digraphMap.get(nextPair) ?? kanaMap.get(next) ?? ''
+      const needsApostrophe = /^[aiueoy]/.test(nextRomaji)
+      current += needsApostrophe ? "n'" : 'n'
+      i += 1
+      continue
+    }
+
+    const pair = input.slice(i, i + 2)
+    const pairRomaji = digraphMap.get(pair)
+    if (pairRomaji) {
+      current += geminateNext ? pairRomaji[0] + pairRomaji : pairRomaji
+      geminateNext = false
+      i += 2
+      continue
+    }
+
+    const singleRomaji = kanaMap.get(char)
+    if (singleRomaji) {
+      const nextChar = input[i + 1] ?? ''
+      if (char === 'ー') {
+        const lastVowel = current.match(/[aeiou]$/)?.[0]
+        if (lastVowel) {
+          current += lastVowel
+        }
+      } else {
+        current += geminateNext ? singleRomaji[0] + singleRomaji : singleRomaji
+        geminateNext = false
+      }
+      i += 1
+      continue
+    }
+
+    current += char
+    i += 1
+  }
+
+  flush()
+  return joinRomajiTokens(tokens.concat(current ? [current] : []))
+}
+
+function collectRomanizationEntries(lesson) {
+  return [...specialExactRomajiEntries]
+    .map((text) => ({ text, splitParticles: false }))
+    .sort((a, b) => b.text.length - a.text.length)
+}
+
+function romanizeText(text, entries) {
+  const input = normalizeKanaString(text)
+  if (!input) return ''
+
+  const tokens = []
+  let i = 0
+
+  while (i < input.length) {
+    const char = input[i]
+
+    if (isSeparator(char)) {
+      i += 1
+      continue
+    }
+
+    if (isPunctuation(char)) {
+      tokens.push(punctuationMap[char])
+      i += 1
+      continue
+    }
+
+    let matched = null
+    for (const entry of entries) {
+      if (input.startsWith(entry.text, i)) {
+        matched = entry
+        break
+      }
+    }
+
+    if (matched) {
+      tokens.push(romanizeKanaChunk(matched.text, { splitParticles: matched.splitParticles }))
+      i += matched.text.length
+      continue
+    }
+
+    const remaining = input.slice(i)
+    const nextPunctuationIndex = [...remaining].findIndex((segmentChar) => isSeparator(segmentChar) || isPunctuation(segmentChar))
+    const chunk = nextPunctuationIndex === -1 ? remaining : remaining.slice(0, nextPunctuationIndex)
+    tokens.push(romanizeKanaChunk(chunk, { splitParticles: true }))
+    i += chunk.length
+  }
+
+  return joinRomajiTokens(tokens)
+}
+
+function toRomajiValue(value, entries) {
+  const source = isObject(value) ? value : {}
+
+  return {
+    kanji: toStringValue(source.kanji),
+    hiragana: toStringValue(source.hiragana),
+    romaji: romanizeText(source.hiragana, entries),
+    english: toStringValue(source.english),
+  }
+}
+
 function normalizeLevelValue(value, fallbackLevel) {
   const upper = toStringValue(value).toUpperCase()
   if (['N5', 'N4', 'N3', 'N2', 'N1'].includes(upper)) return upper
@@ -51,22 +421,15 @@ function inferActivityType(activity) {
   return 'multiple_choice'
 }
 
-function toMatrixLine(value) {
-  const source = isObject(value) ? value : {}
-
-  return {
-    kanji: toStringValue(source.kanji),
-    hiragana: toStringValue(source.hiragana),
-    romaji: toStringValue(source.romaji),
-    english: toStringValue(source.english),
-  }
+function toMatrixLine(value, entries) {
+  return toRomajiValue(value, entries)
 }
 
-function normalizeSentenceBuilderActivity(activity) {
+function normalizeSentenceBuilderActivity(activity, entries) {
   const tokens = Array.isArray(activity.tokens)
     ? activity.tokens.map((token) => ({
         id: toStringValue(token.id),
-        line: toMatrixLine(token.line),
+        line: toMatrixLine(token.line, entries),
       }))
     : []
 
@@ -74,7 +437,7 @@ function normalizeSentenceBuilderActivity(activity) {
     id: toStringValue(activity.id),
     type: 'sentence_builder',
     prompt: toStringValue(activity.prompt),
-    target: toMatrixLine(activity.target),
+    target: toMatrixLine(activity.target, entries),
     tokens,
     solutionTokenIds: Array.isArray(activity.solutionTokenIds)
       ? activity.solutionTokenIds.map(toStringValue)
@@ -83,12 +446,15 @@ function normalizeSentenceBuilderActivity(activity) {
   }
 }
 
-function normalizeParticleSniperActivity(activity) {
+function normalizeParticleSniperActivity(activity, entries) {
   const choices = Array.isArray(activity.choices)
     ? activity.choices.map((choice) => ({
         id: toStringValue(choice.id),
         particle: toStringValue(choice.particle),
-        romaji: toStringValue(choice.romaji),
+        romaji:
+          toStringValue(choice.romaji).trim().toLowerCase() === 'tbd'
+            ? romanizeText(choice.particle, entries)
+            : toStringValue(choice.romaji),
         isCorrect: Boolean(choice.isCorrect),
         explanation: toStringValue(choice.explanation),
         feedback: toStringValue(choice.feedback),
@@ -99,18 +465,18 @@ function normalizeParticleSniperActivity(activity) {
     id: toStringValue(activity.id),
     type: 'particle_sniper',
     prompt: toStringValue(activity.prompt),
-    target: toMatrixLine(activity.target),
-    beforeGap: toMatrixLine(activity.beforeGap),
-    afterGap: toMatrixLine(activity.afterGap),
+    target: toMatrixLine(activity.target, entries),
+    beforeGap: toMatrixLine(activity.beforeGap, entries),
+    afterGap: toMatrixLine(activity.afterGap, entries),
     choices,
   }
 }
 
-function normalizeMultipleChoiceActivity(activity) {
+function normalizeMultipleChoiceActivity(activity, entries) {
   const options = Array.isArray(activity.options)
     ? activity.options.map((option) => ({
         id: toStringValue(option.id),
-        choice: toMatrixLine(option.choice),
+        choice: toMatrixLine(option.choice, entries),
         isCorrect: Boolean(option.isCorrect),
         feedback: toStringValue(option.feedback),
       }))
@@ -124,24 +490,24 @@ function normalizeMultipleChoiceActivity(activity) {
   }
 
   if (activity.listeningCue) {
-    normalized.listeningCue = toMatrixLine(activity.listeningCue)
+    normalized.listeningCue = toMatrixLine(activity.listeningCue, entries)
   }
 
   return normalized
 }
 
-function normalizeDialogueBranchActivity(activity) {
+function normalizeDialogueBranchActivity(activity, entries) {
   const nodes = Array.isArray(activity.nodes)
     ? activity.nodes.map((node) => ({
         id: toStringValue(node.id),
         speaker: toStringValue(node.speaker),
-        line: toMatrixLine(node.line),
+        line: toMatrixLine(node.line, entries),
         choices: Array.isArray(node.choices)
           ? node.choices.map((choice) => ({
               id: toStringValue(choice.id),
               feedback: toStringValue(choice.feedback),
               ...(choice.nextNodeId == null ? {} : { nextNodeId: toStringValue(choice.nextNodeId) }),
-              response: toMatrixLine(choice.response),
+              response: toMatrixLine(choice.response, entries),
               scoreModifier: {
                 hearts: Number.isFinite(choice.scoreModifier?.hearts) ? choice.scoreModifier.hearts : 0,
                 xp: Number.isFinite(choice.scoreModifier?.xp) ? choice.scoreModifier.xp : 0,
@@ -160,16 +526,16 @@ function normalizeDialogueBranchActivity(activity) {
   }
 }
 
-function normalizeReadingMatrixActivity(activity) {
+function normalizeReadingMatrixActivity(activity, entries) {
   const questions = Array.isArray(activity.questions)
     ? activity.questions.map((question) => ({
         id: toStringValue(question.id),
-        line: toMatrixLine(question.line),
+        line: toMatrixLine(question.line, entries),
         prompt: toStringValue(question.prompt),
         options: Array.isArray(question.options)
           ? question.options.map((option) => ({
               id: toStringValue(option.id),
-              choice: toMatrixLine(option.choice),
+              choice: toMatrixLine(option.choice, entries),
               isCorrect: Boolean(option.isCorrect),
               feedback: toStringValue(option.feedback),
             }))
@@ -181,23 +547,23 @@ function normalizeReadingMatrixActivity(activity) {
     id: toStringValue(activity.id),
     type: 'reading_matrix',
     prompt: toStringValue(activity.prompt),
-    passage: Array.isArray(activity.passage) ? activity.passage.map(toMatrixLine) : [],
+    passage: Array.isArray(activity.passage) ? activity.passage.map((line) => toMatrixLine(line, entries)) : [],
     questions,
   }
 }
 
-function normalizeActivity(activity) {
+function normalizeActivity(activity, entries) {
   switch (inferActivityType(activity)) {
     case 'sentence_builder':
-      return normalizeSentenceBuilderActivity(activity)
+      return normalizeSentenceBuilderActivity(activity, entries)
     case 'particle_sniper':
-      return normalizeParticleSniperActivity(activity)
+      return normalizeParticleSniperActivity(activity, entries)
     case 'multiple_choice':
-      return normalizeMultipleChoiceActivity(activity)
+      return normalizeMultipleChoiceActivity(activity, entries)
     case 'dialogue_branch':
-      return normalizeDialogueBranchActivity(activity)
+      return normalizeDialogueBranchActivity(activity, entries)
     case 'reading_matrix':
-      return normalizeReadingMatrixActivity(activity)
+      return normalizeReadingMatrixActivity(activity, entries)
     default:
       return {
         id: toStringValue(activity?.id),
@@ -208,12 +574,13 @@ function normalizeActivity(activity) {
 }
 
 function normalizeLesson(lesson, fallbackLevel) {
+  const entries = collectRomanizationEntries(lesson)
   const normalized = {
     id: toStringValue(lesson.id),
     level: normalizeLevelValue(lesson.level, fallbackLevel),
     title: toStringValue(lesson.title),
-    vocabulary: Array.isArray(lesson.vocabulary) ? lesson.vocabulary.map(toMatrixLine) : [],
-    activities: Array.isArray(lesson.activities) ? lesson.activities.map(normalizeActivity) : [],
+    vocabulary: Array.isArray(lesson.vocabulary) ? lesson.vocabulary.map((line) => toMatrixLine(line, entries)) : [],
+    activities: Array.isArray(lesson.activities) ? lesson.activities.map((activity) => normalizeActivity(activity, entries)) : [],
   }
 
   if (lesson.scenario) normalized.scenario = toStringValue(lesson.scenario)
@@ -227,14 +594,14 @@ function normalizeLesson(lesson, fallbackLevel) {
     normalized.grammarDetails = lesson.grammarDetails.map((detail) => ({
       pattern: toStringValue(detail.pattern),
       meaning: toStringValue(detail.meaning),
-      example: toMatrixLine(detail.example),
+      example: toMatrixLine(detail.example, entries),
     }))
   }
   if (Array.isArray(lesson.grammarPoints) && lesson.grammarPoints.length > 0) {
     normalized.grammarPoints = lesson.grammarPoints.map(toStringValue)
   }
   if (Array.isArray(lesson.practiceLines) && lesson.practiceLines.length > 0) {
-    normalized.practiceLines = lesson.practiceLines.map(toMatrixLine)
+    normalized.practiceLines = lesson.practiceLines.map((line) => toMatrixLine(line, entries))
   }
 
   return normalized

@@ -15,73 +15,73 @@ grammarPoints = [ "～てあります" ]
 [[vocabulary]]
 kanji = "注文"
 hiragana = "ちゅうもん"
-romaji = "tbd"
+romaji = "chuumon"
 english = "order"
 
 [[vocabulary]]
 kanji = "配送"
 hiragana = "はいそう"
-romaji = "tbd"
+romaji = "haisou"
 english = "delivery"
 
 [[vocabulary]]
 kanji = "返品"
 hiragana = "へんぴん"
-romaji = "tbd"
+romaji = "henpin"
 english = "return"
 
 [[vocabulary]]
 kanji = "支払い"
 hiragana = "しはらい"
-romaji = "tbd"
+romaji = "shi wa rai"
 english = "payment"
 
 [[vocabulary]]
 kanji = "届く"
 hiragana = "とどく"
-romaji = "tbd"
+romaji = "todoku"
 english = "to arrive"
 
 [[vocabulary]]
 kanji = "選ぶ"
 hiragana = "えらぶ"
-romaji = "tbd"
+romaji = "erabu"
 english = "to choose"
 
 [[vocabulary]]
 kanji = "確認"
 hiragana = "かくにん"
-romaji = "tbd"
+romaji = "kakunin"
 english = "confirmation"
 
 [[vocabulary]]
 kanji = "送る"
 hiragana = "おくる"
-romaji = "tbd"
+romaji = "okuru"
 english = "to send"
 
 [[vocabulary]]
 kanji = "買う"
 hiragana = "かう"
-romaji = "tbd"
+romaji = "kau"
 english = "to buy"
 
 [[vocabulary]]
 kanji = "書く"
 hiragana = "かく"
-romaji = "tbd"
+romaji = "kaku"
 english = "to write"
 
 [[vocabulary]]
 kanji = "入れる"
 hiragana = "いれる"
-romaji = "tbd"
+romaji = "ireru"
 english = "to put in"
 
 [[vocabulary]]
 kanji = "準備"
 hiragana = "じゅんび"
-romaji = "tbd"
+romaji = "junbi"
 english = "preparation"
 
 [[activities]]
@@ -94,7 +94,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "注文してあります。"
   hiragana = "ちゅうもんしてあります。"
-  romaji = "tbd"
+  romaji = "chuumonshitearimasu."
   english = "The order has been made."
 
   [[activities.tokens]]
@@ -103,7 +103,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "注文して"
     hiragana = "ちゅうもんして"
-    romaji = "tbd"
+    romaji = "chuumonshite"
     english = "having ordered"
 
   [[activities.tokens]]
@@ -112,7 +112,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "あります。"
     hiragana = "あります。"
-    romaji = "tbd"
+    romaji = "arimasu."
     english = "it exists/is."
 
 [[activities]]
@@ -128,7 +128,7 @@ prompt = "Which sentence means 'The address is written'?"
     [activities.options.choice]
     kanji = "住所が書いてあります。"
     hiragana = "じゅうしょがかいてあります。"
-    romaji = "tbd"
+    romaji = "juushogakaitearimasu."
     english = "The address is written."
 
   [[activities.options]]
@@ -139,7 +139,7 @@ prompt = "Which sentence means 'The address is written'?"
     [activities.options.choice]
     kanji = "住所を書きます。"
     hiragana = "じゅうしょをかきます。"
-    romaji = "tbd"
+    romaji = "juusho o kakimasu."
     english = "I will write the address."
 
   [[activities.options]]
@@ -150,7 +150,7 @@ prompt = "Which sentence means 'The address is written'?"
     [activities.options.choice]
     kanji = "住所が書きました。"
     hiragana = "じゅうしょがかきました。"
-    romaji = "tbd"
+    romaji = "juushogakakimashita."
     english = "The address wrote."
 
 [[activities]]
@@ -161,25 +161,25 @@ prompt = "Select the correct particle: 'The package [has been] sent.'"
   [activities.target]
   kanji = "荷物が送ってあります。"
   hiragana = "にもつがおくってあります。"
-  romaji = "tbd"
+  romaji = "nimotsugaokuttearimasu."
   english = "The package has been sent."
 
   [activities.beforeGap]
   kanji = "荷物"
   hiragana = "にもつ"
-  romaji = "tbd"
+  romaji = "nimotsu"
   english = "package"
 
   [activities.afterGap]
   kanji = "送ってあります。"
   hiragana = "おくってあります。"
-  romaji = "tbd"
+  romaji = "okuttearimasu."
   english = "has been sent."
 
   [[activities.choices]]
   id = "n4-78-sniper-0"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = true
   explanation = "Correct! が marks the subject of the state."
   feedback = "Correct!"
@@ -187,7 +187,7 @@ prompt = "Select the correct particle: 'The package [has been] sent.'"
   [[activities.choices]]
   id = "n4-78-sniper-1"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "を marks an object of an active verb."
   feedback = "Try again."
@@ -205,7 +205,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "商品は準備してありますか。"
     hiragana = "しょうひんはじゅんびしてありますか。"
-    romaji = "shouhin ha junbi shitearimasuka."
+    romaji = "shouhin wa junbishitearimasuka."
     english = "Are the products prepared?"
 
     [[activities.nodes.choices]]
@@ -216,7 +216,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "はい、準備してあります。"
       hiragana = "はい、じゅんびしてあります。"
-      romaji = "hai , junbi shitearimasu."
+      romaji = "hai, junbishitearimasu."
       english = "Yes, they are prepared."
 
       [activities.nodes.choices.scoreModifier]
@@ -231,7 +231,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "いいえ、まだです。"
       hiragana = "いいえ、まだです。"
-      romaji = "iie , madadesu."
+      romaji = "iie, madadesu."
       english = "No, not yet."
 
       [activities.nodes.choices.scoreModifier]
@@ -246,7 +246,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "少々お待ちください。"
     hiragana = "しょうしょうおまちください。"
-    romaji = "shoushou o machi kudasai."
+    romaji = "shoushouomachikudasai."
     english = "Please wait a moment."
 
 [[activities]]
@@ -257,13 +257,13 @@ prompt = "Read the order status and answer."
   [[activities.passage]]
   kanji = "注文は確認してあります。"
   hiragana = "ちゅうもんはかくにんしてあります。"
-  romaji = "tbd"
+  romaji = "chuumon wa kakuninshitearimasu."
   english = "The order has been confirmed."
 
   [[activities.passage]]
   kanji = "住所は入力してあります。"
   hiragana = "じゅうしょはにゅうりょくしてあります。"
-  romaji = "tbd"
+  romaji = "juusho wa nyuuryokushitearimasu."
   english = "The address has been entered."
 
   [[activities.questions]]
@@ -273,7 +273,7 @@ prompt = "Read the order status and answer."
     [activities.questions.line]
     kanji = "何が確認してありますか。"
     hiragana = "なにがかくにんしてありますか。"
-    romaji = "tbd"
+    romaji = "nanigakakuninshitearimasuka."
     english = "What has been confirmed?"
 
     [[activities.questions.options]]
@@ -284,7 +284,7 @@ prompt = "Read the order status and answer."
       [activities.questions.options.choice]
       kanji = "注文"
       hiragana = "ちゅうもん"
-      romaji = "tbd"
+      romaji = "chuumon"
       english = "The order"
 
     [[activities.questions.options]]
@@ -295,7 +295,7 @@ prompt = "Read the order status and answer."
       [activities.questions.options.choice]
       kanji = "住所"
       hiragana = "じゅうしょ"
-      romaji = "tbd"
+      romaji = "juusho"
       english = "The address"
 
 [[activities]]
@@ -308,7 +308,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "品物がカートに入れてあります。"
   hiragana = "しなものがかーとにいれてあります。"
-  romaji = "tbd"
+  romaji = "shinamo no gakaーtoniiretearimasu."
   english = "The item has been put in the cart."
 
   [[activities.tokens]]
@@ -317,7 +317,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "品物が"
     hiragana = "しなものが"
-    romaji = "tbd"
+    romaji = "shinamo no ga"
     english = "the item (subject)"
 
   [[activities.tokens]]
@@ -326,7 +326,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "カートに"
     hiragana = "かーとに"
-    romaji = "tbd"
+    romaji = "kaーtoni"
     english = "in the cart"
 
   [[activities.tokens]]
@@ -335,7 +335,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "入れてあります。"
     hiragana = "いれてあります。"
-    romaji = "tbd"
+    romaji = "iretearimasu."
     english = "has been put."
 
 [[activities]]
@@ -351,7 +351,7 @@ prompt = "Which sentence means 'The name is written on the package'?"
     [activities.options.choice]
     kanji = "名前が書いてあります。"
     hiragana = "なまえがかいてあります。"
-    romaji = "tbd"
+    romaji = "namaegakaitearimasu."
     english = "The name is written."
 
   [[activities.options]]
@@ -362,7 +362,7 @@ prompt = "Which sentence means 'The name is written on the package'?"
     [activities.options.choice]
     kanji = "名前を書きました。"
     hiragana = "なまえをかきました。"
-    romaji = "tbd"
+    romaji = "namae o kakimashita."
     english = "I wrote the name."
 
   [[activities.options]]
@@ -373,7 +373,7 @@ prompt = "Which sentence means 'The name is written on the package'?"
     [activities.options.choice]
     kanji = "名前は書きます。"
     hiragana = "なまえはかきます。"
-    romaji = "tbd"
+    romaji = "namae wa kakimasu."
     english = "I will write the name."
 
 [[activities]]
@@ -386,7 +386,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "メールが送ってあります。"
   hiragana = "めーるがおくってあります。"
-  romaji = "tbd"
+  romaji = "meーrugaokuttearimasu."
   english = "The email has been sent."
 
   [[activities.tokens]]
@@ -395,7 +395,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "メールが"
     hiragana = "めーるが"
-    romaji = "tbd"
+    romaji = "meーruga"
     english = "the email (subject)"
 
   [[activities.tokens]]
@@ -404,7 +404,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "送ってあります。"
     hiragana = "おくってあります。"
-    romaji = "tbd"
+    romaji = "okuttearimasu."
     english = "has been sent."
 
 [[activities]]
@@ -415,25 +415,25 @@ prompt = "Select the correct particle: 'The package [has been] sent.'"
   [activities.target]
   kanji = "住所が入力してあります。"
   hiragana = "じゅうしょがにゅうりょくしてあります。"
-  romaji = "tbd"
+  romaji = "juushoganyuuryokushitearimasu."
   english = "The address has been entered."
 
   [activities.beforeGap]
   kanji = "住所"
   hiragana = "じゅうしょ"
-  romaji = "tbd"
+  romaji = "juusho"
   english = "address"
 
   [activities.afterGap]
   kanji = "入力してあります。"
   hiragana = "にゅうりょくしてあります。"
-  romaji = "tbd"
+  romaji = "nyuuryokushitearimasu."
   english = "has been entered."
 
   [[activities.choices]]
   id = "n4-78-sniper-0"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = true
   explanation = "Correct! が marks the subject."
   feedback = "Correct!"
@@ -441,7 +441,7 @@ prompt = "Select the correct particle: 'The package [has been] sent.'"
   [[activities.choices]]
   id = "n4-78-sniper-1"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "を is used for the object of an action."
   feedback = "Try again."
@@ -459,7 +459,7 @@ prompt = "Which sentence means 'Is the money already put in?'"
     [activities.options.choice]
     kanji = "お金が入れられてありますか。"
     hiragana = "おかねがいれられてありますか。"
-    romaji = "tbd"
+    romaji = "okanegaireraretearimasuka."
     english = "Has the money been put in?"
 
   [[activities.options]]
@@ -470,7 +470,7 @@ prompt = "Which sentence means 'Is the money already put in?'"
     [activities.options.choice]
     kanji = "お金を入れましたか。"
     hiragana = "おかねをいれましたか。"
-    romaji = "tbd"
+    romaji = "okane o iremashitaka."
     english = "Did you put the money in?"
 
   [[activities.options]]
@@ -481,7 +481,7 @@ prompt = "Which sentence means 'Is the money already put in?'"
     [activities.options.choice]
     kanji = "お金がありますか。"
     hiragana = "おかねがありますか。"
-    romaji = "tbd"
+    romaji = "okanegaarimasuka."
     english = "Is there money?"
 
 [[grammarDetails]]
@@ -491,65 +491,65 @@ meaning = "Something has been done (and the state remains)"
   [grammarDetails.example]
   kanji = "住所が書いてあります。"
   hiragana = "じゅうしょがかいてあります。"
-  romaji = "tbd"
+  romaji = "juushogakaitearimasu."
   english = "The address is written."
 
 [[practiceLines]]
 kanji = "注文してあります。"
 hiragana = "ちゅうもんしてあります。"
-romaji = "tbd"
+romaji = "chuumonshitearimasu."
 english = "The order has been made."
 
 [[practiceLines]]
 kanji = "住所が書いてあります。"
 hiragana = "じゅうしょがかいてあります。"
-romaji = "tbd"
+romaji = "juushogakaitearimasu."
 english = "The address is written."
 
 [[practiceLines]]
 kanji = "荷物が送ってあります。"
 hiragana = "にもつがおくってあります。"
-romaji = "tbd"
+romaji = "nimotsugaokuttearimasu."
 english = "The package has been sent."
 
 [[practiceLines]]
 kanji = "商品が準備してあります。"
 hiragana = "しょうひんがじゅんびしてあります。"
-romaji = "tbd"
+romaji = "shouhingajunbishitearimasu."
 english = "The product has been prepared."
 
 [[practiceLines]]
 kanji = "名前が書いてあります。"
 hiragana = "なまえがかいてあります。"
-romaji = "tbd"
+romaji = "namaegakaitearimasu."
 english = "The name is written."
 
 [[practiceLines]]
 kanji = "メールが送ってあります。"
 hiragana = "めーるがおくってあります。"
-romaji = "tbd"
+romaji = "meーrugaokuttearimasu."
 english = "The email has been sent."
 
 [[practiceLines]]
 kanji = "品物がカートに入れてあります。"
 hiragana = "しなものがかーとにいれてあります。"
-romaji = "tbd"
+romaji = "shinamo no gakaーtoniiretearimasu."
 english = "The item has been put in the cart."
 
 [[practiceLines]]
 kanji = "住所が入力してあります。"
 hiragana = "じゅうしょがにゅうりょくしてあります。"
-romaji = "tbd"
+romaji = "juushoganyuuryokushitearimasu."
 english = "The address has been entered."
 
 [[practiceLines]]
 kanji = "確認がしてあります。"
 hiragana = "かくにんがしてあります。"
-romaji = "tbd"
+romaji = "kakuningashitearimasu."
 english = "The confirmation has been done."
 
 [[practiceLines]]
 kanji = "お金が入れられてあります。"
 hiragana = "おかねがいれられてあります。"
-romaji = "tbd"
+romaji = "okanegaireraretearimasu."
 english = "The money has been put in."

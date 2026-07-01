@@ -14,61 +14,61 @@ grammarPoints = [ "～に変更できますか" ]
 [[vocabulary]]
 kanji = "予約"
 hiragana = "よやく"
-romaji = "tbd"
+romaji = "yoyaku"
 english = "reservation"
 
 [[vocabulary]]
 kanji = "変更"
 hiragana = "へんこう"
-romaji = "tbd"
+romaji = "henkou"
 english = "change"
 
 [[vocabulary]]
 kanji = "キャンセル"
 hiragana = "きゃんせる"
-romaji = "tbd"
+romaji = "kyanseru"
 english = "cancellation"
 
 [[vocabulary]]
 kanji = "人数"
 hiragana = "にんずう"
-romaji = "tbd"
+romaji = "ninzuu"
 english = "number of people"
 
 [[vocabulary]]
 kanji = "時間"
 hiragana = "じかん"
-romaji = "tbd"
+romaji = "jikan"
 english = "time"
 
 [[vocabulary]]
 kanji = "名前"
 hiragana = "なまえ"
-romaji = "tbd"
+romaji = "namae"
 english = "name"
 
 [[vocabulary]]
 kanji = "七時"
 hiragana = "しちじ"
-romaji = "tbd"
+romaji = "shichiji"
 english = "420"
 
 [[vocabulary]]
 kanji = "明日"
 hiragana = "あした"
-romaji = "tbd"
+romaji = "ashita"
 english = "tomorrow"
 
 [[vocabulary]]
 kanji = "変更する"
 hiragana = "へんこうする"
-romaji = "tbd"
+romaji = "henkousuru"
 english = "to change"
 
 [[vocabulary]]
 kanji = "キャンセルする"
 hiragana = "きゃんせるする"
-romaji = "tbd"
+romaji = "kyanserusuru"
 english = "to cancel"
 
 [[activities]]
@@ -81,7 +81,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "予約を変更したいです。"
   hiragana = "よやくをへんこうしたいです。"
-  romaji = "tbd"
+  romaji = "yoyaku o e nkoushitaidesu."
   english = "I want to change my reservation."
 
   [[activities.tokens]]
@@ -90,7 +90,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "予約を"
     hiragana = "よやくを"
-    romaji = "tbd"
+    romaji = "yoyaku o"
     english = "reservation (object)"
 
   [[activities.tokens]]
@@ -99,7 +99,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "変更"
     hiragana = "へんこう"
-    romaji = "tbd"
+    romaji = "henkou"
     english = "change"
 
   [[activities.tokens]]
@@ -108,7 +108,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "したいです。"
     hiragana = "したいです。"
-    romaji = "tbd"
+    romaji = "shitaidesu."
     english = "want to do."
 
   [[activities.tokens]]
@@ -117,7 +117,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "します。"
     hiragana = "します。"
-    romaji = "tbd"
+    romaji = "shimasu."
     english = "do."
 
 [[activities]]
@@ -130,7 +130,7 @@ feedback = "Good!"
   [activities.target]
   kanji = "予約をキャンセルできますか。"
   hiragana = "よやくをきゃんせるできますか。"
-  romaji = "tbd"
+  romaji = "yoyaku o kyanserudekimasuka."
   english = "Can I cancel my reservation?"
 
   [[activities.tokens]]
@@ -139,7 +139,7 @@ feedback = "Good!"
     [activities.tokens.line]
     kanji = "予約を"
     hiragana = "よやくを"
-    romaji = "tbd"
+    romaji = "yoyaku o"
     english = "reservation (object)"
 
   [[activities.tokens]]
@@ -148,7 +148,7 @@ feedback = "Good!"
     [activities.tokens.line]
     kanji = "キャンセル"
     hiragana = "きゃんせる"
-    romaji = "tbd"
+    romaji = "kyanseru"
     english = "cancel"
 
   [[activities.tokens]]
@@ -157,7 +157,7 @@ feedback = "Good!"
     [activities.tokens.line]
     kanji = "できますか。"
     hiragana = "できますか。"
-    romaji = "tbd"
+    romaji = "dekimasuka."
     english = "can I?"
 
   [[activities.tokens]]
@@ -166,7 +166,7 @@ feedback = "Good!"
     [activities.tokens.line]
     kanji = "します。"
     hiragana = "します。"
-    romaji = "tbd"
+    romaji = "shimasu."
     english = "do."
 
 [[activities]]
@@ -177,25 +177,25 @@ prompt = "Choose the particle: Can I change [ ] 7:00?"
   [activities.target]
   kanji = "七時に変更できますか。"
   hiragana = "しちじにへんこうできますか。"
-  romaji = "tbd"
+  romaji = "shichijini e nkoudekimasuka."
   english = "Can I change it to 7:00?"
 
   [activities.beforeGap]
   kanji = "七時"
   hiragana = "しちじ"
-  romaji = "tbd"
+  romaji = "shichiji"
   english = "420"
 
   [activities.afterGap]
   kanji = "に変更できますか。"
   hiragana = "にへんこうできますか。"
-  romaji = "tbd"
+  romaji = "ni e nkoudekimasuka."
   english = "can I change to?"
 
   [[activities.choices]]
   id = "n4-17-ti-p-0"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = true
   explanation = "に marks the time/point of change."
   feedback = "N/A"
@@ -203,7 +203,7 @@ prompt = "Choose the particle: Can I change [ ] 7:00?"
   [[activities.choices]]
   id = "n4-17-ti-p-1"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "を marks the object."
   feedback = "N/A"
@@ -211,7 +211,7 @@ prompt = "Choose the particle: Can I change [ ] 7:00?"
   [[activities.choices]]
   id = "n4-17-ti-p-2"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = false
   explanation = "が marks the subject."
   feedback = "N/A"
@@ -226,7 +226,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "名前を教えてください。"
   hiragana = "なまえをおしえてください。"
-  romaji = "tbd"
+  romaji = "namae o oshietekudasai."
   english = "Please tell me your name."
 
   [[activities.tokens]]
@@ -235,7 +235,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "名前を"
     hiragana = "なまえを"
-    romaji = "tbd"
+    romaji = "namae o"
     english = "name (object)"
 
   [[activities.tokens]]
@@ -244,7 +244,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "教えて"
     hiragana = "おしえて"
-    romaji = "tbd"
+    romaji = "oshiete"
     english = "tell"
 
   [[activities.tokens]]
@@ -253,7 +253,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "ください。"
     hiragana = "ください。"
-    romaji = "tbd"
+    romaji = "kudasai."
     english = "please."
 
   [[activities.tokens]]
@@ -262,7 +262,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "きます。"
     hiragana = "きます。"
-    romaji = "tbd"
+    romaji = "kimasu."
     english = "come."
 
 [[activities]]
@@ -278,7 +278,7 @@ prompt = "Which phrase is most natural to request a reservation change?"
     [activities.options.choice]
     kanji = "予約の変更をお願いします。"
     hiragana = "よやくのへんこうをおねがいします。"
-    romaji = "tbd"
+    romaji = "yoyaku no e nkou o onegaishimasu."
     english = "Reservation change, please."
 
   [[activities.options]]
@@ -289,7 +289,7 @@ prompt = "Which phrase is most natural to request a reservation change?"
     [activities.options.choice]
     kanji = "予約をします。"
     hiragana = "よやくをします。"
-    romaji = "tbd"
+    romaji = "yoyaku o shimasu."
     english = "I will make a reservation."
 
   [[activities.options]]
@@ -300,13 +300,13 @@ prompt = "Which phrase is most natural to request a reservation change?"
     [activities.options.choice]
     kanji = "予約を変更します。"
     hiragana = "よやくをへんこうします。"
-    romaji = "tbd"
+    romaji = "yoyaku o e nkoushimasu."
     english = "I will change the reservation."
 
   [activities.listeningCue]
   kanji = "予約の変更をお願いします。"
   hiragana = "よやくのへんこうをおねがいします。"
-  romaji = "tbd"
+  romaji = "yoyaku no e nkou o onegaishimasu."
   english = "Reservation change, please."
 
 [[activities]]
@@ -322,7 +322,7 @@ prompt = "Which sentence means 'I want to change the number of people'?"
     [activities.options.choice]
     kanji = "人数を変更したいです。"
     hiragana = "にんずうをへんこうしたいです。"
-    romaji = "tbd"
+    romaji = "ninzuu o e nkoushitaidesu."
     english = "I want to change the number of people."
 
   [[activities.options]]
@@ -333,7 +333,7 @@ prompt = "Which sentence means 'I want to change the number of people'?"
     [activities.options.choice]
     kanji = "人数が変更です。"
     hiragana = "にんずうがへんこうです。"
-    romaji = "tbd"
+    romaji = "ninzuuga e nkoudesu."
     english = "The number of people is a change."
 
   [[activities.options]]
@@ -344,13 +344,13 @@ prompt = "Which sentence means 'I want to change the number of people'?"
     [activities.options.choice]
     kanji = "人数をお願いします。"
     hiragana = "にんずうをおねがいします。"
-    romaji = "tbd"
+    romaji = "ninzuu o onegaishimasu."
     english = "Number of people, please."
 
   [activities.listeningCue]
   kanji = "人数を変更したいです。"
   hiragana = "にんずうをへんこうしたいです。"
-  romaji = "tbd"
+  romaji = "ninzuu o e nkoushitaidesu."
   english = "I want to change the number of people."
 
 [[activities]]
@@ -363,7 +363,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "キャンセルをお願いします。"
   hiragana = "きゃんせるをおねがいします。"
-  romaji = "tbd"
+  romaji = "kyanseru o onegaishimasu."
   english = "Cancellation, please."
 
   [[activities.tokens]]
@@ -372,7 +372,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "キャンセルを"
     hiragana = "きゃんせるを"
-    romaji = "tbd"
+    romaji = "kyanseru o"
     english = "cancellation (object)"
 
   [[activities.tokens]]
@@ -381,7 +381,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "お願いします。"
     hiragana = "おねがいします。"
-    romaji = "tbd"
+    romaji = "onegaishimasu."
     english = "please."
 
   [[activities.tokens]]
@@ -390,7 +390,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "します。"
     hiragana = "します。"
-    romaji = "tbd"
+    romaji = "shimasu."
     english = "do."
 
 [[activities]]
@@ -403,7 +403,7 @@ feedback = "Nice!"
   [activities.target]
   kanji = "明日の予約を変更します。"
   hiragana = "あしたのよやくをへんこうします。"
-  romaji = "tbd"
+  romaji = "ashita no yoyaku o e nkoushimasu."
   english = "I will change tomorrow's reservation."
 
   [[activities.tokens]]
@@ -412,7 +412,7 @@ feedback = "Nice!"
     [activities.tokens.line]
     kanji = "明日の"
     hiragana = "あしたの"
-    romaji = "tbd"
+    romaji = "ashita no"
     english = "tomorrow's"
 
   [[activities.tokens]]
@@ -421,7 +421,7 @@ feedback = "Nice!"
     [activities.tokens.line]
     kanji = "予約を"
     hiragana = "よやくを"
-    romaji = "tbd"
+    romaji = "yoyaku o"
     english = "reservation (object)"
 
   [[activities.tokens]]
@@ -430,7 +430,7 @@ feedback = "Nice!"
     [activities.tokens.line]
     kanji = "変更します。"
     hiragana = "へんこうします。"
-    romaji = "tbd"
+    romaji = "henkoushimasu."
     english = "will change."
 
   [[activities.tokens]]
@@ -439,7 +439,7 @@ feedback = "Nice!"
     [activities.tokens.line]
     kanji = "します。"
     hiragana = "します。"
-    romaji = "tbd"
+    romaji = "shimasu."
     english = "do."
 
 [[activities]]
@@ -450,25 +450,25 @@ prompt = "Choose the particle: I want to change [ ] the reservation."
   [activities.target]
   kanji = "予約を変更したいです。"
   hiragana = "よやくをへんこうしたいです。"
-  romaji = "tbd"
+  romaji = "yoyaku o e nkoushitaidesu."
   english = "I want to change my reservation."
 
   [activities.beforeGap]
   kanji = "予約"
   hiragana = "よやく"
-  romaji = "tbd"
+  romaji = "yoyaku"
   english = "reservation"
 
   [activities.afterGap]
   kanji = "を変更したいです。"
   hiragana = "をへんこうしたいです。"
-  romaji = "tbd"
+  romaji = "o e nkoushitaidesu."
   english = "want to change."
 
   [[activities.choices]]
   id = "n4-17-ch-p-0"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = true
   explanation = "を marks the object."
   feedback = "N/A"
@@ -476,7 +476,7 @@ prompt = "Choose the particle: I want to change [ ] the reservation."
   [[activities.choices]]
   id = "n4-17-ch-p-1"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = false
   explanation = "が marks the subject."
   feedback = "N/A"
@@ -484,7 +484,7 @@ prompt = "Choose the particle: I want to change [ ] the reservation."
   [[activities.choices]]
   id = "n4-17-ch-p-2"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = false
   explanation = "に marks destination/time."
   feedback = "N/A"
@@ -502,7 +502,7 @@ prompt = "Which sentence means 'Can I change the time?'"
     [activities.options.choice]
     kanji = "時間を変更できますか。"
     hiragana = "じかんをへんこうできますか。"
-    romaji = "tbd"
+    romaji = "jikan' o e nkoudekimasuka."
     english = "Can I change the time?"
 
   [[activities.options]]
@@ -513,7 +513,7 @@ prompt = "Which sentence means 'Can I change the time?'"
     [activities.options.choice]
     kanji = "時間を変更します。"
     hiragana = "じかんをへんこうします。"
-    romaji = "tbd"
+    romaji = "jikan' o e nkoushimasu."
     english = "I will change the time."
 
   [[activities.options]]
@@ -524,13 +524,13 @@ prompt = "Which sentence means 'Can I change the time?'"
     [activities.options.choice]
     kanji = "時間を変更しました。"
     hiragana = "じかんをへんこうしました。"
-    romaji = "tbd"
+    romaji = "jikan' o e nkoushimashita."
     english = "I changed the time."
 
   [activities.listeningCue]
   kanji = "時間を変更できますか。"
   hiragana = "じかんをへんこうできますか。"
-  romaji = "tbd"
+  romaji = "jikan' o e nkoudekimasuka."
   english = "Can I change the time?"
 
 [[grammarDetails]]
@@ -540,65 +540,65 @@ meaning = "Can I change to [something]?"
   [grammarDetails.example]
   kanji = "予約を七時に変更できますか。"
   hiragana = "よやくをしちじにへんこうできますか。"
-  romaji = "tbd"
+  romaji = "yoyaku o shichijini e nkoudekimasuka."
   english = "Can I change the reservation to 7:00?"
 
 [[practiceLines]]
 kanji = "予約を変更したいです。"
 hiragana = "よやくをへんこうしたいです。"
-romaji = "tbd"
+romaji = "yoyaku o e nkoushitaidesu."
 english = "I want to change my reservation."
 
 [[practiceLines]]
 kanji = "予約をキャンセルできますか。"
 hiragana = "よやくをきゃんせるできますか。"
-romaji = "tbd"
+romaji = "yoyaku o kyanserudekimasuka."
 english = "Can I cancel my reservation?"
 
 [[practiceLines]]
 kanji = "時間を変更できますか。"
 hiragana = "じかんをへんこうできますか。"
-romaji = "tbd"
+romaji = "jikan' o e nkoudekimasuka."
 english = "Can I change the time?"
 
 [[practiceLines]]
 kanji = "人数を変更したいです。"
 hiragana = "にんずうをへんこうしたいです。"
-romaji = "tbd"
+romaji = "ninzuu o e nkoushitaidesu."
 english = "I want to change the number of people."
 
 [[practiceLines]]
 kanji = "名前を教えてください。"
 hiragana = "なまえをおしえてください。"
-romaji = "tbd"
+romaji = "namae o oshietekudasai."
 english = "Please tell me your name."
 
 [[practiceLines]]
 kanji = "明日の予約を変更します。"
 hiragana = "あしたのよやくをへんこうします。"
-romaji = "tbd"
+romaji = "ashita no yoyaku o e nkoushimasu."
 english = "I will change tomorrow's reservation."
 
 [[practiceLines]]
 kanji = "キャンセルをお願いします。"
 hiragana = "きゃんせるをおねがいします。"
-romaji = "tbd"
+romaji = "kyanseru o onegaishimasu."
 english = "Cancellation, please."
 
 [[practiceLines]]
 kanji = "七時に変更できますか。"
 hiragana = "しちじにへんこうできますか。"
-romaji = "tbd"
+romaji = "shichijini e nkoudekimasuka."
 english = "Can I change it to 7:00?"
 
 [[practiceLines]]
 kanji = "予約の変更をお願いします。"
 hiragana = "よやくのへんこうをおねがいします。"
-romaji = "tbd"
+romaji = "yoyaku no e nkou o onegaishimasu."
 english = "Reservation change, please."
 
 [[practiceLines]]
 kanji = "人数を変更したいです。"
 hiragana = "にんずうをへんこうしたいです。"
-romaji = "tbd"
+romaji = "ninzuu o e nkoushitaidesu."
 english = "I want to change the number of people."

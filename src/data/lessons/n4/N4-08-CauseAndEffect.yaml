@@ -1,502 +1,502 @@
 id: N4-08
 level: N4
 title: Cause & Effect (原因と結果)
-scenario: Explaining reasons for delays, accidents, or situations using "because"
-  (kara/node).
+scenario: Explaining reasons for delays, accidents, or situations using
+  "because" (kara/node).
 canDoStatements:
-- Express reasons using ～から.
-- Express reasons more politely using ～ので.
+  - Express reasons using ～から.
+  - Express reasons more politely using ～ので.
 culturalNotes:
-- ～ので is often used in more formal or polite situations to explain a reason without
-  sounding like you are making an excuse.
+  - ～ので is often used in more formal or polite situations to explain a reason
+    without sounding like you are making an excuse.
 grammarDetails:
-- pattern: ～から
-  meaning: Because (subjective/personal reason).
-  example:
-    kanji: 雨が降ったから、遅れました。
-    hiragana: あめがふったから、おくれました。
-    english: Because it rained, I was late.
-    romaji: ame ga futsu takara , okure mashita.
-- pattern: ～ので
-  meaning: Because (objective/polite reason).
-  example:
-    kanji: 電車が遅れたので、遅れました。
-    hiragana: でんしゃがおくれたので、おくれました。
-    english: Because the train was delayed, I was late.
-    romaji: densha ga okure tanode , okure mashita.
-grammarPoints:
-- ～から
-- ～ので
-vocabulary:
-- kanji: 理由
-  hiragana: りゆう
-  english: reason
-  romaji: riyuu
-- kanji: 遅延
-  hiragana: ちえん
-  english: delay
-  romaji: chien
-- kanji: 雨
-  hiragana: あめ
-  english: rain
-  romaji: ame
-- kanji: 事故
-  hiragana: じこ
-  english: accident
-  romaji: jiko
-- kanji: だから
-  hiragana: だから
-  english: so / therefore
-  romaji: dakara
-- kanji: ので
-  hiragana: ので
-  english: because / since
-  romaji: node
-- kanji: 遅れる
-  hiragana: おくれる
-  english: to be late
-  romaji: okure ru
-- kanji: 降る
-  hiragana: ふる
-  english: to fall (rain/snow)
-  romaji: furu
-- kanji: 止まる
-  hiragana: とまる
-  english: to stop
-  romaji: toma ru
-- kanji: 使う
-  hiragana: つかう
-  english: to use
-  romaji: tsukau
-practiceLines:
-- kanji: 雨が降ったから、行きません。
-  hiragana: あめがふったから、いきません。
-  english: Because it rained, I won't go.
-  romaji: ame ga futsu takara , iki masen.
-- kanji: 忙しいので、電話できません。
-  hiragana: いそがしいので、でんわできません。
-  english: Because I am busy, I cannot call.
-  romaji: isogashii node , denwa dekimasen.
-- kanji: 事故があったから、遅れました。
-  hiragana: じこがあったから、おくれました。
-  english: Because there was an accident, I was late.
-  romaji: jiko gaattakara , okure mashita.
-- kanji: 電車が止まったので、遅れました。
-  hiragana: でんしゃがとまったので、おくれました。
-  english: Because the train stopped, I was late.
-  romaji: densha ga toma ttanode , okure mashita.
-- kanji: 理由を教えてください。
-  hiragana: りゆうをおしえてください。
-  english: Please tell me the reason.
-  romaji: riyuu wo oshie tekudasai.
-- kanji: 暑いから、窓を開けます。
-  hiragana: あついから、まどをあけます。
-  english: Because it is hot, I will open the window.
-  romaji: atsui kara , mado wo hirake masu.
-- kanji: 危ないので、入らないでください。
-  hiragana: あぶないので、はいらないでください。
-  english: Because it is dangerous, please do not enter.
-  romaji: abunai node , ira naidekudasai.
-- kanji: 時間がないから、急ぎます。
-  hiragana: じかんがないから、いそぎます。
-  english: Because there is no time, I will hurry.
-  romaji: jikan ganaikara , isogi masu.
-- kanji: 休みだったので、旅行に行きました。
-  hiragana: やすみだったので、りょこうにいきました。
-  english: Because it was a holiday, I went on a trip.
-  romaji: yasumi dattanode , ryokou ni iki mashita.
-- kanji: 好きだから、毎日食べます。
-  hiragana: すきだから、まいにちたべます。
-  english: Because I like it, I eat it every day.
-  romaji: suki dakara , mainichi tabe masu.
-activities:
-- id: n4-08-rain-builder
-  type: sentence_builder
-  prompt: Build_ Because it rained, I was late.
-  target:
-    kanji: 雨が降ったから、遅れました。
-    hiragana: あめがふったから、おくれました。
-    english: Because it rained, I was late.
-    romaji: ame ga futsu takara , okure mashita.
-  tokens:
-  - id: n4-08-rain-1
-    line:
-      kanji: 雨が
-      hiragana: あめが
-      english: rain (subject)
-      romaji: ame ga
-  - id: n4-08-rain-2
-    line:
-      kanji: 降ったから
-      hiragana: ふったから
-      english: because it fell
-      romaji: futsu takara
-  - id: n4-08-rain-3
-    line:
-      kanji: 遅れました。
-      hiragana: おくれました。
-      english: was late.
-      romaji: okure mashita.
-  - id: n4-08-rain-x
-    line:
-      kanji: おくれます。
-      hiragana: おくれます。
-      english: will be late.
-      romaji: okuremasu.
-  solutionTokenIds:
-  - n4-08-rain-1
-  - n4-08-rain-2
-  - n4-08-rain-3
-  feedback: Correct!
-- id: n4-08-train-particle
-  type: particle_sniper
-  prompt: 'Choose the particle: The train stopped [ ] I was late.'
-  target:
-    kanji: 電車が止まったので、遅れました。
-    hiragana: でんしゃがとまったので、おくれました。
-    english: Because the train stopped, I was late.
-    romaji: densha ga toma ttanode , okure mashita.
-  beforeGap:
-    kanji: 電車が止まった
-    hiragana: でんしゃがとまった
-    english: the train stopped
-    romaji: densha ga toma tta
-  afterGap:
-    kanji: 遅れました。
-    hiragana: おくれました。
-    english: I was late.
-    romaji: okure mashita.
-  choices:
-  - particle: ので
-    romaji: tbd
-    isCorrect: true
-    explanation: ので provides a polite/objective reason.
-    id: n4-08-tr-p-0
-    feedback: N/A
-  - particle: から
-    romaji: tbd
-    isCorrect: false
-    explanation: から is also correct, but node is often preferred in formal announcements
-      or polite apologies.
-    id: n4-08-tr-p-1
-    feedback: N/A
-  - particle: を
-    romaji: tbd
-    isCorrect: false
-    explanation: を is an object marker.
-    id: n4-08-tr-p-2
-    feedback: N/A
-- id: n4-08-reason-choice
-  type: multiple_choice
-  prompt: Which sentence is most polite when explaining a delay to a boss?
-  listeningCue:
-    kanji: 電車が遅れたので、遅れました。
-    hiragana: でんしゃがおくれたので、おくれました。
-    english: Because the train was delayed, I was late.
-    romaji: densha ga okure tanode , okure mashita.
-  options:
-  - id: n4-08-polite-c-0
-    choice:
+  - pattern: ～から
+    meaning: Because (subjective/personal reason).
+    example:
+      kanji: 雨が降ったから、遅れました。
+      hiragana: あめがふったから、おくれました。
+      english: Because it rained, I was late.
+      romaji: tbd
+  - pattern: ～ので
+    meaning: Because (objective/polite reason).
+    example:
       kanji: 電車が遅れたので、遅れました。
       hiragana: でんしゃがおくれたので、おくれました。
-      english: Because the train was delayed, I was late (polite).
-      romaji: densha ga okure tanode , okure mashita.
-    isCorrect: true
-    feedback: Correct!
-  - id: n4-08-polite-c-1
-    choice:
-      kanji: 電車が遅れたから、遅れた。
-      hiragana: でんしゃがおくれたから、おくれた。
-      english: Because the train was delayed, I was late (informal).
-      romaji: densha ga okure takara , okure ta.
-    isCorrect: false
-    feedback: This is too informal for a boss.
-  - id: n4-08-polite-c-2
-    choice:
-      kanji: 電車が遅れた、遅れた。
-      hiragana: でんしゃがおくれた、おくれた。
-      english: The train was delayed, I was late (no reason marker).
-      romaji: densha ga okure ta , okure ta.
-    isCorrect: false
-    feedback: This lacks a proper conjunction.
-- id: n4-08-busy-builder
-  type: sentence_builder
-  prompt: Build_ Because I am busy, I cannot call.
-  target:
-    kanji: 忙しいので、電話できません。
+      english: Because the train was delayed, I was late.
+      romaji: tbd
+grammarPoints:
+  - ～から
+  - ～ので
+vocabulary:
+  - kanji: 理由
+    hiragana: りゆう
+    english: reason
+    romaji: tbd
+  - kanji: 遅延
+    hiragana: ちえん
+    english: delay
+    romaji: tbd
+  - kanji: 雨
+    hiragana: あめ
+    english: rain
+    romaji: tbd
+  - kanji: 事故
+    hiragana: じこ
+    english: accident
+    romaji: tbd
+  - kanji: だから
+    hiragana: だから
+    english: so / therefore
+    romaji: tbd
+  - kanji: ので
+    hiragana: ので
+    english: because / since
+    romaji: tbd
+  - kanji: 遅れる
+    hiragana: おくれる
+    english: to be late
+    romaji: tbd
+  - kanji: 降る
+    hiragana: ふる
+    english: to fall (rain/snow)
+    romaji: tbd
+  - kanji: 止まる
+    hiragana: とまる
+    english: to stop
+    romaji: tbd
+  - kanji: 使う
+    hiragana: つかう
+    english: to use
+    romaji: tbd
+practiceLines:
+  - kanji: 雨が降ったから、行きません。
+    hiragana: あめがふったから、いきません。
+    english: Because it rained, I won't go.
+    romaji: tbd
+  - kanji: 忙しいので、電話できません。
     hiragana: いそがしいので、でんわできません。
     english: Because I am busy, I cannot call.
-    romaji: isogashii node , denwa dekimasen.
-  tokens:
-  - id: n4-08-busy-1
-    line:
-      kanji: 忙しい
-      hiragana: いそがしい
-      english: busy
-      romaji: isogashii
-  - id: n4-08-busy-2
-    line:
-      kanji: ので
-      hiragana: ので
-      english: because
-      romaji: node
-  - id: n4-08-busy-3
-    line:
-      kanji: 電話
-      hiragana: でんわ
-      english: phone call
-      romaji: denwa
-  - id: n4-08-busy-4
-    line:
-      kanji: できません。
-      hiragana: できません。
-      english: cannot do.
-      romaji: dekimasen.
-  - id: n4-08-busy-x
-    line:
-      kanji: します。
-      hiragana: します。
-      english: will do.
-      romaji: shimasu.
-  solutionTokenIds:
-  - n4-08-busy-1
-  - n4-08-busy-2
-  - n4-08-busy-3
-  - n4-08-busy-4
-  feedback: Great!
-- id: n4-08-danger-choice
-  type: multiple_choice
-  prompt: Which sentence means 'Because it's dangerous, please don't enter'?
-  listeningCue:
-    kanji: 危ないので、入らないでください。
+    romaji: tbd
+  - kanji: 事故があったから、遅れました。
+    hiragana: じこがあったから、おくれました。
+    english: Because there was an accident, I was late.
+    romaji: tbd
+  - kanji: 電車が止まったので、遅れました。
+    hiragana: でんしゃがとまったので、おくれました。
+    english: Because the train stopped, I was late.
+    romaji: tbd
+  - kanji: 理由を教えてください。
+    hiragana: りゆうをおしえてください。
+    english: Please tell me the reason.
+    romaji: tbd
+  - kanji: 暑いから、窓を開けます。
+    hiragana: あついから、まどをあけます。
+    english: Because it is hot, I will open the window.
+    romaji: tbd
+  - kanji: 危ないので、入らないでください。
     hiragana: あぶないので、はいらないでください。
     english: Because it is dangerous, please do not enter.
-    romaji: abunai node , ira naidekudasai.
-  options:
-  - id: n4-08-danger-c-0
-    choice:
-      kanji: 危ないから、入ってください。
-      hiragana: あぶないから、はいってください。
-      english: Because it's dangerous, please enter.
-      romaji: abunai kara , itsutsu tekudasai.
-    isCorrect: false
-    feedback: This is the opposite meaning.
-  - id: n4-08-danger-c-1
-    choice:
+    romaji: tbd
+  - kanji: 時間がないから、急ぎます。
+    hiragana: じかんがないから、いそぎます。
+    english: Because there is no time, I will hurry.
+    romaji: tbd
+  - kanji: 休みだったので、旅行に行きました。
+    hiragana: やすみだったので、りょこうにいきました。
+    english: Because it was a holiday, I went on a trip.
+    romaji: tbd
+  - kanji: 好きだから、毎日食べます。
+    hiragana: すきだから、まいにちたべます。
+    english: Because I like it, I eat it every day.
+    romaji: tbd
+activities:
+  - id: n4-08-rain-builder
+    type: sentence_builder
+    prompt: Build_ Because it rained, I was late.
+    target:
+      kanji: 雨が降ったから、遅れました。
+      hiragana: あめがふったから、おくれました。
+      english: Because it rained, I was late.
+      romaji: tbd
+    tokens:
+      - id: n4-08-rain-1
+        line:
+          kanji: 雨が
+          hiragana: あめが
+          english: rain (subject)
+          romaji: tbd
+      - id: n4-08-rain-2
+        line:
+          kanji: 降ったから
+          hiragana: ふったから
+          english: because it fell
+          romaji: tbd
+      - id: n4-08-rain-3
+        line:
+          kanji: 遅れました。
+          hiragana: おくれました。
+          english: was late.
+          romaji: tbd
+      - id: n4-08-rain-x
+        line:
+          kanji: おくれます。
+          hiragana: おくれます。
+          english: will be late.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-08-rain-1
+      - n4-08-rain-2
+      - n4-08-rain-3
+    feedback: Correct!
+  - id: n4-08-train-particle
+    type: particle_sniper
+    prompt: "Choose the particle: The train stopped [ ] I was late."
+    target:
+      kanji: 電車が止まったので、遅れました。
+      hiragana: でんしゃがとまったので、おくれました。
+      english: Because the train stopped, I was late.
+      romaji: tbd
+    beforeGap:
+      kanji: 電車が止まった
+      hiragana: でんしゃがとまった
+      english: the train stopped
+      romaji: tbd
+    afterGap:
+      kanji: 遅れました。
+      hiragana: おくれました。
+      english: I was late.
+      romaji: tbd
+    choices:
+      - particle: ので
+        romaji: tbd
+        isCorrect: true
+        explanation: ので provides a polite/objective reason.
+        id: n4-08-tr-p-0
+        feedback: N/A
+      - particle: から
+        romaji: tbd
+        isCorrect: false
+        explanation: から is also correct, but node is often preferred in formal
+          announcements or polite apologies.
+        id: n4-08-tr-p-1
+        feedback: N/A
+      - particle: を
+        romaji: tbd
+        isCorrect: false
+        explanation: を is an object marker.
+        id: n4-08-tr-p-2
+        feedback: N/A
+  - id: n4-08-reason-choice
+    type: multiple_choice
+    prompt: Which sentence is most polite when explaining a delay to a boss?
+    listeningCue:
+      kanji: 電車が遅れたので、遅れました。
+      hiragana: でんしゃがおくれたので、おくれました。
+      english: Because the train was delayed, I was late.
+      romaji: tbd
+    options:
+      - id: n4-08-polite-c-0
+        choice:
+          kanji: 電車が遅れたので、遅れました。
+          hiragana: でんしゃがおくれたので、おくれました。
+          english: Because the train was delayed, I was late (polite).
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-08-polite-c-1
+        choice:
+          kanji: 電車が遅れたから、遅れた。
+          hiragana: でんしゃがおくれたから、おくれた。
+          english: Because the train was delayed, I was late (informal).
+          romaji: tbd
+        isCorrect: false
+        feedback: This is too informal for a boss.
+      - id: n4-08-polite-c-2
+        choice:
+          kanji: 電車が遅れた、遅れた。
+          hiragana: でんしゃがおくれた、おくれた。
+          english: The train was delayed, I was late (no reason marker).
+          romaji: tbd
+        isCorrect: false
+        feedback: This lacks a proper conjunction.
+  - id: n4-08-busy-builder
+    type: sentence_builder
+    prompt: Build_ Because I am busy, I cannot call.
+    target:
+      kanji: 忙しいので、電話できません。
+      hiragana: いそがしいので、でんわできません。
+      english: Because I am busy, I cannot call.
+      romaji: tbd
+    tokens:
+      - id: n4-08-busy-1
+        line:
+          kanji: 忙しい
+          hiragana: いそがしい
+          english: busy
+          romaji: tbd
+      - id: n4-08-busy-2
+        line:
+          kanji: ので
+          hiragana: ので
+          english: because
+          romaji: tbd
+      - id: n4-08-busy-3
+        line:
+          kanji: 電話
+          hiragana: でんわ
+          english: phone call
+          romaji: tbd
+      - id: n4-08-busy-4
+        line:
+          kanji: できません。
+          hiragana: できません。
+          english: cannot do.
+          romaji: tbd
+      - id: n4-08-busy-x
+        line:
+          kanji: します。
+          hiragana: します。
+          english: will do.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-08-busy-1
+      - n4-08-busy-2
+      - n4-08-busy-3
+      - n4-08-busy-4
+    feedback: Great!
+  - id: n4-08-danger-choice
+    type: multiple_choice
+    prompt: Which sentence means 'Because it's dangerous, please don't enter'?
+    listeningCue:
       kanji: 危ないので、入らないでください。
       hiragana: あぶないので、はいらないでください。
       english: Because it is dangerous, please do not enter.
-      romaji: abunai node , ira naidekudasai.
-    isCorrect: true
+      romaji: tbd
+    options:
+      - id: n4-08-danger-c-0
+        choice:
+          kanji: 危ないから、入ってください。
+          hiragana: あぶないから、はいってください。
+          english: Because it's dangerous, please enter.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is the opposite meaning.
+      - id: n4-08-danger-c-1
+        choice:
+          kanji: 危ないので、入らないでください。
+          hiragana: あぶないので、はいらないでください。
+          english: Because it is dangerous, please do not enter.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-08-danger-c-2
+        choice:
+          kanji: 危ないですから、入りません。
+          hiragana: あぶないですから、はいりません。
+          english: Because it is dangerous, I won't enter.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a statement of intent, not a request/command.
+  - id: n4-08-accident-builder
+    type: sentence_builder
+    prompt: Build_ Because there was an accident, I was late.
+    target:
+      kanji: 事故があったから、遅れました。
+      hiragana: じこがあったから、おくれました。
+      english: Because there was an accident, I was late.
+      romaji: tbd
+    tokens:
+      - id: n4-08-acc-1
+        line:
+          kanji: 事故が
+          hiragana: じこが
+          english: accident (subject)
+          romaji: tbd
+      - id: n4-08-acc-2
+        line:
+          kanji: あったから
+          hiragana: あったから
+          english: because there was
+          romaji: tbd
+      - id: n4-08-acc-3
+        line:
+          kanji: 遅れました。
+          hiragana: おくれました。
+          english: was late.
+          romaji: tbd
+      - id: n4-08-acc-x
+        line:
+          kanji: あります。
+          hiragana: あります。
+          english: there is.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-08-acc-1
+      - n4-08-acc-2
+      - n4-08-acc-3
+    feedback: Well done!
+  - id: n4-08-time-builder
+    type: sentence_builder
+    prompt: Build_ Because there is no time, I will hurry.
+    target:
+      kanji: 時間がないから、急ぎます。
+      hiragana: じかんがないから、いそぎます。
+      english: Because there is no time, I will hurry.
+      romaji: tbd
+    tokens:
+      - id: n4-08-time-1
+        line:
+          kanji: 時間が
+          hiragana: じかんが
+          english: time (subject)
+          romaji: tbd
+      - id: n4-08-time-2
+        line:
+          kanji: ないから
+          hiragana: ないから
+          english: because there isn't
+          romaji: tbd
+      - id: n4-08-time-3
+        line:
+          kanji: 急ぎます。
+          hiragana: いそぎます。
+          english: will hurry.
+          romaji: tbd
+      - id: n4-08-time-x
+        line:
+          kanji: 急ぎません。
+          hiragana: いそぎません。
+          english: won't hurry.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-08-time-1
+      - n4-08-time-2
+      - n4-08-time-3
     feedback: Correct!
-  - id: n4-08-danger-c-2
-    choice:
-      kanji: 危ないですから、入りません。
-      hiragana: あぶないですから、はいりません。
-      english: Because it is dangerous, I won't enter.
-      romaji: abunai desukara , iri masen.
-    isCorrect: false
-    feedback: This is a statement of intent, not a request/command.
-- id: n4-08-accident-builder
-  type: sentence_builder
-  prompt: Build_ Because there was an accident, I was late.
-  target:
-    kanji: 事故があったから、遅れました。
-    hiragana: じこがあったから、おくれました。
-    english: Because there was an accident, I was late.
-    romaji: jiko gaattakara , okure mashita.
-  tokens:
-  - id: n4-08-acc-1
-    line:
-      kanji: 事故が
-      hiragana: じこが
-      english: accident (subject)
-      romaji: jiko ga
-  - id: n4-08-acc-2
-    line:
-      kanji: あったから
-      hiragana: あったから
-      english: because there was
-      romaji: attakara
-  - id: n4-08-acc-3
-    line:
-      kanji: 遅れました。
-      hiragana: おくれました。
-      english: was late.
-      romaji: okure mashita.
-  - id: n4-08-acc-x
-    line:
-      kanji: あります。
-      hiragana: あります。
-      english: there is.
-      romaji: arimasu.
-  solutionTokenIds:
-  - n4-08-acc-1
-  - n4-08-acc-2
-  - n4-08-acc-3
-  feedback: Well done!
-- id: n4-08-time-builder
-  type: sentence_builder
-  prompt: Build_ Because there is no time, I will hurry.
-  target:
-    kanji: 時間がないから、急ぎます。
-    hiragana: じかんがないから、いそぎます。
-    english: Because there is no time, I will hurry.
-    romaji: jikan ganaikara , isogi masu.
-  tokens:
-  - id: n4-08-time-1
-    line:
-      kanji: 時間が
-      hiragana: じかんが
-      english: time (subject)
-      romaji: jikan ga
-  - id: n4-08-time-2
-    line:
-      kanji: ないから
-      hiragana: ないから
-      english: because there isn't
-      romaji: naikara
-  - id: n4-08-time-3
-    line:
-      kanji: 急ぎます。
-      hiragana: いそぎます。
-      english: will hurry.
-      romaji: isogi masu.
-  - id: n4-08-time-x
-    line:
-      kanji: 急ぎません。
-      hiragana: いそぎません。
-      english: won't hurry.
-      romaji: isogi masen.
-  solutionTokenIds:
-  - n4-08-time-1
-  - n4-08-time-2
-  - n4-08-time-3
-  feedback: Correct!
-- id: n4-08-holiday-builder
-  type: sentence_builder
-  prompt: Build_ Because it was a holiday, I went on a trip.
-  target:
-    kanji: 休みだったので、旅行に行きました。
-    hiragana: やすみだったので、りょこうにいきました。
-    english: Because it was a holiday, I went on a trip.
-    romaji: yasumi dattanode , ryokou ni iki mashita.
-  tokens:
-  - id: n4-08-hol-1
-    line:
-      kanji: 休み
-      hiragana: やすみ
-      english: holiday
-      romaji: yasumi
-  - id: n4-08-hol-2
-    line:
-      kanji: だったので
-      hiragana: だったので
-      english: because it was
-      romaji: dattanode
-  - id: n4-08-hol-3
-    line:
-      kanji: 旅行に
-      hiragana: りょこうに
-      english: on a trip
-      romaji: ryokou ni
-  - id: n4-08-hol-4
-    line:
-      kanji: 行きました。
-      hiragana: いきました。
-      english: went.
-      romaji: iki mashita.
-  - id: n4-08-hol-x
-    line:
-      kanji: 行きません。
-      hiragana: いきません。
-      english: won't go.
-      romaji: iki masen.
-  solutionTokenIds:
-  - n4-08-hol-1
-  - n4-08-hol-2
-  - n4-08-hol-3
-  - n4-08-hol-4
-  feedback: Good job!
-- id: n4-08-like-builder
-  type: sentence_builder
-  prompt: Build_ Because I like it, I eat it every day.
-  target:
-    kanji: 好きだから、毎日食べます。
-    hiragana: すきだから、まいにちたべます。
-    english: Because I like it, I eat it every day.
-    romaji: suki dakara , mainichi tabe masu.
-  tokens:
-  - id: n4-08-lik-1
-    line:
-      kanji: 好き
-      hiragana: すき
-      english: like
-      romaji: suki
-  - id: n4-08-lik-2
-    line:
-      kanji: だから
-      hiragana: だから
-      english: because
-      romaji: dakara
-  - id: n4-08-lik-3
-    line:
-      kanji: 毎日
-      hiragana: まいにち
-      english: every day
-      romaji: mainichi
-  - id: n4-08-lik-4
-    line:
-      kanji: 食べます。
-      hiragana: たべます。
-      english: eat.
-      romaji: tabe masu.
-  - id: n4-08-lik-x
-    line:
-      kanji: 食べません。
-      hiragana: たべません。
-      english: don't eat.
-      romaji: tabe masen.
-  solutionTokenIds:
-  - n4-08-lik-1
-  - n4-08-lik-2
-  - n4-08-lik-3
-  - n4-08-lik-4
-  feedback: Nice!
-- id: n4-08-reason-particle
-  type: particle_sniper
-  prompt: 'Choose the particle: I''ll go [ ] it''s sunny.'
-  target:
-    kanji: 晴れているので、行きます。
-    hiragana: はれているので、いきます。
-    english: Because it's sunny, I'll go.
-    romaji: hare teirunode , iki masu.
-  beforeGap:
-    kanji: 晴れている
-    hiragana: はれている
-    english: is sunny
-    romaji: hare teiru
-  afterGap:
-    kanji: 行きます。
-    hiragana: いきます。
-    english: will go.
-    romaji: iki masu.
-  choices:
-  - particle: ので
-    romaji: tbd
-    isCorrect: true
-    explanation: ので is a polite way to state a reason.
-    id: n4-08-re-p-0
-    feedback: N/A
-  - particle: を
-    romaji: tbd
-    isCorrect: false
-    explanation: を is an object marker.
-    id: n4-08-re-p-1
-    feedback: N/A
-  - particle: に
-    romaji: tbd
-    isCorrect: false
-    explanation: に is a destination marker.
-    id: n4-08-re-p-2
-    feedback: N/A
+  - id: n4-08-holiday-builder
+    type: sentence_builder
+    prompt: Build_ Because it was a holiday, I went on a trip.
+    target:
+      kanji: 休みだったので、旅行に行きました。
+      hiragana: やすみだったので、りょこうにいきました。
+      english: Because it was a holiday, I went on a trip.
+      romaji: tbd
+    tokens:
+      - id: n4-08-hol-1
+        line:
+          kanji: 休み
+          hiragana: やすみ
+          english: holiday
+          romaji: tbd
+      - id: n4-08-hol-2
+        line:
+          kanji: だったので
+          hiragana: だったので
+          english: because it was
+          romaji: tbd
+      - id: n4-08-hol-3
+        line:
+          kanji: 旅行に
+          hiragana: りょこうに
+          english: on a trip
+          romaji: tbd
+      - id: n4-08-hol-4
+        line:
+          kanji: 行きました。
+          hiragana: いきました。
+          english: went.
+          romaji: tbd
+      - id: n4-08-hol-x
+        line:
+          kanji: 行きません。
+          hiragana: いきません。
+          english: won't go.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-08-hol-1
+      - n4-08-hol-2
+      - n4-08-hol-3
+      - n4-08-hol-4
+    feedback: Good job!
+  - id: n4-08-like-builder
+    type: sentence_builder
+    prompt: Build_ Because I like it, I eat it every day.
+    target:
+      kanji: 好きだから、毎日食べます。
+      hiragana: すきだから、まいにちたべます。
+      english: Because I like it, I eat it every day.
+      romaji: tbd
+    tokens:
+      - id: n4-08-lik-1
+        line:
+          kanji: 好き
+          hiragana: すき
+          english: like
+          romaji: tbd
+      - id: n4-08-lik-2
+        line:
+          kanji: だから
+          hiragana: だから
+          english: because
+          romaji: tbd
+      - id: n4-08-lik-3
+        line:
+          kanji: 毎日
+          hiragana: まいにち
+          english: every day
+          romaji: tbd
+      - id: n4-08-lik-4
+        line:
+          kanji: 食べます。
+          hiragana: たべます。
+          english: eat.
+          romaji: tbd
+      - id: n4-08-lik-x
+        line:
+          kanji: 食べません。
+          hiragana: たべません。
+          english: don't eat.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-08-lik-1
+      - n4-08-lik-2
+      - n4-08-lik-3
+      - n4-08-lik-4
+    feedback: Nice!
+  - id: n4-08-reason-particle
+    type: particle_sniper
+    prompt: "Choose the particle: I'll go [ ] it's sunny."
+    target:
+      kanji: 晴れているので、行きます。
+      hiragana: はれているので、いきます。
+      english: Because it's sunny, I'll go.
+      romaji: tbd
+    beforeGap:
+      kanji: 晴れている
+      hiragana: はれている
+      english: is sunny
+      romaji: tbd
+    afterGap:
+      kanji: 行きます。
+      hiragana: いきます。
+      english: will go.
+      romaji: tbd
+    choices:
+      - particle: ので
+        romaji: tbd
+        isCorrect: true
+        explanation: ので is a polite way to state a reason.
+        id: n4-08-re-p-0
+        feedback: N/A
+      - particle: を
+        romaji: tbd
+        isCorrect: false
+        explanation: を is an object marker.
+        id: n4-08-re-p-1
+        feedback: N/A
+      - particle: に
+        romaji: tbd
+        isCorrect: false
+        explanation: に is a destination marker.
+        id: n4-08-re-p-2
+        feedback: N/A

@@ -20,91 +20,91 @@ culturalNotes = [
 [[vocabulary]]
 kanji = "旅行"
 hiragana = "りょこう"
-romaji = "tbd"
+romaji = "ryokou"
 english = "travel"
 
 [[vocabulary]]
 kanji = "計画"
 hiragana = "けいかく"
-romaji = "tbd"
+romaji = "keikaku"
 english = "plan"
 
 [[vocabulary]]
 kanji = "出発"
 hiragana = "しゅっぱつ"
-romaji = "tbd"
+romaji = "shuppatsu"
 english = "departure"
 
 [[vocabulary]]
 kanji = "目的地"
 hiragana = "もくていち"
-romaji = "tbd"
+romaji = "mokuteichi"
 english = "destination"
 
 [[vocabulary]]
 kanji = "交通"
 hiragana = "こうつう"
-romaji = "tbd"
+romaji = "koutsuu"
 english = "transportation"
 
 [[vocabulary]]
 kanji = "電車"
 hiragana = "でんしゃ"
-romaji = "tbd"
+romaji = "densha"
 english = "train"
 
 [[vocabulary]]
 kanji = "飛行機"
 hiragana = "ひこうき"
-romaji = "tbd"
+romaji = "hikouki"
 english = "airplane"
 
 [[vocabulary]]
 kanji = "バス"
 hiragana = "バス"
-romaji = "tbd"
+romaji = "basu"
 english = "bus"
 
 [[vocabulary]]
 kanji = "ホテル"
 hiragana = "ホテル"
-romaji = "tbd"
+romaji = "hoteru"
 english = "hotel"
 
 [[vocabulary]]
 kanji = "予約"
 hiragana = "よやく"
-romaji = "tbd"
+romaji = "yoyaku"
 english = "reservation"
 
 [[vocabulary]]
 kanji = "予約する"
 hiragana = "よやくする"
-romaji = "tbd"
+romaji = "yoyakusuru"
 english = "to make a reservation"
 
 [[vocabulary]]
 kanji = "旅行者"
 hiragana = "りょこうしゃ"
-romaji = "tbd"
+romaji = "ryokousha"
 english = "traveler"
 
 [[vocabulary]]
 kanji = "旅館"
 hiragana = "りょかん"
-romaji = "tbd"
+romaji = "ryokan"
 english = "inn"
 
 [[vocabulary]]
 kanji = "観光"
 hiragana = "かんこう"
-romaji = "tbd"
+romaji = "kankou"
 english = "sightseeing"
 
 [[vocabulary]]
 kanji = "観光地"
 hiragana = "かんこうち"
-romaji = "tbd"
+romaji = "kankouchi"
 english = "tourist destination"
 
 [[activities]]
@@ -120,7 +120,7 @@ prompt = 'Choose the sentence that means "After planning, I depart."'
     [activities.options.choice]
     kanji = "計画してから、出発します。"
     hiragana = "けいかくしてから、しゅっぱつします。"
-    romaji = "tbd"
+    romaji = "keikakushitekara, shuppatsushimasu."
     english = "After planning, I depart."
 
   [[activities.options]]
@@ -131,7 +131,7 @@ prompt = 'Choose the sentence that means "After planning, I depart."'
     [activities.options.choice]
     kanji = "計画します。"
     hiragana = "けいかくします。"
-    romaji = "tbd"
+    romaji = "keikakushimasu."
     english = "I plan."
 
   [[activities.options]]
@@ -142,7 +142,7 @@ prompt = 'Choose the sentence that means "After planning, I depart."'
     [activities.options.choice]
     kanji = "計画して出発します。"
     hiragana = "けいかくしてしゅっぱつします。"
-    romaji = "tbd"
+    romaji = "keikakushiteshuppatsushimasu."
     english = "Planning and departing."
 
 [[activities]]
@@ -155,7 +155,7 @@ feedback = "Perfect! This uses the proper request pattern."
   [activities.target]
   kanji = "目的地を教えてください。"
   hiragana = "もくていちをおしえてください。"
-  romaji = "tbd"
+  romaji = "mokuteichi o oshietekudasai."
   english = "Please tell me the destination."
 
   [[activities.tokens]]
@@ -164,7 +164,7 @@ feedback = "Perfect! This uses the proper request pattern."
     [activities.tokens.line]
     kanji = "目的地を"
     hiragana = "もくていちを"
-    romaji = "tbd"
+    romaji = "mokuteichi o"
     english = "destination (object)"
 
   [[activities.tokens]]
@@ -173,7 +173,7 @@ feedback = "Perfect! This uses the proper request pattern."
     [activities.tokens.line]
     kanji = "教えてください"
     hiragana = "おしえてください"
-    romaji = "tbd"
+    romaji = "oshietekudasai"
     english = "please tell me"
 
 [[activities]]
@@ -184,19 +184,19 @@ prompt = "Choose the correct particle for (Go [gap] to not go)."
   [activities.target]
   kanji = "行ってはいけません。"
   hiragana = "いってはいけません。"
-  romaji = "tbd"
+  romaji = "itte wa ikemasen."
   english = "You must not go."
 
   [activities.beforeGap]
   kanji = "行っ"
   hiragana = "いっ"
-  romaji = "tbd"
+  romaji = "i"
   english = "go"
 
   [activities.afterGap]
   kanji = "てはいけません。"
   hiragana = "てはいけません。"
-  romaji = "tbd"
+  romaji = "te wa ikemasen."
   english = "must not do"
 
   [[activities.choices]]
@@ -236,7 +236,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "計画してから、出発します。"
     hiragana = "けいかくしてから、しゅっぱつします。"
-    romaji = "keikaku shite kara, shuppatsu shimasu."
+    romaji = "keikakushitekara, shuppatsushimasu."
     english = "After planning, I depart."
 
     [[activities.nodes.choices]]
@@ -247,7 +247,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "計画します。"
       hiragana = "けいかくします。"
-      romaji = "keikaku shimasu."
+      romaji = "keikakushimasu."
       english = "I plan."
 
       [activities.nodes.choices.scoreModifier]
@@ -262,7 +262,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "お願いします。"
       hiragana = "おねがいします。"
-      romaji = "onegai shimasu."
+      romaji = "onegaishimasu."
       english = "Please."
 
       [activities.nodes.choices.scoreModifier]
@@ -277,7 +277,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "目的地を教えてください。"
     hiragana = "もくていちをおしえてください。"
-    romaji = "mokuteichi wo oshiete kudasai."
+    romaji = "mokuteichi o oshietekudasai."
     english = "Please tell me the destination."
 
 [[activities]]
@@ -293,7 +293,7 @@ prompt = "Which sentence correctly uses ～てから?"
     [activities.options.choice]
     kanji = "計画してから、出発します。"
     hiragana = "けいかくしてから、しゅっぱつします。"
-    romaji = "tbd"
+    romaji = "keikakushitekara, shuppatsushimasu."
     english = "After planning, I depart."
 
   [[activities.options]]
@@ -304,7 +304,7 @@ prompt = "Which sentence correctly uses ～てから?"
     [activities.options.choice]
     kanji = "計画します。"
     hiragana = "けいかくします。"
-    romaji = "tbd"
+    romaji = "keikakushimasu."
     english = "I plan."
 
   [[activities.options]]
@@ -315,7 +315,7 @@ prompt = "Which sentence correctly uses ～てから?"
     [activities.options.choice]
     kanji = "計画して出発します。"
     hiragana = "けいかくしてしゅっぱつします。"
-    romaji = "tbd"
+    romaji = "keikakushiteshuppatsushimasu."
     english = "Planning and departing."
 
 [[activities]]
@@ -331,7 +331,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "目的地を教えてください。"
     hiragana = "もくていちをおしえてください。"
-    romaji = "mokuteichi wo oshiete kudasai."
+    romaji = "mokuteichi o oshietekudasai."
     english = "Please tell me the destination."
 
     [[activities.nodes.choices]]
@@ -342,7 +342,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "予約をします。"
       hiragana = "よやくをします。"
-      romaji = "yoyaku wo shimasu."
+      romaji = "yoyaku o shimasu."
       english = "I make a reservation."
 
       [activities.nodes.choices.scoreModifier]
@@ -357,7 +357,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "交通機関を調べます。"
       hiragana = "こうつうきかんをしらべます。"
-      romaji = "koutsuukikan wo shirabemasu."
+      romaji = "koutsuukikan' o shirabemasu."
       english = "I check transportation."
 
       [activities.nodes.choices.scoreModifier]
@@ -372,7 +372,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "東京へ向かってください。"
     hiragana = "とうきょうへむかってください。"
-    romaji = "toukyou e mukatte kudasai."
+    romaji = "toukyou e mukattekudasai."
     english = "Please head toward Tokyo."
 
 [[activities]]
@@ -385,7 +385,7 @@ feedback = "Perfect! This is the basic form for planning."
   [activities.target]
   kanji = "計画します。"
   hiragana = "けいかくします。"
-  romaji = "tbd"
+  romaji = "keikakushimasu."
   english = "I plan."
 
   [[activities.tokens]]
@@ -394,7 +394,7 @@ feedback = "Perfect! This is the basic form for planning."
     [activities.tokens.line]
     kanji = "計画します"
     hiragana = "けいかくします"
-    romaji = "tbd"
+    romaji = "keikakushimasu"
     english = "I plan"
 
 [[activities]]
@@ -405,25 +405,25 @@ prompt = "Match the terms with their descriptions."
   [[activities.passage]]
   kanji = "計画してから、出発します。"
   hiragana = "けいかくしてから、しゅっぱつします。"
-  romaji = "tbd"
+  romaji = "keikakushitekara, shuppatsushimasu."
   english = "After planning, I depart."
 
   [[activities.passage]]
   kanji = "これも食べてもいいです。"
   hiragana = "これもたべてもいいです。"
-  romaji = "tbd"
+  romaji = "koremotabetemoiidesu."
   english = "It is okay to eat this too."
 
   [[activities.passage]]
   kanji = "行ってはいけません。"
   hiragana = "いってはいけません。"
-  romaji = "tbd"
+  romaji = "itte wa ikemasen."
   english = "You must not go."
 
   [[activities.passage]]
   kanji = "目的地を教えてください。"
   hiragana = "もくていちをおしえてください。"
-  romaji = "tbd"
+  romaji = "mokuteichi o oshietekudasai."
   english = "Please tell me the destination."
 
   [[activities.questions]]
@@ -433,7 +433,7 @@ prompt = "Match the terms with their descriptions."
     [activities.questions.line]
     kanji = "計画してから、出発します。"
     hiragana = "けいかくしてから、しゅっぱつします。"
-    romaji = "tbd"
+    romaji = "keikakushitekara, shuppatsushimasu."
     english = "After planning, I depart."
 
     [[activities.questions.options]]
@@ -444,7 +444,7 @@ prompt = "Match the terms with their descriptions."
       [activities.questions.options.choice]
       kanji = "計画してから、出発します。"
       hiragana = "けいかくしてから、しゅっぱつします。"
-      romaji = "tbd"
+      romaji = "keikakushitekara, shuppatsushimasu."
       english = "After planning, I depart."
 
     [[activities.questions.options]]
@@ -455,7 +455,7 @@ prompt = "Match the terms with their descriptions."
       [activities.questions.options.choice]
       kanji = "これも食べてもいいです。"
       hiragana = "これもたべてもいいです。"
-      romaji = "tbd"
+      romaji = "koremotabetemoiidesu."
       english = "It is okay to eat this too."
 
   [[activities.questions]]
@@ -465,7 +465,7 @@ prompt = "Match the terms with their descriptions."
     [activities.questions.line]
     kanji = "目的地を教えてください。"
     hiragana = "もくていちをおしえてください。"
-    romaji = "tbd"
+    romaji = "mokuteichi o oshietekudasai."
     english = "Please tell me the destination."
 
     [[activities.questions.options]]
@@ -476,7 +476,7 @@ prompt = "Match the terms with their descriptions."
       [activities.questions.options.choice]
       kanji = "目的地を教えてください。"
       hiragana = "もくていちをおしえてください。"
-      romaji = "tbd"
+      romaji = "mokuteichi o oshietekudasai."
       english = "Please tell me the destination."
 
     [[activities.questions.options]]
@@ -487,7 +487,7 @@ prompt = "Match the terms with their descriptions."
       [activities.questions.options.choice]
       kanji = "旅行計画を立てます。"
       hiragana = "りょこうけいかくをたてます。"
-      romaji = "tbd"
+      romaji = "ryokoukeikaku o tatemasu."
       english = "I make a travel plan."
 
 [[activities]]
@@ -498,19 +498,19 @@ prompt = "Choose the correct particle for (Destination [gap] to tell)."
   [activities.target]
   kanji = "目的地を教えてください。"
   hiragana = "もくていちをおしえてください。"
-  romaji = "tbd"
+  romaji = "mokuteichi o oshietekudasai."
   english = "Please tell me the destination."
 
   [activities.beforeGap]
   kanji = "目的地"
   hiragana = "もくていち"
-  romaji = "tbd"
+  romaji = "mokuteichi"
   english = "destination"
 
   [activities.afterGap]
   kanji = "を教えてください。"
   hiragana = "をおしえてください。"
-  romaji = "tbd"
+  romaji = "ooshietekudasai."
   english = "tell me (polite)"
 
   [[activities.choices]]
@@ -550,7 +550,7 @@ prompt = "What does 目的地を教えてください mean?"
     [activities.options.choice]
     kanji = "目的地を教えてください"
     hiragana = "もくていちをおしえてください"
-    romaji = "tbd"
+    romaji = "mokuteichi o oshietekudasai"
     english = "Please tell me the destination"
 
   [[activities.options]]
@@ -561,7 +561,7 @@ prompt = "What does 目的地を教えてください mean?"
     [activities.options.choice]
     kanji = "計画します"
     hiragana = "けいかくします"
-    romaji = "tbd"
+    romaji = "keikakushimasu"
     english = "I plan"
 
   [[activities.options]]
@@ -572,7 +572,7 @@ prompt = "What does 目的地を教えてください mean?"
     [activities.options.choice]
     kanji = "予約をします"
     hiragana = "よやくをします"
-    romaji = "tbd"
+    romaji = "yoyaku o shimasu"
     english = "I make a reservation"
 
 [[grammarDetails]]
@@ -582,7 +582,7 @@ meaning = "Used to express that an action is not allowed or forbidden."
   [grammarDetails.example]
   kanji = "行ってはいけません。"
   hiragana = "いってはいけません。"
-  romaji = "tbd"
+  romaji = "itte wa ikemasen."
   english = "You must not go."
 
 [[grammarDetails]]
@@ -592,7 +592,7 @@ meaning = "Indicates permission to do something."
   [grammarDetails.example]
   kanji = "これも食べてもいいです。"
   hiragana = "これもたべてもいいです。"
-  romaji = "tbd"
+  romaji = "koremotabetemoiidesu."
   english = "It is okay to eat this too."
 
 [[grammarDetails]]
@@ -602,125 +602,125 @@ meaning = "Indicates that one action happens after another action."
   [grammarDetails.example]
   kanji = "計画してから、出発します。"
   hiragana = "けいかくしてから、しゅっぱつします。"
-  romaji = "tbd"
+  romaji = "keikakushitekara, shuppatsushimasu."
   english = "After planning, I depart."
 
 [[practiceLines]]
 kanji = "計画してから、出発します。"
 hiragana = "けいかくしてから、しゅっぱつします。"
-romaji = "tbd"
+romaji = "keikakushitekara, shuppatsushimasu."
 english = "After planning, I depart."
 
 [[practiceLines]]
 kanji = "これも食べてもいいです。"
 hiragana = "これもたべてもいいです。"
-romaji = "tbd"
+romaji = "koremotabetemoiidesu."
 english = "It is okay to eat this too."
 
 [[practiceLines]]
 kanji = "行ってはいけません。"
 hiragana = "いってはいけません。"
-romaji = "tbd"
+romaji = "itte wa ikemasen."
 english = "You must not go."
 
 [[practiceLines]]
 kanji = "目的地を教えてください。"
 hiragana = "もくていちをおしえてください。"
-romaji = "tbd"
+romaji = "mokuteichi o oshietekudasai."
 english = "Please tell me the destination."
 
 [[practiceLines]]
 kanji = "予約をします。"
 hiragana = "よやくをします。"
-romaji = "tbd"
+romaji = "yoyaku o shimasu."
 english = "I make a reservation."
 
 [[practiceLines]]
 kanji = "旅行計画を立てます。"
 hiragana = "りょこうけいかくをたてます。"
-romaji = "tbd"
+romaji = "ryokoukeikaku o tatemasu."
 english = "I make a travel plan."
 
 [[practiceLines]]
 kanji = "電車に乗ります。"
 hiragana = "でんしゃにのります。"
-romaji = "tbd"
+romaji = "denshani no rimasu."
 english = "I ride the train."
 
 [[practiceLines]]
 kanji = "飛行機に乗ります。"
 hiragana = "ひこうきにのります。"
-romaji = "tbd"
+romaji = "hikoukini no rimasu."
 english = "I ride the airplane."
 
 [[practiceLines]]
 kanji = "バスに乗ります。"
 hiragana = "バスにのります。"
-romaji = "tbd"
+romaji = "basuni no rimasu."
 english = "I ride the bus."
 
 [[practiceLines]]
 kanji = "ホテルに泊まります。"
 hiragana = "ホテルにとまります。"
-romaji = "tbd"
+romaji = "hoterunitomarimasu."
 english = "I stay at the hotel."
 
 [[practiceLines]]
 kanji = "旅館に泊まります。"
 hiragana = "りょかんにとまります。"
-romaji = "tbd"
+romaji = "ryokannitomarimasu."
 english = "I stay at the inn."
 
 [[practiceLines]]
 kanji = "旅行者を待っています。"
 hiragana = "りょこうしゃをまっています。"
-romaji = "tbd"
+romaji = "ryokousha o matteimasu."
 english = "I am waiting for the traveler."
 
 [[practiceLines]]
 kanji = "観光地を訪れます。"
 hiragana = "かんこうちをたずねます。"
-romaji = "tbd"
+romaji = "kankouchi o tazunemasu."
 english = "I visit tourist destinations."
 
 [[practiceLines]]
 kanji = "交通機関を調べます。"
 hiragana = "こうつうきかんをしらべます。"
-romaji = "tbd"
+romaji = "koutsuukikan' o shirabemasu."
 english = "I check transportation."
 
 [[practiceLines]]
 kanji = "旅行の予算を決めます。"
 hiragana = "りょこうのよさんをきめます。"
-romaji = "tbd"
+romaji = "ryokou no yosan' o kimemasu."
 english = "I decide the travel budget."
 
 [[practiceLines]]
 kanji = "旅行の期間を決めます。"
 hiragana = "りょこうのきかんをきめます。"
-romaji = "tbd"
+romaji = "ryokou no kikan' o kimemasu."
 english = "I decide the travel period."
 
 [[practiceLines]]
 kanji = "旅行の日程を決めます。"
 hiragana = "りょこうのにっていをきめます。"
-romaji = "tbd"
+romaji = "ryokou no nittei o kimemasu."
 english = "I decide the travel schedule."
 
 [[practiceLines]]
 kanji = "旅行の計画を立てます。"
 hiragana = "りょこうのけいかくをたてます。"
-romaji = "tbd"
+romaji = "ryokou no keikaku o tatemasu."
 english = "I make a travel plan."
 
 [[practiceLines]]
 kanji = "旅行の予定を立てます。"
 hiragana = "りょこうのよていをたてます。"
-romaji = "tbd"
+romaji = "ryokou no yotei o tatemasu."
 english = "I make a travel schedule."
 
 [[practiceLines]]
 kanji = "旅行の準備をします。"
 hiragana = "りょこうのじゅんびをします。"
-romaji = "tbd"
+romaji = "ryokou no junbi o shimasu."
 english = "I prepare for travel."

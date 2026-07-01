@@ -14,37 +14,37 @@ grammarPoints = [ "～に際して", "～つつも" ]
 [[vocabulary]]
 kanji = "志望動機"
 hiragana = "しぼうどうき"
-romaji = "tbd"
+romaji = "shiboudouki"
 english = "motivation for applying"
 
 [[vocabulary]]
 kanji = "自己PR"
 hiragana = "じこぴーあーる"
-romaji = "tbd"
+romaji = "jikopiーaーru"
 english = "self-promotion"
 
 [[vocabulary]]
 kanji = "強み"
 hiragana = "つよみ"
-romaji = "tbd"
+romaji = "tsuyomi"
 english = "strength"
 
 [[vocabulary]]
 kanji = "弱み"
 hiragana = "よわみ"
-romaji = "tbd"
+romaji = "yowami"
 english = "weakness"
 
 [[vocabulary]]
 kanji = "貢献する"
 hiragana = "こうけんする"
-romaji = "tbd"
+romaji = "koukensuru"
 english = "contribute"
 
 [[vocabulary]]
 kanji = "経歴"
 hiragana = "けいれき"
-romaji = "tbd"
+romaji = "keireki"
 english = "career history"
 
 [[activities]]
@@ -60,7 +60,7 @@ openingNodeId = "n2-interview-motivation-dialogue-opening"
     [activities.nodes.line]
     kanji = "志望動機をお聞かせください。"
     hiragana = "しぼうどうきをおきかせください。"
-    romaji = "shiboudouki woo kika sekudasai."
+    romaji = "shiboudouki o okikasekudasai."
     english = "Please tell me your motivation for applying."
 
     [[activities.nodes.choices]]
@@ -71,7 +71,7 @@ openingNodeId = "n2-interview-motivation-dialogue-opening"
       [activities.nodes.choices.response]
       kanji = "御社の海外事業に貢献したいと考えております。"
       hiragana = "おんしゃのかいがいじぎょうにこうけんしたいとかんがえております。"
-      romaji = "onsha no kaigai jigyou ni kouken shitaito kangae teorimasu."
+      romaji = "onsha no kaigaijigyounikoukenshitaitokangaeteorimasu."
       english = "I hope to contribute to your overseas business."
 
       [activities.nodes.choices.scoreModifier]
@@ -86,7 +86,7 @@ openingNodeId = "n2-interview-motivation-dialogue-opening"
       [activities.nodes.choices.response]
       kanji = "貴社に参られたいです。"
       hiragana = "きしゃにまいられたいです。"
-      romaji = "kisha ni maira retaidesu."
+      romaji = "kishanimairaretaidesu."
       english = "I want to humbly-honorifically go to your company."
 
       [activities.nodes.choices.scoreModifier]
@@ -101,7 +101,7 @@ openingNodeId = "n2-interview-motivation-dialogue-opening"
     [activities.nodes.line]
     kanji = "確認しました。ありがとうございます。"
     hiragana = "かくにんしました。ありがとうございます。"
-    romaji = "kakuninshi mashita. arigatougozaimasu."
+    romaji = "kakuninshimashita. arigatougozaimasu."
     english = "I confirmed it. Thank you very much."
 
 [[activities]]
@@ -117,7 +117,7 @@ openingNodeId = "n2-weakness-dialogue-opening"
     [activities.nodes.line]
     kanji = "弱みについて教えてください。"
     hiragana = "よわみについておしえてください。"
-    romaji = "yowami nitsuite oshie tekudasai."
+    romaji = "yowaminitsuiteoshietekudasai."
     english = "Please tell me about a weakness."
 
     [[activities.nodes.choices]]
@@ -128,7 +128,7 @@ openingNodeId = "n2-weakness-dialogue-opening"
       [activities.nodes.choices.response]
       kanji = "慎重すぎる点を改善しております。"
       hiragana = "しんちょうすぎるてんをかいぜんしております。"
-      romaji = "shinchou sugiru ten wo kaizen shiteorimasu."
+      romaji = "shinchousugiruten' o kaizenshiteorimasu."
       english = "I am improving the point that I can be too cautious."
 
       [activities.nodes.choices.scoreModifier]
@@ -143,7 +143,7 @@ openingNodeId = "n2-weakness-dialogue-opening"
       [activities.nodes.choices.response]
       kanji = "弱みはございませんでした。"
       hiragana = "よわみはございませんでした。"
-      romaji = "yowami hagozaimasendeshita."
+      romaji = "yowami wa gozaimasendeshita."
       english = "I did not have weaknesses."
 
       [activities.nodes.choices.scoreModifier]
@@ -158,7 +158,7 @@ openingNodeId = "n2-weakness-dialogue-opening"
     [activities.nodes.line]
     kanji = "確認しました。ありがとうございます。"
     hiragana = "かくにんしました。ありがとうございます。"
-    romaji = "kakuninshi mashita. arigatougozaimasu."
+    romaji = "kakuninshimashita. arigatougozaimasu."
     english = "I confirmed it. Thank you very much."
 
 [[activities]]
@@ -169,25 +169,25 @@ prompt = "Choose the particle in に際して."
   [activities.target]
   kanji = "面接に際して資料を準備しました。"
   hiragana = "めんせつにさいしてしりょうをじゅんびしました。"
-  romaji = "tbd"
+  romaji = "mensetsunisaishiteshiryou o junbishimashita."
   english = "I prepared materials for the occasion of the interview."
 
   [activities.beforeGap]
   kanji = "面接"
   hiragana = "めんせつ"
-  romaji = "tbd"
+  romaji = "mensetsu"
   english = "interview"
 
   [activities.afterGap]
   kanji = "際して資料を準備しました。"
   hiragana = "さいしてしりょうをじゅんびしました。"
-  romaji = "tbd"
+  romaji = "saishiteshiryou o junbishimashita."
   english = "on the occasion, prepared materials"
 
   [[activities.choices]]
   id = "n2-interview-ni-saishite-particle-choice-0"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = true
   explanation = "に際して is the set phrase for “on the occasion of.”"
   feedback = "N/A"
@@ -195,7 +195,7 @@ prompt = "Choose the particle in に際して."
   [[activities.choices]]
   id = "n2-interview-ni-saishite-particle-choice-1"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "を際して is not the pattern."
   feedback = "N/A"
@@ -203,7 +203,7 @@ prompt = "Choose the particle in に際して."
   [[activities.choices]]
   id = "n2-interview-ni-saishite-particle-choice-2"
   particle = "で"
-  romaji = "tbd"
+  romaji = "de"
   isCorrect = false
   explanation = "で does not form this expression."
   feedback = "N/A"
@@ -216,25 +216,25 @@ prompt = "Choose the particle for contributing by a strength."
   [activities.target]
   kanji = "強みで貢献します。"
   hiragana = "つよみでこうけんします。"
-  romaji = "tbd"
+  romaji = "tsuyomidekoukenshimasu."
   english = "I will contribute with my strength."
 
   [activities.beforeGap]
   kanji = "強み"
   hiragana = "つよみ"
-  romaji = "tbd"
+  romaji = "tsuyomi"
   english = "strength"
 
   [activities.afterGap]
   kanji = "貢献します。"
   hiragana = "こうけんします。"
-  romaji = "tbd"
+  romaji = "koukenshimasu."
   english = "contribute"
 
   [[activities.choices]]
   id = "n2-strength-de-particle-choice-0"
   particle = "で"
-  romaji = "tbd"
+  romaji = "de"
   isCorrect = true
   explanation = "で can mark the means used to contribute."
   feedback = "N/A"
@@ -242,7 +242,7 @@ prompt = "Choose the particle for contributing by a strength."
   [[activities.choices]]
   id = "n2-strength-de-particle-choice-1"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "貢献する does not take 強み as a direct object here."
   feedback = "N/A"
@@ -250,7 +250,7 @@ prompt = "Choose the particle for contributing by a strength."
   [[activities.choices]]
   id = "n2-strength-de-particle-choice-2"
   particle = "へ"
-  romaji = "tbd"
+  romaji = "he"
   isCorrect = false
   explanation = "へ marks direction, not the means."
   feedback = "N/A"
@@ -263,7 +263,7 @@ prompt = "Identify the interview preparation action."
   [[activities.passage]]
   kanji = "面接に際して、自己PRと志望動機を整理しておきましょう。"
   hiragana = "めんせつにさいして、じこぴーあーるとしぼうどうきをせいりしておきましょう。"
-  romaji = "tbd"
+  romaji = "mensetsunisaishite, jikopiーaーrutoshiboudouki o seirishiteokimashou."
   english = "For the interview, organize your self-promotion and motivation in advance."
 
   [[activities.questions]]
@@ -273,7 +273,7 @@ prompt = "Identify the interview preparation action."
     [activities.questions.line]
     kanji = "何を整理しますか。"
     hiragana = "なにをせいりしますか。"
-    romaji = "tbd"
+    romaji = "nani o seirishimasuka."
     english = "What should be organized?"
 
     [[activities.questions.options]]
@@ -284,7 +284,7 @@ prompt = "Identify the interview preparation action."
       [activities.questions.options.choice]
       kanji = "自己PRと志望動機です。"
       hiragana = "じこぴーあーるとしぼうどうきです。"
-      romaji = "tbd"
+      romaji = "jikopiーaーrutoshiboudoukidesu."
       english = "Self-promotion and motivation."
 
     [[activities.questions.options]]
@@ -295,7 +295,7 @@ prompt = "Identify the interview preparation action."
       [activities.questions.options.choice]
       kanji = "印鑑と住民票です。"
       hiragana = "いんかんとじゅうみんひょうです。"
-      romaji = "tbd"
+      romaji = "inkantojuuminhyoudesu."
       english = "A seal and residence certificate."
 
     [[activities.questions.options]]
@@ -306,7 +306,7 @@ prompt = "Identify the interview preparation action."
       [activities.questions.options.choice]
       kanji = "名刺と契約書です。"
       hiragana = "めいしとけいやくしょです。"
-      romaji = "tbd"
+      romaji = "meishitokeiyakushodesu."
       english = "Business cards and contracts."
 
 [[grammarDetails]]
@@ -316,7 +316,7 @@ meaning = "On the occasion of."
   [grammarDetails.example]
   kanji = "面接に際して資料を準備しました。"
   hiragana = "めんせつにさいしてしりょうをじゅんびしました。"
-  romaji = "tbd"
+  romaji = "mensetsunisaishiteshiryou o junbishimashita."
   english = "I prepared materials for the occasion of the interview."
 
 [[grammarDetails]]
@@ -326,11 +326,11 @@ meaning = "While or although."
   [grammarDetails.example]
   kanji = "緊張しつつも、丁寧に答えました。"
   hiragana = "きんちょうしつつも、ていねいにこたえました。"
-  romaji = "tbd"
+  romaji = "kinchoushitsutsumo, teineinikotaemashita."
   english = "Although nervous, I answered politely."
 
 [[practiceLines]]
 kanji = "御社の海外事業に貢献したいと考えております。"
 hiragana = "おんしゃのかいがいじぎょうにこうけんしたいとかんがえております。"
-romaji = "tbd"
+romaji = "onsha no kaigaijigyounikoukenshitaitokangaeteorimasu."
 english = "I hope to contribute to your overseas business."

@@ -15,85 +15,85 @@ grammarPoints = [ "～てください", "～ていただけませんか", "～�
 [[vocabulary]]
 kanji = "助ける"
 hiragana = "たすける"
-romaji = "tbd"
+romaji = "tasukeru"
 english = "to help/save"
 
 [[vocabulary]]
 kanji = "手伝う"
 hiragana = "てつだう"
-romaji = "tbd"
+romaji = "tetsudau"
 english = "to assist/help"
 
 [[vocabulary]]
 kanji = "教える"
 hiragana = "おしえる"
-romaji = "tbd"
+romaji = "oshieru"
 english = "to teach/tell"
 
 [[vocabulary]]
 kanji = "持つ"
 hiragana = "もつ"
-romaji = "tbd"
+romaji = "motsu"
 english = "to hold/carry"
 
 [[vocabulary]]
 kanji = "書く"
 hiragana = "かく"
-romaji = "tbd"
+romaji = "kaku"
 english = "to write"
 
 [[vocabulary]]
 kanji = "貸す"
 hiragana = "かす"
-romaji = "tbd"
+romaji = "kasu"
 english = "to lend"
 
 [[vocabulary]]
 kanji = "借りる"
 hiragana = "かりる"
-romaji = "tbd"
+romaji = "kariru"
 english = "to borrow"
 
 [[vocabulary]]
 kanji = "お願い"
 hiragana = "おねがい"
-romaji = "tbd"
+romaji = "onegai"
 english = "request"
 
 [[vocabulary]]
 kanji = "手伝い"
 hiragana = "てつだい"
-romaji = "tbd"
+romaji = "tetsudai"
 english = "help/assistance"
 
 [[vocabulary]]
 kanji = "忙しい"
 hiragana = "いそがしい"
-romaji = "tbd"
+romaji = "isogashii"
 english = "busy"
 
 [[vocabulary]]
 kanji = "暇"
 hiragana = "ひま"
-romaji = "tbd"
+romaji = "hima"
 english = "free/idle"
 
 [[vocabulary]]
 kanji = "名前"
 hiragana = "なまえ"
-romaji = "tbd"
+romaji = "namae"
 english = "name"
 
 [[vocabulary]]
 kanji = "写真"
 hiragana = "しゃしん"
-romaji = "tbd"
+romaji = "shashin"
 english = "photo"
 
 [[vocabulary]]
 kanji = "本"
 hiragana = "ほん"
-romaji = "tbd"
+romaji = "hon"
 english = "book"
 
 [[activities]]
@@ -106,7 +106,7 @@ feedback = "Excellent!"
   [activities.target]
   kanji = "手伝ってください。"
   hiragana = "てつだってください。"
-  romaji = "tbd"
+  romaji = "tetsudattekudasai."
   english = "Please help me."
 
   [[activities.tokens]]
@@ -115,7 +115,7 @@ feedback = "Excellent!"
     [activities.tokens.line]
     kanji = "手伝って"
     hiragana = "てつだって"
-    romaji = "tbd"
+    romaji = "tetsudatte"
     english = "help"
 
   [[activities.tokens]]
@@ -124,7 +124,7 @@ feedback = "Excellent!"
     [activities.tokens.line]
     kanji = "ください。"
     hiragana = "ください。"
-    romaji = "tbd"
+    romaji = "kudasai."
     english = "please."
 
 [[activities]]
@@ -140,7 +140,7 @@ prompt = "Choose the most polite way to ask a stranger to take a photo."
     [activities.options.choice]
     kanji = "写真を撮っていただけませんか。"
     hiragana = "しゃしんをとっていただけませんか。"
-    romaji = "tbd"
+    romaji = "shashin' o totteitadakemasenka."
     english = "Could you please take a photo?"
 
   [[activities.options]]
@@ -151,7 +151,7 @@ prompt = "Choose the most polite way to ask a stranger to take a photo."
     [activities.options.choice]
     kanji = "写真を撮ってください。"
     hiragana = "しゃしんをとってください。"
-    romaji = "tbd"
+    romaji = "shashin' o tottekudasai."
     english = "Please take a photo."
 
   [[activities.options]]
@@ -162,13 +162,13 @@ prompt = "Choose the most polite way to ask a stranger to take a photo."
     [activities.options.choice]
     kanji = "写真を撮る。"
     hiragana = "しゃしんをとる。"
-    romaji = "tbd"
+    romaji = "shashin' o toru."
     english = "Take a photo (casual)."
 
   [activities.listeningCue]
   kanji = "写真を撮っていただけませんか。"
   hiragana = "しゃしんをとっていただけませんか。"
-  romaji = "tbd"
+  romaji = "shashin' o totteitadakemasenka."
   english = "Could you please take a photo?"
 
 [[activities]]
@@ -179,25 +179,25 @@ prompt = "Select the correct particle for 'lend'."
   [activities.target]
   kanji = "本を貸してください。"
   hiragana = "ほんをかしてください。"
-  romaji = "tbd"
+  romaji = "hon' o kashitekudasai."
   english = "Please lend me a book."
 
   [activities.beforeGap]
   kanji = "本"
   hiragana = "ほん"
-  romaji = "tbd"
+  romaji = "hon"
   english = "book"
 
   [activities.afterGap]
   kanji = "貸してください。"
   hiragana = "かしてください。"
-  romaji = "tbd"
+  romaji = "kashitekudasai."
   english = "please lend."
 
   [[activities.choices]]
   id = "n4-32-lend-sniper-0"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = true
   explanation = "Correct! を marks the direct object (book)."
   feedback = "Correct!"
@@ -205,7 +205,7 @@ prompt = "Select the correct particle for 'lend'."
   [[activities.choices]]
   id = "n4-32-lend-sniper-1"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = false
   explanation = "が would make the book the subject, not the object."
   feedback = "Try again."
@@ -213,7 +213,7 @@ prompt = "Select the correct particle for 'lend'."
   [[activities.choices]]
   id = "n4-32-lend-sniper-2"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = false
   explanation = "に is for destination or time."
   feedback = "Try again."
@@ -231,7 +231,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "すみません、手伝っていただけませんか。"
     hiragana = "すみません、てつだっていただけませんか。"
-    romaji = "sumimasen , tetsudatsu teitadakemasenka."
+    romaji = "sumimasen, tetsudatteitadakemasenka."
     english = "Excuse me, could you help me?"
 
     [[activities.nodes.choices]]
@@ -242,7 +242,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "いいですよ。何をしますか。"
       hiragana = "いいですよ。なにをしますか。"
-      romaji = "iidesuyo. naniwo shimasuka."
+      romaji = "iidesuyo. nani o shimasuka."
       english = "Sure. What should I do?"
 
       [activities.nodes.choices.scoreModifier]
@@ -257,7 +257,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "すみません、今忙しいです。"
       hiragana = "すみません、いまいそがしいです。"
-      romaji = "sumimasen , ima isogashii desu."
+      romaji = "sumimasen, imaisogashiidesu."
       english = "Sorry, I'm busy now."
 
       [activities.nodes.choices.scoreModifier]
@@ -283,13 +283,13 @@ prompt = "Read the passage and answer the question."
   [[activities.passage]]
   kanji = "田中さんは忙しいです。"
   hiragana = "たなかさんはいそがしいです。"
-  romaji = "tbd"
+  romaji = "tanakasan wa isogashiidesu."
   english = "Tanaka-san is busy."
 
   [[activities.passage]]
   kanji = "でも、荷物を持ってくれました。"
   hiragana = "でも、にもつをもってくれました。"
-  romaji = "tbd"
+  romaji = "demo, nimotsu o mottekuremashita."
   english = "But, he carried my luggage for me."
 
   [[activities.questions]]
@@ -299,7 +299,7 @@ prompt = "Read the passage and answer the question."
     [activities.questions.line]
     kanji = "田中さんは何をしましたか。"
     hiragana = "たなかさんはなにをしましたか。"
-    romaji = "tbd"
+    romaji = "tanakasan wa nani o shimashitaka."
     english = "What did Tanaka do?"
 
     [[activities.questions.options]]
@@ -310,7 +310,7 @@ prompt = "Read the passage and answer the question."
       [activities.questions.options.choice]
       kanji = "荷物を持つ"
       hiragana = "にもつをもつ"
-      romaji = "tbd"
+      romaji = "nimotsu o motsu"
       english = "carried luggage"
 
     [[activities.questions.options]]
@@ -321,7 +321,7 @@ prompt = "Read the passage and answer the question."
       [activities.questions.options.choice]
       kanji = "手伝う"
       hiragana = "てつだう"
-      romaji = "tbd"
+      romaji = "tetsudau"
       english = "helped"
 
     [[activities.questions.options]]
@@ -332,7 +332,7 @@ prompt = "Read the passage and answer the question."
       [activities.questions.options.choice]
       kanji = "書く"
       hiragana = "かく"
-      romaji = "tbd"
+      romaji = "kaku"
       english = "wrote"
 
 [[grammarDetails]]
@@ -342,7 +342,7 @@ meaning = "A polite way to ask someone to do something."
   [grammarDetails.example]
   kanji = "ここに名前を書いてください。"
   hiragana = "ここになまえをかいてください。"
-  romaji = "tbd"
+  romaji = "kokoninamae o kaitekudasai."
   english = "Please write your name here."
 
 [[grammarDetails]]
@@ -352,7 +352,7 @@ meaning = "A very polite way to ask for a favor (Could you please...)."
   [grammarDetails.example]
   kanji = "写真を撮っていただけませんか。"
   hiragana = "しゃしんをとっていただけませんか。"
-  romaji = "tbd"
+  romaji = "shashin' o totteitadakemasenka."
   english = "Could you please take a photo for me?"
 
 [[grammarDetails]]
@@ -362,65 +362,65 @@ meaning = "Indicates that someone does something for the speaker's benefit."
   [grammarDetails.example]
   kanji = "田中さんは本を貸してくれました。"
   hiragana = "たなかさんはほんをかしてくれました。"
-  romaji = "tbd"
+  romaji = "tanakasan wa hon' o kashitekuremashita."
   english = "Tanaka-san lent me a book."
 
 [[practiceLines]]
 kanji = "これを手伝ってください。"
 hiragana = "これをてつだってください。"
-romaji = "tbd"
+romaji = "kore o tetsudattekudasai."
 english = "Please help me with this."
 
 [[practiceLines]]
 kanji = "名前を書いてください。"
 hiragana = "なまえをかいてください。"
-romaji = "tbd"
+romaji = "namae o kaitekudasai."
 english = "Please write your name."
 
 [[practiceLines]]
 kanji = "道を教えていただけませんか。"
 hiragana = "みちをおしえていただけませんか。"
-romaji = "tbd"
+romaji = "michi o oshieteitadakemasenka."
 english = "Could you please tell me the way?"
 
 [[practiceLines]]
 kanji = "写真を撮っていただけませんか。"
 hiragana = "しゃしんをとっていただけませんか。"
-romaji = "tbd"
+romaji = "shashin' o totteitadakemasenka."
 english = "Could you please take a photo?"
 
 [[practiceLines]]
 kanji = "友達が本を貸してくれました。"
 hiragana = "ともだちがほんをかしてくれました。"
-romaji = "tbd"
+romaji = "tomodachigahon' o kashitekuremashita."
 english = "A friend lent me a book."
 
 [[practiceLines]]
 kanji = "少し手伝ってください。"
 hiragana = "すこしてつだってください。"
-romaji = "tbd"
+romaji = "sukoshitetsudattekudasai."
 english = "Please help me a little."
 
 [[practiceLines]]
 kanji = "傘を貸していただけませんか。"
 hiragana = "かさをかしていただけませんか。"
-romaji = "tbd"
+romaji = "kasa o kashiteitadakemasenka."
 english = "Could you please lend me an umbrella?"
 
 [[practiceLines]]
 kanji = "先生が教えてくれました。"
 hiragana = "せんせいがおしえてくれました。"
-romaji = "tbd"
+romaji = "senseigaoshietekuremashita."
 english = "The teacher taught me."
 
 [[practiceLines]]
 kanji = "窓を開けてください。"
 hiragana = "まどをあけてください。"
-romaji = "tbd"
+romaji = "mado o aketekudasai."
 english = "Please open the window."
 
 [[practiceLines]]
 kanji = "荷物を持ってください。"
 hiragana = "にもつをもってください。"
-romaji = "tbd"
+romaji = "nimotsu o mottekudasai."
 english = "Please carry the luggage."

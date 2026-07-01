@@ -44,7 +44,7 @@ english = "to go"
 [[vocabulary]]
 kanji = "食べる"
 hiragana = "たべる"
-romaji = "tabe ru"
+romaji = "taberu"
 english = "to eat"
 
 [[vocabulary]]
@@ -56,13 +56,13 @@ english = "to drink"
 [[vocabulary]]
 kanji = "コーヒー"
 hiragana = "こーひー"
-romaji = "koohii"
+romaji = "koーhiー"
 english = "coffee"
 
 [[vocabulary]]
 kanji = "お茶"
 hiragana = "おちゃ"
-romaji = "o cha"
+romaji = "ocha"
 english = "tea"
 
 [[vocabulary]]
@@ -80,25 +80,25 @@ english = "when"
 [[vocabulary]]
 kanji = "行きませんか"
 hiragana = "いきませんか"
-romaji = "iki masenka"
+romaji = "ikimasenka"
 english = "won't you go?"
 
 [[vocabulary]]
 kanji = "食べませんか"
 hiragana = "たべませんか"
-romaji = "tabe masenka"
+romaji = "tabemasenka"
 english = "won't you eat?"
 
 [[vocabulary]]
 kanji = "飲みませんか"
 hiragana = "のみませんか"
-romaji = "nomi masenka"
+romaji = "nomimasenka"
 english = "won't you drink?"
 
 [[vocabulary]]
 kanji = "見ませんか"
 hiragana = "みませんか"
-romaji = "mima senka"
+romaji = "mimasenka"
 english = "won't you watch?"
 
 [[activities]]
@@ -114,7 +114,7 @@ prompt = "How do you say \"Won't you drink coffee?\""
     [activities.options.choice]
     kanji = "コーヒーを 飲みませんか。"
     hiragana = "こーひーを のみませんか。"
-    romaji = "koohii wo   nomi masenka."
+    romaji = "koーhiー o nomimasenka."
     english = "Won't you drink coffee?"
 
   [[activities.options]]
@@ -125,7 +125,7 @@ prompt = "How do you say \"Won't you drink coffee?\""
     [activities.options.choice]
     kanji = "コーヒーを 飲みます。"
     hiragana = "こーひーを のみます。"
-    romaji = "koohii wo   nomi masu."
+    romaji = "koーhiー o nomimasu."
     english = "I drink coffee."
 
   [[activities.options]]
@@ -136,7 +136,7 @@ prompt = "How do you say \"Won't you drink coffee?\""
     [activities.options.choice]
     kanji = "コーヒーを 飲みました。"
     hiragana = "こーひーを のみました。"
-    romaji = "koohii wo   nomi mashita."
+    romaji = "koーhiー o nomimashita."
     english = "I drank coffee."
 
 [[activities]]
@@ -149,7 +149,7 @@ feedback = "Great!"
   [activities.target]
   kanji = "レストランへ 行きませんか。"
   hiragana = "れすとらんへ いきませんか。"
-  romaji = "resutoran he   iki masenka."
+  romaji = "resutoran e ikimasenka."
   english = "Won't you go to a restaurant?"
 
   [[activities.tokens]]
@@ -158,7 +158,7 @@ feedback = "Great!"
     [activities.tokens.line]
     kanji = "レストランへ"
     hiragana = "れすとらんへ"
-    romaji = "resutoran he"
+    romaji = "resutoran e"
     english = "to the restaurant"
 
   [[activities.tokens]]
@@ -167,7 +167,7 @@ feedback = "Great!"
     [activities.tokens.line]
     kanji = "行きませんか。"
     hiragana = "いきませんか。"
-    romaji = "iki masenka."
+    romaji = "ikimasenka."
     english = "won't you go?"
 
 [[activities]]
@@ -178,25 +178,25 @@ prompt = "Choose the correct particle for \"Won't you drink coffee?\""
   [activities.target]
   kanji = "コーヒーを 飲みませんか。"
   hiragana = "こーひーを のみませんか。"
-  romaji = "koohii wo   nomi masenka."
+  romaji = "koーhiー o nomimasenka."
   english = "Won't you drink coffee?"
 
   [activities.beforeGap]
   kanji = "コーヒー"
   hiragana = "こーひー"
-  romaji = "koohii"
+  romaji = "koーhiー"
   english = "coffee"
 
   [activities.afterGap]
   kanji = "飲みませんか。"
   hiragana = "のみませんか。"
-  romaji = "nomi masenka."
+  romaji = "nomimasenka."
   english = "won't you drink?"
 
   [[activities.choices]]
   id = "n5-55-p1-0"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = true
   explanation = "を (o) marks the object being drunk."
   feedback = "N/A"
@@ -204,7 +204,7 @@ prompt = "Choose the correct particle for \"Won't you drink coffee?\""
   [[activities.choices]]
   id = "n5-55-p1-1"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = false
   explanation = "に (ni) is for time or location."
   feedback = "N/A"
@@ -212,7 +212,7 @@ prompt = "Choose the correct particle for \"Won't you drink coffee?\""
   [[activities.choices]]
   id = "n5-55-p1-2"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = false
   explanation = "が (ga) marks the subject."
   feedback = "N/A"
@@ -230,7 +230,7 @@ prompt = "Which sentence means \"Won't you go together?\""
     [activities.options.choice]
     kanji = "いっしょに 行きませんか。"
     hiragana = "いっしょに いきませんか。"
-    romaji = "isshoni   iki masenka."
+    romaji = "isshoni ikimasenka."
     english = "Won't you go together?"
 
   [[activities.options]]
@@ -241,7 +241,7 @@ prompt = "Which sentence means \"Won't you go together?\""
     [activities.options.choice]
     kanji = "いっしょに 行きます。"
     hiragana = "いっしょに いきます。"
-    romaji = "isshoni   iki masu."
+    romaji = "isshoni ikimasu."
     english = "I go together."
 
   [[activities.options]]
@@ -252,7 +252,7 @@ prompt = "Which sentence means \"Won't you go together?\""
     [activities.options.choice]
     kanji = "いっしょに 行きました。"
     hiragana = "いっしょに いきました。"
-    romaji = "isshoni   iki mashita."
+    romaji = "isshoni ikimashita."
     english = "I went together."
 
 [[activities]]
@@ -265,7 +265,7 @@ feedback = "Well done!"
   [activities.target]
   kanji = "いっしょに 映画を見ませんか。"
   hiragana = "いっしょに えいがを みませんか。"
-  romaji = "isshoni   eiga wo mima senka."
+  romaji = "isshoni eiga o mimasenka."
   english = "Won't you watch a movie together?"
 
   [[activities.tokens]]
@@ -283,7 +283,7 @@ feedback = "Well done!"
     [activities.tokens.line]
     kanji = "映画を"
     hiragana = "えいがを"
-    romaji = "eiga wo"
+    romaji = "eiga o"
     english = "movie (object)"
 
   [[activities.tokens]]
@@ -292,7 +292,7 @@ feedback = "Well done!"
     [activities.tokens.line]
     kanji = "見ませんか。"
     hiragana = "みませんか。"
-    romaji = "mima senka."
+    romaji = "mimasenka."
     english = "won't you watch?"
 
 [[activities]]
@@ -303,7 +303,7 @@ prompt = "Choose the correct particle for \"Won't you go to a restaurant?\""
   [activities.target]
   kanji = "レストランへ 行きませんか。"
   hiragana = "れすとらんへ いきませんか。"
-  romaji = "resutoran he   iki masenka."
+  romaji = "resutoran e ikimasenka."
   english = "Won't you go to a restaurant?"
 
   [activities.beforeGap]
@@ -315,13 +315,13 @@ prompt = "Choose the correct particle for \"Won't you go to a restaurant?\""
   [activities.afterGap]
   kanji = "行きませんか。"
   hiragana = "いきませんか。"
-  romaji = "iki masenka."
+  romaji = "ikimasenka."
   english = "won't you go?"
 
   [[activities.choices]]
   id = "n5-55-p2-0"
   particle = "へ"
-  romaji = "tbd"
+  romaji = "he"
   isCorrect = true
   explanation = "へ (e) marks direction/destination."
   feedback = "N/A"
@@ -329,7 +329,7 @@ prompt = "Choose the correct particle for \"Won't you go to a restaurant?\""
   [[activities.choices]]
   id = "n5-55-p2-1"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "を (o) marks an object."
   feedback = "N/A"
@@ -337,7 +337,7 @@ prompt = "Choose the correct particle for \"Won't you go to a restaurant?\""
   [[activities.choices]]
   id = "n5-55-p2-2"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = false
   explanation = "が (ga) marks a subject."
   feedback = "N/A"
@@ -355,7 +355,7 @@ prompt = "How do you say \"Won't you eat together?\""
     [activities.options.choice]
     kanji = "いっしょに 食べませんか。"
     hiragana = "いっしょに たべませんか。"
-    romaji = "isshoni   tabe masenka."
+    romaji = "isshoni tabemasenka."
     english = "Won't you eat together?"
 
   [[activities.options]]
@@ -366,7 +366,7 @@ prompt = "How do you say \"Won't you eat together?\""
     [activities.options.choice]
     kanji = "いっしょに 食べます。"
     hiragana = "いっしょに たべます。"
-    romaji = "isshoni   tabe masu."
+    romaji = "isshoni tabemasu."
     english = "I eat together."
 
   [[activities.options]]
@@ -377,7 +377,7 @@ prompt = "How do you say \"Won't you eat together?\""
     [activities.options.choice]
     kanji = "いっしょに 食べました。"
     hiragana = "いっしょに たべました。"
-    romaji = "isshoni   tabe mashita."
+    romaji = "isshoni tabemashita."
     english = "I ate together."
 
 [[activities]]
@@ -390,7 +390,7 @@ feedback = "Nice!"
   [activities.target]
   kanji = "お茶を 飲みませんか。"
   hiragana = "おちゃを のみませんか。"
-  romaji = "o cha wo   nomi masenka."
+  romaji = "ocha o nomimasenka."
   english = "Won't you drink tea?"
 
   [[activities.tokens]]
@@ -399,7 +399,7 @@ feedback = "Nice!"
     [activities.tokens.line]
     kanji = "お茶を"
     hiragana = "おちゃを"
-    romaji = "o cha wo"
+    romaji = "ocha o"
     english = "tea (object)"
 
   [[activities.tokens]]
@@ -408,7 +408,7 @@ feedback = "Nice!"
     [activities.tokens.line]
     kanji = "飲みませんか。"
     hiragana = "のみませんか。"
-    romaji = "nomi masenka."
+    romaji = "nomimasenka."
     english = "won't you drink?"
 
 [[activities]]
@@ -419,7 +419,7 @@ prompt = "Choose the correct particle for \"Won't you watch a movie?\""
   [activities.target]
   kanji = "映画を 見ませんか。"
   hiragana = "えいがを みませんか。"
-  romaji = "eiga wo   mima senka."
+  romaji = "eiga o mimasenka."
   english = "Won't you watch a movie?"
 
   [activities.beforeGap]
@@ -431,13 +431,13 @@ prompt = "Choose the correct particle for \"Won't you watch a movie?\""
   [activities.afterGap]
   kanji = "見ませんか。"
   hiragana = "みませんか。"
-  romaji = "mima senka."
+  romaji = "mimasenka."
   english = "won't you watch?"
 
   [[activities.choices]]
   id = "n5-55-p3-0"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = true
   explanation = "を (o) marks the object."
   feedback = "N/A"
@@ -445,7 +445,7 @@ prompt = "Choose the correct particle for \"Won't you watch a movie?\""
   [[activities.choices]]
   id = "n5-55-p3-1"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = false
   explanation = "に (ni) is for time/place."
   feedback = "N/A"
@@ -453,7 +453,7 @@ prompt = "Choose the correct particle for \"Won't you watch a movie?\""
   [[activities.choices]]
   id = "n5-55-p3-2"
   particle = "へ"
-  romaji = "tbd"
+  romaji = "he"
   isCorrect = false
   explanation = "へ (e) is for direction."
   feedback = "N/A"
@@ -471,7 +471,7 @@ prompt = "Which sentence means \"Won't you drink tea?\""
     [activities.options.choice]
     kanji = "お茶を 飲みませんか。"
     hiragana = "おちゃを のみませんか。"
-    romaji = "o cha wo   nomi masenka."
+    romaji = "ocha o nomimasenka."
     english = "Won't you drink tea?"
 
   [[activities.options]]
@@ -482,7 +482,7 @@ prompt = "Which sentence means \"Won't you drink tea?\""
     [activities.options.choice]
     kanji = "お茶を 飲みます。"
     hiragana = "おちゃを のみます。"
-    romaji = "o cha wo   nomi masu."
+    romaji = "ocha o nomimasu."
     english = "I drink tea."
 
   [[activities.options]]
@@ -493,7 +493,7 @@ prompt = "Which sentence means \"Won't you drink tea?\""
     [activities.options.choice]
     kanji = "お茶を 飲みました。"
     hiragana = "おちゃを のみました。"
-    romaji = "o cha wo   nomi mashita."
+    romaji = "ocha o nomimashita."
     english = "I drank tea."
 
 [[grammarDetails]]
@@ -503,65 +503,65 @@ meaning = "Won't you...? / Would you like to...? (Polite invitation)"
   [grammarDetails.example]
   kanji = "コーヒーを飲みませんか。"
   hiragana = "こーひーをのみませんか。"
-  romaji = "koohii wo nomi masenka."
+  romaji = "koーhiー o no mimasenka."
   english = "Won't you drink coffee?"
 
 [[practiceLines]]
 kanji = "いっしょに 映画を見ませんか。"
 hiragana = "いっしょに えいがを みませんか。"
-romaji = "isshoni   eiga wo mima senka."
+romaji = "isshoni eiga o mimasenka."
 english = "Won't you watch a movie together?"
 
 [[practiceLines]]
 kanji = "コーヒーを 飲みませんか。"
 hiragana = "こーひーを のみませんか。"
-romaji = "koohii wo   nomi masenka."
+romaji = "koーhiー o nomimasenka."
 english = "Won't you drink coffee?"
 
 [[practiceLines]]
 kanji = "レストランへ 行きませんか。"
 hiragana = "れすとらんへ いきませんか。"
-romaji = "resutoran he   iki masenka."
+romaji = "resutoran e ikimasenka."
 english = "Won't you go to a restaurant?"
 
 [[practiceLines]]
 kanji = "いっしょに 食べませんか。"
 hiragana = "いっしょに たべませんか。"
-romaji = "isshoni   tabe masenka."
+romaji = "isshoni tabemasenka."
 english = "Won't you eat together?"
 
 [[practiceLines]]
 kanji = "お茶を 飲みませんか。"
 hiragana = "おちゃを のみませんか。"
-romaji = "o cha wo   nomi masenka."
+romaji = "ocha o nomimasenka."
 english = "Won't you drink tea?"
 
 [[practiceLines]]
 kanji = "いっしょに 行きませんか。"
 hiragana = "いっしょに いきませんか。"
-romaji = "isshoni   iki masenka."
+romaji = "isshoni ikimasenka."
 english = "Won't you go together?"
 
 [[practiceLines]]
 kanji = "映画を 見ませんか。"
 hiragana = "えいがを みませんか。"
-romaji = "eiga wo   mima senka."
+romaji = "eiga o mimasenka."
 english = "Won't you watch a movie?"
 
 [[practiceLines]]
 kanji = "コーヒーを 飲みませんか。"
 hiragana = "こーひーを のみませんか。"
-romaji = "koohii wo   nomi masenka."
+romaji = "koーhiー o nomimasenka."
 english = "Won't you drink coffee?"
 
 [[practiceLines]]
 kanji = "いっしょに 飲みませんか。"
 hiragana = "いっしょに のみませんか。"
-romaji = "isshoni   nomi masenka."
+romaji = "isshoni nomimasenka."
 english = "Won't you drink together?"
 
 [[practiceLines]]
 kanji = "レストランへ 行きませんか。"
 hiragana = "れすとらんへ いきませんか。"
-romaji = "resutoran he   iki masenka."
+romaji = "resutoran e ikimasenka."
 english = "Won't you go to a restaurant?"

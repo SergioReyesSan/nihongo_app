@@ -13,7 +13,7 @@ grammarPoints = [ "後で～ます" ]
 [[vocabulary]]
 kanji = "メッセージ"
 hiragana = "めっせーじ"
-romaji = "messeeji"
+romaji = "messeーji"
 english = "message"
 
 [[vocabulary]]
@@ -83,7 +83,7 @@ prompt = 'Which one means "I will send it later."?'
     [activities.options.choice]
     kanji = "後で送ります。"
     hiragana = "あとでおくります。"
-    romaji = "atode okuri masu."
+    romaji = "atodeokurimasu."
     english = "I will send it later."
 
   [[activities.options]]
@@ -94,7 +94,7 @@ prompt = 'Which one means "I will send it later."?'
     [activities.options.choice]
     kanji = "今送ります。"
     hiragana = "いまおくります。"
-    romaji = "ima okuri masu."
+    romaji = "imaokurimasu."
     english = "I will send it now."
 
   [[activities.options]]
@@ -105,7 +105,7 @@ prompt = 'Which one means "I will send it later."?'
     [activities.options.choice]
     kanji = "送りました。"
     hiragana = "おくりました。"
-    romaji = "okuri mashita."
+    romaji = "okurimashita."
     english = "I sent it."
 
 [[activities]]
@@ -118,7 +118,7 @@ feedback = "Great!"
   [activities.target]
   kanji = "後で返事をします。"
   hiragana = "あとでへんじをします。"
-  romaji = "atode henji woshimasu."
+  romaji = "atode e nji o shimasu."
   english = "I will reply later."
 
   [[activities.tokens]]
@@ -136,7 +136,7 @@ feedback = "Great!"
     [activities.tokens.line]
     kanji = "返事をします。"
     hiragana = "へんじをします。"
-    romaji = "henji woshimasu."
+    romaji = "henji o shimasu."
     english = "will reply."
 
 [[activities]]
@@ -147,25 +147,25 @@ prompt = 'Choose the correct particle for "I read the message."'
   [activities.target]
   kanji = "メッセージを読みます。"
   hiragana = "めっせーじをよみます。"
-  romaji = "messeeji wo yomi masu."
+  romaji = "messeーji o yomimasu."
   english = "I read the message."
 
   [activities.beforeGap]
   kanji = "メッセージ"
   hiragana = "めっせーじ"
-  romaji = "messeeji"
+  romaji = "messeーji"
   english = "message"
 
   [activities.afterGap]
   kanji = "読みます。"
   hiragana = "よみます。"
-  romaji = "yomi masu."
+  romaji = "yomimasu."
   english = "read."
 
   [[activities.choices]]
   id = "n5-67-p1-0"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = true
   explanation = "を (o) marks the object (message)."
   feedback = "N/A"
@@ -173,7 +173,7 @@ prompt = 'Choose the correct particle for "I read the message."'
   [[activities.choices]]
   id = "n5-67-p1-1"
   particle = "は"
-  romaji = "tbd"
+  romaji = "ha"
   isCorrect = false
   explanation = "は (wa) marks the topic."
   feedback = "N/A"
@@ -181,7 +181,7 @@ prompt = 'Choose the correct particle for "I read the message."'
   [[activities.choices]]
   id = "n5-67-p1-2"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = false
   explanation = "が (ga) marks the subject."
   feedback = "N/A"
@@ -199,7 +199,7 @@ prompt = 'Which one means "I will read it later."?'
     [activities.options.choice]
     kanji = "後で読みます。"
     hiragana = "あとでよみます。"
-    romaji = "atode yomi masu."
+    romaji = "atodeyomimasu."
     english = "I will read it later."
 
   [[activities.options]]
@@ -210,7 +210,7 @@ prompt = 'Which one means "I will read it later."?'
     [activities.options.choice]
     kanji = "今読みます。"
     hiragana = "いまよみます。"
-    romaji = "ima yomi masu."
+    romaji = "imayomimasu."
     english = "I will read it now."
 
   [[activities.options]]
@@ -221,7 +221,7 @@ prompt = 'Which one means "I will read it later."?'
     [activities.options.choice]
     kanji = "読みました。"
     hiragana = "よみました。"
-    romaji = "yomi mashita."
+    romaji = "yomimashita."
     english = "I read it."
 
 [[activities]]
@@ -234,7 +234,7 @@ feedback = "Nice!"
   [activities.target]
   kanji = "後でメッセージを書きます。"
   hiragana = "あとでめっせーじをかきます。"
-  romaji = "atode messeeji wo kaki masu."
+  romaji = "atodemesseーji o kakimasu."
   english = "I will write a message later."
 
   [[activities.tokens]]
@@ -252,7 +252,7 @@ feedback = "Nice!"
     [activities.tokens.line]
     kanji = "メッセージを"
     hiragana = "めっせーじを"
-    romaji = "messeeji wo"
+    romaji = "messeーji o"
     english = "message (object)"
 
   [[activities.tokens]]
@@ -261,7 +261,7 @@ feedback = "Nice!"
     [activities.tokens.line]
     kanji = "書きます。"
     hiragana = "かきます。"
-    romaji = "kaki masu."
+    romaji = "kakimasu."
     english = "will write."
 
 [[activities]]
@@ -272,7 +272,7 @@ prompt = 'Choose the correct particle for "I will write a reply."'
   [activities.target]
   kanji = "返事を書きます。"
   hiragana = "へんじをかきます。"
-  romaji = "henji wo kaki masu."
+  romaji = "henji o kakimasu."
   english = "I will write a reply."
 
   [activities.beforeGap]
@@ -284,13 +284,13 @@ prompt = 'Choose the correct particle for "I will write a reply."'
   [activities.afterGap]
   kanji = "書きます。"
   hiragana = "かきます。"
-  romaji = "kaki masu."
+  romaji = "kakimasu."
   english = "will write."
 
   [[activities.choices]]
   id = "n5-67-p2-0"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = true
   explanation = "を (o) marks the object (reply)."
   feedback = "N/A"
@@ -298,7 +298,7 @@ prompt = 'Choose the correct particle for "I will write a reply."'
   [[activities.choices]]
   id = "n5-67-p2-1"
   particle = "は"
-  romaji = "tbd"
+  romaji = "ha"
   isCorrect = false
   explanation = "は (wa) marks the topic."
   feedback = "N/A"
@@ -306,7 +306,7 @@ prompt = 'Choose the correct particle for "I will write a reply."'
   [[activities.choices]]
   id = "n5-67-p2-2"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = false
   explanation = "が (ga) marks the subject."
   feedback = "N/A"
@@ -324,7 +324,7 @@ prompt = 'Which one means "I will meet later."?'
     [activities.options.choice]
     kanji = "後で会います。"
     hiragana = "あとであいます。"
-    romaji = "atode ai masu."
+    romaji = "atodeaimasu."
     english = "I will meet later."
 
   [[activities.options]]
@@ -335,7 +335,7 @@ prompt = 'Which one means "I will meet later."?'
     [activities.options.choice]
     kanji = "今会います。"
     hiragana = "いまあいます。"
-    romaji = "ima ai masu."
+    romaji = "imaaimasu."
     english = "I will meet now."
 
   [[activities.options]]
@@ -346,7 +346,7 @@ prompt = 'Which one means "I will meet later."?'
     [activities.options.choice]
     kanji = "会いました。"
     hiragana = "あいました。"
-    romaji = "ai mashita."
+    romaji = "aimashita."
     english = "I met."
 
 [[activities]]
@@ -359,7 +359,7 @@ feedback = "Good!"
   [activities.target]
   kanji = "後で返信します。"
   hiragana = "あとでへんしんします。"
-  romaji = "atode henshin shimasu."
+  romaji = "atode e nshinshimasu."
   english = "I will reply later."
 
   [[activities.tokens]]
@@ -377,7 +377,7 @@ feedback = "Good!"
     [activities.tokens.line]
     kanji = "返信します。"
     hiragana = "へんしんします。"
-    romaji = "henshin shimasu."
+    romaji = "henshinshimasu."
     english = "will reply."
 
 [[activities]]
@@ -393,7 +393,7 @@ prompt = 'Which one means "I will read the message now."?'
     [activities.options.choice]
     kanji = "今メッセージを読みます。"
     hiragana = "いまめっせーじをよみます。"
-    romaji = "ima messeeji wo yomi masu."
+    romaji = "imamesseーji o yomimasu."
     english = "I will read the message now."
 
   [[activities.options]]
@@ -404,7 +404,7 @@ prompt = 'Which one means "I will read the message now."?'
     [activities.options.choice]
     kanji = "後で読みます。"
     hiragana = "あとでよみます。"
-    romaji = "atode yomi masu."
+    romaji = "atodeyomimasu."
     english = "I will read it later."
 
   [[activities.options]]
@@ -415,7 +415,7 @@ prompt = 'Which one means "I will read the message now."?'
     [activities.options.choice]
     kanji = "読みます。"
     hiragana = "よみます。"
-    romaji = "yomi masu."
+    romaji = "yomimasu."
     english = "I read."
 
 [[activities]]
@@ -428,7 +428,7 @@ feedback = "Excellent!"
   [activities.target]
   kanji = "後でメッセージを送ります。"
   hiragana = "あとでめっせーじをおくります。"
-  romaji = "atode messeeji wo okuri masu."
+  romaji = "atodemesseーji o okurimasu."
   english = "I will send a message later."
 
   [[activities.tokens]]
@@ -446,7 +446,7 @@ feedback = "Excellent!"
     [activities.tokens.line]
     kanji = "メッセージを"
     hiragana = "めっせーじを"
-    romaji = "messeeji wo"
+    romaji = "messeーji o"
     english = "message (object)"
 
   [[activities.tokens]]
@@ -455,7 +455,7 @@ feedback = "Excellent!"
     [activities.tokens.line]
     kanji = "送ります。"
     hiragana = "おくります。"
-    romaji = "okuri masu."
+    romaji = "okurimasu."
     english = "will send."
 
 [[grammarDetails]]
@@ -465,65 +465,65 @@ meaning = "Will do (something) later."
   [grammarDetails.example]
   kanji = "後で送ります。"
   hiragana = "あとでおくります。"
-  romaji = "atode okuri masu."
+  romaji = "atodeokurimasu."
   english = "I will send it later."
 
 [[practiceLines]]
 kanji = "後で送ります。"
 hiragana = "あとでおくります。"
-romaji = "atode okuri masu."
+romaji = "atodeokurimasu."
 english = "I will send it later."
 
 [[practiceLines]]
 kanji = "後で返事をします。"
 hiragana = "あとでへんじをします。"
-romaji = "atode henji woshimasu."
+romaji = "atode e nji o shimasu."
 english = "I will reply later."
 
 [[practiceLines]]
 kanji = "今メッセージを読みます。"
 hiragana = "いまめっせーじをよみます。"
-romaji = "ima messeeji wo yomi masu."
+romaji = "imamesseーji o yomimasu."
 english = "I will read the message now."
 
 [[practiceLines]]
 kanji = "後で読みます。"
 hiragana = "あとでよみます。"
-romaji = "atode yomi masu."
+romaji = "atodeyomimasu."
 english = "I will read it later."
 
 [[practiceLines]]
 kanji = "後でメッセージを書きます。"
 hiragana = "あとでめっせーじをかきます。"
-romaji = "atode messeeji wo kaki masu."
+romaji = "atodemesseーji o kakimasu."
 english = "I will write a message later."
 
 [[practiceLines]]
 kanji = "後で返信します。"
 hiragana = "あとでへんしんします。"
-romaji = "atode henshin shimasu."
+romaji = "atode e nshinshimasu."
 english = "I will reply later."
 
 [[practiceLines]]
 kanji = "後で会います。"
 hiragana = "あとであいます。"
-romaji = "atode ai masu."
+romaji = "atodeaimasu."
 english = "I will meet (you) later."
 
 [[practiceLines]]
 kanji = "今、返事を書きます。"
 hiragana = "いま、へんじをかきます。"
-romaji = "ima , henji wo kaki masu."
+romaji = "ima, henji o kakimasu."
 english = "I will write a reply now."
 
 [[practiceLines]]
 kanji = "メッセージを後で送ります。"
 hiragana = "めっせーじをあとでおくります。"
-romaji = "messeeji wo atode okuri masu."
+romaji = "messeーji o atodeokurimasu."
 english = "I will send the message later."
 
 [[practiceLines]]
 kanji = "後で携帯を読みます。"
 hiragana = "あとでけいたいをよみます。"
-romaji = "atode keitai wo yomi masu."
+romaji = "atodekeitai o yomimasu."
 english = "I will read the mobile phone later."

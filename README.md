@@ -101,26 +101,26 @@ All curriculum content that represents Japanese language text must use this comp
 
 Lesson data is centralized through `src/data/lessonRegistry.ts`, which exports helpers for retrieving lessons and activities by JLPT level and for validating the curriculum. Level tracks derive their lesson IDs from this registry so new lesson modules can be added without duplicating IDs in navigation metadata.
 
-Curriculum source files are organized in **YAML** format under `src/data/lessons/`:
+Curriculum source files are organized in **TOML** format under `src/data/lessons/`:
 
 ```text
 src/data/lessons/
    index.ts
    n5/
       index.ts (AUTO-GENERATED)
-      N5-01-SelfIntroductions.yaml
-      N5-02-CheckoutExchange.yaml
+      N5-01-SelfIntroductions.toml
+      N5-02-CheckoutExchange.toml
    n4/
       index.ts (AUTO-GENERATED)
-      N4-01-TableReservations.yaml
+      N4-01-TableReservations.toml
 ```
 
-Each lesson lives in its own `.yaml` file. A lesson file contains its scenario, can-do statements, grammar details, vocabulary, practice lines, and every activity for that lesson. During development and building, `scripts/compile-lessons.mjs` automatically parses all `.yaml` files, runs validators, generates the level-specific `index.ts` files, and generates a unified `public/lessons.json` file for online distribution.
+Each lesson lives in its own `.toml` file. A lesson file contains its scenario, can-do statements, grammar details, vocabulary, practice lines, and every activity for that lesson. During development and building, `scripts/compile-lessons.mjs` automatically parses all `.toml` files, runs validators, generates the level-specific `index.ts` files, and generates a unified `public/lessons.json` file for online distribution.
 
 To add a lesson:
 
-1. Read `docs/LESSON_DESIGN_REFERENCE.md` and create a new lesson file with a `.yaml` extension in the matching level folder.
-2. Define the lesson structure following the YAML standard guidelines.
+1. Read `docs/LESSON_DESIGN_REFERENCE.md` and create a new lesson file with a `.toml` extension in the matching level folder.
+2. Define the lesson structure following the TOML standard guidelines.
 3. Run the development server (`npm run dev`) or build (`npm run build`). The build process will automatically compile and register the new lesson.
 
 ### 3. Gamified Practice Engines

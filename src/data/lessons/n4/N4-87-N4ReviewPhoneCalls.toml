@@ -15,67 +15,67 @@ grammarPoints = [ "polite/humble forms, requests" ]
 [[vocabulary]]
 kanji = "電話"
 hiragana = "でんわ"
-romaji = "tbd"
+romaji = "denwa"
 english = "telephone/phone"
 
 [[vocabulary]]
 kanji = "担当者"
 hiragana = "たんとうしゃ"
-romaji = "tbd"
+romaji = "tantousha"
 english = "person in charge"
 
 [[vocabulary]]
 kanji = "留守"
 hiragana = "るす"
-romaji = "tbd"
+romaji = "rusu"
 english = "absence (at home/office)"
 
 [[vocabulary]]
 kanji = "折り返す"
 hiragana = "おりかえす"
-romaji = "tbd"
+romaji = "orikaesu"
 english = "to call back"
 
 [[vocabulary]]
 kanji = "伝言"
 hiragana = "でんごん"
-romaji = "tbd"
+romaji = "dengon"
 english = "message"
 
 [[vocabulary]]
 kanji = "確認"
 hiragana = "かくにん"
-romaji = "tbd"
+romaji = "kakunin"
 english = "confirmation"
 
 [[vocabulary]]
 kanji = "申し上げる"
 hiragana = "もうしあげる"
-romaji = "tbd"
+romaji = "moushiageru"
 english = "to say (humble)"
 
 [[vocabulary]]
 kanji = "承る"
 hiragana = "うけたまわる"
-romaji = "tbd"
+romaji = "uketamawaru"
 english = "to accept/hear (humble)"
 
 [[vocabulary]]
 kanji = "お願い"
 hiragana = "おねがい"
-romaji = "tbd"
+romaji = "onegai"
 english = "request"
 
 [[vocabulary]]
 kanji = "様"
 hiragana = "さま"
-romaji = "tbd"
+romaji = "sama"
 english = "Mr./Ms. (honorific)"
 
 [[vocabulary]]
 kanji = "連絡"
 hiragana = "れんらく"
-romaji = "tbd"
+romaji = "renraku"
 english = "contact"
 
 [[activities]]
@@ -91,7 +91,7 @@ prompt = 'Which sentence is the most polite way to say "I am checking"?'
     [activities.options.choice]
     kanji = "確認しております。"
     hiragana = "かくにんしております。"
-    romaji = "tbd"
+    romaji = "kakuninshiteorimasu."
     english = "I am currently confirming."
 
   [[activities.options]]
@@ -102,7 +102,7 @@ prompt = 'Which sentence is the most polite way to say "I am checking"?'
     [activities.options.choice]
     kanji = "確認しています。"
     hiragana = "かくにんしています。"
-    romaji = "tbd"
+    romaji = "kakuninshiteimasu."
     english = "I am checking."
 
   [[activities.options]]
@@ -113,7 +113,7 @@ prompt = 'Which sentence is the most polite way to say "I am checking"?'
     [activities.options.choice]
     kanji = "確認します。"
     hiragana = "かくにんします。"
-    romaji = "tbd"
+    romaji = "kakuninshimasu."
     english = "I will check."
 
 [[activities]]
@@ -126,7 +126,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "折り返しお電話します。"
   hiragana = "おりかえしおでんわします。"
-  romaji = "tbd"
+  romaji = "orikaeshiodenwashimasu."
   english = "I will call you back."
 
   [[activities.tokens]]
@@ -135,7 +135,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "折り返し"
     hiragana = "おりかえし"
-    romaji = "tbd"
+    romaji = "orikaeshi"
     english = "callback (object)"
 
   [[activities.tokens]]
@@ -144,7 +144,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "お電話します。"
     hiragana = "おでんわします。"
-    romaji = "tbd"
+    romaji = "odenwashimasu."
     english = "will call (polite)."
 
 [[activities]]
@@ -155,19 +155,19 @@ prompt = "Select the correct particle: 'Leave [a] message.'"
   [activities.target]
   kanji = "伝言をお願いします。"
   hiragana = "でんごんをおねがいします。"
-  romaji = "tbd"
+  romaji = "dengon' o onegaishimasu."
   english = "Please leave a message."
 
   [activities.beforeGap]
   kanji = "伝言"
   hiragana = "でんごん"
-  romaji = "tbd"
+  romaji = "dengon"
   english = "message"
 
   [activities.afterGap]
   kanji = "をお願いします。"
   hiragana = "をおねがいします。"
-  romaji = "tbd"
+  romaji = "oonegaishimasu."
   english = "please request."
 
   [[activities.choices]]
@@ -199,7 +199,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "田中さんはいますか。"
     hiragana = "たなかさんはいますか。"
-    romaji = "tanaka sanhaimasuka."
+    romaji = "tanakasan wa imasuka."
     english = "Is Mr. Tanaka there?"
 
     [[activities.nodes.choices]]
@@ -210,7 +210,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "田中はただいま留守です。"
       hiragana = "たなかはただいまるすです。"
-      romaji = "tanaka hatadaima rusu desu."
+      romaji = "tanaka wa tadaimarusudesu."
       english = "Mr. Tanaka is away at the moment."
 
       [activities.nodes.choices.scoreModifier]
@@ -225,7 +225,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "伝言をお願いできますか。"
       hiragana = "でんごんをおねがいできますか。"
-      romaji = "dengon woo negai dekimasuka."
+      romaji = "dengon' o onegaidekimasuka."
       english = "Can I leave a message?"
 
       [activities.nodes.choices.scoreModifier]
@@ -240,7 +240,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "はい、承りました。"
     hiragana = "はい、うけたまわりました。"
-    romaji = "hai , uketamawari mashita."
+    romaji = "hai, uketamawarimashita."
     english = "Yes, I have taken it (humble)."
 
 [[activities]]
@@ -251,13 +251,13 @@ prompt = "Read the phone etiquette and answer."
   [[activities.passage]]
   kanji = "お名前を伺ってもよろしいですか。"
   hiragana = "おなまえをうかがってもよろしいですか。"
-  romaji = "tbd"
+  romaji = "onamae o ukagattemoyoroshiidesuka."
   english = "May I ask your name?"
 
   [[activities.passage]]
   kanji = "担当者に伝えておきます。"
   hiragana = "たんとうしゃにつたえておきます。"
-  romaji = "tbd"
+  romaji = "tantoushanitsutaeteokimasu."
   english = "I will tell the person in charge."
 
   [[activities.questions]]
@@ -267,7 +267,7 @@ prompt = "Read the phone etiquette and answer."
     [activities.questions.line]
     kanji = "何を伺いたいですか。"
     hiragana = "なにをうかがいたいですか。"
-    romaji = "tbd"
+    romaji = "nani o ukagaitaidesuka."
     english = "What do they want to ask?"
 
     [[activities.questions.options]]
@@ -278,7 +278,7 @@ prompt = "Read the phone etiquette and answer."
       [activities.questions.options.choice]
       kanji = "名前"
       hiragana = "なまえ"
-      romaji = "tbd"
+      romaji = "namae"
       english = "The name"
 
     [[activities.questions.options]]
@@ -289,7 +289,7 @@ prompt = "Read the phone etiquette and answer."
       [activities.questions.options.choice]
       kanji = "伝言"
       hiragana = "でんごん"
-      romaji = "tbd"
+      romaji = "dengon"
       english = "A message"
 
 [[activities]]
@@ -302,7 +302,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "後ほどお電話します。"
   hiragana = "のちほどおでんわします。"
-  romaji = "tbd"
+  romaji = "nochihodoodenwashimasu."
   english = "I will call later."
 
   [[activities.tokens]]
@@ -311,7 +311,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "後ほど"
     hiragana = "のちほど"
-    romaji = "tbd"
+    romaji = "nochihodo"
     english = "later (formal)"
 
   [[activities.tokens]]
@@ -320,7 +320,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "お電話します。"
     hiragana = "おでんわします。"
-    romaji = "tbd"
+    romaji = "odenwashimasu."
     english = "will call (polite)."
 
 [[activities]]
@@ -336,7 +336,7 @@ prompt = 'Which sentence uses humble language to say "I will say"?'
     [activities.options.choice]
     kanji = "申し上げます。"
     hiragana = "もうしあげます。"
-    romaji = "tbd"
+    romaji = "moushiagemasu."
     english = "I will say (humble)."
 
   [[activities.options]]
@@ -347,7 +347,7 @@ prompt = 'Which sentence uses humble language to say "I will say"?'
     [activities.options.choice]
     kanji = "言います。"
     hiragana = "いいます。"
-    romaji = "tbd"
+    romaji = "iimasu."
     english = "I will say."
 
   [[activities.options]]
@@ -358,7 +358,7 @@ prompt = 'Which sentence uses humble language to say "I will say"?'
     [activities.options.choice]
     kanji = "言わせてください。"
     hiragana = "いわせてください。"
-    romaji = "tbd"
+    romaji = "iwasetekudasai."
     english = "Please let me say."
 
 [[activities]]
@@ -369,19 +369,19 @@ prompt = "Select the correct particle: 'Please tell [the] person in charge.'"
   [activities.target]
   kanji = "担当者に伝えてください。"
   hiragana = "たんとうしゃにつたえてください。"
-  romaji = "tbd"
+  romaji = "tantoushanitsutaetekudasai."
   english = "Please tell the person in charge."
 
   [activities.beforeGap]
   kanji = "担当者"
   hiragana = "たんとうしゃ"
-  romaji = "tbd"
+  romaji = "tantousha"
   english = "person in charge"
 
   [activities.afterGap]
   kanji = "に伝えてください。"
   hiragana = "につたえてください。"
-  romaji = "tbd"
+  romaji = "nitsutaetekudasai."
   english = "please tell."
 
   [[activities.choices]]
@@ -410,7 +410,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "折り返しお電話させていただきます。"
   hiragana = "おりかえしおでんわさせていただきます。"
-  romaji = "tbd"
+  romaji = "orikaeshiodenwasaseteitadakimasu."
   english = "I will call you back (humble/polite)."
 
   [[activities.tokens]]
@@ -419,7 +419,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "折り返し"
     hiragana = "おりかえし"
-    romaji = "tbd"
+    romaji = "orikaeshi"
     english = "callback (object)"
 
   [[activities.tokens]]
@@ -428,7 +428,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "お電話させていただきます。"
     hiragana = "おでんわさせていただきます。"
-    romaji = "tbd"
+    romaji = "odenwasaseteitadakimasu."
     english = "I will call you (humble)."
 
 [[activities]]
@@ -444,7 +444,7 @@ prompt = 'Which sentence is a polite response to "Thank you for calling"?'
     [activities.options.choice]
     kanji = "こちらこそ、ありがとうございます。"
     hiragana = "こちらこそ、ありがとうございます。"
-    romaji = "tbd"
+    romaji = "kochirakoso, arigatougozaimasu."
     english = "Thank you, too."
 
   [[activities.options]]
@@ -455,7 +455,7 @@ prompt = 'Which sentence is a polite response to "Thank you for calling"?'
     [activities.options.choice]
     kanji = "いいえ。"
     hiragana = "いいえ。"
-    romaji = "tbd"
+    romaji = "iie."
     english = "No."
 
   [[activities.options]]
@@ -466,7 +466,7 @@ prompt = 'Which sentence is a polite response to "Thank you for calling"?'
     [activities.options.choice]
     kanji = "どういたしまして。"
     hiragana = "どういたしまして。"
-    romaji = "tbd"
+    romaji = "douitashimashite."
     english = "You're welcome."
 
 [[grammarDetails]]
@@ -476,65 +476,65 @@ meaning = "am doing (polite), to be allowed to do, could you please..."
   [grammarDetails.example]
   kanji = "確認しております。"
   hiragana = "かくにんしております。"
-  romaji = "tbd"
+  romaji = "kakuninshiteorimasu."
   english = "I am currently confirming."
 
 [[practiceLines]]
 kanji = "確認しております。"
 hiragana = "かくにんしております。"
-romaji = "tbd"
+romaji = "kakuninshiteorimasu."
 english = "I am currently confirming."
 
 [[practiceLines]]
 kanji = "折り返しお電話します。"
 hiragana = "おりかえしおでんわします。"
-romaji = "tbd"
+romaji = "orikaeshiodenwashimasu."
 english = "I will call you back."
 
 [[practiceLines]]
 kanji = "伝言をお願いできますか。"
 hiragana = "でんごんをおねがいできますか。"
-romaji = "tbd"
+romaji = "dengon' o onegaidekimasuka."
 english = "Can I leave a message?"
 
 [[practiceLines]]
 kanji = "担当者は席を外しております。"
 hiragana = "たんとうしゃはせきをはずしております。"
-romaji = "tbd"
+romaji = "tantousha wa seki o wa zushiteorimasu."
 english = "The person in charge is away from their desk."
 
 [[practiceLines]]
 kanji = "お名前を伺ってもよろしいですか。"
 hiragana = "おなまえをうかがってもよろしいですか。"
-romaji = "tbd"
+romaji = "onamae o ukagattemoyoroshiidesuka."
 english = "May I ask your name?"
 
 [[practiceLines]]
 kanji = "後ほどお電話させていただきます。"
 hiragana = "のちほどおでんわさせていただきます。"
-romaji = "tbd"
+romaji = "nochihodoodenwasaseteitadakimasu."
 english = "I will call you later (humble)."
 
 [[practiceLines]]
 kanji = "伝言をお願いいたします。"
 hiragana = "でんごんをおねがいいたします。"
-romaji = "tbd"
+romaji = "dengon' o onegaiitashimasu."
 english = "I request a message (polite)."
 
 [[practiceLines]]
 kanji = "申し訳ございません。"
 hiragana = "もうしわけございません。"
-romaji = "tbd"
+romaji = "moushiwakegozaimasen."
 english = "I am very sorry (formal)."
 
 [[practiceLines]]
 kanji = "担当者に伝えていただけますか。"
 hiragana = "たんとうしゃにつたえていただけますか。"
-romaji = "tbd"
+romaji = "tantoushanitsutaeteitadakemasuka."
 english = "Could you tell the person in charge?"
 
 [[practiceLines]]
 kanji = "お電話ありがとうございます。"
 hiragana = "おでんわありがとうございます。"
-romaji = "tbd"
+romaji = "odenwaarigatougozaimasu."
 english = "Thank you for your call."

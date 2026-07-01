@@ -20,91 +20,91 @@ culturalNotes = [
 [[vocabulary]]
 kanji = "銀行"
 hiragana = "ぎんこう"
-romaji = "tbd"
+romaji = "ginkou"
 english = "bank"
 
 [[vocabulary]]
 kanji = "申請"
 hiragana = "しんせい"
-romaji = "tbd"
+romaji = "shinsei"
 english = "application"
 
 [[vocabulary]]
 kanji = "account"
 hiragana = "あかうんと"
-romaji = "tbd"
+romaji = "akaunto"
 english = "account"
 
 [[vocabulary]]
 kanji = "預金"
 hiragana = "ちょきん"
-romaji = "tbd"
+romaji = "chokin"
 english = "deposit"
 
 [[vocabulary]]
 kanji = "引き出し"
 hiragana = "ひきだし"
-romaji = "tbd"
+romaji = "hikidashi"
 english = "withdrawal"
 
 [[vocabulary]]
 kanji = "金"
 hiragana = "きん"
-romaji = "tbd"
+romaji = "kin"
 english = "money"
 
 [[vocabulary]]
 kanji = "お金"
 hiragana = "おかね"
-romaji = "tbd"
+romaji = "okane"
 english = "money"
 
 [[vocabulary]]
 kanji = "通帳"
 hiragana = "つうちょう"
-romaji = "tbd"
+romaji = "tsuuchou"
 english = "bank book"
 
 [[vocabulary]]
 kanji = "金融"
 hiragana = "きんゆう"
-romaji = "tbd"
+romaji = "kin'yuu"
 english = "finance"
 
 [[vocabulary]]
 kanji = "金融機関"
 hiragana = "きんゆうきかん"
-romaji = "tbd"
+romaji = "kin'yuukikan"
 english = "financial institution"
 
 [[vocabulary]]
 kanji = "利子"
 hiragana = "りし"
-romaji = "tbd"
+romaji = "rishi"
 english = "interest"
 
 [[vocabulary]]
 kanji = "手数料"
 hiragana = "てすうりょう"
-romaji = "tbd"
+romaji = "tesuuryou"
 english = "fee"
 
 [[vocabulary]]
 kanji = "送金"
 hiragana = "そうきん"
-romaji = "tbd"
+romaji = "soukin"
 english = "money transfer"
 
 [[vocabulary]]
 kanji = "口座"
 hiragana = "こうざ"
-romaji = "tbd"
+romaji = "kouza"
 english = "account"
 
 [[vocabulary]]
 kanji = "お支払い"
 hiragana = "おしはらい"
-romaji = "tbd"
+romaji = "oshi wa rai"
 english = "payment"
 
 [[activities]]
@@ -120,7 +120,7 @@ prompt = 'Choose the sentence that means "After applying, I confirm."'
     [activities.options.choice]
     kanji = "申請してから、確認します。"
     hiragana = "しんせいしてから、かくにんします。"
-    romaji = "tbd"
+    romaji = "shinseishitekara, kakuninshimasu."
     english = "After applying, I confirm."
 
   [[activities.options]]
@@ -131,7 +131,7 @@ prompt = 'Choose the sentence that means "After applying, I confirm."'
     [activities.options.choice]
     kanji = "申請します。"
     hiragana = "しんせいします。"
-    romaji = "tbd"
+    romaji = "shinseishimasu."
     english = "I apply."
 
   [[activities.options]]
@@ -142,7 +142,7 @@ prompt = 'Choose the sentence that means "After applying, I confirm."'
     [activities.options.choice]
     kanji = "申請して確認します。"
     hiragana = "しんせいしてかくにんします。"
-    romaji = "tbd"
+    romaji = "shinseishitekakuninshimasu."
     english = "Applying and confirming."
 
 [[activities]]
@@ -155,7 +155,7 @@ feedback = "Perfect! This uses the proper request pattern."
   [activities.target]
   kanji = "申請をします。"
   hiragana = "しんせいをします。"
-  romaji = "tbd"
+  romaji = "shinsei o shimasu."
   english = "I apply."
 
   [[activities.tokens]]
@@ -164,7 +164,7 @@ feedback = "Perfect! This uses the proper request pattern."
     [activities.tokens.line]
     kanji = "申請を"
     hiragana = "しんせいを"
-    romaji = "tbd"
+    romaji = "shinsei o"
     english = "application (object)"
 
   [[activities.tokens]]
@@ -173,7 +173,7 @@ feedback = "Perfect! This uses the proper request pattern."
     [activities.tokens.line]
     kanji = "します"
     hiragana = "します"
-    romaji = "tbd"
+    romaji = "shimasu"
     english = "I do"
 
 [[activities]]
@@ -184,19 +184,19 @@ prompt = "Choose the correct particle for (Eat [gap] not to eat)."
   [activities.target]
   kanji = "食べてはいけません。"
   hiragana = "たべてはいけません。"
-  romaji = "tbd"
+  romaji = "tabete wa ikemasen."
   english = "You must not eat."
 
   [activities.beforeGap]
   kanji = "食べ"
   hiragana = "たべ"
-  romaji = "tbd"
+  romaji = "tabe"
   english = "eat"
 
   [activities.afterGap]
   kanji = "てはいけません。"
   hiragana = "てはいけません。"
-  romaji = "tbd"
+  romaji = "te wa ikemasen."
   english = "must not do"
 
   [[activities.choices]]
@@ -236,7 +236,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "申請してから、確認します。"
     hiragana = "しんせいしてから、かくにんします。"
-    romaji = "shinsei shite kara, kakunin shimasu."
+    romaji = "shinseishitekara, kakuninshimasu."
     english = "After applying, I confirm."
 
     [[activities.nodes.choices]]
@@ -247,7 +247,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "申請します。"
       hiragana = "しんせいします。"
-      romaji = "shinsei shimasu."
+      romaji = "shinseishimasu."
       english = "I apply."
 
       [activities.nodes.choices.scoreModifier]
@@ -262,7 +262,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "お願いします。"
       hiragana = "おねがいします。"
-      romaji = "onegai shimasu."
+      romaji = "onegaishimasu."
       english = "Please."
 
       [activities.nodes.choices.scoreModifier]
@@ -277,7 +277,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "申請をしましたか？"
     hiragana = "しんせいをしましたか？"
-    romaji = "shinsei wo shimashita ka?"
+    romaji = "shinsei o shimashitaka?"
     english = "Have you submitted an application?"
 
 [[activities]]
@@ -293,7 +293,7 @@ prompt = "Which sentence correctly uses ～てから?"
     [activities.options.choice]
     kanji = "申請してから、確認します。"
     hiragana = "しんせいしてから、かくにんします。"
-    romaji = "tbd"
+    romaji = "shinseishitekara, kakuninshimasu."
     english = "After applying, I confirm."
 
   [[activities.options]]
@@ -304,7 +304,7 @@ prompt = "Which sentence correctly uses ～てから?"
     [activities.options.choice]
     kanji = "申請します。"
     hiragana = "しんせいします。"
-    romaji = "tbd"
+    romaji = "shinseishimasu."
     english = "I apply."
 
   [[activities.options]]
@@ -315,7 +315,7 @@ prompt = "Which sentence correctly uses ～てから?"
     [activities.options.choice]
     kanji = "申請して確認します。"
     hiragana = "しんせいしてかくにんします。"
-    romaji = "tbd"
+    romaji = "shinseishitekakuninshimasu."
     english = "Applying and confirming."
 
 [[activities]]
@@ -331,7 +331,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "銀行に来ました。"
     hiragana = "ぎんこうにきました。"
-    romaji = "ginkou ni kimashita."
+    romaji = "ginkounikimashita."
     english = "I came to the bank."
 
     [[activities.nodes.choices]]
@@ -342,7 +342,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "申請をします。"
       hiragana = "しんせいをします。"
-      romaji = "shinsei wo shimasu."
+      romaji = "shinsei o shimasu."
       english = "I apply."
 
       [activities.nodes.choices.scoreModifier]
@@ -357,7 +357,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "お金の種類を教えてください。"
       hiragana = "おかねのしゅるいをおしえてください。"
-      romaji = "okane no shurui wo oshiete kudasai."
+      romaji = "okane no shurui o oshietekudasai."
       english = "Please tell me the types of money."
 
       [activities.nodes.choices.scoreModifier]
@@ -372,7 +372,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "申請の手続きはこのようなものです。"
     hiragana = "しんせいのつうろくはこのようなものです。"
-    romaji = "shinsei no tsuuroku wa kono you na mono desu."
+    romaji = "shinsei no tsuuroku wa konoyounamo no desu."
     english = "The application process is something like this."
 
 [[activities]]
@@ -385,7 +385,7 @@ feedback = "Perfect! This is the basic form for depositing."
   [activities.target]
   kanji = "預金をします。"
   hiragana = "ちょきんをします。"
-  romaji = "tbd"
+  romaji = "chokin' o shimasu."
   english = "I deposit."
 
   [[activities.tokens]]
@@ -394,7 +394,7 @@ feedback = "Perfect! This is the basic form for depositing."
     [activities.tokens.line]
     kanji = "預金を"
     hiragana = "ちょきんを"
-    romaji = "tbd"
+    romaji = "chokin' o"
     english = "deposit (object)"
 
   [[activities.tokens]]
@@ -403,7 +403,7 @@ feedback = "Perfect! This is the basic form for depositing."
     [activities.tokens.line]
     kanji = "します"
     hiragana = "します"
-    romaji = "tbd"
+    romaji = "shimasu"
     english = "I do"
 
 [[activities]]
@@ -414,25 +414,25 @@ prompt = "Match the terms with their descriptions."
   [[activities.passage]]
   kanji = "申請してから、確認します。"
   hiragana = "しんせいしてから、かくにんします。"
-  romaji = "tbd"
+  romaji = "shinseishitekara, kakuninshimasu."
   english = "After applying, I confirm."
 
   [[activities.passage]]
   kanji = "これも食べてもいいです。"
   hiragana = "これもたべてもいいです。"
-  romaji = "tbd"
+  romaji = "koremotabetemoiidesu."
   english = "It is okay to eat this too."
 
   [[activities.passage]]
   kanji = "食べてはいけません。"
   hiragana = "たべてはいけません。"
-  romaji = "tbd"
+  romaji = "tabete wa ikemasen."
   english = "You must not eat."
 
   [[activities.passage]]
   kanji = "銀行に来ました。"
   hiragana = "ぎんこうにきました。"
-  romaji = "tbd"
+  romaji = "ginkounikimashita."
   english = "I came to the bank."
 
   [[activities.questions]]
@@ -442,7 +442,7 @@ prompt = "Match the terms with their descriptions."
     [activities.questions.line]
     kanji = "申請してから、確認します。"
     hiragana = "しんせいしてから、かくにんします。"
-    romaji = "tbd"
+    romaji = "shinseishitekara, kakuninshimasu."
     english = "After applying, I confirm."
 
     [[activities.questions.options]]
@@ -453,7 +453,7 @@ prompt = "Match the terms with their descriptions."
       [activities.questions.options.choice]
       kanji = "申請してから、確認します。"
       hiragana = "しんせいしてから、かくにんします。"
-      romaji = "tbd"
+      romaji = "shinseishitekara, kakuninshimasu."
       english = "After applying, I confirm."
 
     [[activities.questions.options]]
@@ -464,7 +464,7 @@ prompt = "Match the terms with their descriptions."
       [activities.questions.options.choice]
       kanji = "これも食べてもいいです。"
       hiragana = "これもたべてもいいです。"
-      romaji = "tbd"
+      romaji = "koremotabetemoiidesu."
       english = "It is okay to eat this too."
 
   [[activities.questions]]
@@ -474,7 +474,7 @@ prompt = "Match the terms with their descriptions."
     [activities.questions.line]
     kanji = "銀行に来ました。"
     hiragana = "ぎんこうにきました。"
-    romaji = "tbd"
+    romaji = "ginkounikimashita."
     english = "I came to the bank."
 
     [[activities.questions.options]]
@@ -485,7 +485,7 @@ prompt = "Match the terms with their descriptions."
       [activities.questions.options.choice]
       kanji = "銀行に来ました。"
       hiragana = "ぎんこうにきました。"
-      romaji = "tbd"
+      romaji = "ginkounikimashita."
       english = "I came to the bank."
 
     [[activities.questions.options]]
@@ -496,7 +496,7 @@ prompt = "Match the terms with their descriptions."
       [activities.questions.options.choice]
       kanji = "預金をします。"
       hiragana = "ちょきんをします。"
-      romaji = "tbd"
+      romaji = "chokin' o shimasu."
       english = "I deposit."
 
 [[activities]]
@@ -507,19 +507,19 @@ prompt = "Choose the correct particle for (Bank [gap] to come)."
   [activities.target]
   kanji = "銀行に来ました。"
   hiragana = "ぎんこうにきました。"
-  romaji = "tbd"
+  romaji = "ginkounikimashita."
   english = "I came to the bank."
 
   [activities.beforeGap]
   kanji = "銀行"
   hiragana = "ぎんこう"
-  romaji = "tbd"
+  romaji = "ginkou"
   english = "bank"
 
   [activities.afterGap]
   kanji = "に来ました。"
   hiragana = "にきました。"
-  romaji = "tbd"
+  romaji = "nikimashita."
   english = "came to (polite)"
 
   [[activities.choices]]
@@ -559,7 +559,7 @@ prompt = "What does 銀行に来ました mean?"
     [activities.options.choice]
     kanji = "銀行に来ました"
     hiragana = "ぎんこうにきました"
-    romaji = "tbd"
+    romaji = "ginkounikimashita"
     english = "I came to the bank"
 
   [[activities.options]]
@@ -570,7 +570,7 @@ prompt = "What does 銀行に来ました mean?"
     [activities.options.choice]
     kanji = "申請します"
     hiragana = "しんせいします"
-    romaji = "tbd"
+    romaji = "shinseishimasu"
     english = "I apply"
 
   [[activities.options]]
@@ -581,7 +581,7 @@ prompt = "What does 銀行に来ました mean?"
     [activities.options.choice]
     kanji = "預金をします"
     hiragana = "ちょきんをします"
-    romaji = "tbd"
+    romaji = "chokin' o shimasu"
     english = "I deposit"
 
 [[grammarDetails]]
@@ -591,7 +591,7 @@ meaning = "Used to express that an action is not allowed or forbidden."
   [grammarDetails.example]
   kanji = "食べてはいけません。"
   hiragana = "たべてはいけません。"
-  romaji = "tbd"
+  romaji = "tabete wa ikemasen."
   english = "You must not eat."
 
 [[grammarDetails]]
@@ -601,7 +601,7 @@ meaning = "Indicates permission to do something."
   [grammarDetails.example]
   kanji = "これも食べてもいいです。"
   hiragana = "これもたべてもいいです。"
-  romaji = "tbd"
+  romaji = "koremotabetemoiidesu."
   english = "It is okay to eat this too."
 
 [[grammarDetails]]
@@ -611,125 +611,125 @@ meaning = "Indicates that one action happens after another action."
   [grammarDetails.example]
   kanji = "申請してから、確認します。"
   hiragana = "しんせいしてから、かくにんします。"
-  romaji = "tbd"
+  romaji = "shinseishitekara, kakuninshimasu."
   english = "After applying, I confirm."
 
 [[practiceLines]]
 kanji = "申請してから、確認します。"
 hiragana = "しんせいしてから、かくにんします。"
-romaji = "tbd"
+romaji = "shinseishitekara, kakuninshimasu."
 english = "After applying, I confirm."
 
 [[practiceLines]]
 kanji = "これも食べてもいいです。"
 hiragana = "これもたべてもいいです。"
-romaji = "tbd"
+romaji = "koremotabetemoiidesu."
 english = "It is okay to eat this too."
 
 [[practiceLines]]
 kanji = "食べてはいけません。"
 hiragana = "たべてはいけません。"
-romaji = "tbd"
+romaji = "tabete wa ikemasen."
 english = "You must not eat."
 
 [[practiceLines]]
 kanji = "銀行に来ました。"
 hiragana = "ぎんこうにきました。"
-romaji = "tbd"
+romaji = "ginkounikimashita."
 english = "I came to the bank."
 
 [[practiceLines]]
 kanji = "申請をします。"
 hiragana = "しんせいをします。"
-romaji = "tbd"
+romaji = "shinsei o shimasu."
 english = "I apply."
 
 [[practiceLines]]
 kanji = "預金をします。"
 hiragana = "ちょきんをします。"
-romaji = "tbd"
+romaji = "chokin' o shimasu."
 english = "I deposit."
 
 [[practiceLines]]
 kanji = "引き出しをします。"
 hiragana = "ひきだしをします。"
-romaji = "tbd"
+romaji = "hikidashi o shimasu."
 english = "I withdraw."
 
 [[practiceLines]]
 kanji = "通帳を確認します。"
 hiragana = "つうちょうをかくにんします。"
-romaji = "tbd"
+romaji = "tsuuchou o kakuninshimasu."
 english = "I confirm the bank book."
 
 [[practiceLines]]
 kanji = "お金の種類を教えてください。"
 hiragana = "おかねのしゅるいをおしえてください。"
-romaji = "tbd"
+romaji = "okane no shurui o oshietekudasai."
 english = "Please tell me the types of money."
 
 [[practiceLines]]
 kanji = "銀行のサービスを教えてください。"
 hiragana = "ぎんこうのさーびすを教えてください。"
-romaji = "tbd"
+romaji = "ginkou no saーbisu o 教etekudasai."
 english = "Please tell me the bank services."
 
 [[practiceLines]]
 kanji = "金の利子を教えてください。"
 hiragana = "きんのりしを教えてください。"
-romaji = "tbd"
+romaji = "kin no rishi o 教etekudasai."
 english = "Please tell me the interest on money."
 
 [[practiceLines]]
 kanji = "手数料を教えてください。"
 hiragana = "てすうりょうをおしえてください。"
-romaji = "tbd"
+romaji = "tesuuryou o oshietekudasai."
 english = "Please tell me the fee."
 
 [[practiceLines]]
 kanji = "送金をします。"
 hiragana = "そうきんをします。"
-romaji = "tbd"
+romaji = "soukin' o shimasu."
 english = "I make a money transfer."
 
 [[practiceLines]]
 kanji = "口座を開きます。"
 hiragana = "こうざをひらきます。"
-romaji = "tbd"
+romaji = "kouza o hirakimasu."
 english = "I open an account."
 
 [[practiceLines]]
 kanji = "預金の金額を教えてください。"
 hiragana = "ちょきんのきんがくをおしえてください。"
-romaji = "tbd"
+romaji = "chokin no kingaku o oshietekudasai."
 english = "Please tell me the deposit amount."
 
 [[practiceLines]]
 kanji = "引き出しの金額を教えてください。"
 hiragana = "ひきだしのきんがくをおしえてください。"
-romaji = "tbd"
+romaji = "hikidashi no kingaku o oshietekudasai."
 english = "Please tell me the withdrawal amount."
 
 [[practiceLines]]
 kanji = "銀行の業務時間を教えてください。"
 hiragana = "ぎんこうのぎょうむじかんをおしえてください。"
-romaji = "tbd"
+romaji = "ginkou no gyoumujikan' o oshietekudasai."
 english = "Please tell me the bank's working hours."
 
 [[practiceLines]]
 kanji = "銀行の住所を教えてください。"
 hiragana = "ぎんこうのじゅうしょをおしえてください。"
-romaji = "tbd"
+romaji = "ginkou no juusho o oshietekudasai."
 english = "Please tell me the bank's address."
 
 [[practiceLines]]
 kanji = "銀行の電話番号を教えてください。"
 hiragana = "ぎんこうのでんわばんごうをおしえてください。"
-romaji = "tbd"
+romaji = "ginkou no denwabangou o oshietekudasai."
 english = "Please tell me the bank's phone number."
 
 [[practiceLines]]
 kanji = "銀行の名前を教えてください。"
 hiragana = "ぎんこうのなまえをおしえてください。"
-romaji = "tbd"
+romaji = "ginkou no namae o oshietekudasai."
 english = "Please tell me the bank's name."

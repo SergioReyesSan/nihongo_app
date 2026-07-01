@@ -20,19 +20,19 @@ english = "bank"
 [[vocabulary]]
 kanji = "お金"
 hiragana = "おかね"
-romaji = "o kin"
+romaji = "okane"
 english = "money"
 
 [[vocabulary]]
 kanji = "出します"
 hiragana = "だします"
-romaji = "dashi masu"
+romaji = "dashimasu"
 english = "to take out / withdraw"
 
 [[vocabulary]]
 kanji = "ATM"
 hiragana = "えーてぃーえむ"
-romaji = "ATM"
+romaji = "eーtiーemu"
 english = "ATM"
 
 [[vocabulary]]
@@ -68,7 +68,7 @@ english = "counter"
 [[vocabulary]]
 kanji = "カード"
 hiragana = "かーど"
-romaji = "kaado"
+romaji = "kaーdo"
 english = "card"
 
 [[activities]]
@@ -84,7 +84,7 @@ prompt = "Which one means (I will withdraw money at the ATM)?"
     [activities.options.choice]
     kanji = "ATMでお金を出します。"
     hiragana = "えーてぃーえむでおかねをだします。"
-    romaji = "ATM deo kin wo dashi masu."
+    romaji = "eーtiーemudeokane o dashimasu."
     english = "I will withdraw money at the ATM."
 
   [[activities.options]]
@@ -95,7 +95,7 @@ prompt = "Which one means (I will withdraw money at the ATM)?"
     [activities.options.choice]
     kanji = "ATMにお金があります。"
     hiragana = "えーてぃーえむにおかねがあります。"
-    romaji = "ATM nio kin gaarimasu."
+    romaji = "eーtiーemuniokanegaarimasu."
     english = "There is money in the ATM."
 
   [[activities.options]]
@@ -106,7 +106,7 @@ prompt = "Which one means (I will withdraw money at the ATM)?"
     [activities.options.choice]
     kanji = "ATMにお金をします。"
     hiragana = "えーてぃーえむにおかねをします。"
-    romaji = "ATM nio kin woshimasu."
+    romaji = "eーtiーemuniokane o shimasu."
     english = "(Incorrect grammar)"
 
 [[activities]]
@@ -119,7 +119,7 @@ feedback = "Great!"
   [activities.target]
   kanji = "現金を出します。"
   hiragana = "げんきんをだします。"
-  romaji = "genkin wo dashi masu."
+  romaji = "genkin' o dashimasu."
   english = "I will withdraw cash."
 
   [[activities.tokens]]
@@ -128,7 +128,7 @@ feedback = "Great!"
     [activities.tokens.line]
     kanji = "現金を"
     hiragana = "げんきんを"
-    romaji = "genkin wo"
+    romaji = "genkin' o"
     english = "cash (object marker)"
 
   [[activities.tokens]]
@@ -137,7 +137,7 @@ feedback = "Great!"
     [activities.tokens.line]
     kanji = "出します。"
     hiragana = "だします。"
-    romaji = "dashi masu."
+    romaji = "dashimasu."
     english = "to take out."
 
 [[activities]]
@@ -148,7 +148,7 @@ prompt = "Choose the correct particle for (I will go to the bank)."
   [activities.target]
   kanji = "銀行へ行きます。"
   hiragana = "ぎんこうへいきます。"
-  romaji = "ginkou he iki masu."
+  romaji = "ginkou e ikimasu."
   english = "I will go to the bank."
 
   [activities.beforeGap]
@@ -160,13 +160,13 @@ prompt = "Choose the correct particle for (I will go to the bank)."
   [activities.afterGap]
   kanji = "行きます。"
   hiragana = "いきます。"
-  romaji = "iki masu."
+  romaji = "ikimasu."
   english = "to go."
 
   [[activities.choices]]
   id = "n5-87-p1-0"
   particle = "へ"
-  romaji = "tbd"
+  romaji = "he"
   isCorrect = true
   explanation = "へ (e) marks the direction/destination."
   feedback = "N/A"
@@ -174,7 +174,7 @@ prompt = "Choose the correct particle for (I will go to the bank)."
   [[activities.choices]]
   id = "n5-87-p1-1"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "を (o) marks the object."
   feedback = "N/A"
@@ -182,7 +182,7 @@ prompt = "Choose the correct particle for (I will go to the bank)."
   [[activities.choices]]
   id = "n5-87-p1-2"
   particle = "で"
-  romaji = "tbd"
+  romaji = "de"
   isCorrect = false
   explanation = "で (de) marks the place of action."
   feedback = "N/A"
@@ -200,7 +200,7 @@ prompt = "Which one means (I will make an account)?"
     [activities.options.choice]
     kanji = "口座を作ります。"
     hiragana = "こうざをつくります。"
-    romaji = "kouza wo tsukuri masu."
+    romaji = "kouza o tsukurimasu."
     english = "I will make an account."
 
   [[activities.options]]
@@ -211,7 +211,7 @@ prompt = "Which one means (I will make an account)?"
     [activities.options.choice]
     kanji = "口座があります。"
     hiragana = "こうざがあります。"
-    romaji = "kouza gaarimasu."
+    romaji = "kouzagaarimasu."
     english = "There is an account."
 
   [[activities.options]]
@@ -222,7 +222,7 @@ prompt = "Which one means (I will make an account)?"
     [activities.options.choice]
     kanji = "口座をします。"
     hiragana = "こうざをします。"
-    romaji = "kouza woshimasu."
+    romaji = "kouza o shimasu."
     english = "I will do an account."
 
 [[activities]]
@@ -235,7 +235,7 @@ feedback = "Well done!"
   [activities.target]
   kanji = "カードを使います。"
   hiragana = "かーどをつかいます。"
-  romaji = "kaado wo tsukai masu."
+  romaji = "kaーdo o tsukaimasu."
   english = "I will use a card."
 
   [[activities.tokens]]
@@ -244,7 +244,7 @@ feedback = "Well done!"
     [activities.tokens.line]
     kanji = "カードを"
     hiragana = "かーどを"
-    romaji = "kaado wo"
+    romaji = "kaーdo o"
     english = "card (object marker)"
 
   [[activities.tokens]]
@@ -253,7 +253,7 @@ feedback = "Well done!"
     [activities.tokens.line]
     kanji = "使います。"
     hiragana = "つかいます。"
-    romaji = "tsukai masu."
+    romaji = "tsukaimasu."
     english = "to use."
 
 [[activities]]
@@ -264,7 +264,7 @@ prompt = "Choose the correct particle for (I will enter the PIN)."
   [activities.target]
   kanji = "暗証番号を入れます。"
   hiragana = "あんしょうばんごうをいれます。"
-  romaji = "anshoubangou wo ire masu."
+  romaji = "anshoubangou o iremasu."
   english = "I will enter the PIN."
 
   [activities.beforeGap]
@@ -276,13 +276,13 @@ prompt = "Choose the correct particle for (I will enter the PIN)."
   [activities.afterGap]
   kanji = "を入れます。"
   hiragana = "をいれます。"
-  romaji = "wo ire masu."
+  romaji = "oiremasu."
   english = "enter (object marker)"
 
   [[activities.choices]]
   id = "n5-87-p2-0"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = true
   explanation = "を (o) marks the object being entered."
   feedback = "N/A"
@@ -290,7 +290,7 @@ prompt = "Choose the correct particle for (I will enter the PIN)."
   [[activities.choices]]
   id = "n5-87-p2-1"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = false
   explanation = "が (ga) marks the subject."
   feedback = "N/A"
@@ -298,7 +298,7 @@ prompt = "Choose the correct particle for (I will enter the PIN)."
   [[activities.choices]]
   id = "n5-87-p2-2"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = false
   explanation = "に (ni) marks destination."
   feedback = "N/A"
@@ -316,7 +316,7 @@ prompt = "Which one means (There is no money)?"
     [activities.options.choice]
     kanji = "お金がありません。"
     hiragana = "おかねがありません。"
-    romaji = "o kin gaarimasen."
+    romaji = "okanegaarimasen."
     english = "There is no money."
 
   [[activities.options]]
@@ -327,7 +327,7 @@ prompt = "Which one means (There is no money)?"
     [activities.options.choice]
     kanji = "お金があります。"
     hiragana = "おかねがあります。"
-    romaji = "o kin gaarimasu."
+    romaji = "okanegaarimasu."
     english = "There is money."
 
   [[activities.options]]
@@ -338,7 +338,7 @@ prompt = "Which one means (There is no money)?"
     [activities.options.choice]
     kanji = "お金をします。"
     hiragana = "おかねをします。"
-    romaji = "o kin woshimasu."
+    romaji = "okane o shimasu."
     english = "(Incorrect grammar)"
 
 [[activities]]
@@ -351,7 +351,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "窓口で話します。"
   hiragana = "まどぐちではなします。"
-  romaji = "madoguchi de hanashi masu."
+  romaji = "madoguchide wa nashimasu."
   english = "I will talk at the counter."
 
   [[activities.tokens]]
@@ -360,7 +360,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "窓口で"
     hiragana = "まどぐちで"
-    romaji = "madoguchi de"
+    romaji = "madoguchide"
     english = "counter (location marker)"
 
   [[activities.tokens]]
@@ -369,7 +369,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "話します。"
     hiragana = "はなします。"
-    romaji = "hanashi masu."
+    romaji = "hanashimasu."
     english = "to talk."
 
 [[activities]]
@@ -385,7 +385,7 @@ prompt = "Which one means (Where is the bankbook)?"
     [activities.options.choice]
     kanji = "通帳はどこですか。"
     hiragana = "つうちょうはどこですか。"
-    romaji = "tsuuchou hadokodesuka."
+    romaji = "tsuuchou wa dokodesuka."
     english = "Where is the bankbook?"
 
   [[activities.options]]
@@ -396,7 +396,7 @@ prompt = "Which one means (Where is the bankbook)?"
     [activities.options.choice]
     kanji = "通帳があります。"
     hiragana = "つうちょうがあります。"
-    romaji = "tsuuchou gaarimasu."
+    romaji = "tsuuchougaarimasu."
     english = "There is a bankbook."
 
   [[activities.options]]
@@ -407,7 +407,7 @@ prompt = "Which one means (Where is the bankbook)?"
     [activities.options.choice]
     kanji = "通帳をします。"
     hiragana = "つうちょうをします。"
-    romaji = "tsuuchou woshimasu."
+    romaji = "tsuuchou o shimasu."
     english = "I will do a bankbook."
 
 [[activities]]
@@ -420,7 +420,7 @@ feedback = "Perfect!"
   [activities.target]
   kanji = "ATMでお金を出します。"
   hiragana = "えーてぃーえむでおかねをだします。"
-  romaji = "ATM deo kin wo dashi masu."
+  romaji = "eーtiーemudeokane o dashimasu."
   english = "I will withdraw money at the ATM."
 
   [[activities.tokens]]
@@ -429,7 +429,7 @@ feedback = "Perfect!"
     [activities.tokens.line]
     kanji = "ATMで"
     hiragana = "えーてぃーえむで"
-    romaji = "ATM de"
+    romaji = "eーtiーemude"
     english = "ATM (location marker)"
 
   [[activities.tokens]]
@@ -438,7 +438,7 @@ feedback = "Perfect!"
     [activities.tokens.line]
     kanji = "お金を"
     hiragana = "おかねを"
-    romaji = "o kin wo"
+    romaji = "okane o"
     english = "money (object marker)"
 
   [[activities.tokens]]
@@ -447,7 +447,7 @@ feedback = "Perfect!"
     [activities.tokens.line]
     kanji = "出します。"
     hiragana = "だします。"
-    romaji = "dashi masu."
+    romaji = "dashimasu."
     english = "to take out."
 
 [[grammarDetails]]
@@ -457,65 +457,65 @@ meaning = "To take out (Noun) at (Place)."
   [grammarDetails.example]
   kanji = "ATMでお金を出します。"
   hiragana = "えーてぃーえむでおかねをだします。"
-  romaji = "ATM deo kin wo dashi masu."
+  romaji = "eーtiーemudeokane o dashimasu."
   english = "I will withdraw money at the ATM."
 
 [[practiceLines]]
 kanji = "ATMでお金を出します。"
 hiragana = "えーてぃーえむでおかねをだします。"
-romaji = "ATM deo kin wo dashi masu."
+romaji = "eーtiーemudeokane o dashimasu."
 english = "I will withdraw money at the ATM."
 
 [[practiceLines]]
 kanji = "銀行へ行きます。"
 hiragana = "ぎんこうへいきます。"
-romaji = "ginkou he iki masu."
+romaji = "ginkou e ikimasu."
 english = "I will go to the bank."
 
 [[practiceLines]]
 kanji = "現金を出します。"
 hiragana = "げんきんをだします。"
-romaji = "genkin wo dashi masu."
+romaji = "genkin' o dashimasu."
 english = "I will withdraw cash."
 
 [[practiceLines]]
 kanji = "お金を出します。"
 hiragana = "おかねをだします。"
-romaji = "o kin wo dashi masu."
+romaji = "okane o dashimasu."
 english = "I will take out money."
 
 [[practiceLines]]
 kanji = "口座を作ります。"
 hiragana = "こうざをつくります。"
-romaji = "kouza wo tsukuri masu."
+romaji = "kouza o tsukurimasu."
 english = "I will make an account."
 
 [[practiceLines]]
 kanji = "カードを使います。"
 hiragana = "かーどをつかいます。"
-romaji = "kaado wo tsukai masu."
+romaji = "kaーdo o tsukaimasu."
 english = "I will use a card."
 
 [[practiceLines]]
 kanji = "通帳はどこですか。"
 hiragana = "つうちょうはどこですか。"
-romaji = "tsuuchou hadokodesuka."
+romaji = "tsuuchou wa dokodesuka."
 english = "Where is the bankbook?"
 
 [[practiceLines]]
 kanji = "暗証番号を入れます。"
 hiragana = "あんしょうばんごうをいれます。"
-romaji = "anshoubangou wo ire masu."
+romaji = "anshoubangou o iremasu."
 english = "I will enter the PIN."
 
 [[practiceLines]]
 kanji = "窓口で話します。"
 hiragana = "まどぐちではなします。"
-romaji = "madoguchi de hanashi masu."
+romaji = "madoguchide wa nashimasu."
 english = "I will talk at the counter."
 
 [[practiceLines]]
 kanji = "お金がありません。"
 hiragana = "おかねがありません。"
-romaji = "o kin gaarimasen."
+romaji = "okanegaarimasen."
 english = "There is no money."

@@ -16,61 +16,61 @@ grammarPoints = [ "habitual effort, listing actions, change in habit" ]
 [[vocabulary]]
 kanji = "習慣"
 hiragana = "しゅうかん"
-romaji = "tbd"
+romaji = "shuukan"
 english = "habit/custom"
 
 [[vocabulary]]
 kanji = "毎日"
 hiragana = "まいにち"
-romaji = "tbd"
+romaji = "mainichi"
 english = "every day"
 
 [[vocabulary]]
 kanji = "週に"
 hiragana = "しゅうに"
-romaji = "tbd"
+romaji = "shuuni"
 english = "per week"
 
 [[vocabulary]]
 kanji = "運動"
 hiragana = "うんどう"
-romaji = "tbd"
+romaji = "undou"
 english = "exercise"
 
 [[vocabulary]]
 kanji = "続ける"
 hiragana = "つづける"
-romaji = "tbd"
+romaji = "tsuzukeru"
 english = "to continue"
 
 [[vocabulary]]
 kanji = "やめる"
 hiragana = "やめる"
-romaji = "tbd"
+romaji = "yameru"
 english = "to stop/quit"
 
 [[vocabulary]]
 kanji = "勉強"
 hiragana = "べんきょう"
-romaji = "tbd"
+romaji = "benkyou"
 english = "study"
 
 [[vocabulary]]
 kanji = "走る"
 hiragana = "はしる"
-romaji = "tbd"
+romaji = "hashiru"
 english = "to run"
 
 [[vocabulary]]
 kanji = "泳ぐ"
 hiragana = "およぐ"
-romaji = "tbd"
+romaji = "oyogu"
 english = "to swim"
 
 [[vocabulary]]
 kanji = "健康"
 hiragana = "けんこう"
-romaji = "tbd"
+romaji = "kenkou"
 english = "health"
 
 [[activities]]
@@ -86,7 +86,7 @@ prompt = "Which sentence expresses a habitual effort?"
     [activities.options.choice]
     kanji = "毎日、運動するようにしています。"
     hiragana = "まいにち、うんどうするようにしています。"
-    romaji = "tbd"
+    romaji = "mainichi, undousuruyounishiteimasu."
     english = "I am making an effort to exercise every day."
 
   [[activities.options]]
@@ -97,7 +97,7 @@ prompt = "Which sentence expresses a habitual effort?"
     [activities.options.choice]
     kanji = "毎日、運動します。"
     hiragana = "まいにち、うんどうします。"
-    romaji = "tbd"
+    romaji = "mainichi, undoushimasu."
     english = "I exercise every day."
 
   [[activities.options]]
@@ -108,7 +108,7 @@ prompt = "Which sentence expresses a habitual effort?"
     [activities.options.choice]
     kanji = "毎日、運動してください。"
     hiragana = "まいにち、うんどうしてください。"
-    romaji = "tbd"
+    romaji = "mainichi, undoushitekudasai."
     english = "Please exercise every day."
 
 [[activities]]
@@ -121,7 +121,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "週末は、本を読んだり、映画を見たりします。"
   hiragana = "しゅうまつは、ほんをよんだり、えいがをみたりします。"
-  romaji = "tbd"
+  romaji = "shuumatsu wa, hon' o yondari, eiga o mitarishimasu."
   english = "On weekends, I do things like reading books and watching movies."
 
   [[activities.tokens]]
@@ -130,7 +130,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "週末は"
     hiragana = "しゅうまつは"
-    romaji = "tbd"
+    romaji = "shuumatsu wa"
     english = "on weekends"
 
   [[activities.tokens]]
@@ -139,7 +139,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "読んだり、見たり"
     hiragana = "よんだり、みたり"
-    romaji = "tbd"
+    romaji = "yondari, mitari"
     english = "doing things like reading and watching"
 
   [[activities.tokens]]
@@ -148,7 +148,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "します。"
     hiragana = "します。"
-    romaji = "tbd"
+    romaji = "shimasu."
     english = "do."
 
 [[activities]]
@@ -159,19 +159,19 @@ prompt = "test"
   [activities.target]
   kanji = "日本語が話せるようになりました。"
   hiragana = "にほんごがはなせるようになりました。"
-  romaji = "tbd"
+  romaji = "nihongoga wa naseruyouninarimashita."
   english = "I have become able to speak Japanese."
 
   [activities.beforeGap]
   kanji = "日本語"
   hiragana = "にほんご"
-  romaji = "tbd"
+  romaji = "nihongo"
   english = "Japanese"
 
   [activities.afterGap]
   kanji = "が話せるようになりました。"
   hiragana = "がはなせるようになりました。"
-  romaji = "tbd"
+  romaji = "ga wa naseruyouninarimashita."
   english = "has become able to speak."
 
   [[activities.choices]]
@@ -203,7 +203,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "毎日、何をしていますか。"
     hiragana = "まいにち、なにをしていますか。"
-    romaji = "mainichi, naniwo shiteimasuka."
+    romaji = "mainichi, nani o shiteimasuka."
     english = "What do you do every day?"
 
     [[activities.nodes.choices]]
@@ -214,7 +214,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "毎日、本を読むようにしています。"
       hiragana = "まいにち、ほんをよむようにしています。"
-      romaji = "mainichi, hon wo yomu younishiteimasu."
+      romaji = "mainichi, hon' o yomuyounishiteimasu."
       english = "I am making an effort to read books every day."
 
       [activities.nodes.choices.scoreModifier]
@@ -229,7 +229,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "勉強したり、走ったりしています。"
       hiragana = "べんきょうしたり、はしったりしています。"
-      romaji = "benkyou shitari, hashitsu tarishiteimasu."
+      romaji = "benkyoushitari, hashittarishiteimasu."
       english = "I do things like studying and running."
 
       [activities.nodes.choices.scoreModifier]
@@ -255,13 +255,13 @@ prompt = "Read the change in ability and answer."
   [[activities.passage]]
   kanji = "漢字が書けるようになりました。"
   hiragana = "かんじがかけるようになりました。"
-  romaji = "tbd"
+  romaji = "kanjigakakeruyouninarimashita."
   english = "I have become able to write kanji."
 
   [[activities.passage]]
   kanji = "毎日、勉強するようにしています。"
   hiragana = "まいにち、べんきょうするようにしています。"
-  romaji = "tbd"
+  romaji = "mainichi, benkyousuruyounishiteimasu."
   english = "I am making an effort to study every day."
 
   [[activities.questions]]
@@ -271,7 +271,7 @@ prompt = "Read the change in ability and answer."
     [activities.questions.line]
     kanji = "何ができるようになりましたか。"
     hiragana = "なにができるようになりましたか。"
-    romaji = "tbd"
+    romaji = "nanigadekiruyouninarimashitaka."
     english = "What have they become able to do?"
 
     [[activities.questions.options]]
@@ -282,7 +282,7 @@ prompt = "Read the change in ability and answer."
       [activities.questions.options.choice]
       kanji = "漢字を書く"
       hiragana = "かんじをかく"
-      romaji = "tbd"
+      romaji = "kanji o kaku"
       english = "Write kanji"
 
     [[activities.questions.options]]
@@ -293,7 +293,7 @@ prompt = "Read the change in ability and answer."
       [activities.questions.options.choice]
       kanji = "毎日勉強する"
       hiragana = "まいにちべんきょうする"
-      romaji = "tbd"
+      romaji = "mainichibenkyousuru"
       english = "Study every day"
 
 [[activities]]
@@ -315,7 +315,7 @@ prompt = "Which sentence means 'I am making an effort to wake up early'?"
     [activities.options.choice]
     kanji = "毎日、早く起きるようにしています。"
     hiragana = "まいにち、はやくおきるようにしています。"
-    romaji = "tbd"
+    romaji = "mainichi, hayakuokiruyounishiteimasu."
     english = "I am making an effort to wake up early every day."
 
   [[activities.options]]
@@ -326,7 +326,7 @@ prompt = "Which sentence means 'I am making an effort to wake up early'?"
     [activities.options.choice]
     kanji = "毎日、早く起きます。"
     hiragana = "まいにち、はやくおきます。"
-    romaji = "tbd"
+    romaji = "mainichi, hayakuokimasu."
     english = "I wake up early every day."
 
   [[activities.options]]
@@ -337,7 +337,7 @@ prompt = "Which sentence means 'I am making an effort to wake up early'?"
     [activities.options.choice]
     kanji = "早く起きてください。"
     hiragana = "はやくおきてください。"
-    romaji = "tbd"
+    romaji = "hayakuokitekudasai."
     english = "Please wake up early."
 
 [[activities]]
@@ -348,19 +348,19 @@ prompt = "Select the correct particle: 'I am making an effort [to] drink water.'
   [activities.target]
   kanji = "水をたくさん飲むようにしています。"
   hiragana = "みずをたくさんのむようにしています。"
-  romaji = "tbd"
+  romaji = "mizu o takusan no muyounishiteimasu."
   english = "I am making an effort to drink a lot of water."
 
   [activities.beforeGap]
   kanji = "水"
   hiragana = "みず"
-  romaji = "tbd"
+  romaji = "mizu"
   english = "water"
 
   [activities.afterGap]
   kanji = "をたくさん飲むようにしています。"
   hiragana = "をたくさんのむようにしています。"
-  romaji = "tbd"
+  romaji = "otakusan no muyounishiteimasu."
   english = "drink a lot (effort)."
 
   [[activities.choices]]
@@ -389,7 +389,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "毎日、勉強するようにしています。"
   hiragana = "まいにち、べんきょうするようにしています。"
-  romaji = "tbd"
+  romaji = "mainichi, benkyousuruyounishiteimasu."
   english = "I am making an effort to study every day."
 
   [[activities.tokens]]
@@ -398,7 +398,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "毎日"
     hiragana = "まいにち"
-    romaji = "tbd"
+    romaji = "mainichi"
     english = "every day"
 
   [[activities.tokens]]
@@ -407,7 +407,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "勉強するよう"
     hiragana = "べんきょうするよう"
-    romaji = "tbd"
+    romaji = "benkyousuruyou"
     english = "to study (effort)"
 
   [[activities.tokens]]
@@ -416,7 +416,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "にしています。"
     hiragana = "にしています。"
-    romaji = "tbd"
+    romaji = "nishiteimasu."
     english = "making it so."
 
 [[activities]]
@@ -432,7 +432,7 @@ prompt = "Which sentence means 'I became able to write kanji'?"
     [activities.options.choice]
     kanji = "漢字が書けるようになりました。"
     hiragana = "かんじがかけるようになりました。"
-    romaji = "tbd"
+    romaji = "kanjigakakeruyouninarimashita."
     english = "I have become able to write kanji."
 
   [[activities.options]]
@@ -443,7 +443,7 @@ prompt = "Which sentence means 'I became able to write kanji'?"
     [activities.options.choice]
     kanji = "漢字を書きます。"
     hiragana = "かんじをかきます。"
-    romaji = "tbd"
+    romaji = "kanji o kakimasu."
     english = "I write kanji."
 
   [[activities.options]]
@@ -454,7 +454,7 @@ prompt = "Which sentence means 'I became able to write kanji'?"
     [activities.options.choice]
     kanji = "漢字を書きました。"
     hiragana = "かんじをかきました。"
-    romaji = "tbd"
+    romaji = "kanji o kakimashita."
     english = "I wrote kanji."
 
 [[grammarDetails]]
@@ -464,65 +464,65 @@ meaning = "making an effort to..., doing things like..., to reach the point wher
   [grammarDetails.example]
   kanji = "毎日、運動するようにしています。"
   hiragana = "まいにち、うんどうするようにしています。"
-  romaji = "tbd"
+  romaji = "mainichi, undousuruyounishiteimasu."
   english = "I am making an effort to exercise every day."
 
 [[practiceLines]]
 kanji = "毎日、運動するようにしています。"
 hiragana = "まいにち、うんどうするようにしています。"
-romaji = "tbd"
+romaji = "mainichi, undousuruyounishiteimasu."
 english = "I am making an effort to exercise every day."
 
 [[practiceLines]]
 kanji = "週末は、本を読んだり、映画を見たりします。"
 hiragana = "しゅうまつは、ほんをよんだり、えいがをみたりします。"
-romaji = "tbd"
+romaji = "shuumatsu wa, hon' o yondari, eiga o mitarishimasu."
 english = "On weekends, I do things like reading books and watching movies."
 
 [[practiceLines]]
 kanji = "日本語が話せるようになりました。"
 hiragana = "にほんごがはなせるようになりました。"
-romaji = "tbd"
+romaji = "nihongoga wa naseruyouninarimashita."
 english = "I have become able to speak Japanese."
 
 [[practiceLines]]
 kanji = "毎日、早く起きるようにしています。"
 hiragana = "まいにち、はやくおきるようにしています。"
-romaji = "tbd"
+romaji = "mainichi, hayakuokiruyounishiteimasu."
 english = "I am making an effort to wake up early every day."
 
 [[practiceLines]]
 kanji = "走ったり、泳いだりしています。"
 hiragana = "はしったり、およいだりしています。"
-romaji = "tbd"
+romaji = "hashittari, oyoidarishiteimasu."
 english = "I am doing things like running and swimming."
 
 [[practiceLines]]
 kanji = "悪い習慣をやめたいです。"
 hiragana = "わるいしゅうかんをやめたいです。"
-romaji = "tbd"
+romaji = "waruishuukan' o yametaidesu."
 english = "I want to stop bad habits."
 
 [[practiceLines]]
 kanji = "健康のために、運動を続けています。"
 hiragana = "けんこうのために、うんどうをつづけています。"
-romaji = "tbd"
+romaji = "kenkou no tameni, undou o tsuzuketeimasu."
 english = "I am continuing to exercise for my health."
 
 [[practiceLines]]
 kanji = "勉強したり、音楽を聴いたりします。"
 hiragana = "べんきょうしたり、おんがくをきいたりします。"
-romaji = "tbd"
+romaji = "benkyoushitari, ongaku o kiitarishimasu."
 english = "I do things like studying and listening to music."
 
 [[practiceLines]]
 kanji = "毎日、水をたくさん飲むようにしています。"
 hiragana = "まいにち、みずをたくさんのむようにしています。"
-romaji = "tbd"
+romaji = "mainichi, mizu o takusan no muyounishiteimasu."
 english = "I am making an effort to drink a lot of water every day."
 
 [[practiceLines]]
 kanji = "漢字が書けるようになりました。"
 hiragana = "かんじがかけるようになりました。"
-romaji = "tbd"
+romaji = "kanjigakakeruyouninarimashita."
 english = "I have become able to write kanji."

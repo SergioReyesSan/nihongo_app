@@ -1,428 +1,428 @@
 id: N4-82
 level: N4
 title: App Notifications (アプリ通知)
-scenario: Managing app settings, enabling or disabling notifications, and ensuring
-  you stay updated using the '～ようにします' pattern.
+scenario: Managing app settings, enabling or disabling notifications, and
+  ensuring you stay updated using the '～ようにします' pattern.
 canDoStatements:
-- Use '～ようにします' to express a habit or an effort to do something regularly.
-- Manage app notification settings (on/off).
-- Respond to notifications and screen alerts.
+  - Use '～ようにします' to express a habit or an effort to do something regularly.
+  - Manage app notification settings (on/off).
+  - Respond to notifications and screen alerts.
 culturalNotes:
-- In Japan, many people use "Do Not Disturb" (おやすみモード) settings to manage notifications
-  during work or sleep to maintain focus and etiquette.
+  - In Japan, many people use "Do Not Disturb" (おやすみモード) settings to manage
+    notifications during work or sleep to maintain focus and etiquette.
 grammarDetails:
-- pattern: '[Verb Dictionary Form / Nai Form] + ようにします'
-  meaning: to make an effort to... / to ensure that...
-  example:
-    kanji: 通知をチェックするようにします。
-    hiragana: つうちをちぇっくするようにします。
-    romaji: tsuuchi wo chekku suruyounishimasu.
-    english: I will make sure to check notifications.
+  - pattern: "[Verb Dictionary Form / Nai Form] + ようにします"
+    meaning: to make an effort to... / to ensure that...
+    example:
+      kanji: 通知をチェックするようにします。
+      hiragana: つうちをちぇっくするようにします。
+      english: I will make sure to check notifications.
+      romaji: tbd
 grammarPoints:
-- ～ようにします
+  - ～ようにします
 vocabulary:
-- kanji: 通知
-  hiragana: つうち
-  romaji: tsuuchi
-  english: notification
-- kanji: 設定
-  hiragana: せってい
-  romaji: settei
-  english: setting
-- kanji: オン
-  hiragana: おん
-  romaji: 'on'
-  english: "true"
-- kanji: オフ
-  hiragana: おふ
-  romaji: ofu
-  english: "false"
-- kanji: 画面
-  hiragana: がめん
-  romaji: gamen
-  english: screen
-- kanji: 確認
-  hiragana: かくにん
-  romaji: kakunin
-  english: confirmation
-- kanji: 変更
-  hiragana: へんこう
-  romaji: henkou
-  english: change
-- kanji: 届く
-  hiragana: とどく
-  romaji: todoku
-  english: to arrive
-- kanji: 鳴る
-  hiragana: なる
-  romaji: naru
-  english: to ring/sound
-- kanji: 消す
-  hiragana: けす
-  romaji: kesu
-  english: to turn off
-practiceLines:
-- kanji: 通知をチェックするようにします。
-  hiragana: つうちをちぇっくするようにします。
-  romaji: tsuuchi wo chekku suruyounishimasu.
-  english: I will make sure to check notifications.
-- kanji: 設定を変更するようにします。
-  hiragana: せっていをへんこうするようにします。
-  romaji: settei wo henkou suruyounishimasu.
-  english: I will make sure to change the settings.
-- kanji: 音を消すようにします。
-  hiragana: おとをけすようにします。
-  romaji: oto wo kesu younishimasu.
-  english: I will make sure to turn off the sound.
-- kanji: 通知をオンにします。
-  hiragana: つうちをおんにします。
-  romaji: tsuuchi wo on nishimasu.
-  english: I will turn on notifications.
-- kanji: 通知をオフにします。
-  hiragana: つうちをおふにします。
-  romaji: tsuuchi wo ofu nishimasu.
-  english: I will turn off notifications.
-- kanji: 画面を見てください。
-  hiragana: がめんをみてください。
-  romaji: gamen wo mite kudasai.
-  english: Please look at the screen.
-- kanji: 通知が届きました。
-  hiragana: つうちがとどきました。
-  romaji: tsuuchi ga todoki mashita.
-  english: A notification has arrived.
-- kanji: 設定を確認するようにします。
-  hiragana: せっていをかくにんするようにします。
-  romaji: settei wo kakuninsu ruyounishimasu.
-  english: I will make sure to check the settings.
-- kanji: 毎日、確認するようにします。
-  hiragana: まいにち、かくにんするようにします。
-  romaji: mainichi , kakuninsu ruyounishimasu.
-  english: I will make sure to check every day.
-- kanji: 画面にエラーが出ました。
-  hiragana: がめんにえらーがでました。
-  romaji: gamen ni eraa ga dema shita.
-  english: An error appeared on the screen.
-activities:
-- id: n4-82-notification-builder
-  type: sentence_builder
-  prompt: Build_ "I will make sure to check notifications."
-  target:
-    kanji: 通知をチェックするようにします。
-    hiragana: つうちをちぇっくするようにします。
-    romaji: tsuuchi wo chekku suruyounishimasu.
-    english: I will make sure to check notifications.
-  tokens:
-  - id: tsuuchi-o
-    line:
-      kanji: 通知を
-      hiragana: つうちを
-      romaji: tsuuchi wo
-      english: notifications (object)
-  - id: chekku-suru-you
-    line:
-      kanji: チェックするよう
-      hiragana: ちぇっくするよう
-      romaji: chekku suruyou
-      english: to check (effort)
-  - id: ni-shimasu
-    line:
-      kanji: にします。
-      hiragana: にします。
-      romaji: nishimasu.
-      english: I will make it so.
-  solutionTokenIds:
-  - tsuuchi-o
-  - chekku-suru-you
-  - ni-shimasu
-  feedback: Correct!
-- id: n4-82-setting-choice
-  type: multiple_choice
-  prompt: Which sentence means 'Should I turn on notifications?'
-  options:
-  - id: setting-correct
-    choice:
-      kanji: 通知をオンにすべきですか。
-      hiragana: つうちをおんにすべきですか。
-      romaji: tsuuchi wo on nisubekidesuka.
-      english: Should I turn on notifications?
-    isCorrect: true
-    feedback: Correct!
-  - id: setting-distractor-1
-    choice:
-      kanji: 通知をオンにします。
-      hiragana: つうちをおんにします。
-      romaji: tsuuchi wo on nishimasu.
-      english: I will turn on notifications.
-    isCorrect: false
-    feedback: This is a statement, not a question.
-  - id: setting-distractor-2
-    choice:
-      kanji: 通知はオンです。
-      hiragana: つうちはおんです。
-      romaji: tsuuchi ha on desu.
-      english: Notifications are on.
-    isCorrect: false
-    feedback: This is a description of the current state.
-- id: n4-82-screen-sniper
-  type: particle_sniper
-  prompt: 'Select the correct particle: ''A notification appeared [on] the screen.'''
-  target:
-    kanji: 画面に通知が出ました。
-    hiragana: がめんにつうちがでました。
-    romaji: gamen ni tsuuchi ga dema shita.
-    english: A notification appeared on the screen.
-  beforeGap:
-    kanji: 画面
+  - kanji: 通知
+    hiragana: つうち
+    english: notification
+    romaji: tbd
+  - kanji: 設定
+    hiragana: せってい
+    english: setting
+    romaji: tbd
+  - kanji: オン
+    hiragana: おん
+    english: "true"
+    romaji: tbd
+  - kanji: オフ
+    hiragana: おふ
+    english: "false"
+    romaji: tbd
+  - kanji: 画面
     hiragana: がめん
-    romaji: gamen
     english: screen
-  afterGap:
-    kanji: 通知が出ました。
-    hiragana: つうちがでました。
-    romaji: tsuuchi ga dema shita.
-    english: notification appeared.
-  choices:
-  - particle: に
     romaji: tbd
-    isCorrect: true
-    explanation: Correct! に indicates the location/surface where the notification
-      appeared.
-    id: n4-82-sniper-0
-    feedback: Correct!
-  - particle: を
+  - kanji: 確認
+    hiragana: かくにん
+    english: confirmation
     romaji: tbd
-    isCorrect: false
-    explanation: を marks the object of an action.
-    id: n4-82-sniper-1
-    feedback: Try again.
-- id: n4-82-sound-dialogue
-  type: dialogue_branch
-  prompt: Handling a ringing phone.
-  openingNodeId: node-start
-  nodes:
-  - id: node-start
-    speaker: You
-    line:
-      kanji: 電話が鳴っています。
-      hiragana: でんわがなっています。
-      romaji: denwa ga natsu teimasu.
-      english: The phone is ringing.
-    choices:
-    - id: choice-answer
-      response:
-        kanji: 出るようにします。
-        hiragana: でるようにします。
-        romaji: deru younishimasu.
-        english: I will make sure to answer.
-      feedback: Good!
-      nextNodeId: node-end
-      scoreModifier:
-        hearts: 1
-        xp: 15
-    - id: choice-ignore
-      response:
-        kanji: 消すようにします。
-        hiragana: けすようにします。
-        romaji: kesu younishimasu.
-        english: I will make sure to turn it off.
-      feedback: Okay.
-      nextNodeId: node-end
-      scoreModifier:
-        hearts: 1
-        xp: 10
-  - id: node-end
-    speaker: Friend
-    line:
-      kanji: 設定を確認してください。
-      hiragana: せっていをかくにんしてください。
-      romaji: settei wo kakuninshi tekudasai.
-      english: Please check the settings.
-    choices: []
-- id: n4-82-change-reading
-  type: reading_matrix
-  prompt: Read the setting change and answer.
-  passage:
-  - kanji: 通知をオフにするようにしました。
-    hiragana: つうちをおふにするようにしました。
-    romaji: tsuuchi wo ofu nisuruyounishimashita.
-    english: I made an effort to turn off notifications.
-  - kanji: 毎日、設定を確認するようにしています。
-    hiragana: まいにち、せっていをかくにんするようにしています。
-    romaji: mainichi , settei wo kakuninsu ruyounishiteimasu.
-    english: I am making an effort to check the settings every day.
-  questions:
-  - id: read-q1
-    prompt: What did the user do to notifications?
-    line:
-      kanji: 通知をどうしましたか。
-      hiragana: つうちをどうしましたか。
-      romaji: tsuuchi wodoushimashitaka.
-      english: What did the user do to the notifications?
-    options:
-    - id: opt-off
-      choice:
-        kanji: オフにする
-        hiragana: おふにする
-        romaji: ofu nisuru
-        english: Turned them off
-      isCorrect: true
-      feedback: Correct!
-    - id: opt-on
-      choice:
-        kanji: オンにする
-        hiragana: おんにする
-        romaji: on nisuru
-        english: Turned them on
-      isCorrect: false
-      feedback: Incorrect.
-- id: n4-82-on-off-builder
-  type: sentence_builder
-  prompt: Build_ "I will make sure to turn off notifications."
-  target:
-    kanji: 通知をオフにするようにします。
-    hiragana: つうちをおふにするようにします。
-    romaji: tsuuchi wo ofu nisuruyounishimasu.
-    english: I will make sure to turn off notifications.
-  tokens:
-  - id: tsuuchi-o
-    line:
-      kanji: 通知を
-      hiragana: つうちを
-      romaji: tsuuchi wo
-      english: notifications (object)
-  - id: ofu-ni-suru-you
-    line:
-      kanji: オフにするよう
-      hiragana: おふにするよう
-      romaji: ofu nisuruyou
-      english: to turn off (effort)
-  - id: ni-shimasu
-    line:
-      kanji: にします。
-      hiragana: にします。
-      romaji: nishimasu.
-      english: I will make it so.
-  solutionTokenIds:
-  - tsuuchi-o
-  - ofu-ni-suru-you
-  - ni-shimasu
-  feedback: Correct!
-- id: n4-82-arrival-choice
-  type: multiple_choice
-  prompt: Which sentence means 'A notification has arrived'?
-  options:
-  - id: arrival-correct
-    choice:
-      kanji: 通知が届きました。
-      hiragana: つうちがとどきました。
-      romaji: tsuuchi ga todoki mashita.
-      english: A notification has arrived.
-    isCorrect: true
-    feedback: Correct!
-  - id: arrival-distractor-1
-    choice:
-      kanji: 通知が届きます。
-      hiragana: つうちがとどきます。
-      romaji: tsuuchi ga todoki masu.
-      english: A notification will arrive.
-    isCorrect: false
-    feedback: This is future tense.
-  - id: arrival-distractor-2
-    choice:
-      kanji: 通知を届けました。
-      hiragana: つうちをとどけました。
-      romaji: tsuuchi wo todoke mashita.
-      english: I delivered the notification.
-    isCorrect: false
-    feedback: This is an active action.
-- id: n4-82-setting-builder
-  type: sentence_builder
-  prompt: Build_ "I will make sure to change the settings."
-  target:
-    kanji: 設定を変更するようにします。
+  - kanji: 変更
+    hiragana: へんこう
+    english: change
+    romaji: tbd
+  - kanji: 届く
+    hiragana: とどく
+    english: to arrive
+    romaji: tbd
+  - kanji: 鳴る
+    hiragana: なる
+    english: to ring/sound
+    romaji: tbd
+  - kanji: 消す
+    hiragana: けす
+    english: to turn off
+    romaji: tbd
+practiceLines:
+  - kanji: 通知をチェックするようにします。
+    hiragana: つうちをちぇっくするようにします。
+    english: I will make sure to check notifications.
+    romaji: tbd
+  - kanji: 設定を変更するようにします。
     hiragana: せっていをへんこうするようにします。
-    romaji: settei wo henkou suruyounishimasu.
     english: I will make sure to change the settings.
-  tokens:
-  - id: settei-o
-    line:
-      kanji: 設定を
-      hiragana: せっていを
-      romaji: settei wo
-      english: settings (object)
-  - id: henkou-suru-you
-    line:
-      kanji: 変更するよう
-      hiragana: へんこうするよう
-      romaji: henkou suruyou
-      english: to change (effort)
-  - id: ni-shimasu
-    line:
-      kanji: にします。
-      hiragana: にします。
-      romaji: nishimasu.
-      english: I will make it so.
-  solutionTokenIds:
-  - settei-o
-  - henkou-suru-you
-  - ni-shimasu
-  feedback: Correct!
-- id: n4-82-sound-sniper
-  type: particle_sniper
-  prompt: 'Select the correct particle: ''The phone [rang]!'''
-  target:
-    kanji: 電話が鳴りました。
-    hiragana: でんわがなりました。
-    romaji: denwa ga nari mashita.
-    english: The phone rang.
-  beforeGap:
-    kanji: 電話
-    hiragana: でんわ
-    romaji: denwa
-    english: phone
-  afterGap:
-    kanji: 鳴りました。
-    hiragana: なりました。
-    romaji: nari mashita.
-    english: rang.
-  choices:
-  - particle: が
     romaji: tbd
-    isCorrect: true
-    explanation: Correct! が marks the subject of the verb.
-    id: n4-82-sniper-0
-    feedback: Correct!
-  - particle: を
+  - kanji: 音を消すようにします。
+    hiragana: おとをけすようにします。
+    english: I will make sure to turn off the sound.
     romaji: tbd
-    isCorrect: false
-    explanation: を marks the object.
-    id: n4-82-sniper-1
-    feedback: Try again.
-- id: n4-82-check-choice
-  type: multiple_choice
-  prompt: Which sentence means 'I will make sure to check the screen'?
-  options:
-  - id: check-correct
-    choice:
-      kanji: 画面を確認するようにします。
-      hiragana: がめんをかくにんするようにします。
-      romaji: gamen wo kakuninsu ruyounishimasu.
-      english: I will make sure to check the screen.
-    isCorrect: true
+  - kanji: 通知をオンにします。
+    hiragana: つうちをおんにします。
+    english: I will turn on notifications.
+    romaji: tbd
+  - kanji: 通知をオフにします。
+    hiragana: つうちをおふにします。
+    english: I will turn off notifications.
+    romaji: tbd
+  - kanji: 画面を見てください。
+    hiragana: がめんをみてください。
+    english: Please look at the screen.
+    romaji: tbd
+  - kanji: 通知が届きました。
+    hiragana: つうちがとどきました。
+    english: A notification has arrived.
+    romaji: tbd
+  - kanji: 設定を確認するようにします。
+    hiragana: せっていをかくにんするようにします。
+    english: I will make sure to check the settings.
+    romaji: tbd
+  - kanji: 毎日、確認するようにします。
+    hiragana: まいにち、かくにんするようにします。
+    english: I will make sure to check every day.
+    romaji: tbd
+  - kanji: 画面にエラーが出ました。
+    hiragana: がめんにえらーがでました。
+    english: An error appeared on the screen.
+    romaji: tbd
+activities:
+  - id: n4-82-notification-builder
+    type: sentence_builder
+    prompt: Build_ "I will make sure to check notifications."
+    target:
+      kanji: 通知をチェックするようにします。
+      hiragana: つうちをちぇっくするようにします。
+      english: I will make sure to check notifications.
+      romaji: tbd
+    tokens:
+      - id: tsuuchi-o
+        line:
+          kanji: 通知を
+          hiragana: つうちを
+          english: notifications (object)
+          romaji: tbd
+      - id: chekku-suru-you
+        line:
+          kanji: チェックするよう
+          hiragana: ちぇっくするよう
+          english: to check (effort)
+          romaji: tbd
+      - id: ni-shimasu
+        line:
+          kanji: にします。
+          hiragana: にします。
+          english: I will make it so.
+          romaji: tbd
+    solutionTokenIds:
+      - tsuuchi-o
+      - chekku-suru-you
+      - ni-shimasu
     feedback: Correct!
-  - id: check-distractor-1
-    choice:
-      kanji: 画面を確認します。
-      hiragana: がめんをかくにんします。
-      romaji: gamen wo kakuninshi masu.
-      english: I will check the screen.
-    isCorrect: false
-    feedback: This is a simple intent, not a habitual effort or commitment.
-  - id: check-distractor-2
-    choice:
-      kanji: 画面を確認してください。
-      hiragana: がめんをかくにんしてください。
-      romaji: gamen wo kakuninshi tekudasai.
-      english: Please check the screen.
-    isCorrect: false
-    feedback: This is a request.
+  - id: n4-82-setting-choice
+    type: multiple_choice
+    prompt: Which sentence means 'Should I turn on notifications?'
+    options:
+      - id: setting-correct
+        choice:
+          kanji: 通知をオンにすべきですか。
+          hiragana: つうちをおんにすべきですか。
+          english: Should I turn on notifications?
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: setting-distractor-1
+        choice:
+          kanji: 通知をオンにします。
+          hiragana: つうちをおんにします。
+          english: I will turn on notifications.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a statement, not a question.
+      - id: setting-distractor-2
+        choice:
+          kanji: 通知はオンです。
+          hiragana: つうちはおんです。
+          english: Notifications are on.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a description of the current state.
+  - id: n4-82-screen-sniper
+    type: particle_sniper
+    prompt: "Select the correct particle: 'A notification appeared [on] the screen.'"
+    target:
+      kanji: 画面に通知が出ました。
+      hiragana: がめんにつうちがでました。
+      english: A notification appeared on the screen.
+      romaji: tbd
+    beforeGap:
+      kanji: 画面
+      hiragana: がめん
+      english: screen
+      romaji: tbd
+    afterGap:
+      kanji: 通知が出ました。
+      hiragana: つうちがでました。
+      english: notification appeared.
+      romaji: tbd
+    choices:
+      - particle: に
+        romaji: tbd
+        isCorrect: true
+        explanation: Correct! に indicates the location/surface where the notification
+          appeared.
+        id: n4-82-sniper-0
+        feedback: Correct!
+      - particle: を
+        romaji: tbd
+        isCorrect: false
+        explanation: を marks the object of an action.
+        id: n4-82-sniper-1
+        feedback: Try again.
+  - id: n4-82-sound-dialogue
+    type: dialogue_branch
+    prompt: Handling a ringing phone.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: You
+        line:
+          kanji: 電話が鳴っています。
+          hiragana: でんわがなっています。
+          romaji: denwa ga natsu teimasu.
+          english: The phone is ringing.
+        choices:
+          - id: choice-answer
+            response:
+              kanji: 出るようにします。
+              hiragana: でるようにします。
+              romaji: deru younishimasu.
+              english: I will make sure to answer.
+            feedback: Good!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 15
+          - id: choice-ignore
+            response:
+              kanji: 消すようにします。
+              hiragana: けすようにします。
+              romaji: kesu younishimasu.
+              english: I will make sure to turn it off.
+            feedback: Okay.
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 10
+      - id: node-end
+        speaker: Friend
+        line:
+          kanji: 設定を確認してください。
+          hiragana: せっていをかくにんしてください。
+          romaji: settei wo kakuninshi tekudasai.
+          english: Please check the settings.
+        choices: []
+  - id: n4-82-change-reading
+    type: reading_matrix
+    prompt: Read the setting change and answer.
+    passage:
+      - kanji: 通知をオフにするようにしました。
+        hiragana: つうちをおふにするようにしました。
+        english: I made an effort to turn off notifications.
+        romaji: tbd
+      - kanji: 毎日、設定を確認するようにしています。
+        hiragana: まいにち、せっていをかくにんするようにしています。
+        english: I am making an effort to check the settings every day.
+        romaji: tbd
+    questions:
+      - id: read-q1
+        prompt: What did the user do to notifications?
+        line:
+          kanji: 通知をどうしましたか。
+          hiragana: つうちをどうしましたか。
+          english: What did the user do to the notifications?
+          romaji: tbd
+        options:
+          - id: opt-off
+            choice:
+              kanji: オフにする
+              hiragana: おふにする
+              english: Turned them off
+              romaji: tbd
+            isCorrect: true
+            feedback: Correct!
+          - id: opt-on
+            choice:
+              kanji: オンにする
+              hiragana: おんにする
+              english: Turned them on
+              romaji: tbd
+            isCorrect: false
+            feedback: Incorrect.
+  - id: n4-82-on-off-builder
+    type: sentence_builder
+    prompt: Build_ "I will make sure to turn off notifications."
+    target:
+      kanji: 通知をオフにするようにします。
+      hiragana: つうちをおふにするようにします。
+      english: I will make sure to turn off notifications.
+      romaji: tbd
+    tokens:
+      - id: tsuuchi-o
+        line:
+          kanji: 通知を
+          hiragana: つうちを
+          english: notifications (object)
+          romaji: tbd
+      - id: ofu-ni-suru-you
+        line:
+          kanji: オフにするよう
+          hiragana: おふにするよう
+          english: to turn off (effort)
+          romaji: tbd
+      - id: ni-shimasu
+        line:
+          kanji: にします。
+          hiragana: にします。
+          english: I will make it so.
+          romaji: tbd
+    solutionTokenIds:
+      - tsuuchi-o
+      - ofu-ni-suru-you
+      - ni-shimasu
+    feedback: Correct!
+  - id: n4-82-arrival-choice
+    type: multiple_choice
+    prompt: Which sentence means 'A notification has arrived'?
+    options:
+      - id: arrival-correct
+        choice:
+          kanji: 通知が届きました。
+          hiragana: つうちがとどきました。
+          english: A notification has arrived.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: arrival-distractor-1
+        choice:
+          kanji: 通知が届きます。
+          hiragana: つうちがとどきます。
+          english: A notification will arrive.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is future tense.
+      - id: arrival-distractor-2
+        choice:
+          kanji: 通知を届けました。
+          hiragana: つうちをとどけました。
+          english: I delivered the notification.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is an active action.
+  - id: n4-82-setting-builder
+    type: sentence_builder
+    prompt: Build_ "I will make sure to change the settings."
+    target:
+      kanji: 設定を変更するようにします。
+      hiragana: せっていをへんこうするようにします。
+      english: I will make sure to change the settings.
+      romaji: tbd
+    tokens:
+      - id: settei-o
+        line:
+          kanji: 設定を
+          hiragana: せっていを
+          english: settings (object)
+          romaji: tbd
+      - id: henkou-suru-you
+        line:
+          kanji: 変更するよう
+          hiragana: へんこうするよう
+          english: to change (effort)
+          romaji: tbd
+      - id: ni-shimasu
+        line:
+          kanji: にします。
+          hiragana: にします。
+          english: I will make it so.
+          romaji: tbd
+    solutionTokenIds:
+      - settei-o
+      - henkou-suru-you
+      - ni-shimasu
+    feedback: Correct!
+  - id: n4-82-sound-sniper
+    type: particle_sniper
+    prompt: "Select the correct particle: 'The phone [rang]!'"
+    target:
+      kanji: 電話が鳴りました。
+      hiragana: でんわがなりました。
+      english: The phone rang.
+      romaji: tbd
+    beforeGap:
+      kanji: 電話
+      hiragana: でんわ
+      english: phone
+      romaji: tbd
+    afterGap:
+      kanji: 鳴りました。
+      hiragana: なりました。
+      english: rang.
+      romaji: tbd
+    choices:
+      - particle: が
+        romaji: tbd
+        isCorrect: true
+        explanation: Correct! が marks the subject of the verb.
+        id: n4-82-sniper-0
+        feedback: Correct!
+      - particle: を
+        romaji: tbd
+        isCorrect: false
+        explanation: を marks the object.
+        id: n4-82-sniper-1
+        feedback: Try again.
+  - id: n4-82-check-choice
+    type: multiple_choice
+    prompt: Which sentence means 'I will make sure to check the screen'?
+    options:
+      - id: check-correct
+        choice:
+          kanji: 画面を確認するようにします。
+          hiragana: がめんをかくにんするようにします。
+          english: I will make sure to check the screen.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: check-distractor-1
+        choice:
+          kanji: 画面を確認します。
+          hiragana: がめんをかくにんします。
+          english: I will check the screen.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a simple intent, not a habitual effort or commitment.
+      - id: check-distractor-2
+        choice:
+          kanji: 画面を確認してください。
+          hiragana: がめんをかくにんしてください。
+          english: Please check the screen.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a request.

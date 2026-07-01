@@ -1,419 +1,420 @@
 id: N4-83
 level: N4
-title: 'N4 Review: Travel & Services (N4総復習：旅行とサービス)'
-scenario: A review of key N4 grammar and vocabulary used in travel and service contexts
-  (requests, obligations, and reported information).
+title: "N4 Review: Travel & Services (N4総復習：旅行とサービス)"
+scenario: A review of key N4 grammar and vocabulary used in travel and service
+  contexts (requests, obligations, and reported information).
 canDoStatements:
-- Use requests (～てください), obligations (～なければなりません), and reported information (～そうです).
-- Navigate service scenarios like airports and hotels.
+  - Use requests (～てください), obligations (～なければなりません), and reported information
+    (～そうです).
+  - Navigate service scenarios like airports and hotels.
 culturalNotes:
-- Following official instructions and using polite requests is essential in Japanese
-  service environments.
+  - Following official instructions and using polite requests is essential in
+    Japanese service environments.
 grammarDetails:
-- pattern: ～てください, ～なければなりません, ～そうです
-  meaning: Please do..., Must do..., It is said that...
-  example:
-    kanji: 予約を確認してください。
-    hiragana: よやくをかくにんしてください。
-    romaji: yoyaku wo kakuninshi tekudasai.
-    english: Please confirm the reservation.
+  - pattern: ～てください, ～なければなりません, ～そうです
+    meaning: Please do..., Must do..., It is said that...
+    example:
+      kanji: 予約を確認してください。
+      hiragana: よやくをかくにんしてください。
+      english: Please confirm the reservation.
+      romaji: tbd
 grammarPoints:
-- requests, obligations, reported info
+  - requests, obligations, reported info
 vocabulary:
-- kanji: 予約
-  hiragana: よやく
-  romaji: yoyaku
-  english: reservation
-- kanji: 変更
-  hiragana: へんこう
-  romaji: henkou
-  english: change
-- kanji: 荷物
-  hiragana: にもつ
-  romaji: nimotsu
-  english: luggage
-- kanji: 遅延
-  hiragana: ちえん
-  romaji: chien
-  english: delay
-- kanji: 確認
-  hiragana: かくにん
-  romaji: kakunin
-  english: confirmation
-- kanji: 受付
-  hiragana: うけつけ
-  romaji: uketsuke
-  english: reception
-- kanji: 案内
-  hiragana: あんない
-  romaji: annai
-  english: guidance
-- kanji: 飛行機
-  hiragana: ひこうき
-  romaji: hikouki
-  english: airplane
-- kanji: 切符
-  hiragana: きっぷ
-  romaji: kippu
-  english: ticket
-- kanji: 予定
-  hiragana: よてい
-  romaji: yotei
-  english: schedule
-practiceLines:
-- kanji: 予約を確認してください。
-  hiragana: よやくをかくにんしてください。
-  romaji: yoyaku wo kakuninshi tekudasai.
-  english: Please confirm the reservation.
-- kanji: 荷物を運ばなければなりません。
-  hiragana: にもつをはこばなければなりません。
-  romaji: nimotsu wo hakoba nakerebanarimasen.
-  english: I must carry the luggage.
-- kanji: 雨が降るそうです。
-  hiragana: あめがふるそうです。
-  romaji: ame ga furu soudesu.
-  english: It is said that it will rain.
-- kanji: 切符を買わなければなりません。
-  hiragana: きっぷをかわなければなりません。
-  romaji: kippu wo kawa nakerebanarimasen.
-  english: I must buy a ticket.
-- kanji: 受付で聞いてください。
-  hiragana: うけつけできいてください。
-  romaji: uketsuke de kii tekudasai.
-  english: Please ask at the reception.
-- kanji: 飛行機は遅れるそうです。
-  hiragana: ひこうきはおくれるそうです。
-  romaji: hikouki ha okure rusoudesu.
-  english: It is said that the plane will be late.
-- kanji: 変更が必要です。
-  hiragana: へんこうがひつようです。
-  romaji: henkou ga hitsuyou desu.
-  english: A change is necessary.
-- kanji: 荷物を持ってください。
-  hiragana: にもつをもってください。
-  romaji: nimotsu wo motsu tekudasai.
-  english: Please hold the luggage.
-- kanji: 予定は決まっています。
-  hiragana: よていはきまっています。
-  romaji: yotei ha kima tteimasu.
-  english: The schedule is decided.
-- kanji: 案内をお願いします。
-  hiragana: あんないをおねがいします。
-  romaji: annai woo negai shimasu.
-  english: Guidance, please.
-activities:
-- id: n4-83-review-choice
-  type: multiple_choice
-  prompt: Which sentence expresses an obligation?
-  options:
-  - id: oblig-correct
-    choice:
-      kanji: 切符を買わなければなりません。
-      hiragana: きっぷをかわなければなりません。
-      romaji: kippu wo kawa nakerebanarimasen.
-      english: I must buy a ticket.
-    isCorrect: true
-    feedback: Correct!
-  - id: oblig-distractor-1
-    choice:
-      kanji: 切符を買ってください。
-      hiragana: きっぷをかってください。
-      romaji: kippu wo katsu tekudasai.
-      english: Please buy a ticket.
-    isCorrect: false
-    feedback: This is a request, not an obligation.
-  - id: oblig-distractor-2
-    choice:
-      kanji: 切符を買うそうです。
-      hiragana: きっぷをかうそうです。
-      romaji: kippu wo kau soudesu.
-      english: It is said that I will buy a ticket.
-    isCorrect: false
-    feedback: This is reported information.
-- id: n4-83-request-builder
-  type: sentence_builder
-  prompt: Build_ "Please check the reservation."
-  target:
-    kanji: 予約を確認してください。
-    hiragana: よやくをかくにんしてください。
-    romaji: yoyaku wo kakuninshi tekudasai.
-    english: Please confirm the reservation.
-  tokens:
-  - id: yoyaku-o
-    line:
-      kanji: 予約を
-      hiragana: よやくを
-      romaji: yoyaku wo
-      english: the reservation (object)
-  - id: kakunin-shite
-    line:
-      kanji: 確認して
-      hiragana: かくにんして
-      romaji: kakuninshi te
-      english: checking (request)
-  - id: kudasai
-    line:
-      kanji: ください。
-      hiragana: ください。
-      romaji: kudasai.
-      english: please.
-  solutionTokenIds:
-  - yoyaku-o
-  - kakunin-shite
-  - kudasai
-  feedback: Correct!
-- id: n4-83-reported-sniper
-  type: particle_sniper
-  prompt: 'Select the correct particle: ''It is said [that] the plane will be late.'''
-  target:
-    kanji: 飛行機は遅れるそうです。
-    hiragana: ひこうきはおくれるそうです。
-    romaji: hikouki ha okure rusoudesu.
-    english: It is said that the plane will be late.
-  beforeGap:
-    kanji: 飛行機
-    hiragana: ひこうき
-    romaji: hikouki
-    english: plane
-  afterGap:
-    kanji: 遅れるそうです。
-    hiragana: おくれるそうです。
-    romaji: okure rusoudesu.
-    english: it is said to be late.
-  choices:
-  - particle: は
+  - kanji: 予約
+    hiragana: よやく
+    english: reservation
     romaji: tbd
-    isCorrect: true
-    explanation: Correct! は marks the topic.
-    id: n4-83-sniper-0
-    feedback: Correct!
-  - particle: が
+  - kanji: 変更
+    hiragana: へんこう
+    english: change
     romaji: tbd
-    isCorrect: false
-    explanation: While 'ga' can work, 'wa' is more natural here.
-    id: n4-83-sniper-1
-    feedback: Try again.
-- id: n4-83-dialogue-branch
-  type: dialogue_branch
-  prompt: At the hotel reception.
-  openingNodeId: node-start
-  nodes:
-  - id: node-start
-    speaker: Guest
-    line:
-      kanji: 予約をお願いしたいんですが。
-      hiragana: よやくをおねがいしたいんですが。
-      romaji: yoyaku woo negai shitaindesuga.
-      english: I'd like to make a reservation...
-    choices:
-    - id: choice-ok
-      response:
-        kanji: はい、確認します。
-        hiragana: はい、かくにんします。
-        romaji: hai , kakuninshi masu.
-        english: Yes, I will check.
-      feedback: Great!
-      nextNodeId: node-end
-      scoreModifier:
-        hearts: 1
-        xp: 15
-    - id: choice-wait
-      response:
-        kanji: 少々お待ちください。
-        hiragana: しょうしょうおまちください。
-        romaji: shoushou o machi kudasai.
-        english: Please wait a moment.
-      feedback: Standard service phrase.
-      nextNodeId: node-end
-      scoreModifier:
-        hearts: 1
-        xp: 5
-  - id: node-end
-    speaker: Clerk
-    line:
-      kanji: 予約はありますか。
-      hiragana: よやくはありますか。
-      romaji: yoyaku haarimasuka.
-      english: Do you have a reservation?
-    choices: []
-- id: n4-83-reading-matrix
-  type: reading_matrix
-  prompt: Read the announcement and answer.
-  passage:
-  - kanji: 飛行機が遅れるそうです。
-    hiragana: ひこうきがおれるそうです。
-    romaji: hikouki ga okure rusoudesu.
-    english: It is said the plane will be late.
-  - kanji: 切符を準備しなければなりません。
-    hiragana: きっぷをじゅんびしなければなりません。
-    romaji: kippu wo junbi shinakerebanarimasen.
-    english: You must prepare a ticket.
-  questions:
-  - id: read-q1
-    prompt: What must you do?
-    line:
-      kanji: 何をしなければなりませんか。
-      hiragana: なにをしなければなりませんか。
-      romaji: naniwo shinakerebanarimasenka.
-      english: What must you do?
-    options:
-    - id: opt-ticket
-      choice:
-        kanji: 切符を準備する
-        hiragana: きっぷをじゅんびする
-        romaji: kippu wo junbi suru
-        english: Prepare a ticket
-      isCorrect: true
-      feedback: Correct!
-    - id: opt-plane
-      choice:
-        kanji: 飛行機を待つ
-        hiragana: ひこうきをまつ
-        romaji: hikouki wo matsu
-        english: Wait for the plane
-      isCorrect: false
-      feedback: Incorrect.
-- id: n4-83-obligation-builder
-  type: sentence_builder
-  prompt: Build_ "I must carry the luggage."
-  target:
-    kanji: 荷物を運ばなければなりません。
-    hiragana: にもつをはこばなければなりません。
-    romaji: nimotsu wo hakoba nakerebanarimasen.
-    english: I must carry the luggage.
-  tokens:
-  - id: nimotsu-o
-    line:
-      kanji: 荷物を
-      hiragana: にもつを
-      romaji: nimotsu wo
-      english: the luggage (object)
-  - id: hakoba-nakereba
-    line:
-      kanji: 運ばなければ
-      hiragana: はこばなければ
-      romaji: hakoba nakereba
-      english: if not carry
-  - id: narimasen
-    line:
-      kanji: なりません。
-      hiragana: なりません。
-      romaji: narimasen.
-      english: it won't do.
-  solutionTokenIds:
-  - nimotsu-o
-  - hakoba-nakereba
-  - narimasen
-  feedback: Correct!
-- id: n4-83-reported-choice
-  type: multiple_choice
-  prompt: Which sentence expresses reported information?
-  options:
-  - id: rep-correct
-    choice:
-      kanji: 雨が降るそうです。
-      hiragana: あめがふるそうです。
-      romaji: ame ga furu soudesu.
-      english: It is said that it will rain.
-    isCorrect: true
-    feedback: Correct!
-  - id: rep-distractor-1
-    choice:
-      kanji: 雨が降ります。
-      hiragana: あめがふります。
-      romaji: ame ga ori masu.
-      english: It will rain.
-    isCorrect: false
-    feedback: This is a statement, not reported info.
-  - id: rep-distractor-2
-    choice:
-      kanji: 雨が降ってください。
-      hiragana: あめがふってください。
-      romaji: ame ga futsu tekudasai.
-      english: Please let it rain.
-    isCorrect: false
-    feedback: This is a request.
-- id: n4-83-reception-sniper
-  type: particle_sniper
-  prompt: 'Select the correct particle: ''Ask [at] the reception.'''
-  target:
-    kanji: 受付で聞いてください。
-    hiragana: うけつけできいてください。
-    romaji: uketsuke de kii tekudasai.
-    english: Please ask at the reception.
-  beforeGap:
-    kanji: 受付
+  - kanji: 荷物
+    hiragana: にもつ
+    english: luggage
+    romaji: tbd
+  - kanji: 遅延
+    hiragana: ちえん
+    english: delay
+    romaji: tbd
+  - kanji: 確認
+    hiragana: かくにん
+    english: confirmation
+    romaji: tbd
+  - kanji: 受付
     hiragana: うけつけ
-    romaji: uketsuke
     english: reception
-  afterGap:
-    kanji: 聞いてください。
-    hiragana: きいてください。
-    romaji: kii tekudasai.
-    english: please ask.
-  choices:
-  - particle: で
     romaji: tbd
-    isCorrect: true
-    explanation: Correct! で indicates the location of an action.
-    id: n4-83-sniper-0
-    feedback: Correct!
-  - particle: に
+  - kanji: 案内
+    hiragana: あんない
+    english: guidance
     romaji: tbd
-    isCorrect: false
-    explanation: に is usually for destination or existence.
-    id: n4-83-sniper-1
-    feedback: Try again.
-- id: n4-83-luggage-builder
-  type: sentence_builder
-  prompt: Build_ "Please hold the luggage."
-  target:
-    kanji: 荷物を持ってください。
+  - kanji: 飛行機
+    hiragana: ひこうき
+    english: airplane
+    romaji: tbd
+  - kanji: 切符
+    hiragana: きっぷ
+    english: ticket
+    romaji: tbd
+  - kanji: 予定
+    hiragana: よてい
+    english: schedule
+    romaji: tbd
+practiceLines:
+  - kanji: 予約を確認してください。
+    hiragana: よやくをかくにんしてください。
+    english: Please confirm the reservation.
+    romaji: tbd
+  - kanji: 荷物を運ばなければなりません。
+    hiragana: にもつをはこばなければなりません。
+    english: I must carry the luggage.
+    romaji: tbd
+  - kanji: 雨が降るそうです。
+    hiragana: あめがふるそうです。
+    english: It is said that it will rain.
+    romaji: tbd
+  - kanji: 切符を買わなければなりません。
+    hiragana: きっぷをかわなければなりません。
+    english: I must buy a ticket.
+    romaji: tbd
+  - kanji: 受付で聞いてください。
+    hiragana: うけつけできいてください。
+    english: Please ask at the reception.
+    romaji: tbd
+  - kanji: 飛行機は遅れるそうです。
+    hiragana: ひこうきはおくれるそうです。
+    english: It is said that the plane will be late.
+    romaji: tbd
+  - kanji: 変更が必要です。
+    hiragana: へんこうがひつようです。
+    english: A change is necessary.
+    romaji: tbd
+  - kanji: 荷物を持ってください。
     hiragana: にもつをもってください。
-    romaji: nimotsu wo motsu tekudasai.
     english: Please hold the luggage.
-  tokens:
-  - id: nimotsu-o
-    line:
-      kanji: 荷物を
-      hiragana: にもつを
-      romaji: nimotsu wo
-      english: the luggage (object)
-  - id: motte-kudasai
-    line:
-      kanji: 持ってください。
-      hiragana: もってください。
-      romaji: motsu tekudasai.
-      english: please hold.
-  solutionTokenIds:
-  - nimotsu-o
-  - motte-kudasai
-  feedback: Correct!
-- id: n4-83-schedule-choice
-  type: multiple_choice
-  prompt: Which sentence means 'The schedule is decided'?
-  options:
-  - id: sched-correct
-    choice:
-      kanji: 予定は決まっています。
-      hiragana: よていはきまっています。
-      romaji: yotei ha kima tteimasu.
-      english: The schedule is decided.
-    isCorrect: true
+    romaji: tbd
+  - kanji: 予定は決まっています。
+    hiragana: よていはきまっています。
+    english: The schedule is decided.
+    romaji: tbd
+  - kanji: 案内をお願いします。
+    hiragana: あんないをおねがいします。
+    english: Guidance, please.
+    romaji: tbd
+activities:
+  - id: n4-83-review-choice
+    type: multiple_choice
+    prompt: Which sentence expresses an obligation?
+    options:
+      - id: oblig-correct
+        choice:
+          kanji: 切符を買わなければなりません。
+          hiragana: きっぷをかわなければなりません。
+          english: I must buy a ticket.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: oblig-distractor-1
+        choice:
+          kanji: 切符を買ってください。
+          hiragana: きっぷをかってください。
+          english: Please buy a ticket.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a request, not an obligation.
+      - id: oblig-distractor-2
+        choice:
+          kanji: 切符を買うそうです。
+          hiragana: きっぷをかうそうです。
+          english: It is said that I will buy a ticket.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is reported information.
+  - id: n4-83-request-builder
+    type: sentence_builder
+    prompt: Build_ "Please check the reservation."
+    target:
+      kanji: 予約を確認してください。
+      hiragana: よやくをかくにんしてください。
+      english: Please confirm the reservation.
+      romaji: tbd
+    tokens:
+      - id: yoyaku-o
+        line:
+          kanji: 予約を
+          hiragana: よやくを
+          english: the reservation (object)
+          romaji: tbd
+      - id: kakunin-shite
+        line:
+          kanji: 確認して
+          hiragana: かくにんして
+          english: checking (request)
+          romaji: tbd
+      - id: kudasai
+        line:
+          kanji: ください。
+          hiragana: ください。
+          english: please.
+          romaji: tbd
+    solutionTokenIds:
+      - yoyaku-o
+      - kakunin-shite
+      - kudasai
     feedback: Correct!
-  - id: sched-distractor-1
-    choice:
-      kanji: 予定を決めてください。
-      hiragana: よていをきめてください。
-      romaji: yotei wo kime tekudasai.
-      english: Please decide the schedule.
-    isCorrect: false
-    feedback: This is a request.
-  - id: sched-distractor-2
-    choice:
-      kanji: 予定が決まるそうです。
-      hiragana: よていがきまるそうです。
-      romaji: yotei ga kima rusoudesu.
-      english: It is said that the schedule will be decided.
-    isCorrect: false
-    feedback: This is reported information.
+  - id: n4-83-reported-sniper
+    type: particle_sniper
+    prompt: "Select the correct particle: 'It is said [that] the plane will be late.'"
+    target:
+      kanji: 飛行機は遅れるそうです。
+      hiragana: ひこうきはおくれるそうです。
+      english: It is said that the plane will be late.
+      romaji: tbd
+    beforeGap:
+      kanji: 飛行機
+      hiragana: ひこうき
+      english: plane
+      romaji: tbd
+    afterGap:
+      kanji: 遅れるそうです。
+      hiragana: おくれるそうです。
+      english: it is said to be late.
+      romaji: tbd
+    choices:
+      - particle: は
+        romaji: tbd
+        isCorrect: true
+        explanation: Correct! は marks the topic.
+        id: n4-83-sniper-0
+        feedback: Correct!
+      - particle: が
+        romaji: tbd
+        isCorrect: false
+        explanation: While 'ga' can work, 'wa' is more natural here.
+        id: n4-83-sniper-1
+        feedback: Try again.
+  - id: n4-83-dialogue-branch
+    type: dialogue_branch
+    prompt: At the hotel reception.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: Guest
+        line:
+          kanji: 予約をお願いしたいんですが。
+          hiragana: よやくをおねがいしたいんですが。
+          romaji: yoyaku woo negai shitaindesuga.
+          english: I'd like to make a reservation...
+        choices:
+          - id: choice-ok
+            response:
+              kanji: はい、確認します。
+              hiragana: はい、かくにんします。
+              romaji: hai , kakuninshi masu.
+              english: Yes, I will check.
+            feedback: Great!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 15
+          - id: choice-wait
+            response:
+              kanji: 少々お待ちください。
+              hiragana: しょうしょうおまちください。
+              romaji: shoushou o machi kudasai.
+              english: Please wait a moment.
+            feedback: Standard service phrase.
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 5
+      - id: node-end
+        speaker: Clerk
+        line:
+          kanji: 予約はありますか。
+          hiragana: よやくはありますか。
+          romaji: yoyaku haarimasuka.
+          english: Do you have a reservation?
+        choices: []
+  - id: n4-83-reading-matrix
+    type: reading_matrix
+    prompt: Read the announcement and answer.
+    passage:
+      - kanji: 飛行機が遅れるそうです。
+        hiragana: ひこうきがおれるそうです。
+        english: It is said the plane will be late.
+        romaji: tbd
+      - kanji: 切符を準備しなければなりません。
+        hiragana: きっぷをじゅんびしなければなりません。
+        english: You must prepare a ticket.
+        romaji: tbd
+    questions:
+      - id: read-q1
+        prompt: What must you do?
+        line:
+          kanji: 何をしなければなりませんか。
+          hiragana: なにをしなければなりませんか。
+          english: What must you do?
+          romaji: tbd
+        options:
+          - id: opt-ticket
+            choice:
+              kanji: 切符を準備する
+              hiragana: きっぷをじゅんびする
+              english: Prepare a ticket
+              romaji: tbd
+            isCorrect: true
+            feedback: Correct!
+          - id: opt-plane
+            choice:
+              kanji: 飛行機を待つ
+              hiragana: ひこうきをまつ
+              english: Wait for the plane
+              romaji: tbd
+            isCorrect: false
+            feedback: Incorrect.
+  - id: n4-83-obligation-builder
+    type: sentence_builder
+    prompt: Build_ "I must carry the luggage."
+    target:
+      kanji: 荷物を運ばなければなりません。
+      hiragana: にもつをはこばなければなりません。
+      english: I must carry the luggage.
+      romaji: tbd
+    tokens:
+      - id: nimotsu-o
+        line:
+          kanji: 荷物を
+          hiragana: にもつを
+          english: the luggage (object)
+          romaji: tbd
+      - id: hakoba-nakereba
+        line:
+          kanji: 運ばなければ
+          hiragana: はこばなければ
+          english: if not carry
+          romaji: tbd
+      - id: narimasen
+        line:
+          kanji: なりません。
+          hiragana: なりません。
+          english: it won't do.
+          romaji: tbd
+    solutionTokenIds:
+      - nimotsu-o
+      - hakoba-nakereba
+      - narimasen
+    feedback: Correct!
+  - id: n4-83-reported-choice
+    type: multiple_choice
+    prompt: Which sentence expresses reported information?
+    options:
+      - id: rep-correct
+        choice:
+          kanji: 雨が降るそうです。
+          hiragana: あめがふるそうです。
+          english: It is said that it will rain.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: rep-distractor-1
+        choice:
+          kanji: 雨が降ります。
+          hiragana: あめがふります。
+          english: It will rain.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a statement, not reported info.
+      - id: rep-distractor-2
+        choice:
+          kanji: 雨が降ってください。
+          hiragana: あめがふってください。
+          english: Please let it rain.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a request.
+  - id: n4-83-reception-sniper
+    type: particle_sniper
+    prompt: "Select the correct particle: 'Ask [at] the reception.'"
+    target:
+      kanji: 受付で聞いてください。
+      hiragana: うけつけできいてください。
+      english: Please ask at the reception.
+      romaji: tbd
+    beforeGap:
+      kanji: 受付
+      hiragana: うけつけ
+      english: reception
+      romaji: tbd
+    afterGap:
+      kanji: 聞いてください。
+      hiragana: きいてください。
+      english: please ask.
+      romaji: tbd
+    choices:
+      - particle: で
+        romaji: tbd
+        isCorrect: true
+        explanation: Correct! で indicates the location of an action.
+        id: n4-83-sniper-0
+        feedback: Correct!
+      - particle: に
+        romaji: tbd
+        isCorrect: false
+        explanation: に is usually for destination or existence.
+        id: n4-83-sniper-1
+        feedback: Try again.
+  - id: n4-83-luggage-builder
+    type: sentence_builder
+    prompt: Build_ "Please hold the luggage."
+    target:
+      kanji: 荷物を持ってください。
+      hiragana: にもつをもってください。
+      english: Please hold the luggage.
+      romaji: tbd
+    tokens:
+      - id: nimotsu-o
+        line:
+          kanji: 荷物を
+          hiragana: にもつを
+          english: the luggage (object)
+          romaji: tbd
+      - id: motte-kudasai
+        line:
+          kanji: 持ってください。
+          hiragana: もってください。
+          english: please hold.
+          romaji: tbd
+    solutionTokenIds:
+      - nimotsu-o
+      - motte-kudasai
+    feedback: Correct!
+  - id: n4-83-schedule-choice
+    type: multiple_choice
+    prompt: Which sentence means 'The schedule is decided'?
+    options:
+      - id: sched-correct
+        choice:
+          kanji: 予定は決まっています。
+          hiragana: よていはきまっています。
+          english: The schedule is decided.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: sched-distractor-1
+        choice:
+          kanji: 予定を決めてください。
+          hiragana: よていをきめてください。
+          english: Please decide the schedule.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a request.
+      - id: sched-distractor-2
+        choice:
+          kanji: 予定が決まるそうです。
+          hiragana: よていがきまるそうです。
+          english: It is said that the schedule will be decided.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is reported information.

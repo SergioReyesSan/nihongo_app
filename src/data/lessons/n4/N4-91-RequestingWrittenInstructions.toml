@@ -15,61 +15,61 @@ culturalNotes = [
 [[vocabulary]]
 kanji = "書く"
 hiragana = "かく"
-romaji = "tbd"
+romaji = "kaku"
 english = "to write"
 
 [[vocabulary]]
 kanji = "説明"
 hiragana = "せつめい"
-romaji = "tbd"
+romaji = "setsumei"
 english = "explanation"
 
 [[vocabulary]]
 kanji = "手順"
 hiragana = "てじゅん"
-romaji = "tbd"
+romaji = "tejun"
 english = "procedure/steps"
 
 [[vocabulary]]
 kanji = "メモ"
 hiragana = "めも"
-romaji = "tbd"
+romaji = "memo"
 english = "memo/note"
 
 [[vocabulary]]
 kanji = "わかりやすい"
 hiragana = "わかりやすい"
-romaji = "tbd"
+romaji = "wakariyasui"
 english = "easy to understand"
 
 [[vocabulary]]
 kanji = "確認"
 hiragana = "かくにん"
-romaji = "tbd"
+romaji = "kakunin"
 english = "confirmation"
 
 [[vocabulary]]
 kanji = "書類"
 hiragana = "しょるい"
-romaji = "tbd"
+romaji = "shorui"
 english = "documents"
 
 [[vocabulary]]
 kanji = "書く"
 hiragana = "かく"
-romaji = "tbd"
+romaji = "kaku"
 english = "to write"
 
 [[vocabulary]]
 kanji = "読む"
 hiragana = "よむ"
-romaji = "tbd"
+romaji = "yomu"
 english = "to read"
 
 [[vocabulary]]
 kanji = "忘れる"
 hiragana = "わすれる"
-romaji = "tbd"
+romaji = "wasureru"
 english = "to forget"
 
 [[activities]]
@@ -82,7 +82,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "メモを書いていただけませんか。"
   hiragana = "めもをかいていただけませんか。"
-  romaji = "tbd"
+  romaji = "memo o kaiteitadakemasenka."
   english = "Could you please write a memo?"
 
   [[activities.tokens]]
@@ -91,7 +91,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "メモを"
     hiragana = "めもを"
-    romaji = "tbd"
+    romaji = "memo o"
     english = "a memo (object)"
 
   [[activities.tokens]]
@@ -100,7 +100,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "書いていただけませんか。"
     hiragana = "かいていただけませんか。"
-    romaji = "tbd"
+    romaji = "kaiteitadakemasenka."
     english = "could you please write"
 
 [[activities]]
@@ -116,7 +116,7 @@ prompt = "Which sentence means 'Please explain the procedure'?"
     [activities.options.choice]
     kanji = "手順を説明してください。"
     hiragana = "てじゅんをせつめいしてください。"
-    romaji = "tbd"
+    romaji = "tejun' o setsumeishitekudasai."
     english = "Please explain the procedure."
 
   [[activities.options]]
@@ -127,7 +127,7 @@ prompt = "Which sentence means 'Please explain the procedure'?"
     [activities.options.choice]
     kanji = "手順を説明します。"
     hiragana = "てじゅんをせつめいします。"
-    romaji = "tbd"
+    romaji = "tejun' o setsumeishimasu."
     english = "I will explain the procedure."
 
   [[activities.options]]
@@ -138,7 +138,7 @@ prompt = "Which sentence means 'Please explain the procedure'?"
     [activities.options.choice]
     kanji = "手順が説明してください。"
     hiragana = "てじゅんがせつめいしてください。"
-    romaji = "tbd"
+    romaji = "tejungasetsumeishitekudasai."
     english = "Please explain the procedure (grammatically weird)."
 
 [[activities]]
@@ -149,19 +149,19 @@ prompt = "Select the correct particle: 'Write [a] memo.'"
   [activities.target]
   kanji = "メモを書きます。"
   hiragana = "めもをかきます。"
-  romaji = "tbd"
+  romaji = "memo o kakimasu."
   english = "I will write a memo."
 
   [activities.beforeGap]
   kanji = "メモ"
   hiragana = "めも"
-  romaji = "tbd"
+  romaji = "memo"
   english = "memo"
 
   [activities.afterGap]
   kanji = "を書きます。"
   hiragana = "をかきます。"
-  romaji = "tbd"
+  romaji = "okakimasu."
   english = "write."
 
   [[activities.choices]]
@@ -193,7 +193,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "わかりにくいので、メモを書いていただけませんか。"
     hiragana = "わかりにくいので、めもをかいていただけませんか。"
-    romaji = "wakarinikuinode , memo wo kai teitadakemasenka."
+    romaji = "wakarinikui no de, memo o kaiteitadakemasenka."
     english = "It's hard to understand, so could you please write a memo?"
 
     [[activities.nodes.choices]]
@@ -204,7 +204,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "はい、わかりました。書きますね。"
       hiragana = "はい、わかりました。かきますね。"
-      romaji = "hai , wakarimashita. kaki masune."
+      romaji = "hai, wakarimashita. kakimasune."
       english = "Yes, understood. I'll write it."
 
       [activities.nodes.choices.scoreModifier]
@@ -219,7 +219,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "すみません、今は無理です。"
       hiragana = "すみません、いまはむりです。"
-      romaji = "sumimasen , ima ha muri desu."
+      romaji = "sumimasen, ima wa muridesu."
       english = "Sorry, it's impossible right now."
 
       [activities.nodes.choices.scoreModifier]
@@ -234,7 +234,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "はい、少々お待ちください。"
     hiragana = "はい、しょうしょうおまちください。"
-    romaji = "hai , shoushou o machi kudasai."
+    romaji = "hai, shoushouomachikudasai."
     english = "Yes, please wait a moment."
 
 [[activities]]
@@ -245,13 +245,13 @@ prompt = "Read the explanation and answer."
   [[activities.passage]]
   kanji = "この手順はわかりやすいです。"
   hiragana = "このてじゅんはわかりやすいです。"
-  romaji = "tbd"
+  romaji = "kono tejun wa wakariyasuidesu."
   english = "This procedure is easy to understand."
 
   [[activities.passage]]
   kanji = "メモを書いたので、忘れません。"
   hiragana = "めもをかいたので、わすれません。"
-  romaji = "tbd"
+  romaji = "memo o kaita no de, wasuremasen."
   english = "Because I wrote a memo, I won't forget."
 
   [[activities.questions]]
@@ -261,7 +261,7 @@ prompt = "Read the explanation and answer."
     [activities.questions.line]
     kanji = "どうして忘れませんか。"
     hiragana = "どうしてわすれませんか。"
-    romaji = "tbd"
+    romaji = "doushitewasuremasenka."
     english = "Why won't they forget?"
 
     [[activities.questions.options]]
@@ -272,7 +272,7 @@ prompt = "Read the explanation and answer."
       [activities.questions.options.choice]
       kanji = "メモを書いた"
       hiragana = "めもをかいた"
-      romaji = "tbd"
+      romaji = "memo o kaita"
       english = "Because they wrote a memo"
 
     [[activities.questions.options]]
@@ -283,7 +283,7 @@ prompt = "Read the explanation and answer."
       [activities.questions.options.choice]
       kanji = "わかりやすい"
       hiragana = "わかりやすい"
-      romaji = "tbd"
+      romaji = "wakariyasui"
       english = "Because it is easy"
 
 [[activities]]
@@ -296,7 +296,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "メモを書いておきます。"
   hiragana = "めもをかいておきます。"
-  romaji = "tbd"
+  romaji = "memo o kaiteokimasu."
   english = "I will write a memo in advance."
 
   [[activities.tokens]]
@@ -305,7 +305,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "メモを"
     hiragana = "めもを"
-    romaji = "tbd"
+    romaji = "memo o"
     english = "a memo (object)"
 
   [[activities.tokens]]
@@ -314,7 +314,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "書いてお"
     hiragana = "かいてお"
-    romaji = "tbd"
+    romaji = "kaiteo"
     english = "writing (preparation)"
 
   [[activities.tokens]]
@@ -323,7 +323,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "きます。"
     hiragana = "きます。"
-    romaji = "tbd"
+    romaji = "kimasu."
     english = "(polite)"
 
 [[activities]]
@@ -339,7 +339,7 @@ prompt = "Which sentence means 'The explanation is easy to understand'?"
     [activities.options.choice]
     kanji = "説明はわかりやすいです。"
     hiragana = "せつめいはわかりやすいです。"
-    romaji = "tbd"
+    romaji = "setsumei wa wakariyasuidesu."
     english = "The explanation is easy to understand."
 
   [[activities.options]]
@@ -350,7 +350,7 @@ prompt = "Which sentence means 'The explanation is easy to understand'?"
     [activities.options.choice]
     kanji = "説明をわかりやすくします。"
     hiragana = "せつめいをわかりやすくします。"
-    romaji = "tbd"
+    romaji = "setsumei o wakariyasukushimasu."
     english = "I will make the explanation easy to understand."
 
   [[activities.options]]
@@ -361,7 +361,7 @@ prompt = "Which sentence means 'The explanation is easy to understand'?"
     [activities.options.choice]
     kanji = "説明がわかりやすいです。"
     hiragana = "せつめいがわかりやすいです。"
-    romaji = "tbd"
+    romaji = "setsumeigawakariyasuidesu."
     english = "The explanation is easy to understand (with 'ga')."
 
 [[activities]]
@@ -372,19 +372,19 @@ prompt = "Select the correct particle: 'Please write [the] steps.'"
   [activities.target]
   kanji = "手順を書いてください。"
   hiragana = "てじゅんをかいてください。"
-  romaji = "tbd"
+  romaji = "tejun' o kaitekudasai."
   english = "Please write the procedure."
 
   [activities.beforeGap]
   kanji = "手順"
   hiragana = "てじゅん"
-  romaji = "tbd"
+  romaji = "tejun"
   english = "procedure"
 
   [activities.afterGap]
   kanji = "を書いてください。"
   hiragana = "をかいてください。"
-  romaji = "tbd"
+  romaji = "okaitekudasai."
   english = "please write."
 
   [[activities.choices]]
@@ -413,7 +413,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "手順を書いていただけませんか。"
   hiragana = "てじゅんをかいていただけませんか。"
-  romaji = "tbd"
+  romaji = "tejun' o kaiteitadakemasenka."
   english = "Could you please write the procedure?"
 
   [[activities.tokens]]
@@ -422,7 +422,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "手順を"
     hiragana = "てじゅんを"
-    romaji = "tbd"
+    romaji = "tejun' o"
     english = "the procedure (object)"
 
   [[activities.tokens]]
@@ -431,7 +431,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "書いていただけませんか。"
     hiragana = "かいていただけませんか。"
-    romaji = "tbd"
+    romaji = "kaiteitadakemasenka."
     english = "could you please write"
 
 [[activities]]
@@ -447,7 +447,7 @@ prompt = "Which sentence means 'Please write a note so you don't forget'?"
     [activities.options.choice]
     kanji = "忘れないように、メモを書いてください。"
     hiragana = "わすれないように、めもをかいてください。"
-    romaji = "tbd"
+    romaji = "wasurenaiyouni, memo o kaitekudasai."
     english = "Please write a memo so that you don't forget."
 
   [[activities.options]]
@@ -458,7 +458,7 @@ prompt = "Which sentence means 'Please write a note so you don't forget'?"
     [activities.options.choice]
     kanji = "忘れないでください。"
     hiragana = "わすれないでください。"
-    romaji = "tbd"
+    romaji = "wasurenaidekudasai."
     english = "Please don't forget."
 
   [[activities.options]]
@@ -469,7 +469,7 @@ prompt = "Which sentence means 'Please write a note so you don't forget'?"
     [activities.options.choice]
     kanji = "メモを書いてください。"
     hiragana = "めもをかいてください。"
-    romaji = "tbd"
+    romaji = "memo o kaitekudasai."
     english = "Please write a memo."
 
 [[grammarDetails]]
@@ -479,65 +479,65 @@ meaning = "could you please..., do in advance, please do..."
   [grammarDetails.example]
   kanji = "メモを書いていただけませんか。"
   hiragana = "めもをかいていただけませんか。"
-  romaji = "tbd"
+  romaji = "memo o kaiteitadakemasenka."
   english = "Could you please write a memo?"
 
 [[practiceLines]]
 kanji = "メモを書いていただけませんか。"
 hiragana = "めもをかいていただけませんか。"
-romaji = "tbd"
+romaji = "memo o kaiteitadakemasenka."
 english = "Could you please write a memo?"
 
 [[practiceLines]]
 kanji = "手順を説明してください。"
 hiragana = "てじゅんをせつめいしてください。"
-romaji = "tbd"
+romaji = "tejun' o setsumeishitekudasai."
 english = "Please explain the procedure."
 
 [[practiceLines]]
 kanji = "メモを書いておきます。"
 hiragana = "めもをかいておきます。"
-romaji = "tbd"
+romaji = "memo o kaiteokimasu."
 english = "I will write a memo in advance."
 
 [[practiceLines]]
 kanji = "わかりやすい説明をお願いします。"
 hiragana = "わかりやすいせつめいをおねがいします。"
-romaji = "tbd"
+romaji = "wakariyasuisetsumei o onegaishimasu."
 english = "An easy-to-understand explanation, please."
 
 [[practiceLines]]
 kanji = "忘れないように、メモを書きます。"
 hiragana = "わすれないように、めもをかきます。"
-romaji = "tbd"
+romaji = "wasurenaiyouni, memo o kakimasu."
 english = "I will write a memo so that I don't forget."
 
 [[practiceLines]]
 kanji = "書類を確認してください。"
 hiragana = "しょるいをかくにんしてください。"
-romaji = "tbd"
+romaji = "shorui o kakuninshitekudasai."
 english = "Please confirm the documents."
 
 [[practiceLines]]
 kanji = "手順を書いていただけませんか。"
 hiragana = "てじゅんをかいていただけませんか。"
-romaji = "tbd"
+romaji = "tejun' o kaiteitadakemasenka."
 english = "Could you please write the procedure?"
 
 [[practiceLines]]
 kanji = "わかりやすいメモを書いておきます。"
 hiragana = "わかりやすいめもをかいておきます。"
-romaji = "tbd"
+romaji = "wakariyasuimemo o kaiteokimasu."
 english = "I will write an easy-to-understand memo in advance."
 
 [[practiceLines]]
 kanji = "説明をお願いします。"
 hiragana = "せつめいを おねがいします。"
-romaji = "tbd"
+romaji = "setsumei o onegaishimasu."
 english = "An explanation, please."
 
 [[practiceLines]]
 kanji = "メモを読みます。"
 hiragana = "めもをよみます。"
-romaji = "tbd"
+romaji = "memo o yomimasu."
 english = "I will read the memo."

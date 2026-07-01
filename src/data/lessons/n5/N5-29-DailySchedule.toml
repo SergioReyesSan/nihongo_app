@@ -37,7 +37,7 @@ english = "evening"
 [[vocabulary]]
 kanji = "起きる"
 hiragana = "おきる"
-romaji = "oki ru"
+romaji = "okiru"
 english = "to wake up"
 
 [[vocabulary]]
@@ -85,7 +85,7 @@ english = "to go"
 [[vocabulary]]
 kanji = "ご飯"
 hiragana = "ごはん"
-romaji = "go meshi"
+romaji = "go wa n"
 english = "meal/rice"
 
 [[activities]]
@@ -101,7 +101,7 @@ prompt = 'Which sentence means "I wake up at 7:00"?'
     [activities.options.choice]
     kanji = "七時に起きます。"
     hiragana = "しちじにおきます。"
-    romaji = "shichiji ni oki masu."
+    romaji = "shichijiniokimasu."
     english = "I wake up at 7:00."
 
   [[activities.options]]
@@ -112,7 +112,7 @@ prompt = 'Which sentence means "I wake up at 7:00"?'
     [activities.options.choice]
     kanji = "七時を起きます。"
     hiragana = "しちじをおきます。"
-    romaji = "shichiji wo oki masu."
+    romaji = "shichiji o okimasu."
     english = "I wake up 7:00. (Incorrect particle)"
 
   [[activities.options]]
@@ -123,7 +123,7 @@ prompt = 'Which sentence means "I wake up at 7:00"?'
     [activities.options.choice]
     kanji = "七時が起きます。"
     hiragana = "しちじがおきます。"
-    romaji = "shichiji ga oki masu."
+    romaji = "shichijigaokimasu."
     english = "7:00 wakes up. (Incorrect particle/subject)"
 
 [[activities]]
@@ -136,7 +136,7 @@ feedback = "Correct! You described your daily work routine."
   [activities.target]
   kanji = "毎日仕事をします。"
   hiragana = "まいにちしごとをします。"
-  romaji = "mainichi shigoto woshimasu."
+  romaji = "mainichishigoto o shimasu."
   english = "I work every day."
 
   [[activities.tokens]]
@@ -154,7 +154,7 @@ feedback = "Correct! You described your daily work routine."
     [activities.tokens.line]
     kanji = "仕事を"
     hiragana = "しごとを"
-    romaji = "shigoto wo"
+    romaji = "shigoto o"
     english = "work (object)"
 
   [[activities.tokens]]
@@ -174,25 +174,25 @@ prompt = 'Select the correct particle for: "I go to school every day."'
   [activities.target]
   kanji = "毎日学校に行きます。"
   hiragana = "まいにちがっこうにいきます。"
-  romaji = "mainichi gakkou ni iki masu."
+  romaji = "mainichigakkouniikimasu."
   english = "I go to school every day."
 
   [activities.beforeGap]
   kanji = "毎日学校"
   hiragana = "まいにちがっこう"
-  romaji = "mainichi gakkou"
+  romaji = "mainichigakkou"
   english = "every day school"
 
   [activities.afterGap]
   kanji = "行きます。"
   hiragana = "いきます。"
-  romaji = "iki masu."
+  romaji = "ikimasu."
   english = "go."
 
   [[activities.choices]]
   id = "n5-29-school-particle-sniper-choice-0"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = true
   explanation = "に marks the destination/time."
   feedback = "Correct!"
@@ -200,7 +200,7 @@ prompt = 'Select the correct particle for: "I go to school every day."'
   [[activities.choices]]
   id = "n5-29-school-particle-sniper-choice-1"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "を marks the object."
   feedback = "Try again."
@@ -208,7 +208,7 @@ prompt = 'Select the correct particle for: "I go to school every day."'
   [[activities.choices]]
   id = "n5-29-school-particle-sniper-choice-2"
   particle = "は"
-  romaji = "tbd"
+  romaji = "ha"
   isCorrect = false
   explanation = "は marks the topic."
   feedback = "Try again."
@@ -223,7 +223,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "十一時に寝ます。"
   hiragana = "じゅういちじにねます。"
-  romaji = "juuichi tokini nema su."
+  romaji = "juuichijininemasu."
   english = "I sleep at 11:00."
 
   [[activities.tokens]]
@@ -232,7 +232,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "十一時に"
     hiragana = "じゅういちじに"
-    romaji = "juuichi tokini"
+    romaji = "juuichijini"
     english = "at 11:00"
 
   [[activities.tokens]]
@@ -241,7 +241,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "寝ます"
     hiragana = "ねます"
-    romaji = "nema su"
+    romaji = "nemasu"
     english = "sleep"
 
 [[activities]]
@@ -252,25 +252,25 @@ prompt = 'Select the correct particle for: "I eat dinner."'
   [activities.target]
   kanji = "晩ご飯を食べます。"
   hiragana = "ばんごはんをたべます。"
-  romaji = "ban go meshi wo tabe masu."
+  romaji = "bango wa n' o tabemasu."
   english = "I eat dinner."
 
   [activities.beforeGap]
   kanji = "晩ご飯"
   hiragana = "ばんごはん"
-  romaji = "ban go meshi"
+  romaji = "bango wa n"
   english = "dinner"
 
   [activities.afterGap]
   kanji = "食べます。"
   hiragana = "たべます。"
-  romaji = "tabe masu."
+  romaji = "tabemasu."
   english = "eat."
 
   [[activities.choices]]
   id = "n5-29-dinner-particle-sniper-choice-0"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = true
   explanation = "を marks the object."
   feedback = "Correct!"
@@ -278,7 +278,7 @@ prompt = 'Select the correct particle for: "I eat dinner."'
   [[activities.choices]]
   id = "n5-29-dinner-particle-sniper-choice-1"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = false
   explanation = "が marks the subject."
   feedback = "Try again."
@@ -286,7 +286,7 @@ prompt = 'Select the correct particle for: "I eat dinner."'
   [[activities.choices]]
   id = "n5-29-dinner-particle-sniper-choice-2"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = false
   explanation = "に is used for time or location."
   feedback = "Try again."
@@ -301,7 +301,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "毎日勉強をします。"
   hiragana = "まいにちべんきょうをします。"
-  romaji = "mainichi benkyou woshimasu."
+  romaji = "mainichibenkyou o shimasu."
   english = "I study every day."
 
   [[activities.tokens]]
@@ -319,7 +319,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "勉強を"
     hiragana = "べんきょうを"
-    romaji = "benkyou wo"
+    romaji = "benkyou o"
     english = "study (object)"
 
   [[activities.tokens]]
@@ -339,7 +339,7 @@ prompt = 'Select the correct particle for: "I return home."'
   [activities.target]
   kanji = "家に帰ります。"
   hiragana = "いえにかえります。"
-  romaji = "ie ni kaeri masu."
+  romaji = "ienikaerimasu."
   english = "I return home."
 
   [activities.beforeGap]
@@ -351,13 +351,13 @@ prompt = 'Select the correct particle for: "I return home."'
   [activities.afterGap]
   kanji = "帰ります。"
   hiragana = "かえります。"
-  romaji = "kaeri masu."
+  romaji = "kaerimasu."
   english = "return home."
 
   [[activities.choices]]
   id = "n5-29-home-particle-sniper-choice-0"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = true
   explanation = "に marks the destination."
   feedback = "Correct!"
@@ -365,7 +365,7 @@ prompt = 'Select the correct particle for: "I return home."'
   [[activities.choices]]
   id = "n5-29-home-particle-sniper-choice-1"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "を marks the object."
   feedback = "Try again."
@@ -373,7 +373,7 @@ prompt = 'Select the correct particle for: "I return home."'
   [[activities.choices]]
   id = "n5-29-home-particle-sniper-choice-2"
   particle = "は"
-  romaji = "tbd"
+  romaji = "ha"
   isCorrect = false
   explanation = "は marks the topic."
   feedback = "Try again."
@@ -388,7 +388,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "八時に起きます。"
   hiragana = "はちじにおきます。"
-  romaji = "hachi tokini oki masu."
+  romaji = "hachijiniokimasu."
   english = "I wake up at 8:00."
 
   [[activities.tokens]]
@@ -397,7 +397,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "八時に"
     hiragana = "はちじに"
-    romaji = "hachi tokini"
+    romaji = "hachijini"
     english = "at 8:00"
 
   [[activities.tokens]]
@@ -406,7 +406,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "起きます"
     hiragana = "おきます"
-    romaji = "oki masu"
+    romaji = "okimasu"
     english = "wake up"
 
 [[activities]]
@@ -417,7 +417,7 @@ prompt = 'Select the correct particle for: "I go to school at 9:00."'
   [activities.target]
   kanji = "九時に学校に行きます。"
   hiragana = "くじにがっこうにいきます。"
-  romaji = "kuji ni gakkou ni iki masu."
+  romaji = "kujinigakkouniikimasu."
   english = "I go to school at 9:00."
 
   [activities.beforeGap]
@@ -429,13 +429,13 @@ prompt = 'Select the correct particle for: "I go to school at 9:00."'
   [activities.afterGap]
   kanji = "学校に行きます。"
   hiragana = "がっこうにいきます。"
-  romaji = "gakkou ni iki masu."
+  romaji = "gakkouniikimasu."
   english = "go to school."
 
   [[activities.choices]]
   id = "n5-29-school-time-sniper-choice-0"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = true
   explanation = "に marks the time."
   feedback = "Correct!"
@@ -443,7 +443,7 @@ prompt = 'Select the correct particle for: "I go to school at 9:00."'
   [[activities.choices]]
   id = "n5-29-school-time-sniper-choice-1"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "を marks the object."
   feedback = "Try again."
@@ -451,7 +451,7 @@ prompt = 'Select the correct particle for: "I go to school at 9:00."'
   [[activities.choices]]
   id = "n5-29-school-time-sniper-choice-2"
   particle = "は"
-  romaji = "tbd"
+  romaji = "ha"
   isCorrect = false
   explanation = "は marks the topic."
   feedback = "Try again."
@@ -466,7 +466,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "家に帰ります。"
   hiragana = "いえにかえります。"
-  romaji = "ie ni kaeri masu."
+  romaji = "ienikaerimasu."
   english = "I return home."
 
   [[activities.tokens]]
@@ -475,7 +475,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "家に"
     hiragana = "いえに"
-    romaji = "ie ni"
+    romaji = "ieni"
     english = "to house"
 
   [[activities.tokens]]
@@ -484,7 +484,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "帰ります"
     hiragana = "かえります"
-    romaji = "kaeri masu"
+    romaji = "kaerimasu"
     english = "return"
 
 [[activities]]
@@ -495,7 +495,7 @@ prompt = 'Select the correct particle for: "I go to school."'
   [activities.target]
   kanji = "学校に行きます。"
   hiragana = "がっこうにいきます。"
-  romaji = "gakkou ni iki masu."
+  romaji = "gakkouniikimasu."
   english = "I go to school."
 
   [activities.beforeGap]
@@ -507,13 +507,13 @@ prompt = 'Select the correct particle for: "I go to school."'
   [activities.afterGap]
   kanji = "行きます。"
   hiragana = "いきます。"
-  romaji = "iki masu."
+  romaji = "ikimasu."
   english = "go."
 
   [[activities.choices]]
   id = "n5-29-school-particle-sniper-choice-0"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = true
   explanation = "に marks the destination."
   feedback = "Correct!"
@@ -521,7 +521,7 @@ prompt = 'Select the correct particle for: "I go to school."'
   [[activities.choices]]
   id = "n5-29-school-particle-sniper-choice-1"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "を marks the object."
   feedback = "Try again."
@@ -529,7 +529,7 @@ prompt = 'Select the correct particle for: "I go to school."'
   [[activities.choices]]
   id = "n5-29-school-particle-sniper-choice-2"
   particle = "は"
-  romaji = "tbd"
+  romaji = "ha"
   isCorrect = false
   explanation = "は marks the topic."
   feedback = "Try again."
@@ -541,71 +541,71 @@ meaning = "At [specific time]."
   [grammarDetails.example]
   kanji = "七時に起きます。"
   hiragana = "しちじにおきます。"
-  romaji = "shichiji ni oki masu."
+  romaji = "shichijiniokimasu."
   english = "I wake up at 7:00."
 
 [[practiceLines]]
 kanji = "七時に起きます。"
 hiragana = "しちじにおきます。"
-romaji = "shichiji ni oki masu."
+romaji = "shichijiniokimasu."
 english = "I wake up at 7:00."
 
 [[practiceLines]]
 kanji = "毎日仕事をします。"
 hiragana = "まいにちしごとをします。"
-romaji = "mainichi shigoto woshimasu."
+romaji = "mainichishigoto o shimasu."
 english = "I work every day."
 
 [[practiceLines]]
 kanji = "毎日学校に行きます。"
 hiragana = "まいにちがっこうにいきます。"
-romaji = "mainichi gakkou ni iki masu."
+romaji = "mainichigakkouniikimasu."
 english = "I go to school every day."
 
 [[practiceLines]]
 kanji = "十一時に寝ます。"
 hiragana = "じゅういちじにねます。"
-romaji = "juuichi tokini nema su."
+romaji = "juuichijininemasu."
 english = "I sleep at 11:00."
 
 [[practiceLines]]
 kanji = "晩ご飯を食べます。"
 hiragana = "ばんごはんをたべます。"
-romaji = "ban go meshi wo tabe masu."
+romaji = "bango wa n' o tabemasu."
 english = "I eat dinner."
 
 [[practiceLines]]
 kanji = "勉強をします。"
 hiragana = "べんきょうをします。"
-romaji = "benkyou woshimasu."
+romaji = "benkyou o shimasu."
 english = "I study."
 
 [[practiceLines]]
 kanji = "家に帰ります。"
 hiragana = "いえにかえります。"
-romaji = "ie ni kaeri masu."
+romaji = "ienikaerimasu."
 english = "I return home."
 
 [[practiceLines]]
 kanji = "八時に起きます。"
 hiragana = "はちじにおきます。"
-romaji = "hachi tokini oki masu."
+romaji = "hachijiniokimasu."
 english = "I wake up at 8:00."
 
 [[practiceLines]]
 kanji = "九時に学校に行きます。"
 hiragana = "くじにがっこうにいきます。"
-romaji = "kuji ni gakkou ni iki masu."
+romaji = "kujinigakkouniikimasu."
 english = "I go to school at 9:00."
 
 [[practiceLines]]
 kanji = "毎日勉強をします。"
 hiragana = "まいにちべんきょうをします。"
-romaji = "mainichi benkyou woshimasu."
+romaji = "mainichibenkyou o shimasu."
 english = "I study every day."
 
 [[practiceLines]]
 kanji = "十時に寝ます。"
 hiragana = "じゅうじにねます。"
-romaji = "totoki ni nema su."
+romaji = "juujininemasu."
 english = "I sleep at 10:00."

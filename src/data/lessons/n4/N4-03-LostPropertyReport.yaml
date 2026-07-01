@@ -1,167 +1,168 @@
 id: N4-03
 level: N4
 title: Reporting Lost Property at Stations (駅の忘れ物センター)
-scenario: A lost-property counter where the learner describes a wallet, bag, color,
-  train line, and state of loss.
+scenario: A lost-property counter where the learner describes a wallet, bag,
+  color, train line, and state of loss.
 canDoStatements:
-- Report an unfortunate completed action.
-- Describe the state and location of a lost item.
+  - Report an unfortunate completed action.
+  - Describe the state and location of a lost item.
 culturalNotes:
-- Detailed color, shape, and route information helps station staff search efficiently.
+  - Detailed color, shape, and route information helps station staff search
+    efficiently.
 grammarDetails:
-- pattern: ～てしまいました
-  meaning: Expresses regrettable completion.
-  example:
-    kanji: 黒い財布を電車に置き忘れてしまいました。
+  - pattern: ～てしまいました
+    meaning: Expresses regrettable completion.
+    example:
+      kanji: 黒い財布を電車に置き忘れてしまいました。
+      hiragana: くろいさいふをでんしゃにおきわすれてしまいました。
+      english: I unfortunately left my black wallet on the train.
+      romaji: tbd
+  - pattern: ～ています
+    meaning: Describes an ongoing state.
+    example:
+      kanji: 財布は黒い袋に入っています。
+      hiragana: さいふはくろいふくろにはいっています。
+      english: The wallet is inside a black bag.
+      romaji: tbd
+grammarPoints:
+  - ～てしまいました
+  - ～ています
+vocabulary:
+  - kanji: 忘れ物
+    hiragana: わすれもの
+    english: lost item
+    romaji: tbd
+  - kanji: 財布
+    hiragana: さいふ
+    english: wallet
+    romaji: tbd
+  - kanji: 色
+    hiragana: いろ
+    english: color
+    romaji: tbd
+  - kanji: 形
+    hiragana: かたち
+    english: shape
+    romaji: tbd
+  - kanji: 置き忘れる
+    hiragana: おきわすれる
+    english: leave behind
+    romaji: tbd
+  - kanji: 路線
+    hiragana: ろせん
+    english: train line
+    romaji: tbd
+practiceLines:
+  - kanji: 黒い財布を電車に置き忘れてしまいました。
     hiragana: くろいさいふをでんしゃにおきわすれてしまいました。
     english: I unfortunately left my black wallet on the train.
-    romaji: kuroi saifu wo densha ni oki wasure teshimaimashita.
-- pattern: ～ています
-  meaning: Describes an ongoing state.
-  example:
-    kanji: 財布は黒い袋に入っています。
-    hiragana: さいふはくろいふくろにはいっています。
-    english: The wallet is inside a black bag.
-    romaji: saifu ha kuroi fukuro ni itsutsu teimasu.
-grammarPoints:
-- ～てしまいました
-- ～ています
-vocabulary:
-- kanji: 忘れ物
-  hiragana: わすれもの
-  english: lost item
-  romaji: wasuremono
-- kanji: 財布
-  hiragana: さいふ
-  english: wallet
-  romaji: saifu
-- kanji: 色
-  hiragana: いろ
-  english: color
-  romaji: iro
-- kanji: 形
-  hiragana: かたち
-  english: shape
-  romaji: katachi
-- kanji: 置き忘れる
-  hiragana: おきわすれる
-  english: leave behind
-  romaji: oki wasure ru
-- kanji: 路線
-  hiragana: ろせん
-  english: train line
-  romaji: rosen
-practiceLines:
-- kanji: 黒い財布を電車に置き忘れてしまいました。
-  hiragana: くろいさいふをでんしゃにおきわすれてしまいました。
-  english: I unfortunately left my black wallet on the train.
-  romaji: kuroi saifu wo densha ni oki wasure teshimaimashita.
+    romaji: tbd
 activities:
-- id: n4-lost-bag-description-builder
-  type: sentence_builder
-  prompt: Build_  I left my black bag on the train.
-  target:
-    kanji: 黒いバッグを電車に置き忘れました。
-    hiragana: くろいばっぐをでんしゃにおきわすれました。
-    english: I left my black bag on the train.
-    romaji: kuroi baggu wo densha ni oki wasure mashita.
-  tokens:
-  - id: n4-lost-bag-1
-    line:
-      kanji: 黒いバッグを
-      hiragana: くろいばっぐを
-      english: black bag
-      romaji: kuroi baggu wo
-  - id: n4-lost-bag-2
-    line:
-      kanji: 電車に
-      hiragana: でんしゃに
-      english: on the train
-      romaji: densha ni
-  - id: n4-lost-bag-3
-    line:
+  - id: n4-lost-bag-description-builder
+    type: sentence_builder
+    prompt: Build_  I left my black bag on the train.
+    target:
+      kanji: 黒いバッグを電車に置き忘れました。
+      hiragana: くろいばっぐをでんしゃにおきわすれました。
+      english: I left my black bag on the train.
+      romaji: tbd
+    tokens:
+      - id: n4-lost-bag-1
+        line:
+          kanji: 黒いバッグを
+          hiragana: くろいばっぐを
+          english: black bag
+          romaji: tbd
+      - id: n4-lost-bag-2
+        line:
+          kanji: 電車に
+          hiragana: でんしゃに
+          english: on the train
+          romaji: tbd
+      - id: n4-lost-bag-3
+        line:
+          kanji: 置き忘れました。
+          hiragana: おきわすれました。
+          english: left behind
+          romaji: tbd
+      - id: n4-lost-bag-x
+        line:
+          kanji: 電車を
+          hiragana: でんしゃを
+          english: the train as object
+          romaji: tbd
+    solutionTokenIds:
+      - n4-lost-bag-1
+      - n4-lost-bag-2
+      - n4-lost-bag-3
+    feedback: Great job!
+  - id: n4-wallet-ni-particle
+    type: particle_sniper
+    prompt: Choose the particle for where something was left.
+    target:
+      kanji: 財布を電車に置き忘れました。
+      hiragana: さいふをでんしゃにおきわすれました。
+      english: I left my wallet on the train.
+      romaji: tbd
+    beforeGap:
+      kanji: 電車
+      hiragana: でんしゃ
+      english: train
+      romaji: tbd
+    afterGap:
       kanji: 置き忘れました。
       hiragana: おきわすれました。
       english: left behind
-      romaji: oki wasure mashita.
-  - id: n4-lost-bag-x
-    line:
-      kanji: 電車を
-      hiragana: でんしゃを
-      english: the train as object
-      romaji: densha wo
-  solutionTokenIds:
-  - n4-lost-bag-1
-  - n4-lost-bag-2
-  - n4-lost-bag-3
-  feedback: Great job!
-- id: n4-wallet-ni-particle
-  type: particle_sniper
-  prompt: Choose the particle for where something was left.
-  target:
-    kanji: 財布を電車に置き忘れました。
-    hiragana: さいふをでんしゃにおきわすれました。
-    english: I left my wallet on the train.
-    romaji: saifu wo densha ni oki wasure mashita.
-  beforeGap:
-    kanji: 電車
-    hiragana: でんしゃ
-    english: train
-    romaji: densha
-  afterGap:
-    kanji: 置き忘れました。
-    hiragana: おきわすれました。
-    english: left behind
-    romaji: oki wasure mashita.
-  choices:
-  - particle: に
-    romaji: tbd
-    isCorrect: true
-    explanation: に marks where the wallet ended up being left.
-    id: n4-wallet-ni-particle-choice-0
-    feedback: N/A
-  - particle: を
-    romaji: tbd
-    isCorrect: false
-    explanation: 財布 already takes を as the object.
-    id: n4-wallet-ni-particle-choice-1
-    feedback: N/A
-  - particle: から
-    romaji: tbd
-    isCorrect: false
-    explanation: から marks a source, not the place where it remains.
-    id: n4-wallet-ni-particle-choice-2
-    feedback: N/A
-- id: n4-lost-property-choice
-  type: multiple_choice
-  prompt: Choose the line that reports a regrettable lost item.
-  listeningCue:
-    kanji: どうしましたか。
-    hiragana: どうしましたか。
-    english: What happened?
-    romaji: doushimashitaka.
-  options:
-  - id: n4-lost-property-choice-correct
-    choice:
-      kanji: 財布を置き忘れてしまいました。
-      hiragana: さいふをおきわすれてしまいました。
-      english: I unfortunately left my wallet behind.
-      romaji: saifu wo oki wasure teshimaimashita.
-    isCorrect: true
-    feedback: Correct. ～てしまいました expresses the regrettable completion.
-  - id: n4-lost-property-choice-distractor-1
-    choice:
-      kanji: 財布を置き忘れたいです。
-      hiragana: さいふをおきわすれたいです。
-      english: I want to leave my wallet behind.
-      romaji: saifu wo oki wasure taidesu.
-    isCorrect: false
-    feedback: たいです makes it sound intentional.
-  - id: n4-lost-property-choice-distractor-2
-    choice:
-      kanji: 財布を置いています。
-      hiragana: さいふをおいています。
-      english: I am putting the wallet down.
-      romaji: saifu wo oi teimasu.
-    isCorrect: false
-    feedback: This misses the lost-property nuance.
+      romaji: tbd
+    choices:
+      - particle: に
+        romaji: tbd
+        isCorrect: true
+        explanation: に marks where the wallet ended up being left.
+        id: n4-wallet-ni-particle-choice-0
+        feedback: N/A
+      - particle: を
+        romaji: tbd
+        isCorrect: false
+        explanation: 財布 already takes を as the object.
+        id: n4-wallet-ni-particle-choice-1
+        feedback: N/A
+      - particle: から
+        romaji: tbd
+        isCorrect: false
+        explanation: から marks a source, not the place where it remains.
+        id: n4-wallet-ni-particle-choice-2
+        feedback: N/A
+  - id: n4-lost-property-choice
+    type: multiple_choice
+    prompt: Choose the line that reports a regrettable lost item.
+    listeningCue:
+      kanji: どうしましたか。
+      hiragana: どうしましたか。
+      english: What happened?
+      romaji: tbd
+    options:
+      - id: n4-lost-property-choice-correct
+        choice:
+          kanji: 財布を置き忘れてしまいました。
+          hiragana: さいふをおきわすれてしまいました。
+          english: I unfortunately left my wallet behind.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct. ～てしまいました expresses the regrettable completion.
+      - id: n4-lost-property-choice-distractor-1
+        choice:
+          kanji: 財布を置き忘れたいです。
+          hiragana: さいふをおきわすれたいです。
+          english: I want to leave my wallet behind.
+          romaji: tbd
+        isCorrect: false
+        feedback: たいです makes it sound intentional.
+      - id: n4-lost-property-choice-distractor-2
+        choice:
+          kanji: 財布を置いています。
+          hiragana: さいふをおいています。
+          english: I am putting the wallet down.
+          romaji: tbd
+        isCorrect: false
+        feedback: This misses the lost-property nuance.

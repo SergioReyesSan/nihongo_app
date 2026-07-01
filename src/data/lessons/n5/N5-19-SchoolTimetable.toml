@@ -79,19 +79,19 @@ prompt = "Read the timetable and answer the questions."
   [[activities.passage]]
   kanji = "九時: 授業"
   hiragana = "くじ: じゅぎょう"
-  romaji = "kuji :  jugyou"
+  romaji = "kuji: jugyou"
   english = "9:00: Class"
 
   [[activities.passage]]
   kanji = "十時: 休み"
   hiragana = "じゅうじ: やすみ"
-  romaji = "totoki :  yasumi"
+  romaji = "juuji: yasumi"
   english = "10:00: Break"
 
   [[activities.passage]]
   kanji = "十一時: 授業"
   hiragana = "じゅういちじ: じゅぎょう"
-  romaji = "juuichi toki :  jugyou"
+  romaji = "juuichiji: jugyou"
   english = "11:00: Class"
 
   [[activities.questions]]
@@ -144,7 +144,7 @@ prompt = "Read the timetable and answer the questions."
     [activities.questions.line]
     kanji = "十時"
     hiragana = "じゅうじ"
-    romaji = "totoki"
+    romaji = "juuji"
     english = "600"
 
     [[activities.questions.options]]
@@ -228,7 +228,7 @@ feedback = "Good!"
   [activities.target]
   kanji = "試験があります。"
   hiragana = "しけんがあります。"
-  romaji = "shiken gaarimasu."
+  romaji = "shikengaarimasu."
   english = "There is an exam."
 
   [[activities.tokens]]
@@ -306,7 +306,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "図書館にいます。"
   hiragana = "としょかんにいます。"
-  romaji = "toshokan niimasu."
+  romaji = "toshokanniimasu."
   english = "I am in the library."
 
   [[activities.tokens]]
@@ -384,7 +384,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "九時に勉強します。"
   hiragana = "くじにべんきょうします。"
-  romaji = "kuji ni benkyou shimasu."
+  romaji = "kujinibenkyoushimasu."
   english = "I study at 9:00."
 
   [[activities.tokens]]
@@ -393,7 +393,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "九時に"
     hiragana = "くじに"
-    romaji = "kuji ni"
+    romaji = "kujini"
     english = "at 9:00"
 
   [[activities.tokens]]
@@ -462,7 +462,7 @@ feedback = "Good!"
   [activities.target]
   kanji = "授業があります。"
   hiragana = "じゅぎょうがあります。"
-  romaji = "jugyou gaarimasu."
+  romaji = "jugyougaarimasu."
   english = "There is a class."
 
   [[activities.tokens]]
@@ -500,7 +500,7 @@ prompt = "Select the correct particle."
   [activities.target]
   kanji = "九時に勉強します。"
   hiragana = "くじにべんきょうします。"
-  romaji = "kuji ni benkyou shimasu."
+  romaji = "kujinibenkyoushimasu."
   english = "I study at 9:00."
 
   [activities.beforeGap]
@@ -512,13 +512,13 @@ prompt = "Select the correct particle."
   [activities.afterGap]
   kanji = "勉強します。"
   hiragana = "べんきょうします。"
-  romaji = "benkyou shimasu."
+  romaji = "benkyoushimasu."
   english = "study."
 
   [[activities.choices]]
   id = "ni-correct"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = true
   explanation = "に is used to indicate a specific point in time."
   feedback = "Correct!"
@@ -526,7 +526,7 @@ prompt = "Select the correct particle."
   [[activities.choices]]
   id = "wo-distractor"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "を is an object marker."
   feedback = "Try again."
@@ -534,7 +534,7 @@ prompt = "Select the correct particle."
   [[activities.choices]]
   id = "wa-distractor"
   particle = "は"
-  romaji = "tbd"
+  romaji = "ha"
   isCorrect = false
   explanation = "は is a topic marker."
   feedback = "Try again."
@@ -546,65 +546,65 @@ meaning = "There is/are [something]."
   [grammarDetails.example]
   kanji = "授業があります。"
   hiragana = "じゅぎょうがあります。"
-  romaji = "jugyou gaarimasu."
+  romaji = "jugyougaarimasu."
   english = "There is a class."
 
 [[practiceLines]]
 kanji = "九時に授業があります。"
 hiragana = "くじにじゅぎょうがあります。"
-romaji = "kuji ni jugyou gaarimasu."
+romaji = "kujinijugyougaarimasu."
 english = "There is a class at 9:00."
 
 [[practiceLines]]
 kanji = "教室にあります。"
 hiragana = "きょうしつにあります。"
-romaji = "kyoushitsu niarimasu."
+romaji = "kyoushitsuniarimasu."
 english = "It is in the classroom."
 
 [[practiceLines]]
 kanji = "十時に休みがあります。"
 hiragana = "じゅうじにやすみがあります。"
-romaji = "totoki ni yasumi gaarimasu."
+romaji = "juujiniyasumigaarimasu."
 english = "There is a break at 10:00."
 
 [[practiceLines]]
 kanji = "十一時に授業があります。"
 hiragana = "じゅういちじにじゅぎょうがあります。"
-romaji = "juuichi tokini jugyou gaarimasu."
+romaji = "juuichijinijugyougaarimasu."
 english = "There is a class at 11:00."
 
 [[practiceLines]]
 kanji = "図書館にいます。"
 hiragana = "としょかんにいます。"
-romaji = "toshokan niimasu."
+romaji = "toshokanniimasu."
 english = "I am in the library."
 
 [[practiceLines]]
 kanji = "宿題があります。"
 hiragana = "しゅくだいがあります。"
-romaji = "shukudai gaarimasu."
+romaji = "shukudaigaarimasu."
 english = "There is homework."
 
 [[practiceLines]]
 kanji = "試験があります。"
 hiragana = "しけんがあります。"
-romaji = "shiken gaarimasu."
+romaji = "shikengaarimasu."
 english = "There is an exam."
 
 [[practiceLines]]
 kanji = "何時に休みがありますか。"
 hiragana = "なんじにやすみがありますか。"
-romaji = "nanji ni yasumi gaarimasuka."
+romaji = "nanjiniyasumigaarimasuka."
 english = "At what time is there a break?"
 
 [[practiceLines]]
 kanji = "九時に勉強します。"
 hiragana = "くじにべんきょうします。"
-romaji = "kuji ni benkyou shimasu."
+romaji = "kujinibenkyoushimasu."
 english = "I study at 9:00."
 
 [[practiceLines]]
 kanji = "休み時間は十時です。"
 hiragana = "やすみじかんはじゅうじです。"
-romaji = "yasumijikan ha totoki desu."
+romaji = "yasumijikan wa juujidesu."
 english = "Break time is 10:00."

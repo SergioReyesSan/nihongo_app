@@ -15,61 +15,61 @@ grammarPoints = [ "～ことになりました" ]
 [[vocabulary]]
 kanji = "延期"
 hiragana = "えんき"
-romaji = "tbd"
+romaji = "enki"
 english = "postponement"
 
 [[vocabulary]]
 kanji = "中止"
 hiragana = "ちゅうし"
-romaji = "tbd"
+romaji = "chuushi"
 english = "cancellation"
 
 [[vocabulary]]
 kanji = "連絡"
 hiragana = "れんらく"
-romaji = "tbd"
+romaji = "renraku"
 english = "contact/notice"
 
 [[vocabulary]]
 kanji = "参加"
 hiragana = "さんか"
-romaji = "tbd"
+romaji = "sanka"
 english = "participation"
 
 [[vocabulary]]
 kanji = "残念"
 hiragana = "ざんねん"
-romaji = "tbd"
+romaji = "zannen"
 english = "regrettable/unfortunate"
 
 [[vocabulary]]
 kanji = "次回"
 hiragana = "じかい"
-romaji = "tbd"
+romaji = "jikai"
 english = "next time"
 
 [[vocabulary]]
 kanji = "会"
 hiragana = "かい"
-romaji = "tbd"
+romaji = "kai"
 english = "meeting/gathering"
 
 [[vocabulary]]
 kanji = "天候"
 hiragana = "てんこう"
-romaji = "tbd"
+romaji = "tenkou"
 english = "weather"
 
 [[vocabulary]]
 kanji = "変更"
 hiragana = "へんこう"
-romaji = "tbd"
+romaji = "henkou"
 english = "change"
 
 [[vocabulary]]
 kanji = "お知らせ"
 hiragana = "おしらせ"
-romaji = "tbd"
+romaji = "oshirase"
 english = "notice"
 
 [[activities]]
@@ -82,7 +82,7 @@ feedback = "Correct! Using '～ことになりました' for an external decisio
   [activities.target]
   kanji = "会は来週に延期することになりました。"
   hiragana = "かいはらいしゅうにえんきすることになりました。"
-  romaji = "tbd"
+  romaji = "kai wa raishuunienkisurukotoninarimashita."
   english = "The meeting has been postponed to next week."
 
   [[activities.tokens]]
@@ -91,7 +91,7 @@ feedback = "Correct! Using '～ことになりました' for an external decisio
     [activities.tokens.line]
     kanji = "会は"
     hiragana = "かいは"
-    romaji = "tbd"
+    romaji = "kai wa"
     english = "the meeting (topic)"
 
   [[activities.tokens]]
@@ -100,7 +100,7 @@ feedback = "Correct! Using '～ことになりました' for an external decisio
     [activities.tokens.line]
     kanji = "来週に"
     hiragana = "らいしゅうに"
-    romaji = "tbd"
+    romaji = "raishuuni"
     english = "to next week"
 
   [[activities.tokens]]
@@ -109,7 +109,7 @@ feedback = "Correct! Using '～ことになりました' for an external decisio
     [activities.tokens.line]
     kanji = "延期すること"
     hiragana = "えんきすること"
-    romaji = "tbd"
+    romaji = "enkisurukoto"
     english = "postponing (the thing that)"
 
   [[activities.tokens]]
@@ -118,7 +118,7 @@ feedback = "Correct! Using '～ことになりました' for an external decisio
     [activities.tokens.line]
     kanji = "になりました。"
     hiragana = "になりました。"
-    romaji = "tbd"
+    romaji = "ninarimashita."
     english = "became/has been."
 
 [[activities]]
@@ -134,7 +134,7 @@ prompt = "Which sentence means 'The event was cancelled due to rain'?"
     [activities.options.choice]
     kanji = "雨でイベントは中止になりました。"
     hiragana = "あめでいべんとはちゅうしになりました。"
-    romaji = "tbd"
+    romaji = "amedeibento wa chuushininarimashita."
     english = "The event was cancelled due to rain."
 
   [[activities.options]]
@@ -145,7 +145,7 @@ prompt = "Which sentence means 'The event was cancelled due to rain'?"
     [activities.options.choice]
     kanji = "雨だからイベントは中止です。"
     hiragana = "あめだからいべんとはちゅうしです。"
-    romaji = "tbd"
+    romaji = "amedakaraibento wa chuushidesu."
     english = "Because it is rain, the event is cancelled."
 
   [[activities.options]]
@@ -156,7 +156,7 @@ prompt = "Which sentence means 'The event was cancelled due to rain'?"
     [activities.options.choice]
     kanji = "雨でイベントを中止しました。"
     hiragana = "あめでいべんとをちゅうししました。"
-    romaji = "tbd"
+    romaji = "amedeibento o chuushishimashita."
     english = "We cancelled the event due to rain."
 
 [[activities]]
@@ -167,25 +167,25 @@ prompt = "Select the correct particle for 'The schedule has been changed'."
   [activities.target]
   kanji = "予定が変更になりました。"
   hiragana = "よていがへんこうになりました。"
-  romaji = "tbd"
+  romaji = "yoteiga e nkouninarimashita."
   english = "The schedule has been changed."
 
   [activities.beforeGap]
   kanji = "予定"
   hiragana = "よてい"
-  romaji = "tbd"
+  romaji = "yotei"
   english = "schedule"
 
   [activities.afterGap]
   kanji = "変更になりました。"
   hiragana = "へんこうになりました。"
-  romaji = "tbd"
+  romaji = "henkouninarimashita."
   english = "has been changed."
 
   [[activities.choices]]
   id = "n4-77-sniper-0"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = true
   explanation = "Correct! が marks the subject that underwent the change."
   feedback = "Correct!"
@@ -193,7 +193,7 @@ prompt = "Select the correct particle for 'The schedule has been changed'."
   [[activities.choices]]
   id = "n4-77-sniper-1"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "を marks a direct object of an action, but here we are describing a state change."
   feedback = "Try again."
@@ -211,7 +211,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "来週の会議は延期になりました。"
     hiragana = "らいしゅうのかいぎはえんきになりました。"
-    romaji = "raishuu no kaigi ha enki ninarimashita."
+    romaji = "raishuu no kaigi wa enkininarimashita."
     english = "Next week's meeting has been postponed."
 
     [[activities.nodes.choices]]
@@ -222,7 +222,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "残念ですね。いつになりますか。"
       hiragana = "ざんねんですね。いつになりますか。"
-      romaji = "zannen desune. itsuninarimasuka."
+      romaji = "zannendesune. itsuninarimasuka."
       english = "That's unfortunate. When will it be?"
 
       [activities.nodes.choices.scoreModifier]
@@ -252,7 +252,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "来月の初めになる予定です。"
     hiragana = "らいげつのはじめになるよていです。"
-    romaji = "raigetsu no hajime ninaru yotei desu."
+    romaji = "raigetsu no wa jimeninaruyoteidesu."
     english = "It is planned for the beginning of next month."
 
 [[activities]]
@@ -263,13 +263,13 @@ prompt = "Read the notice and answer."
   [[activities.passage]]
   kanji = "お知らせ：明日のパーティーは中止になりました。"
   hiragana = "おしらせ：あしたのぱーてぃーはちゅうしになりました。"
-  romaji = "tbd"
+  romaji = "oshirase:ashita no paーtiー wa chuushininarimashita."
   english = "Notice: Tomorrow's party has been cancelled."
 
   [[activities.passage]]
   kanji = "天候が悪いため、延期することになりました。"
   hiragana = "てんこうがわるいため、えんきすることになりました。"
-  romaji = "tbd"
+  romaji = "tenkougawaruitame, enkisurukotoninarimashita."
   english = "Due to bad weather, it has been decided to postpone."
 
   [[activities.questions]]
@@ -279,7 +279,7 @@ prompt = "Read the notice and answer."
     [activities.questions.line]
     kanji = "どうして中止・延期になりましたか。"
     hiragana = "どうしてちゅうし・えんきになりましたか。"
-    romaji = "tbd"
+    romaji = "doushitechuushi・enkininarimashitaka."
     english = "Why was it cancelled/postponed?"
 
     [[activities.questions.options]]
@@ -290,7 +290,7 @@ prompt = "Read the notice and answer."
       [activities.questions.options.choice]
       kanji = "天候が悪いため"
       hiragana = "てんこうがわるいため"
-      romaji = "tbd"
+      romaji = "tenkougawaruitame"
       english = "Because the weather is bad"
 
     [[activities.questions.options]]
@@ -301,7 +301,7 @@ prompt = "Read the notice and answer."
       [activities.questions.options.choice]
       kanji = "予定が違うため"
       hiragana = "よていがちがうため"
-      romaji = "tbd"
+      romaji = "yoteigachigautame"
       english = "Because the schedule is different"
 
 [[activities]]
@@ -314,7 +314,7 @@ feedback = "Well done!"
   [activities.target]
   kanji = "次回に延期することになりました。"
   hiragana = "じかいにえんきすることになりました。"
-  romaji = "tbd"
+  romaji = "jikainienkisurukotoninarimashita."
   english = "It has been decided to postpone to next time."
 
   [[activities.tokens]]
@@ -323,7 +323,7 @@ feedback = "Well done!"
     [activities.tokens.line]
     kanji = "次回に"
     hiragana = "じかいに"
-    romaji = "tbd"
+    romaji = "jikaini"
     english = "to next time"
 
   [[activities.tokens]]
@@ -332,7 +332,7 @@ feedback = "Well done!"
     [activities.tokens.line]
     kanji = "延期すること"
     hiragana = "えんきすること"
-    romaji = "tbd"
+    romaji = "enkisurukoto"
     english = "postponing (the thing that)"
 
   [[activities.tokens]]
@@ -341,7 +341,7 @@ feedback = "Well done!"
     [activities.tokens.line]
     kanji = "になりました。"
     hiragana = "になりました。"
-    romaji = "tbd"
+    romaji = "ninarimashita."
     english = "became/has been."
 
 [[activities]]
@@ -357,7 +357,7 @@ prompt = "How do you most naturally express regret about a cancellation?"
     [activities.options.choice]
     kanji = "それは残念ですね。"
     hiragana = "それはざんねんですね。"
-    romaji = "tbd"
+    romaji = "sore wa zannendesune."
     english = "That's unfortunate."
 
   [[activities.options]]
@@ -368,7 +368,7 @@ prompt = "How do you most naturally express regret about a cancellation?"
     [activities.options.choice]
     kanji = "それは中止です。"
     hiragana = "それはちゅうしです。"
-    romaji = "tbd"
+    romaji = "sore wa chuushidesu."
     english = "That is cancellation."
 
   [[activities.options]]
@@ -379,7 +379,7 @@ prompt = "How do you most naturally express regret about a cancellation?"
     [activities.options.choice]
     kanji = "残念に決まりました。"
     hiragana = "ざんねんにきまりました。"
-    romaji = "tbd"
+    romaji = "zannennikimarimashita."
     english = "It was decided regretfully."
 
 [[activities]]
@@ -392,7 +392,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "参加することになりました。"
   hiragana = "さんかすることになりました。"
-  romaji = "tbd"
+  romaji = "sankasurukotoninarimashita."
   english = "It has been decided that I will participate."
 
   [[activities.tokens]]
@@ -401,7 +401,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "参加すること"
     hiragana = "さんかすること"
-    romaji = "tbd"
+    romaji = "sankasurukoto"
     english = "participating (the thing that)"
 
   [[activities.tokens]]
@@ -410,7 +410,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "になりました。"
     hiragana = "になりました。"
-    romaji = "tbd"
+    romaji = "ninarimashita."
     english = "became/has been."
 
 [[activities]]
@@ -421,25 +421,25 @@ prompt = "Select the correct particle for 'The event was cancelled'."
   [activities.target]
   kanji = "イベントは中止になりました。"
   hiragana = "いべんとはちゅうしになりました。"
-  romaji = "tbd"
+  romaji = "ibento wa chuushininarimashita."
   english = "The event was cancelled."
 
   [activities.beforeGap]
   kanji = "イベント"
   hiragana = "いべんと"
-  romaji = "tbd"
+  romaji = "ibento"
   english = "event"
 
   [activities.afterGap]
   kanji = "中止になりました。"
   hiragana = "ちゅうしになりました。"
-  romaji = "tbd"
+  romaji = "chuushininarimashita."
   english = "was cancelled."
 
   [[activities.choices]]
   id = "n4-77-sniper-0"
   particle = "は"
-  romaji = "tbd"
+  romaji = "ha"
   isCorrect = true
   explanation = "Correct! は marks the event as the topic."
   feedback = "Correct!"
@@ -447,7 +447,7 @@ prompt = "Select the correct particle for 'The event was cancelled'."
   [[activities.choices]]
   id = "n4-77-sniper-1"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = false
   explanation = "While 'ga' could work in some contexts, 'wa' is more natural for stating a topic's status."
   feedback = "Try again."
@@ -465,7 +465,7 @@ prompt = "Which pattern is used to describe an outcome or decision made by other
     [activities.options.choice]
     kanji = "～ことになりました"
     hiragana = "～ことになりました"
-    romaji = "tbd"
+    romaji = "~kotoninarimashita"
     english = "It has been decided that..."
 
   [[activities.options]]
@@ -476,7 +476,7 @@ prompt = "Which pattern is used to describe an outcome or decision made by other
     [activities.options.choice]
     kanji = "～ことにしました"
     hiragana = "～ことにしました"
-    romaji = "tbd"
+    romaji = "~kotonishimashita"
     english = "I have decided to..."
 
   [[activities.options]]
@@ -487,7 +487,7 @@ prompt = "Which pattern is used to describe an outcome or decision made by other
     [activities.options.choice]
     kanji = "～ことになります"
     hiragana = "～ことになります"
-    romaji = "tbd"
+    romaji = "~kotoninarimasu"
     english = "It will be decided that..."
 
 [[grammarDetails]]
@@ -497,65 +497,65 @@ meaning = "It has been decided that... / It turned out that... (used for decisio
   [grammarDetails.example]
   kanji = "会は来週に延期することになりました。"
   hiragana = "かいはらいしゅうにえんきすることになりました。"
-  romaji = "tbd"
+  romaji = "kai wa raishuunienkisurukotoninarimashita."
   english = "The meeting has been postponed to next week."
 
 [[practiceLines]]
 kanji = "会は来週に延期することになりました。"
 hiragana = "かいはらいしゅうにえんきすることになりました。"
-romaji = "tbd"
+romaji = "kai wa raishuunienkisurukotoninarimashita."
 english = "The meeting has been postponed to next week."
 
 [[practiceLines]]
 kanji = "雨でイベントは中止になりました。"
 hiragana = "あめでいべんとはちゅうしになりました。"
-romaji = "tbd"
+romaji = "amedeibento wa chuushininarimashita."
 english = "The event was cancelled due to rain."
 
 [[practiceLines]]
 kanji = "来月の旅行は中止になりました。"
 hiragana = "らいげつのりょこうはちゅうしになりました。"
-romaji = "tbd"
+romaji = "raigetsu no ryokou wa chuushininarimashita."
 english = "Next month's trip was cancelled."
 
 [[practiceLines]]
 kanji = "予定が変更になりました。"
 hiragana = "よていがへんこうになりました。"
-romaji = "tbd"
+romaji = "yoteiga e nkouninarimashita."
 english = "The schedule has been changed."
 
 [[practiceLines]]
 kanji = "参加することになりました。"
 hiragana = "さんかすることになりました。"
-romaji = "tbd"
+romaji = "sankasurukotoninarimashita."
 english = "It has been decided that I will participate."
 
 [[practiceLines]]
 kanji = "次回に延期することになりました。"
 hiragana = "じかいにえんきすることになりました。"
-romaji = "tbd"
+romaji = "jikainienkisurukotoninarimashita."
 english = "It has been decided to postpone to next time."
 
 [[practiceLines]]
 kanji = "ニュースで中止のお知らせがありました。"
 hiragana = "にゅーすでちゅうしのおしらせがありました。"
-romaji = "tbd"
+romaji = "nyuーsudechuushi no oshirasegaarimashita."
 english = "There was a notice of cancellation on the news."
 
 [[practiceLines]]
 kanji = "会の日は変更になりました。"
 hiragana = "かいのひはへんこうになりました。"
-romaji = "tbd"
+romaji = "kai no hi wa e nkouninarimashita."
 english = "The day of the meeting has been changed."
 
 [[practiceLines]]
 kanji = "延期することになりました。"
 hiragana = "えんきすることになりました。"
-romaji = "tbd"
+romaji = "enkisurukotoninarimashita."
 english = "It has been decided to postpone."
 
 [[practiceLines]]
 kanji = "参加できないことになりました。"
 hiragana = "さんかできないことになりました。"
-romaji = "tbd"
+romaji = "sankadekinaikotoninarimashita."
 english = "It has been decided that I cannot participate."

@@ -1,4 +1,11 @@
 export type JLPTLevel = 'N5' | 'N4' | 'N3' | 'N2' | 'N1'
+export type KanaScript = 'hiragana' | 'katakana'
+
+export interface TextDisplaySettings {
+  kanaScript: KanaScript
+  showRomaji: boolean
+  showEnglish: boolean
+}
 
 export type ActivityType =
   | 'sentence_builder'

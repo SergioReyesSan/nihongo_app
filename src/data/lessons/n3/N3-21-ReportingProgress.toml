@@ -18,91 +18,91 @@ culturalNotes = [
 [[vocabulary]]
 kanji = "進捗"
 hiragana = "しんけつ"
-romaji = "tbd"
+romaji = "shinketsu"
 english = "progress"
 
 [[vocabulary]]
 kanji = "報告"
 hiragana = "ほうこく"
-romaji = "tbd"
+romaji = "houkoku"
 english = "report"
 
 [[vocabulary]]
 kanji = "作業"
 hiragana = "さぎょう"
-romaji = "tbd"
+romaji = "sagyou"
 english = "work/task"
 
 [[vocabulary]]
 kanji = "完成"
 hiragana = "かんせい"
-romaji = "tbd"
+romaji = "kansei"
 english = "completion"
 
 [[vocabulary]]
 kanji = "進む"
 hiragana = "すすむ"
-romaji = "tbd"
+romaji = "susumu"
 english = "to advance/progress"
 
 [[vocabulary]]
 kanji = "進行"
 hiragana = "しんこう"
-romaji = "tbd"
+romaji = "shinkou"
 english = "progress/advance"
 
 [[vocabulary]]
 kanji = "割合"
 hiragana = "わらい"
-romaji = "tbd"
+romaji = "warai"
 english = "proportion/ratio"
 
 [[vocabulary]]
 kanji = "スケジュール"
 hiragana = "すけじゅーる"
-romaji = "tbd"
+romaji = "sukejuーru"
 english = "schedule"
 
 [[vocabulary]]
 kanji = "期限"
 hiragana = "きげん"
-romaji = "tbd"
+romaji = "kigen"
 english = "deadline"
 
 [[vocabulary]]
 kanji = "遅れる"
 hiragana = "おくれる"
-romaji = "tbd"
+romaji = "okureru"
 english = "to be late"
 
 [[vocabulary]]
 kanji = "計画"
 hiragana = "けいかく"
-romaji = "tbd"
+romaji = "keikaku"
 english = "plan"
 
 [[vocabulary]]
 kanji = "目標"
 hiragana = "もくひょう"
-romaji = "tbd"
+romaji = "mokuhyou"
 english = "goal"
 
 [[vocabulary]]
 kanji = "課題"
 hiragana = "かだい"
-romaji = "tbd"
+romaji = "kadai"
 english = "task/issue"
 
 [[vocabulary]]
 kanji = "集中"
 hiragana = "しゅうちゅう"
-romaji = "tbd"
+romaji = "shuuchuu"
 english = "concentration"
 
 [[vocabulary]]
 kanji = "状況"
 hiragana = "じょうきょう"
-romaji = "tbd"
+romaji = "joukyou"
 english = "situation"
 
 [[activities]]
@@ -118,7 +118,7 @@ prompt = "Choose the correct way to say (The work is progressing)."
     [activities.options.choice]
     kanji = "作業が進んでいます。"
     hiragana = "さぎょうがすすんでいます。"
-    romaji = "tbd"
+    romaji = "sagyougasusundeimasu."
     english = "The work is progressing."
 
   [[activities.options]]
@@ -129,7 +129,7 @@ prompt = "Choose the correct way to say (The work is progressing)."
     [activities.options.choice]
     kanji = "作業が進みました。"
     hiragana = "さぎょうがすみました。"
-    romaji = "tbd"
+    romaji = "sagyougasumimashita."
     english = "The work has progressed."
 
   [[activities.options]]
@@ -140,7 +140,7 @@ prompt = "Choose the correct way to say (The work is progressing)."
     [activities.options.choice]
     kanji = "作業が進むでしょう。"
     hiragana = "さぎょうがすすむでしょう。"
-    romaji = "tbd"
+    romaji = "sagyougasusumudeshou."
     english = "The work will progress."
 
 [[activities]]
@@ -153,7 +153,7 @@ feedback = "Correct. This uses the standard pattern for reporting."
   [activities.target]
   kanji = "作業の進捗を報告します。"
   hiragana = "さぎょうのしんけつをほうこくします。"
-  romaji = "tbd"
+  romaji = "sagyou no shinketsu o houkokushimasu."
   english = "I will report on work progress."
 
   [[activities.tokens]]
@@ -162,7 +162,7 @@ feedback = "Correct. This uses the standard pattern for reporting."
     [activities.tokens.line]
     kanji = "作業の進捗を"
     hiragana = "さぎょうのしんけつを"
-    romaji = "tbd"
+    romaji = "sagyou no shinketsu o"
     english = "work progress (object)"
 
   [[activities.tokens]]
@@ -171,7 +171,7 @@ feedback = "Correct. This uses the standard pattern for reporting."
     [activities.tokens.line]
     kanji = "報告します"
     hiragana = "ほうこくします"
-    romaji = "tbd"
+    romaji = "houkokushimasu"
     english = "I will report"
 
   [[activities.tokens]]
@@ -200,19 +200,19 @@ prompt = "Choose the correct particle for (Work progress [gap] delayed)."
   [activities.target]
   kanji = "作業の進捗が遅れています。"
   hiragana = "さぎょうのしんけつがおくれています。"
-  romaji = "tbd"
+  romaji = "sagyou no shinketsugaokureteimasu."
   english = "Work progress is delayed."
 
   [activities.beforeGap]
   kanji = "作業の進捗"
   hiragana = "さぎょうのしんけつ"
-  romaji = "tbd"
+  romaji = "sagyou no shinketsu"
   english = "work progress"
 
   [activities.afterGap]
   kanji = "遅れています。"
   hiragana = "おくれています。"
-  romaji = "tbd"
+  romaji = "okureteimasu."
   english = "is delayed"
 
   [[activities.choices]]
@@ -252,7 +252,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "作業の進捗を報告します。"
     hiragana = "さぎょうのしんけつをほうこくします。"
-    romaji = "sagyō no shinketsu wo hōkoku shimasu."
+    romaji = "sagyou no shinketsu o houkokushimasu."
     english = "I will report on work progress."
 
     [[activities.nodes.choices]]
@@ -263,7 +263,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "作業の進捗を報告します。進捗状況を確認してください。"
       hiragana = "さぎょうのしんけつをほうこくします。しんけつじょうきょうをかくにんしてください。"
-      romaji = "sagyō no shinketsu wo hōkoku shimasu. shinketsu jōkyō wo kakunin shite kudasai."
+      romaji = "sagyou no shinketsu o houkokushimasu. shinketsujoukyou o kakuninshitekudasai."
       english = "I will report on work progress. Please confirm the progress status."
 
       [activities.nodes.choices.scoreModifier]
@@ -278,7 +278,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "作業が進んでいます。"
       hiragana = "さぎょうがすすんでいます。"
-      romaji = "sagyō ga susunde imasu."
+      romaji = "sagyougasusundeimasu."
       english = "The work is progressing."
 
       [activities.nodes.choices.scoreModifier]
@@ -293,7 +293,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "了解しました。確認してから作業を進めます。"
     hiragana = "りょうかいしました。かくにんしてからさぎょうをすすめます。"
-    romaji = "ryoukai shimashita. kakunin shite kara sagyō wo susumemasu."
+    romaji = "ryoukaishimashita. kakuninshitekarasagyou o susumemasu."
     english = "Understood. I will confirm and then proceed with the work."
 
 [[activities]]
@@ -310,7 +310,7 @@ prompt = "Match the term to its definition."
   [[activities.passage]]
   kanji = ""
   hiragana = "さぎょうがすすんでいます。"
-  romaji = ""
+  romaji = "sagyougasusundeimasu."
   english = ""
 
   [[activities.passage]]
@@ -334,7 +334,7 @@ prompt = "Match the term to its definition."
   [[activities.passage]]
   kanji = ""
   hiragana = "かんせいしてからほうこくします。"
-  romaji = ""
+  romaji = "kanseishitekarahoukokushimasu."
   english = ""
 
   [[activities.passage]]
@@ -356,7 +356,7 @@ prompt = "Match the term to its definition."
     [activities.questions.line]
     kanji = "進捗"
     hiragana = "しんけつ"
-    romaji = "tbd"
+    romaji = "shinketsu"
     english = "progress"
 
     [[activities.questions.options]]
@@ -367,7 +367,7 @@ prompt = "Match the term to its definition."
       [activities.questions.options.choice]
       kanji = "作業が進んでいます。"
       hiragana = "さぎょうがすすんでいます。"
-      romaji = "tbd"
+      romaji = "sagyougasusundeimasu."
       english = "The work is progressing."
 
     [[activities.questions.options]]
@@ -378,7 +378,7 @@ prompt = "Match the term to its definition."
       [activities.questions.options.choice]
       kanji = "完成してから報告します。"
       hiragana = "かんせいしてからほうこくします。"
-      romaji = "tbd"
+      romaji = "kanseishitekarahoukokushimasu."
       english = "I will report after completion."
 
   [[activities.questions]]
@@ -388,7 +388,7 @@ prompt = "Match the term to its definition."
     [activities.questions.line]
     kanji = "報告"
     hiragana = "ほうこく"
-    romaji = "tbd"
+    romaji = "houkoku"
     english = "report"
 
     [[activities.questions.options]]
@@ -399,7 +399,7 @@ prompt = "Match the term to its definition."
       [activities.questions.options.choice]
       kanji = "作業が進んでいます。"
       hiragana = "さぎょうがすすんでいます。"
-      romaji = "tbd"
+      romaji = "sagyougasusundeimasu."
       english = "The work is progressing."
 
     [[activities.questions.options]]
@@ -410,7 +410,7 @@ prompt = "Match the term to its definition."
       [activities.questions.options.choice]
       kanji = "完成してから報告します。"
       hiragana = "かんせいしてからほうこくします。"
-      romaji = "tbd"
+      romaji = "kanseishitekarahoukokushimasu."
       english = "I will report after completion."
 
 [[activities]]
@@ -426,7 +426,7 @@ prompt = "Choose the best way to say (I will report after completion)."
     [activities.options.choice]
     kanji = "完成してから報告します。"
     hiragana = "かんせいしてからほうこくします。"
-    romaji = "tbd"
+    romaji = "kanseishitekarahoukokushimasu."
     english = "I will report after completion."
 
   [[activities.options]]
@@ -437,7 +437,7 @@ prompt = "Choose the best way to say (I will report after completion)."
     [activities.options.choice]
     kanji = "完成します。"
     hiragana = "かんせいします。"
-    romaji = "tbd"
+    romaji = "kanseishimasu."
     english = "I will complete."
 
   [[activities.options]]
@@ -448,7 +448,7 @@ prompt = "Choose the best way to say (I will report after completion)."
     [activities.options.choice]
     kanji = "完成を報告します。"
     hiragana = "かんせいをほうこくします。"
-    romaji = "tbd"
+    romaji = "kansei o houkokushimasu."
     english = "I will report completion."
 
 [[activities]]
@@ -461,7 +461,7 @@ feedback = "Correct. This uses the past tense to express completed work."
   [activities.target]
   kanji = "作業が完了しました。"
   hiragana = "さぎょうがかんりょうしました。"
-  romaji = "tbd"
+  romaji = "sagyougakanryoushimashita."
   english = "The work is completed."
 
   [[activities.tokens]]
@@ -470,7 +470,7 @@ feedback = "Correct. This uses the past tense to express completed work."
     [activities.tokens.line]
     kanji = "作業が完了しました。"
     hiragana = "さぎょうがかんりょうしました。"
-    romaji = "tbd"
+    romaji = "sagyougakanryoushimashita."
     english = "The work is completed (subject + completion)"
 
   [[activities.tokens]]
@@ -479,7 +479,7 @@ feedback = "Correct. This uses the past tense to express completed work."
     [activities.tokens.line]
     kanji = "作業が"
     hiragana = "さぎょうが"
-    romaji = "tbd"
+    romaji = "sagyouga"
     english = "work (subject)"
 
   [[activities.tokens]]
@@ -499,19 +499,19 @@ prompt = "Choose the correct particle for (Important information [gap] must not 
   [activities.target]
   kanji = "重要な情報を誤ってはいけません。"
   hiragana = "じゅうようなじょうほうをあやってはいけません。"
-  romaji = "tbd"
+  romaji = "juuyounajouhou o ayatte wa ikemasen."
   english = "Important information must not be misreported."
 
   [activities.beforeGap]
   kanji = "重要な情報"
   hiragana = "じゅうようなじょうほう"
-  romaji = "tbd"
+  romaji = "juuyounajouhou"
   english = "important information"
 
   [activities.afterGap]
   kanji = "誤ってはいけません。"
   hiragana = "あやってはいけません。"
-  romaji = "tbd"
+  romaji = "ayatte wa ikemasen."
   english = "must not be misreported"
 
   [[activities.choices]]
@@ -551,7 +551,7 @@ prompt = "Which sentence uses ～てから correctly?"
     [activities.options.choice]
     kanji = "完成してから報告します。"
     hiragana = "かんせいしてからほうこくします。"
-    romaji = "tbd"
+    romaji = "kanseishitekarahoukokushimasu."
     english = "I will report after completion."
 
   [[activities.options]]
@@ -562,7 +562,7 @@ prompt = "Which sentence uses ～てから correctly?"
     [activities.options.choice]
     kanji = "完成します。"
     hiragana = "かんせいします。"
-    romaji = "tbd"
+    romaji = "kanseishimasu."
     english = "I will complete."
 
   [[activities.options]]
@@ -573,7 +573,7 @@ prompt = "Which sentence uses ～てから correctly?"
     [activities.options.choice]
     kanji = "完成を報告します。"
     hiragana = "かんせいをほうこくします。"
-    romaji = "tbd"
+    romaji = "kansei o houkokushimasu."
     english = "I will report completion."
 
 [[activities]]
@@ -586,7 +586,7 @@ feedback = "Correct. This is a polite request using ～てください."
   [activities.target]
   kanji = "進捗状況を確認してください。"
   hiragana = "しんけつじょうきょうをかくにんしてください。"
-  romaji = "tbd"
+  romaji = "shinketsujoukyou o kakuninshitekudasai."
   english = "Please confirm the progress status."
 
   [[activities.tokens]]
@@ -595,7 +595,7 @@ feedback = "Correct. This is a polite request using ～てください."
     [activities.tokens.line]
     kanji = "進捗状況を"
     hiragana = "しんけつじょうきょうを"
-    romaji = "tbd"
+    romaji = "shinketsujoukyou o"
     english = "progress status (object)"
 
   [[activities.tokens]]
@@ -604,7 +604,7 @@ feedback = "Correct. This is a polite request using ～てください."
     [activities.tokens.line]
     kanji = "確認してください"
     hiragana = "かくにんしてください"
-    romaji = "tbd"
+    romaji = "kakuninshitekudasai"
     english = "please confirm"
 
   [[activities.tokens]]
@@ -638,7 +638,7 @@ prompt = "Choose the correct way to say (Work progress is delayed)."
     [activities.options.choice]
     kanji = "作業の進捗が遅れています。"
     hiragana = "さぎょうのしんけつがおくれています。"
-    romaji = "tbd"
+    romaji = "sagyou no shinketsugaokureteimasu."
     english = "Work progress is delayed."
 
   [[activities.options]]
@@ -649,7 +649,7 @@ prompt = "Choose the correct way to say (Work progress is delayed)."
     [activities.options.choice]
     kanji = "作業の進捗が遅れます。"
     hiragana = "さぎょうのしんけつがおくれます。"
-    romaji = "tbd"
+    romaji = "sagyou no shinketsugaokuremasu."
     english = "Work progress will be delayed."
 
   [[activities.options]]
@@ -660,7 +660,7 @@ prompt = "Choose the correct way to say (Work progress is delayed)."
     [activities.options.choice]
     kanji = "作業の進捗が遅かった。"
     hiragana = "さぎょうのしんけつがおくれた。"
-    romaji = "tbd"
+    romaji = "sagyou no shinketsugaokureta."
     english = "Work progress was delayed."
 
 [[activities]]
@@ -673,7 +673,7 @@ feedback = "Correct. This uses the past tense to express completed action."
   [activities.target]
   kanji = "作業のスケジュールを調整しました。"
   hiragana = "さぎょうのすけじゅーるをちょうせいしました。"
-  romaji = "tbd"
+  romaji = "sagyou no sukejuーru o chouseishimashita."
   english = "I have adjusted the work schedule."
 
   [[activities.tokens]]
@@ -682,7 +682,7 @@ feedback = "Correct. This uses the past tense to express completed action."
     [activities.tokens.line]
     kanji = "作業のスケジュールを"
     hiragana = "さぎょうのすけじゅーるを"
-    romaji = "tbd"
+    romaji = "sagyou no sukejuーru o"
     english = "work schedule (object)"
 
   [[activities.tokens]]
@@ -691,7 +691,7 @@ feedback = "Correct. This uses the past tense to express completed action."
     [activities.tokens.line]
     kanji = "調整しました"
     hiragana = "ちょうせいしました"
-    romaji = "tbd"
+    romaji = "chouseishimashita"
     english = "adjusted"
 
   [[activities.tokens]]
@@ -725,7 +725,7 @@ prompt = 'Which sentence best expresses "I will report on work progress"?'
     [activities.options.choice]
     kanji = "作業の進捗を報告します。"
     hiragana = "さぎょうのしんけつをほうこくします。"
-    romaji = "tbd"
+    romaji = "sagyou no shinketsu o houkokushimasu."
     english = "I will report on work progress."
 
   [[activities.options]]
@@ -736,7 +736,7 @@ prompt = 'Which sentence best expresses "I will report on work progress"?'
     [activities.options.choice]
     kanji = "作業の進捗が遅れています。"
     hiragana = "さぎょうのしんけつがおくれています。"
-    romaji = "tbd"
+    romaji = "sagyou no shinketsugaokureteimasu."
     english = "Work progress is delayed."
 
   [[activities.options]]
@@ -747,7 +747,7 @@ prompt = 'Which sentence best expresses "I will report on work progress"?'
     [activities.options.choice]
     kanji = "作業が進んでいます。"
     hiragana = "さぎょうがすすんでいます。"
-    romaji = "tbd"
+    romaji = "sagyougasusundeimasu."
     english = "Work is progressing."
 
 [[activities]]
@@ -760,7 +760,7 @@ feedback = "Correct. This uses the past tense to express completed work."
   [activities.target]
   kanji = "作業が完了しました。"
   hiragana = "さぎょうがかんりょうしました。"
-  romaji = "tbd"
+  romaji = "sagyougakanryoushimashita."
   english = "The work is completed."
 
   [[activities.tokens]]
@@ -769,7 +769,7 @@ feedback = "Correct. This uses the past tense to express completed work."
     [activities.tokens.line]
     kanji = "作業が完了しました。"
     hiragana = "さぎょうがかんりょうしました。"
-    romaji = "tbd"
+    romaji = "sagyougakanryoushimashita."
     english = "The work is completed (subject + completion)"
 
 [[activities]]
@@ -785,7 +785,7 @@ prompt = "Choose the correct way to say (You must not misreport important inform
     [activities.options.choice]
     kanji = "重要な情報を誤ってはいけません。"
     hiragana = "じゅうようなじょうほうをあやってはいけません。"
-    romaji = "tbd"
+    romaji = "juuyounajouhou o ayatte wa ikemasen."
     english = "You must not misreport important information."
 
   [[activities.options]]
@@ -796,7 +796,7 @@ prompt = "Choose the correct way to say (You must not misreport important inform
     [activities.options.choice]
     kanji = "重要な情報を誤ってもいいです。"
     hiragana = "じゅうようなじょうほうをあやってもいいです。"
-    romaji = "tbd"
+    romaji = "juuyounajouhou o ayattemoiidesu."
     english = "It's okay to misreport important information."
 
   [[activities.options]]
@@ -807,7 +807,7 @@ prompt = "Choose the correct way to say (You must not misreport important inform
     [activities.options.choice]
     kanji = "重要な情報を誤ってはいけます。"
     hiragana = "じゅうようなじょうほうをあやってはいけます。"
-    romaji = "tbd"
+    romaji = "juuyounajouhou o ayatte wa ikemasu."
     english = "You must not misreport important information."
 
 [[activities]]
@@ -820,7 +820,7 @@ feedback = "Correct. This uses ～ている to express ongoing delay."
   [activities.target]
   kanji = "作業の進捗が遅れています。"
   hiragana = "さぎょうのしんけつがおくれています。"
-  romaji = "tbd"
+  romaji = "sagyou no shinketsugaokureteimasu."
   english = "Work progress is delayed."
 
   [[activities.tokens]]
@@ -829,7 +829,7 @@ feedback = "Correct. This uses ～ている to express ongoing delay."
     [activities.tokens.line]
     kanji = "作業の進捗が"
     hiragana = "さぎょうのしんけつが"
-    romaji = "tbd"
+    romaji = "sagyou no shinketsuga"
     english = "work progress (subject)"
 
   [[activities.tokens]]
@@ -838,7 +838,7 @@ feedback = "Correct. This uses ～ている to express ongoing delay."
     [activities.tokens.line]
     kanji = "遅れています"
     hiragana = "おくれています"
-    romaji = "tbd"
+    romaji = "okureteimasu"
     english = "is delayed"
 
   [[activities.tokens]]
@@ -866,7 +866,7 @@ meaning = 'Indicates "after doing something" or sequence of actions.'
   [grammarDetails.example]
   kanji = "完成してから報告します。"
   hiragana = "かんせいしてからほうこくします。"
-  romaji = "tbd"
+  romaji = "kanseishitekarahoukokushimasu."
   english = "I will report after completion."
 
 [[grammarDetails]]
@@ -876,7 +876,7 @@ meaning = "Indicates ongoing action or state, often used for progress reports."
   [grammarDetails.example]
   kanji = "作業が進んでいます。"
   hiragana = "さぎょうがすすんでいます。"
-  romaji = "tbd"
+  romaji = "sagyougasusundeimasu."
   english = "The work is progressing."
 
 [[grammarDetails]]
@@ -886,7 +886,7 @@ meaning = "Indicates a prohibition or what should not be done."
   [grammarDetails.example]
   kanji = "重要な情報を誤ってはいけません。"
   hiragana = "じゅうようなじょうほうをあやってはいけません。"
-  romaji = "tbd"
+  romaji = "juuyounajouhou o ayatte wa ikemasen."
   english = "You must not misreport important information."
 
 [[practiceLines]]
@@ -898,7 +898,7 @@ english = ""
 [[practiceLines]]
 kanji = ""
 hiragana = "さぎょうがすすんでいます。"
-romaji = ""
+romaji = "sagyougasusundeimasu."
 english = ""
 
 [[practiceLines]]
@@ -922,7 +922,7 @@ english = ""
 [[practiceLines]]
 kanji = ""
 hiragana = "かんせいしてからほうこくします。"
-romaji = ""
+romaji = "kanseishitekarahoukokushimasu."
 english = ""
 
 [[practiceLines]]
@@ -946,7 +946,7 @@ english = ""
 [[practiceLines]]
 kanji = ""
 hiragana = "じゅうようなじょうほうをあやってはいけません。"
-romaji = ""
+romaji = "juuyounajouhou o ayatte wa ikemasen."
 english = ""
 
 [[practiceLines]]
@@ -970,7 +970,7 @@ english = ""
 [[practiceLines]]
 kanji = ""
 hiragana = "さぎょうのしんけつをほうこくします。"
-romaji = ""
+romaji = "sagyou no shinketsu o houkokushimasu."
 english = ""
 
 [[practiceLines]]
@@ -994,7 +994,7 @@ english = ""
 [[practiceLines]]
 kanji = ""
 hiragana = "しんけつじょうきょうをかくにんしてください。"
-romaji = ""
+romaji = "shinketsujoukyou o kakuninshitekudasai."
 english = ""
 
 [[practiceLines]]
@@ -1018,7 +1018,7 @@ english = ""
 [[practiceLines]]
 kanji = ""
 hiragana = "さぎょうがかんりょうしました。"
-romaji = ""
+romaji = "sagyougakanryoushimashita."
 english = ""
 
 [[practiceLines]]
@@ -1042,7 +1042,7 @@ english = ""
 [[practiceLines]]
 kanji = ""
 hiragana = "さぎょうのすけじゅーるをちょうせいしました。"
-romaji = ""
+romaji = "sagyou no sukejuーru o chouseishimashita."
 english = ""
 
 [[practiceLines]]
@@ -1066,7 +1066,7 @@ english = ""
 [[practiceLines]]
 kanji = ""
 hiragana = "じゅうようなじょうほうのごほうはしてはいけません。"
-romaji = ""
+romaji = "juuyounajouhou no gohou wa shite wa ikemasen."
 english = ""
 
 [[practiceLines]]
@@ -1090,7 +1090,7 @@ english = ""
 [[practiceLines]]
 kanji = ""
 hiragana = "さぎょうのしんけつをかくにんします。"
-romaji = ""
+romaji = "sagyou no shinketsu o kakuninshimasu."
 english = ""
 
 [[practiceLines]]
@@ -1114,7 +1114,7 @@ english = ""
 [[practiceLines]]
 kanji = ""
 hiragana = "さぎょうがしんこうちゅうです。"
-romaji = ""
+romaji = "sagyougashinkouchuudesu."
 english = ""
 
 [[practiceLines]]
@@ -1138,7 +1138,7 @@ english = ""
 [[practiceLines]]
 kanji = ""
 hiragana = "じゅうようなかだいをかくにんしました。"
-romaji = ""
+romaji = "juuyounakadai o kakuninshimashita."
 english = ""
 
 [[practiceLines]]
@@ -1162,7 +1162,7 @@ english = ""
 [[practiceLines]]
 kanji = ""
 hiragana = "さぎょうのしんけつをほうこくしてください。"
-romaji = ""
+romaji = "sagyou no shinketsu o houkokushitekudasai."
 english = ""
 
 [[practiceLines]]
@@ -1186,7 +1186,7 @@ english = ""
 [[practiceLines]]
 kanji = ""
 hiragana = "さぎょうのしんけつがおくれています。"
-romaji = ""
+romaji = "sagyou no shinketsugaokureteimasu."
 english = ""
 
 [[practiceLines]]
@@ -1210,7 +1210,7 @@ english = ""
 [[practiceLines]]
 kanji = ""
 hiragana = "きげんまでにかんせいするようにしてください。"
-romaji = ""
+romaji = "kigenmadenikanseisuruyounishitekudasai."
 english = ""
 
 [[practiceLines]]
@@ -1234,7 +1234,7 @@ english = ""
 [[practiceLines]]
 kanji = ""
 hiragana = "さぎょうのしんこうじょうきょうをかくにんしてください。"
-romaji = ""
+romaji = "sagyou no shinkoujoukyou o kakuninshitekudasai."
 english = ""
 
 [[practiceLines]]
@@ -1258,7 +1258,7 @@ english = ""
 [[practiceLines]]
 kanji = ""
 hiragana = "じゅうようなじょうほうをせきかくにつたえるひつようがあります。"
-romaji = ""
+romaji = "juuyounajouhou o sekikakunitsutaeruhitsuyougaarimasu."
 english = ""
 
 [[practiceLines]]

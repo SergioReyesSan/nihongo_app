@@ -50,25 +50,25 @@ english = "newspaper"
 [[vocabulary]]
 kanji = "YouTube"
 hiragana = "ゆーちゅーぶ"
-romaji = "YouTube"
+romaji = "yuーchuーbu"
 english = "YouTube"
 
 [[vocabulary]]
 kanji = "CD"
 hiragana = "しーでぃー"
-romaji = "CD"
+romaji = "shiーdiー"
 english = "CD"
 
 [[vocabulary]]
 kanji = "見ます"
 hiragana = "みます"
-romaji = "mima su"
+romaji = "mimasu"
 english = "to watch"
 
 [[vocabulary]]
 kanji = "聞きます"
 hiragana = "ききます"
-romaji = "kiki masu"
+romaji = "kikimasu"
 english = "to listen"
 
 [[activities]]
@@ -84,7 +84,7 @@ prompt = 'How do you say "I listen to music"?'
     [activities.options.choice]
     kanji = "音楽を聞きます。"
     hiragana = "おんがくをききます。"
-    romaji = "ongaku wo kiki masu."
+    romaji = "ongaku o kikimasu."
     english = "I listen to music."
 
   [[activities.options]]
@@ -95,7 +95,7 @@ prompt = 'How do you say "I listen to music"?'
     [activities.options.choice]
     kanji = "音楽を見ます。"
     hiragana = "おんがくをみます。"
-    romaji = "ongaku wo mima su."
+    romaji = "ongaku o mimasu."
     english = "I watch music."
 
   [[activities.options]]
@@ -106,7 +106,7 @@ prompt = 'How do you say "I listen to music"?'
     [activities.options.choice]
     kanji = "音楽が聞きます。"
     hiragana = "おんがくがききます。"
-    romaji = "ongaku ga kiki masu."
+    romaji = "ongakugakikimasu."
     english = "Music listens."
 
 [[activities]]
@@ -119,7 +119,7 @@ feedback = "Great!"
   [activities.target]
   kanji = "テレビを見ます。"
   hiragana = "てれびをみます。"
-  romaji = "terebi wo mima su."
+  romaji = "terebi o mimasu."
   english = "I watch TV."
 
   [[activities.tokens]]
@@ -128,7 +128,7 @@ feedback = "Great!"
     [activities.tokens.line]
     kanji = "テレビを"
     hiragana = "てれびを"
-    romaji = "terebi wo"
+    romaji = "terebi o"
     english = "TV (object)"
 
   [[activities.tokens]]
@@ -137,7 +137,7 @@ feedback = "Great!"
     [activities.tokens.line]
     kanji = "見ます。"
     hiragana = "みます。"
-    romaji = "mima su."
+    romaji = "mimasu."
     english = "watch."
 
 [[activities]]
@@ -148,7 +148,7 @@ prompt = 'Choose the correct particle for "I watch a movie."'
   [activities.target]
   kanji = "映画を見ます。"
   hiragana = "えいがをみます。"
-  romaji = "eiga wo mima su."
+  romaji = "eiga o mimasu."
   english = "I watch a movie."
 
   [activities.beforeGap]
@@ -160,13 +160,13 @@ prompt = 'Choose the correct particle for "I watch a movie."'
   [activities.afterGap]
   kanji = "見ます。"
   hiragana = "みます。"
-  romaji = "mima su."
+  romaji = "mimasu."
   english = "watch."
 
   [[activities.choices]]
   id = "n5-54-p1-0"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = true
   explanation = "を (o) marks the object of the verb 見ます."
   feedback = "N/A"
@@ -174,7 +174,7 @@ prompt = 'Choose the correct particle for "I watch a movie."'
   [[activities.choices]]
   id = "n5-54-p1-1"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = false
   explanation = "が (ga) marks the subject, but we need the object marker."
   feedback = "N/A"
@@ -182,7 +182,7 @@ prompt = 'Choose the correct particle for "I watch a movie."'
   [[activities.choices]]
   id = "n5-54-p1-2"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = false
   explanation = "に (ni) is for time or direction."
   feedback = "N/A"
@@ -200,7 +200,7 @@ prompt = 'Which sentence means "I listen to the radio"?'
     [activities.options.choice]
     kanji = "ラジオを聞きます。"
     hiragana = "らじおをききます。"
-    romaji = "rajio wo kiki masu."
+    romaji = "rajio o kikimasu."
     english = "I listen to the radio."
 
   [[activities.options]]
@@ -211,7 +211,7 @@ prompt = 'Which sentence means "I listen to the radio"?'
     [activities.options.choice]
     kanji = "ラジオを見ます。"
     hiragana = "らじおをみます。"
-    romaji = "rajio wo mima su."
+    romaji = "rajio o mimasu."
     english = "I watch the radio."
 
   [[activities.options]]
@@ -222,7 +222,7 @@ prompt = 'Which sentence means "I listen to the radio"?'
     [activities.options.choice]
     kanji = "ラジオが聞きます。"
     hiragana = "らじおがききます。"
-    romaji = "rajio ga kiki masu."
+    romaji = "rajiogakikimasu."
     english = "The radio listens."
 
 [[activities]]
@@ -235,7 +235,7 @@ feedback = "Well done!"
   [activities.target]
   kanji = "雑誌を見ます。"
   hiragana = "ざっしをみます。"
-  romaji = "zasshi wo mima su."
+  romaji = "zasshi o mimasu."
   english = "I look at a magazine."
 
   [[activities.tokens]]
@@ -244,7 +244,7 @@ feedback = "Well done!"
     [activities.tokens.line]
     kanji = "雑誌を"
     hiragana = "ざっしを"
-    romaji = "zasshi wo"
+    romaji = "zasshi o"
     english = "magazine (object)"
 
   [[activities.tokens]]
@@ -253,7 +253,7 @@ feedback = "Well done!"
     [activities.tokens.line]
     kanji = "見ます。"
     hiragana = "みます。"
-    romaji = "mima su."
+    romaji = "mimasu."
     english = "look at."
 
 [[activities]]
@@ -264,7 +264,7 @@ prompt = 'Choose the correct particle for "I look at a newspaper."'
   [activities.target]
   kanji = "新聞を見ます。"
   hiragana = "しんぶんをみます。"
-  romaji = "shinbun wo mima su."
+  romaji = "shinbun' o mimasu."
   english = "I look at a newspaper."
 
   [activities.beforeGap]
@@ -276,13 +276,13 @@ prompt = 'Choose the correct particle for "I look at a newspaper."'
   [activities.afterGap]
   kanji = "見ます。"
   hiragana = "みます。"
-  romaji = "mima su."
+  romaji = "mimasu."
   english = "look at."
 
   [[activities.choices]]
   id = "n5-54-p2-0"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = true
   explanation = "を (o) marks the object."
   feedback = "N/A"
@@ -290,7 +290,7 @@ prompt = 'Choose the correct particle for "I look at a newspaper."'
   [[activities.choices]]
   id = "n5-54-p2-1"
   particle = "は"
-  romaji = "tbd"
+  romaji = "ha"
   isCorrect = false
   explanation = "は (wa) marks the topic."
   feedback = "N/A"
@@ -298,7 +298,7 @@ prompt = 'Choose the correct particle for "I look at a newspaper."'
   [[activities.choices]]
   id = "n5-54-p2-2"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = false
   explanation = "に (ni) is for time or place."
   feedback = "N/A"
@@ -316,7 +316,7 @@ prompt = 'How do you say "I watch YouTube"?'
     [activities.options.choice]
     kanji = "YouTubeを見ます。"
     hiragana = "ゆーちゅーぶをみます。"
-    romaji = "YouTube wo mima su."
+    romaji = "yuーchuーbu o mimasu."
     english = "I watch YouTube."
 
   [[activities.options]]
@@ -327,7 +327,7 @@ prompt = 'How do you say "I watch YouTube"?'
     [activities.options.choice]
     kanji = "YouTubeを聞きます。"
     hiragana = "ゆーちゅーぶをききます。"
-    romaji = "YouTube wo kiki masu."
+    romaji = "yuーchuーbu o kikimasu."
     english = "I listen to YouTube."
 
   [[activities.options]]
@@ -338,7 +338,7 @@ prompt = 'How do you say "I watch YouTube"?'
     [activities.options.choice]
     kanji = "YouTubeがみます。"
     hiragana = "ゆーちゅーぶがみます。"
-    romaji = "YouTube gamimasu."
+    romaji = "yuーchuーbugamimasu."
     english = "YouTube watches."
 
 [[activities]]
@@ -351,7 +351,7 @@ feedback = "Nice!"
   [activities.target]
   kanji = "CDを聞きます。"
   hiragana = "しーでぃーをききます。"
-  romaji = "CD wo kiki masu."
+  romaji = "shiーdiー o kikimasu."
   english = "I listen to a CD."
 
   [[activities.tokens]]
@@ -360,7 +360,7 @@ feedback = "Nice!"
     [activities.tokens.line]
     kanji = "CDを"
     hiragana = "しーでぃーを"
-    romaji = "CD wo"
+    romaji = "shiーdiー o"
     english = "CD (object)"
 
   [[activities.tokens]]
@@ -369,7 +369,7 @@ feedback = "Nice!"
     [activities.tokens.line]
     kanji = "聞きます。"
     hiragana = "ききます。"
-    romaji = "kiki masu."
+    romaji = "kikimasu."
     english = "listen to."
 
 [[activities]]
@@ -385,7 +385,7 @@ prompt = 'Which sentence means "Do you listen to music?"'
     [activities.options.choice]
     kanji = "音楽を聞きますか。"
     hiragana = "おんがくをききますか。"
-    romaji = "ongaku wo kiki masuka."
+    romaji = "ongaku o kikimasuka."
     english = "Do you listen to music?"
 
   [[activities.options]]
@@ -396,7 +396,7 @@ prompt = 'Which sentence means "Do you listen to music?"'
     [activities.options.choice]
     kanji = "音楽を見ますか。"
     hiragana = "おんがくをみますか。"
-    romaji = "ongaku wo mima suka."
+    romaji = "ongaku o mimasuka."
     english = "Do you watch music?"
 
   [[activities.options]]
@@ -407,7 +407,7 @@ prompt = 'Which sentence means "Do you listen to music?"'
     [activities.options.choice]
     kanji = "音楽をききます。"
     hiragana = "おんがくをききます。"
-    romaji = "ongaku wokikimasu."
+    romaji = "ongaku o kikimasu."
     english = "I listen to music."
 
 [[activities]]
@@ -423,7 +423,7 @@ prompt = 'How do you say "Do you watch movies?"'
     [activities.options.choice]
     kanji = "映画を見ますか。"
     hiragana = "えいがをみますか。"
-    romaji = "eiga wo mima suka."
+    romaji = "eiga o mimasuka."
     english = "Do you watch movies?"
 
   [[activities.options]]
@@ -434,7 +434,7 @@ prompt = 'How do you say "Do you watch movies?"'
     [activities.options.choice]
     kanji = "映画を聞きますか。"
     hiragana = "えいがをききますか。"
-    romaji = "eiga wo kiki masuka."
+    romaji = "eiga o kikimasuka."
     english = "Do you listen to movies?"
 
   [[activities.options]]
@@ -445,7 +445,7 @@ prompt = 'How do you say "Do you watch movies?"'
     [activities.options.choice]
     kanji = "映画を見ます。"
     hiragana = "えいがをみます。"
-    romaji = "eiga wo mima su."
+    romaji = "eiga o mimasu."
     english = "I watch movies."
 
 [[grammarDetails]]
@@ -455,7 +455,7 @@ meaning = "To listen to something."
   [grammarDetails.example]
   kanji = "音楽を聞きます。"
   hiragana = "おんがくをききます。"
-  romaji = "ongaku wo kiki masu."
+  romaji = "ongaku o kikimasu."
   english = "I listen to music."
 
 [[grammarDetails]]
@@ -465,65 +465,65 @@ meaning = "To watch or see something."
   [grammarDetails.example]
   kanji = "テレビを見ます。"
   hiragana = "てれびをみます。"
-  romaji = "terebi wo mima su."
+  romaji = "terebi o mimasu."
   english = "I watch TV."
 
 [[practiceLines]]
 kanji = "音楽を聞きます。"
 hiragana = "おんがくをききます。"
-romaji = "ongaku wo kiki masu."
+romaji = "ongaku o kikimasu."
 english = "I listen to music."
 
 [[practiceLines]]
 kanji = "テレビを見ます。"
 hiragana = "てれびをみます。"
-romaji = "terebi wo mima su."
+romaji = "terebi o mimasu."
 english = "I watch TV."
 
 [[practiceLines]]
 kanji = "映画を見ます。"
 hiragana = "えいがをみます。"
-romaji = "eiga wo mima su."
+romaji = "eiga o mimasu."
 english = "I watch a movie."
 
 [[practiceLines]]
 kanji = "ラジオを聞きます。"
 hiragana = "らじおをききます。"
-romaji = "rajio wo kiki masu."
+romaji = "rajio o kikimasu."
 english = "I listen to the radio."
 
 [[practiceLines]]
 kanji = "雑誌を見ます。"
 hiragana = "ざっしをみます。"
-romaji = "zasshi wo mima su."
+romaji = "zasshi o mimasu."
 english = "I look at a magazine."
 
 [[practiceLines]]
 kanji = "新聞を見ます。"
 hiragana = "しんぶんをみます。"
-romaji = "shinbun wo mima su."
+romaji = "shinbun' o mimasu."
 english = "I look at a newspaper."
 
 [[practiceLines]]
 kanji = "YouTubeを見ます。"
 hiragana = "ゆーちゅーぶをみます。"
-romaji = "YouTube wo mima su."
+romaji = "yuーchuーbu o mimasu."
 english = "I watch YouTube."
 
 [[practiceLines]]
 kanji = "CDを聞きます。"
 hiragana = "しーでぃーをききます。"
-romaji = "CD wo kiki masu."
+romaji = "shiーdiー o kikimasu."
 english = "I listen to a CD."
 
 [[practiceLines]]
 kanji = "音楽を聞きますか。"
 hiragana = "おんがくをききますか。"
-romaji = "ongaku wo kiki masuka."
+romaji = "ongaku o kikimasuka."
 english = "Do you listen to music?"
 
 [[practiceLines]]
 kanji = "映画を見ますか。"
 hiragana = "えいがをみますか。"
-romaji = "eiga wo mima suka."
+romaji = "eiga o mimasuka."
 english = "Do you watch movies?"

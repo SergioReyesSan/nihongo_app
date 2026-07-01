@@ -15,61 +15,61 @@ grammarPoints = [ "～んですが" ]
 [[vocabulary]]
 kanji = "問い合わせ"
 hiragana = "といあわせ"
-romaji = "tbd"
+romaji = "toiawase"
 english = "inquiry"
 
 [[vocabulary]]
 kanji = "担当"
 hiragana = "たんとう"
-romaji = "tbd"
+romaji = "tantou"
 english = "person in charge"
 
 [[vocabulary]]
 kanji = "確認"
 hiragana = "かくにん"
-romaji = "tbd"
+romaji = "kakunin"
 english = "confirmation"
 
 [[vocabulary]]
 kanji = "返信"
 hiragana = "へんしん"
-romaji = "tbd"
+romaji = "henshin"
 english = "reply"
 
 [[vocabulary]]
 kanji = "問題"
 hiragana = "もんだい"
-romaji = "tbd"
+romaji = "mondai"
 english = "problem"
 
 [[vocabulary]]
 kanji = "解決"
 hiragana = "かいけつ"
-romaji = "tbd"
+romaji = "kaiketsu"
 english = "solution"
 
 [[vocabulary]]
 kanji = "チャット"
 hiragana = "ちゃっと"
-romaji = "tbd"
+romaji = "chatto"
 english = "chat"
 
 [[vocabulary]]
 kanji = "お願い"
 hiragana = "おねがい"
-romaji = "tbd"
+romaji = "onegai"
 english = "request"
 
 [[vocabulary]]
 kanji = "すみません"
 hiragana = "すみません"
-romaji = "tbd"
+romaji = "sumimasen"
 english = "excuse me"
 
 [[vocabulary]]
 kanji = "どうすれば"
 hiragana = "どうすれば"
-romaji = "tbd"
+romaji = "dousureba"
 english = "what should I do"
 
 [[activities]]
@@ -82,7 +82,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "注文に問題があるんですが。"
   hiragana = "ちゅうもんにもんだいがあるんですが。"
-  romaji = "tbd"
+  romaji = "chuumonnimondaigaarundesuga."
   english = "I have a problem with my order..."
 
   [[activities.tokens]]
@@ -91,7 +91,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "注文に"
     hiragana = "ちゅうもんに"
-    romaji = "tbd"
+    romaji = "chuumonni"
     english = "with the order"
 
   [[activities.tokens]]
@@ -100,7 +100,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "問題がある"
     hiragana = "もんだいがある"
-    romaji = "tbd"
+    romaji = "mondaigaaru"
     english = "there is a problem"
 
   [[activities.tokens]]
@@ -109,7 +109,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "んですが。"
     hiragana = "んですが。"
-    romaji = "tbd"
+    romaji = "ndesuga."
     english = "(softening particle)"
 
 [[activities]]
@@ -125,7 +125,7 @@ prompt = "Which sentence is a polite way to start a chat about a product?"
     [activities.options.choice]
     kanji = "商品について聞きたいんですが。"
     hiragana = "しょうひんについてききたいんですが。"
-    romaji = "tbd"
+    romaji = "shouhinnitsuitekikitaindesuga."
     english = "I'd like to ask about the product..."
 
   [[activities.options]]
@@ -136,7 +136,7 @@ prompt = "Which sentence is a polite way to start a chat about a product?"
     [activities.options.choice]
     kanji = "商品を聞きます。"
     hiragana = "しょうひんをききます。"
-    romaji = "tbd"
+    romaji = "shouhin' o kikimasu."
     english = "I will ask the product."
 
   [[activities.options]]
@@ -147,7 +147,7 @@ prompt = "Which sentence is a polite way to start a chat about a product?"
     [activities.options.choice]
     kanji = "商品は何ですか。"
     hiragana = "しょうひんはなんですか。"
-    romaji = "tbd"
+    romaji = "shouhin wa nandesuka."
     english = "What is the product?"
 
 [[activities]]
@@ -158,25 +158,25 @@ prompt = "Select the correct particle: 'I want to talk [to] the person in charge
   [activities.target]
   kanji = "担当の方とお話ししたいんですが。"
   hiragana = "たんとうのかたとおはなししたいんですが。"
-  romaji = "tbd"
+  romaji = "tantou no katatoo wa nashishitaindesuga."
   english = "I'd like to speak with the person in charge..."
 
   [activities.beforeGap]
   kanji = "担当の方"
   hiragana = "たんとうのかた"
-  romaji = "tbd"
+  romaji = "tantou no kata"
   english = "person in charge"
 
   [activities.afterGap]
   kanji = "お話ししたいんですが。"
   hiragana = "おはなししたいんですが。"
-  romaji = "tbd"
+  romaji = "o wa nashishitaindesuga."
   english = "want to speak..."
 
   [[activities.choices]]
   id = "n4-80-sniper-0"
   particle = "と"
-  romaji = "tbd"
+  romaji = "to"
   isCorrect = true
   explanation = "Correct! と is used here to indicate the person with whom you want to speak."
   feedback = "Correct!"
@@ -184,7 +184,7 @@ prompt = "Select the correct particle: 'I want to talk [to] the person in charge
   [[activities.choices]]
   id = "n4-80-sniper-1"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "を marks an object."
   feedback = "Try again."
@@ -202,7 +202,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "返信が遅いんですが、どうすればいいですか。"
     hiragana = "へんしんがおそいんですが、どうすればいいですか。"
-    romaji = "henshin ga osoi ndesuga , dousurebaiidesuka."
+    romaji = "henshingaosoindesuga, dousurebaiidesuka."
     english = "The reply is slow... what should I do?"
 
     [[activities.nodes.choices]]
@@ -213,7 +213,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "もう少し待ってください。"
       hiragana = "もうすこしまってください。"
-      romaji = "mou sukoshi matsu tekudasai."
+      romaji = "mousukoshimattekudasai."
       english = "Please wait a little longer."
 
       [activities.nodes.choices.scoreModifier]
@@ -228,7 +228,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "電話したほうがいいですか。"
       hiragana = "でんわしたほうがいいですか。"
-      romaji = "denwa shitahougaiidesuka."
+      romaji = "denwashitahougaiidesuka."
       english = "Should I call?"
 
       [activities.nodes.choices.scoreModifier]
@@ -243,7 +243,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "はい、確認して連絡します。"
     hiragana = "はい、かくにんしてれんらくします。"
-    romaji = "hai , kakuninshi te renraku shimasu."
+    romaji = "hai, kakuninshiterenrakushimasu."
     english = "Yes, I will check and contact you."
 
 [[activities]]
@@ -254,13 +254,13 @@ prompt = "Read the chat log and answer."
   [[activities.passage]]
   kanji = "客: 注文が届いていないんですが。"
   hiragana = "きゃく: ちゅうもんがとどいていないんですが。"
-  romaji = "tbd"
+  romaji = "kyaku: chuumongatodoiteinaindesuga."
   english = "Customer: My order hasn't arrived..."
 
   [[activities.passage]]
   kanji = "担当: すぐに確認します。"
   hiragana = "たんとう: すぐにかくにんします。"
-  romaji = "tbd"
+  romaji = "tantou: sugunikakuninshimasu."
   english = "Staff: I will check immediately."
 
   [[activities.questions]]
@@ -270,7 +270,7 @@ prompt = "Read the chat log and answer."
     [activities.questions.line]
     kanji = "客の困っていることは何ですか。"
     hiragana = "きゃくのこまっていることはなんですか。"
-    romaji = "tbd"
+    romaji = "kyaku no komatteirukoto wa nandesuka."
     english = "What is the customer's problem?"
 
     [[activities.questions.options]]
@@ -281,7 +281,7 @@ prompt = "Read the chat log and answer."
       [activities.questions.options.choice]
       kanji = "注文が届いていない"
       hiragana = "ちゅうもんがとどいていない"
-      romaji = "tbd"
+      romaji = "chuumongatodoiteinai"
       english = "The order hasn't arrived"
 
     [[activities.questions.options]]
@@ -292,7 +292,7 @@ prompt = "Read the chat log and answer."
       [activities.questions.options.choice]
       kanji = "支払いができていない"
       hiragana = "しはらいができていない"
-      romaji = "tbd"
+      romaji = "shi wa raigadekiteinai"
       english = "Payment hasn't been made"
 
 [[activities]]
@@ -305,7 +305,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "返信をお願いしたいんですが。"
   hiragana = "へんしんをおねがいしたいんですが。"
-  romaji = "tbd"
+  romaji = "henshin' o onegaishitaindesuga."
   english = "I'd like to request a reply..."
 
   [[activities.tokens]]
@@ -314,7 +314,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "返信を"
     hiragana = "へんしんを"
-    romaji = "tbd"
+    romaji = "henshin' o"
     english = "a reply (object)"
 
   [[activities.tokens]]
@@ -323,7 +323,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "おねがいしたいん"
     hiragana = "おねがいしたいん"
-    romaji = "tbd"
+    romaji = "onegaishitain"
     english = "want to request (softening)"
 
   [[activities.tokens]]
@@ -332,7 +332,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "ですが。"
     hiragana = "ですが。"
-    romaji = "tbd"
+    romaji = "desuga."
     english = "(softening)"
 
 [[activities]]
@@ -348,7 +348,7 @@ prompt = "Which sentence is a polite way to state a problem?"
     [activities.options.choice]
     kanji = "支払いに問題があるんですが。"
     hiragana = "しはらいにもんだいがあるんですが。"
-    romaji = "tbd"
+    romaji = "shi wa rainimondaigaarundesuga."
     english = "There is a problem with the payment..."
 
   [[activities.options]]
@@ -359,7 +359,7 @@ prompt = "Which sentence is a polite way to state a problem?"
     [activities.options.choice]
     kanji = "支払いがだめです。"
     hiragana = "しはらいがだめです。"
-    romaji = "tbd"
+    romaji = "shi wa raigadamedesu."
     english = "Payment is bad."
 
   [[activities.options]]
@@ -370,7 +370,7 @@ prompt = "Which sentence is a polite way to state a problem?"
     [activities.options.choice]
     kanji = "支払いはできません。"
     hiragana = "しはらいはできません。"
-    romaji = "tbd"
+    romaji = "shi wa rai wa dekimasen."
     english = "I cannot pay."
 
 [[activities]]
@@ -381,25 +381,25 @@ prompt = "Select the correct particle: 'I will contact [the] support.'"
   [activities.target]
   kanji = "サポートに連絡します。"
   hiragana = "さぽーとにれんらくします。"
-  romaji = "tbd"
+  romaji = "sapoーtonirenrakushimasu."
   english = "I will contact support."
 
   [activities.beforeGap]
   kanji = "サポート"
   hiragana = "さぽーと"
-  romaji = "tbd"
+  romaji = "sapoーto"
   english = "support"
 
   [activities.afterGap]
   kanji = "連絡します。"
   hiragana = "れんらくします。"
-  romaji = "tbd"
+  romaji = "renrakushimasu."
   english = "will contact."
 
   [[activities.choices]]
   id = "n4-80-sniper-0"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = true
   explanation = "Correct! に marks the target/destination of the contact."
   feedback = "Correct!"
@@ -407,7 +407,7 @@ prompt = "Select the correct particle: 'I will contact [the] support.'"
   [[activities.choices]]
   id = "n4-80-sniper-1"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "を marks a direct object."
   feedback = "Try again."
@@ -422,7 +422,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "チャットを使っています。"
   hiragana = "ちゃっとをつかっています。"
-  romaji = "tbd"
+  romaji = "chatto o tsukatteimasu."
   english = "I am using the chat."
 
   [[activities.tokens]]
@@ -431,7 +431,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "チャットを"
     hiragana = "ちゃっとを"
-    romaji = "tbd"
+    romaji = "chatto o"
     english = "the chat (object)"
 
   [[activities.tokens]]
@@ -440,7 +440,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "使っています。"
     hiragana = "つかっています。"
-    romaji = "tbd"
+    romaji = "tsukatteimasu."
     english = "am using."
 
 [[activities]]
@@ -456,7 +456,7 @@ prompt = "Which sentence means 'It was resolved'?"
     [activities.options.choice]
     kanji = "解決しました。"
     hiragana = "かいけつしました。"
-    romaji = "tbd"
+    romaji = "kaiketsushimashita."
     english = "It was resolved."
 
   [[activities.options]]
@@ -467,7 +467,7 @@ prompt = "Which sentence means 'It was resolved'?"
     [activities.options.choice]
     kanji = "解決です。"
     hiragana = "かいけつです。"
-    romaji = "tbd"
+    romaji = "kaiketsudesu."
     english = "It is a solution."
 
   [[activities.options]]
@@ -478,7 +478,7 @@ prompt = "Which sentence means 'It was resolved'?"
     [activities.options.choice]
     kanji = "解決しています。"
     hiragana = "かいけつしています。"
-    romaji = "tbd"
+    romaji = "kaiketsushiteimasu."
     english = "It is resolving."
 
 [[grammarDetails]]
@@ -488,65 +488,65 @@ meaning = "... (used to introduce a topic or problem before making a request or 
   [grammarDetails.example]
   kanji = "注文について聞きたいんですが。"
   hiragana = "ちゅうもんについてききたいんですが。"
-  romaji = "tbd"
+  romaji = "chuumonnitsuitekikitaindesuga."
   english = "I'd like to ask about my order..."
 
 [[practiceLines]]
 kanji = "注文について聞きたいんですが。"
 hiragana = "ちゅうもんについてききたいんですが。"
-romaji = "tbd"
+romaji = "chuumonnitsuitekikitaindesuga."
 english = "I'd like to ask about my order..."
 
 [[practiceLines]]
 kanji = "支払いに問題があるんですが。"
 hiragana = "しはらいにもんだいがあるんですが。"
-romaji = "tbd"
+romaji = "shi wa rainimondaigaarundesuga."
 english = "There is a problem with the payment..."
 
 [[practiceLines]]
 kanji = "確認をお願いしたいんですが。"
 hiragana = "かくにんをおねがいしたいんですが。"
-romaji = "tbd"
+romaji = "kakunin' o onegaishitaindesuga."
 english = "I'd like to request a confirmation..."
 
 [[practiceLines]]
 kanji = "返信が遅いんですが。"
 hiragana = "へんしんがおそいんですが。"
-romaji = "tbd"
+romaji = "henshingaosoindesuga."
 english = "The reply is slow..."
 
 [[practiceLines]]
 kanji = "解決する方法を知りたいんですが。"
 hiragana = "かいけつするほうほうをしりたいんですが。"
-romaji = "tbd"
+romaji = "kaiketsusuruhouhou o shiritaindesuga."
 english = "I'd like to know how to resolve it..."
 
 [[practiceLines]]
 kanji = "担当の方とお話ししたいんですが。"
 hiragana = "たんとうのかたとおはなししたいんですが。"
-romaji = "tbd"
+romaji = "tantou no katatoo wa nashishitaindesuga."
 english = "I'd like to speak with the person in charge..."
 
 [[practiceLines]]
 kanji = "チャットで相談したいんですが。"
 hiragana = "ちゃっとでそうだんしたいんですが。"
-romaji = "tbd"
+romaji = "chattodesoudanshitaindesuga."
 english = "I'd like to consult via chat..."
 
 [[practiceLines]]
 kanji = "すみません、困っているんですが。"
 hiragana = "すみません、こまっているんですが。"
-romaji = "tbd"
+romaji = "sumimasen, komatteirundesuga."
 english = "Excuse me, I am having trouble..."
 
 [[practiceLines]]
 kanji = "配送状況を確認したいんですが。"
 hiragana = "はいそうじょうきょうをかくにんしたいんですが。"
-romaji = "tbd"
+romaji = "haisoujoukyou o kakuninshitaindesuga."
 english = "I'd like to check the delivery status..."
 
 [[practiceLines]]
 kanji = "返品したいんですが。"
 hiragana = "へんぴんしたいんですが。"
-romaji = "tbd"
+romaji = "henpinshitaindesuga."
 english = "I'd like to return it..."

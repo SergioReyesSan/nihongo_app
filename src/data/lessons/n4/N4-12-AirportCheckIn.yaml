@@ -3,468 +3,469 @@ level: N4
 title: Airport Check-In (空港チェックイン)
 scenario: Checking in at the airport, requesting seats, and checking luggage.
 canDoStatements:
-- Request a service using ～てもらえますか.
-- Ask for a specific seat (window or aisle).
-- Check luggage at the counter.
+  - Request a service using ～てもらえますか.
+  - Ask for a specific seat (window or aisle).
+  - Check luggage at the counter.
 culturalNotes:
-- In Japan, airport staff are extremely polite; using ～てもらえますか is a natural way to
-  make requests.
+  - In Japan, airport staff are extremely polite; using ～てもらえますか is a natural
+    way to make requests.
 grammarDetails:
-- pattern: ～てもらえますか
-  meaning: Could you please [do something] for me? (Polite request)
-  example:
-    kanji: 窓側の席にしてもらえますか。
-    hiragana: まどがわのせきにしてもらえますか。
-    english: Could you give me a window seat?
-    romaji: madogawa no seki nishitemoraemasuka.
+  - pattern: ～てもらえますか
+    meaning: Could you please [do something] for me? (Polite request)
+    example:
+      kanji: 窓側の席にしてもらえますか。
+      hiragana: まどがわのせきにしてもらえますか。
+      english: Could you give me a window seat?
+      romaji: tbd
 grammarPoints:
-- ～てもらえますか
+  - ～てもらえますか
 vocabulary:
-- kanji: 空港
-  hiragana: くうこう
-  english: airport
-  romaji: kuukou
-- kanji: 搭乗券
-  hiragana: とうじょうけん
-  english: boarding pass
-  romaji: toujouken
-- kanji: 窓側
-  hiragana: まどがわ
-  english: window side
-  romaji: madogawa
-- kanji: 通路側
-  hiragana: つうろがわ
-  english: aisle side
-  romaji: tsuurogawa
-- kanji: 預ける
-  hiragana: あずける
-  english: to check (luggage) / to leave
-  romaji: azuke ru
-- kanji: 出発
-  hiragana: しゅっぱつ
-  english: departure
-  romaji: shuppatsu
-- kanji: 荷物
-  hiragana: にもつ
-  english: luggage
-  romaji: nimotsu
-- kanji: 席
-  hiragana: せき
-  english: seat
-  romaji: seki
-- kanji: 窓
-  hiragana: まど
-  english: window
-  romaji: mado
-- kanji: 通路
-  hiragana: つうろ
-  english: aisle
-  romaji: tsuuro
+  - kanji: 空港
+    hiragana: くうこう
+    english: airport
+    romaji: tbd
+  - kanji: 搭乗券
+    hiragana: とうじょうけん
+    english: boarding pass
+    romaji: tbd
+  - kanji: 窓側
+    hiragana: まどがわ
+    english: window side
+    romaji: tbd
+  - kanji: 通路側
+    hiragana: つうろがわ
+    english: aisle side
+    romaji: tbd
+  - kanji: 預ける
+    hiragana: あずける
+    english: to check (luggage) / to leave
+    romaji: tbd
+  - kanji: 出発
+    hiragana: しゅっぱつ
+    english: departure
+    romaji: tbd
+  - kanji: 荷物
+    hiragana: にもつ
+    english: luggage
+    romaji: tbd
+  - kanji: 席
+    hiragana: せき
+    english: seat
+    romaji: tbd
+  - kanji: 窓
+    hiragana: まど
+    english: window
+    romaji: tbd
+  - kanji: 通路
+    hiragana: つうろ
+    english: aisle
+    romaji: tbd
 practiceLines:
-- kanji: 窓側の席にしてもらえますか。
-  hiragana: まどがわのせきにしてもらえますか。
-  english: Could you give me a window seat?
-  romaji: madogawa no seki nishitemoraemasuka.
-- kanji: 荷物を預けてもいいですか。
-  hiragana: にもつをあずけてもいいですか。
-  english: May I check my luggage?
-  romaji: nimotsu wo azuke temoiidesuka.
-- kanji: 通路側の席をお願いします。
-  hiragana: つうろがわのせきをおねがいします。
-  english: An aisle seat, please.
-  romaji: tsuurogawa no seki woo negai shimasu.
-- kanji: 搭乗券を見せてください。
-  hiragana: とうじょうけんをみせてください。
-  english: Please show your boarding pass.
-  romaji: toujouken wo mise tekudasai.
-- kanji: 出発は何時ですか。
-  hiragana: しゅっぱつはなんじですか。
-  english: What time is the departure?
-  romaji: shuppatsu ha nanji desuka.
-- kanji: 窓側の席が空いていますか。
-  hiragana: まどがわのせきがあいていますか。
-  english: Is there a window seat available?
-  romaji: madogawa no seki ga ai teimasuka.
-- kanji: 荷物を預かりました。
-  hiragana: にもつをあずかりました。
-  english: I have checked your luggage.
-  romaji: nimotsu wo azuka rimashita.
-- kanji: 窓側の席を希望します。
-  hiragana: まどがわのせきをきぼうします。
-  english: I request a window seat.
-  romaji: madogawa no seki wo kibou shimasu.
-- kanji: 搭乗券はどこですか。
-  hiragana: とうじょうけんはどこですか。
-  english: Where is the boarding pass?
-  romaji: toujouken hadokodesuka.
-- kanji: 空港へ行きます。
-  hiragana: くうこうへいきます。
-  english: I am going to the airport.
-  romaji: kuukou he iki masu.
-activities:
-- id: n4-12-window-builder
-  type: sentence_builder
-  prompt: Build_ Could you give me a window seat?
-  target:
-    kanji: 窓側の席にしてもらえますか。
+  - kanji: 窓側の席にしてもらえますか。
     hiragana: まどがわのせきにしてもらえますか。
     english: Could you give me a window seat?
-    romaji: madogawa no seki nishitemoraemasuka.
-  tokens:
-  - id: n4-12-win-1
-    line:
-      kanji: 窓側の
-      hiragana: まどがわの
-      english: window side
-      romaji: madogawa no
-  - id: n4-12-win-2
-    line:
-      kanji: 席に
-      hiragana: せきに
-      english: seat (to)
-      romaji: seki ni
-  - id: n4-12-win-3
-    line:
-      kanji: して
-      hiragana: して
-      english: doing
-      romaji: shite
-  - id: n4-12-win-4
-    line:
-      kanji: もらえますか。
-      hiragana: もらえますか。
-      english: can I receive?
-      romaji: moraemasuka.
-  - id: n4-12-win-x
-    line:
-      kanji: ください。
-      hiragana: ください。
-      english: please.
-      romaji: kudasai.
-  solutionTokenIds:
-  - n4-12-win-1
-  - n4-12-win-2
-  - n4-12-win-3
-  - n4-12-win-4
-  feedback: Correct!
-- id: n4-12-aisle-builder
-  type: sentence_builder
-  prompt: Build_ An aisle seat, please.
-  target:
-    kanji: 通路側の席をお願いします。
-    hiragana: つうろがわのせきをおねがいします。
-    english: An aisle seat, please.
-    romaji: tsuurogawa no seki woo negai shimasu.
-  tokens:
-  - id: n4-12-ais-1
-    line:
-      kanji: 通路側の
-      hiragana: つうろがわの
-      english: aisle side
-      romaji: tsuurogawa no
-  - id: n4-12-ais-2
-    line:
-      kanji: 席を
-      hiragana: せきを
-      english: seat (object)
-      romaji: seki wo
-  - id: n4-12-ais-3
-    line:
-      kanji: お願いします。
-      hiragana: おねがいします。
-      english: please.
-      romaji: o negai shimasu.
-  - id: n4-12-ais-x
-    line:
-      kanji: ください。
-      hiragana: ください。
-      english: please.
-      romaji: kudasai.
-  solutionTokenIds:
-  - n4-12-ais-1
-  - n4-12-ais-2
-  - n4-12-ais-3
-  feedback: Good!
-- id: n4-12-boarding-particle
-  type: particle_sniper
-  prompt: 'Choose the particle: Please show [ ] your boarding pass.'
-  target:
-    kanji: 搭乗券を見せてください。
-    hiragana: とうじょうけんをみせてください。
-    english: Please show your boarding pass.
-    romaji: toujouken wo mise tekudasai.
-  beforeGap:
-    kanji: 搭乗券を
-    hiragana: とうじょうけんを
-    english: boarding pass (object)
-    romaji: toujouken wo
-  afterGap:
-    kanji: 見せてください。
-    hiragana: みせてください。
-    english: please show.
-    romaji: mise tekudasai.
-  choices:
-  - particle: を
     romaji: tbd
-    isCorrect: true
-    explanation: を marks the object.
-    id: n4-12-bd-p-0
-    feedback: N/A
-  - particle: が
-    romaji: tbd
-    isCorrect: false
-    explanation: が marks the subject.
-    id: n4-12-bd-p-1
-    feedback: N/A
-  - particle: に
-    romaji: tbd
-    isCorrect: false
-    explanation: に marks destination/time.
-    id: n4-12-bd-p-2
-    feedback: N/A
-- id: n4-12-luggage-choice
-  type: multiple_choice
-  prompt: Which is the correct way to ask to check your luggage?
-  listeningCue:
-    kanji: 荷物を預けてもいいですか。
+  - kanji: 荷物を預けてもいいですか。
     hiragana: にもつをあずけてもいいですか。
     english: May I check my luggage?
-    romaji: nimotsu wo azuke temoiidesuka.
-  options:
-  - id: n4-12-lug-c-0
-    choice:
-      kanji: 荷物を預けてもいいですか。
-      hiragana: にもつをあずけてもいいですか。
-      english: May I check my luggage?
-      romaji: nimotsu wo azuke temoiidesuka.
-    isCorrect: true
-    feedback: Correct!
-  - id: n4-12-lug-c-1
-    choice:
-      kanji: 荷物を預けますか。
-      hiragana: にもつをあずけますか。
-      english: Will you check the luggage?
-      romaji: nimotsu wo azuke masuka.
-    isCorrect: false
-    feedback: This is asking if the other person will check it, not asking permission.
-  - id: n4-12-lug-c-2
-    choice:
-      kanji: 荷物が預けてもいいですか。
-      hiragana: にもつがあずけてもいいですか。
-      english: May the luggage check? (incorrect grammar)
-      romaji: nimotsu ga azuke temoiidesuka.
-    isCorrect: false
-    feedback: Grammatically incorrect.
-- id: n4-12-seat-builder
-  type: sentence_builder
-  prompt: Build_ Is there a window seat available?
-  target:
-    kanji: 窓側の席が空いていますか。
-    hiragana: まどがわのせきがあいていますか。
-    english: Is there a window seat available?
-    romaji: madogawa no seki ga ai teimasuka.
-  tokens:
-  - id: n4-12-st-1
-    line:
-      kanji: 窓側の
-      hiragana: まどがわの
-      english: window side
-      romaji: madogawa no
-  - id: n4-12-st-2
-    line:
-      kanji: 席が
-      hiragana: せきが
-      english: seat (subject)
-      romaji: seki ga
-  - id: n4-12-st-3
-    line:
-      kanji: 空いていますか。
-      hiragana: あいていますか。
-      english: is open/available?
-      romaji: ai teimasuka.
-  - id: n4-12-st-x
-    line:
-      kanji: ありますか。
-      hiragana: ありますか。
-      english: is there?
-      romaji: arimasuka.
-  solutionTokenIds:
-  - n4-12-st-1
-  - n4-12-st-2
-  - n4-12-st-3
-  feedback: Nice!
-- id: n4-12-departure-choice
-  type: multiple_choice
-  prompt: Which is the correct question for 'What time is the departure?'
-  listeningCue:
-    kanji: 出発は何時ですか。
-    hiragana: しゅっぱつはなんじですか。
-    english: What time is the departure?
-    romaji: shuppatsu ha nanji desuka.
-  options:
-  - id: n4-12-dp-c-0
-    choice:
-      kanji: 出発は何時ですか。
-      hiragana: しゅっぱつはなんじですか。
-      english: What time is the departure?
-      romaji: shuppatsu ha nanji desuka.
-    isCorrect: true
-    feedback: Correct!
-  - id: n4-12-dp-c-1
-    choice:
-      kanji: 何時に出発しますか。
-      hiragana: なんじにしゅっぱつしますか。
-      english: At what time will you depart?
-      romaji: nanji ni shuppatsu shimasuka.
-    isCorrect: false
-    feedback: While correct, it's not the exact question asked.
-  - id: n4-12-dp-c-2
-    choice:
-      kanji: 出発はいつですか。
-      hiragana: しゅっぱつはいつですか。
-      english: When is the departure?
-      romaji: shuppatsu haitsudesuka.
-    isCorrect: false
-    feedback: This asks for the date/time generally, not specifically "what time".
-- id: n4-12-aisle-particle
-  type: particle_sniper
-  prompt: 'Choose the particle: An aisle seat [ ] please.'
-  target:
-    kanji: 通路側の席をお願いします。
+    romaji: tbd
+  - kanji: 通路側の席をお願いします。
     hiragana: つうろがわのせきをおねがいします。
     english: An aisle seat, please.
-    romaji: tsuurogawa no seki woo negai shimasu.
-  beforeGap:
-    kanji: 通路側の席
-    hiragana: つうろがわのせき
-    english: aisle side seat
-    romaji: tsuurogawa no seki
-  afterGap:
-    kanji: お願いします。
-    hiragana: おねがいします。
-    english: please.
-    romaji: o negai shimasu.
-  choices:
-  - particle: を
     romaji: tbd
-    isCorrect: true
-    explanation: を marks the object of the request.
-    id: n4-12-as-p-0
-    feedback: N/A
-  - particle: が
-    romaji: tbd
-    isCorrect: false
-    explanation: が marks the subject.
-    id: n4-12-as-p-1
-    feedback: N/A
-  - particle: に
-    romaji: tbd
-    isCorrect: false
-    explanation: に marks destination/time.
-    id: n4-12-as-p-2
-    feedback: N/A
-- id: n4-12-window-choice
-  type: multiple_choice
-  prompt: Which phrase means 'I request a window seat'?
-  listeningCue:
-    kanji: 窓側の席を希望します。
-    hiragana: まどがわのせきをきぼうします。
-    english: I request a window seat.
-    romaji: madogawa no seki wo kibou shimasu.
-  options:
-  - id: n4-12-wd-c-0
-    choice:
-      kanji: 窓側の席を希望します。
-      hiragana: まどがわのせきをきぼうします。
-      english: I request a window seat.
-      romaji: madogawa no seki wo kibou shimasu.
-    isCorrect: true
-    feedback: Correct!
-  - id: n4-12-wd-c-1
-    choice:
-      kanji: 窓側の席がほしいです。
-      hiragana: まどがわのせきがほしいです。
-      english: I want a window seat.
-      romaji: madogawa no seki gahoshiidesu.
-    isCorrect: false
-    feedback: This is a bit more direct/personal than 'kibou shimasu' in a formal
-      setting.
-  - id: n4-12-wd-c-2
-    choice:
-      kanji: 窓側の席があります。
-      hiragana: まどがわのせきがあります。
-      english: There is a window seat.
-      romaji: madogawa no seki gaarimasu.
-    isCorrect: false
-    feedback: This is a statement of existence.
-- id: n4-12-boarding-builder
-  type: sentence_builder
-  prompt: Build_ Please show your boarding pass.
-  target:
-    kanji: 搭乗券を見せてください。
+  - kanji: 搭乗券を見せてください。
     hiragana: とうじょうけんをみせてください。
     english: Please show your boarding pass.
-    romaji: toujouken wo mise tekudasai.
-  tokens:
-  - id: n4-12-bd-1
-    line:
+    romaji: tbd
+  - kanji: 出発は何時ですか。
+    hiragana: しゅっぱつはなんじですか。
+    english: What time is the departure?
+    romaji: tbd
+  - kanji: 窓側の席が空いていますか。
+    hiragana: まどがわのせきがあいていますか。
+    english: Is there a window seat available?
+    romaji: tbd
+  - kanji: 荷物を預かりました。
+    hiragana: にもつをあずかりました。
+    english: I have checked your luggage.
+    romaji: tbd
+  - kanji: 窓側の席を希望します。
+    hiragana: まどがわのせきをきぼうします。
+    english: I request a window seat.
+    romaji: tbd
+  - kanji: 搭乗券はどこですか。
+    hiragana: とうじょうけんはどこですか。
+    english: Where is the boarding pass?
+    romaji: tbd
+  - kanji: 空港へ行きます。
+    hiragana: くうこうへいきます。
+    english: I am going to the airport.
+    romaji: tbd
+activities:
+  - id: n4-12-window-builder
+    type: sentence_builder
+    prompt: Build_ Could you give me a window seat?
+    target:
+      kanji: 窓側の席にしてもらえますか。
+      hiragana: まどがわのせきにしてもらえますか。
+      english: Could you give me a window seat?
+      romaji: tbd
+    tokens:
+      - id: n4-12-win-1
+        line:
+          kanji: 窓側の
+          hiragana: まどがわの
+          english: window side
+          romaji: tbd
+      - id: n4-12-win-2
+        line:
+          kanji: 席に
+          hiragana: せきに
+          english: seat (to)
+          romaji: tbd
+      - id: n4-12-win-3
+        line:
+          kanji: して
+          hiragana: して
+          english: doing
+          romaji: tbd
+      - id: n4-12-win-4
+        line:
+          kanji: もらえますか。
+          hiragana: もらえますか。
+          english: can I receive?
+          romaji: tbd
+      - id: n4-12-win-x
+        line:
+          kanji: ください。
+          hiragana: ください。
+          english: please.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-12-win-1
+      - n4-12-win-2
+      - n4-12-win-3
+      - n4-12-win-4
+    feedback: Correct!
+  - id: n4-12-aisle-builder
+    type: sentence_builder
+    prompt: Build_ An aisle seat, please.
+    target:
+      kanji: 通路側の席をお願いします。
+      hiragana: つうろがわのせきをおねがいします。
+      english: An aisle seat, please.
+      romaji: tbd
+    tokens:
+      - id: n4-12-ais-1
+        line:
+          kanji: 通路側の
+          hiragana: つうろがわの
+          english: aisle side
+          romaji: tbd
+      - id: n4-12-ais-2
+        line:
+          kanji: 席を
+          hiragana: せきを
+          english: seat (object)
+          romaji: tbd
+      - id: n4-12-ais-3
+        line:
+          kanji: お願いします。
+          hiragana: おねがいします。
+          english: please.
+          romaji: tbd
+      - id: n4-12-ais-x
+        line:
+          kanji: ください。
+          hiragana: ください。
+          english: please.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-12-ais-1
+      - n4-12-ais-2
+      - n4-12-ais-3
+    feedback: Good!
+  - id: n4-12-boarding-particle
+    type: particle_sniper
+    prompt: "Choose the particle: Please show [ ] your boarding pass."
+    target:
+      kanji: 搭乗券を見せてください。
+      hiragana: とうじょうけんをみせてください。
+      english: Please show your boarding pass.
+      romaji: tbd
+    beforeGap:
       kanji: 搭乗券を
       hiragana: とうじょうけんを
       english: boarding pass (object)
-      romaji: toujouken wo
-  - id: n4-12-bd-2
-    line:
-      kanji: 見せて
-      hiragana: みせて
-      english: showing
-      romaji: mise te
-  - id: n4-12-bd-3
-    line:
-      kanji: ください。
-      hiragana: ください。
+      romaji: tbd
+    afterGap:
+      kanji: 見せてください。
+      hiragana: みせてください。
+      english: please show.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: tbd
+        isCorrect: true
+        explanation: を marks the object.
+        id: n4-12-bd-p-0
+        feedback: N/A
+      - particle: が
+        romaji: tbd
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n4-12-bd-p-1
+        feedback: N/A
+      - particle: に
+        romaji: tbd
+        isCorrect: false
+        explanation: に marks destination/time.
+        id: n4-12-bd-p-2
+        feedback: N/A
+  - id: n4-12-luggage-choice
+    type: multiple_choice
+    prompt: Which is the correct way to ask to check your luggage?
+    listeningCue:
+      kanji: 荷物を預けてもいいですか。
+      hiragana: にもつをあずけてもいいですか。
+      english: May I check my luggage?
+      romaji: tbd
+    options:
+      - id: n4-12-lug-c-0
+        choice:
+          kanji: 荷物を預けてもいいですか。
+          hiragana: にもつをあずけてもいいですか。
+          english: May I check my luggage?
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-12-lug-c-1
+        choice:
+          kanji: 荷物を預けますか。
+          hiragana: にもつをあずけますか。
+          english: Will you check the luggage?
+          romaji: tbd
+        isCorrect: false
+        feedback: This is asking if the other person will check it, not asking
+          permission.
+      - id: n4-12-lug-c-2
+        choice:
+          kanji: 荷物が預けてもいいですか。
+          hiragana: にもつがあずけてもいいですか。
+          english: May the luggage check? (incorrect grammar)
+          romaji: tbd
+        isCorrect: false
+        feedback: Grammatically incorrect.
+  - id: n4-12-seat-builder
+    type: sentence_builder
+    prompt: Build_ Is there a window seat available?
+    target:
+      kanji: 窓側の席が空いていますか。
+      hiragana: まどがわのせきがあいていますか。
+      english: Is there a window seat available?
+      romaji: tbd
+    tokens:
+      - id: n4-12-st-1
+        line:
+          kanji: 窓側の
+          hiragana: まどがわの
+          english: window side
+          romaji: tbd
+      - id: n4-12-st-2
+        line:
+          kanji: 席が
+          hiragana: せきが
+          english: seat (subject)
+          romaji: tbd
+      - id: n4-12-st-3
+        line:
+          kanji: 空いていますか。
+          hiragana: あいていますか。
+          english: is open/available?
+          romaji: tbd
+      - id: n4-12-st-x
+        line:
+          kanji: ありますか。
+          hiragana: ありますか。
+          english: is there?
+          romaji: tbd
+    solutionTokenIds:
+      - n4-12-st-1
+      - n4-12-st-2
+      - n4-12-st-3
+    feedback: Nice!
+  - id: n4-12-departure-choice
+    type: multiple_choice
+    prompt: Which is the correct question for 'What time is the departure?'
+    listeningCue:
+      kanji: 出発は何時ですか。
+      hiragana: しゅっぱつはなんじですか。
+      english: What time is the departure?
+      romaji: tbd
+    options:
+      - id: n4-12-dp-c-0
+        choice:
+          kanji: 出発は何時ですか。
+          hiragana: しゅっぱつはなんじですか。
+          english: What time is the departure?
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-12-dp-c-1
+        choice:
+          kanji: 何時に出発しますか。
+          hiragana: なんじにしゅっぱつしますか。
+          english: At what time will you depart?
+          romaji: tbd
+        isCorrect: false
+        feedback: While correct, it's not the exact question asked.
+      - id: n4-12-dp-c-2
+        choice:
+          kanji: 出発はいつですか。
+          hiragana: しゅっぱつはいつですか。
+          english: When is the departure?
+          romaji: tbd
+        isCorrect: false
+        feedback: This asks for the date/time generally, not specifically "what time".
+  - id: n4-12-aisle-particle
+    type: particle_sniper
+    prompt: "Choose the particle: An aisle seat [ ] please."
+    target:
+      kanji: 通路側の席をお願いします。
+      hiragana: つうろがわのせきをおねがいします。
+      english: An aisle seat, please.
+      romaji: tbd
+    beforeGap:
+      kanji: 通路側の席
+      hiragana: つうろがわのせき
+      english: aisle side seat
+      romaji: tbd
+    afterGap:
+      kanji: お願いします。
+      hiragana: おねがいします。
       english: please.
-      romaji: kudasai.
-  - id: n4-12-bd-x
-    line:
-      kanji: 見せます。
-      hiragana: みせます。
-      english: will show.
-      romaji: mise masu.
-  solutionTokenIds:
-  - n4-12-bd-1
-  - n4-12-bd-2
-  - n4-12-bd-3
-  feedback: Correct!
-- id: n4-12-airport-choice
-  type: multiple_choice
-  prompt: Which sentence means 'I am going to the airport'?
-  listeningCue:
-    kanji: 空港へ行きます。
-    hiragana: くうこうへいきます。
-    english: I am going to the airport.
-    romaji: kuukou he iki masu.
-  options:
-  - id: n4-12-ap-c-0
-    choice:
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: tbd
+        isCorrect: true
+        explanation: を marks the object of the request.
+        id: n4-12-as-p-0
+        feedback: N/A
+      - particle: が
+        romaji: tbd
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n4-12-as-p-1
+        feedback: N/A
+      - particle: に
+        romaji: tbd
+        isCorrect: false
+        explanation: に marks destination/time.
+        id: n4-12-as-p-2
+        feedback: N/A
+  - id: n4-12-window-choice
+    type: multiple_choice
+    prompt: Which phrase means 'I request a window seat'?
+    listeningCue:
+      kanji: 窓側の席を希望します。
+      hiragana: まどがわのせきをきぼうします。
+      english: I request a window seat.
+      romaji: tbd
+    options:
+      - id: n4-12-wd-c-0
+        choice:
+          kanji: 窓側の席を希望します。
+          hiragana: まどがわのせきをきぼうします。
+          english: I request a window seat.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-12-wd-c-1
+        choice:
+          kanji: 窓側の席がほしいです。
+          hiragana: まどがわのせきがほしいです。
+          english: I want a window seat.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a bit more direct/personal than 'kibou shimasu' in a formal
+          setting.
+      - id: n4-12-wd-c-2
+        choice:
+          kanji: 窓側の席があります。
+          hiragana: まどがわのせきがあります。
+          english: There is a window seat.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a statement of existence.
+  - id: n4-12-boarding-builder
+    type: sentence_builder
+    prompt: Build_ Please show your boarding pass.
+    target:
+      kanji: 搭乗券を見せてください。
+      hiragana: とうじょうけんをみせてください。
+      english: Please show your boarding pass.
+      romaji: tbd
+    tokens:
+      - id: n4-12-bd-1
+        line:
+          kanji: 搭乗券を
+          hiragana: とうじょうけんを
+          english: boarding pass (object)
+          romaji: tbd
+      - id: n4-12-bd-2
+        line:
+          kanji: 見せて
+          hiragana: みせて
+          english: showing
+          romaji: tbd
+      - id: n4-12-bd-3
+        line:
+          kanji: ください。
+          hiragana: ください。
+          english: please.
+          romaji: tbd
+      - id: n4-12-bd-x
+        line:
+          kanji: 見せます。
+          hiragana: みせます。
+          english: will show.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-12-bd-1
+      - n4-12-bd-2
+      - n4-12-bd-3
+    feedback: Correct!
+  - id: n4-12-airport-choice
+    type: multiple_choice
+    prompt: Which sentence means 'I am going to the airport'?
+    listeningCue:
       kanji: 空港へ行きます。
       hiragana: くうこうへいきます。
       english: I am going to the airport.
-      romaji: kuukou he iki masu.
-    isCorrect: true
-    feedback: Correct!
-  - id: n4-12-ap-c-1
-    choice:
-      kanji: 空港にいます。
-      hiragana: くうこうにいます。
-      english: I am at the airport.
-      romaji: kuukou niimasu.
-    isCorrect: false
-    feedback: This means you are already there.
-  - id: n4-12-ap-c-2
-    choice:
-      kanji: 空港へ行きました。
-      hiragana: くうこうへいきました。
-      english: I went to the airport.
-      romaji: kuukou he iki mashita.
-    isCorrect: false
-    feedback: This is past tense.
+      romaji: tbd
+    options:
+      - id: n4-12-ap-c-0
+        choice:
+          kanji: 空港へ行きます。
+          hiragana: くうこうへいきます。
+          english: I am going to the airport.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-12-ap-c-1
+        choice:
+          kanji: 空港にいます。
+          hiragana: くうこうにいます。
+          english: I am at the airport.
+          romaji: tbd
+        isCorrect: false
+        feedback: This means you are already there.
+      - id: n4-12-ap-c-2
+        choice:
+          kanji: 空港へ行きました。
+          hiragana: くうこうへいきました。
+          english: I went to the airport.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is past tense.

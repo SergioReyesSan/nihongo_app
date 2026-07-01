@@ -1,485 +1,490 @@
 id: N3-03
 level: N3
 title: Clinical Assessment & Medical Consultations (病院での診察)
-scenario: You are at a clinic or hospital to explain your symptoms to a doctor and
-  receive a diagnosis or treatment.
+scenario: You are at a clinic or hospital to explain your symptoms to a doctor
+  and receive a diagnosis or treatment.
 canDoStatements:
-- Describe physical symptoms (e.g., pain, fever, nausea, etc.).
-- Explain the duration and onset of the illness.
-- Understand medical instructions and prescriptions.
-culturalNotes: In Japanese clinics, you often fill out a medical questionnaire (問診票
-  - monshinhyou) before seeing the doctor.
+  - Describe physical symptoms (e.g., pain, fever, nausea, etc.).
+  - Explain the duration and onset of the illness.
+  - Understand medical instructions and prescriptions.
+culturalNotes: In Japanese clinics, you often fill out a medical questionnaire
+  (問診票 - monshinhyou) before seeing the doctor.
 grammarDetails:
-- pattern: ～みたいだ
-  meaning: Indicates that something looks like or seems like something else.
-  example:
-    kanji: 風邪みたいです。
-    hiragana: かぜみたいです。
-    romaji: kaze mitaidesu.
-    english: It seems like a cold.
-- pattern: ～すぎる
-  meaning: Indicates that an action or state is excessive.
-  example:
-    kanji: 薬を飲みすぎました。
-    hiragana: くすりをのみすぎました。
-    romaji: kusuri wo nomi sugimashita.
-    english: I took too much medicine.
-- pattern: ～なければならない
-  meaning: Indicates necessity or obligation.
-  example:
-    kanji: 今日は病院へ行かなければならない。
-    hiragana: きょうはびょういんへいかなければならない。
-    romaji: konnichiha byouin he ika nakerebanaranai.
-    english: I must go to the hospital today.
+  - pattern: ～みたいだ
+    meaning: Indicates that something looks like or seems like something else.
+    example:
+      kanji: 風邪みたいです。
+      hiragana: かぜみたいです。
+      english: It seems like a cold.
+      romaji: tbd
+  - pattern: ～すぎる
+    meaning: Indicates that an action or state is excessive.
+    example:
+      kanji: 薬を飲みすぎました。
+      hiragana: くすりをのみすぎました。
+      english: I took too much medicine.
+      romaji: tbd
+  - pattern: ～なければならない
+    meaning: Indicates necessity or obligation.
+    example:
+      kanji: 今日は病院へ行かなければならない。
+      hiragana: きょうはびょういんへいかなければならない。
+      english: I must go to the hospital today.
+      romaji: tbd
 grammarPoints:
-- ～みたいだ
-- ～すぎる
-- ～なければならない
+  - ～みたいだ
+  - ～すぎる
+  - ～なければならない
 vocabulary:
-- kanji: 症状
-  hiragana: しょうじょう
-  romaji: shoujou
-  english: symptoms
-- kanji: 診察
-  hiragana: しんさつ
-  romaji: shinsatsu
-  english: medical examination
-- kanji: 処方箋
-  hiragana: しょほうせん
-  romaji: shohousen
-  english: prescription
-- kanji: 痛み
-  hiragana: いたみ
-  romaji: itami
-  english: pain
-- kanji: 発熱
-  hiragana: はつねつ
-  romaji: hatsunetsu
-  english: fever
-- kanji: 吐き気
-  hiragana: はきけ
-  romaji: hakike
-  english: nausea
-- kanji: 薬
-  hiragana: くすり
-  romaji: kusuri
-  english: medicine
-- kanji: 検査
-  hiragana: けんさ
-  romaji: kensa
-  english: test/exam
-- kanji: 病院
-  hiragana: びょういん
-  romaji: byouin
-  english: hospital
-- kanji: 待ち時間
-  hiragana: まちじかん
-  romaji: machijikan
-  english: waiting time
-practiceLines:
-- kanji: お腹が痛いです。
-  hiragana: おなかがいたいです。
-  romaji: o hara ga itai desu.
-  english: My stomach hurts.
-- kanji: 熱があります。
-  hiragana: ねつがあります。
-  romaji: netsu gaarimasu.
-  english: I have a fever.
-- kanji: 吐き気がします。
-  hiragana: はきけがします。
-  romaji: hakike gashimasu.
-  english: I feel nauseous.
-- kanji: 薬を飲んでください。
-  hiragana: くすりをのんでください。
-  romaji: kusuri wo non dekudasai.
-  english: Please take the medicine.
-- kanji: 診察券はありますか。
-  hiragana: しんさつけんはありますか。
-  romaji: shinsatsu ken haarimasuka.
-  english: Do you have your patient card?
-- kanji: 症状を教えてください。
-  hiragana: しょうじょうをおしえてください。
-  romaji: shoujou wo oshie tekudasai.
-  english: Please tell me your symptoms.
-- kanji: 検査が必要です。
-  hiragana: けんさが必要です。
-  romaji: kensa ga hitsuyou desu.
-  english: A test is necessary.
-- kanji: 処方箋をもらえますか。
-  hiragana: しょほうせんをもらえますか。
-  romaji: shohousen womoraemasuka.
-  english: Can I get a prescription?
-- kanji: 喉が痛いです。
-  hiragana: のどがいたいです。
-  romaji: nodo ga itai desu.
-  english: My throat hurts.
-- kanji: 頭が痛くて、眠れません。
-  hiragana: あたまがいたくて、ねむれません。
-  romaji: atama ga itaku te , nemure masen.
-  english: My head hurts and I cannot sleep.
-activities:
-- id: n3-03-nausea-mc
-  type: multiple_choice
-  prompt: Choose the correct sentence for (I feel nauseous).
-  options:
-  - id: opt-1
-    choice:
-      kanji: 吐き気がします。
-      hiragana: はきけがします。
-      romaji: hakike gashimasu.
-      english: I feel nauseous.
-    isCorrect: true
-    feedback: Correct.
-  - id: opt-2
-    choice:
-      kanji: 吐き気です。
-      hiragana: はきけです。
-      romaji: hakike desu.
-      english: It is nausea.
-    isCorrect: false
-    feedback: Unnatural.
-  - id: opt-3
-    choice:
-      kanji: 吐き気があります。
-      hiragana: はきけがあります。
-      romaji: hakike gaarimasu.
-      english: There is nausea.
-    isCorrect: false
-    feedback: Usually expressed as 吐き気がする.
-  choices:
-  - opt-1
-  - opt-2
-  - opt-3
-- id: n3-03-cold-sb
-  type: sentence_builder
-  prompt: Build a sentence meaning (It looks like a cold).
-  target:
-    kanji: 風邪みたいです。
-    hiragana: かぜみたいです。
-    romaji: kaze mitaidesu.
-    english: It looks like a cold.
-  tokens:
-  - kanji: 風邪
-    hiragana: かぜ
-    romaji: kaze
-    english: cold
-  - kanji: みたいです。
-    hiragana: みたいです。
-    romaji: mitaidesu.
-    english: looks like.
-  correctOrder:
-  - 0
-  - 1
-  solutionTokenIds:
-  - 0
-  - 1
-  feedback: Correct.
-- id: n3-03-medicine-ps
-  type: particle_sniper
-  prompt: Choose the correct particle (Medicine [gap] take).
-  target:
-    kanji: 薬を飲みます。
-    hiragana: くすりをのみます。
-    romaji: kusuri wo nomimasu.
-    english: Take medicine.
-  beforeGap:
-    kanji: 薬
-    hiragana: くすり
-    romaji: kusuri
-    english: medicine
-  afterGap:
-    kanji: 飲みます。
-    hiragana: のみます。
-    romaji: nomimasu.
-    english: take
-  choices:
-  - id: opt-wo
-    particle: を
-    romaji: wo
-    isCorrect: true
-    explanation: を marks the direct object.
-    feedback: Correct.
-  - id: opt-ga
-    particle: が
-    romaji: ga
-    isCorrect: false
-    explanation: が marks the subject.
-    feedback: Incorrect.
-  - id: opt-ni
-    particle: に
-    romaji: ni
-    isCorrect: false
-    explanation: に marks a destination or time.
-    feedback: Incorrect.
-- id: n3-03-symptoms-dialogue
-  type: dialogue_branch
-  prompt: Describe your symptoms to a doctor.
-  openingNodeId: node-start
-  nodes:
-  - id: node-start
-    speaker: You
-    line:
-      kanji: どのような症状がありますか。
-      hiragana: どのようなしょうじょうがありますか。
-      romaji: donoyouna shoujou gaarimasuka.
-      english: What symptoms do you have?
-    choices:
-    - id: choice-correct
-      response:
-        kanji: 昨日から熱があって、喉が痛いです。
-        hiragana: きのうからねつがあって、のどがいたいです。
-        romaji: kinou kara netsu gaatte , nodo ga itai desu.
-        english: I've had a fever since yesterday and my throat hurts.
-      feedback: Natural medical response.
-      nextNodeId: node-end
-      scoreModifier:
-        hearts: 1
-        xp: 15
-    - id: choice-wrong
-      response:
-        kanji: わかりました。喉が痛いです。
-        hiragana: わかりました。のどがいたいです。
-        romaji: wakarimashita. nodo ga itai desu.
-        english: I understand. My throat hurts.
-      feedback: Unnatural repetition.
-      nextNodeId: node-end
-      scoreModifier:
-        hearts: 1
-        xp: 5
-  - id: node-end
-    speaker: Doctor
-    line:
-      kanji: わかりました。一度検査しましょう。
-      hiragana: わかりました。いちどけんさしましょう。
-      romaji: wakarimashita. ichido kensa shimashou.
-      english: I understand. Let's do a test once.
-    choices: []
-- id: n3-03-prescription-matrix
-  type: reading_matrix
-  prompt: Match the term to its definition.
-  passage:
-  - kanji: 薬を飲むための紙です。
-    hiragana: くすりをのむためのかみです。
-    romaji: kusuri wo nomu tameno kami desu.
-    english: A paper for taking medicine.
-  - kanji: 体の状態を確認する診察です。
-    hiragana: からだのじょうたいをかくにんするしんさつです。
-    romaji: karada no joutai wo kakuninsu ru shinsatsu desu.
-    english: An examination to check the body's condition.
-  questions:
-  - id: q-prescription
-    line:
-      kanji: 処方箋
-      hiragana: しょほうせん
-      romaji: shohousen
-      english: prescription
-    prompt: Which definition matches this term?
-    options:
-    - id: opt1
-      choice:
-        kanji: 薬を飲むための紙です。
-        hiragana: くすりをのむためのかみです。
-        romaji: kusuri wo nomu tameno kami desu.
-        english: A paper for taking medicine.
-      isCorrect: true
-      feedback: Correct.
-    - id: opt2
-      choice:
-        kanji: 体の状態を確認する診察です。
-        hiragana: からだのじょうたいをかくにんするしんさつです。
-        romaji: karada no joutai wo kakuninsu ru shinsatsu desu.
-        english: An examination to check the body's condition.
-      isCorrect: false
-      feedback: Incorrect.
-  - id: q-examination
-    line:
-      kanji: 診察
-      hiragana: しんさつ
-      romaji: shinsatsu
-      english: examination
-    prompt: Which definition matches this term?
-    options:
-    - id: opt1
-      choice:
-        kanji: 薬を飲むための紙です。
-        hiragana: くすりをのむためのかみです。
-        romaji: kusuri wo nomu tameno kami desu.
-        english: A paper for taking medicine.
-      isCorrect: false
-      feedback: Incorrect.
-    - id: opt2
-      choice:
-        kanji: 体の状態を確認する診察です。
-        hiragana: からだのじょうたいをかくにんするしんさつです。
-        romaji: karada no joutai wo kakuninsu ru shinsatsu desu.
-        english: An examination to check the body's condition.
-      isCorrect: true
-      feedback: Correct.
-- id: n3-03-too-much-mc
-  type: multiple_choice
-  prompt: Which sentence means (I ate too much)?
-  options:
-  - id: opt-1
-    choice:
-      kanji: 食べすぎました。
-      hiragana: たべすぎました。
-      romaji: tabe sugimashita.
-      english: I ate too much.
-    isCorrect: true
-    feedback: Correct. Verb stem + すぎる.
-  - id: opt-2
-    choice:
-      kanji: 食べましたすぎる。
-      hiragana: たべましたすぎる。
-      romaji: tabe mashitasugiru.
-      english: Ate too much (incorrect grammar).
-    isCorrect: false
-    feedback: Incorrect grammar.
-  - id: opt-3
-    choice:
-      kanji: 食べすぎです。
-      hiragana: たべすぎです。
-      romaji: tabe sugidesu.
-      english: It is eating too much.
-    isCorrect: false
-    feedback: Less natural for "I ate too much".
-  choices:
-  - opt-1
-  - opt-2
-  - opt-3
-- id: n3-03-must-sb
-  type: sentence_builder
-  prompt: Build a sentence meaning (I must go to the hospital).
-  target:
-    kanji: 病院へ行かなければならない。
-    hiragana: びょういんへいかなければならない。
-    romaji: byouin he ika nakerebanaranai.
-    english: I must go to the hospital.
-  tokens:
-  - kanji: 病院へ
-    hiragana: びょういんへ
-    romaji: byouin he
-    english: to the hospital
-  - kanji: 行かなければならない
-    hiragana: いかなければならない
-    romaji: ika nakerebanaranai
-    english: must go
-  correctOrder:
-  - 0
-  - 1
-  solutionTokenIds:
-  - 0
-  - 1
-  feedback: Correct.
-- id: n3-03-symptom-desc-ps
-  type: particle_sniper
-  prompt: Choose the correct particle (Explanation [gap] symptoms).
-  target:
-    kanji: 症状の説明をします。
-    hiragana: しょうじょうのせつめいをします。
-    romaji: shoujou no setsume wo shimasu.
-    english: Explain the symptoms.
-  beforeGap:
-    kanji: 症状
+  - kanji: 症状
     hiragana: しょうじょう
-    romaji: shoujou
     english: symptoms
-  afterGap:
-    kanji: の説明をします。
-    hiragana: のせつめいをします。
-    romaji: no setsume wo shimasu.
-    english: explain
-  choices:
-  - id: opt-no
-    particle: の
-    romaji: 'no'
-    isCorrect: true
-    explanation: の connects two nouns.
-    feedback: Correct.
-  - id: opt-wo
-    particle: を
-    romaji: wo
-    isCorrect: false
-    explanation: を is for direct objects.
-    feedback: Incorrect.
-  - id: opt-ga
-    particle: が
-    romaji: ga
-    isCorrect: false
-    explanation: が marks the subject.
-    feedback: Incorrect.
-- id: n3-03-waiting-dialogue
-  type: dialogue_branch
-  prompt: Ask about the waiting time.
-  openingNodeId: node-start
-  nodes:
-  - id: node-start
-    speaker: You
-    line:
-      kanji: 待ち時間はどのくらいですか。
-      hiragana: まちじかんはどのくらいですか。
-      romaji: machijikan hadonokuraidesuka.
-      english: How long is the waiting time?
+    romaji: tbd
+  - kanji: 診察
+    hiragana: しんさつ
+    english: medical examination
+    romaji: tbd
+  - kanji: 処方箋
+    hiragana: しょほうせん
+    english: prescription
+    romaji: tbd
+  - kanji: 痛み
+    hiragana: いたみ
+    english: pain
+    romaji: tbd
+  - kanji: 発熱
+    hiragana: はつねつ
+    english: fever
+    romaji: tbd
+  - kanji: 吐き気
+    hiragana: はきけ
+    english: nausea
+    romaji: tbd
+  - kanji: 薬
+    hiragana: くすり
+    english: medicine
+    romaji: tbd
+  - kanji: 検査
+    hiragana: けんさ
+    english: test/exam
+    romaji: tbd
+  - kanji: 病院
+    hiragana: びょういん
+    english: hospital
+    romaji: tbd
+  - kanji: 待ち時間
+    hiragana: まちじかん
+    english: waiting time
+    romaji: tbd
+practiceLines:
+  - kanji: お腹が痛いです。
+    hiragana: おなかがいたいです。
+    english: My stomach hurts.
+    romaji: tbd
+  - kanji: 熱があります。
+    hiragana: ねつがあります。
+    english: I have a fever.
+    romaji: tbd
+  - kanji: 吐き気がします。
+    hiragana: はきけがします。
+    english: I feel nauseous.
+    romaji: tbd
+  - kanji: 薬を飲んでください。
+    hiragana: くすりをのんでください。
+    english: Please take the medicine.
+    romaji: tbd
+  - kanji: 診察券はありますか。
+    hiragana: しんさつけんはありますか。
+    english: Do you have your patient card?
+    romaji: tbd
+  - kanji: 症状を教えてください。
+    hiragana: しょうじょうをおしえてください。
+    english: Please tell me your symptoms.
+    romaji: tbd
+  - kanji: 検査が必要です。
+    hiragana: けんさが必要です。
+    english: A test is necessary.
+    romaji: tbd
+  - kanji: 処方箋をもらえますか。
+    hiragana: しょほうせんをもらえますか。
+    english: Can I get a prescription?
+    romaji: tbd
+  - kanji: 喉が痛いです。
+    hiragana: のどがいたいです。
+    english: My throat hurts.
+    romaji: tbd
+  - kanji: 頭が痛くて、眠れません。
+    hiragana: あたまがいたくて、ねむれません。
+    english: My head hurts and I cannot sleep.
+    romaji: tbd
+activities:
+  - id: n3-03-nausea-mc
+    type: multiple_choice
+    prompt: Choose the correct sentence for (I feel nauseous).
+    options:
+      - id: opt-1
+        choice:
+          kanji: 吐き気がします。
+          hiragana: はきけがします。
+          english: I feel nauseous.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct.
+      - id: opt-2
+        choice:
+          kanji: 吐き気です。
+          hiragana: はきけです。
+          english: It is nausea.
+          romaji: tbd
+        isCorrect: false
+        feedback: Unnatural.
+      - id: opt-3
+        choice:
+          kanji: 吐き気があります。
+          hiragana: はきけがあります。
+          english: There is nausea.
+          romaji: tbd
+        isCorrect: false
+        feedback: Usually expressed as 吐き気がする.
     choices:
-    - id: choice-correct
-      response:
-        kanji: わかりました。待ちます。
-        hiragana: わかりました。まちます。
-        romaji: wakarimashita. machi masu.
-        english: I understand. I will wait.
-      feedback: Natural response.
-      nextNodeId: node-end
-      scoreModifier:
-        hearts: 1
-        xp: 15
-    - id: choice-wrong
-      response:
-        kanji: わかりました。待ちません。
-        hiragana: わかりました。まちません。
-        romji: tbd
-        english: I understand. I won't wait.
-      feedback: A bit blunt.
-      nextNodeId: node-end
-      scoreModifier:
-        hearts: 1
-        xp: 5
-  - id: node-end
-    speaker: Doctor
-    line:
-      kanji: 診察まで三十分ほどお待ちください。
-      hiragana: しんさつまでさんじゅっぷんほどおまちください。
-      romaji: shinsatsu made sanjuu fun hodoo machi kudasai.
-      english: Please wait about 30 minutes until the examination.
-    choices: []
-- id: n3-03-looks-like-mc
-  type: multiple_choice
-  prompt: Which sentence means (It looks like a fever)?
-  options:
-  - id: opt-1
-    choice:
-      kanji: 熱みたいです。
-      hiragana: ねつみたいです。
-      romaji: netsu mitaidesu.
-      english: It looks like a fever.
-    isCorrect: true
+      - opt-1
+      - opt-2
+      - opt-3
+  - id: n3-03-cold-sb
+    type: sentence_builder
+    prompt: Build a sentence meaning (It looks like a cold).
+    target:
+      kanji: 風邪みたいです。
+      hiragana: かぜみたいです。
+      english: It looks like a cold.
+      romaji: tbd
+    tokens:
+      - line:
+          kanji: 風邪
+          hiragana: かぜ
+          english: cold
+          romaji: tbd
+      - line:
+          kanji: みたいです。
+          hiragana: みたいです。
+          english: looks like.
+          romaji: tbd
+    correctOrder:
+      - 0
+      - 1
+    solutionTokenIds:
+      - 0
+      - 1
     feedback: Correct.
-  - id: opt-2
-    choice:
-      kanji: 熱はみたいです。
-      hiragana: ねつはみたいです。
-      romaji: netsu hamitaidesu.
-      english: Fever is like looking.
-    isCorrect: false
-    feedback: Incorrect.
-  - id: opt-3
-    choice:
-      kanji: 熱みたいに。
-      hiragana: ねつみたいに。
-      romaji: netsu mitaini.
-      english: Like a fever.
-    isCorrect: false
-    feedback: Incomplete sentence.
-  choices:
-  - opt-1
-  - opt-2
-  - opt-3
+  - id: n3-03-medicine-ps
+    type: particle_sniper
+    prompt: Choose the correct particle (Medicine [gap] take).
+    target:
+      kanji: 薬を飲みます。
+      hiragana: くすりをのみます。
+      english: Take medicine.
+      romaji: tbd
+    beforeGap:
+      kanji: 薬
+      hiragana: くすり
+      english: medicine
+      romaji: tbd
+    afterGap:
+      kanji: 飲みます。
+      hiragana: のみます。
+      english: take
+      romaji: tbd
+    choices:
+      - id: opt-wo
+        particle: を
+        romaji: wo
+        isCorrect: true
+        explanation: を marks the direct object.
+        feedback: Correct.
+      - id: opt-ga
+        particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        feedback: Incorrect.
+      - id: opt-ni
+        particle: に
+        romaji: ni
+        isCorrect: false
+        explanation: に marks a destination or time.
+        feedback: Incorrect.
+  - id: n3-03-symptoms-dialogue
+    type: dialogue_branch
+    prompt: Describe your symptoms to a doctor.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: You
+        line:
+          kanji: どのような症状がありますか。
+          hiragana: どのようなしょうじょうがありますか。
+          romaji: donoyouna shoujou gaarimasuka.
+          english: What symptoms do you have?
+        choices:
+          - id: choice-correct
+            response:
+              kanji: 昨日から熱があって、喉が痛いです。
+              hiragana: きのうからねつがあって、のどがいたいです。
+              romaji: kinou kara netsu gaatte , nodo ga itai desu.
+              english: I've had a fever since yesterday and my throat hurts.
+            feedback: Natural medical response.
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 15
+          - id: choice-wrong
+            response:
+              kanji: わかりました。喉が痛いです。
+              hiragana: わかりました。のどがいたいです。
+              romaji: wakarimashita. nodo ga itai desu.
+              english: I understand. My throat hurts.
+            feedback: Unnatural repetition.
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 5
+      - id: node-end
+        speaker: Doctor
+        line:
+          kanji: わかりました。一度検査しましょう。
+          hiragana: わかりました。いちどけんさしましょう。
+          romaji: wakarimashita. ichido kensa shimashou.
+          english: I understand. Let's do a test once.
+        choices: []
+  - id: n3-03-prescription-matrix
+    type: reading_matrix
+    prompt: Match the term to its definition.
+    passage:
+      - kanji: 薬を飲むための紙です。
+        hiragana: くすりをのむためのかみです。
+        english: A paper for taking medicine.
+        romaji: tbd
+      - kanji: 体の状態を確認する診察です。
+        hiragana: からだのじょうたいをかくにんするしんさつです。
+        english: An examination to check the body's condition.
+        romaji: tbd
+    questions:
+      - id: q-prescription
+        line:
+          kanji: 処方箋
+          hiragana: しょほうせん
+          english: prescription
+          romaji: tbd
+        prompt: Which definition matches this term?
+        options:
+          - id: opt1
+            choice:
+              kanji: 薬を飲むための紙です。
+              hiragana: くすりをのむためのかみです。
+              english: A paper for taking medicine.
+              romaji: tbd
+            isCorrect: true
+            feedback: Correct.
+          - id: opt2
+            choice:
+              kanji: 体の状態を確認する診察です。
+              hiragana: からだのじょうたいをかくにんするしんさつです。
+              english: An examination to check the body's condition.
+              romaji: tbd
+            isCorrect: false
+            feedback: Incorrect.
+      - id: q-examination
+        line:
+          kanji: 診察
+          hiragana: しんさつ
+          english: examination
+          romaji: tbd
+        prompt: Which definition matches this term?
+        options:
+          - id: opt1
+            choice:
+              kanji: 薬を飲むための紙です。
+              hiragana: くすりをのむためのかみです。
+              english: A paper for taking medicine.
+              romaji: tbd
+            isCorrect: false
+            feedback: Incorrect.
+          - id: opt2
+            choice:
+              kanji: 体の状態を確認する診察です。
+              hiragana: からだのじょうたいをかくにんするしんさつです。
+              english: An examination to check the body's condition.
+              romaji: tbd
+            isCorrect: true
+            feedback: Correct.
+  - id: n3-03-too-much-mc
+    type: multiple_choice
+    prompt: Which sentence means (I ate too much)?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 食べすぎました。
+          hiragana: たべすぎました。
+          english: I ate too much.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct. Verb stem + すぎる.
+      - id: opt-2
+        choice:
+          kanji: 食べましたすぎる。
+          hiragana: たべましたすぎる。
+          english: Ate too much (incorrect grammar).
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect grammar.
+      - id: opt-3
+        choice:
+          kanji: 食べすぎです。
+          hiragana: たべすぎです。
+          english: It is eating too much.
+          romaji: tbd
+        isCorrect: false
+        feedback: Less natural for "I ate too much".
+    choices:
+      - opt-1
+      - opt-2
+      - opt-3
+  - id: n3-03-must-sb
+    type: sentence_builder
+    prompt: Build a sentence meaning (I must go to the hospital).
+    target:
+      kanji: 病院へ行かなければならない。
+      hiragana: びょういんへいかなければならない。
+      english: I must go to the hospital.
+      romaji: tbd
+    tokens:
+      - line:
+          kanji: 病院へ
+          hiragana: びょういんへ
+          english: to the hospital
+          romaji: tbd
+      - line:
+          kanji: 行かなければならない
+          hiragana: いかなければならない
+          english: must go
+          romaji: tbd
+    correctOrder:
+      - 0
+      - 1
+    solutionTokenIds:
+      - 0
+      - 1
+    feedback: Correct.
+  - id: n3-03-symptom-desc-ps
+    type: particle_sniper
+    prompt: Choose the correct particle (Explanation [gap] symptoms).
+    target:
+      kanji: 症状の説明をします。
+      hiragana: しょうじょうのせつめいをします。
+      english: Explain the symptoms.
+      romaji: tbd
+    beforeGap:
+      kanji: 症状
+      hiragana: しょうじょう
+      english: symptoms
+      romaji: tbd
+    afterGap:
+      kanji: の説明をします。
+      hiragana: のせつめいをします。
+      english: explain
+      romaji: tbd
+    choices:
+      - id: opt-no
+        particle: の
+        romaji: no
+        isCorrect: true
+        explanation: の connects two nouns.
+        feedback: Correct.
+      - id: opt-wo
+        particle: を
+        romaji: wo
+        isCorrect: false
+        explanation: を is for direct objects.
+        feedback: Incorrect.
+      - id: opt-ga
+        particle: が
+        romaji: ga
+        isCorrect: false
+        explanation: が marks the subject.
+        feedback: Incorrect.
+  - id: n3-03-waiting-dialogue
+    type: dialogue_branch
+    prompt: Ask about the waiting time.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: You
+        line:
+          kanji: 待ち時間はどのくらいですか。
+          hiragana: まちじかんはどのくらいですか。
+          romaji: machijikan hadonokuraidesuka.
+          english: How long is the waiting time?
+        choices:
+          - id: choice-correct
+            response:
+              kanji: わかりました。待ちます。
+              hiragana: わかりました。まちます。
+              romaji: wakarimashita. machi masu.
+              english: I understand. I will wait.
+            feedback: Natural response.
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 15
+          - id: choice-wrong
+            response:
+              kanji: わかりました。待ちません。
+              hiragana: わかりました。まちません。
+              romji: tbd
+              english: I understand. I won't wait.
+              romaji: tbd
+            feedback: A bit blunt.
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 5
+      - id: node-end
+        speaker: Doctor
+        line:
+          kanji: 診察まで三十分ほどお待ちください。
+          hiragana: しんさつまでさんじゅっぷんほどおまちください。
+          romaji: shinsatsu made sanjuu fun hodoo machi kudasai.
+          english: Please wait about 30 minutes until the examination.
+        choices: []
+  - id: n3-03-looks-like-mc
+    type: multiple_choice
+    prompt: Which sentence means (It looks like a fever)?
+    options:
+      - id: opt-1
+        choice:
+          kanji: 熱みたいです。
+          hiragana: ねつみたいです。
+          english: It looks like a fever.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct.
+      - id: opt-2
+        choice:
+          kanji: 熱はみたいです。
+          hiragana: ねつはみたいです。
+          english: Fever is like looking.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incorrect.
+      - id: opt-3
+        choice:
+          kanji: 熱みたいに。
+          hiragana: ねつみたいに。
+          english: Like a fever.
+          romaji: tbd
+        isCorrect: false
+        feedback: Incomplete sentence.
+    choices:
+      - opt-1
+      - opt-2
+      - opt-3

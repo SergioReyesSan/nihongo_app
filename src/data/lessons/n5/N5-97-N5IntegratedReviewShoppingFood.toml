@@ -62,13 +62,13 @@ english = "water"
 [[vocabulary]]
 kanji = "お茶"
 hiragana = "おちゃ"
-romaji = "o cha"
+romaji = "ocha"
 english = "tea"
 
 [[vocabulary]]
 kanji = "食べ物"
 hiragana = "たべもの"
-romaji = "tabemono"
+romaji = "tabemo no"
 english = "food"
 
 [[activities]]
@@ -84,7 +84,7 @@ prompt = "Which sentence means (Please give me an apple)?"
     [activities.options.choice]
     kanji = "りんごをください。"
     hiragana = "りんごをください。"
-    romaji = "ringowokudasai."
+    romaji = "ringo o kudasai."
     english = "Please give me an apple."
 
   [[activities.options]]
@@ -95,7 +95,7 @@ prompt = "Which sentence means (Please give me an apple)?"
     [activities.options.choice]
     kanji = "りんごが好きです。"
     hiragana = "りんごがすきです。"
-    romaji = "ringoga suki desu."
+    romaji = "ringogasukidesu."
     english = "I like apples."
 
   [[activities.options]]
@@ -106,7 +106,7 @@ prompt = "Which sentence means (Please give me an apple)?"
     [activities.options.choice]
     kanji = "りんごはどこですか。"
     hiragana = "りんごはどこですか。"
-    romaji = "ringohadokodesuka."
+    romaji = "ringo wa dokodesuka."
     english = "Where is the apple?"
 
 [[activities]]
@@ -119,7 +119,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "寿司が好きです。"
   hiragana = "すしがすきです。"
-  romaji = "sushi ga suki desu."
+  romaji = "sushigasukidesu."
   english = "I like sushi."
 
   [[activities.tokens]]
@@ -128,7 +128,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "寿司が"
     hiragana = "すしが"
-    romaji = "sushi ga"
+    romaji = "sushiga"
     english = "sushi (subject)"
 
   [[activities.tokens]]
@@ -137,7 +137,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "好きです。"
     hiragana = "すきです。"
-    romaji = "suki desu."
+    romaji = "sukidesu."
     english = "like."
 
 [[activities]]
@@ -148,7 +148,7 @@ prompt = "Select the correct particle for (パン ( ) ください。)"
   [activities.target]
   kanji = "パンをください。"
   hiragana = "パンをください。"
-  romaji = "pan wokudasai."
+  romaji = "pan' o kudasai."
   english = "Please give me bread."
 
   [activities.beforeGap]
@@ -166,7 +166,7 @@ prompt = "Select the correct particle for (パン ( ) ください。)"
   [[activities.choices]]
   id = "n5-97-bread-sniper-choice-0"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = true
   explanation = "を marks the object."
   feedback = "N/A"
@@ -174,7 +174,7 @@ prompt = "Select the correct particle for (パン ( ) ください。)"
   [[activities.choices]]
   id = "n5-97-bread-sniper-choice-1"
   particle = "は"
-  romaji = "tbd"
+  romaji = "ha"
   isCorrect = false
   explanation = "は marks the topic."
   feedback = "N/A"
@@ -182,7 +182,7 @@ prompt = "Select the correct particle for (パン ( ) ください。)"
   [[activities.choices]]
   id = "n5-97-bread-sniper-choice-2"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = false
   explanation = "が marks the subject."
   feedback = "N/A"
@@ -200,7 +200,7 @@ prompt = "Which sentence means (I like beef)?"
     [activities.options.choice]
     kanji = "牛肉が好きです。"
     hiragana = "ぎゅうにくがすきです。"
-    romaji = "gyuuniku ga suki desu."
+    romaji = "gyuunikugasukidesu."
     english = "I like beef."
 
   [[activities.options]]
@@ -211,7 +211,7 @@ prompt = "Which sentence means (I like beef)?"
     [activities.options.choice]
     kanji = "牛肉をください。"
     hiragana = "ぎゅうにくをください。"
-    romaji = "gyuuniku wokudasai."
+    romaji = "gyuuniku o kudasai."
     english = "Please give me beef."
 
   [[activities.options]]
@@ -222,7 +222,7 @@ prompt = "Which sentence means (I like beef)?"
     [activities.options.choice]
     kanji = "牛肉はどこですか。"
     hiragana = "ぎゅうにくはどこですか。"
-    romaji = "gyuuniku hadokodesuka."
+    romaji = "gyuuniku wa dokodesuka."
     english = "Where is the beef?"
 
 [[activities]]
@@ -235,7 +235,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "魚をください。"
   hiragana = "さかなをください。"
-  romaji = "sakana wokudasai."
+  romaji = "sakana o kudasai."
   english = "Please give me fish."
 
   [[activities.tokens]]
@@ -244,7 +244,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "魚を"
     hiragana = "さかなを"
-    romaji = "sakana wo"
+    romaji = "sakana o"
     english = "fish (object)"
 
   [[activities.tokens]]
@@ -264,25 +264,25 @@ prompt = "Select the correct particle for (お茶 ( ) 好きです。)"
   [activities.target]
   kanji = "お茶が好きです。"
   hiragana = "おちゃがすきです。"
-  romaji = "o cha ga suki desu."
+  romaji = "ochagasukidesu."
   english = "I like tea."
 
   [activities.beforeGap]
   kanji = "お茶"
   hiragana = "おちゃ"
-  romaji = "o cha"
+  romaji = "ocha"
   english = "tea"
 
   [activities.afterGap]
   kanji = "好きです。"
   hiragana = "すきです。"
-  romaji = "suki desu."
+  romaji = "sukidesu."
   english = "like."
 
   [[activities.choices]]
   id = "n5-97-tea-sniper-choice-0"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = true
   explanation = "が marks the object of like."
   feedback = "N/A"
@@ -290,7 +290,7 @@ prompt = "Select the correct particle for (お茶 ( ) 好きです。)"
   [[activities.choices]]
   id = "n5-97-tea-sniper-choice-1"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "を marks the object."
   feedback = "N/A"
@@ -298,7 +298,7 @@ prompt = "Select the correct particle for (お茶 ( ) 好きです。)"
   [[activities.choices]]
   id = "n5-97-tea-sniper-choice-2"
   particle = "は"
-  romaji = "tbd"
+  romaji = "ha"
   isCorrect = false
   explanation = "は marks the topic."
   feedback = "N/A"
@@ -313,7 +313,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "水をください。"
   hiragana = "みずをください。"
-  romaji = "mizu wokudasai."
+  romaji = "mizu o kudasai."
   english = "Please give me water."
 
   [[activities.tokens]]
@@ -322,7 +322,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "水を"
     hiragana = "みずを"
-    romaji = "mizu wo"
+    romaji = "mizu o"
     english = "water (object)"
 
   [[activities.tokens]]
@@ -347,7 +347,7 @@ prompt = "Which sentence means (I like food)?"
     [activities.options.choice]
     kanji = "食べ物が好きです。"
     hiragana = "たべものがすきです。"
-    romaji = "tabemono ga suki desu."
+    romaji = "tabemo no gasukidesu."
     english = "I like food."
 
   [[activities.options]]
@@ -358,7 +358,7 @@ prompt = "Which sentence means (I like food)?"
     [activities.options.choice]
     kanji = "食べ物をください。"
     hiragana = "たべものをください。"
-    romaji = "tabemono wokudasai."
+    romaji = "tabemo no o kudasai."
     english = "Please give me food."
 
   [[activities.options]]
@@ -369,7 +369,7 @@ prompt = "Which sentence means (I like food)?"
     [activities.options.choice]
     kanji = "食べ物はどこですか。"
     hiragana = "たべものはどこですか。"
-    romaji = "tabemono hadokodesuka."
+    romaji = "tabemo no wa dokodesuka."
     english = "Where is the food?"
 
 [[activities]]
@@ -380,7 +380,7 @@ prompt = "Select the correct particle for (寿司 ( ) ください。)"
   [activities.target]
   kanji = "寿司をください。"
   hiragana = "すしをください。"
-  romaji = "sushi wokudasai."
+  romaji = "sushi o kudasai."
   english = "Please give me sushi."
 
   [activities.beforeGap]
@@ -398,7 +398,7 @@ prompt = "Select the correct particle for (寿司 ( ) ください。)"
   [[activities.choices]]
   id = "n5-97-sushi-sniper-choice-0"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = true
   explanation = "を marks the object."
   feedback = "N/A"
@@ -406,7 +406,7 @@ prompt = "Select the correct particle for (寿司 ( ) ください。)"
   [[activities.choices]]
   id = "n5-97-sushi-sniper-choice-1"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = false
   explanation = "が marks the subject."
   feedback = "N/A"
@@ -414,7 +414,7 @@ prompt = "Select the correct particle for (寿司 ( ) ください。)"
   [[activities.choices]]
   id = "n5-97-sushi-sniper-choice-2"
   particle = "は"
-  romaji = "tbd"
+  romaji = "ha"
   isCorrect = false
   explanation = "は marks the topic."
   feedback = "N/A"
@@ -427,7 +427,7 @@ prompt = "Select the correct particle for (りんご ( ) すきです。)"
   [activities.target]
   kanji = "りんごが好きです。"
   hiragana = "りんごがすきです。"
-  romaji = "ringoga suki desu."
+  romaji = "ringogasukidesu."
   english = "I like apples."
 
   [activities.beforeGap]
@@ -439,13 +439,13 @@ prompt = "Select the correct particle for (りんご ( ) すきです。)"
   [activities.afterGap]
   kanji = "好きです。"
   hiragana = "すきです。"
-  romaji = "suki desu."
+  romaji = "sukidesu."
   english = "like."
 
   [[activities.choices]]
   id = "n5-97-apple-sniper-choice-0"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = true
   explanation = "が marks the object of like."
   feedback = "N/A"
@@ -453,7 +453,7 @@ prompt = "Select the correct particle for (りんご ( ) すきです。)"
   [[activities.choices]]
   id = "n5-97-apple-sniper-choice-1"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "を marks the object."
   feedback = "N/A"
@@ -461,7 +461,7 @@ prompt = "Select the correct particle for (りんご ( ) すきです。)"
   [[activities.choices]]
   id = "n5-97-apple-sniper-choice-2"
   particle = "は"
-  romaji = "tbd"
+  romaji = "ha"
   isCorrect = false
   explanation = "は marks the topic."
   feedback = "N/A"
@@ -473,7 +473,7 @@ meaning = "Please give me (something)."
   [grammarDetails.example]
   kanji = "りんごをください。"
   hiragana = "りんごをください。"
-  romaji = "ringowokudasai."
+  romaji = "ringo o kudasai."
   english = "Please give me an apple."
 
 [[grammarDetails]]
@@ -483,65 +483,65 @@ meaning = "I like (something)."
   [grammarDetails.example]
   kanji = "寿司が好きです。"
   hiragana = "すしがすきです。"
-  romaji = "sushi ga suki desu."
+  romaji = "sushigasukidesu."
   english = "I like sushi."
 
 [[practiceLines]]
 kanji = "りんごをください。"
 hiragana = "りんごをください。"
-romaji = "ringowokudasai."
+romaji = "ringo o kudasai."
 english = "Please give me an apple."
 
 [[practiceLines]]
 kanji = "寿司が好きです。"
 hiragana = "すしがすきです。"
-romaji = "sushi ga suki desu."
+romaji = "sushigasukidesu."
 english = "I like sushi."
 
 [[practiceLines]]
 kanji = "パンをください。"
 hiragana = "パンをください。"
-romaji = "pan wokudasai."
+romaji = "pan' o kudasai."
 english = "Please give me bread."
 
 [[practiceLines]]
 kanji = "牛肉が好きです。"
 hiragana = "ぎゅうにくがすきです。"
-romaji = "gyuuniku ga suki desu."
+romaji = "gyuunikugasukidesu."
 english = "I like beef."
 
 [[practiceLines]]
 kanji = "魚をください。"
 hiragana = "さかなをください。"
-romaji = "sakana wokudasai."
+romaji = "sakana o kudasai."
 english = "Please give me fish."
 
 [[practiceLines]]
 kanji = "お茶が好きです。"
 hiragana = "おちゃがすきです。"
-romaji = "o cha ga suki desu."
+romaji = "ochagasukidesu."
 english = "I like tea."
 
 [[practiceLines]]
 kanji = "水をください。"
 hiragana = "みずをください。"
-romaji = "mizu wokudasai."
+romaji = "mizu o kudasai."
 english = "Please give me water."
 
 [[practiceLines]]
 kanji = "食べ物が好きです。"
 hiragana = "たべものがすきです。"
-romaji = "tabemono ga suki desu."
+romaji = "tabemo no gasukidesu."
 english = "I like food."
 
 [[practiceLines]]
 kanji = "牛肉をください。"
 hiragana = "ぎゅうにくをください。"
-romaji = "gyuuniku wokudasai."
+romaji = "gyuuniku o kudasai."
 english = "Please give me beef."
 
 [[practiceLines]]
 kanji = "寿司をください。"
 hiragana = "すしをください。"
-romaji = "sushi wokudasai."
+romaji = "sushi o kudasai."
 english = "Please give me sushi."

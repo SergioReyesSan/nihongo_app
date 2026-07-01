@@ -1,12 +1,15 @@
 import { useEffect, useState } from 'react'
 import type { MultipleChoiceActivity, MultipleChoiceOption } from '@/types/learning'
+import type { TextDisplaySettings } from '@/types/learning'
+import { LessonTextBlock } from '@/components/LessonTextBlock'
 
 interface MultipleChoiceProps {
   activity: MultipleChoiceActivity
+  display: TextDisplaySettings
   className?: string
 }
 
-export function MultipleChoice({ activity, className = '' }: MultipleChoiceProps) {
+export function MultipleChoice({ activity, display, className = '' }: MultipleChoiceProps) {
   const [selectedOption, setSelectedOption] = useState<MultipleChoiceOption>()
 
   useEffect(() => {
@@ -22,9 +25,16 @@ export function MultipleChoice({ activity, className = '' }: MultipleChoiceProps
           {activity.listeningCue ? (
             <div className="mt-3 rounded-lg border border-slate-800 bg-slate-950 p-3">
               <p className="text-xs uppercase tracking-[0.18em] text-slate-500">Cue</p>
-              <p className="mt-2 text-lg font-semibold text-paper-light">{activity.listeningCue.kanji}</p>
-              <p className="mt-1 text-sm text-slate-400">{activity.listeningCue.romaji}</p>
-              <p className="mt-1 text-sm text-slate-300">{activity.listeningCue.english}</p>
+              <div className="mt-2">
+                <LessonTextBlock
+                  englishClassName="mt-1 text-sm text-slate-300"
+                  kanjiClassName="text-lg font-semibold text-paper-light"
+                  line={activity.listeningCue}
+                  compact
+                  display={display}
+                  readingClassName="text-[10px] font-semibold uppercase tracking-[0.18em] text-jp-red"
+                />
+              </div>
             </div>
           ) : null}
         </div>
@@ -53,9 +63,15 @@ export function MultipleChoice({ activity, className = '' }: MultipleChoiceProps
               onClick={() => setSelectedOption(option)}
               type="button"
             >
-              <span className="block text-lg font-semibold">{option.choice.kanji}</span>
-              <span className="mt-1 block text-sm text-slate-400">{option.choice.romaji}</span>
-              <span className="mt-2 block text-sm text-slate-300">{option.choice.english}</span>
+              <LessonTextBlock
+                englishClassName="mt-2 block text-sm text-slate-300"
+                kanjiClassName="block text-lg font-semibold"
+                line={option.choice}
+                compact
+                display={display}
+                readingClassName="text-[10px] font-semibold uppercase tracking-[0.18em] text-jp-red"
+                romajiClassName="mt-1 block text-sm text-slate-400"
+              />
             </button>
           )
         })}

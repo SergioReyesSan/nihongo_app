@@ -37,7 +37,7 @@ english = "garbage"
 [[vocabulary]]
 kanji = "片付ける"
 hiragana = "かたづける"
-romaji = "katazuke ru"
+romaji = "katazukeru"
 english = "to tidy up"
 
 [[vocabulary]]
@@ -80,7 +80,7 @@ feedback = "Correct! You successfully scheduled your laundry."
   [activities.target]
   kanji = "日曜日に洗濯をします。"
   hiragana = "にちようびにせんたくをします。"
-  romaji = "nichiyoubi ni sentaku woshimasu."
+  romaji = "nichiyoubinisentaku o shimasu."
   english = "I do laundry on Sunday."
 
   [[activities.tokens]]
@@ -89,7 +89,7 @@ feedback = "Correct! You successfully scheduled your laundry."
     [activities.tokens.line]
     kanji = "日曜日に"
     hiragana = "にちようびに"
-    romaji = "nichiyoubi ni"
+    romaji = "nichiyoubini"
     english = "on Sunday"
 
   [[activities.tokens]]
@@ -98,7 +98,7 @@ feedback = "Correct! You successfully scheduled your laundry."
     [activities.tokens.line]
     kanji = "洗濯を"
     hiragana = "せんたくを"
-    romaji = "sentaku wo"
+    romaji = "sentaku o"
     english = "laundry (object)"
 
   [[activities.tokens]]
@@ -123,7 +123,7 @@ prompt = 'Which sentence means "I tidy up the room"?'
     [activities.options.choice]
     kanji = "部屋を片付けます。"
     hiragana = "へやをかたづけます。"
-    romaji = "heya wo katazuke masu."
+    romaji = "heya o katazukemasu."
     english = "I tidy up the room."
 
   [[activities.options]]
@@ -134,7 +134,7 @@ prompt = 'Which sentence means "I tidy up the room"?'
     [activities.options.choice]
     kanji = "部屋に片付けます。"
     hiragana = "へやにかたづけます。"
-    romaji = "heya ni katazuke masu."
+    romaji = "heyanikatazukemasu."
     english = "I tidy up in the room. (Incorrect particle)"
 
   [[activities.options]]
@@ -145,7 +145,7 @@ prompt = 'Which sentence means "I tidy up the room"?'
     [activities.options.choice]
     kanji = "部屋が片付けます。"
     hiragana = "へやがかたづけます。"
-    romaji = "heya ga katazuke masu."
+    romaji = "heyagakatazukemasu."
     english = "The room tidies up. (Incorrect subject)"
 
 [[activities]]
@@ -156,7 +156,7 @@ prompt = 'Select the correct particle for: "I do cleaning."'
   [activities.target]
   kanji = "掃除をします。"
   hiragana = "そうじをします。"
-  romaji = "souji woshimasu."
+  romaji = "souji o shimasu."
   english = "I do cleaning."
 
   [activities.beforeGap]
@@ -174,7 +174,7 @@ prompt = 'Select the correct particle for: "I do cleaning."'
   [[activities.choices]]
   id = "n5-23-cleaning-particle-sniper-choice-0"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = true
   explanation = "を marks the object of the verb."
   feedback = "N/A"
@@ -182,7 +182,7 @@ prompt = 'Select the correct particle for: "I do cleaning."'
   [[activities.choices]]
   id = "n5-23-cleaning-particle-sniper-choice-1"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = false
   explanation = "が marks the subject."
   feedback = "N/A"
@@ -190,7 +190,7 @@ prompt = 'Select the correct particle for: "I do cleaning."'
   [[activities.choices]]
   id = "n5-23-cleaning-particle-sniper-choice-2"
   particle = "は"
-  romaji = "tbd"
+  romaji = "ha"
   isCorrect = false
   explanation = 'While "は" can be used, "を" is used for the object.'
   feedback = "N/A"
@@ -205,7 +205,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "皿を洗います。"
   hiragana = "さらをあらいます。"
-  romaji = "sara wo arai masu."
+  romaji = "sara o araimasu."
   english = "I wash the plates."
 
   [[activities.tokens]]
@@ -214,7 +214,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "皿を"
     hiragana = "さらを"
-    romaji = "sara wo"
+    romaji = "sara o"
     english = "plates (object)"
 
   [[activities.tokens]]
@@ -223,7 +223,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "洗います"
     hiragana = "あらいます"
-    romaji = "arai masu"
+    romaji = "araimasu"
     english = "wash"
 
 [[activities]]
@@ -234,7 +234,7 @@ prompt = 'Select the correct particle for: "I throw away the garbage."'
   [activities.target]
   kanji = "ごみを捨てます。"
   hiragana = "ごみをすてます。"
-  romaji = "gomiwo sute masu."
+  romaji = "gomi o sutemasu."
   english = "I throw away the garbage."
 
   [activities.beforeGap]
@@ -246,13 +246,13 @@ prompt = 'Select the correct particle for: "I throw away the garbage."'
   [activities.afterGap]
   kanji = "捨てます。"
   hiragana = "すてます。"
-  romaji = "sute masu."
+  romaji = "sutemasu."
   english = "throw away."
 
   [[activities.choices]]
   id = "n5-23-garbage-particle-sniper-choice-0"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = true
   explanation = "を marks the object."
   feedback = "N/A"
@@ -260,7 +260,7 @@ prompt = 'Select the correct particle for: "I throw away the garbage."'
   [[activities.choices]]
   id = "n5-23-garbage-particle-sniper-choice-1"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = false
   explanation = "が marks the subject."
   feedback = "N/A"
@@ -268,7 +268,7 @@ prompt = 'Select the correct particle for: "I throw away the garbage."'
   [[activities.choices]]
   id = "n5-23-garbage-particle-sniper-choice-2"
   particle = "は"
-  romaji = "tbd"
+  romaji = "ha"
   isCorrect = false
   explanation = 'While "は" can be used, "を" is used for the object.'
   feedback = "N/A"
@@ -283,7 +283,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "窓を拭きます。"
   hiragana = "まどをふきます。"
-  romaji = "mado wo fuki masu."
+  romaji = "mado o fukimasu."
   english = "I wipe the window."
 
   [[activities.tokens]]
@@ -292,7 +292,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "窓を"
     hiragana = "まどを"
-    romaji = "mado wo"
+    romaji = "mado o"
     english = "window (object)"
 
   [[activities.tokens]]
@@ -301,7 +301,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "拭きます"
     hiragana = "ふきます"
-    romaji = "fuki masu"
+    romaji = "fukimasu"
     english = "wipe"
 
 [[activities]]
@@ -312,7 +312,7 @@ prompt = 'Select the correct particle for: "I do laundry."'
   [activities.target]
   kanji = "洗濯をします。"
   hiragana = "せんたくをします。"
-  romaji = "sentaku woshimasu."
+  romaji = "sentaku o shimasu."
   english = "I do laundry."
 
   [activities.beforeGap]
@@ -330,7 +330,7 @@ prompt = 'Select the correct particle for: "I do laundry."'
   [[activities.choices]]
   id = "n5-23-laundry-particle-sniper-choice-0"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = true
   explanation = "を marks the object."
   feedback = "N/A"
@@ -338,7 +338,7 @@ prompt = 'Select the correct particle for: "I do laundry."'
   [[activities.choices]]
   id = "n5-23-laundry-particle-sniper-choice-1"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = false
   explanation = "が marks the subject."
   feedback = "N/A"
@@ -346,7 +346,7 @@ prompt = 'Select the correct particle for: "I do laundry."'
   [[activities.choices]]
   id = "n5-23-laundry-particle-sniper-choice-2"
   particle = "は"
-  romaji = "tbd"
+  romaji = "ha"
   isCorrect = false
   explanation = 'While "は" can be used, "を" is used for the object.'
   feedback = "N/A"
@@ -361,7 +361,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "掃除機を使います。"
   hiragana = "そうじきをつかいます。"
-  romaji = "soujiki wo tsukai masu."
+  romaji = "soujiki o tsukaimasu."
   english = "I use a vacuum cleaner."
 
   [[activities.tokens]]
@@ -370,7 +370,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "掃除機を"
     hiragana = "そうじきを"
-    romaji = "soujiki wo"
+    romaji = "soujiki o"
     english = "vacuum cleaner (object)"
 
   [[activities.tokens]]
@@ -379,7 +379,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "使います"
     hiragana = "つかいます"
-    romaji = "tsukai masu"
+    romaji = "tsukaimasu"
     english = "use"
 
 [[activities]]
@@ -390,7 +390,7 @@ prompt = 'Select the correct particle for: "I cook."'
   [activities.target]
   kanji = "料理をします。"
   hiragana = "りょうりをします。"
-  romaji = "ryouri woshimasu."
+  romaji = "ryouri o shimasu."
   english = "I cook."
 
   [activities.beforeGap]
@@ -408,7 +408,7 @@ prompt = 'Select the correct particle for: "I cook."'
   [[activities.choices]]
   id = "n5-23-cooking-particle-sniper-choice-0"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = true
   explanation = "を marks the object."
   feedback = "N/A"
@@ -416,7 +416,7 @@ prompt = 'Select the correct particle for: "I cook."'
   [[activities.choices]]
   id = "n5-23-cooking-particle-sniper-choice-1"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = false
   explanation = "が marks the subject."
   feedback = "N/A"
@@ -424,7 +424,7 @@ prompt = 'Select the correct particle for: "I cook."'
   [[activities.choices]]
   id = "n5-23-cooking-particle-sniper-choice-2"
   particle = "は"
-  romaji = "tbd"
+  romaji = "ha"
   isCorrect = false
   explanation = 'While "は" can be used, "を" is used for the object.'
   feedback = "N/A"
@@ -439,7 +439,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "部屋を片付けます。"
   hiragana = "へやをかたづけます。"
-  romaji = "heya wo katazuke masu."
+  romaji = "heya o katazukemasu."
   english = "I tidy up the room."
 
   [[activities.tokens]]
@@ -448,7 +448,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "部屋を"
     hiragana = "へやを"
-    romaji = "heya wo"
+    romaji = "heya o"
     english = "room (object)"
 
   [[activities.tokens]]
@@ -457,7 +457,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "片付けます"
     hiragana = "かたづけます"
-    romaji = "katazuke masu"
+    romaji = "katazukemasu"
     english = "tidy up"
 
 [[activities]]
@@ -468,7 +468,7 @@ prompt = 'Select the correct particle for: "I wash the plates."'
   [activities.target]
   kanji = "皿を洗います。"
   hiragana = "さらをあらいます。"
-  romaji = "sara wo arai masu."
+  romaji = "sara o araimasu."
   english = "I wash the plates."
 
   [activities.beforeGap]
@@ -480,13 +480,13 @@ prompt = 'Select the correct particle for: "I wash the plates."'
   [activities.afterGap]
   kanji = "洗います。"
   hiragana = "あらいます。"
-  romaji = "arai masu."
+  romaji = "araimasu."
   english = "wash."
 
   [[activities.choices]]
   id = "n5-23-plate-particle-sniper-choice-0"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = true
   explanation = "を marks the object."
   feedback = "N/A"
@@ -494,7 +494,7 @@ prompt = 'Select the correct particle for: "I wash the plates."'
   [[activities.choices]]
   id = "n5-23-plate-particle-sniper-choice-1"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = false
   explanation = "が marks the subject."
   feedback = "N/A"
@@ -502,7 +502,7 @@ prompt = 'Select the correct particle for: "I wash the plates."'
   [[activities.choices]]
   id = "n5-23-plate-particle-sniper-choice-2"
   particle = "は"
-  romaji = "tbd"
+  romaji = "ha"
   isCorrect = false
   explanation = 'While "は" can be used, "を" is used for the object.'
   feedback = "N/A"
@@ -517,7 +517,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "テーブルを拭きます。"
   hiragana = "てーぶるをふきます。"
-  romaji = "teeburu wo fuki masu."
+  romaji = "teーburu o fukimasu."
   english = "I wipe the table."
 
   [[activities.tokens]]
@@ -526,7 +526,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "テーブルを"
     hiragana = "てーぶるを"
-    romaji = "teeburu wo"
+    romaji = "teーburu o"
     english = "table (object)"
 
   [[activities.tokens]]
@@ -535,7 +535,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "拭きます"
     hiragana = "ふきます"
-    romaji = "fuki masu"
+    romaji = "fukimasu"
     english = "wipe"
 
 [[grammarDetails]]
@@ -545,65 +545,65 @@ meaning = "To do [something]."
   [grammarDetails.example]
   kanji = "掃除をします。"
   hiragana = "そうじをします。"
-  romaji = "souji woshimasu."
+  romaji = "souji o shimasu."
   english = "I do cleaning."
 
 [[practiceLines]]
 kanji = "洗濯をします。"
 hiragana = "せんたくをします。"
-romaji = "sentaku woshimasu."
+romaji = "sentaku o shimasu."
 english = "I do laundry."
 
 [[practiceLines]]
 kanji = "料理をします。"
 hiragana = "りょうりをします。"
-romaji = "ryouri woshimasu."
+romaji = "ryouri o shimasu."
 english = "I cook."
 
 [[practiceLines]]
 kanji = "掃除をします。"
 hiragana = "そうじをします。"
-romaji = "souji woshimasu."
+romaji = "souji o shimasu."
 english = "I do cleaning."
 
 [[practiceLines]]
 kanji = "洗濯をします。"
 hiragana = "せんたくをします。"
-romaji = "sentaku woshimasu."
+romaji = "sentaku o shimasu."
 english = "I do laundry."
 
 [[practiceLines]]
 kanji = "ごみを捨てます。"
 hiragana = "ごみをすてます。"
-romaji = "gomiwo sute masu."
+romaji = "gomi o sutemasu."
 english = "I throw away the garbage."
 
 [[practiceLines]]
 kanji = "部屋を片付けます。"
 hiragana = "へやをかたづけます。"
-romaji = "heya wo katazuke masu."
+romaji = "heya o katazukemasu."
 english = "I tidy up the room."
 
 [[practiceLines]]
 kanji = "皿を洗います。"
 hiragana = "さらをあらいます。"
-romaji = "sara wo arai masu."
+romaji = "sara o araimasu."
 english = "I wash the plates."
 
 [[practiceLines]]
 kanji = "窓を拭きます。"
 hiragana = "まどをふきます。"
-romaji = "mado wo fuki masu."
+romaji = "mado o fukimasu."
 english = "I wipe the window."
 
 [[practiceLines]]
 kanji = "掃除機を使います。"
 hiragana = "そうじきをつかいます。"
-romaji = "soujiki wo tsukai masu."
+romaji = "soujiki o tsukaimasu."
 english = "I use a vacuum cleaner."
 
 [[practiceLines]]
 kanji = "テーブルを拭きます。"
 hiragana = "てーぶるをふきます。"
-romaji = "teeburu wo fuki masu."
+romaji = "teーburu o fukimasu."
 english = "I wipe the table."

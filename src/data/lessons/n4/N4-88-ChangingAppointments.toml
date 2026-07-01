@@ -14,61 +14,61 @@ culturalNotes = [
 [[vocabulary]]
 kanji = "予約"
 hiragana = "よやく"
-romaji = "tbd"
+romaji = "yoyaku"
 english = "reservation/appointment"
 
 [[vocabulary]]
 kanji = "日時"
 hiragana = "にちじ"
-romaji = "tbd"
+romaji = "nichiji"
 english = "date and time"
 
 [[vocabulary]]
 kanji = "変更"
 hiragana = "へんこう"
-romaji = "tbd"
+romaji = "henkou"
 english = "change"
 
 [[vocabulary]]
 kanji = "都合"
 hiragana = "つごう"
-romaji = "tbd"
+romaji = "tsugou"
 english = "convenience/circumstances"
 
 [[vocabulary]]
 kanji = "空いている"
 hiragana = "あいている"
-romaji = "tbd"
+romaji = "aiteiru"
 english = "is available/open"
 
 [[vocabulary]]
 kanji = "確認"
 hiragana = "かくにん"
-romaji = "tbd"
+romaji = "kakunin"
 english = "confirmation"
 
 [[vocabulary]]
 kanji = "金曜日"
 hiragana = "きんようび"
-romaji = "tbd"
+romaji = "kin'youbi"
 english = "Friday"
 
 [[vocabulary]]
 kanji = "午後"
 hiragana = "ごご"
-romaji = "tbd"
+romaji = "gogo"
 english = "afternoon"
 
 [[vocabulary]]
 kanji = "明日"
 hiragana = "あした"
-romaji = "tbd"
+romaji = "ashita"
 english = "tomorrow"
 
 [[vocabulary]]
 kanji = "変更する"
 hiragana = "へんこうする"
-romaji = "tbd"
+romaji = "henkousuru"
 english = "to change"
 
 [[activities]]
@@ -81,7 +81,7 @@ feedback = "Great job!"
   [activities.target]
   kanji = "金曜日の午後にしてもいいですか。"
   hiragana = "きんようびのごごにしてもいいですか。"
-  romaji = "tbd"
+  romaji = "kin'youbi no gogonishitemoiidesuka."
   english = "Is it okay to change it to Friday afternoon?"
 
   [[activities.tokens]]
@@ -90,7 +90,7 @@ feedback = "Great job!"
     [activities.tokens.line]
     kanji = "金曜日の午後に"
     hiragana = "きんようびのごごに"
-    romaji = "tbd"
+    romaji = "kin'youbi no gogoni"
     english = "to Friday afternoon"
 
   [[activities.tokens]]
@@ -99,7 +99,7 @@ feedback = "Great job!"
     [activities.tokens.line]
     kanji = "ですか。"
     hiragana = "ですか。"
-    romaji = "tbd"
+    romaji = "desuka."
     english = "?"
 
 [[activities]]
@@ -115,7 +115,7 @@ prompt = "Which sentence asks if a time is available?"
     [activities.options.choice]
     kanji = "明日の午後は空いていますか。"
     hiragana = "あしたのごごはあいていますか。"
-    romaji = "tbd"
+    romaji = "ashita no gogo wa aiteimasuka."
     english = "Is tomorrow afternoon available?"
 
   [[activities.options]]
@@ -126,7 +126,7 @@ prompt = "Which sentence asks if a time is available?"
     [activities.options.choice]
     kanji = "明日の午後は空きます。"
     hiragana = "あしたのごごはあきます。"
-    romaji = "tbd"
+    romaji = "ashita no gogo wa akimasu."
     english = "Tomorrow afternoon will open."
 
   [[activities.options]]
@@ -137,7 +137,7 @@ prompt = "Which sentence asks if a time is available?"
     [activities.options.choice]
     kanji = "明日の午後は空いてください。"
     hiragana = "あしたのごごはあいてください。"
-    romaji = "tbd"
+    romaji = "ashita no gogo wa aitekudasai."
     english = "Please be available tomorrow afternoon."
 
 [[activities]]
@@ -148,19 +148,19 @@ prompt = "Select the correct particle: 'I'd like to change [the] date and time..
   [activities.target]
   kanji = "日時を変更したいんですが。"
   hiragana = "にちじをへんこうしたいんですが。"
-  romaji = "tbd"
+  romaji = "nichiji o e nkoushitaindesuga."
   english = "I'd like to change the date and time..."
 
   [activities.beforeGap]
   kanji = "日時"
   hiragana = "にちじ"
-  romaji = "tbd"
+  romaji = "nichiji"
   english = "date and time"
 
   [activities.afterGap]
   kanji = "を変更したいんですが。"
   hiragana = "をへんこうしたいんですが。"
-  romaji = "tbd"
+  romaji = "o e nkoushitaindesuga."
   english = "want to change..."
 
   [[activities.choices]]
@@ -192,7 +192,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "予約の日時を変更したいんですが。"
     hiragana = "よやくのにちじをへんこうしたいんですが。"
-    romaji = "yoyaku no nichiji wo henkou shitaindesuga."
+    romaji = "yoyaku no nichiji o e nkoushitaindesuga."
     english = "I'd like to change the appointment date and time..."
 
     [[activities.nodes.choices]]
@@ -203,7 +203,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "いつが空いていますか。"
       hiragana = "いつがあいていますか。"
-      romaji = "itsuga ai teimasuka."
+      romaji = "itsugaaiteimasuka."
       english = "When is available?"
 
       [activities.nodes.choices.scoreModifier]
@@ -218,7 +218,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "明日の午後にしてもいいですか。"
       hiragana = "あしたのごごにしてもいいですか。"
-      romaji = "ashita no gogo nishitemoiidesuka."
+      romaji = "ashita no gogonishitemoiidesuka."
       english = "Is it okay to change it to tomorrow afternoon?"
 
       [activities.nodes.choices.scoreModifier]
@@ -233,7 +233,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "確認して、また連絡します。"
     hiragana = "かくにんして、またれんらくします。"
-    romaji = "kakuninshi te , mata renraku shimasu."
+    romaji = "kakuninshite, matarenrakushimasu."
     english = "I will check and contact you again."
 
 [[activities]]
@@ -244,13 +244,13 @@ prompt = "Read the availability info and answer."
   [[activities.passage]]
   kanji = "土曜日の午後は予約がいっぱいです。"
   hiragana = "どようびのごごはよやくがいっぱいです。"
-  romaji = "tbd"
+  romaji = "doyoubi no gogo wa yoyakugaippaidesu."
   english = "Saturday afternoon is fully booked."
 
   [[activities.passage]]
   kanji = "日曜日は空いています。"
   hiragana = "にちようびはあいています。"
-  romaji = "tbd"
+  romaji = "nichiyoubi wa aiteimasu."
   english = "Sunday is available."
 
   [[activities.questions]]
@@ -260,7 +260,7 @@ prompt = "Read the availability info and answer."
     [activities.questions.line]
     kanji = "いつ予約がいっぱいですか。"
     hiragana = "いつよやくがいっぱいですか。"
-    romaji = "tbd"
+    romaji = "itsuyoyakugaippaidesuka."
     english = "When is it fully booked?"
 
     [[activities.questions.options]]
@@ -271,7 +271,7 @@ prompt = "Read the availability info and answer."
       [activities.questions.options.choice]
       kanji = "土曜日"
       hiragana = "どようび"
-      romaji = "tbd"
+      romaji = "doyoubi"
       english = "Saturday"
 
     [[activities.questions.options]]
@@ -282,7 +282,7 @@ prompt = "Read the availability info and answer."
       [activities.questions.options.choice]
       kanji = "日曜日"
       hiragana = "にちようび"
-      romaji = "tbd"
+      romaji = "nichiyoubi"
       english = "Sunday"
 
 [[activities]]
@@ -295,7 +295,7 @@ feedback = "Great job!"
   [activities.target]
   kanji = "午後二時にしてもいいですか。"
   hiragana = "ごごにじにしてもいいですか。"
-  romaji = "tbd"
+  romaji = "gogonijinishitemoiidesuka."
   english = "Is it okay to change it to 2 PM?"
 
   [[activities.tokens]]
@@ -304,7 +304,7 @@ feedback = "Great job!"
     [activities.tokens.line]
     kanji = "午後二時に"
     hiragana = "ごごにじに"
-    romaji = "tbd"
+    romaji = "gogonijini"
     english = "to 2 PM"
 
   [[activities.tokens]]
@@ -313,7 +313,7 @@ feedback = "Great job!"
     [activities.tokens.line]
     kanji = "してもいい"
     hiragana = "してもいい"
-    romaji = "tbd"
+    romaji = "shitemoii"
     english = "is it okay to"
 
   [[activities.tokens]]
@@ -322,7 +322,7 @@ feedback = "Great job!"
     [activities.tokens.line]
     kanji = "ですか。"
     hiragana = "ですか。"
-    romaji = "tbd"
+    romaji = "desuka."
     english = "?"
 
 [[activities]]
@@ -338,7 +338,7 @@ prompt = "Why do you want to change the appointment?"
     [activities.options.choice]
     kanji = "都合が悪くなったので、変更したいです。"
     hiragana = "つごうがわるくなったので、へんこうしたいです。"
-    romaji = "tbd"
+    romaji = "tsugougawarukunatta no de, henkoushitaidesu."
     english = "Because my circumstances have become inconvenient, I want to change it."
 
   [[activities.options]]
@@ -349,7 +349,7 @@ prompt = "Why do you want to change the appointment?"
     [activities.options.choice]
     kanji = "都合が悪いです。"
     hiragana = "つごうがわるいです。"
-    romaji = "tbd"
+    romaji = "tsugougawaruidesu."
     english = "It is inconvenient."
 
   [[activities.options]]
@@ -360,7 +360,7 @@ prompt = "Why do you want to change the appointment?"
     [activities.options.choice]
     kanji = "都合が悪くなりました。"
     hiragana = "つごうがわるくなりました。"
-    romaji = "tbd"
+    romaji = "tsugougawarukunarimashita."
     english = "It became inconvenient."
 
 [[activities]]
@@ -371,19 +371,19 @@ prompt = "Select the correct particle: 'Confirm [the] reservation.'"
   [activities.target]
   kanji = "予約を確認してください。"
   hiragana = "よやくをかくにんしてください。"
-  romaji = "tbd"
+  romaji = "yoyaku o kakuninshitekudasai."
   english = "Please confirm the reservation."
 
   [activities.beforeGap]
   kanji = "予約"
   hiragana = "よやく"
-  romaji = "tbd"
+  romaji = "yoyaku"
   english = "reservation"
 
   [activities.afterGap]
   kanji = "を確認してください。"
   hiragana = "をかくにんしてください。"
-  romaji = "tbd"
+  romaji = "okakuninshitekudasai."
   english = "please confirm."
 
   [[activities.choices]]
@@ -412,7 +412,7 @@ feedback = "Great job!"
   [activities.target]
   kanji = "日時を変更したいです。"
   hiragana = "にちじをへんこうしたいです。"
-  romaji = "tbd"
+  romaji = "nichiji o e nkoushitaidesu."
   english = "I want to change the date and time."
 
   [[activities.tokens]]
@@ -421,7 +421,7 @@ feedback = "Great job!"
     [activities.tokens.line]
     kanji = "日時を"
     hiragana = "にちじを"
-    romaji = "tbd"
+    romaji = "nichiji o"
     english = "the date and time (object)"
 
   [[activities.tokens]]
@@ -430,7 +430,7 @@ feedback = "Great job!"
     [activities.tokens.line]
     kanji = "変更したい"
     hiragana = "へんこうしたい"
-    romaji = "tbd"
+    romaji = "henkoushitai"
     english = "want to change"
 
   [[activities.tokens]]
@@ -439,7 +439,7 @@ feedback = "Great job!"
     [activities.tokens.line]
     kanji = "です。"
     hiragana = "です。"
-    romaji = "tbd"
+    romaji = "desu."
     english = "it is."
 
 [[activities]]
@@ -455,7 +455,7 @@ prompt = "Which sentence asks if someone is free?"
     [activities.options.choice]
     kanji = "明日の午後は空いていますか。"
     hiragana = "あしたのごごはあいていますか。"
-    romaji = "tbd"
+    romaji = "ashita no gogo wa aiteimasuka."
     english = "Is tomorrow afternoon available?"
 
   [[activities.options]]
@@ -466,7 +466,7 @@ prompt = "Which sentence asks if someone is free?"
     [activities.options.choice]
     kanji = "明日の午後は空きます。"
     hiragana = "あしたのごごはあきます。"
-    romaji = "tbd"
+    romaji = "ashita no gogo wa akimasu."
     english = "Tomorrow afternoon will open."
 
   [[activities.options]]
@@ -477,7 +477,7 @@ prompt = "Which sentence asks if someone is free?"
     [activities.options.choice]
     kanji = "明日の午後は空いてください。"
     hiragana = "あしたのごごはあいてください。"
-    romaji = "tbd"
+    romaji = "ashita no gogo wa aitekudasai."
     english = "Please be available tomorrow afternoon."
 
 [[grammarDetails]]
@@ -487,65 +487,65 @@ meaning = "Is it okay to change to [something]? / Would [something] be okay?"
   [grammarDetails.example]
   kanji = "金曜日の午後にしてもいいですか。"
   hiragana = "きんようびのごごにしてもいいですか。"
-  romaji = "tbd"
+  romaji = "kin'youbi no gogonishitemoiidesuka."
   english = "Is it okay to change it to Friday afternoon?"
 
 [[practiceLines]]
 kanji = "金曜日の午後にしてもいいですか。"
 hiragana = "きんようびのごごにしてもいいですか。"
-romaji = "tbd"
+romaji = "kin'youbi no gogonishitemoiidesuka."
 english = "Is it okay to change it to Friday afternoon?"
 
 [[practiceLines]]
 kanji = "明日に変更してもいいですか。"
 hiragana = "あしたにへんこうしてもいいですか。"
-romaji = "tbd"
+romaji = "ashitani e nkoushitemoiidesuka."
 english = "Is it okay to change it to tomorrow?"
 
 [[practiceLines]]
 kanji = "日時を変更したいんですが。"
 hiragana = "にちじをへんこうしたいんですが。"
-romaji = "tbd"
+romaji = "nichiji o e nkoushitaindesuga."
 english = "I'd like to change the date and time..."
 
 [[practiceLines]]
 kanji = "土曜日の午前中はどうですか。"
 hiragana = "どようびのごぜんちゅうはどうですか。"
-romaji = "tbd"
+romaji = "doyoubi no gozenchuu wa doudesuka."
 english = "How about Saturday morning?"
 
 [[practiceLines]]
 kanji = "予約が空いていますか。"
 hiragana = "よやくがあいていますか。"
-romaji = "tbd"
+romaji = "yoyakugaaiteimasuka."
 english = "Is the reservation available?"
 
 [[practiceLines]]
 kanji = "都合が悪くなってしまいました。"
 hiragana = "つごうがわるくなってしまいました。"
-romaji = "tbd"
+romaji = "tsugougawarukunatteshimaimashita."
 english = "My circumstances have (unfortunately) become inconvenient."
 
 [[practiceLines]]
 kanji = "確認をお願いします。"
 hiragana = "かくにんをおねがいします。"
-romaji = "tbd"
+romaji = "kakunin' o onegaishimasu."
 english = "Please confirm."
 
 [[practiceLines]]
 kanji = "他の日時に変更できますか。"
 hiragana = "ほかにちじにへんこうできますか。"
-romaji = "tbd"
+romaji = "hokanichijini e nkoudekimasuka."
 english = "Can I change it to another date and time?"
 
 [[practiceLines]]
 kanji = "午後二時にしてもいいですか。"
 hiragana = "ごごにじにしてもいいですか。"
-romaji = "tbd"
+romaji = "gogonijinishitemoiidesuka."
 english = "Is it okay to change it to 2 PM?"
 
 [[practiceLines]]
 kanji = "予約を確認してください。"
 hiragana = "よやくをかくにんしてください。"
-romaji = "tbd"
+romaji = "yoyaku o kakuninshitekudasai."
 english = "Please confirm the reservation."

@@ -1,426 +1,427 @@
 id: N4-56
 level: N4
 title: Unexpected Changes (予定外の変更)
-scenario: Explaining that a plan or situation has changed unexpectedly, such as a
-  meeting being cancelled or a trip being postponed, using the '～ことになりました' pattern.
+scenario: Explaining that a plan or situation has changed unexpectedly, such as
+  a meeting being cancelled or a trip being postponed, using the '～ことになりました'
+  pattern.
 canDoStatements:
-- Use '～ことになりました' to describe a decision or outcome that has been made.
-- Express sudden changes in plans or schedules.
-- Communicate cancellations or postponements politely.
+  - Use '～ことになりました' to describe a decision or outcome that has been made.
+  - Express sudden changes in plans or schedules.
+  - Communicate cancellations or postponements politely.
 culturalNotes:
-- In business, using '～ことになりました' helps to soften the impact of a change by implying
-  it's a formal decision rather than just a personal whim.
+  - In business, using '～ことになりました' helps to soften the impact of a change by
+    implying it's a formal decision rather than just a personal whim.
 grammarDetails:
-- pattern: ～ことになりました
-  meaning: It has been decided that... / It has come to pass that...
-  example:
-    kanji: 会議が中止になることになりました。
-    hiragana: かいぎがちゅうしになることになりました。
-    english: It has been decided that the meeting will be cancelled.
-    romaji: kaigi ga chuushi ninarukotoninarimashita.
+  - pattern: ～ことになりました
+    meaning: It has been decided that... / It has come to pass that...
+    example:
+      kanji: 会議が中止になることになりました。
+      hiragana: かいぎがちゅうしになることになりました。
+      english: It has been decided that the meeting will be cancelled.
+      romaji: tbd
 grammarPoints:
-- ～ことになりました
+  - ～ことになりました
 vocabulary:
-- kanji: 急に
-  hiragana: きゅうに
-  english: suddenly
-  romaji: kyuuni
-- kanji: 変更
-  hiragana: へんこう
-  english: change
-  romaji: henkou
-- kanji: 中止
-  hiragana: ちゅうし
-  english: cancellation
-  romaji: chuushi
-- kanji: 延期
-  hiragana: えんき
-  english: postponement
-  romaji: enki
-- kanji: 困る
-  hiragana: こまる
-  english: to be troubled/in trouble
-  romaji: komaru
-- kanji: 連絡
-  hiragana: れんらく
-  english: contact/communication
-  romaji: renraku
-- kanji: 会議
-  hiragana: かいぎ
-  english: meeting
-  romaji: kaigi
-- kanji: 旅行
-  hiragana: りょこう
-  english: trip
-  romaji: ryokou
-- kanji: 予定
-  hiragana: よてい
-  english: plan
-  romaji: yotei
-- kanji: 決まる
-  hiragana: きまる
-  english: to be decided
-  romaji: kima ru
-practiceLines:
-- kanji: 会議が急に中止になりました。
-  hiragana: かいぎがきゅうにちゅうしになりました。
-  english: The meeting was suddenly cancelled.
-  romaji: kaigi ga kyuuni chuushi ninarimashita.
-- kanji: 旅行が延期されることになりました。
-  hiragana: りょこうがえんきされることになりました。
-  english: It has been decided that the trip will be postponed.
-  romaji: ryokou ga enki sarerukotoninarimashita.
-- kanji: 予定が変更になりました。
-  hiragana: よていがへんこうになりました。
-  english: The plan has changed.
-  romaji: yotei ga henkou ninarimashita.
-- kanji: 急に予定が変わって困っています。
-  hiragana: きゅうによていがかわってこまっています。
-  english: I am troubled because the plan changed suddenly.
-  romaji: kyuuni yotei ga kawa tte komatsu teimasu.
-- kanji: 来週の会議は中止になりました。
-  hiragana: らいしゅうのかいぎはちゅうしになりました。
-  english: Next week's meeting has been cancelled.
-  romaji: raishuu no kaigi ha chuushi ninarimashita.
-- kanji: 旅行の日程が決まりました。
-  hiragana: りょこうのにっていがきまりました。
-  english: The trip schedule has been decided.
-  romaji: ryokou no nittei ga kima rimashita.
-- kanji: 連絡が遅れてすみません。
-  hiragana: れんらくがおくれてすみません。
-  english: Sorry for the late contact.
-  romaji: renraku ga okure tesumimasen.
-- kanji: 予定が変わることになりました。
-  hiragana: よていがかわることになりました。
-  english: It has been decided that the plan will change.
-  romaji: yotei ga kawa rukotoninarimashita.
-- kanji: 急に予定が入りました。
-  hiragana: きゅうによていがいりました。
-  english: A plan has suddenly come up.
-  romaji: kyuuni yotei ga iri mashita.
-- kanji: 会議が延期されることになりました。
-  hiragana: かいぎがえんきされることになりました。
-  english: It has been decided that the meeting will be postponed.
-  romaji: kaigi ga enki sarerukotoninarimashita.
-activities:
-- id: n4-56-meeting-builder
-  type: sentence_builder
-  prompt: Build_ "The meeting was suddenly cancelled."
-  target:
-    kanji: 会議が急に中止になりました。
-    hiragana: かいぎがきゅうにちゅうしになりました。
-    english: The meeting was suddenly cancelled.
-    romaji: kaigi ga kyuuni chuushi ninarimashita.
-  tokens:
-  - id: kaigi-ga
-    line:
-      kanji: 会議が
-      hiragana: かいぎが
-      english: the meeting (subject)
-      romaji: kaigi ga
-  - id: kyuu-ni-chuushi
-    line:
-      kanji: 急に中止
-      hiragana: きゅうにちゅうし
-      english: suddenly cancellation
-      romaji: kyuuni chuushi
-  - id: ni-narimashita
-    line:
-      kanji: になりました。
-      hiragana: になりました。
-      english: became (result).
-      romaji: ninarimashita.
-  solutionTokenIds:
-  - kaigi-ga
-  - kyuu-ni-chuushi
-  - ni-narimashita
-  feedback: Correct! Using '～になりました' for a change in state.
-- id: n4-56-trip-postponed-builder
-  type: sentence_builder
-  prompt: Build_ "The trip has been postponed."
-  target:
-    kanji: 旅行が延期されることになりました。
-    hiragana: りょこうがえんきされることになりました。
-    english: It has been decided that the trip will be postponed.
-    romaji: ryokou ga enki sarerukotoninarimashita.
-  tokens:
-  - id: ryokou-ga-enki
-    line:
-      kanji: 旅行が延期
-      hiragana: りょこうがえんき
-      english: trip postponement
-      romaji: ryokou ga enki
-  - id: sareru-koto-ni
-    line:
-      kanji: されることに
-      hiragana: されることに
-      english: it has been decided to...
-      romaji: sarerukotoni
-  - id: narimashita
-    line:
-      kanji: なりました。
-      hiragana: なりました。
-      english: become (result).
-      romaji: narimashita.
-  solutionTokenIds:
-  - ryokou-ga-enki
-  - sareru-koto-ni
-  - narimashita
-  feedback: Well done! '～ことになりました' is used for formal decisions.
-- id: n4-56-suddenly-choice
-  type: multiple_choice
-  prompt: Which word means 'suddenly'?
-  options:
-  - id: n4-56-kyuu-correct
-    choice:
-      kanji: 急に
-      hiragana: きゅうに
-      english: suddenly
-      romaji: kyuuni
-    isCorrect: true
-    feedback: Correct!
-  - id: n4-56-kyuu-distractor-1
-    choice:
-      kanji: ゆっくり
-      hiragana: ゆっくり
-      english: slowly
-      romaji: yukkuri
-    isCorrect: false
-    feedback: That means 'slowly'.
-  - id: n4-56-kyuu-distractor-2
-    choice:
-      kanji: とても
-      hiragana: とても
-      english: very
-      romaji: totemo
-    isCorrect: false
-    feedback: That means 'very'.
-- id: n4-56-plan-sniper
-  type: particle_sniper
-  prompt: 'Complete the sentence: ''The plan has changed''.'
-  target:
-    kanji: 予定が変更になりました。
-    hiragana: よていがへんこうになりました。
-    english: The plan has changed.
-    romaji: yotei ga henkou ninarimashita.
-  beforeGap:
-    kanji: 予定
+  - kanji: 急に
+    hiragana: きゅうに
+    english: suddenly
+    romaji: tbd
+  - kanji: 変更
+    hiragana: へんこう
+    english: change
+    romaji: tbd
+  - kanji: 中止
+    hiragana: ちゅうし
+    english: cancellation
+    romaji: tbd
+  - kanji: 延期
+    hiragana: えんき
+    english: postponement
+    romaji: tbd
+  - kanji: 困る
+    hiragana: こまる
+    english: to be troubled/in trouble
+    romaji: tbd
+  - kanji: 連絡
+    hiragana: れんらく
+    english: contact/communication
+    romaji: tbd
+  - kanji: 会議
+    hiragana: かいぎ
+    english: meeting
+    romaji: tbd
+  - kanji: 旅行
+    hiragana: りょこう
+    english: trip
+    romaji: tbd
+  - kanji: 予定
     hiragana: よてい
     english: plan
-    romaji: yotei
-  afterGap:
-    kanji: が変更になりました。
-    hiragana: がへんこうになりました。
-    english: has changed.
-    romaji: ga henkou ninarimashita.
-  choices:
-  - particle: が
     romaji: tbd
-    isCorrect: true
-    explanation: Correct! が marks the subject (the plan) that underwent the change.
-    id: n4-56-sniper-0
-    feedback: Correct!
-  - particle: を
+  - kanji: 決まる
+    hiragana: きまる
+    english: to be decided
     romaji: tbd
-    isCorrect: false
-    explanation: を marks the object, but the plan is the subject of the change.
-    id: n4-56-sniper-1
-    feedback: Try again.
-- id: n4-56-troubled-builder
-  type: sentence_builder
-  prompt: Build_ "I am troubled because the plan changed suddenly."
-  target:
-    kanji: 急に予定が変わって困っています。
+practiceLines:
+  - kanji: 会議が急に中止になりました。
+    hiragana: かいぎがきゅうにちゅうしになりました。
+    english: The meeting was suddenly cancelled.
+    romaji: tbd
+  - kanji: 旅行が延期されることになりました。
+    hiragana: りょこうがえんきされることになりました。
+    english: It has been decided that the trip will be postponed.
+    romaji: tbd
+  - kanji: 予定が変更になりました。
+    hiragana: よていがへんこうになりました。
+    english: The plan has changed.
+    romaji: tbd
+  - kanji: 急に予定が変わって困っています。
     hiragana: きゅうによていがかわってこまっています。
     english: I am troubled because the plan changed suddenly.
-    romaji: kyuuni yotei ga kawa tte komatsu teimasu.
-  tokens:
-  - id: kyuu-ni-yotei-ga
-    line:
-      kanji: 急に予定が
-      hiragana: きゅうによていが
-      english: Suddenly, the plan
-      romaji: kyuuni yotei ga
-  - id: kawatte-komatte
-    line:
-      kanji: 変わって困って
-      hiragana: かわってこまって
-      english: changed and is troubled
-      romaji: kawa tte komatsu te
-  - id: imasu
-    line:
-      kanji: います。
-      hiragana: います。
-      english: is (ongoing state).
-      romaji: imasu.
-  solutionTokenIds:
-  - kyuu-ni-yotei-ga
-  - kawatte-komatte
-  - imasu
-  feedback: Correct!
-- id: n4-56-friend-dialogue
-  type: dialogue_branch
-  prompt: Inform a friend about a change in plans.
-  openingNodeId: node-start
-  nodes:
-  - id: node-start
-    speaker: You
-    line:
-      kanji: 来週の旅行、中止になりました。
-      hiragana: らいしゅうのりょこう、ちゅうしになりました。
-      romaji: raishuu no ryokou , chuushi ninarimashita.
-      english: Next week's trip has been cancelled.
-    choices:
-    - id: choice-sorry
-      response:
-        kanji: 急に決まったので、すみません。
-        hiragana: きゅうにきまったので、すみません。
-        romaji: kyuuni kima ttanode , sumimasen.
-        english: It was decided suddenly, so I'm sorry.
-      feedback: Polite and informative!
-      nextNodeId: node-end
-      scoreModifier:
-        hearts: 1
-        xp: 15
-    - id: choice-blunt
-      response:
-        kanji: 旅行、なしです。
-        hiragana: りょこう、なしです。
-        romaji: ryokou , nashidesu.
-        english: Trip, no.
-      feedback: A bit too blunt for a friend.
-      nextNodeId: node-end
-      scoreModifier:
-        hearts: 0
-        xp: 5
-  - id: node-end
-    speaker: Friend
-    line:
-      kanji: そうですか。残念ですね。
-      hiragana: そうですか。ざんねんですね。
-      romaji: soudesuka. zannen desune.
-      english: I see. That's a shame.
-    choices: []
-- id: n4-56-notice-reading
-  type: reading_matrix
-  prompt: Read the cancellation notice and answer.
-  passage:
-  - kanji: 【お知らせ】
-    hiragana: 【おしらせ】
-    english: Notice
-    romaji: ( o shirase )
-  - kanji: 明日の会議は中止になりました。
-    hiragana: あしたのかいぎはちゅうしになりました。
-    english: Tomorrow's meeting has been cancelled.
-    romaji: ashita no kaigi ha chuushi ninarimashita.
-  questions:
-  - id: read-q1
-    prompt: What happened to tomorrow's meeting?
-    line:
-      kanji: 明日の会議はどうなりましたか。
-      hiragana: あしたのかいぎはどうなりましたか。
-      english: What happened to tomorrow's meeting?
-      romaji: ashita no kaigi hadounarimashitaka.
-    options:
-    - id: opt-cancelled
-      choice:
-        kanji: 中止になりました
-        hiragana: ちゅうしになりました
-        english: It was cancelled
-        romaji: chuushi ninarimashita
-      isCorrect: true
-      feedback: Correct!
-    - id: opt-postponed
-      choice:
-        kanji: 延期になりました
-        hiragana: えんきになりました
-        english: It was postponed
-        romaji: enki ninarimashita
-      isCorrect: false
-      feedback: Incorrect. The text says 'chuushi' (cancellation).
-- id: n4-56-decision-choice
-  type: multiple_choice
-  prompt: Which means 'It has been decided that... (as an outcome)'?
-  options:
-  - id: n4-56-decision-correct
-    choice:
-      kanji: ～ことになりました
-      hiragana: ～ことになりました
-      english: It has been decided that...
-      romaji: ~ kotoninarimashita
-    isCorrect: true
-    feedback: Correct!
-  - id: n4-56-decision-distractor-1
-    choice:
-      kanji: ～ことにしました
-      hiragana: ～ことにしました
-      english: I decided to...
-      romaji: ~ kotonishimashita
-    isCorrect: false
-    feedback: This means 'I (personally) decided to...', whereas 'koto ni narimashita'
-      is for external decisions/outcomes.
-  - id: n4-56-decision-distractor-2
-    choice:
-      kanji: ～することです
-      hiragana: ～することです
-      english: is to do...
-      romaji: ~ surukotodesu
-    isCorrect: false
-    feedback: This is a simple definition/nominalization.
-- id: n4-56-contact-builder
-  type: sentence_builder
-  prompt: Build_ "Please contact me if there is a change."
-  target:
-    kanji: 変更があれば、連絡してください。
-    hiragana: へんこうがあれば、れんらくしてください。
-    english: Please contact me if there is a change.
-    romaji: henkou gaareba , renraku shitekudasai.
-  tokens:
-  - id: henkou-ga-areba
-    line:
-      kanji: 変更があれば、
-      hiragana: へんこうがあれば、
-      english: if there is a change,
-      romaji: henkou gaareba ,
-  - id: renraku-shite-kudasai
-    line:
-      kanji: 連絡してください。
-      hiragana: れんらくしてください。
-      english: please contact me.
-      romaji: renraku shitekudasai.
-  solutionTokenIds:
-  - henkou-ga-areba
-  - renraku-shite-kudasai
-  feedback: Good!
-- id: n4-56-postponed-builder
-  type: sentence_builder
-  prompt: Build_ "It has been decided that the meeting will be postponed."
-  target:
-    kanji: 会議が延期されることになりました。
+    romaji: tbd
+  - kanji: 来週の会議は中止になりました。
+    hiragana: らいしゅうのかいぎはちゅうしになりました。
+    english: Next week's meeting has been cancelled.
+    romaji: tbd
+  - kanji: 旅行の日程が決まりました。
+    hiragana: りょこうのにっていがきまりました。
+    english: The trip schedule has been decided.
+    romaji: tbd
+  - kanji: 連絡が遅れてすみません。
+    hiragana: れんらくがおくれてすみません。
+    english: Sorry for the late contact.
+    romaji: tbd
+  - kanji: 予定が変わることになりました。
+    hiragana: よていがかわることになりました。
+    english: It has been decided that the plan will change.
+    romaji: tbd
+  - kanji: 急に予定が入りました。
+    hiragana: きゅうによていがいりました。
+    english: A plan has suddenly come up.
+    romaji: tbd
+  - kanji: 会議が延期されることになりました。
     hiragana: かいぎがえんきされることになりました。
     english: It has been decided that the meeting will be postponed.
-    romaji: kaigi ga enki sarerukotoninarimashita.
-  tokens:
-  - id: kaigi-ga-enki
-    line:
-      kanji: 会議が延期
-      hiragana: かいぎがえんき
-      english: meeting postponement
-      romaji: kaigi ga enki
-  - id: sareru-koto-ni
-    line:
-      kanji: されることに
-      hiragana: されることに
-      english: it has been decided to...
-      romaji: sarerukotoni
-  - id: narimashita
-    line:
-      kanji: なりました。
-      hiragana: なりました。
-      english: become (result).
-      romaji: narimashita.
-  solutionTokenIds:
-  - kaigi-ga-enki
-  - sareru-koto-ni
-  - narimashita
-  feedback: Correct!
+    romaji: tbd
+activities:
+  - id: n4-56-meeting-builder
+    type: sentence_builder
+    prompt: Build_ "The meeting was suddenly cancelled."
+    target:
+      kanji: 会議が急に中止になりました。
+      hiragana: かいぎがきゅうにちゅうしになりました。
+      english: The meeting was suddenly cancelled.
+      romaji: tbd
+    tokens:
+      - id: kaigi-ga
+        line:
+          kanji: 会議が
+          hiragana: かいぎが
+          english: the meeting (subject)
+          romaji: tbd
+      - id: kyuu-ni-chuushi
+        line:
+          kanji: 急に中止
+          hiragana: きゅうにちゅうし
+          english: suddenly cancellation
+          romaji: tbd
+      - id: ni-narimashita
+        line:
+          kanji: になりました。
+          hiragana: になりました。
+          english: became (result).
+          romaji: tbd
+    solutionTokenIds:
+      - kaigi-ga
+      - kyuu-ni-chuushi
+      - ni-narimashita
+    feedback: Correct! Using '～になりました' for a change in state.
+  - id: n4-56-trip-postponed-builder
+    type: sentence_builder
+    prompt: Build_ "The trip has been postponed."
+    target:
+      kanji: 旅行が延期されることになりました。
+      hiragana: りょこうがえんきされることになりました。
+      english: It has been decided that the trip will be postponed.
+      romaji: tbd
+    tokens:
+      - id: ryokou-ga-enki
+        line:
+          kanji: 旅行が延期
+          hiragana: りょこうがえんき
+          english: trip postponement
+          romaji: tbd
+      - id: sareru-koto-ni
+        line:
+          kanji: されることに
+          hiragana: されることに
+          english: it has been decided to...
+          romaji: tbd
+      - id: narimashita
+        line:
+          kanji: なりました。
+          hiragana: なりました。
+          english: become (result).
+          romaji: tbd
+    solutionTokenIds:
+      - ryokou-ga-enki
+      - sareru-koto-ni
+      - narimashita
+    feedback: Well done! '～ことになりました' is used for formal decisions.
+  - id: n4-56-suddenly-choice
+    type: multiple_choice
+    prompt: Which word means 'suddenly'?
+    options:
+      - id: n4-56-kyuu-correct
+        choice:
+          kanji: 急に
+          hiragana: きゅうに
+          english: suddenly
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-56-kyuu-distractor-1
+        choice:
+          kanji: ゆっくり
+          hiragana: ゆっくり
+          english: slowly
+          romaji: tbd
+        isCorrect: false
+        feedback: That means 'slowly'.
+      - id: n4-56-kyuu-distractor-2
+        choice:
+          kanji: とても
+          hiragana: とても
+          english: very
+          romaji: tbd
+        isCorrect: false
+        feedback: That means 'very'.
+  - id: n4-56-plan-sniper
+    type: particle_sniper
+    prompt: "Complete the sentence: 'The plan has changed'."
+    target:
+      kanji: 予定が変更になりました。
+      hiragana: よていがへんこうになりました。
+      english: The plan has changed.
+      romaji: tbd
+    beforeGap:
+      kanji: 予定
+      hiragana: よてい
+      english: plan
+      romaji: tbd
+    afterGap:
+      kanji: が変更になりました。
+      hiragana: がへんこうになりました。
+      english: has changed.
+      romaji: tbd
+    choices:
+      - particle: が
+        romaji: tbd
+        isCorrect: true
+        explanation: Correct! が marks the subject (the plan) that underwent the change.
+        id: n4-56-sniper-0
+        feedback: Correct!
+      - particle: を
+        romaji: tbd
+        isCorrect: false
+        explanation: を marks the object, but the plan is the subject of the change.
+        id: n4-56-sniper-1
+        feedback: Try again.
+  - id: n4-56-troubled-builder
+    type: sentence_builder
+    prompt: Build_ "I am troubled because the plan changed suddenly."
+    target:
+      kanji: 急に予定が変わって困っています。
+      hiragana: きゅうによていがかわってこまっています。
+      english: I am troubled because the plan changed suddenly.
+      romaji: tbd
+    tokens:
+      - id: kyuu-ni-yotei-ga
+        line:
+          kanji: 急に予定が
+          hiragana: きゅうによていが
+          english: Suddenly, the plan
+          romaji: tbd
+      - id: kawatte-komatte
+        line:
+          kanji: 変わって困って
+          hiragana: かわってこまって
+          english: changed and is troubled
+          romaji: tbd
+      - id: imasu
+        line:
+          kanji: います。
+          hiragana: います。
+          english: is (ongoing state).
+          romaji: tbd
+    solutionTokenIds:
+      - kyuu-ni-yotei-ga
+      - kawatte-komatte
+      - imasu
+    feedback: Correct!
+  - id: n4-56-friend-dialogue
+    type: dialogue_branch
+    prompt: Inform a friend about a change in plans.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: You
+        line:
+          kanji: 来週の旅行、中止になりました。
+          hiragana: らいしゅうのりょこう、ちゅうしになりました。
+          romaji: raishuu no ryokou , chuushi ninarimashita.
+          english: Next week's trip has been cancelled.
+        choices:
+          - id: choice-sorry
+            response:
+              kanji: 急に決まったので、すみません。
+              hiragana: きゅうにきまったので、すみません。
+              romaji: kyuuni kima ttanode , sumimasen.
+              english: It was decided suddenly, so I'm sorry.
+            feedback: Polite and informative!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 15
+          - id: choice-blunt
+            response:
+              kanji: 旅行、なしです。
+              hiragana: りょこう、なしです。
+              romaji: ryokou , nashidesu.
+              english: Trip, no.
+            feedback: A bit too blunt for a friend.
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 0
+              xp: 5
+      - id: node-end
+        speaker: Friend
+        line:
+          kanji: そうですか。残念ですね。
+          hiragana: そうですか。ざんねんですね。
+          romaji: soudesuka. zannen desune.
+          english: I see. That's a shame.
+        choices: []
+  - id: n4-56-notice-reading
+    type: reading_matrix
+    prompt: Read the cancellation notice and answer.
+    passage:
+      - kanji: 【お知らせ】
+        hiragana: 【おしらせ】
+        english: Notice
+        romaji: tbd
+      - kanji: 明日の会議は中止になりました。
+        hiragana: あしたのかいぎはちゅうしになりました。
+        english: Tomorrow's meeting has been cancelled.
+        romaji: tbd
+    questions:
+      - id: read-q1
+        prompt: What happened to tomorrow's meeting?
+        line:
+          kanji: 明日の会議はどうなりましたか。
+          hiragana: あしたのかいぎはどうなりましたか。
+          english: What happened to tomorrow's meeting?
+          romaji: tbd
+        options:
+          - id: opt-cancelled
+            choice:
+              kanji: 中止になりました
+              hiragana: ちゅうしになりました
+              english: It was cancelled
+              romaji: tbd
+            isCorrect: true
+            feedback: Correct!
+          - id: opt-postponed
+            choice:
+              kanji: 延期になりました
+              hiragana: えんきになりました
+              english: It was postponed
+              romaji: tbd
+            isCorrect: false
+            feedback: Incorrect. The text says 'chuushi' (cancellation).
+  - id: n4-56-decision-choice
+    type: multiple_choice
+    prompt: Which means 'It has been decided that... (as an outcome)'?
+    options:
+      - id: n4-56-decision-correct
+        choice:
+          kanji: ～ことになりました
+          hiragana: ～ことになりました
+          english: It has been decided that...
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-56-decision-distractor-1
+        choice:
+          kanji: ～ことにしました
+          hiragana: ～ことにしました
+          english: I decided to...
+          romaji: tbd
+        isCorrect: false
+        feedback: This means 'I (personally) decided to...', whereas 'koto ni
+          narimashita' is for external decisions/outcomes.
+      - id: n4-56-decision-distractor-2
+        choice:
+          kanji: ～することです
+          hiragana: ～することです
+          english: is to do...
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a simple definition/nominalization.
+  - id: n4-56-contact-builder
+    type: sentence_builder
+    prompt: Build_ "Please contact me if there is a change."
+    target:
+      kanji: 変更があれば、連絡してください。
+      hiragana: へんこうがあれば、れんらくしてください。
+      english: Please contact me if there is a change.
+      romaji: tbd
+    tokens:
+      - id: henkou-ga-areba
+        line:
+          kanji: 変更があれば、
+          hiragana: へんこうがあれば、
+          english: if there is a change,
+          romaji: tbd
+      - id: renraku-shite-kudasai
+        line:
+          kanji: 連絡してください。
+          hiragana: れんらくしてください。
+          english: please contact me.
+          romaji: tbd
+    solutionTokenIds:
+      - henkou-ga-areba
+      - renraku-shite-kudasai
+    feedback: Good!
+  - id: n4-56-postponed-builder
+    type: sentence_builder
+    prompt: Build_ "It has been decided that the meeting will be postponed."
+    target:
+      kanji: 会議が延期されることになりました。
+      hiragana: かいぎがえんきされることになりました。
+      english: It has been decided that the meeting will be postponed.
+      romaji: tbd
+    tokens:
+      - id: kaigi-ga-enki
+        line:
+          kanji: 会議が延期
+          hiragana: かいぎがえんき
+          english: meeting postponement
+          romaji: tbd
+      - id: sareru-koto-ni
+        line:
+          kanji: されることに
+          hiragana: されることに
+          english: it has been decided to...
+          romaji: tbd
+      - id: narimashita
+        line:
+          kanji: なりました。
+          hiragana: なりました。
+          english: become (result).
+          romaji: tbd
+    solutionTokenIds:
+      - kaigi-ga-enki
+      - sareru-koto-ni
+      - narimashita
+    feedback: Correct!

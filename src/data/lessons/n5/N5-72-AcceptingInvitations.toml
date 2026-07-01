@@ -26,7 +26,7 @@ english = "to go"
 [[vocabulary]]
 kanji = "食べる"
 hiragana = "たべる"
-romaji = "tabe ru"
+romaji = "taberu"
 english = "to eat"
 
 [[vocabulary]]
@@ -44,19 +44,19 @@ english = "movie"
 [[vocabulary]]
 kanji = "ご飯"
 hiragana = "ごはん"
-romaji = "go meshi"
+romaji = "go wa n"
 english = "meal / rice"
 
 [[vocabulary]]
 kanji = "お茶"
 hiragana = "おちゃ"
-romaji = "o cha"
+romaji = "ocha"
 english = "tea"
 
 [[vocabulary]]
 kanji = "コーヒー"
 hiragana = "こーひー"
-romaji = "koohii"
+romaji = "koーhiー"
 english = "coffee"
 
 [[vocabulary]]
@@ -68,19 +68,19 @@ english = "to see / to watch"
 [[vocabulary]]
 kanji = "行きましょう"
 hiragana = "いきましょう"
-romaji = "iki mashou"
+romaji = "ikimashou"
 english = "let's go"
 
 [[vocabulary]]
 kanji = "食べましょう"
 hiragana = "たべましょう"
-romaji = "tabe mashou"
+romaji = "tabemashou"
 english = "let's eat"
 
 [[vocabulary]]
 kanji = "飲みましょう"
 hiragana = "のみましょう"
-romaji = "nomi mashou"
+romaji = "nomimashou"
 english = "let's drink"
 
 [[activities]]
@@ -96,7 +96,7 @@ prompt = "Which one means \"Let's definitely go.\"?"
     [activities.options.choice]
     kanji = "ぜひ行きましょう。"
     hiragana = "ぜひいきましょう。"
-    romaji = "zehi iki mashou."
+    romaji = "zehiikimashou."
     english = "Let's definitely go."
 
   [[activities.options]]
@@ -107,7 +107,7 @@ prompt = "Which one means \"Let's definitely go.\"?"
     [activities.options.choice]
     kanji = "ぜひ行きます。"
     hiragana = "ぜひいきます。"
-    romaji = "zehi iki masu."
+    romaji = "zehiikimasu."
     english = "I will definitely go."
 
   [[activities.options]]
@@ -118,7 +118,7 @@ prompt = "Which one means \"Let's definitely go.\"?"
     [activities.options.choice]
     kanji = "ぜひ行きました。"
     hiragana = "ぜひいきました。"
-    romaji = "zehi iki mashita."
+    romaji = "zehiikimashita."
     english = "I definitely went."
 
 [[activities]]
@@ -131,7 +131,7 @@ feedback = "Great!"
   [activities.target]
   kanji = "ぜひ食べましょう。"
   hiragana = "ぜひたべましょう。"
-  romaji = "zehi tabe mashou."
+  romaji = "zehitabemashou."
   english = "Let's definitely eat."
 
   [[activities.tokens]]
@@ -149,7 +149,7 @@ feedback = "Great!"
     [activities.tokens.line]
     kanji = "食べましょう。"
     hiragana = "たべましょう。"
-    romaji = "tabe mashou."
+    romaji = "tabemashou."
     english = "let's eat."
 
 [[activities]]
@@ -160,7 +160,7 @@ prompt = "Choose the correct particle for \"Let's go see a movie.\""
   [activities.target]
   kanji = "映画を見に行きましょう。"
   hiragana = "えいがをみにいきましょう。"
-  romaji = "eiga wo miniiki mashou."
+  romaji = "eiga o miniikimashou."
   english = "Let's go see a movie."
 
   [activities.beforeGap]
@@ -172,13 +172,13 @@ prompt = "Choose the correct particle for \"Let's go see a movie.\""
   [activities.afterGap]
   kanji = "見に行きましょう。"
   hiragana = "みにいきましょう。"
-  romaji = "miniiki mashou."
+  romaji = "miniikimashou."
   english = "let's go see."
 
   [[activities.choices]]
   id = "n5-72-p1-0"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = true
   explanation = "を (o) marks the object (movie)."
   feedback = "N/A"
@@ -186,7 +186,7 @@ prompt = "Choose the correct particle for \"Let's go see a movie.\""
   [[activities.choices]]
   id = "n5-72-p1-1"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = false
   explanation = "が (ga) can be used, but を (o) is more common here."
   feedback = "N/A"
@@ -194,7 +194,7 @@ prompt = "Choose the correct particle for \"Let's go see a movie.\""
   [[activities.choices]]
   id = "n5-72-p1-2"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = false
   explanation = "に (ni) marks destination/time."
   feedback = "N/A"
@@ -212,7 +212,7 @@ prompt = "Which one means \"Let's drink tea.\"?"
     [activities.options.choice]
     kanji = "お茶を飲みましょう。"
     hiragana = "おちゃをのみましょう。"
-    romaji = "o cha wo nomi mashou."
+    romaji = "ocha o no mimashou."
     english = "Let's drink tea."
 
   [[activities.options]]
@@ -223,7 +223,7 @@ prompt = "Which one means \"Let's drink tea.\"?"
     [activities.options.choice]
     kanji = "お茶を飲みます。"
     hiragana = "おちゃをのみます。"
-    romaji = "o cha wo nomi masu."
+    romaji = "ocha o no mimasu."
     english = "I will drink tea."
 
   [[activities.options]]
@@ -234,7 +234,7 @@ prompt = "Which one means \"Let's drink tea.\"?"
     [activities.options.choice]
     kanji = "お茶を飲みました。"
     hiragana = "おちゃをのみました。"
-    romaji = "o cha wo nomi mashita."
+    romaji = "ocha o no mimashita."
     english = "I drank tea."
 
 [[activities]]
@@ -247,7 +247,7 @@ feedback = "Excellent!"
   [activities.target]
   kanji = "ぜひコーヒーを飲みましょう。"
   hiragana = "ぜひこーひーをのみましょう。"
-  romaji = "zehi koohii wo nomi mashou."
+  romaji = "zehikoーhiー o no mimashou."
   english = "Let's definitely drink coffee."
 
   [[activities.tokens]]
@@ -265,7 +265,7 @@ feedback = "Excellent!"
     [activities.tokens.line]
     kanji = "コーヒーを"
     hiragana = "こーひーを"
-    romaji = "koohii wo"
+    romaji = "koーhiー o"
     english = "coffee (object)"
 
   [[activities.tokens]]
@@ -274,7 +274,7 @@ feedback = "Excellent!"
     [activities.tokens.line]
     kanji = "飲みましょう。"
     hiragana = "のみましょう。"
-    romaji = "nomi mashou."
+    romaji = "nomimashou."
     english = "let's drink."
 
 [[activities]]
@@ -285,25 +285,25 @@ prompt = "Choose the correct particle for \"Let's eat a meal.\""
   [activities.target]
   kanji = "ご飯を食べましょう。"
   hiragana = "ごはんをたべましょう。"
-  romaji = "go meshi wo tabe mashou."
+  romaji = "go wa n' o tabemashou."
   english = "Let's eat a meal."
 
   [activities.beforeGap]
   kanji = "ご飯"
   hiragana = "ごはん"
-  romaji = "go meshi"
+  romaji = "go wa n"
   english = "meal"
 
   [activities.afterGap]
   kanji = "食べましょう。"
   hiragana = "たべましょう。"
-  romaji = "tabe mashou."
+  romaji = "tabemashou."
   english = "let's eat."
 
   [[activities.choices]]
   id = "n5-72-p2-0"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = true
   explanation = "を (o) marks the object (meal)."
   feedback = "N/A"
@@ -311,7 +311,7 @@ prompt = "Choose the correct particle for \"Let's eat a meal.\""
   [[activities.choices]]
   id = "n5-72-p2-1"
   particle = "は"
-  romaji = "tbd"
+  romaji = "ha"
   isCorrect = false
   explanation = "は (wa) marks the topic."
   feedback = "N/A"
@@ -319,7 +319,7 @@ prompt = "Choose the correct particle for \"Let's eat a meal.\""
   [[activities.choices]]
   id = "n5-72-p2-2"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = false
   explanation = "に (ni) marks time/direction."
   feedback = "N/A"
@@ -337,7 +337,7 @@ prompt = "Which one means \"Let's definitely drink.\"?"
     [activities.options.choice]
     kanji = "ぜひ飲みましょう。"
     hiragana = "ぜひのみましょう。"
-    romaji = "zehi nomi mashou."
+    romaji = "zehi no mimashou."
     english = "Let's definitely drink."
 
   [[activities.options]]
@@ -348,7 +348,7 @@ prompt = "Which one means \"Let's definitely drink.\"?"
     [activities.options.choice]
     kanji = "ぜひ飲みます。"
     hiragana = "ぜひのみます。"
-    romaji = "zehi nomi masu."
+    romaji = "zehi no mimasu."
     english = "I will definitely drink."
 
   [[activities.options]]
@@ -359,7 +359,7 @@ prompt = "Which one means \"Let's definitely drink.\"?"
     [activities.options.choice]
     kanji = "ぜひ飲みました。"
     hiragana = "ぜひのみました。"
-    romaji = "zehi nomi mashita."
+    romaji = "zehi no mimashita."
     english = "I definitely drank."
 
 [[activities]]
@@ -372,7 +372,7 @@ feedback = "Good!"
   [activities.target]
   kanji = "映画を見に行きましょう。"
   hiragana = "えいがをみにいきましょう。"
-  romaji = "eiga wo miniiki mashou."
+  romaji = "eiga o miniikimashou."
   english = "Let's go see a movie."
 
   [[activities.tokens]]
@@ -381,7 +381,7 @@ feedback = "Good!"
     [activities.tokens.line]
     kanji = "映画を"
     hiragana = "えいがを"
-    romaji = "eiga wo"
+    romaji = "eiga o"
     english = "movie (object)"
 
   [[activities.tokens]]
@@ -399,7 +399,7 @@ feedback = "Good!"
     [activities.tokens.line]
     kanji = "行きましょう。"
     hiragana = "いきましょう。"
-    romaji = "iki mashou."
+    romaji = "ikimashou."
     english = "let's go."
 
 [[activities]]
@@ -412,7 +412,7 @@ feedback = "Well done!"
   [activities.target]
   kanji = "お茶を飲みましょう。"
   hiragana = "おちゃをのみましょう。"
-  romaji = "o cha wo nomi mashou."
+  romaji = "ocha o no mimashou."
   english = "Let's drink tea."
 
   [[activities.tokens]]
@@ -421,7 +421,7 @@ feedback = "Well done!"
     [activities.tokens.line]
     kanji = "お茶を"
     hiragana = "おちゃを"
-    romaji = "o cha wo"
+    romaji = "ocha o"
     english = "tea (object)"
 
   [[activities.tokens]]
@@ -430,7 +430,7 @@ feedback = "Well done!"
     [activities.tokens.line]
     kanji = "飲みましょう。"
     hiragana = "のみましょう。"
-    romaji = "nomi mashou."
+    romaji = "nomimashou."
     english = "let's drink."
 
 [[activities]]
@@ -446,7 +446,7 @@ prompt = "Which one means \"Let's drink coffee.\"?"
     [activities.options.choice]
     kanji = "コーヒーを飲みましょう。"
     hiragana = "こーひーをのみましょう。"
-    romaji = "koohii wo nomi mashou."
+    romaji = "koーhiー o no mimashou."
     english = "Let's drink coffee."
 
   [[activities.options]]
@@ -457,7 +457,7 @@ prompt = "Which one means \"Let's drink coffee.\"?"
     [activities.options.choice]
     kanji = "コーヒーを飲みます。"
     hiragana = "こーひーをのみます。"
-    romaji = "koohii wo nomi masu."
+    romaji = "koーhiー o no mimasu."
     english = "I will drink coffee."
 
   [[activities.options]]
@@ -468,7 +468,7 @@ prompt = "Which one means \"Let's drink coffee.\"?"
     [activities.options.choice]
     kanji = "コーヒーを飲みました。"
     hiragana = "こーひーをのみました。"
-    romaji = "koohii wo nomi mashita."
+    romaji = "koーhiー o no mimashita."
     english = "I drank coffee."
 
 [[grammarDetails]]
@@ -478,65 +478,65 @@ meaning = "By all means, let's ~!"
   [grammarDetails.example]
   kanji = "ぜひ行きましょう。"
   hiragana = "ぜひいきましょう。"
-  romaji = "zehi iki mashou."
+  romaji = "zehiikimashou."
   english = "Let's definitely go!"
 
 [[practiceLines]]
 kanji = "ぜひ行きましょう。"
 hiragana = "ぜひいきましょう。"
-romaji = "zehi iki mashou."
+romaji = "zehiikimashou."
 english = "Let's definitely go."
 
 [[practiceLines]]
 kanji = "ぜひ食べましょう。"
 hiragana = "ぜひたべましょう。"
-romaji = "zehi tabe mashou."
+romaji = "zehitabemashou."
 english = "Let's definitely eat."
 
 [[practiceLines]]
 kanji = "ぜひ飲みましょう。"
 hiragana = "ぜひのみましょう。"
-romaji = "zehi nomi mashou."
+romaji = "zehi no mimashou."
 english = "Let's definitely drink."
 
 [[practiceLines]]
 kanji = "映画を見に行きましょう。"
 hiragana = "えいがをみにいきましょう。"
-romaji = "eiga wo miniiki mashou."
+romaji = "eiga o miniikimashou."
 english = "Let's go see a movie."
 
 [[practiceLines]]
 kanji = "ご飯を食べに行きましょう。"
 hiragana = "ごはんをたべにいきましょう。"
-romaji = "go meshi wo tabe ni iki mashou."
+romaji = "go wa n' o tabeniikimashou."
 english = "Let's go eat a meal."
 
 [[practiceLines]]
 kanji = "お茶を飲みましょう。"
 hiragana = "おちゃをのみましょう。"
-romaji = "o cha wo nomi mashou."
+romaji = "ocha o no mimashou."
 english = "Let's drink tea."
 
 [[practiceLines]]
 kanji = "コーヒーを飲みましょう。"
 hiragana = "こーひーをのみましょう。"
-romaji = "koohii wo nomi mashou."
+romaji = "koーhiー o no mimashou."
 english = "Let's drink coffee."
 
 [[practiceLines]]
 kanji = "ぜひ、行きましょう。"
 hiragana = "ぜひ、いきましょう。"
-romaji = "zehi , iki mashou."
+romaji = "zehi, ikimashou."
 english = "Yes, let's go."
 
 [[practiceLines]]
 kanji = "ぜひ、食べましょう。"
 hiragana = "ぜひ、たべましょう。"
-romaji = "zehi , tabe mashou."
+romaji = "zehi, tabemashou."
 english = "Yes, let's eat."
 
 [[practiceLines]]
 kanji = "ぜひ、飲みましょう。"
 hiragana = "ぜひ、のみましょう。"
-romaji = "zehi , nomi mashou."
+romaji = "zehi, nomimashou."
 english = "Yes, let's drink."

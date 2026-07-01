@@ -16,61 +16,61 @@ grammarPoints = [ "necessity, obligation, preparation" ]
 [[vocabulary]]
 kanji = "申請書"
 hiragana = "しんせいしょ"
-romaji = "tbd"
+romaji = "shinseisho"
 english = "application form"
 
 [[vocabulary]]
 kanji = "口座"
 hiragana = "こうざ"
-romaji = "tbd"
+romaji = "kouza"
 english = "bank account"
 
 [[vocabulary]]
 kanji = "郵便"
 hiragana = "ゆうびん"
-romaji = "tbd"
+romaji = "yuubin"
 english = "mail/post"
 
 [[vocabulary]]
 kanji = "住所"
 hiragana = "じゅうしょ"
-romaji = "tbd"
+romaji = "juusho"
 english = "address"
 
 [[vocabulary]]
 kanji = "必要"
 hiragana = "ひつよう"
-romaji = "tbd"
+romaji = "hitsuyou"
 english = "necessary"
 
 [[vocabulary]]
 kanji = "提出"
 hiragana = "ていしゅつ"
-romaji = "tbd"
+romaji = "teishutsu"
 english = "submission"
 
 [[vocabulary]]
 kanji = "書類"
 hiragana = "しょるい"
-romaji = "tbd"
+romaji = "shorui"
 english = "documents"
 
 [[vocabulary]]
 kanji = "作成"
 hiragana = "さくせい"
-romaji = "tbd"
+romaji = "sakusei"
 english = "creation/preparation"
 
 [[vocabulary]]
 kanji = "変更"
 hiragana = "へんこう"
-romaji = "tbd"
+romaji = "henkou"
 english = "change"
 
 [[vocabulary]]
 kanji = "確認"
 hiragana = "かくにん"
-romaji = "tbd"
+romaji = "kakunin"
 english = "confirmation"
 
 [[activities]]
@@ -86,7 +86,7 @@ prompt = "Which sentence expresses a necessity?"
     [activities.options.choice]
     kanji = "申請書を出す必要があります。"
     hiragana = "しんせいしょをだすひつようがあります。"
-    romaji = "tbd"
+    romaji = "shinseisho o dasuhitsuyougaarimasu."
     english = "It is necessary to submit the application form."
 
   [[activities.options]]
@@ -97,7 +97,7 @@ prompt = "Which sentence expresses a necessity?"
     [activities.options.choice]
     kanji = "申請書を出してください。"
     hiragana = "しんせいしょをだしてください。"
-    romaji = "tbd"
+    romaji = "shinseisho o dashitekudasai."
     english = "Please submit the application form."
 
   [[activities.options]]
@@ -108,7 +108,7 @@ prompt = "Which sentence expresses a necessity?"
     [activities.options.choice]
     kanji = "申請書を出しました。"
     hiragana = "しんせいしょをだしました。"
-    romaji = "tbd"
+    romaji = "shinseisho o dashimashita."
     english = "I submitted the application form."
 
 [[activities]]
@@ -121,7 +121,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "口座を作成しなければなりません。"
   hiragana = "こうざをさくせいしなければなりません。"
-  romaji = "tbd"
+  romaji = "kouza o sakuseishinakerebanarimasen."
   english = "I must create a bank account."
 
   [[activities.tokens]]
@@ -130,7 +130,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "口座を"
     hiragana = "こうざを"
-    romaji = "tbd"
+    romaji = "kouza o"
     english = "a bank account (object)"
 
   [[activities.tokens]]
@@ -139,7 +139,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "作成しなければ"
     hiragana = "さくせいしなければ"
-    romaji = "tbd"
+    romaji = "sakuseishinakereba"
     english = "if not create"
 
   [[activities.tokens]]
@@ -148,7 +148,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "なりません。"
     hiragana = "なりません。"
-    romaji = "tbd"
+    romaji = "narimasen."
     english = "it won't do."
 
 [[activities]]
@@ -159,19 +159,19 @@ prompt = "Select the correct particle: 'Prepare the documents [in advance].'"
   [activities.target]
   kanji = "書類を準備しておきます。"
   hiragana = "しょるいをじゅんびしておきます。"
-  romaji = "tbd"
+  romaji = "shorui o junbishiteokimasu."
   english = "I will prepare the documents in advance."
 
   [activities.beforeGap]
   kanji = "書類"
   hiragana = "しょるい"
-  romaji = "tbd"
+  romaji = "shorui"
   english = "documents"
 
   [activities.afterGap]
   kanji = "を準備しておきます。"
   hiragana = "をじゅんびしておきます。"
-  romaji = "tbd"
+  romaji = "ojunbishiteokimasu."
   english = "prepare in advance."
 
   [[activities.choices]]
@@ -203,7 +203,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "こちらに書類を提出してください。"
     hiragana = "こちらにしょるいをていしゅつしてください。"
-    romaji = "kochirani shorui wo teishutsu shitekudasai."
+    romaji = "kochiranishorui o teishutsushitekudasai."
     english = "Please submit the documents here."
 
     [[activities.nodes.choices]]
@@ -214,7 +214,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "はい、わかりました。"
       hiragana = "はい、わかりました。"
-      romaji = "hai , wakarimashita."
+      romaji = "hai, wakarimashita."
       english = "Yes, understood."
 
       [activities.nodes.choices.scoreModifier]
@@ -229,7 +229,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "申請書も必要ですか。"
       hiragana = "しんせいしょもひつようですか。"
-      romaji = "shinseisho mo hitsuyou desuka."
+      romaji = "shinseishomohitsuyoudesuka."
       english = "Is an application form also necessary?"
 
       [activities.nodes.choices.scoreModifier]
@@ -244,7 +244,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "はい、必要です。"
     hiragana = "はい、ひつようです。"
-    romaji = "hai , hitsuyou desu."
+    romaji = "hai, hitsuyoudesu."
     english = "Yes, it is necessary."
 
 [[activities]]
@@ -255,13 +255,13 @@ prompt = "Read the address instruction and answer."
   [[activities.passage]]
   kanji = "住所を書いてください。"
   hiragana = "じゅうしょをかいてください。"
-  romaji = "tbd"
+  romaji = "juusho o kaitekudasai."
   english = "Please write your address."
 
   [[activities.passage]]
   kanji = "郵便番号も必要です。"
   hiragana = "ゆうびんばんごうもひつようです。"
-  romaji = "tbd"
+  romaji = "yuubinbangoumohitsuyoudesu."
   english = "The postal code is also necessary."
 
   [[activities.questions]]
@@ -271,7 +271,7 @@ prompt = "Read the address instruction and answer."
     [activities.questions.line]
     kanji = "何を書いてくださいか。"
     hiragana = "なにをかいてくださいか。"
-    romaji = "tbd"
+    romaji = "nani o kaitekudasaika."
     english = "What should be written?"
 
     [[activities.questions.options]]
@@ -282,7 +282,7 @@ prompt = "Read the address instruction and answer."
       [activities.questions.options.choice]
       kanji = "住所"
       hiragana = "じゅうしょ"
-      romaji = "tbd"
+      romaji = "juusho"
       english = "The address"
 
     [[activities.questions.options]]
@@ -293,7 +293,7 @@ prompt = "Read the address instruction and answer."
       [activities.questions.options.choice]
       kanji = "郵便番号"
       hiragana = "ゆうびんばんごう"
-      romaji = "tbd"
+      romaji = "yuubinbangou"
       english = "The postal code"
 
 [[activities]]
@@ -306,7 +306,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "申請書を提出しなければなりません。"
   hiragana = "しんせいしょをていしゅつしなければなりません。"
-  romaji = "tbd"
+  romaji = "shinseisho o teishutsushinakerebanarimasen."
   english = "I must submit the application form."
 
   [[activities.tokens]]
@@ -315,7 +315,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "申請書を"
     hiragana = "しんせいしょを"
-    romaji = "tbd"
+    romaji = "shinseisho o"
     english = "the application form (object)"
 
   [[activities.tokens]]
@@ -324,7 +324,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "提出しなければ"
     hiragana = "ていしゅつしなければ"
-    romaji = "tbd"
+    romaji = "teishutsushinakereba"
     english = "if not submit"
 
   [[activities.tokens]]
@@ -333,7 +333,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "なりません。"
     hiragana = "なりません。"
-    romaji = "tbd"
+    romaji = "narimasen."
     english = "it won't do."
 
 [[activities]]
@@ -349,7 +349,7 @@ prompt = "Which sentence means 'I will prepare the documents in advance'?"
     [activities.options.choice]
     kanji = "書類を準備しておきます。"
     hiragana = "しょるいをじゅんびしておきます。"
-    romaji = "tbd"
+    romaji = "shorui o junbishiteokimasu."
     english = "I will prepare the documents in advance."
 
   [[activities.options]]
@@ -360,7 +360,7 @@ prompt = "Which sentence means 'I will prepare the documents in advance'?"
     [activities.options.choice]
     kanji = "書類を準備します。"
     hiragana = "しょるいをじゅんびします。"
-    romaji = "tbd"
+    romaji = "shorui o junbishimasu."
     english = "I will prepare the documents."
 
   [[activities.options]]
@@ -371,7 +371,7 @@ prompt = "Which sentence means 'I will prepare the documents in advance'?"
     [activities.options.choice]
     kanji = "書類を準備してください。"
     hiragana = "しょるいをじゅんびしてください。"
-    romaji = "tbd"
+    romaji = "shorui o junbishitekudasai."
     english = "Please prepare the documents."
 
 [[activities]]
@@ -382,19 +382,19 @@ prompt = "Select the correct particle: 'I must open [a] bank account.'"
   [activities.target]
   kanji = "口座を作らなければなりません。"
   hiragana = "こうざをつくらなければなりません。"
-  romaji = "tbd"
+  romaji = "kouza o tsukuranakerebanarimasen."
   english = "I must open a bank account."
 
   [activities.beforeGap]
   kanji = "口座"
   hiragana = "こうざ"
-  romaji = "tbd"
+  romaji = "kouza"
   english = "bank account"
 
   [activities.afterGap]
   kanji = "を作らなければなりません。"
   hiragana = "をつくらなければなりません。"
-  romaji = "tbd"
+  romaji = "otsukuranakerebanarimasen."
   english = "must create."
 
   [[activities.choices]]
@@ -423,7 +423,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "書類を提出する必要があります。"
   hiragana = "しょるいをていしゅつするひつようがあります。"
-  romaji = "tbd"
+  romaji = "shorui o teishutsusuruhitsuyougaarimasu."
   english = "I need to submit the documents."
 
   [[activities.tokens]]
@@ -432,7 +432,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "書類を"
     hiragana = "しょるいを"
-    romaji = "tbd"
+    romaji = "shorui o"
     english = "the documents (object)"
 
   [[activities.tokens]]
@@ -441,7 +441,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "提出するひつよう"
     hiragana = "ていしゅつするひつよう"
-    romaji = "tbd"
+    romaji = "teishutsusuruhitsuyou"
     english = "necessity of submitting"
 
   [[activities.tokens]]
@@ -450,7 +450,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "があります。"
     hiragana = "があります。"
-    romaji = "tbd"
+    romaji = "gaarimasu."
     english = "there is."
 
 [[activities]]
@@ -466,7 +466,7 @@ prompt = "Which sentence means 'It is necessary to change the address'?"
     [activities.options.choice]
     kanji = "住所を変更する必要があります。"
     hiragana = "じゅうしょをへんこうするひつようがあります。"
-    romaji = "tbd"
+    romaji = "juusho o e nkousuruhitsuyougaarimasu."
     english = "It is necessary to change the address."
 
   [[activities.options]]
@@ -477,7 +477,7 @@ prompt = "Which sentence means 'It is necessary to change the address'?"
     [activities.options.choice]
     kanji = "住所を変更してください。"
     hiragana = "じゅうしょをへんこうしてください。"
-    romaji = "tbd"
+    romaji = "juusho o e nkoushitekudasai."
     english = "Please change the address."
 
   [[activities.options]]
@@ -488,7 +488,7 @@ prompt = "Which sentence means 'It is necessary to change the address'?"
     [activities.options.choice]
     kanji = "住所を変更しました。"
     hiragana = "じゅうしょをへんこうしました。"
-    romaji = "tbd"
+    romaji = "juusho o e nkoushimashita."
     english = "I changed the address."
 
 [[grammarDetails]]
@@ -498,65 +498,65 @@ meaning = "need to..., must..., do in advance"
   [grammarDetails.example]
   kanji = "申請書を出す必要があります。"
   hiragana = "しんせいしょをだすひつようがあります。"
-  romaji = "tbd"
+  romaji = "shinseisho o dasuhitsuyougaarimasu."
   english = "It is necessary to submit the application form."
 
 [[practiceLines]]
 kanji = "申請書を出す必要があります。"
 hiragana = "しんせいしょをだすひつようがあります。"
-romaji = "tbd"
+romaji = "shinseisho o dasuhitsuyougaarimasu."
 english = "It is necessary to submit the application form."
 
 [[practiceLines]]
 kanji = "口座を作らなければなりません。"
 hiragana = "こうざをつくらなければなりません。"
-romaji = "tbd"
+romaji = "kouza o tsukuranakerebanarimasen."
 english = "I must open a bank account."
 
 [[practiceLines]]
 kanji = "書類を準備しておきます。"
 hiragana = "しょるいをじゅんびしておきます。"
-romaji = "tbd"
+romaji = "shorui o junbishiteokimasu."
 english = "I will prepare the documents in advance."
 
 [[practiceLines]]
 kanji = "住所を変更する必要があります。"
 hiragana = "じゅうしょをへんこうするひつようがあります。"
-romaji = "tbd"
+romaji = "juusho o e nkousuruhitsuyougaarimasu."
 english = "It is necessary to change the address."
 
 [[practiceLines]]
 kanji = "郵便を出す必要があります。"
 hiragana = "ゆうびんをだすひつようがあります。"
-romaji = "tbd"
+romaji = "yuubin' o dasuhitsuyougaarimasu."
 english = "It is necessary to send the mail."
 
 [[practiceLines]]
 kanji = "名前を書かなければなりません。"
 hiragana = "なまえをかかなければなりません。"
-romaji = "tbd"
+romaji = "namae o kakanakerebanarimasen."
 english = "I must write my name."
 
 [[practiceLines]]
 kanji = "提出してください。"
 hiragana = "ていしゅつしてください。"
-romaji = "tbd"
+romaji = "teishutsushitekudasai."
 english = "Please submit."
 
 [[practiceLines]]
 kanji = "住所を確認しておきます。"
 hiragana = "じゅうしょをかくにんしておきます。"
-romaji = "tbd"
+romaji = "juusho o kakuninshiteokimasu."
 english = "I will check the address in advance."
 
 [[practiceLines]]
 kanji = "申請書を作成する必要があります。"
 hiragana = "しんせいしょをさくせいするひつようがあります。"
-romaji = "tbd"
+romaji = "shinseisho o sakuseisuruhitsuyougaarimasu."
 english = "It is necessary to create the application form."
 
 [[practiceLines]]
 kanji = "書類を提出しなければなりません。"
 hiragana = "しょるいをていしゅつしなければなりません。"
-romaji = "tbd"
+romaji = "shorui o teishutsushinakerebanarimasen."
 english = "I must submit the documents."

@@ -13,7 +13,7 @@ grammarPoints = [ "～に送ります" ]
 [[vocabulary]]
 kanji = "メール"
 hiragana = "めーる"
-romaji = "meeru"
+romaji = "meーru"
 english = "email"
 
 [[vocabulary]]
@@ -49,7 +49,7 @@ english = "to read"
 [[vocabulary]]
 kanji = "人"
 hiragana = "ひと"
-romaji = "nin"
+romaji = "hito"
 english = "person"
 
 [[vocabulary]]
@@ -83,7 +83,7 @@ prompt = 'Which one means "I will send an email to Mr. Tanaka."?'
     [activities.options.choice]
     kanji = "田中さんにメールを送ります。"
     hiragana = "たなかさんにめーるをおくります。"
-    romaji = "tanaka sanni meeru wo okuri masu."
+    romaji = "tanakasannimeーru o okurimasu."
     english = "I will send an email to Mr. Tanaka."
 
   [[activities.options]]
@@ -94,7 +94,7 @@ prompt = 'Which one means "I will send an email to Mr. Tanaka."?'
     [activities.options.choice]
     kanji = "田中さんをメールを送ります。"
     hiragana = "たなかさんをめーるをおくります。"
-    romaji = "tanaka sanwo meeru wo okuri masu."
+    romaji = "tanakasan' o meーru o okurimasu."
     english = "I will send an email to Mr. Tanaka. (incorrect particle)"
 
   [[activities.options]]
@@ -105,7 +105,7 @@ prompt = 'Which one means "I will send an email to Mr. Tanaka."?'
     [activities.options.choice]
     kanji = "田中さんにメールを送りますか。"
     hiragana = "たなかさんにめーるをおくりますか。"
-    romaji = "tanaka sanni meeru wo okuri masuka."
+    romaji = "tanakasannimeーru o okurimasuka."
     english = "Will you send an email to Mr. Tanaka?"
 
 [[activities]]
@@ -116,25 +116,25 @@ prompt = 'Choose the correct particle for "Send it to Mr. Tanaka."'
   [activities.target]
   kanji = "田中さんに送ります。"
   hiragana = "たなかさんにおくります。"
-  romaji = "tanaka sanni okuri masu."
+  romaji = "tanakasanniokurimasu."
   english = "I will send it to Mr. Tanaka."
 
   [activities.beforeGap]
   kanji = "田中さん"
   hiragana = "たなかさん"
-  romaji = "tanaka san"
+  romaji = "tanakasan"
   english = "Mr. Tanaka"
 
   [activities.afterGap]
   kanji = "送ります。"
   hiragana = "おくります。"
-  romaji = "okuri masu."
+  romaji = "okurimasu."
   english = "will send."
 
   [[activities.choices]]
   id = "n5-68-p1-0"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = true
   explanation = "に (ni) marks the recipient."
   feedback = "N/A"
@@ -142,7 +142,7 @@ prompt = 'Choose the correct particle for "Send it to Mr. Tanaka."'
   [[activities.choices]]
   id = "n5-68-p1-1"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "を (o) marks the object."
   feedback = "N/A"
@@ -150,7 +150,7 @@ prompt = 'Choose the correct particle for "Send it to Mr. Tanaka."'
   [[activities.choices]]
   id = "n5-68-p1-2"
   particle = "は"
-  romaji = "tbd"
+  romaji = "ha"
   isCorrect = false
   explanation = "は (wa) marks the topic."
   feedback = "N/A"
@@ -163,25 +163,25 @@ prompt = 'Choose the correct particle for "I send an email."'
   [activities.target]
   kanji = "メールを送ります。"
   hiragana = "めーるをおくります。"
-  romaji = "meeru wo okuri masu."
+  romaji = "meーru o okurimasu."
   english = "I send an email."
 
   [activities.beforeGap]
   kanji = "メール"
   hiragana = "めーる"
-  romaji = "meeru"
+  romaji = "meーru"
   english = "email"
 
   [activities.afterGap]
   kanji = "送ります。"
   hiragana = "おくります。"
-  romaji = "okuri masu."
+  romaji = "okurimasu."
   english = "to send."
 
   [[activities.choices]]
   id = "n5-68-p2-0"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = true
   explanation = "を (o) marks the object (email)."
   feedback = "N/A"
@@ -189,7 +189,7 @@ prompt = 'Choose the correct particle for "I send an email."'
   [[activities.choices]]
   id = "n5-68-p2-1"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = false
   explanation = "に (ni) is a direction or time particle."
   feedback = "N/A"
@@ -197,7 +197,7 @@ prompt = 'Choose the correct particle for "I send an email."'
   [[activities.choices]]
   id = "n5-68-p2-2"
   particle = "は"
-  romaji = "tbd"
+  romaji = "ha"
   isCorrect = false
   explanation = "は (wa) marks the topic."
   feedback = "N/A"
@@ -212,7 +212,7 @@ feedback = "Good!"
   [activities.target]
   kanji = "誰にメールを送りますか。"
   hiragana = "だれにめーるをおくりますか。"
-  romaji = "dare ni meeru wo okuri masuka."
+  romaji = "darenimeーru o okurimasuka."
   english = "Who will you send the email to?"
 
   [[activities.tokens]]
@@ -221,7 +221,7 @@ feedback = "Good!"
     [activities.tokens.line]
     kanji = "誰に"
     hiragana = "だれに"
-    romaji = "dare ni"
+    romaji = "dareni"
     english = "to whom"
 
   [[activities.tokens]]
@@ -230,7 +230,7 @@ feedback = "Good!"
     [activities.tokens.line]
     kanji = "メールを"
     hiragana = "めーるを"
-    romaji = "meeru wo"
+    romaji = "meーru o"
     english = "email (object)"
 
   [[activities.tokens]]
@@ -239,7 +239,7 @@ feedback = "Good!"
     [activities.tokens.line]
     kanji = "送りますか。"
     hiragana = "おくりますか。"
-    romaji = "okuri masuka."
+    romaji = "okurimasuka."
     english = "will you send?"
 
 [[activities]]
@@ -252,7 +252,7 @@ feedback = "Well done!"
   [activities.target]
   kanji = "件名を書きます。"
   hiragana = "けんめいをかきます。"
-  romaji = "kenmei wo kaki masu."
+  romaji = "kenmei o kakimasu."
   english = "I will write the subject."
 
   [[activities.tokens]]
@@ -261,7 +261,7 @@ feedback = "Well done!"
     [activities.tokens.line]
     kanji = "件名を"
     hiragana = "けんめいを"
-    romaji = "kenmei wo"
+    romaji = "kenmei o"
     english = "subject (object)"
 
   [[activities.tokens]]
@@ -270,7 +270,7 @@ feedback = "Well done!"
     [activities.tokens.line]
     kanji = "書きます。"
     hiragana = "かきます。"
-    romaji = "kaki masu."
+    romaji = "kakimasu."
     english = "will write."
 
 [[activities]]
@@ -286,7 +286,7 @@ prompt = 'Which one means "I will read the email."?'
     [activities.options.choice]
     kanji = "メールを読みます。"
     hiragana = "めーるをよみます。"
-    romaji = "meeru wo yomi masu."
+    romaji = "meーru o yomimasu."
     english = "I will read the email."
 
   [[activities.options]]
@@ -297,7 +297,7 @@ prompt = 'Which one means "I will read the email."?'
     [activities.options.choice]
     kanji = "メールを読みました。"
     hiragana = "めーるをよみました。"
-    romaji = "meeru wo yomi mashita."
+    romaji = "meーru o yomimashita."
     english = "I read the email."
 
   [[activities.options]]
@@ -308,7 +308,7 @@ prompt = 'Which one means "I will read the email."?'
     [activities.options.choice]
     kanji = "メールが読みます。"
     hiragana = "めーるがよみます。"
-    romaji = "meeru ga yomi masu."
+    romaji = "meーrugayomimasu."
     english = "The email reads. (incorrect particle)"
 
 [[activities]]
@@ -321,7 +321,7 @@ feedback = "Great job!"
   [activities.target]
   kanji = "名前を書きます。"
   hiragana = "なまえをかきます。"
-  romaji = "namae wo kaki masu."
+  romaji = "namae o kakimasu."
   english = "I will write the name."
 
   [[activities.tokens]]
@@ -330,7 +330,7 @@ feedback = "Great job!"
     [activities.tokens.line]
     kanji = "名前を"
     hiragana = "なまえを"
-    romaji = "namae wo"
+    romaji = "namae o"
     english = "name (object)"
 
   [[activities.tokens]]
@@ -339,7 +339,7 @@ feedback = "Great job!"
     [activities.tokens.line]
     kanji = "書きます。"
     hiragana = "かきます。"
-    romaji = "kaki masu."
+    romaji = "kakimasu."
     english = "will write."
 
 [[activities]]
@@ -355,7 +355,7 @@ prompt = 'Which one means "I will send it to the recipient."?'
     [activities.options.choice]
     kanji = "宛先に送ります。"
     hiragana = "あてさきにおくります。"
-    romaji = "atesaki ni okuri masu."
+    romaji = "atesakiniokurimasu."
     english = "I will send it to the recipient."
 
   [[activities.options]]
@@ -366,7 +366,7 @@ prompt = 'Which one means "I will send it to the recipient."?'
     [activities.options.choice]
     kanji = "宛先を送ります。"
     hiragana = "あてさきをおくります。"
-    romaji = "atesaki wo okuri masu."
+    romaji = "atesaki o okurimasu."
     english = "I will send the recipient. (incorrect particle)"
 
   [[activities.options]]
@@ -377,7 +377,7 @@ prompt = 'Which one means "I will send it to the recipient."?'
     [activities.options.choice]
     kanji = "宛先が送ります。"
     hiragana = "あてさきがおくります。"
-    romaji = "atesaki ga okuri masu."
+    romaji = "atesakigaokurimasu."
     english = "The recipient sends it."
 
 [[activities]]
@@ -393,7 +393,7 @@ prompt = 'Which one means "I will read the email now."?'
     [activities.options.choice]
     kanji = "今メールを読みます。"
     hiragana = "いまめーるをよみます。"
-    romaji = "ima meeru wo yomi masu."
+    romaji = "imameーru o yomimasu."
     english = "I will read the email now."
 
   [[activities.options]]
@@ -404,7 +404,7 @@ prompt = 'Which one means "I will read the email now."?'
     [activities.options.choice]
     kanji = "今メールを読みました。"
     hiragana = "いまめーるをよみました。"
-    romaji = "ima meeru wo yomi mashita."
+    romaji = "imameーru o yomimashita."
     english = "I read the email now."
 
   [[activities.options]]
@@ -415,7 +415,7 @@ prompt = 'Which one means "I will read the email now."?'
     [activities.options.choice]
     kanji = "今、メールです。"
     hiragana = "いま、めーるです。"
-    romaji = "ima , meeru desu."
+    romaji = "ima, meーrudesu."
     english = "It is an email now."
 
 [[activities]]
@@ -428,7 +428,7 @@ feedback = "Excellent!"
   [activities.target]
   kanji = "田中さんにメールを書きます。"
   hiragana = "たなかさんにめーるをかきます。"
-  romaji = "tanaka sanni meeru wo kaki masu."
+  romaji = "tanakasannimeーru o kakimasu."
   english = "I will write an email to Mr. Tanaka."
 
   [[activities.tokens]]
@@ -437,7 +437,7 @@ feedback = "Excellent!"
     [activities.tokens.line]
     kanji = "田中さんに"
     hiragana = "たなかさんに"
-    romaji = "tanaka sanni"
+    romaji = "tanakasanni"
     english = "to Mr. Tanaka"
 
   [[activities.tokens]]
@@ -446,7 +446,7 @@ feedback = "Excellent!"
     [activities.tokens.line]
     kanji = "メールを"
     hiragana = "めーるを"
-    romaji = "meeru wo"
+    romaji = "meーru o"
     english = "email (object)"
 
   [[activities.tokens]]
@@ -455,7 +455,7 @@ feedback = "Excellent!"
     [activities.tokens.line]
     kanji = "書きます。"
     hiragana = "かきます。"
-    romaji = "kaki masu."
+    romaji = "kakimasu."
     english = "will write."
 
 [[grammarDetails]]
@@ -465,65 +465,65 @@ meaning = "Send (something) to (someone)."
   [grammarDetails.example]
   kanji = "田中さんにメールを送ります。"
   hiragana = "たなかさんにめーるをおくります。"
-  romaji = "tanaka sanni meeru wo okuri masu."
+  romaji = "tanakasannimeーru o okurimasu."
   english = "I will send an email to Mr. Tanaka."
 
 [[practiceLines]]
 kanji = "田中さんにメールを送ります。"
 hiragana = "たなかさんにめーるをおくります。"
-romaji = "tanaka sanni meeru wo okuri masu."
+romaji = "tanakasannimeーru o okurimasu."
 english = "I will send an email to Mr. Tanaka."
 
 [[practiceLines]]
 kanji = "誰に送りますか。"
 hiragana = "だれにおくりますか。"
-romaji = "dare ni okuri masuka."
+romaji = "dareniokurimasuka."
 english = "Who will you send it to?"
 
 [[practiceLines]]
 kanji = "メールを読みます。"
 hiragana = "めーるをよみます。"
-romaji = "meeru wo yomi masu."
+romaji = "meーru o yomimasu."
 english = "I will read the email."
 
 [[practiceLines]]
 kanji = "件名を書きます。"
 hiragana = "けんめいをかきます。"
-romaji = "kenmei wo kaki masu."
+romaji = "kenmei o kakimasu."
 english = "I will write the subject."
 
 [[practiceLines]]
 kanji = "名前を書きます。"
 hiragana = "なまえをかきます。"
-romaji = "namae wo kaki masu."
+romaji = "namae o kakimasu."
 english = "I will write the name."
 
 [[practiceLines]]
 kanji = "宛先に送ります。"
 hiragana = "あてさきにおくります。"
-romaji = "atesaki ni okuri masu."
+romaji = "atesakiniokurimasu."
 english = "I will send it to the recipient."
 
 [[practiceLines]]
 kanji = "メールを送ります。"
 hiragana = "めーるをおくります。"
-romaji = "meeru wo okuri masu."
+romaji = "meーru o okurimasu."
 english = "I will send an email."
 
 [[practiceLines]]
 kanji = "誰にメールを送りますか。"
 hiragana = "だれにめーるをおくりますか。"
-romaji = "dare ni meeru wo okuri masuka."
+romaji = "darenimeーru o okurimasuka."
 english = "Who will you send the email to?"
 
 [[practiceLines]]
 kanji = "今メールを読みます。"
 hiragana = "いまめーるをよみます。"
-romaji = "ima meeru wo yomi masu."
+romaji = "imameーru o yomimasu."
 english = "I will read the email now."
 
 [[practiceLines]]
 kanji = "田中さんにメールを書きます。"
 hiragana = "たなかさんにめーるをかきます。"
-romaji = "tanaka sanni meeru wo kaki masu."
+romaji = "tanakasannimeーru o kakimasu."
 english = "I will write an email to Mr. Tanaka."

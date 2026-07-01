@@ -15,73 +15,73 @@ grammarPoints = [ "～と思います", "～と言っていました", "～に�
 [[vocabulary]]
 kanji = "思う"
 hiragana = "おもう"
-romaji = "tbd"
+romaji = "omou"
 english = "to think"
 
 [[vocabulary]]
 kanji = "言う"
 hiragana = "いう"
-romaji = "tbd"
+romaji = "iu"
 english = "to say"
 
 [[vocabulary]]
 kanji = "意見"
 hiragana = "いけん"
-romaji = "tbd"
+romaji = "iken"
 english = "opinion"
 
 [[vocabulary]]
 kanji = "感想"
 hiragana = "かんそう"
-romaji = "tbd"
+romaji = "kansou"
 english = "impression"
 
 [[vocabulary]]
 kanji = "面白い"
 hiragana = "おもしろい"
-romaji = "tbd"
+romaji = "omoshiroi"
 english = "interesting"
 
 [[vocabulary]]
 kanji = "難しい"
 hiragana = "むずかしい"
-romaji = "tbd"
+romaji = "muzukashii"
 english = "difficult"
 
 [[vocabulary]]
 kanji = "楽しい"
 hiragana = "たのしい"
-romaji = "tbd"
+romaji = "ta no shii"
 english = "fun"
 
 [[vocabulary]]
 kanji = "文化"
 hiragana = "ぶんか"
-romaji = "tbd"
+romaji = "bunka"
 english = "culture"
 
 [[vocabulary]]
 kanji = "ニュース"
 hiragana = "にゅーす"
-romaji = "tbd"
+romaji = "nyuーsu"
 english = "news"
 
 [[vocabulary]]
 kanji = "話す"
 hiragana = "はなす"
-romaji = "tbd"
+romaji = "hanasu"
 english = "to talk"
 
 [[vocabulary]]
 kanji = "考える"
 hiragana = "かんがえる"
-romaji = "tbd"
+romaji = "kangaeru"
 english = "to think/consider"
 
 [[vocabulary]]
 kanji = "本当"
 hiragana = "ほんとう"
-romaji = "tbd"
+romaji = "hontou"
 english = "truth/really"
 
 [[activities]]
@@ -94,7 +94,7 @@ feedback = "Excellent!"
   [activities.target]
   kanji = "この本は面白いと思います。"
   hiragana = "このほんはおもしろいとおもいます。"
-  romaji = "tbd"
+  romaji = "kono hon wa omoshiroitoomoimasu."
   english = "I think this book is interesting."
 
   [[activities.tokens]]
@@ -103,7 +103,7 @@ feedback = "Excellent!"
     [activities.tokens.line]
     kanji = "この本は"
     hiragana = "このほんは"
-    romaji = "tbd"
+    romaji = "kono hon wa"
     english = "this book is"
 
   [[activities.tokens]]
@@ -112,7 +112,7 @@ feedback = "Excellent!"
     [activities.tokens.line]
     kanji = "面白いと"
     hiragana = "おもしろいと"
-    romaji = "tbd"
+    romaji = "omoshiroito"
     english = "interesting that"
 
   [[activities.tokens]]
@@ -121,7 +121,7 @@ feedback = "Excellent!"
     [activities.tokens.line]
     kanji = "思います。"
     hiragana = "おもいます。"
-    romaji = "tbd"
+    romaji = "omoimasu."
     english = "think."
 
 [[activities]]
@@ -137,7 +137,7 @@ prompt = 'Choose the correct way to say "He said that it was difficult."'
     [activities.options.choice]
     kanji = "彼は難しいと言っていました。"
     hiragana = "かれはむずかしいといっていました。"
-    romaji = "tbd"
+    romaji = "kare wa muzukashiitoitteimashita."
     english = "He said that it was difficult."
 
   [[activities.options]]
@@ -148,7 +148,7 @@ prompt = 'Choose the correct way to say "He said that it was difficult."'
     [activities.options.choice]
     kanji = "彼は難しいと思います。"
     hiragana = "かれはむずかしいとおもいます。"
-    romaji = "tbd"
+    romaji = "kare wa muzukashiitoomoimasu."
     english = "He thinks it is difficult."
 
   [[activities.options]]
@@ -159,13 +159,13 @@ prompt = 'Choose the correct way to say "He said that it was difficult."'
     [activities.options.choice]
     kanji = "彼は難しいについて言いました。"
     hiragana = "かれはむずかしいについていいました。"
-    romaji = "tbd"
+    romaji = "kare wa muzukashiinitsuiteiimashita."
     english = "He said about difficult (incorrect grammar)."
 
   [activities.listeningCue]
   kanji = "彼は難しいと言っていました。"
   hiragana = "かれはむずかしいといっていました。"
-  romaji = "tbd"
+  romaji = "kare wa muzukashiitoitteimashita."
   english = "He said that it was difficult."
 
 [[activities]]
@@ -176,25 +176,25 @@ prompt = "Select the correct particle for 'about'."
   [activities.target]
   kanji = "日本の文化について話します。"
   hiragana = "にほんのぶんかについてはなします。"
-  romaji = "tbd"
+  romaji = "nihon no bunkanitsuite wa nashimasu."
   english = "I will talk about Japanese culture."
 
   [activities.beforeGap]
   kanji = "文化"
   hiragana = "ぶんか"
-  romaji = "tbd"
+  romaji = "bunka"
   english = "culture"
 
   [activities.afterGap]
   kanji = "話します。"
   hiragana = "はなします。"
-  romaji = "tbd"
+  romaji = "hanashimasu."
   english = "will talk"
 
   [[activities.choices]]
   id = "n4-30-topic-sniper-0"
   particle = "について"
-  romaji = "tbd"
+  romaji = "nitsuite"
   isCorrect = true
   explanation = "Correct! ～について means 'about'."
   feedback = "Correct!"
@@ -202,7 +202,7 @@ prompt = "Select the correct particle for 'about'."
   [[activities.choices]]
   id = "n4-30-topic-sniper-1"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "を marks the direct object, but 'about' requires について."
   feedback = "Try again."
@@ -210,7 +210,7 @@ prompt = "Select the correct particle for 'about'."
   [[activities.choices]]
   id = "n4-30-topic-sniper-2"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = false
   explanation = "に is for destination or time."
   feedback = "Try again."
@@ -228,7 +228,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "あの映画、どうでしたか。"
     hiragana = "あのえいが、どうでしたか。"
-    romaji = "ano eiga , doudeshitaka."
+    romaji = "ano eiga, doudeshitaka."
     english = "How was that movie?"
 
     [[activities.nodes.choices]]
@@ -239,7 +239,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "とても面白いと思います。"
       hiragana = "とてもおもしろいとおもいます。"
-      romaji = "totemo omoshiroi to omoi masu."
+      romaji = "totemoomoshiroitoomoimasu."
       english = "I think it was very interesting."
 
       [activities.nodes.choices.scoreModifier]
@@ -254,7 +254,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "少し難しいと思います。"
       hiragana = "すこしむずかしいとおもいます。"
-      romaji = "sukoshi muzukashii to omoi masu."
+      romaji = "sukoshimuzukashiitoomoimasu."
       english = "I think it was a little difficult."
 
       [activities.nodes.choices.scoreModifier]
@@ -269,7 +269,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "そうですね。感想を教えてください。"
     hiragana = "そうですね。かんそうをおしえてください。"
-    romaji = "soudesune. kansou wo oshie tekudasai."
+    romaji = "soudesune. kansou o oshietekudasai."
     english = "I see. Please tell me your impressions."
 
 [[activities]]
@@ -280,19 +280,19 @@ prompt = "Read the passage and answer the question."
   [[activities.passage]]
   kanji = "私は新しい本を買いました。"
   hiragana = "あたらしいほんをかいました。"
-  romaji = "tbd"
+  romaji = "atarashiihon' o kaimashita."
   english = "I bought a new book."
 
   [[activities.passage]]
   kanji = "この本はとても面白いと思います。"
   hiragana = "このほんはとてもおもしろいとおもいます。"
-  romaji = "tbd"
+  romaji = "kono hon wa totemoomoshiroitoomoimasu."
   english = "I think this book is very interesting."
 
   [[activities.passage]]
   kanji = "田中さんも面白いと言っていました。"
   hiragana = "たなかさんもおもしろいといっていました。"
-  romaji = "tbd"
+  romaji = "tanakasanmoomoshiroitoitteimashita."
   english = "Tanaka-san also said it was interesting."
 
   [[activities.questions]]
@@ -302,7 +302,7 @@ prompt = "Read the passage and answer the question."
     [activities.questions.line]
     kanji = "話者は本についてどう思いますか。"
     hiragana = "わしゃはほんについてどうおもいますか。"
-    romaji = "tbd"
+    romaji = "washa wa honnitsuitedouomoimasuka."
     english = "What does the speaker think about the book?"
 
     [[activities.questions.options]]
@@ -313,7 +313,7 @@ prompt = "Read the passage and answer the question."
       [activities.questions.options.choice]
       kanji = "面白い"
       hiragana = "おもしろい"
-      romaji = "tbd"
+      romaji = "omoshiroi"
       english = "interesting"
 
     [[activities.questions.options]]
@@ -324,7 +324,7 @@ prompt = "Read the passage and answer the question."
       [activities.questions.options.choice]
       kanji = "難しい"
       hiragana = "むずかしい"
-      romaji = "tbd"
+      romaji = "muzukashii"
       english = "difficult"
 
     [[activities.questions.options]]
@@ -335,7 +335,7 @@ prompt = "Read the passage and answer the question."
       [activities.questions.options.choice]
       kanji = "つまらない"
       hiragana = "つまらない"
-      romaji = "tbd"
+      romaji = "tsumaranai"
       english = "boring"
 
 [[activities]]
@@ -348,7 +348,7 @@ feedback = "Perfect!"
   [activities.target]
   kanji = "楽しいと思います。"
   hiragana = "たのしいとおもいます。"
-  romaji = "tbd"
+  romaji = "ta no shiitoomoimasu."
   english = "I think it is fun."
 
   [[activities.tokens]]
@@ -357,7 +357,7 @@ feedback = "Perfect!"
     [activities.tokens.line]
     kanji = "楽しいと"
     hiragana = "たのしいと"
-    romaji = "tbd"
+    romaji = "ta no shiito"
     english = "fun that"
 
   [[activities.tokens]]
@@ -366,7 +366,7 @@ feedback = "Perfect!"
     [activities.tokens.line]
     kanji = "思います。"
     hiragana = "おもいます。"
-    romaji = "tbd"
+    romaji = "omoimasu."
     english = "think."
 
 [[activities]]
@@ -379,7 +379,7 @@ feedback = "Great job!"
   [activities.target]
   kanji = "彼は音楽が好きだと言っていました。"
   hiragana = "かれはおんがくがすきだといっていました。"
-  romaji = "tbd"
+  romaji = "kare wa ongakugasukidatoitteimashita."
   english = "He said that he likes music."
 
   [[activities.tokens]]
@@ -388,7 +388,7 @@ feedback = "Great job!"
     [activities.tokens.line]
     kanji = "彼は"
     hiragana = "かれは"
-    romaji = "tbd"
+    romaji = "kare wa"
     english = "He"
 
   [[activities.tokens]]
@@ -397,7 +397,7 @@ feedback = "Great job!"
     [activities.tokens.line]
     kanji = "音楽が好きだ"
     hiragana = "おんがくがすきだ"
-    romaji = "tbd"
+    romaji = "ongakugasukida"
     english = "likes music"
 
   [[activities.tokens]]
@@ -406,7 +406,7 @@ feedback = "Great job!"
     [activities.tokens.line]
     kanji = "と言っていました。"
     hiragana = "といっていました。"
-    romaji = "tbd"
+    romaji = "toitteimashita."
     english = "said that"
 
 [[activities]]
@@ -422,7 +422,7 @@ prompt = 'Choose the correct way to say "Talk about Japanese culture."'
     [activities.options.choice]
     kanji = "日本文化について話します。"
     hiragana = "にほんぶんかについてはなします。"
-    romaji = "tbd"
+    romaji = "nihonbunkanitsuite wa nashimasu."
     english = "I will talk about Japanese culture."
 
   [[activities.options]]
@@ -433,7 +433,7 @@ prompt = 'Choose the correct way to say "Talk about Japanese culture."'
     [activities.options.choice]
     kanji = "日本文化を話します。"
     hiragana = "にほんぶんかをはなします。"
-    romaji = "tbd"
+    romaji = "nihonbunka o wa nashimasu."
     english = "I will talk Japanese culture."
 
   [[activities.options]]
@@ -444,13 +444,13 @@ prompt = 'Choose the correct way to say "Talk about Japanese culture."'
     [activities.options.choice]
     kanji = "日本文化に話します。"
     hiragana = "にほんぶんかにはなします。"
-    romaji = "tbd"
+    romaji = "nihonbunkani wa nashimasu."
     english = "I will talk to Japanese culture."
 
   [activities.listeningCue]
   kanji = "日本文化について話します。"
   hiragana = "にほんぶんかについてはなします。"
-  romaji = "tbd"
+  romaji = "nihonbunkanitsuite wa nashimasu."
   english = "I will talk about Japanese culture."
 
 [[activities]]
@@ -466,7 +466,7 @@ prompt = "Choose the sentence that expresses a thought/opinion."
     [activities.options.choice]
     kanji = "面白いと思います。"
     hiragana = "おもしろいとおもいます。"
-    romaji = "tbd"
+    romaji = "omoshiroitoomoimasu."
     english = "I think it is interesting."
 
   [[activities.options]]
@@ -477,7 +477,7 @@ prompt = "Choose the sentence that expresses a thought/opinion."
     [activities.options.choice]
     kanji = "面白かったです。"
     hiragana = "おもしろかったです。"
-    romaji = "tbd"
+    romaji = "omoshirokattadesu."
     english = "It was interesting."
 
   [[activities.options]]
@@ -488,7 +488,7 @@ prompt = "Choose the sentence that expresses a thought/opinion."
     [activities.options.choice]
     kanji = "面白いです。"
     hiragana = "おもしろいです。"
-    romaji = "tbd"
+    romaji = "omoshiroidesu."
     english = "It is interesting."
 
 [[activities]]
@@ -501,7 +501,7 @@ feedback = "Perfect!"
   [activities.target]
   kanji = "ニュースについて聞きました。"
   hiragana = "にゅーすについてききました。"
-  romaji = "tbd"
+  romaji = "nyuーsunitsuitekikimashita."
   english = "I heard about the news."
 
   [[activities.tokens]]
@@ -510,7 +510,7 @@ feedback = "Perfect!"
     [activities.tokens.line]
     kanji = "ニュースについて"
     hiragana = "にゅーすについて"
-    romaji = "tbd"
+    romaji = "nyuーsunitsuite"
     english = "about the news"
 
   [[activities.tokens]]
@@ -519,7 +519,7 @@ feedback = "Perfect!"
     [activities.tokens.line]
     kanji = "聞きました。"
     hiragana = "ききました。"
-    romaji = "tbd"
+    romaji = "kikimashita."
     english = "heard."
 
 [[grammarDetails]]
@@ -529,7 +529,7 @@ meaning = "Expresses an opinion, thought, or belief."
   [grammarDetails.example]
   kanji = "この映画は面白いと思います。"
   hiragana = "このえいがはおもしろいとおもいます。"
-  romaji = "tbd"
+  romaji = "kono eiga wa omoshiroitoomoimasu."
   english = "I think this movie is interesting."
 
 [[grammarDetails]]
@@ -539,7 +539,7 @@ meaning = "Reports what someone else said (past tense)."
   [grammarDetails.example]
   kanji = "田中さんは忙しいと言っていました。"
   hiragana = "たなかさんはいそがしいといっていました。"
-  romaji = "tbd"
+  romaji = "tanakasan wa isogashiitoitteimashita."
   english = "Tanaka-san said that he is busy."
 
 [[grammarDetails]]
@@ -549,65 +549,65 @@ meaning = "Indicates the topic or subject matter."
   [grammarDetails.example]
   kanji = "日本の文化について話します。"
   hiragana = "にほんのぶんかについてはなします。"
-  romaji = "tbd"
+  romaji = "nihon no bunkanitsuite wa nashimasu."
   english = "I will talk about Japanese culture."
 
 [[practiceLines]]
 kanji = "その本は面白いと思います。"
 hiragana = "そのほんはおもしろいとおもいます。"
-romaji = "tbd"
+romaji = "sono hon wa omoshiroitoomoimasu."
 english = "I think that book is interesting."
 
 [[practiceLines]]
 kanji = "彼女は明日来ると思います。"
 hiragana = "かのじょはあしたくるとおもいます。"
-romaji = "tbd"
+romaji = "ka no jo wa ashitakurutoomoimasu."
 english = "I think she will come tomorrow."
 
 [[practiceLines]]
 kanji = "先生は難しいと言っていました。"
 hiragana = "せんせいはむずかしいといっていました。"
-romaji = "tbd"
+romaji = "sensei wa muzukashiitoitteimashita."
 english = "The teacher said that it is difficult."
 
 [[practiceLines]]
 kanji = "政治について話したいです。"
 hiragana = "せいじについてはなしたいです。"
-romaji = "tbd"
+romaji = "seijinitsuite wa nashitaidesu."
 english = "I want to talk about politics."
 
 [[practiceLines]]
 kanji = "この映画は楽しいと思います。"
 hiragana = "このえいがはたのしいとおもいます。"
-romaji = "tbd"
+romaji = "kono eiga wa ta no shiitoomoimasu."
 english = "I think this movie is fun."
 
 [[practiceLines]]
 kanji = "田中さんは日本が好きだと言いました。"
 hiragana = "たなかさんはにほんがすきだといいました。"
-romaji = "tbd"
+romaji = "tanakasan wa nihongasukidatoiimashita."
 english = "Tanaka-san said that he likes Japan."
 
 [[practiceLines]]
 kanji = "新しいニュースについて聞きました。"
 hiragana = "あたらしいにゅーすについてききました。"
-romaji = "tbd"
+romaji = "atarashiinyuーsunitsuitekikimashita."
 english = "I heard about the new news."
 
 [[practiceLines]]
 kanji = "あなたの意見を教えてください。"
 hiragana = "あなたのいけんをおしえてください。"
-romaji = "tbd"
+romaji = "anata no iken' o oshietekudasai."
 english = "Please tell me your opinion."
 
 [[practiceLines]]
 kanji = "それは本当だと思います。"
 hiragana = "それはほんとうとおもいます。"
-romaji = "tbd"
+romaji = "sore wa hontoutoomoimasu."
 english = "I think that is true."
 
 [[practiceLines]]
 kanji = "仕事について考えます。"
 hiragana = "しごとについてかんがえます。"
-romaji = "tbd"
+romaji = "shigotonitsuitekangaemasu."
 english = "I will think about work."

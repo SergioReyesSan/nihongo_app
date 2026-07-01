@@ -1,8 +1,11 @@
 import { useEffect, useState } from 'react'
 import type { SentenceBuilderActivity, SentenceBuilderToken } from '@/types/learning'
+import type { TextDisplaySettings } from '@/types/learning'
+import { LessonTextBlock } from '@/components/LessonTextBlock'
 
 interface SentenceBuilderProps {
   activity: SentenceBuilderActivity
+  display: TextDisplaySettings
   className?: string
 }
 
@@ -29,7 +32,7 @@ function evaluateSelection(selectedTokens: SentenceBuilderToken[], solutionToken
   return selectedTokens.every((token, index) => token.id === solutionTokenIds[index])
 }
 
-export function SentenceBuilder({ activity, className = '' }: SentenceBuilderProps) {
+export function SentenceBuilder({ activity, display, className = '' }: SentenceBuilderProps) {
   const [availableTokens, setAvailableTokens] = useState(() => shuffleTokens(activity.tokens, activity.id))
   const [selectedTokens, setSelectedTokens] = useState<SentenceBuilderToken[]>([])
   const [evaluation, setEvaluation] = useState<EvaluationState>('idle')
@@ -70,7 +73,16 @@ export function SentenceBuilder({ activity, className = '' }: SentenceBuilderPro
         <div>
           <p className="text-xs uppercase tracking-[0.18em] text-slate-400">Sentence Builder</p>
           <h3 className="mt-2 text-2xl font-semibold text-paper-light">{activity.prompt}</h3>
-          <p className="mt-2 text-sm text-slate-400">{activity.target.romaji}</p>
+          <div className="mt-2">
+            <LessonTextBlock
+              englishClassName="mt-1 text-sm text-slate-300"
+              kanjiClassName="text-sm font-semibold text-paper-light"
+              line={activity.target}
+              compact
+              display={display}
+              readingClassName="text-[10px] font-semibold uppercase tracking-[0.18em] text-jp-red"
+            />
+          </div>
         </div>
         <div aria-live="polite" className="min-h-10 text-sm font-semibold">
           {evaluation === 'correct' ? <span className="text-emerald-300">Correct</span> : null}
@@ -89,8 +101,15 @@ export function SentenceBuilder({ activity, className = '' }: SentenceBuilderPro
                 onClick={() => handleRemoveToken(token)}
                 type="button"
               >
-                <span className="block text-base font-semibold">{token.line.kanji}</span>
-                <span className="block text-xs text-slate-300">{token.line.romaji}</span>
+                <LessonTextBlock
+                  englishClassName="block text-xs text-slate-300"
+                  kanjiClassName="block text-base font-semibold"
+                  line={token.line}
+                  compact
+                  display={display}
+                  readingClassName="text-[10px] font-semibold uppercase tracking-[0.18em] text-jp-red"
+                  romajiClassName="block text-xs text-slate-300"
+                />
               </button>
             ))
           ) : (
@@ -111,8 +130,15 @@ export function SentenceBuilder({ activity, className = '' }: SentenceBuilderPro
                 onClick={() => handleSelectToken(token)}
                 type="button"
               >
-                <span className="block text-base font-semibold">{token.line.kanji}</span>
-                <span className="block text-xs text-slate-400">{token.line.romaji}</span>
+                <LessonTextBlock
+                  englishClassName="block text-xs text-slate-300"
+                  kanjiClassName="block text-base font-semibold"
+                  line={token.line}
+                  compact
+                  display={display}
+                  readingClassName="text-[10px] font-semibold uppercase tracking-[0.18em] text-jp-red"
+                  romajiClassName="block text-xs text-slate-400"
+                />
               </button>
             ))}
           </div>

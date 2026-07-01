@@ -1,429 +1,430 @@
 id: N4-93
 level: N4
 title: Explaining Ability Changes (できるようになったこと)
-scenario: A review of N4 grammar used when discussing improvements in skills and new
-  abilities, such as becoming able to speak a language or read a book.
+scenario: A review of N4 grammar used when discussing improvements in skills and
+  new abilities, such as becoming able to speak a language or read a book.
 canDoStatements:
-- Use '～ようになる' to describe a change in ability or habit.
-- Use '～ことができる' to express current ability.
-- Use '～てみる' to express trying something to see the result.
-- Discuss progress and improvements in skills.
+  - Use '～ようになる' to describe a change in ability or habit.
+  - Use '～ことができる' to express current ability.
+  - Use '～てみる' to express trying something to see the result.
+  - Discuss progress and improvements in skills.
 culturalNotes:
-- In Japan, acknowledging the process of "practice" (renshuu) and "improvement" (joutatsu)
-  is highly respected when discussing learning a new skill.
+  - In Japan, acknowledging the process of "practice" (renshuu) and
+    "improvement" (joutatsu) is highly respected when discussing learning a new
+    skill.
 grammarDetails:
-- pattern: ～ようになる (change in ability/habit), ～ことができる (ability), ～てみる (try doing)
-  meaning: to become able to..., can do..., try doing...
-  example:
-    kanji: 日本語が話せるようになりました。
-    hiragana: にほんごがはなせるようになりました。
-    romaji: nihongo ga hanase ruyouninarimashita.
-    english: I have become able to speak Japanese.
+  - pattern: ～ようになる (change in ability/habit), ～ことができる (ability), ～てみる (try doing)
+    meaning: to become able to..., can do..., try doing...
+    example:
+      kanji: 日本語が話せるようになりました。
+      hiragana: にほんごがはなせるようになりました。
+      english: I have become able to speak Japanese.
+      romaji: tbd
 grammarPoints:
-- ability change, ability, trying
+  - ability change, ability, trying
 vocabulary:
-- kanji: 練習
-  hiragana: れんしゅう
-  romaji: renshuu
-  english: practice
-- kanji: 上達
-  hiragana: じょうたつ
-  romaji: joutatsu
-  english: improvement/progress
-- kanji: 少し
-  hiragana: すこし
-  romaji: sukoshi
-  english: a little
-- kanji: できる
-  hiragana: できる
-  romaji: dekiru
-  english: to be able to
-- kanji: 読める
-  hiragana: よめる
-  romaji: yome ru
-  english: to be able to read
-- kanji: 話せる
-  hiragana: はなせる
-  romaji: hanase ru
-  english: to be able to speak
-- kanji: 練習する
-  hiragana: れんしゅうする
-  romaji: renshuu suru
-  english: to practice
-- kanji: 上手
-  hiragana: じょうず
-  romaji: jouzu
-  english: skillful/good at
-- kanji: 下手
-  hiragana: へた
-  romaji: heta
-  english: unskillful/bad at
-- kanji: 練習を続ける
-  hiragana: れんしゅうをつづける
-  romaji: renshuu wo tsuzuke ru
-  english: to continue practicing
-practiceLines:
-- kanji: 日本語が話せるようになりました。
-  hiragana: にほんごがはなせるようになりました。
-  romaji: nihongo ga hanase ruyouninarimashita.
-  english: I have become able to speak Japanese.
-- kanji: 少し、漢字が読めるようになりました。
-  hiragana: すこし、かんじがよめるようになりました。
-  romaji: sukoshi , kanji ga yome ruyouninarimashita.
-  english: I have become able to read a little kanji.
-- kanji: 練習すれば、上手になります。
-  hiragana: れんしゅうすれば、じょうずになります。
-  romaji: renshuu sureba , jouzu ninarimasu.
-  english: If you practice, you will become skillful.
-- kanji: 料理を作ってみます。
-  hiragana: りょうりをつくってみます。
-  romaji: ryouri wo tsukutsu temimasu.
-  english: I will try making food.
-- kanji: 毎日、練習をしています。
-  hiragana: まいにち、れんしゅうをしています。
-  romaji: mainichi , renshuu woshiteimasu.
-  english: I am practicing every day.
-- kanji: ピアノが弾けるようになりました。
-  hiragana: ぴあのがひけるようになりました。
-  romaji: piano ga hike ruyouninarimashita.
-  english: I have become able to play the piano.
-- kanji: 泳げるようになりました。
-  hiragana: およげるようになりました。
-  romaji: oyoge ruyouninarimashita.
-  english: I have become able to swim.
-- kanji: 少しずつ、上達しています。
-  hiragana: すこしずつ、じょうたつしています。
-  romaji: sukoshi zutsu , joutatsu shiteimasu.
-  english: I am improving little by little.
-- kanji: 日本語で話してみます。
-  hiragana: にほんごではなしてみます。
-  romaji: nihongo de hanashi temimasu.
-  english: I will try speaking in Japanese.
-- kanji: 練習を続けます。
-  hiragana: れんしゅうをつづけます。
-  romaji: renshuu wo tsuzuke masu.
-  english: I will continue practicing.
-activities:
-- id: n4-93-ability-choice
-  type: multiple_choice
-  prompt: Which sentence expresses a change in ability?
-  options:
-  - id: change-correct
-    choice:
-      kanji: 漢字が読めるようになりました。
-      hiragana: かんじがよめるようになりました。
-      romaji: kanji ga yome ruyouninarimashita.
-      english: I have become able to read kanji.
-    isCorrect: true
-    feedback: Correct!
-  - id: change-distractor-1
-    choice:
-      kanji: 漢字を読みます。
-      hiragana: かんじをよみます。
-      romaji: kanji wo yomi masu.
-      english: I read kanji.
-    isCorrect: false
-    feedback: This is a simple present/future action.
-  - id: change-distractor-2
-    choice:
-      kanji: 漢字を読みました。
-      hiragana: かんじをよみました。
-      romaji: kanji wo yomi mashita.
-      english: I read kanji.
-    isCorrect: false
-    feedback: This is a past action.
-- id: n4-93-try-builder
-  type: sentence_builder
-  prompt: Build_ "I will try speaking in Japanese."
-  target:
-    kanji: 日本語で話してみます。
-    hiragana: にほんごではなしてみます。
-    romaji: nihongo de hanashi temimasu.
-    english: I will try speaking in Japanese.
-  tokens:
-  - id: nihongo-de
-    line:
-      kanji: 日本語で
-      hiragana: にほんごで
-      romaji: nihongo de
-      english: in Japanese
-  - id: hanashite-miru
-    line:
-      kanji: 話してみ
-      hiragana: はなしてみ
-      romaji: hanashi temi
-      english: trying to speak
-  - id: masu
-    line:
-      kanji: ます。
-      hiragana: ます。
-      romaji: masu.
-      english: (polite)
-  solutionTokenIds:
-  - nihongo-de
-  - hanashite-miru
-  - masu
-  feedback: Correct!
-- id: n4-93-progress-sniper
-  type: particle_sniper
-  prompt: 'Select the correct particle: ''I am improving [in] skill.'''
-  target:
-    kanji: 上達しています。
-    hiragana: じょうたつしています。
-    romaji: joutatsu shiteimasu.
-    english: I am improving.
-  beforeGap:
-    kanji: 上達
+  - kanji: 練習
+    hiragana: れんしゅう
+    english: practice
+    romaji: tbd
+  - kanji: 上達
     hiragana: じょうたつ
-    romaji: joutatsu
-    english: improvement
-  afterGap:
-    kanji: しています。
-    hiragana: しています。
-    romaji: shiteimasu.
-    english: am doing.
-  choices:
-  - particle: (none)
+    english: improvement/progress
     romaji: tbd
-    isCorrect: true
-    explanation: Correct! No particle is needed here for 'Joutatsu shite imasu'.
-    id: n4-93-sniper-0
-    feedback: Correct!
-  - particle: を
+  - kanji: 少し
+    hiragana: すこし
+    english: a little
     romaji: tbd
-    isCorrect: false
-    explanation: を marks an object.
-    id: n4-93-sniper-1
-    feedback: Try again.
-- id: n4-93-ability-dialogue
-  type: dialogue_branch
-  prompt: Discussing skill progress.
-  openingNodeId: node-start
-  nodes:
-  - id: node-start
-    speaker: A
-    line:
-      kanji: 日本語が上手になりましたね。
-      hiragana: にほんごがじょうずになりましたね。
-      romaji: nihongo ga jouzu ninarimashitane.
-      english: Your Japanese has become skillful, hasn't it?
-    choices:
-    - id: choice-humble
-      response:
-        kanji: いいえ、まだ下手です。
-        hiragana: いいえ、まだへたです。
-        romaji: iie , mada heta desu.
-        english: No, I'm still bad at it.
-      feedback: Very natural humble response.
-      nextNodeId: node-end
-      scoreModifier:
-        hearts: 1
-        xp: 10
-    - id: choice-thanks
-      response:
-        kanji: ありがとうございます。
-        hiragana: ありがとうございます。
-        romaji: arigatougozaimasu.
-        english: Thank you very much.
-      feedback: Polite!
-      nextNodeId: node-end
-      scoreModifier:
-        hearts: 1
-        xp: 5
-  - id: node-end
-    speaker: B
-    line:
-      kanji: 毎日、練習していますから。
-      hiragana: まいにち、れんしゅうしていますから。
-      romaji: mainichi , renshuu shiteimasukara.
-      english: Because I'm practicing every day.
-    choices: []
-- id: n4-93-improvement-reading
-  type: reading_matrix
-  prompt: Read the progress report and answer.
-  passage:
-  - kanji: 毎日練習しています。
-    hiragana: まいにちれんしゅうしています。
-    romaji: mainichi renshuu shiteimasu.
-    english: I am practicing every day.
-  - kanji: 少しずつ上手になりました。
-    hiragana: すこしずつじょうずになりました。
-    romaji: sukoshi zutsu jouzu ninarimashita.
-    english: I have become skillful little by little.
-  questions:
-  - id: read-q1
-    prompt: How is the person improving?
-    line:
-      kanji: どうやって上手になりましたか。
-      hiragana: どうやってじょうずになりましたか。
-      romaji: douyatte jouzu ninarimashitaka.
-      english: How did they become skillful?
-    options:
-    - id: opt-practice
-      choice:
-        kanji: 毎日練習する
-        hiragana: まいにちれんしゅうする
-        romaji: mainichi renshuu suru
-        english: By practicing every day
-      isCorrect: true
-      feedback: Correct!
-    - id: opt-nothing
-      choice:
-        kanji: 何もしない
-        hiragana: なにもしない
-        romaji: nanimo shinai
-        english: By doing nothing
-      isCorrect: false
-      feedback: Incorrect.
-- id: n4-93-ability-builder
-  type: sentence_builder
-  prompt: Build_ "I can read a little kanji."
-  target:
-    kanji: 少し、漢字が読めるようになりました。
+  - kanji: できる
+    hiragana: できる
+    english: to be able to
+    romaji: tbd
+  - kanji: 読める
+    hiragana: よめる
+    english: to be able to read
+    romaji: tbd
+  - kanji: 話せる
+    hiragana: はなせる
+    english: to be able to speak
+    romaji: tbd
+  - kanji: 練習する
+    hiragana: れんしゅうする
+    english: to practice
+    romaji: tbd
+  - kanji: 上手
+    hiragana: じょうず
+    english: skillful/good at
+    romaji: tbd
+  - kanji: 下手
+    hiragana: へた
+    english: unskillful/bad at
+    romaji: tbd
+  - kanji: 練習を続ける
+    hiragana: れんしゅうをつづける
+    english: to continue practicing
+    romaji: tbd
+practiceLines:
+  - kanji: 日本語が話せるようになりました。
+    hiragana: にほんごがはなせるようになりました。
+    english: I have become able to speak Japanese.
+    romaji: tbd
+  - kanji: 少し、漢字が読めるようになりました。
     hiragana: すこし、かんじがよめるようになりました。
-    romaji: sukoshi , kanji ga yome ruyouninarimashita.
     english: I have become able to read a little kanji.
-  tokens:
-  - id: sukoshi-kanji
-    line:
-      kanji: 少し、漢字が
-      hiragana: すこし、かんじが
-      romaji: sukoshi , kanji ga
-      english: a little, kanji (subject)
-  - id: yomeru-you-ni
-    line:
-      kanji: 読めるように
-      hiragana: よめるように
-      romaji: yome ruyouni
-      english: becoming able to read
-  - id: narimashita
-    line:
-      kanji: なりました。
-      hiragana: なりました。
-      romaji: narimashita.
-      english: became.
-  solutionTokenIds:
-  - sukoshi-kanji
-  - yomeru-you-ni
-  - narimashita
-  feedback: Correct!
-- id: n4-93-try-choice
-  type: multiple_choice
-  prompt: Which sentence means 'I will try running'?
-  options:
-  - id: try-correct
-    choice:
-      kanji: 走ってみます。
-      hiragana: はしってみます。
-      romaji: hashitsu temimasu.
-      english: I will try running.
-    isCorrect: true
-    feedback: Correct!
-  - id: try-distractor-1
-    choice:
-      kanji: 走ります。
-      hiragana: はしります。
-      romaji: hashiri masu.
-      english: I will run.
-    isCorrect: false
-    feedback: This is a statement of intent, not an attempt/experiment.
-  - id: try-distractor-2
-    choice:
-      kanji: 走ってください。
-      hiragana: はしってください。
-      romaji: hashitsu tekudasai.
-      english: Please run.
-    isCorrect: false
-    feedback: This is a request.
-- id: n4-93-ability-sniper
-  type: particle_sniper
-  prompt: 'Select the correct particle: ''I can speak [Japanese]!'''
-  target:
-    kanji: 日本語が話せます。
-    hiragana: にほんごがはなせます。
-    romaji: nihongo ga hanase masu.
-    english: I can speak Japanese.
-  beforeGap:
-    kanji: 日本語
-    hiragana: にほんご
-    romaji: nihongo
-    english: Japanese
-  afterGap:
-    kanji: が話せます。
-    hiragana: がはなせます。
-    romaji: ga hanase masu.
-    english: can speak.
-  choices:
-  - particle: が
     romaji: tbd
-    isCorrect: true
-    explanation: Correct! が marks the object in the potential form.
-    id: n4-93-sniper-0
-    feedback: Correct!
-  - particle: を
+  - kanji: 練習すれば、上手になります。
+    hiragana: れんしゅうすれば、じょうずになります。
+    english: If you practice, you will become skillful.
     romaji: tbd
-    isCorrect: false
-    explanation: を is used for the direct object of an active verb, but potential
-      form often uses が.
-    id: n4-93-sniper-1
-    feedback: Try again.
-- id: n4-93-practice-builder
-  type: sentence_builder
-  prompt: Build_ "I am practicing every day."
-  target:
-    kanji: 毎日、練習をしています。
+  - kanji: 料理を作ってみます。
+    hiragana: りょうりをつくってみます。
+    english: I will try making food.
+    romaji: tbd
+  - kanji: 毎日、練習をしています。
     hiragana: まいにち、れんしゅうをしています。
-    romaji: mainichi , renshuu woshiteimasu.
     english: I am practicing every day.
-  tokens:
-  - id: mainichi
-    line:
-      kanji: 毎日
-      hiragana: まいにち
-      romaji: mainichi
-      english: every day
-  - id: renshuu-o-shite
-    line:
-      kanji: 練習をしてい
-      hiragana: れんしゅうをしてい
-      romaji: renshuu woshitei
-      english: doing practice (continuous)
-  - id: imasu
-    line:
-      kanji: ます。
-      hiragana: ます。
-      romaji: masu.
-      english: (polite)
-  solutionTokenIds:
-  - mainichi
-  - renshuu-o-shite
-  - imasu
-  feedback: Correct!
-- id: n4-93-improvement-choice
-  type: multiple_choice
-  prompt: Which sentence means 'I am improving little by little'?
-  options:
-  - id: improve-correct
-    choice:
-      kanji: 少しずつ、上達しています。
-      hiragana: すこしずつ、じょうたつしています。
-      romaji: sukoshi zutsu , joutatsu shiteimasu.
-      english: I am improving little by little.
-    isCorrect: true
+    romaji: tbd
+  - kanji: ピアノが弾けるようになりました。
+    hiragana: ぴあのがひけるようになりました。
+    english: I have become able to play the piano.
+    romaji: tbd
+  - kanji: 泳げるようになりました。
+    hiragana: およげるようになりました。
+    english: I have become able to swim.
+    romaji: tbd
+  - kanji: 少しずつ、上達しています。
+    hiragana: すこしずつ、じょうたつしています。
+    english: I am improving little by little.
+    romaji: tbd
+  - kanji: 日本語で話してみます。
+    hiragana: にほんごではなしてみます。
+    english: I will try speaking in Japanese.
+    romaji: tbd
+  - kanji: 練習を続けます。
+    hiragana: れんしゅうをつづけます。
+    english: I will continue practicing.
+    romaji: tbd
+activities:
+  - id: n4-93-ability-choice
+    type: multiple_choice
+    prompt: Which sentence expresses a change in ability?
+    options:
+      - id: change-correct
+        choice:
+          kanji: 漢字が読めるようになりました。
+          hiragana: かんじがよめるようになりました。
+          english: I have become able to read kanji.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: change-distractor-1
+        choice:
+          kanji: 漢字を読みます。
+          hiragana: かんじをよみます。
+          english: I read kanji.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a simple present/future action.
+      - id: change-distractor-2
+        choice:
+          kanji: 漢字を読みました。
+          hiragana: かんじをよみました。
+          english: I read kanji.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a past action.
+  - id: n4-93-try-builder
+    type: sentence_builder
+    prompt: Build_ "I will try speaking in Japanese."
+    target:
+      kanji: 日本語で話してみます。
+      hiragana: にほんごではなしてみます。
+      english: I will try speaking in Japanese.
+      romaji: tbd
+    tokens:
+      - id: nihongo-de
+        line:
+          kanji: 日本語で
+          hiragana: にほんごで
+          english: in Japanese
+          romaji: tbd
+      - id: hanashite-miru
+        line:
+          kanji: 話してみ
+          hiragana: はなしてみ
+          english: trying to speak
+          romaji: tbd
+      - id: masu
+        line:
+          kanji: ます。
+          hiragana: ます。
+          english: (polite)
+          romaji: tbd
+    solutionTokenIds:
+      - nihongo-de
+      - hanashite-miru
+      - masu
     feedback: Correct!
-  - id: improve-distractor-1
-    choice:
-      kanji: 少しずつ、上手です。
-      hiragana: すこしずつ、じょうずです。
-      romaji: sukoshi zutsu , jouzu desu.
-      english: I am a little skillful.
-    isCorrect: false
-    feedback: This is a description of state, not progress.
-  - id: improve-distractor-2
-    choice:
-      kanji: 上達します。
-      hiragana: じょうたつします。
-      romaji: joutatsu shimasu.
-      english: I will improve.
-    isCorrect: false
-    feedback: This is future tense.
+  - id: n4-93-progress-sniper
+    type: particle_sniper
+    prompt: "Select the correct particle: 'I am improving [in] skill.'"
+    target:
+      kanji: 上達しています。
+      hiragana: じょうたつしています。
+      english: I am improving.
+      romaji: tbd
+    beforeGap:
+      kanji: 上達
+      hiragana: じょうたつ
+      english: improvement
+      romaji: tbd
+    afterGap:
+      kanji: しています。
+      hiragana: しています。
+      english: am doing.
+      romaji: tbd
+    choices:
+      - particle: (none)
+        romaji: tbd
+        isCorrect: true
+        explanation: Correct! No particle is needed here for 'Joutatsu shite imasu'.
+        id: n4-93-sniper-0
+        feedback: Correct!
+      - particle: を
+        romaji: tbd
+        isCorrect: false
+        explanation: を marks an object.
+        id: n4-93-sniper-1
+        feedback: Try again.
+  - id: n4-93-ability-dialogue
+    type: dialogue_branch
+    prompt: Discussing skill progress.
+    openingNodeId: node-start
+    nodes:
+      - id: node-start
+        speaker: A
+        line:
+          kanji: 日本語が上手になりましたね。
+          hiragana: にほんごがじょうずになりましたね。
+          romaji: nihongo ga jouzu ninarimashitane.
+          english: Your Japanese has become skillful, hasn't it?
+        choices:
+          - id: choice-humble
+            response:
+              kanji: いいえ、まだ下手です。
+              hiragana: いいえ、まだへたです。
+              romaji: iie , mada heta desu.
+              english: No, I'm still bad at it.
+            feedback: Very natural humble response.
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 10
+          - id: choice-thanks
+            response:
+              kanji: ありがとうございます。
+              hiragana: ありがとうございます。
+              romaji: arigatougozaimasu.
+              english: Thank you very much.
+            feedback: Polite!
+            nextNodeId: node-end
+            scoreModifier:
+              hearts: 1
+              xp: 5
+      - id: node-end
+        speaker: B
+        line:
+          kanji: 毎日、練習していますから。
+          hiragana: まいにち、れんしゅうしていますから。
+          romaji: mainichi , renshuu shiteimasukara.
+          english: Because I'm practicing every day.
+        choices: []
+  - id: n4-93-improvement-reading
+    type: reading_matrix
+    prompt: Read the progress report and answer.
+    passage:
+      - kanji: 毎日練習しています。
+        hiragana: まいにちれんしゅうしています。
+        english: I am practicing every day.
+        romaji: tbd
+      - kanji: 少しずつ上手になりました。
+        hiragana: すこしずつじょうずになりました。
+        english: I have become skillful little by little.
+        romaji: tbd
+    questions:
+      - id: read-q1
+        prompt: How is the person improving?
+        line:
+          kanji: どうやって上手になりましたか。
+          hiragana: どうやってじょうずになりましたか。
+          english: How did they become skillful?
+          romaji: tbd
+        options:
+          - id: opt-practice
+            choice:
+              kanji: 毎日練習する
+              hiragana: まいにちれんしゅうする
+              english: By practicing every day
+              romaji: tbd
+            isCorrect: true
+            feedback: Correct!
+          - id: opt-nothing
+            choice:
+              kanji: 何もしない
+              hiragana: なにもしない
+              english: By doing nothing
+              romaji: tbd
+            isCorrect: false
+            feedback: Incorrect.
+  - id: n4-93-ability-builder
+    type: sentence_builder
+    prompt: Build_ "I can read a little kanji."
+    target:
+      kanji: 少し、漢字が読めるようになりました。
+      hiragana: すこし、かんじがよめるようになりました。
+      english: I have become able to read a little kanji.
+      romaji: tbd
+    tokens:
+      - id: sukoshi-kanji
+        line:
+          kanji: 少し、漢字が
+          hiragana: すこし、かんじが
+          english: a little, kanji (subject)
+          romaji: tbd
+      - id: yomeru-you-ni
+        line:
+          kanji: 読めるように
+          hiragana: よめるように
+          english: becoming able to read
+          romaji: tbd
+      - id: narimashita
+        line:
+          kanji: なりました。
+          hiragana: なりました。
+          english: became.
+          romaji: tbd
+    solutionTokenIds:
+      - sukoshi-kanji
+      - yomeru-you-ni
+      - narimashita
+    feedback: Correct!
+  - id: n4-93-try-choice
+    type: multiple_choice
+    prompt: Which sentence means 'I will try running'?
+    options:
+      - id: try-correct
+        choice:
+          kanji: 走ってみます。
+          hiragana: はしってみます。
+          english: I will try running.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: try-distractor-1
+        choice:
+          kanji: 走ります。
+          hiragana: はしります。
+          english: I will run.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a statement of intent, not an attempt/experiment.
+      - id: try-distractor-2
+        choice:
+          kanji: 走ってください。
+          hiragana: はしってください。
+          english: Please run.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a request.
+  - id: n4-93-ability-sniper
+    type: particle_sniper
+    prompt: "Select the correct particle: 'I can speak [Japanese]!'"
+    target:
+      kanji: 日本語が話せます。
+      hiragana: にほんごがはなせます。
+      english: I can speak Japanese.
+      romaji: tbd
+    beforeGap:
+      kanji: 日本語
+      hiragana: にほんご
+      english: Japanese
+      romaji: tbd
+    afterGap:
+      kanji: が話せます。
+      hiragana: がはなせます。
+      english: can speak.
+      romaji: tbd
+    choices:
+      - particle: が
+        romaji: tbd
+        isCorrect: true
+        explanation: Correct! が marks the object in the potential form.
+        id: n4-93-sniper-0
+        feedback: Correct!
+      - particle: を
+        romaji: tbd
+        isCorrect: false
+        explanation: を is used for the direct object of an active verb, but potential
+          form often uses が.
+        id: n4-93-sniper-1
+        feedback: Try again.
+  - id: n4-93-practice-builder
+    type: sentence_builder
+    prompt: Build_ "I am practicing every day."
+    target:
+      kanji: 毎日、練習をしています。
+      hiragana: まいにち、れんしゅうをしています。
+      english: I am practicing every day.
+      romaji: tbd
+    tokens:
+      - id: mainichi
+        line:
+          kanji: 毎日
+          hiragana: まいにち
+          english: every day
+          romaji: tbd
+      - id: renshuu-o-shite
+        line:
+          kanji: 練習をしてい
+          hiragana: れんしゅうをしてい
+          english: doing practice (continuous)
+          romaji: tbd
+      - id: imasu
+        line:
+          kanji: ます。
+          hiragana: ます。
+          english: (polite)
+          romaji: tbd
+    solutionTokenIds:
+      - mainichi
+      - renshuu-o-shite
+      - imasu
+    feedback: Correct!
+  - id: n4-93-improvement-choice
+    type: multiple_choice
+    prompt: Which sentence means 'I am improving little by little'?
+    options:
+      - id: improve-correct
+        choice:
+          kanji: 少しずつ、上達しています。
+          hiragana: すこしずつ、じょうたつしています。
+          english: I am improving little by little.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: improve-distractor-1
+        choice:
+          kanji: 少しずつ、上手です。
+          hiragana: すこしずつ、じょうずです。
+          english: I am a little skillful.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a description of state, not progress.
+      - id: improve-distractor-2
+        choice:
+          kanji: 上達します。
+          hiragana: じょうたつします。
+          english: I will improve.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is future tense.

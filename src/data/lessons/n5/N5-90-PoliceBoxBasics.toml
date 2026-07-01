@@ -56,13 +56,13 @@ english = "where"
 [[vocabulary]]
 kanji = "助けます"
 hiragana = "たすけます"
-romaji = "tasuke masu"
+romaji = "tasukemasu"
 english = "to help"
 
 [[vocabulary]]
 kanji = "探します"
 hiragana = "さがします"
-romaji = "sagashi masu"
+romaji = "sagashimasu"
 english = "to look for"
 
 [[vocabulary]]
@@ -84,7 +84,7 @@ prompt = "Which sentence means (I lost my wallet)?"
     [activities.options.choice]
     kanji = "財布をなくしました。"
     hiragana = "さいふをなくしました。"
-    romaji = "saifu wonakushimashita."
+    romaji = "saifu o nakushimashita."
     english = "I lost my wallet."
 
   [[activities.options]]
@@ -95,7 +95,7 @@ prompt = "Which sentence means (I lost my wallet)?"
     [activities.options.choice]
     kanji = "財布があります。"
     hiragana = "さいふがあります。"
-    romaji = "saifu gaarimasu."
+    romaji = "saifugaarimasu."
     english = "There is a wallet."
 
   [[activities.options]]
@@ -106,7 +106,7 @@ prompt = "Which sentence means (I lost my wallet)?"
     [activities.options.choice]
     kanji = "財布を探します。"
     hiragana = "さいふをさがします。"
-    romaji = "saifu wo sagashi masu."
+    romaji = "saifu o sagashimasu."
     english = "I will look for the wallet."
 
 [[activities]]
@@ -119,7 +119,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "交番はどこですか。"
   hiragana = "こうばんわどこですか。"
-  romaji = "kouban hadokodesuka."
+  romaji = "koubanwadokodesuka."
   english = "Where is the police box?"
 
   [[activities.tokens]]
@@ -128,7 +128,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "交番は"
     hiragana = "こうばんわ"
-    romaji = "kouban ha"
+    romaji = "koubanwa"
     english = "police box (topic)"
 
   [[activities.tokens]]
@@ -148,7 +148,7 @@ prompt = "Select the correct particle for (鍵 ( ) なくしました。)"
   [activities.target]
   kanji = "鍵をなくしました。"
   hiragana = "かぎをなくしました。"
-  romaji = "kagi wonakushimashita."
+  romaji = "kagi o nakushimashita."
   english = "I lost my key."
 
   [activities.beforeGap]
@@ -166,7 +166,7 @@ prompt = "Select the correct particle for (鍵 ( ) なくしました。)"
   [[activities.choices]]
   id = "n5-90-lost-key-sniper-choice-0"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = true
   explanation = "を marks the object."
   feedback = "N/A"
@@ -174,7 +174,7 @@ prompt = "Select the correct particle for (鍵 ( ) なくしました。)"
   [[activities.choices]]
   id = "n5-90-lost-key-sniper-choice-1"
   particle = "は"
-  romaji = "tbd"
+  romaji = "ha"
   isCorrect = false
   explanation = "は marks the topic."
   feedback = "N/A"
@@ -182,7 +182,7 @@ prompt = "Select the correct particle for (鍵 ( ) なくしました。)"
   [[activities.choices]]
   id = "n5-90-lost-key-sniper-choice-2"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = false
   explanation = "に marks time or location."
   feedback = "N/A"
@@ -197,7 +197,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "助けてください。"
   hiragana = "たすけてください。"
-  romaji = "tasuke tekudasai."
+  romaji = "tasuketekudasai."
   english = "Please help me."
 
   [[activities.tokens]]
@@ -206,7 +206,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "助けて"
     hiragana = "たすけて"
-    romaji = "tasuke te"
+    romaji = "tasukete"
     english = "help (request form)"
 
   [[activities.tokens]]
@@ -231,7 +231,7 @@ prompt = "Which sentence means (I lost my smartphone)?"
     [activities.options.choice]
     kanji = "スマホをなくしました。"
     hiragana = "すまほをなくしました。"
-    romaji = "sumaho wonakushimashita."
+    romaji = "sumaho o nakushimashita."
     english = "I lost my smartphone."
 
   [[activities.options]]
@@ -242,7 +242,7 @@ prompt = "Which sentence means (I lost my smartphone)?"
     [activities.options.choice]
     kanji = "スマホがありません。"
     hiragana = "すまほがありません。"
-    romaji = "sumaho gaarimasen."
+    romaji = "sumahogaarimasen."
     english = "The smartphone is not here."
 
   [[activities.options]]
@@ -253,7 +253,7 @@ prompt = "Which sentence means (I lost my smartphone)?"
     [activities.options.choice]
     kanji = "スマホを見ます。"
     hiragana = "すまほをみます。"
-    romaji = "sumaho wo mima su."
+    romaji = "sumaho o mimasu."
     english = "I will look at the smartphone."
 
 [[activities]]
@@ -266,7 +266,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "財布を探します。"
   hiragana = "さいふをさがします。"
-  romaji = "saifu wo sagashi masu."
+  romaji = "saifu o sagashimasu."
   english = "I will look for the wallet."
 
   [[activities.tokens]]
@@ -275,7 +275,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "財布を"
     hiragana = "さいふを"
-    romaji = "saifu wo"
+    romaji = "saifu o"
     english = "wallet (object)"
 
   [[activities.tokens]]
@@ -284,7 +284,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "探します。"
     hiragana = "さがします。"
-    romaji = "sagashi masu."
+    romaji = "sagashimasu."
     english = "will look for."
 
 [[activities]]
@@ -295,7 +295,7 @@ prompt = "Select the correct particle for (交番 ( ) どこですか。)"
   [activities.target]
   kanji = "交番はどこですか。"
   hiragana = "こうばんわどこですか。"
-  romaji = "kouban hadokodesuka."
+  romaji = "koubanwadokodesuka."
   english = "Where is the police box?"
 
   [activities.beforeGap]
@@ -313,7 +313,7 @@ prompt = "Select the correct particle for (交番 ( ) どこですか。)"
   [[activities.choices]]
   id = "n5-90-police-sniper-choice-0"
   particle = "は"
-  romaji = "tbd"
+  romaji = "ha"
   isCorrect = true
   explanation = "は marks the topic."
   feedback = "N/A"
@@ -321,7 +321,7 @@ prompt = "Select the correct particle for (交番 ( ) どこですか。)"
   [[activities.choices]]
   id = "n5-90-police-sniper-choice-1"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "を marks the object."
   feedback = "N/A"
@@ -329,7 +329,7 @@ prompt = "Select the correct particle for (交番 ( ) どこですか。)"
   [[activities.choices]]
   id = "n5-90-police-sniper-choice-2"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = false
   explanation = "が marks the subject."
   feedback = "N/A"
@@ -347,7 +347,7 @@ prompt = "Which sentence is used to ask for help?"
     [activities.options.choice]
     kanji = "助けてください。"
     hiragana = "たすけてください。"
-    romaji = "tasuke tekudasai."
+    romaji = "tasuketekudasai."
     english = "Please help me."
 
   [[activities.options]]
@@ -358,7 +358,7 @@ prompt = "Which sentence is used to ask for help?"
     [activities.options.choice]
     kanji = "助けてます。"
     hiragana = "たすけてます。"
-    romaji = "tasuke temasu."
+    romaji = "tasuketemasu."
     english = "I am helping."
 
   [[activities.options]]
@@ -369,7 +369,7 @@ prompt = "Which sentence is used to ask for help?"
     [activities.options.choice]
     kanji = "助けましょう。"
     hiragana = "たすけましょう。"
-    romaji = "tasuke mashou."
+    romaji = "tasukemashou."
     english = "Let's help."
 
 [[activities]]
@@ -382,7 +382,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "鍵を探します。"
   hiragana = "かぎをさがします。"
-  romaji = "kagi wo sagashi masu."
+  romaji = "kagi o sagashimasu."
   english = "I will look for the key."
 
   [[activities.tokens]]
@@ -391,7 +391,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "鍵を"
     hiragana = "かぎを"
-    romaji = "kagi wo"
+    romaji = "kagi o"
     english = "key (object)"
 
   [[activities.tokens]]
@@ -400,7 +400,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "探します。"
     hiragana = "さがします。"
-    romaji = "sagashi masu."
+    romaji = "sagashimasu."
     english = "will look for."
 
 [[activities]]
@@ -413,7 +413,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "鍵があります。"
   hiragana = "かぎがあります。"
-  romaji = "kagi gaarimasu."
+  romaji = "kagigaarimasu."
   english = "There is a key."
 
   [[activities.tokens]]
@@ -422,7 +422,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "鍵が"
     hiragana = "かぎが"
-    romaji = "kagi ga"
+    romaji = "kagiga"
     english = "key (subject)"
 
   [[activities.tokens]]
@@ -441,65 +441,65 @@ meaning = "I lost (something)."
   [grammarDetails.example]
   kanji = "財布をなくしました。"
   hiragana = "さいふをなくしました。"
-  romaji = "saifu wonakushimashita."
+  romaji = "saifu o nakushimashita."
   english = "I lost my wallet."
 
 [[practiceLines]]
 kanji = "財布をなくしました。"
 hiragana = "さいふをなくしました。"
-romaji = "saifu wonakushimashita."
+romaji = "saifu o nakushimashita."
 english = "I lost my wallet."
 
 [[practiceLines]]
 kanji = "鍵をなくしました。"
 hiragana = "かぎをなくしました。"
-romaji = "kagi wonakushimashita."
+romaji = "kagi o nakushimashita."
 english = "I lost my key."
 
 [[practiceLines]]
 kanji = "スマホをなくしました。"
 hiragana = "すまほをなくしました。"
-romaji = "sumaho wonakushimashita."
+romaji = "sumaho o nakushimashita."
 english = "I lost my smartphone."
 
 [[practiceLines]]
 kanji = "交番はどこですか。"
 hiragana = "こうばんわどこですか。"
-romaji = "kouban hadokodesuka."
+romaji = "koubanwadokodesuka."
 english = "Where is the police box?"
 
 [[practiceLines]]
 kanji = "警察はどこですか。"
 hiragana = "けいさつわどこですか。"
-romaji = "keisatsu hadokodesuka."
+romaji = "keisatsuwadokodesuka."
 english = "Where is the police?"
 
 [[practiceLines]]
 kanji = "助けてください。"
 hiragana = "たすけてください。"
-romaji = "tasuke tekudasai."
+romaji = "tasuketekudasai."
 english = "Please help me."
 
 [[practiceLines]]
 kanji = "財布を探します。"
 hiragana = "さいふをさがします。"
-romaji = "saifu wo sagashi masu."
+romaji = "saifu o sagashimasu."
 english = "I will look for the wallet."
 
 [[practiceLines]]
 kanji = "鍵がありますか。"
 hiragana = "かぎがありますか。"
-romaji = "kagi gaarimasuka."
+romaji = "kagigaarimasuka."
 english = "Is there a key?"
 
 [[practiceLines]]
 kanji = "交番に行きます。"
 hiragana = "こうばんにいきます。"
-romaji = "kouban ni iki masu."
+romaji = "koubanniikimasu."
 english = "I will go to the police box."
 
 [[practiceLines]]
 kanji = "警察に助けを求めます。"
 hiragana = "けいさつにたすけをもとめます。"
-romaji = "keisatsu ni tasuke wo motome masu."
+romaji = "keisatsunitasuke o motomemasu."
 english = "I will ask the police for help."

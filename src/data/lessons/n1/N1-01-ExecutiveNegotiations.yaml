@@ -1,488 +1,486 @@
 id: N1-01
 level: N1
 title: Diplomatic Executive Negotiations (商談・価格交渉)
-scenario: High-stakes commercial negotiation where the learner preserves relationships
-  while resisting bad terms.
+scenario: High-stakes commercial negotiation where the learner preserves
+  relationships while resisting bad terms.
 canDoStatements:
-- Reject requests without direct negative wording.
-- Offer concessions through conditional framing.
+  - Reject requests without direct negative wording.
+  - Offer concessions through conditional framing.
 culturalNotes:
-- Executive Japanese often protects the relationship while making the business constraint
-  unmistakable.
+  - Executive Japanese often protects the relationship while making the business
+    constraint unmistakable.
 grammarDetails:
-- pattern: ～まじき
-  meaning: Must not or unbecoming of.
-  example:
-    kanji: 責任者にあるまじき発言です。
-    hiragana: せきにんしゃにあるまじきはつげんです。
-    english: It is a remark unbecoming of a responsible person.
-    romaji: sekininsha niarumajiki hatsugen desu.
-- pattern: ～んばかりに
-  meaning: As if on the verge of.
-  example:
-    kanji: 相手は反論せんばかりに身を乗り出しました。
-    hiragana: あいてははんろんせんばかりにみをのりだしました。
-    english: The other party leaned forward as if about to object.
-    romaji: aite ha hanron senbakarini miwo nori dashi mashita.
+  - pattern: ～まじき
+    meaning: Must not or unbecoming of.
+    example:
+      kanji: 責任者にあるまじき発言です。
+      hiragana: せきにんしゃにあるまじきはつげんです。
+      english: It is a remark unbecoming of a responsible person.
+      romaji: tbd
+  - pattern: ～んばかりに
+    meaning: As if on the verge of.
+    example:
+      kanji: 相手は反論せんばかりに身を乗り出しました。
+      hiragana: あいてははんろんせんばかりにみをのりだしました。
+      english: The other party leaned forward as if about to object.
+      romaji: tbd
 grammarPoints:
-- ～まじき
-- ～んばかりに
+  - ～まじき
+  - ～んばかりに
 vocabulary:
-- kanji: 妥協案
-  hiragana: だきょうあん
-  english: compromise proposal
-  romaji: dakyouan
-- kanji: 検討の余地
-  hiragana: けんとうのよち
-  english: room for consideration
-  romaji: kentou no yochi
-- kanji: 譲歩
-  hiragana: じょうほ
-  english: concession
-  romaji: jouho
-- kanji: 契約条項
-  hiragana: けいやくじょうこう
-  english: contract clause
-  romaji: keiyaku joukou
-- kanji: 懸念
-  hiragana: けねん
-  english: concern
-  romaji: kenen
-- kanji: 難航
-  hiragana: なんこう
-  english: difficulty; deadlock
-  romaji: nankou
+  - kanji: 妥協案
+    hiragana: だきょうあん
+    english: compromise proposal
+    romaji: tbd
+  - kanji: 検討の余地
+    hiragana: けんとうのよち
+    english: room for consideration
+    romaji: tbd
+  - kanji: 譲歩
+    hiragana: じょうほ
+    english: concession
+    romaji: tbd
+  - kanji: 契約条項
+    hiragana: けいやくじょうこう
+    english: contract clause
+    romaji: tbd
+  - kanji: 懸念
+    hiragana: けねん
+    english: concern
+    romaji: tbd
+  - kanji: 難航
+    hiragana: なんこう
+    english: difficulty; deadlock
+    romaji: tbd
 practiceLines:
-- kanji: 価格面では難航していますが、契約条項には合意の余地があります。
-  hiragana: かかくめんではなんこうしていますが、けいやくじょうこうにはごういのよちがあります。
-  english: Pricing is difficult, but there is room for agreement on contract terms.
-  romaji: kakakumen deha nankou shiteimasuga , keiyaku joukou niha goui no yochi gaarimasu.
+  - kanji: 価格面では難航していますが、契約条項には合意の余地があります。
+    hiragana: かかくめんではなんこうしていますが、けいやくじょうこうにはごういのよちがあります。
+    english: Pricing is difficult, but there is room for agreement on contract terms.
+    romaji: tbd
 activities:
-- id: n1-price-soft-reject-dialogue
-  type: dialogue_branch
-  prompt: Reject a pricing request without direct negative wording.
-  openingNodeId: n1-price-soft-reject-dialogue-opening
-  nodes:
-  - id: n1-price-soft-reject-dialogue-opening
-    speaker: Client
-    line:
-      kanji: この価格まで下げられますか。
-      hiragana: このかかくまでさげられますか。
-      romaji: kono kakaku made sage raremasuka.
-      english: Can you lower it to this price?
-    choices:
-    - id: n1-price-soft-reject-dialogue-response-1
-      response:
-        kanji: ご提案としては大変魅力的ですが、契約条項との調整が必要です。
-        hiragana: ごていあんとしてはたいへんみりょくてきですが、けいやくじょうこうとのちょうせいがひつようです。
-        romaji: tbd chosei ga hitsuyo desu.
-        english: Your proposal is very attractive, but adjustment with the contract
-          terms is necessary.
-      feedback: Soft refusal without blunt negative words.
-      nextNodeId: n1-price-soft-reject-dialogue-closing
-      scoreModifier:
-        hearts: 0
-        xp: 18
-    - id: n1-price-soft-reject-dialogue-response-2
-      response:
-        kanji: それはできないので無理です。
-        hiragana: それはできないのでむりです。
-        romaji: sorehadekinainode muri desu.
-        english: We cannot do that, so it is impossible.
-      feedback: This uses direct negative wording and damages negotiation tone.
-      nextNodeId: n1-price-soft-reject-dialogue-closing
-      scoreModifier:
-        hearts: -1
-        xp: 0
-  - id: n1-price-soft-reject-dialogue-closing
-    speaker: Client
-    line:
-      kanji: 確認しました。ありがとうございます。
-      hiragana: かくにんしました。ありがとうございます。
-      romaji: kakuninshi mashita. arigatougozaimasu.
-      english: I confirmed it. Thank you very much.
-    choices: []
-- id: n1-compromise-dialogue
-  type: dialogue_branch
-  prompt: Offer a compromise in executive negotiation.
-  openingNodeId: n1-compromise-dialogue-opening
-  nodes:
-  - id: n1-compromise-dialogue-opening
-    speaker: Client
-    line:
-      kanji: 妥協案はありますか。
-      hiragana: だきょうあんはありますか。
-      romaji: dakyouan haarimasuka.
-      english: Do you have a compromise proposal?
-    choices:
-    - id: n1-compromise-dialogue-response-1
-      response:
-        kanji: 納期を調整することで譲歩の余地を検討できます。
-        hiragana: のうきをちょうせいすることでじょうほのよちをけんとうできます。
-        romaji: nouki wo chousei surukotode jouho no yochi wo kentou dekimasu.
-        english: By adjusting the delivery date, we can consider room for concession.
-      feedback: Diplomatic and concrete.
-      nextNodeId: n1-compromise-dialogue-closing
-      scoreModifier:
-        hearts: 0
-        xp: 18
-    - id: n1-compromise-dialogue-response-2
-      response:
-        kanji: 譲歩まじき案です。
-        hiragana: じょうほまじきあんです。
-        romaji: jouho majiki an desu.
-        english: It is a proposal that must not concede.
-      feedback: まじき attaches awkwardly here and sounds accusatory.
-      nextNodeId: n1-compromise-dialogue-closing
-      scoreModifier:
-        hearts: -1
-        xp: 0
-  - id: n1-compromise-dialogue-closing
-    speaker: Client
-    line:
-      kanji: 確認しました。ありがとうございます。
-      hiragana: かくにんしました。ありがとうございます。
-      romaji: kakuninshi mashita. arigatougozaimasu.
-      english: I confirmed it. Thank you very much.
-    choices: []
-- id: n1-concern-dialogue
-  type: dialogue_branch
-  prompt: Name a contractual concern carefully.
-  openingNodeId: n1-concern-dialogue-opening
-  nodes:
-  - id: n1-concern-dialogue-opening
-    speaker: Partner
-    line:
-      kanji: 最大の懸念は何でしょうか。
-      hiragana: さいだいのけねんはなんでしょうか。
-      romaji: saidai no kenen ha nande shouka.
-      english: What is the main concern?
-    choices:
-    - id: n1-concern-dialogue-response-1
-      response:
-        kanji: 免責事項の範囲が広すぎる点に懸念があります。
-        hiragana: めんせきじこうのはんいがひろすぎるてんにけねんがあります。
-        romaji: mensekijikou no han'i ga hirosu giru ten ni kenen gaarimasu.
-        english: We are concerned that the scope of disclaimers is too broad.
-      feedback: Precise, analytical, and non-confrontational.
-      nextNodeId: n1-concern-dialogue-closing
-      scoreModifier:
-        hearts: 0
-        xp: 18
-    - id: n1-concern-dialogue-response-2
-      response:
-        kanji: 懸念を難航します。
-        hiragana: けねんをなんこうします。
-        romaji: kenen wo nankou shimasu.
-        english: We difficulty the concern.
-      feedback: 難航する does not take 懸念 as a direct object.
-      nextNodeId: n1-concern-dialogue-closing
-      scoreModifier:
-        hearts: -1
-        xp: 0
-  - id: n1-concern-dialogue-closing
-    speaker: Partner
-    line:
-      kanji: 確認しました。ありがとうございます。
-      hiragana: かくにんしました。ありがとうございます。
-      romaji: kakuninshi mashita. arigatougozaimasu.
-      english: I confirmed it. Thank you very much.
-    choices: []
-- id: n1-diplomatic-pressure-dialogue
-  type: dialogue_branch
-  prompt: Respond under negotiation pressure.
-  openingNodeId: n1-diplomatic-pressure-dialogue-opening
-  nodes:
-  - id: n1-diplomatic-pressure-dialogue-opening
-    speaker: Client
-    line:
-      kanji: 本日中の回答が必要です。
-      hiragana: ほんじつちゅうのかいとうがひつようです。
-      romaji: honjitsuchuu no kaitou ga hitsuyou desu.
-      english: We need an answer by today.
-    choices:
-    - id: n1-diplomatic-pressure-dialogue-response-1
-      response:
-        kanji: 責任ある判断のため、社内確認の時間を頂戴できますでしょうか。
-        hiragana: せきにんあるはんだんのため、しゃないかくにんのじかんをちょうだいできますでしょうか。
-        romaji: tbd desho ka.
-        english: For a responsible decision, could we have time for internal confirmation?
-      feedback: Firm but respectful delay request.
-      nextNodeId: n1-diplomatic-pressure-dialogue-closing
-      scoreModifier:
-        hearts: 0
-        xp: 18
-    - id: n1-diplomatic-pressure-dialogue-response-2
-      response:
-        kanji: 本日中は難航んばかりです。
-        hiragana: ほんじつちゅうはなんこうんばかりです。
-        romaji: honjitsuchuu ha nankou nbakaridesu.
-        english: Today is as if difficulty is on the verge.
-      feedback: んばかりに is malformed here.
-      nextNodeId: n1-diplomatic-pressure-dialogue-closing
-      scoreModifier:
-        hearts: -1
-        xp: 0
-  - id: n1-diplomatic-pressure-dialogue-closing
-    speaker: Client
-    line:
-      kanji: 確認しました。ありがとうございます。
-      hiragana: かくにんしました。ありがとうございます。
-      romaji: kakuninshi mashita. arigatougozaimasu.
-      english: I confirmed it. Thank you very much.
-    choices: []
-- id: n1-penalty-loop-dialogue
-  type: dialogue_branch
-  prompt: Ask about a penalty loop clause.
-  openingNodeId: n1-penalty-loop-dialogue-opening
-  nodes:
-  - id: n1-penalty-loop-dialogue-opening
-    speaker: Lawyer
-    line:
-      kanji: 違約金条項で気になる点はありますか。
-      hiragana: いやくきんじょうこうできになるてんはありますか。
-      romaji: iyakukin joukou de kini naru ten haarimasuka.
-      english: Is there anything concerning in the penalty clause?
-    choices:
-    - id: n1-penalty-loop-dialogue-response-1
-      response:
-        kanji: 解除後も違約金が継続する構造に見えます。
-        hiragana: かいじょごもいやくきんがけいぞくするこうぞうにみえます。
-        romaji: kaijo nochi mo iyakukin ga keizoku suru kouzou ni mie masu.
-        english: It appears structured so penalties continue even after termination.
-      feedback: Accurately identifies the loop risk.
-      nextNodeId: n1-penalty-loop-dialogue-closing
-      scoreModifier:
-        hearts: 0
-        xp: 18
-    - id: n1-penalty-loop-dialogue-response-2
-      response:
-        kanji: 違約金を解除権に堪えません。
-        hiragana: いやくきんをかいじょけんにたえません。
-        romaji: iyakukin wo kaijo ken ni kotae masen.
-        english: The penalty cannot bear the termination right.
-      feedback: The advanced words are combined incoherently.
-      nextNodeId: n1-penalty-loop-dialogue-closing
-      scoreModifier:
-        hearts: -1
-        xp: 0
-  - id: n1-penalty-loop-dialogue-closing
-    speaker: Lawyer
-    line:
-      kanji: 確認しました。ありがとうございます。
-      hiragana: かくにんしました。ありがとうございます。
-      romaji: kakuninshi mashita. arigatougozaimasu.
-      english: I confirmed it. Thank you very much.
-    choices: []
-- id: n1-liability-dialogue
-  type: dialogue_branch
-  prompt: Clarify liability exposure.
-  openingNodeId: n1-liability-dialogue-opening
-  nodes:
-  - id: n1-liability-dialogue-opening
-    speaker: Lawyer
-    line:
-      kanji: 損害賠償の上限を確認しましょう。
-      hiragana: そんがいばいしょうのじょうげんをかくにんしましょう。
-      romaji: songaibaishou no jougen wo kakuninshi mashou.
-      english: Let us confirm the cap on damages.
-    choices:
-    - id: n1-liability-dialogue-response-1
-      response:
-        kanji: 上限がない場合、リスクを再評価せざるを得ません。
-        hiragana: じょうげんがないばあい、りすくをさいひょうかせざるをえません。
-        romaji: jougen ganai baai , risuku wo saihyouka sezaruwo ema sen.
-        english: If there is no cap, we have no choice but to reassess the risk.
-      feedback: Advanced and precise risk framing.
-      nextNodeId: n1-liability-dialogue-closing
-      scoreModifier:
-        hearts: 0
-        xp: 18
-    - id: n1-liability-dialogue-response-2
-      response:
-        kanji: 損害賠償を余儀なくします。
-        hiragana: そんがいばいしょうをよぎなくします。
-        romaji: songaibaishou wo yogina kushimasu.
-        english: We force damages.
-      feedback: を余儀なくされる needs a forced situation affecting the subject.
-      nextNodeId: n1-liability-dialogue-closing
-      scoreModifier:
-        hearts: -1
-        xp: 0
-  - id: n1-liability-dialogue-closing
-    speaker: Lawyer
-    line:
-      kanji: 確認しました。ありがとうございます。
-      hiragana: かくにんしました。ありがとうございます。
-      romaji: kakuninshi mashita. arigatougozaimasu.
-      english: I confirmed it. Thank you very much.
-    choices: []
-- id: n1-price-clause-reading
-  type: reading_matrix
-  prompt: Identify the soft rejection strategy.
-  passage:
-  - kanji: 直接的な否定を避け、調整が必要だと述べることで関係を保つ。
-    hiragana: ちょくせつてきなひていをさけ、ちょうせいがひつようだとのべることでかんけいをたもつ。
-    english: Avoid direct denial and preserve the relationship by stating that adjustment
-      is necessary.
-    romaji: chokusetsuteki na hitei wo sake , chousei ga hitsuyou dato nobe rukotode
-      kankei wo tamotsu.
-  questions:
-  - id: n1-price-clause-reading-question
-    line:
-      kanji: どの表現が適切ですか。
-      hiragana: どのひょうげんがてきせつですか。
-      english: Which expression is appropriate?
-      romaji: dono hyougen ga tekisetsu desuka.
+  - id: n1-price-soft-reject-dialogue
+    type: dialogue_branch
+    prompt: Reject a pricing request without direct negative wording.
+    openingNodeId: n1-price-soft-reject-dialogue-opening
+    nodes:
+      - id: n1-price-soft-reject-dialogue-opening
+        speaker: Client
+        line:
+          kanji: この価格まで下げられますか。
+          hiragana: このかかくまでさげられますか。
+          romaji: kono kakaku made sage raremasuka.
+          english: Can you lower it to this price?
+        choices:
+          - id: n1-price-soft-reject-dialogue-response-1
+            response:
+              kanji: ご提案としては大変魅力的ですが、契約条項との調整が必要です。
+              hiragana: ごていあんとしてはたいへんみりょくてきですが、けいやくじょうこうとのちょうせいがひつようです。
+              romaji: tbd chosei ga hitsuyo desu.
+              english: Your proposal is very attractive, but adjustment with the contract
+                terms is necessary.
+            feedback: Soft refusal without blunt negative words.
+            nextNodeId: n1-price-soft-reject-dialogue-closing
+            scoreModifier:
+              hearts: 0
+              xp: 18
+          - id: n1-price-soft-reject-dialogue-response-2
+            response:
+              kanji: それはできないので無理です。
+              hiragana: それはできないのでむりです。
+              romaji: sorehadekinainode muri desu.
+              english: We cannot do that, so it is impossible.
+            feedback: This uses direct negative wording and damages negotiation tone.
+            nextNodeId: n1-price-soft-reject-dialogue-closing
+            scoreModifier:
+              hearts: -1
+              xp: 0
+      - id: n1-price-soft-reject-dialogue-closing
+        speaker: Client
+        line:
+          kanji: 確認しました。ありがとうございます。
+          hiragana: かくにんしました。ありがとうございます。
+          romaji: kakuninshi mashita. arigatougozaimasu.
+          english: I confirmed it. Thank you very much.
+        choices: []
+  - id: n1-compromise-dialogue
+    type: dialogue_branch
+    prompt: Offer a compromise in executive negotiation.
+    openingNodeId: n1-compromise-dialogue-opening
+    nodes:
+      - id: n1-compromise-dialogue-opening
+        speaker: Client
+        line:
+          kanji: 妥協案はありますか。
+          hiragana: だきょうあんはありますか。
+          romaji: dakyouan haarimasuka.
+          english: Do you have a compromise proposal?
+        choices:
+          - id: n1-compromise-dialogue-response-1
+            response:
+              kanji: 納期を調整することで譲歩の余地を検討できます。
+              hiragana: のうきをちょうせいすることでじょうほのよちをけんとうできます。
+              romaji: nouki wo chousei surukotode jouho no yochi wo kentou dekimasu.
+              english: By adjusting the delivery date, we can consider room for concession.
+            feedback: Diplomatic and concrete.
+            nextNodeId: n1-compromise-dialogue-closing
+            scoreModifier:
+              hearts: 0
+              xp: 18
+          - id: n1-compromise-dialogue-response-2
+            response:
+              kanji: 譲歩まじき案です。
+              hiragana: じょうほまじきあんです。
+              romaji: jouho majiki an desu.
+              english: It is a proposal that must not concede.
+            feedback: まじき attaches awkwardly here and sounds accusatory.
+            nextNodeId: n1-compromise-dialogue-closing
+            scoreModifier:
+              hearts: -1
+              xp: 0
+      - id: n1-compromise-dialogue-closing
+        speaker: Client
+        line:
+          kanji: 確認しました。ありがとうございます。
+          hiragana: かくにんしました。ありがとうございます。
+          romaji: kakuninshi mashita. arigatougozaimasu.
+          english: I confirmed it. Thank you very much.
+        choices: []
+  - id: n1-concern-dialogue
+    type: dialogue_branch
+    prompt: Name a contractual concern carefully.
+    openingNodeId: n1-concern-dialogue-opening
+    nodes:
+      - id: n1-concern-dialogue-opening
+        speaker: Partner
+        line:
+          kanji: 最大の懸念は何でしょうか。
+          hiragana: さいだいのけねんはなんでしょうか。
+          romaji: saidai no kenen ha nande shouka.
+          english: What is the main concern?
+        choices:
+          - id: n1-concern-dialogue-response-1
+            response:
+              kanji: 免責事項の範囲が広すぎる点に懸念があります。
+              hiragana: めんせきじこうのはんいがひろすぎるてんにけねんがあります。
+              romaji: mensekijikou no han'i ga hirosu giru ten ni kenen gaarimasu.
+              english: We are concerned that the scope of disclaimers is too broad.
+            feedback: Precise, analytical, and non-confrontational.
+            nextNodeId: n1-concern-dialogue-closing
+            scoreModifier:
+              hearts: 0
+              xp: 18
+          - id: n1-concern-dialogue-response-2
+            response:
+              kanji: 懸念を難航します。
+              hiragana: けねんをなんこうします。
+              romaji: kenen wo nankou shimasu.
+              english: We difficulty the concern.
+            feedback: 難航する does not take 懸念 as a direct object.
+            nextNodeId: n1-concern-dialogue-closing
+            scoreModifier:
+              hearts: -1
+              xp: 0
+      - id: n1-concern-dialogue-closing
+        speaker: Partner
+        line:
+          kanji: 確認しました。ありがとうございます。
+          hiragana: かくにんしました。ありがとうございます。
+          romaji: kakuninshi mashita. arigatougozaimasu.
+          english: I confirmed it. Thank you very much.
+        choices: []
+  - id: n1-diplomatic-pressure-dialogue
+    type: dialogue_branch
+    prompt: Respond under negotiation pressure.
+    openingNodeId: n1-diplomatic-pressure-dialogue-opening
+    nodes:
+      - id: n1-diplomatic-pressure-dialogue-opening
+        speaker: Client
+        line:
+          kanji: 本日中の回答が必要です。
+          hiragana: ほんじつちゅうのかいとうがひつようです。
+          romaji: honjitsuchuu no kaitou ga hitsuyou desu.
+          english: We need an answer by today.
+        choices:
+          - id: n1-diplomatic-pressure-dialogue-response-1
+            response:
+              kanji: 責任ある判断のため、社内確認の時間を頂戴できますでしょうか。
+              hiragana: せきにんあるはんだんのため、しゃないかくにんのじかんをちょうだいできますでしょうか。
+              romaji: tbd desho ka.
+              english: For a responsible decision, could we have time for internal
+                confirmation?
+            feedback: Firm but respectful delay request.
+            nextNodeId: n1-diplomatic-pressure-dialogue-closing
+            scoreModifier:
+              hearts: 0
+              xp: 18
+          - id: n1-diplomatic-pressure-dialogue-response-2
+            response:
+              kanji: 本日中は難航んばかりです。
+              hiragana: ほんじつちゅうはなんこうんばかりです。
+              romaji: honjitsuchuu ha nankou nbakaridesu.
+              english: Today is as if difficulty is on the verge.
+            feedback: んばかりに is malformed here.
+            nextNodeId: n1-diplomatic-pressure-dialogue-closing
+            scoreModifier:
+              hearts: -1
+              xp: 0
+      - id: n1-diplomatic-pressure-dialogue-closing
+        speaker: Client
+        line:
+          kanji: 確認しました。ありがとうございます。
+          hiragana: かくにんしました。ありがとうございます。
+          romaji: kakuninshi mashita. arigatougozaimasu.
+          english: I confirmed it. Thank you very much.
+        choices: []
+  - id: n1-penalty-loop-dialogue
+    type: dialogue_branch
+    prompt: Ask about a penalty loop clause.
+    openingNodeId: n1-penalty-loop-dialogue-opening
+    nodes:
+      - id: n1-penalty-loop-dialogue-opening
+        speaker: Lawyer
+        line:
+          kanji: 違約金条項で気になる点はありますか。
+          hiragana: いやくきんじょうこうできになるてんはありますか。
+          romaji: iyakukin joukou de kini naru ten haarimasuka.
+          english: Is there anything concerning in the penalty clause?
+        choices:
+          - id: n1-penalty-loop-dialogue-response-1
+            response:
+              kanji: 解除後も違約金が継続する構造に見えます。
+              hiragana: かいじょごもいやくきんがけいぞくするこうぞうにみえます。
+              romaji: kaijo nochi mo iyakukin ga keizoku suru kouzou ni mie masu.
+              english: It appears structured so penalties continue even after termination.
+            feedback: Accurately identifies the loop risk.
+            nextNodeId: n1-penalty-loop-dialogue-closing
+            scoreModifier:
+              hearts: 0
+              xp: 18
+          - id: n1-penalty-loop-dialogue-response-2
+            response:
+              kanji: 違約金を解除権に堪えません。
+              hiragana: いやくきんをかいじょけんにたえません。
+              romaji: iyakukin wo kaijo ken ni kotae masen.
+              english: The penalty cannot bear the termination right.
+            feedback: The advanced words are combined incoherently.
+            nextNodeId: n1-penalty-loop-dialogue-closing
+            scoreModifier:
+              hearts: -1
+              xp: 0
+      - id: n1-penalty-loop-dialogue-closing
+        speaker: Lawyer
+        line:
+          kanji: 確認しました。ありがとうございます。
+          hiragana: かくにんしました。ありがとうございます。
+          romaji: kakuninshi mashita. arigatougozaimasu.
+          english: I confirmed it. Thank you very much.
+        choices: []
+  - id: n1-liability-dialogue
+    type: dialogue_branch
+    prompt: Clarify liability exposure.
+    openingNodeId: n1-liability-dialogue-opening
+    nodes:
+      - id: n1-liability-dialogue-opening
+        speaker: Lawyer
+        line:
+          kanji: 損害賠償の上限を確認しましょう。
+          hiragana: そんがいばいしょうのじょうげんをかくにんしましょう。
+          romaji: songaibaishou no jougen wo kakuninshi mashou.
+          english: Let us confirm the cap on damages.
+        choices:
+          - id: n1-liability-dialogue-response-1
+            response:
+              kanji: 上限がない場合、リスクを再評価せざるを得ません。
+              hiragana: じょうげんがないばあい、りすくをさいひょうかせざるをえません。
+              romaji: jougen ganai baai , risuku wo saihyouka sezaruwo ema sen.
+              english: If there is no cap, we have no choice but to reassess the risk.
+            feedback: Advanced and precise risk framing.
+            nextNodeId: n1-liability-dialogue-closing
+            scoreModifier:
+              hearts: 0
+              xp: 18
+          - id: n1-liability-dialogue-response-2
+            response:
+              kanji: 損害賠償を余儀なくします。
+              hiragana: そんがいばいしょうをよぎなくします。
+              romaji: songaibaishou wo yogina kushimasu.
+              english: We force damages.
+            feedback: を余儀なくされる needs a forced situation affecting the subject.
+            nextNodeId: n1-liability-dialogue-closing
+            scoreModifier:
+              hearts: -1
+              xp: 0
+      - id: n1-liability-dialogue-closing
+        speaker: Lawyer
+        line:
+          kanji: 確認しました。ありがとうございます。
+          hiragana: かくにんしました。ありがとうございます。
+          romaji: kakuninshi mashita. arigatougozaimasu.
+          english: I confirmed it. Thank you very much.
+        choices: []
+  - id: n1-price-clause-reading
+    type: reading_matrix
     prompt: Identify the soft rejection strategy.
-    options:
-    - id: n1-price-clause-reading-correct
-      choice:
-        kanji: 調整が必要です。
-        hiragana: ちょうせいがひつようです。
-        english: Adjustment is necessary.
-        romaji: chousei ga hitsuyou desu.
-      isCorrect: true
-      feedback: Correct; it avoids direct refusal.
-    - id: n1-price-clause-reading-distractor-1
-      choice:
-        kanji: できません。
-        hiragana: できません。
-        english: We cannot.
-        romaji: dekimasen.
-      isCorrect: false
-      feedback: This is direct denial.
-    - id: n1-price-clause-reading-distractor-2
-      choice:
-        kanji: ダメです。
-        hiragana: だめです。
-        english: No good.
-        romaji: dame desu.
-      isCorrect: false
-      feedback: This is too blunt for executive negotiation.
-- id: n1-compromise-reading
-  type: reading_matrix
-  prompt: Find the room for concession.
-  passage:
-  - kanji: 納期の調整により、価格面で譲歩の余地が生じる。
-    hiragana: のうきのちょうせいにより、かかくめんでじょうほのよちがしょうじる。
-    english: Adjusting the delivery date creates room for price concessions.
-    romaji: nouki no chousei niyori , kakakumen de jouho no yochi ga shouji ru.
-  questions:
-  - id: n1-compromise-reading-question
-    line:
-      kanji: 何により譲歩の余地が生じますか。
-      hiragana: なにによりじょうほのよちがしょうじますか。
-      english: What creates room for concession?
-      romaji: nani niyori jouho no yochi ga shouji masuka.
+    passage:
+      - kanji: 直接的な否定を避け、調整が必要だと述べることで関係を保つ。
+        hiragana: ちょくせつてきなひていをさけ、ちょうせいがひつようだとのべることでかんけいをたもつ。
+        english: Avoid direct denial and preserve the relationship by stating that
+          adjustment is necessary.
+        romaji: tbd
+    questions:
+      - id: n1-price-clause-reading-question
+        line:
+          kanji: どの表現が適切ですか。
+          hiragana: どのひょうげんがてきせつですか。
+          english: Which expression is appropriate?
+          romaji: tbd
+        prompt: Identify the soft rejection strategy.
+        options:
+          - id: n1-price-clause-reading-correct
+            choice:
+              kanji: 調整が必要です。
+              hiragana: ちょうせいがひつようです。
+              english: Adjustment is necessary.
+              romaji: tbd
+            isCorrect: true
+            feedback: Correct; it avoids direct refusal.
+          - id: n1-price-clause-reading-distractor-1
+            choice:
+              kanji: できません。
+              hiragana: できません。
+              english: We cannot.
+              romaji: tbd
+            isCorrect: false
+            feedback: This is direct denial.
+          - id: n1-price-clause-reading-distractor-2
+            choice:
+              kanji: ダメです。
+              hiragana: だめです。
+              english: No good.
+              romaji: tbd
+            isCorrect: false
+            feedback: This is too blunt for executive negotiation.
+  - id: n1-compromise-reading
+    type: reading_matrix
     prompt: Find the room for concession.
-    options:
-    - id: n1-compromise-reading-correct
-      choice:
-        kanji: 納期の調整です。
-        hiragana: のうきのちょうせいです。
-        english: Adjusting the delivery date.
-        romaji: nouki no chousei desu.
-      isCorrect: true
-      feedback: Correct.
-    - id: n1-compromise-reading-distractor-1
-      choice:
-        kanji: 免責事項の削除です。
-        hiragana: めんせきじこうのさくじょです。
-        english: Deleting the disclaimer.
-        romaji: mensekijikou no sakujo desu.
-      isCorrect: false
-      feedback: This is not stated.
-    - id: n1-compromise-reading-distractor-2
-      choice:
-        kanji: 違約金の継続です。
-        hiragana: いやくきんのけいぞくです。
-        english: Continuing the penalty.
-        romaji: iyakukin no keizoku desu.
-      isCorrect: false
-      feedback: This is a contract risk, not the concession trigger.
-- id: n1-disclaimer-reading
-  type: reading_matrix
-  prompt: Identify the disclaimer risk.
-  passage:
-  - kanji: 免責事項が広範すぎる場合、損害賠償の請求が制限されるおそれがある。
-    hiragana: めんせきじこうがこうはんすぎるばあい、そんがいばいしょうのせいきゅうがせいげんされるおそれがある。
-    english: If disclaimers are too broad, claims for damages may be restricted.
-    romaji: mensekijikou ga kouhan sugiru baai , songaibaishou no seikyuu ga seigen
-      sareruosoregaaru.
-  questions:
-  - id: n1-disclaimer-reading-question
-    line:
-      kanji: 何が制限されるおそれがありますか。
-      hiragana: なにがせいげんされるおそれがありますか。
-      english: What may be restricted?
-      romaji: nani ga seigen sareruosoregaarimasuka.
+    passage:
+      - kanji: 納期の調整により、価格面で譲歩の余地が生じる。
+        hiragana: のうきのちょうせいにより、かかくめんでじょうほのよちがしょうじる。
+        english: Adjusting the delivery date creates room for price concessions.
+        romaji: tbd
+    questions:
+      - id: n1-compromise-reading-question
+        line:
+          kanji: 何により譲歩の余地が生じますか。
+          hiragana: なにによりじょうほのよちがしょうじますか。
+          english: What creates room for concession?
+          romaji: tbd
+        prompt: Find the room for concession.
+        options:
+          - id: n1-compromise-reading-correct
+            choice:
+              kanji: 納期の調整です。
+              hiragana: のうきのちょうせいです。
+              english: Adjusting the delivery date.
+              romaji: tbd
+            isCorrect: true
+            feedback: Correct.
+          - id: n1-compromise-reading-distractor-1
+            choice:
+              kanji: 免責事項の削除です。
+              hiragana: めんせきじこうのさくじょです。
+              english: Deleting the disclaimer.
+              romaji: tbd
+            isCorrect: false
+            feedback: This is not stated.
+          - id: n1-compromise-reading-distractor-2
+            choice:
+              kanji: 違約金の継続です。
+              hiragana: いやくきんのけいぞくです。
+              english: Continuing the penalty.
+              romaji: tbd
+            isCorrect: false
+            feedback: This is a contract risk, not the concession trigger.
+  - id: n1-disclaimer-reading
+    type: reading_matrix
     prompt: Identify the disclaimer risk.
-    options:
-    - id: n1-disclaimer-reading-correct
-      choice:
-        kanji: 損害賠償の請求です。
-        hiragana: そんがいばいしょうのせいきゅうです。
-        english: Claims for damages.
-        romaji: songaibaishou no seikyuu desu.
-      isCorrect: true
-      feedback: Correct.
-    - id: n1-disclaimer-reading-distractor-1
-      choice:
-        kanji: 名刺交換です。
-        hiragana: めいしこうかんです。
-        english: Business-card exchange.
-        romaji: meishikoukan desu.
-      isCorrect: false
-      feedback: This is unrelated.
-    - id: n1-disclaimer-reading-distractor-2
-      choice:
-        kanji: 納期の調整です。
-        hiragana: のうきのちょうせいです。
-        english: Delivery-date adjustment.
-        romaji: nouki no chousei desu.
-      isCorrect: false
-      feedback: This is not the stated restriction.
-- id: n1-penalty-reading
-  type: reading_matrix
-  prompt: Spot the penalty loop.
-  passage:
-  - kanji: 契約終了後も違約金が発生し続ける場合、実質的な解除権が損なわれる。
-    hiragana: けいやくしゅうりょうごもいやくきんがはっせいしつづけるばあい、じっしつてきなかいじょけんがそこなわれる。
-    english: If penalties continue after contract termination, the practical termination
-      right is impaired.
-    romaji: keiyaku shuuryougo mo iyakukin ga hassei shi tsuzuke ru baai , jisshitsuteki
-      na kaijo ken ga sokona wareru.
-  questions:
-  - id: n1-penalty-reading-question
-    line:
-      kanji: 何が損なわれますか。
-      hiragana: なにがそこなわれますか。
-      english: What is impaired?
-      romaji: nani ga sokona waremasuka.
+    passage:
+      - kanji: 免責事項が広範すぎる場合、損害賠償の請求が制限されるおそれがある。
+        hiragana: めんせきじこうがこうはんすぎるばあい、そんがいばいしょうのせいきゅうがせいげんされるおそれがある。
+        english: If disclaimers are too broad, claims for damages may be restricted.
+        romaji: tbd
+    questions:
+      - id: n1-disclaimer-reading-question
+        line:
+          kanji: 何が制限されるおそれがありますか。
+          hiragana: なにがせいげんされるおそれがありますか。
+          english: What may be restricted?
+          romaji: tbd
+        prompt: Identify the disclaimer risk.
+        options:
+          - id: n1-disclaimer-reading-correct
+            choice:
+              kanji: 損害賠償の請求です。
+              hiragana: そんがいばいしょうのせいきゅうです。
+              english: Claims for damages.
+              romaji: tbd
+            isCorrect: true
+            feedback: Correct.
+          - id: n1-disclaimer-reading-distractor-1
+            choice:
+              kanji: 名刺交換です。
+              hiragana: めいしこうかんです。
+              english: Business-card exchange.
+              romaji: tbd
+            isCorrect: false
+            feedback: This is unrelated.
+          - id: n1-disclaimer-reading-distractor-2
+            choice:
+              kanji: 納期の調整です。
+              hiragana: のうきのちょうせいです。
+              english: Delivery-date adjustment.
+              romaji: tbd
+            isCorrect: false
+            feedback: This is not the stated restriction.
+  - id: n1-penalty-reading
+    type: reading_matrix
     prompt: Spot the penalty loop.
-    options:
-    - id: n1-penalty-reading-correct
-      choice:
-        kanji: 実質的な解除権です。
-        hiragana: じっしつてきなかいじょけんです。
-        english: The practical termination right.
-        romaji: jisshitsuteki na kaijo ken desu.
-      isCorrect: true
-      feedback: Correct.
-    - id: n1-penalty-reading-distractor-1
-      choice:
-        kanji: 朝食の権利です。
-        hiragana: ちょうしょくのけんりです。
-        english: The right to breakfast.
-        romaji: choushoku no kenri desu.
-      isCorrect: false
-      feedback: This is unrelated to the contract clause.
-    - id: n1-penalty-reading-distractor-2
-      choice:
-        kanji: 名刺の順番です。
-        hiragana: めいしのじゅんばんです。
-        english: The business-card order.
-        romaji: meishi no junban desu.
-      isCorrect: false
-      feedback: This is not in the clause.
+    passage:
+      - kanji: 契約終了後も違約金が発生し続ける場合、実質的な解除権が損なわれる。
+        hiragana: けいやくしゅうりょうごもいやくきんがはっせいしつづけるばあい、じっしつてきなかいじょけんがそこなわれる。
+        english: If penalties continue after contract termination, the practical
+          termination right is impaired.
+        romaji: tbd
+    questions:
+      - id: n1-penalty-reading-question
+        line:
+          kanji: 何が損なわれますか。
+          hiragana: なにがそこなわれますか。
+          english: What is impaired?
+          romaji: tbd
+        prompt: Spot the penalty loop.
+        options:
+          - id: n1-penalty-reading-correct
+            choice:
+              kanji: 実質的な解除権です。
+              hiragana: じっしつてきなかいじょけんです。
+              english: The practical termination right.
+              romaji: tbd
+            isCorrect: true
+            feedback: Correct.
+          - id: n1-penalty-reading-distractor-1
+            choice:
+              kanji: 朝食の権利です。
+              hiragana: ちょうしょくのけんりです。
+              english: The right to breakfast.
+              romaji: tbd
+            isCorrect: false
+            feedback: This is unrelated to the contract clause.
+          - id: n1-penalty-reading-distractor-2
+            choice:
+              kanji: 名刺の順番です。
+              hiragana: めいしのじゅんばんです。
+              english: The business-card order.
+              romaji: tbd
+            isCorrect: false
+            feedback: This is not in the clause.

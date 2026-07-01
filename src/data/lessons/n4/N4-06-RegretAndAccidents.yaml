@@ -1,473 +1,473 @@
 id: N4-06
 level: N4
 title: Regret & Accidents (後悔と失敗)
-scenario: Expressing regret about mistakes or accidents, such as forgetting an item,
-  losing something, or being late.
+scenario: Expressing regret about mistakes or accidents, such as forgetting an
+  item, losing something, or being late.
 canDoStatements:
-- Express regret using ～てしまいました.
-- Express what should have been done using ～ばよかった.
+  - Express regret using ～てしまいました.
+  - Express what should have been done using ～ばよかった.
 culturalNotes:
-- ～てしまいました conveys a sense of regret or that something happened accidentally.
+  - ～てしまいました conveys a sense of regret or that something happened accidentally.
 grammarDetails:
-- pattern: ～てしまいました
-  meaning: Accidental or regrettable completion of an action.
-  example:
-    kanji: 傘を忘れてしまいました。
-    hiragana: かさをわすれてしまいました。
-    english: I accidentally forgot my umbrella.
-    romaji: kasa wo wasure teshimaimashita.
-- pattern: ～ばよかった
-  meaning: Should have (expressing regret about a past action).
-  example:
-    kanji: もっと早く来ればよかった。
-    hiragana: もっとはやくくればよかった。
-    english: I should have come earlier.
-    romaji: motto hayaku kore bayokatta.
+  - pattern: ～てしまいました
+    meaning: Accidental or regrettable completion of an action.
+    example:
+      kanji: 傘を忘れてしまいました。
+      hiragana: かさをわすれてしまいました。
+      english: I accidentally forgot my umbrella.
+      romaji: tbd
+  - pattern: ～ばよかった
+    meaning: Should have (expressing regret about a past action).
+    example:
+      kanji: もっと早く来ればよかった。
+      hiragana: もっとはやくくればよかった。
+      english: I should have come earlier.
+      romaji: tbd
 grammarPoints:
-- ～てしまいました
-- ～ばよかった
+  - ～てしまいました
+  - ～ばよかった
 vocabulary:
-- kanji: 忘れる
-  hiragana: わすれる
-  english: to forget
-  romaji: wasure ru
-- kanji: 落とす
-  hiragana: おとす
-  english: to drop / to lose
-  romaji: oto su
-- kanji: 間違える
-  hiragana: まちがえる
-  english: to make a mistake
-  romaji: machigae ru
-- kanji: 遅れる
-  hiragana: おくれる
-  english: to be late
-  romaji: okure ru
-- kanji: 残念
-  hiragana: ざんねん
-  english: regrettable / unfortunate
-  romaji: zannen
-- kanji: 財布
-  hiragana: さいふ
-  english: wallet
-  romaji: saifu
-- kanji: 傘
-  hiragana: かさ
-  english: umbrella
-  romaji: kasa
-- kanji: 鍵
-  hiragana: かぎ
-  english: key
-  romaji: kagi
-- kanji: 宿題
-  hiragana: しゅくだい
-  english: homework
-  romaji: shukudai
-- kanji: 電車
-  hiragana: でんしゃ
-  english: train
-  romaji: densha
-practiceLines:
-- kanji: 傘を忘れてしまいました。
-  hiragana: かさをわすれてしまいました。
-  english: I accidentally forgot my umbrella.
-  romaji: kasa wo wasure teshimaimashita.
-- kanji: 財布を落としてしまいました。
-  hiragana: さいふをおとしてしまいました。
-  english: I accidentally dropped my wallet.
-  romaji: saifu wo oto shiteshimaimashita.
-- kanji: 電車に遅れてしまいました。
-  hiragana: でんしゃにおくれてしまいました。
-  english: I was late for the train.
-  romaji: densha ni okure teshimaimashita.
-- kanji: 間違いをしました。
-  hiragana: まちがいをしました。
-  english: I made a mistake.
-  romaji: machigai woshimashita.
-- kanji: もっと早く来ればよかった。
-  hiragana: もっとはやくくればよかった。
-  english: I should have come earlier.
-  romaji: motto hayaku kore bayokatta.
-- kanji: 勉強すればよかった。
-  hiragana: べんきょうすればよかった。
-  english: I should have studied.
-  romaji: benkyou surebayokatta.
-- kanji: 鍵をなくしてしまいました。
-  hiragana: かぎをなくしてしまいました。
-  english: I lost my keys.
-  romaji: kagi wonakushiteshimaimashita.
-- kanji: 宿題を忘れてしまいました。
-  hiragana: しゅくだいをわすれてしまいました。
-  english: I forgot my homework.
-  romaji: shukudai wo wasure teshimaimashita.
-- kanji: 早めに準備すればよかった。
-  hiragana: はやめにじゅんびすればよかった。
-  english: I should have prepared early.
-  romaji: hayame ni junbi surebayokatta.
-- kanji: 残念ですが、行けません。
-  hiragana: ざんねんですが、いけません。
-  english: It's a shame, but I can't go.
-  romaji: zannen desuga , ike masen.
-activities:
-- id: n4-06-umbrella-builder
-  type: sentence_builder
-  prompt: Build_ I accidentally forgot my umbrella.
-  target:
-    kanji: 傘を忘れてしまいました。
-    hiragana: かさをわすれてしまいました。
-    english: I accidentally forgot my umbrella.
-    romaji: kasa wo wasure teshimaimashita.
-  tokens:
-  - id: n4-06-umb-1
-    line:
-      kanji: 傘を
-      hiragana: かさを
-      english: umbrella (object)
-      romaji: kasa wo
-  - id: n4-06-umb-2
-    line:
-      kanji: 忘れて
-      hiragana: わすれて
-      english: forgetting
-      romaji: wasure te
-  - id: n4-06-umb-3
-    line:
-      kanji: しまいました。
-      hiragana: しまいました。
-      english: accidentally/regrettably.
-      romaji: shimaimashita.
-  - id: n4-06-umb-x
-    line:
-      kanji: わすれました。
-      hiragana: わすれました。
-      english: forgot.
-      romaji: wasuremashita.
-  solutionTokenIds:
-  - n4-06-umb-1
-  - n4-06-umb-2
-  - n4-06-umb-3
-  feedback: Correct!
-- id: n4-06-wallet-builder
-  type: sentence_builder
-  prompt: Build_ I accidentally dropped my wallet.
-  target:
-    kanji: 財布を落としてしまいました。
-    hiragana: さいふをおとしてしまいました。
-    english: I accidentally dropped my wallet.
-    romaji: saifu wo oto shiteshimaimashita.
-  tokens:
-  - id: n4-06-wal-1
-    line:
-      kanji: 財布を
-      hiragana: さいふを
-      english: wallet (object)
-      romaji: saifu wo
-  - id: n4-06-wal-2
-    line:
-      kanji: 落として
-      hiragana: おとして
-      english: dropping
-      romaji: oto shite
-  - id: n4-06-wal-3
-    line:
-      kanji: しまいました。
-      hiragana: しまいました。
-      english: accidentally/regrettably.
-      romaji: shimaimashita.
-  - id: n4-06-wal-x
-    line:
-      kanji: おとしました。
-      hiragana: おとしました。
-      english: dropped.
-      romaji: otoshimashita.
-  solutionTokenIds:
-  - n4-06-wal-1
-  - n4-06-wal-2
-  - n4-06-wal-3
-  feedback: Good job!
-- id: n4-06-train-particle
-  type: particle_sniper
-  prompt: 'Choose the particle: I was late [ ] the train.'
-  target:
-    kanji: 電車に遅れてしまいました。
-    hiragana: でんしゃにおくれてしまいました。
-    english: I was late for the train.
-    romaji: densha ni okure teshimaimashita.
-  beforeGap:
-    kanji: 電車
-    hiragana: でんしゃ
-    english: train
-    romaji: densha
-  afterGap:
-    kanji: 遅れてしまいました。
-    hiragana: おくれてしまいました。
-    english: was late.
-    romaji: okure teshimaimashita.
-  choices:
-  - particle: に
+  - kanji: 忘れる
+    hiragana: わすれる
+    english: to forget
     romaji: tbd
-    isCorrect: true
-    explanation: に marks the target of being late.
-    id: n4-06-tr-p-0
-    feedback: N/A
-  - particle: を
+  - kanji: 落とす
+    hiragana: おとす
+    english: to drop / to lose
     romaji: tbd
-    isCorrect: false
-    explanation: を is an object marker.
-    id: n4-06-tr-p-1
-    feedback: N/A
-  - particle: が
+  - kanji: 間違える
+    hiragana: まちがえる
+    english: to make a mistake
     romaji: tbd
-    isCorrect: false
-    explanation: が is a subject marker.
-    id: n4-06-tr-p-2
-    feedback: N/A
-- id: n4-06-umbrella-particle
-  type: particle_sniper
-  prompt: 'Choose the particle: I forgot [ ] my umbrella.'
-  target:
-    kanji: 傘を忘れてしまいました。
-    hiragana: かさをわすれてしまいました。
-    english: I accidentally forgot my umbrella.
-    romaji: kasa wo wasure teshimaimashita.
-  beforeGap:
-    kanji: 傘
+  - kanji: 遅れる
+    hiragana: おくれる
+    english: to be late
+    romaji: tbd
+  - kanji: 残念
+    hiragana: ざんねん
+    english: regrettable / unfortunate
+    romaji: tbd
+  - kanji: 財布
+    hiragana: さいふ
+    english: wallet
+    romaji: tbd
+  - kanji: 傘
     hiragana: かさ
     english: umbrella
-    romaji: kasa
-  afterGap:
-    kanji: 忘れてしまいました。
-    hiragana: わすれてしまいました。
-    english: forgot.
-    romaji: wasure teshimaimashita.
-  choices:
-  - particle: を
     romaji: tbd
-    isCorrect: true
-    explanation: を marks the object of the verb.
-    id: n4-06-ub-p-0
-    feedback: N/A
-  - particle: に
+  - kanji: 鍵
+    hiragana: かぎ
+    english: key
     romaji: tbd
-    isCorrect: false
-    explanation: に marks destination/time.
-    id: n4-06-ub-p-1
-    feedback: N/A
-  - particle: が
+  - kanji: 宿題
+    hiragana: しゅくだい
+    english: homework
     romaji: tbd
-    isCorrect: false
-    explanation: が marks the subject.
-    id: n4-06-ub-p-2
-    feedback: N/A
-- id: n4-06-train-choice
-  type: multiple_choice
-  prompt: Which is the best way to express regret for being late for the train?
-  listeningCue:
-    kanji: 電車に遅れてしまいました。
+  - kanji: 電車
+    hiragana: でんしゃ
+    english: train
+    romaji: tbd
+practiceLines:
+  - kanji: 傘を忘れてしまいました。
+    hiragana: かさをわすれてしまいました。
+    english: I accidentally forgot my umbrella.
+    romaji: tbd
+  - kanji: 財布を落としてしまいました。
+    hiragana: さいふをおとしてしまいました。
+    english: I accidentally dropped my wallet.
+    romaji: tbd
+  - kanji: 電車に遅れてしまいました。
     hiragana: でんしゃにおくれてしまいました。
-    english: I was late for the train (with regret).
-    romaji: densha ni okure teshimaimashita.
-  options:
-  - id: n4-06-tr-c-0
-    choice:
+    english: I was late for the train.
+    romaji: tbd
+  - kanji: 間違いをしました。
+    hiragana: まちがいをしました。
+    english: I made a mistake.
+    romaji: tbd
+  - kanji: もっと早く来ればよかった。
+    hiragana: もっとはやくくればよかった。
+    english: I should have come earlier.
+    romaji: tbd
+  - kanji: 勉強すればよかった。
+    hiragana: べんきょうすればよかった。
+    english: I should have studied.
+    romaji: tbd
+  - kanji: 鍵をなくしてしまいました。
+    hiragana: かぎをなくしてしまいました。
+    english: I lost my keys.
+    romaji: tbd
+  - kanji: 宿題を忘れてしまいました。
+    hiragana: しゅくだいをわすれてしまいました。
+    english: I forgot my homework.
+    romaji: tbd
+  - kanji: 早めに準備すればよかった。
+    hiragana: はやめにじゅんびすればよかった。
+    english: I should have prepared early.
+    romaji: tbd
+  - kanji: 残念ですが、行けません。
+    hiragana: ざんねんですが、いけません。
+    english: It's a shame, but I can't go.
+    romaji: tbd
+activities:
+  - id: n4-06-umbrella-builder
+    type: sentence_builder
+    prompt: Build_ I accidentally forgot my umbrella.
+    target:
+      kanji: 傘を忘れてしまいました。
+      hiragana: かさをわすれてしまいました。
+      english: I accidentally forgot my umbrella.
+      romaji: tbd
+    tokens:
+      - id: n4-06-umb-1
+        line:
+          kanji: 傘を
+          hiragana: かさを
+          english: umbrella (object)
+          romaji: tbd
+      - id: n4-06-umb-2
+        line:
+          kanji: 忘れて
+          hiragana: わすれて
+          english: forgetting
+          romaji: tbd
+      - id: n4-06-umb-3
+        line:
+          kanji: しまいました。
+          hiragana: しまいました。
+          english: accidentally/regrettably.
+          romaji: tbd
+      - id: n4-06-umb-x
+        line:
+          kanji: わすれました。
+          hiragana: わすれました。
+          english: forgot.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-06-umb-1
+      - n4-06-umb-2
+      - n4-06-umb-3
+    feedback: Correct!
+  - id: n4-06-wallet-builder
+    type: sentence_builder
+    prompt: Build_ I accidentally dropped my wallet.
+    target:
+      kanji: 財布を落としてしまいました。
+      hiragana: さいふをおとしてしまいました。
+      english: I accidentally dropped my wallet.
+      romaji: tbd
+    tokens:
+      - id: n4-06-wal-1
+        line:
+          kanji: 財布を
+          hiragana: さいふを
+          english: wallet (object)
+          romaji: tbd
+      - id: n4-06-wal-2
+        line:
+          kanji: 落として
+          hiragana: おとして
+          english: dropping
+          romaji: tbd
+      - id: n4-06-wal-3
+        line:
+          kanji: しまいました。
+          hiragana: しまいました。
+          english: accidentally/regrettably.
+          romaji: tbd
+      - id: n4-06-wal-x
+        line:
+          kanji: おとしました。
+          hiragana: おとしました。
+          english: dropped.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-06-wal-1
+      - n4-06-wal-2
+      - n4-06-wal-3
+    feedback: Good job!
+  - id: n4-06-train-particle
+    type: particle_sniper
+    prompt: "Choose the particle: I was late [ ] the train."
+    target:
+      kanji: 電車に遅れてしまいました。
+      hiragana: でんしゃにおくれてしまいました。
+      english: I was late for the train.
+      romaji: tbd
+    beforeGap:
+      kanji: 電車
+      hiragana: でんしゃ
+      english: train
+      romaji: tbd
+    afterGap:
+      kanji: 遅れてしまいました。
+      hiragana: おくれてしまいました。
+      english: was late.
+      romaji: tbd
+    choices:
+      - particle: に
+        romaji: tbd
+        isCorrect: true
+        explanation: に marks the target of being late.
+        id: n4-06-tr-p-0
+        feedback: N/A
+      - particle: を
+        romaji: tbd
+        isCorrect: false
+        explanation: を is an object marker.
+        id: n4-06-tr-p-1
+        feedback: N/A
+      - particle: が
+        romaji: tbd
+        isCorrect: false
+        explanation: が is a subject marker.
+        id: n4-06-tr-p-2
+        feedback: N/A
+  - id: n4-06-umbrella-particle
+    type: particle_sniper
+    prompt: "Choose the particle: I forgot [ ] my umbrella."
+    target:
+      kanji: 傘を忘れてしまいました。
+      hiragana: かさをわすれてしまいました。
+      english: I accidentally forgot my umbrella.
+      romaji: tbd
+    beforeGap:
+      kanji: 傘
+      hiragana: かさ
+      english: umbrella
+      romaji: tbd
+    afterGap:
+      kanji: 忘れてしまいました。
+      hiragana: わすれてしまいました。
+      english: forgot.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: tbd
+        isCorrect: true
+        explanation: を marks the object of the verb.
+        id: n4-06-ub-p-0
+        feedback: N/A
+      - particle: に
+        romaji: tbd
+        isCorrect: false
+        explanation: に marks destination/time.
+        id: n4-06-ub-p-1
+        feedback: N/A
+      - particle: が
+        romaji: tbd
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n4-06-ub-p-2
+        feedback: N/A
+  - id: n4-06-train-choice
+    type: multiple_choice
+    prompt: Which is the best way to express regret for being late for the train?
+    listeningCue:
       kanji: 電車に遅れてしまいました。
       hiragana: でんしゃにおくれてしまいました。
       english: I was late for the train (with regret).
-      romaji: densha ni okure teshimaimashita.
-    isCorrect: true
-    feedback: Correct!
-  - id: n4-06-tr-c-1
-    choice:
-      kanji: 電車に遅れます。
-      hiragana: でんしゃにおくれます。
-      english: I will be late for the train.
-      romaji: densha ni okure masu.
-    isCorrect: false
-    feedback: This is future tense, not regret.
-  - id: n4-06-tr-c-2
-    choice:
-      kanji: 電車に遅れました。
-      hiragana: でんしゃにおくれました。
-      english: I was late for the train.
-      romaji: densha ni okure mashita.
-    isCorrect: false
-    feedback: This is a simple past tense, it lacks the sense of regret.
-- id: n4-06-study-choice
-  type: multiple_choice
-  prompt: How do you say 'I should have studied'?
-  listeningCue:
-    kanji: 勉強すればよかった。
-    hiragana: べんきょうすればよかった。
-    english: I should have studied.
-    romaji: benkyou surebayokatta.
-  options:
-  - id: n4-06-st-c-0
-    choice:
+      romaji: tbd
+    options:
+      - id: n4-06-tr-c-0
+        choice:
+          kanji: 電車に遅れてしまいました。
+          hiragana: でんしゃにおくれてしまいました。
+          english: I was late for the train (with regret).
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-06-tr-c-1
+        choice:
+          kanji: 電車に遅れます。
+          hiragana: でんしゃにおくれます。
+          english: I will be late for the train.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is future tense, not regret.
+      - id: n4-06-tr-c-2
+        choice:
+          kanji: 電車に遅れました。
+          hiragana: でんしゃにおくれました。
+          english: I was late for the train.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a simple past tense, it lacks the sense of regret.
+  - id: n4-06-study-choice
+    type: multiple_choice
+    prompt: How do you say 'I should have studied'?
+    listeningCue:
       kanji: 勉強すればよかった。
       hiragana: べんきょうすればよかった。
       english: I should have studied.
-      romaji: benkyou surebayokatta.
-    isCorrect: true
-    feedback: Correct!
-  - id: n4-06-st-c-1
-    choice:
-      kanji: 勉強します。
-      hiragana: べんきょうします。
-      english: I will study.
-      romaji: benkyou shimasu.
-    isCorrect: false
-    feedback: This is future tense.
-  - id: n4-06-st-c-2
-    choice:
-      kanji: 勉強しました。
-      hiragana: べんきょうしました。
-      english: I studied.
-      romaji: benkyou shimashita.
-    isCorrect: false
-    feedback: This is simple past tense.
-- id: n4-06-early-builder
-  type: sentence_builder
-  prompt: Build_ I should have come earlier.
-  target:
-    kanji: もっと早く来ればよかった。
-    hiragana: もっとはやくくればよかった。
-    english: I should have come earlier.
-    romaji: motto hayaku kore bayokatta.
-  tokens:
-  - id: n4-06-ea-1
-    line:
-      kanji: もっと早く
-      hiragana: もっとはやく
-      english: earlier
-      romaji: motto hayaku
-  - id: n4-06-ea-2
-    line:
-      kanji: 来れば
-      hiragana: くれば
-      english: if I come
-      romaji: kore ba
-  - id: n4-06-ea-3
-    line:
-      kanji: よかった。
-      hiragana: よかった。
-      english: it would have been good.
-      romaji: yokatta.
-  - id: n4-06-ea-x
-    line:
-      kanji: 来ます。
-      hiragana: きます。
-      english: will come.
-      romaji: kima su.
-  solutionTokenIds:
-  - n4-06-ea-1
-  - n4-06-ea-2
-  - n4-06-ea-3
-  feedback: Great!
-- id: n4-06-mistake-particle
-  type: particle_sniper
-  prompt: 'Choose the particle: I made a mistake [ ] the answer.'
-  target:
-    kanji: 間違いをしました。
-    hiragana: まちがいをしました。
-    english: I made a mistake.
-    romaji: machigai woshimashita.
-  beforeGap:
-    kanji: 間違い
-    hiragana: まちがい
-    english: mistake
-    romaji: machigai
-  afterGap:
-    kanji: をしました。
-    hiragana: をしました。
-    english: did.
-    romaji: woshimashita.
-  choices:
-  - particle: を
-    romaji: tbd
-    isCorrect: true
-    explanation: を marks the object.
-    id: n4-06-mi-p-0
-    feedback: N/A
-  - particle: に
-    romaji: tbd
-    isCorrect: false
-    explanation: に marks destination/time.
-    id: n4-06-mi-p-1
-    feedback: N/A
-  - particle: が
-    romaji: tbd
-    isCorrect: false
-    explanation: が marks the subject.
-    id: n4-06-mi-p-2
-    feedback: N/A
-- id: n4-06-key-choice
-  type: multiple_choice
-  prompt: Which phrase expresses regret about losing keys?
-  listeningCue:
-    kanji: 鍵をなくしてしまいました。
-    hiragana: かぎをなくしてしまいました。
-    english: I lost my keys (with regret).
-    romaji: kagi wonakushiteshimaimashita.
-  options:
-  - id: n4-06-ky-c-0
-    choice:
+      romaji: tbd
+    options:
+      - id: n4-06-st-c-0
+        choice:
+          kanji: 勉強すればよかった。
+          hiragana: べんきょうすればよかった。
+          english: I should have studied.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-06-st-c-1
+        choice:
+          kanji: 勉強します。
+          hiragana: べんきょうします。
+          english: I will study.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is future tense.
+      - id: n4-06-st-c-2
+        choice:
+          kanji: 勉強しました。
+          hiragana: べんきょうしました。
+          english: I studied.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is simple past tense.
+  - id: n4-06-early-builder
+    type: sentence_builder
+    prompt: Build_ I should have come earlier.
+    target:
+      kanji: もっと早く来ればよかった。
+      hiragana: もっとはやくくればよかった。
+      english: I should have come earlier.
+      romaji: tbd
+    tokens:
+      - id: n4-06-ea-1
+        line:
+          kanji: もっと早く
+          hiragana: もっとはやく
+          english: earlier
+          romaji: tbd
+      - id: n4-06-ea-2
+        line:
+          kanji: 来れば
+          hiragana: くれば
+          english: if I come
+          romaji: tbd
+      - id: n4-06-ea-3
+        line:
+          kanji: よかった。
+          hiragana: よかった。
+          english: it would have been good.
+          romaji: tbd
+      - id: n4-06-ea-x
+        line:
+          kanji: 来ます。
+          hiragana: きます。
+          english: will come.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-06-ea-1
+      - n4-06-ea-2
+      - n4-06-ea-3
+    feedback: Great!
+  - id: n4-06-mistake-particle
+    type: particle_sniper
+    prompt: "Choose the particle: I made a mistake [ ] the answer."
+    target:
+      kanji: 間違いをしました。
+      hiragana: まちがいをしました。
+      english: I made a mistake.
+      romaji: tbd
+    beforeGap:
+      kanji: 間違い
+      hiragana: まちがい
+      english: mistake
+      romaji: tbd
+    afterGap:
+      kanji: をしました。
+      hiragana: をしました。
+      english: did.
+      romaji: tbd
+    choices:
+      - particle: を
+        romaji: tbd
+        isCorrect: true
+        explanation: を marks the object.
+        id: n4-06-mi-p-0
+        feedback: N/A
+      - particle: に
+        romaji: tbd
+        isCorrect: false
+        explanation: に marks destination/time.
+        id: n4-06-mi-p-1
+        feedback: N/A
+      - particle: が
+        romaji: tbd
+        isCorrect: false
+        explanation: が marks the subject.
+        id: n4-06-mi-p-2
+        feedback: N/A
+  - id: n4-06-key-choice
+    type: multiple_choice
+    prompt: Which phrase expresses regret about losing keys?
+    listeningCue:
       kanji: 鍵をなくしてしまいました。
       hiragana: かぎをなくしてしまいました。
       english: I lost my keys (with regret).
-      romaji: kagi wonakushiteshimaimashita.
-    isCorrect: true
-    feedback: Correct!
-  - id: n4-06-ky-c-1
-    choice:
-      kanji: 鍵をなくします。
-      hiragana: かぎをなくします。
-      english: I will lose my keys.
-      romaji: kagi wonakushimasu.
-    isCorrect: false
-    feedback: This is future tense.
-  - id: n4-06-ky-c-2
-    choice:
-      kanji: 鍵をなくしたです。
-      hiragana: かぎをなくしたです。
-      english: I lost my keys (incorrect grammar).
-      romaji: kagi wonakushitadesu.
-    isCorrect: false
-    feedback: This is grammatically incorrect.
-- id: n4-06-wallet-lost-builder
-  type: sentence_builder
-  prompt: Build_ I lost my wallet.
-  target:
-    kanji: 財布をなくしてしまいました。
-    hiragana: さいふをなくしてしまいました。
-    english: I lost my wallet.
-    romaji: saifu wonakushiteshimaimashita.
-  tokens:
-  - id: n4-06-wl-1
-    line:
-      kanji: 財布を
-      hiragana: さいふを
-      english: wallet (object)
-      romaji: saifu wo
-  - id: n4-06-wl-2
-    line:
-      kanji: なくして
-      hiragana: なくして
-      english: losing
-      romaji: nakushite
-  - id: n4-06-wl-3
-    line:
-      kanji: しまいました。
-      hiragana: しまいました。
-      english: accidentally/regrettably.
-      romaji: shimaimashita.
-  - id: n4-06-wl-x
-    line:
-      kanji: なくしました。
-      hiragana: なくしました。
-      english: lost.
-      romaji: nakushimashita.
-  solutionTokenIds:
-  - n4-06-wl-1
-  - n4-06-wl-2
-  - n4-06-wl-3
-  feedback: Well done!
+      romaji: tbd
+    options:
+      - id: n4-06-ky-c-0
+        choice:
+          kanji: 鍵をなくしてしまいました。
+          hiragana: かぎをなくしてしまいました。
+          english: I lost my keys (with regret).
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-06-ky-c-1
+        choice:
+          kanji: 鍵をなくします。
+          hiragana: かぎをなくします。
+          english: I will lose my keys.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is future tense.
+      - id: n4-06-ky-c-2
+        choice:
+          kanji: 鍵をなくしたです。
+          hiragana: かぎをなくしたです。
+          english: I lost my keys (incorrect grammar).
+          romaji: tbd
+        isCorrect: false
+        feedback: This is grammatically incorrect.
+  - id: n4-06-wallet-lost-builder
+    type: sentence_builder
+    prompt: Build_ I lost my wallet.
+    target:
+      kanji: 財布をなくしてしまいました。
+      hiragana: さいふをなくしてしまいました。
+      english: I lost my wallet.
+      romaji: tbd
+    tokens:
+      - id: n4-06-wl-1
+        line:
+          kanji: 財布を
+          hiragana: さいふを
+          english: wallet (object)
+          romaji: tbd
+      - id: n4-06-wl-2
+        line:
+          kanji: なくして
+          hiragana: なくして
+          english: losing
+          romaji: tbd
+      - id: n4-06-wl-3
+        line:
+          kanji: しまいました。
+          hiragana: しまいました。
+          english: accidentally/regrettably.
+          romaji: tbd
+      - id: n4-06-wl-x
+        line:
+          kanji: なくしました。
+          hiragana: なくしました。
+          english: lost.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-06-wl-1
+      - n4-06-wl-2
+      - n4-06-wl-3
+    feedback: Well done!

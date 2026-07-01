@@ -1,8 +1,11 @@
 import { useEffect, useMemo, useState } from 'react'
 import type { DialogueChoice, DialogueNode, DialogueSimulatorActivity } from '@/types/learning'
+import type { TextDisplaySettings } from '@/types/learning'
+import { LessonTextBlock } from '@/components/LessonTextBlock'
 
 interface DialogueSimulatorProps {
   activity: DialogueSimulatorActivity
+  display: TextDisplaySettings
   className?: string
 }
 
@@ -29,7 +32,7 @@ function formatScore(value: number, suffix: string) {
   return `${value} ${suffix}`
 }
 
-export function DialogueSimulator({ activity, className = '' }: DialogueSimulatorProps) {
+export function DialogueSimulator({ activity, display, className = '' }: DialogueSimulatorProps) {
   const nodesById = useMemo(() => new Map(activity.nodes.map((node) => [node.id, node])), [activity.nodes])
   const [currentNodeId, setCurrentNodeId] = useState(activity.openingNodeId)
   const [turns, setTurns] = useState<DialogueTurn[]>([])
@@ -38,6 +41,16 @@ export function DialogueSimulator({ activity, className = '' }: DialogueSimulato
     setCurrentNodeId(activity.openingNodeId)
     setTurns([])
   }, [activity.id, activity.openingNodeId])
+
+  if (activity.nodes.length === 0) {
+    return (
+      <section className={`rounded-lg border border-slate-800 bg-slate-950/60 p-5 ${className}`}>
+        <div className="rounded-lg border border-amber-500/40 bg-amber-500/10 p-4 text-sm text-amber-100">
+          Dialogue content is unavailable for this lesson.
+        </div>
+      </section>
+    )
+  }
 
   const currentNode = nodesById.get(currentNodeId) ?? activity.nodes[0]
   const totalScore = sumScore(turns)
@@ -58,7 +71,6 @@ export function DialogueSimulator({ activity, className = '' }: DialogueSimulato
         <div>
           <p className="text-xs uppercase tracking-[0.18em] text-slate-400">Dialogue Simulator</p>
           <h3 className="mt-2 text-2xl font-semibold text-paper-light">{activity.prompt}</h3>
-          <p className="mt-2 text-sm text-slate-400">{currentNode.line.romaji}</p>
         </div>
         <div className="flex gap-2 text-sm font-semibold">
           <span className="rounded-lg border border-slate-700 px-3 py-2 text-paper-light">
@@ -75,8 +87,16 @@ export function DialogueSimulator({ activity, className = '' }: DialogueSimulato
           <p className="text-xs uppercase tracking-[0.18em] text-slate-500">Current Line</p>
           <div className="mt-4 rounded-lg border border-slate-800 bg-slate-900/60 p-4">
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-jp-red">{currentNode.speaker}</p>
-            <p className="mt-3 text-2xl font-semibold leading-relaxed text-paper-light">{currentNode.line.kanji}</p>
-            <p className="mt-2 text-sm text-slate-400">{currentNode.line.english}</p>
+            <div className="mt-3">
+              <LessonTextBlock
+                englishClassName="text-sm text-slate-400"
+                kanjiClassName="text-2xl font-semibold leading-relaxed text-paper-light"
+                line={currentNode.line}
+                compact
+                display={display}
+                readingClassName="text-xs font-semibold uppercase tracking-[0.18em] text-jp-red"
+              />
+            </div>
           </div>
 
           {turns.length > 0 ? (
@@ -84,8 +104,17 @@ export function DialogueSimulator({ activity, className = '' }: DialogueSimulato
               {turns.map((turn) => (
                 <article className="rounded-lg border border-slate-800 bg-slate-950/80 p-3" key={turn.choice.id}>
                   <p className="text-xs uppercase tracking-[0.18em] text-slate-500">You answered</p>
-                  <p className="mt-2 text-lg font-semibold text-paper-light">{turn.choice.response.kanji}</p>
-                  <p className="mt-1 text-sm text-slate-400">{turn.choice.response.romaji}</p>
+                  <div className="mt-2">
+                    <LessonTextBlock
+                      englishClassName="text-sm text-slate-300"
+                      kanjiClassName="text-lg font-semibold text-paper-light"
+                      line={turn.choice.response}
+                      compact
+                      display={display}
+                      readingClassName="text-[10px] font-semibold uppercase tracking-[0.18em] text-jp-red"
+                      romajiClassName="text-sm text-slate-400"
+                    />
+                  </div>
                   <p className="mt-2 text-sm leading-6 text-slate-300">{turn.choice.feedback}</p>
                 </article>
               ))}
@@ -104,8 +133,15 @@ export function DialogueSimulator({ activity, className = '' }: DialogueSimulato
                   onClick={() => handleChoose(choice)}
                   type="button"
                 >
-                  <span className="block text-base font-semibold text-paper-light">{choice.response.kanji}</span>
-                  <span className="mt-1 block text-xs text-slate-400">{choice.response.romaji}</span>
+                  <LessonTextBlock
+                    englishClassName="text-sm text-slate-300"
+                    kanjiClassName="block text-base font-semibold text-paper-light"
+                    line={choice.response}
+                    compact
+                    display={display}
+                    readingClassName="text-[10px] font-semibold uppercase tracking-[0.18em] text-jp-red"
+                    romajiClassName="mt-1 block text-xs text-slate-400"
+                  />
                   <span className="mt-2 flex gap-2 text-xs font-semibold">
                     <span className="text-emerald-300">{formatScore(choice.scoreModifier.xp, 'XP')}</span>
                     <span className={choice.scoreModifier.hearts < 0 ? 'text-red-300' : 'text-slate-400'}>

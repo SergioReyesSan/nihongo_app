@@ -14,7 +14,7 @@ grammarPoints = [ "～をください", "～はどこですか" ]
 [[vocabulary]]
 kanji = "助けて"
 hiragana = "たすけて"
-romaji = "tasuke te"
+romaji = "tasukete"
 english = "help"
 
 [[vocabulary]]
@@ -56,7 +56,7 @@ english = "please"
 [[vocabulary]]
 kanji = "助けてください"
 hiragana = "たすけてください"
-romaji = "tasuke tekudasai"
+romaji = "tasuketekudasai"
 english = "Please help me"
 
 [[vocabulary]]
@@ -84,7 +84,7 @@ prompt = "Which phrase means (Please help me)?"
     [activities.options.choice]
     kanji = "助けてください。"
     hiragana = "たすけてください。"
-    romaji = "tasuke tekudasai."
+    romaji = "tasuketekudasai."
     english = "Please help me."
 
   [[activities.options]]
@@ -95,7 +95,7 @@ prompt = "Which phrase means (Please help me)?"
     [activities.options.choice]
     kanji = "水をください。"
     hiragana = "みずをください。"
-    romaji = "mizu wokudasai."
+    romaji = "mizu o kudasai."
     english = "Please give me water."
 
   [[activities.options]]
@@ -106,7 +106,7 @@ prompt = "Which phrase means (Please help me)?"
     [activities.options.choice]
     kanji = "病院はどこですか。"
     hiragana = "びょういんはどこですか。"
-    romaji = "byouin hadokodesuka."
+    romaji = "byouin wa dokodesuka."
     english = "Where is the hospital?"
 
 [[activities]]
@@ -119,7 +119,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "水をください。"
   hiragana = "みずをください。"
-  romaji = "mizu wokudasai."
+  romaji = "mizu o kudasai."
   english = "Please give me water."
 
   [[activities.tokens]]
@@ -128,7 +128,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "水を"
     hiragana = "みずを"
-    romaji = "mizu wo"
+    romaji = "mizu o"
     english = "water (object)"
 
   [[activities.tokens]]
@@ -148,7 +148,7 @@ prompt = "Select the correct particle for (病院 ( ) どこですか。)"
   [activities.target]
   kanji = "病院はどこですか。"
   hiragana = "びょういんはどこですか。"
-  romaji = "byouin hadokodesuka."
+  romaji = "byouin wa dokodesuka."
   english = "Where is the hospital?"
 
   [activities.beforeGap]
@@ -166,7 +166,7 @@ prompt = "Select the correct particle for (病院 ( ) どこですか。)"
   [[activities.choices]]
   id = "n5-95-hospital-sniper-choice-0"
   particle = "は"
-  romaji = "tbd"
+  romaji = "ha"
   isCorrect = true
   explanation = "は marks the topic."
   feedback = "N/A"
@@ -174,7 +174,7 @@ prompt = "Select the correct particle for (病院 ( ) どこですか。)"
   [[activities.choices]]
   id = "n5-95-hospital-sniper-choice-1"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "を marks the object."
   feedback = "N/A"
@@ -182,7 +182,7 @@ prompt = "Select the correct particle for (病院 ( ) どこですか。)"
   [[activities.choices]]
   id = "n5-95-hospital-sniper-choice-2"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = false
   explanation = "が marks the subject."
   feedback = "N/A"
@@ -197,7 +197,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "薬をください。"
   hiragana = "くすりをください。"
-  romaji = "kusuri wokudasai."
+  romaji = "kusuri o kudasai."
   english = "Please give me medicine."
 
   [[activities.tokens]]
@@ -206,7 +206,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "薬を"
     hiragana = "くすりを"
-    romaji = "kusuri wo"
+    romaji = "kusuri o"
     english = "medicine (object)"
 
   [[activities.tokens]]
@@ -231,7 +231,7 @@ prompt = "Which sentence means (Where is the police station)?"
     [activities.options.choice]
     kanji = "警察はどこですか。"
     hiragana = "けいさつはどこですか。"
-    romaji = "keisatsu hadokodesuka."
+    romaji = "keisatsu wa dokodesuka."
     english = "Where is the police station?"
 
   [[activities.options]]
@@ -242,7 +242,7 @@ prompt = "Which sentence means (Where is the police station)?"
     [activities.options.choice]
     kanji = "警察がいます。"
     hiragana = "けいさつがいます。"
-    romaji = "keisatsu gaimasu."
+    romaji = "keisatsugaimasu."
     english = "There is a policeman."
 
   [[activities.options]]
@@ -253,7 +253,7 @@ prompt = "Which sentence means (Where is the police station)?"
     [activities.options.choice]
     kanji = "警察をください。"
     hiragana = "けいさつをください。"
-    romaji = "keisatsu wokudasai."
+    romaji = "keisatsu o kudasai."
     english = "Please give me a policeman."
 
 [[activities]]
@@ -264,7 +264,7 @@ prompt = "Select the correct particle for (電話 ( ) ください。)"
   [activities.target]
   kanji = "電話をください。"
   hiragana = "でんわをください。"
-  romaji = "denwa wokudasai."
+  romaji = "denwa o kudasai."
   english = "Please give me a telephone."
 
   [activities.beforeGap]
@@ -282,7 +282,7 @@ prompt = "Select the correct particle for (電話 ( ) ください。)"
   [[activities.choices]]
   id = "n5-95-telephone-sniper-choice-0"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = true
   explanation = "を marks the object."
   feedback = "N/A"
@@ -290,7 +290,7 @@ prompt = "Select the correct particle for (電話 ( ) ください。)"
   [[activities.choices]]
   id = "n5-95-telephone-sniper-choice-1"
   particle = "は"
-  romaji = "tbd"
+  romaji = "ha"
   isCorrect = false
   explanation = "は marks the topic."
   feedback = "N/A"
@@ -298,7 +298,7 @@ prompt = "Select the correct particle for (電話 ( ) ください。)"
   [[activities.choices]]
   id = "n5-95-telephone-sniper-choice-2"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = false
   explanation = "に is for time or direction."
   feedback = "N/A"
@@ -351,7 +351,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "すみません、助けてください。"
   hiragana = "すみません、たすけてください。"
-  romaji = "sumimasen , tasuke tekudasai."
+  romaji = "sumimasen, tasuketekudasai."
   english = "Excuse me, please help me."
 
   [[activities.tokens]]
@@ -360,7 +360,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "すみません、"
     hiragana = "すみません、"
-    romaji = "sumimasen ,"
+    romaji = "sumimasen,"
     english = "excuse me,"
 
   [[activities.tokens]]
@@ -369,7 +369,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "助けてください。"
     hiragana = "たすけてください。"
-    romaji = "tasuke tekudasai."
+    romaji = "tasuketekudasai."
     english = "please help me."
 
 [[activities]]
@@ -380,7 +380,7 @@ prompt = "Select the correct particle for (水 ( ) ください。)"
   [activities.target]
   kanji = "水をください。"
   hiragana = "みずをください。"
-  romaji = "mizu wokudasai."
+  romaji = "mizu o kudasai."
   english = "Please give me water."
 
   [activities.beforeGap]
@@ -398,7 +398,7 @@ prompt = "Select the correct particle for (水 ( ) ください。)"
   [[activities.choices]]
   id = "n5-95-water-sniper-choice-0"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = true
   explanation = "を marks the object."
   feedback = "N/A"
@@ -406,7 +406,7 @@ prompt = "Select the correct particle for (水 ( ) ください。)"
   [[activities.choices]]
   id = "n5-95-water-sniper-choice-1"
   particle = "は"
-  romaji = "tbd"
+  romaji = "ha"
   isCorrect = false
   explanation = "は marks the topic."
   feedback = "N/A"
@@ -414,7 +414,7 @@ prompt = "Select the correct particle for (水 ( ) ください。)"
   [[activities.choices]]
   id = "n5-95-water-sniper-choice-2"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = false
   explanation = "が marks the subject."
   feedback = "N/A"
@@ -432,7 +432,7 @@ prompt = "Which sentence means (Please give me medicine)?"
     [activities.options.choice]
     kanji = "薬をください。"
     hiragana = "くすりをください。"
-    romaji = "kusuri wokudasai."
+    romaji = "kusuri o kudasai."
     english = "Please give me medicine."
 
   [[activities.options]]
@@ -443,7 +443,7 @@ prompt = "Which sentence means (Please give me medicine)?"
     [activities.options.choice]
     kanji = "薬はどこですか。"
     hiragana = "くすりはどこですか。"
-    romaji = "kusuri hadokodesuka."
+    romaji = "kusuri wa dokodesuka."
     english = "Where is the medicine?"
 
   [[activities.options]]
@@ -454,7 +454,7 @@ prompt = "Which sentence means (Please give me medicine)?"
     [activities.options.choice]
     kanji = "薬がいます。"
     hiragana = "くすりがいます。"
-    romaji = "kusuri gaimasu."
+    romaji = "kusurigaimasu."
     english = "There is medicine (living)."
 
 [[grammarDetails]]
@@ -464,7 +464,7 @@ meaning = "Please give me (something)."
   [grammarDetails.example]
   kanji = "水をください。"
   hiragana = "みずをください。"
-  romaji = "mizu wokudasai."
+  romaji = "mizu o kudasai."
   english = "Please give me water."
 
 [[grammarDetails]]
@@ -474,65 +474,65 @@ meaning = "Where is (something)?"
   [grammarDetails.example]
   kanji = "病院はどこですか。"
   hiragana = "びょういんはどこですか。"
-  romaji = "byouin hadokodesuka."
+  romaji = "byouin wa dokodesuka."
   english = "Where is the hospital?"
 
 [[practiceLines]]
 kanji = "助けてください。"
 hiragana = "たすけてください。"
-romaji = "tasuke tekudasai."
+romaji = "tasuketekudasai."
 english = "Please help me."
 
 [[practiceLines]]
 kanji = "水をください。"
 hiragana = "みずをください。"
-romaji = "mizu wokudasai."
+romaji = "mizu o kudasai."
 english = "Please give me water."
 
 [[practiceLines]]
 kanji = "病院はどこですか。"
 hiragana = "びょういんはどこですか。"
-romaji = "byouin hadokodesuka."
+romaji = "byouin wa dokodesuka."
 english = "Where is the hospital?"
 
 [[practiceLines]]
 kanji = "警察はどこですか。"
 hiragana = "けいさつはどこですか。"
-romaji = "keisatsu hadokodesuka."
+romaji = "keisatsu wa dokodesuka."
 english = "Where is the police station?"
 
 [[practiceLines]]
 kanji = "薬をください。"
 hiragana = "くすりをください。"
-romaji = "kusuri wokudasai."
+romaji = "kusuri o kudasai."
 english = "Please give me medicine."
 
 [[practiceLines]]
 kanji = "電話をください。"
 hiragana = "でんわをください。"
-romaji = "denwa wokudasai."
+romaji = "denwa o kudasai."
 english = "Please give me a telephone."
 
 [[practiceLines]]
 kanji = "ここはどこですか。"
 hiragana = "ここはどこですか。"
-romaji = "kokohadokodesuka."
+romaji = "koko wa dokodesuka."
 english = "Where is this place?"
 
 [[practiceLines]]
 kanji = "すみません、助けてください。"
 hiragana = "すみません、たすけてください。"
-romaji = "sumimasen , tasuke tekudasai."
+romaji = "sumimasen, tasuketekudasai."
 english = "Excuse me, please help me."
 
 [[practiceLines]]
 kanji = "トイレはどこですか。"
 hiragana = "トイレはどこですか。"
-romaji = "toire hadokodesuka."
+romaji = "toire wa dokodesuka."
 english = "Where is the toilet?"
 
 [[practiceLines]]
 kanji = "水はどこですか。"
 hiragana = "みずはどこですか。"
-romaji = "mizu hadokodesuka."
+romaji = "mizu wa dokodesuka."
 english = "Where is the water?"

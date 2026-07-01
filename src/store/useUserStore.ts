@@ -1,3 +1,4 @@
+import type { TextDisplaySettings } from '@/types/learning'
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
 
@@ -6,10 +7,12 @@ interface UserState {
   dailyLoginStreak: number
   completedLessonIds: string[]
   activityTimestamps: string[]
+  lessonTextSettings: TextDisplaySettings
   addXp: (amount: number) => void
   completeLesson: (lessonId: string) => void
   logActivity: (isoTimestamp?: string) => void
   incrementStreak: () => void
+  setLessonTextSettings: (settings: Partial<TextDisplaySettings>) => void
 }
 
 export const useUserStore = create<UserState>()(
@@ -19,6 +22,11 @@ export const useUserStore = create<UserState>()(
       dailyLoginStreak: 0,
       completedLessonIds: [],
       activityTimestamps: [],
+      lessonTextSettings: {
+        kanaScript: 'hiragana',
+        showRomaji: false,
+        showEnglish: true,
+      },
       addXp: (amount) => {
         set((state) => ({ totalXp: Math.max(0, state.totalXp + amount) }))
       },
@@ -41,6 +49,14 @@ export const useUserStore = create<UserState>()(
       incrementStreak: () => {
         set((state) => ({ dailyLoginStreak: state.dailyLoginStreak + 1 }))
       },
+      setLessonTextSettings: (settings) => {
+        set((state) => ({
+          lessonTextSettings: {
+            ...state.lessonTextSettings,
+            ...settings,
+          },
+        }))
+      },
     }),
     {
       name: 'nihongo-flow-user',
@@ -49,6 +65,7 @@ export const useUserStore = create<UserState>()(
         dailyLoginStreak: state.dailyLoginStreak,
         completedLessonIds: state.completedLessonIds,
         activityTimestamps: state.activityTimestamps,
+        lessonTextSettings: state.lessonTextSettings,
       }),
     },
   ),

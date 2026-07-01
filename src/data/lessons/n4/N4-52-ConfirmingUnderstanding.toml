@@ -15,67 +15,67 @@ grammarPoints = [ "～ということですか" ]
 [[vocabulary]]
 kanji = "つまり"
 hiragana = "つまり"
-romaji = "tbd"
+romaji = "tsumari"
 english = "in other words"
 
 [[vocabulary]]
 kanji = "ということ"
 hiragana = "ということ"
-romaji = "tbd"
+romaji = "toiukoto"
 english = "the thing that / that..."
 
 [[vocabulary]]
 kanji = "確認"
 hiragana = "かくにん"
-romaji = "tbd"
+romaji = "kakunin"
 english = "confirmation"
 
 [[vocabulary]]
 kanji = "合っている"
 hiragana = "あっている"
-romaji = "tbd"
+romaji = "atteiru"
 english = "to be correct"
 
 [[vocabulary]]
 kanji = "もう一度"
 hiragana = "もういちど"
-romaji = "tbd"
+romaji = "mouichido"
 english = "once more"
 
 [[vocabulary]]
 kanji = "了解"
 hiragana = "りょうかい"
-romaji = "tbd"
+romaji = "ryoukai"
 english = "understood / roger"
 
 [[vocabulary]]
 kanji = "意味"
 hiragana = "いみ"
-romaji = "tbd"
+romaji = "imi"
 english = "meaning"
 
 [[vocabulary]]
 kanji = "わかりました"
 hiragana = "わかりました"
-romaji = "tbd"
+romaji = "wakarimashita"
 english = "understood"
 
 [[vocabulary]]
 kanji = "説明"
 hiragana = "せつめい"
-romaji = "tbd"
+romaji = "setsumei"
 english = "explanation"
 
 [[vocabulary]]
 kanji = "詳しく"
 hiragana = "くわしく"
-romaji = "tbd"
+romaji = "kuwashiku"
 english = "in detail"
 
 [[vocabulary]]
 kanji = "質問"
 hiragana = "しつもん"
-romaji = "tbd"
+romaji = "shitsumon"
 english = "question"
 
 [[activities]]
@@ -88,7 +88,7 @@ feedback = "Correct! Using '～ということですか' for confirmation."
   [activities.target]
   kanji = "～ということですか。"
   hiragana = "～ということですか。"
-  romaji = "tbd"
+  romaji = "~toiukotodesuka."
   english = "Does it mean that...?"
 
   [[activities.tokens]]
@@ -97,7 +97,7 @@ feedback = "Correct! Using '～ということですか' for confirmation."
     [activities.tokens.line]
     kanji = "ということ"
     hiragana = "ということ"
-    romaji = "tbd"
+    romaji = "toiukoto"
     english = "that/the thing that"
 
   [[activities.tokens]]
@@ -106,7 +106,7 @@ feedback = "Correct! Using '～ということですか' for confirmation."
     [activities.tokens.line]
     kanji = "ですか。"
     hiragana = "ですか。"
-    romaji = "tbd"
+    romaji = "desuka."
     english = "is it?"
 
 [[activities]]
@@ -119,7 +119,7 @@ feedback = "Good! A polite way to ask for repetition."
   [activities.target]
   kanji = "もう一度説明してください。"
   hiragana = "もういちどせつめいしてください。"
-  romaji = "tbd"
+  romaji = "mouichidosetsumeishitekudasai."
   english = "Please explain once more."
 
   [[activities.tokens]]
@@ -128,7 +128,7 @@ feedback = "Good! A polite way to ask for repetition."
     [activities.tokens.line]
     kanji = "もう一度"
     hiragana = "もういちど"
-    romaji = "tbd"
+    romaji = "mouichido"
     english = "once more"
 
   [[activities.tokens]]
@@ -137,7 +137,7 @@ feedback = "Good! A polite way to ask for repetition."
     [activities.tokens.line]
     kanji = "説明してください。"
     hiragana = "せつめいしてください。"
-    romaji = "tbd"
+    romaji = "setsumeishitekudasai."
     english = "please explain."
 
 [[activities]]
@@ -153,7 +153,7 @@ prompt = "Which phrase means 'In other words'?"
     [activities.options.choice]
     kanji = "つまり"
     hiragana = "つまり"
-    romaji = "tbd"
+    romaji = "tsumari"
     english = "in other words"
 
   [[activities.options]]
@@ -164,7 +164,7 @@ prompt = "Which phrase means 'In other words'?"
     [activities.options.choice]
     kanji = "たぶん"
     hiragana = "たぶん"
-    romaji = "tbd"
+    romaji = "tabun"
     english = "probably"
 
   [[activities.options]]
@@ -175,7 +175,7 @@ prompt = "Which phrase means 'In other words'?"
     [activities.options.choice]
     kanji = "とても"
     hiragana = "とても"
-    romaji = "tbd"
+    romaji = "totemo"
     english = "very"
 
 [[activities]]
@@ -186,25 +186,25 @@ prompt = "Complete the phrase for 'Does it mean that...?'"
   [activities.target]
   kanji = "～ということですか。"
   hiragana = "～ということですか。"
-  romaji = "tbd"
+  romaji = "~toiukotodesuka."
   english = "Does it mean that...?"
 
   [activities.beforeGap]
   kanji = "～"
   hiragana = "～"
-  romaji = "tbd"
+  romaji = "~"
   english = "(topic)"
 
   [activities.afterGap]
   kanji = "ですか。"
   hiragana = "ですか。"
-  romaji = "tbd"
+  romaji = "desuka."
   english = "is it?"
 
   [[activities.choices]]
   id = "n4-52-sniper-0"
   particle = "という"
-  romaji = "tbd"
+  romaji = "toiu"
   isCorrect = true
   explanation = "Correct! '～ということ' is used to nominalize the preceding clause."
   feedback = "Correct!"
@@ -212,7 +212,7 @@ prompt = "Complete the phrase for 'Does it mean that...?'"
   [[activities.choices]]
   id = "n4-52-sniper-1"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = false
   explanation = "に is not used for nominalizing clauses in this way."
   feedback = "Try again."
@@ -227,7 +227,7 @@ feedback = "Good job!"
   [activities.target]
   kanji = "詳しく説明してください。"
   hiragana = "くわしくせつめいしてください。"
-  romaji = "tbd"
+  romaji = "kuwashikusetsumeishitekudasai."
   english = "Please explain in detail."
 
   [[activities.tokens]]
@@ -236,7 +236,7 @@ feedback = "Good job!"
     [activities.tokens.line]
     kanji = "詳しく"
     hiragana = "くわしく"
-    romaji = "tbd"
+    romaji = "kuwashiku"
     english = "in detail"
 
   [[activities.tokens]]
@@ -245,7 +245,7 @@ feedback = "Good job!"
     [activities.tokens.line]
     kanji = "説明してください。"
     hiragana = "せつめいしてください。"
-    romaji = "tbd"
+    romaji = "setsumeishitekudasai."
     english = "please explain."
 
 [[activities]]
@@ -261,7 +261,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "明日の午後三時に来ますか。"
     hiragana = "あしたのごごさんじにきますか。"
-    romaji = "ashita no gogo sanji ni kima suka."
+    romaji = "ashita no gogosanjinikimasuka."
     english = "Are you coming at 3 PM tomorrow?"
 
     [[activities.nodes.choices]]
@@ -272,7 +272,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "はい、三時ですね。"
       hiragana = "はい、さんじですね。"
-      romaji = "hai , sanji desune."
+      romaji = "hai, sanjidesune."
       english = "Yes, 3 o'clock, right?"
 
       [activities.nodes.choices.scoreModifier]
@@ -287,7 +287,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "はい、三時です。"
       hiragana = "はい、さんじです。"
-      romaji = "hai , sanji desu."
+      romaji = "hai, sanjidesu."
       english = "Yes, it is 3 o'clock."
 
       [activities.nodes.choices.scoreModifier]
@@ -302,7 +302,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "はい、その通りです。"
     hiragana = "はい、そのとおりです。"
-    romaji = "hai , sono touri desu."
+    romaji = "hai, sono tooridesu."
     english = "Yes, that's correct."
 
 [[activities]]
@@ -313,13 +313,13 @@ prompt = "Read the confirmation and answer."
   [[activities.passage]]
   kanji = "予約は明日、十時です。"
   hiragana = "よやくはあした、じゅうじです。"
-  romaji = "tbd"
+  romaji = "yoyaku wa ashita, juujidesu."
   english = "The reservation is tomorrow at 10:00."
 
   [[activities.passage]]
   kanji = "はい、明日、十時ですね。"
   hiragana = "はい、あした、じゅうじですね。"
-  romaji = "tbd"
+  romaji = "hai, ashita, juujidesune."
   english = "Yes, tomorrow at 10:00, right?"
 
   [[activities.questions]]
@@ -329,7 +329,7 @@ prompt = "Read the confirmation and answer."
     [activities.questions.line]
     kanji = "予約は何時ですか。"
     hiragana = "よやくはなんじですか。"
-    romaji = "tbd"
+    romaji = "yoyaku wa nanjidesuka."
     english = "What time is the reservation?"
 
     [[activities.questions.options]]
@@ -340,7 +340,7 @@ prompt = "Read the confirmation and answer."
       [activities.questions.options.choice]
       kanji = "十時"
       hiragana = "じゅうじ"
-      romaji = "tbd"
+      romaji = "juuji"
       english = "600"
 
     [[activities.questions.options]]
@@ -351,7 +351,7 @@ prompt = "Read the confirmation and answer."
       [activities.questions.options.choice]
       kanji = "三時"
       hiragana = "さんじ"
-      romaji = "tbd"
+      romaji = "sanji"
       english = "180"
 
 [[activities]]
@@ -367,7 +367,7 @@ prompt = "How do you ask 'Is it correct?'"
     [activities.options.choice]
     kanji = "合っていますか。"
     hiragana = "あっていますか。"
-    romaji = "tbd"
+    romaji = "atteimasuka."
     english = "Is it correct?"
 
   [[activities.options]]
@@ -378,7 +378,7 @@ prompt = "How do you ask 'Is it correct?'"
     [activities.options.choice]
     kanji = "合いますか。"
     hiragana = "あいますか。"
-    romaji = "tbd"
+    romaji = "aimasuka."
     english = "Will it match?"
 
   [[activities.options]]
@@ -389,7 +389,7 @@ prompt = "How do you ask 'Is it correct?'"
     [activities.options.choice]
     kanji = "合います。"
     hiragana = "あいます。"
-    romaji = "tbd"
+    romaji = "aimasu."
     english = "It matches."
 
 [[activities]]
@@ -402,7 +402,7 @@ feedback = "Good!"
   [activities.target]
   kanji = "わかりました。"
   hiragana = "わかりました。"
-  romaji = "tbd"
+  romaji = "wakarimashita."
   english = "I understood."
 
   [[activities.tokens]]
@@ -411,7 +411,7 @@ feedback = "Good!"
     [activities.tokens.line]
     kanji = "わかりました。"
     hiragana = "わかりました。"
-    romaji = "tbd"
+    romaji = "wakarimashita."
     english = "understood."
 
 [[activities]]
@@ -424,7 +424,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "それはどういう意味ですか。"
   hiragana = "それはどういういみですか。"
-  romaji = "tbd"
+  romaji = "sore wa douiuimidesuka."
   english = "What does that mean?"
 
   [[activities.tokens]]
@@ -433,7 +433,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "それは"
     hiragana = "それは"
-    romaji = "tbd"
+    romaji = "sore wa"
     english = "That (topic)"
 
   [[activities.tokens]]
@@ -442,7 +442,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "どういう意味"
     hiragana = "どういういみ"
-    romaji = "tbd"
+    romaji = "douiuimi"
     english = "what kind of meaning"
 
   [[activities.tokens]]
@@ -451,7 +451,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "ですか。"
     hiragana = "ですか。"
-    romaji = "tbd"
+    romaji = "desuka."
     english = "is it?"
 
 [[grammarDetails]]
@@ -461,65 +461,65 @@ meaning = "Does it mean that... / Are you saying that...?"
   [grammarDetails.example]
   kanji = "明日、駅に来るということですか。"
   hiragana = "あした、えきにくるということですか。"
-  romaji = "tbd"
+  romaji = "ashita, ekinikurutoiukotodesuka."
   english = "Are you saying that you are coming to the station tomorrow?"
 
 [[practiceLines]]
 kanji = "つまり、駅はあそこですか。"
 hiragana = "つまり、えきはあそこですか。"
-romaji = "tbd"
+romaji = "tsumari, eki wa asokodesuka."
 english = "In other words, is the station over there?"
 
 [[practiceLines]]
 kanji = "～ということですか。"
 hiragana = "～ということですか。"
-romaji = "tbd"
+romaji = "~toiukotodesuka."
 english = "Does it mean that...?"
 
 [[practiceLines]]
 kanji = "もう一度説明してください。"
 hiragana = "もういちどせつめいしてください。"
-romaji = "tbd"
+romaji = "mouichidosetsumeishitekudasai."
 english = "Please explain once more."
 
 [[practiceLines]]
 kanji = "確認してもいいですか。"
 hiragana = "かくにんしてもいいですか。"
-romaji = "tbd"
+romaji = "kakuninshitemoiidesuka."
 english = "May I confirm?"
 
 [[practiceLines]]
 kanji = "了解しました。"
 hiragana = "りょうかいしました。"
-romaji = "tbd"
+romaji = "ryoukaishimashita."
 english = "Understood."
 
 [[practiceLines]]
 kanji = "詳しく教えてください。"
 hiragana = "くわしくおしえてください。"
-romaji = "tbd"
+romaji = "kuwashikuoshietekudasai."
 english = "Please tell me in detail."
 
 [[practiceLines]]
 kanji = "その意味がわかりません。"
 hiragana = "そのいみがわかりません。"
-romaji = "tbd"
+romaji = "sono imigawakarimasen."
 english = "I don't understand that meaning."
 
 [[practiceLines]]
 kanji = "合っていますか。"
 hiragana = "あっていますか。"
-romaji = "tbd"
+romaji = "atteimasuka."
 english = "Is it correct?"
 
 [[practiceLines]]
 kanji = "わかりました。"
 hiragana = "わかりました。"
-romaji = "tbd"
+romaji = "wakarimashita."
 english = "I understood."
 
 [[practiceLines]]
 kanji = "つまり、明日ですね。"
 hiragana = "つまり、あしたですね。"
-romaji = "tbd"
+romaji = "tsumari, ashitadesune."
 english = "In other words, it's tomorrow, right?"

@@ -3,455 +3,455 @@ level: N4
 title: Comparisons & Preferences (比較と好み)
 scenario: Comparing objects, people, or places, and expressing what you like or dislike.
 canDoStatements:
-- Compare two things using ～より and ～のほうが.
-- Express superlatives using ～で一番.
-- Express likes and dislikes using ～が好きです and ～が嫌いです.
+  - Compare two things using ～より and ～のほうが.
+  - Express superlatives using ～で一番.
+  - Express likes and dislikes using ～が好きです and ～が嫌いです.
 culturalNotes:
-- When comparing things in Japan, politeness is important, especially when comparing
-  people.
+  - When comparing things in Japan, politeness is important, especially when
+    comparing people.
 grammarDetails:
-- pattern: (A) は (B) より (adj) です
-  meaning: A is more (adj) than B.
-  example:
-    kanji: りんごはみかんより赤いです。
-    hiragana: りんごはみかんよりあかいです。
-    english: Apples are redder than oranges.
-    romaji: ringohamikanyori akai desu.
-- pattern: (B) のほうが (A) より (adj) です
-  meaning: B is more (adj) than A.
-  example:
-    kanji: 猫のほうが犬より好きです。
-    hiragana: ねこのほうがいぬよりすきです。
-    english: I like cats more than dogs.
-    romaji: neko nohouga inu yori suki desu.
-- pattern: (Group) で (A) が 一番 (adj) です
-  meaning: In (group), A is the most (adj).
-  example:
-    kanji: クラスで田中さんが一番背が高いです。
-    hiragana: くらすでたなかさんがいちばんせがたかいです。
-    english: Tanaka-san is the tallest in the class.
-    romaji: kurasu de tanaka sanga ichiban sega takai desu.
-grammarPoints:
-- Comparisons (A vs B)
-- Superlatives (Top of group)
-- Likes and Dislikes
-vocabulary:
-- kanji: 好き
-  hiragana: すき
-  english: like
-  romaji: suki
-- kanji: 嫌い
-  hiragana: きらい
-  english: dislike
-  romaji: kirai
-- kanji: どちら
-  hiragana: どちら
-  english: which (of two)
-  romaji: dochira
-- kanji: 一番
-  hiragana: いちばん
-  english: most / number one
-  romaji: ichiban
-- kanji: より
-  hiragana: より
-  english: than
-  romaji: yori
-- kanji: ほう
-  hiragana: ほう
-  english: direction / side
-  romaji: hou
-- kanji: 犬
-  hiragana: いぬ
-  english: dog
-  romaji: inu
-- kanji: 猫
-  hiragana: ねこ
-  english: cat
-  romaji: neko
-- kanji: りんご
-  hiragana: りんご
-  english: apple
-  romaji: ringo
-- kanji: みかん
-  hiragana: みかん
-  english: orange
-  romaji: mikan
-practiceLines:
-- kanji: りんごはみかんより赤いです。
-  hiragana: りんごはみかんよりあかいです。
-  english: Apples are redder than oranges.
-  romaji: ringohamikanyori akai desu.
-- kanji: 猫のほうが犬より好きです。
-  hiragana: ねこのほうがいぬよりすきです。
-  english: I like cats more than dogs.
-  romaji: neko nohouga inu yori suki desu.
-- kanji: クラスで田中さんが一番背が高いです。
-  hiragana: くらすでたなかさんがいちばんせがたかいです。
-  english: Tanaka-san is the tallest in the class.
-  romaji: kurasu de tanaka sanga ichiban sega takai desu.
-- kanji: 犬のほうが猫より好きです。
-  hiragana: いぬのほうがねこよりすきです。
-  english: I like dogs more than cats.
-  romaji: inu nohouga neko yori suki desu.
-- kanji: この本はあの本より面白いです。
-  hiragana: このほんはあのほんよりおもしろいです。
-  english: This book is more interesting than that book.
-  romaji: kono hon haano hon yori omoshiroi desu.
-- kanji: どちらが好きですか。
-  hiragana: どちらがすきですか。
-  english: Which do you like (of the two)?
-  romaji: dochiraga suki desuka.
-- kanji: 日本で一番高い山は富士山です。
-  hiragana: にほんでいちばんたかいやまはふじさんです。
-  english: The highest mountain in Japan is Mt. Fuji.
-  romaji: nippon de ichiban takai yama ha fujisan desu.
-- kanji: 私は猫が嫌いです。
-  hiragana: わたしはねこがきらいです。
-  english: I dislike cats.
-  romaji: watashi ha neko ga kirai desu.
-- kanji: 夏は冬より暑いです。
-  hiragana: なつはふゆよりあついです。
-  english: Summer is hotter than winter.
-  romaji: natsu ha fuyu yori atsui desu.
-- kanji: どちらのほうがいいですか。
-  hiragana: どちらのほうがいいですか。
-  english: Which one is better?
-  romaji: dochiranohougaiidesuka.
-activities:
-- id: n4-24-cat-dog-builder
-  type: sentence_builder
-  prompt: Build_ I like cats more than dogs.
-  target:
-    kanji: 猫のほうが犬より好きです。
-    hiragana: ねこのほうがいぬよりすきです。
-    english: I like cats more than dogs.
-    romaji: neko nohouga inu yori suki desu.
-  tokens:
-  - id: n4-24-cd-1
-    line:
-      kanji: 猫の
-      hiragana: ねこの
-      english: cat's
-      romaji: neko no
-  - id: n4-24-cd-2
-    line:
-      kanji: ほうが
-      hiragana: ほうが
-      english: is more
-      romaji: houga
-  - id: n4-24-cd-3
-    line:
-      kanji: 犬より
-      hiragana: いぬより
-      english: than dogs
-      romaji: inu yori
-  - id: n4-24-cd-4
-    line:
-      kanji: 好きです。
-      hiragana: すきです。
-      english: like.
-      romaji: suki desu.
-  - id: n4-24-cd-x
-    line:
-      kanji: 嫌いです。
-      hiragana: きらいです。
-      english: dislike.
-      romaji: kirai desu.
-  solutionTokenIds:
-  - n4-24-cd-1
-  - n4-24-cd-2
-  - n4-24-cd-3
-  - n4-24-cd-4
-  feedback: Correct!
-- id: n4-24-apple-orange-choice
-  type: multiple_choice
-  prompt: Which sentence means 'Apples are redder than oranges'?
-  listeningCue:
-    kanji: りんごはみかんより赤いです。
-    hiragana: りんごはみかんよりあかいです。
-    english: Apples are redder than oranges.
-    romaji: ringohamikanyori akai desu.
-  options:
-  - id: n4-24-ao-c-0
-    choice:
+  - pattern: (A) は (B) より (adj) です
+    meaning: A is more (adj) than B.
+    example:
       kanji: りんごはみかんより赤いです。
       hiragana: りんごはみかんよりあかいです。
       english: Apples are redder than oranges.
-      romaji: ringohamikanyori akai desu.
-    isCorrect: true
-    feedback: Correct!
-  - id: n4-24-ao-c-1
-    choice:
-      kanji: みかんはりんごより赤いです。
-      hiragana: みかんはりんごよりあかいです。
-      english: Oranges are redder than apples.
-      romaji: mikanharingoyori akai desu.
-    isCorrect: false
-    feedback: This is the opposite.
-  - id: n4-24-ao-c-2
-    choice:
-      kanji: りんごとみかんは赤いです。
-      hiragana: りんごとみかんはあかいです。
-      english: Apples and oranges are red.
-      romaji: ringotomikanha akai desu.
-    isCorrect: false
-    feedback: This is a simple statement of fact.
-- id: n4-24-fuji-builder
-  type: sentence_builder
-  prompt: Build_ The highest mountain in Japan is Mt. Fuji.
-  target:
-    kanji: 日本で一番高い山は富士山です。
-    hiragana: にほんでいちばんたかいやまはふじさんです。
-    english: The highest mountain in Japan is Mt. Fuji.
-    romaji: nippon de ichiban takai yama ha fujisan desu.
-  tokens:
-  - id: n4-24-fj-1
-    line:
-      kanji: 日本で
-      hiragana: にほんで
-      english: in Japan
-      romaji: nippon de
-  - id: n4-24-fj-2
-    line:
-      kanji: 一番高い
-      hiragana: いちばんたかい
-      english: highest
-      romaji: ichiban takai
-  - id: n4-24-fj-3
-    line:
-      kanji: 山は
-      hiragana: やまは
-      english: mountain (topic)
-      romaji: yama ha
-  - id: n4-24-fj-4
-    line:
-      kanji: 富士山です。
-      hiragana: ふじさんです。
-      english: is Mt. Fuji.
-      romaji: fujisan desu.
-  - id: n4-24-fj-x
-    line:
-      kanji: 富士山でした。
-      hiragana: ふじさんでした。
-      english: was Mt. Fuji.
-      romaji: fujisan deshita.
-  solutionTokenIds:
-  - n4-24-fj-1
-  - n4-24-fj-2
-  - n4-24-fj-3
-  - n4-24-fj-4
-  feedback: Correct!
-- id: n4-24-dislike-choice
-  type: multiple_choice
-  prompt: Which sentence means 'I dislike cats'?
-  listeningCue:
-    kanji: 私は猫が嫌いです。
-    hiragana: わたしはねこがきらいです。
-    english: I dislike cats.
-    romaji: watashi ha neko ga kirai desu.
-  options:
-  - id: n4-24-dk-c-0
-    choice:
-      kanji: 私は猫が嫌いです。
-      hiragana: わたしはねこがきらいです。
-      english: I dislike cats.
-      romaji: watashi ha neko ga kirai desu.
-    isCorrect: true
-    feedback: Correct!
-  - id: n4-24-dk-c-1
-    choice:
-      kanji: 私は猫が好きです。
-      hiragana: わたしはねこがすきです。
-      english: I like cats.
-      romaji: watashi ha neko ga suki desu.
-    isCorrect: false
-    feedback: This is the opposite.
-  - id: n4-24-dk-c-2
-    choice:
-      kanji: 私は猫を買いました。
-      hiragana: わたしはねこをかいました。
-      english: I bought a cat.
-      romaji: watashi ha neko wo kai mashita.
-    isCorrect: false
-    feedback: This is a statement of action.
-- id: n4-24-summer-builder
-  type: sentence_builder
-  prompt: Build_ Summer is hotter than winter.
-  target:
-    kanji: 夏は冬より暑いです。
-    hiragana: なつはふゆよりあついです。
-    english: Summer is hotter than winter.
-    romaji: natsu ha fuyu yori atsui desu.
-  tokens:
-  - id: n4-24-sw-1
-    line:
-      kanji: 夏は
-      hiragana: なつは
-      english: summer (topic)
-      romaji: natsu ha
-  - id: n4-24-sw-2
-    line:
-      kanji: 冬より
-      hiragana: ふゆより
-      english: than winter
-      romaji: fuyu yori
-  - id: n4-24-sw-3
-    line:
-      kanji: 暑いです。
-      hiragana: あついです。
-      english: is hot.
-      romaji: atsui desu.
-  - id: n4-24-sw-x
-    line:
-      kanji: 寒いです。
-      hiragana: さむいです。
-      english: is cold.
-      romaji: samui desu.
-  solutionTokenIds:
-  - n4-24-sw-1
-  - n4-24-sw-2
-  - n4-24-sw-3
-  feedback: Correct!
-- id: n4-24-which-choice
-  type: multiple_choice
-  prompt: If someone asks 'Which do you like, dogs or cats?', how do you say 'I like
-    dogs more than cats'?
-  listeningCue:
-    kanji: 犬のほうが猫より好きです。
-    hiragana: いぬのほうがねこよりすきです。
-    english: I like dogs more than cats.
-    romaji: inu nohouga neko yori suki desu.
-  options:
-  - id: n4-24-wh-c-0
-    choice:
-      kanji: 犬のほうが猫より好きです。
-      hiragana: いぬのほうがねこよりすきです。
-      english: I like dogs more than cats.
-      romaji: inu nohouga neko yori suki desu.
-    isCorrect: true
-    feedback: Correct!
-  - id: n4-24-wh-c-1
-    choice:
+      romaji: tbd
+  - pattern: (B) のほうが (A) より (adj) です
+    meaning: B is more (adj) than A.
+    example:
       kanji: 猫のほうが犬より好きです。
       hiragana: ねこのほうがいぬよりすきです。
       english: I like cats more than dogs.
-      romaji: neko nohouga inu yori suki desu.
-    isCorrect: false
-    feedback: This is the opposite.
-  - id: n4-24-wh-c-2
-    choice:
-      kanji: 犬が好きです。
-      hiragana: いぬがすきです。
-      english: I like dogs.
-      romaji: inu ga suki desu.
-    isCorrect: false
-    feedback: This doesn't make the comparison.
-- id: n4-24-book-builder
-  type: sentence_builder
-  prompt: Build_ This book is more interesting than that book.
-  target:
-    kanji: この本はあの本より面白いです。
+      romaji: tbd
+  - pattern: (Group) で (A) が 一番 (adj) です
+    meaning: In (group), A is the most (adj).
+    example:
+      kanji: クラスで田中さんが一番背が高いです。
+      hiragana: くらすでたなかさんがいちばんせがたかいです。
+      english: Tanaka-san is the tallest in the class.
+      romaji: tbd
+grammarPoints:
+  - Comparisons (A vs B)
+  - Superlatives (Top of group)
+  - Likes and Dislikes
+vocabulary:
+  - kanji: 好き
+    hiragana: すき
+    english: like
+    romaji: tbd
+  - kanji: 嫌い
+    hiragana: きらい
+    english: dislike
+    romaji: tbd
+  - kanji: どちら
+    hiragana: どちら
+    english: which (of two)
+    romaji: tbd
+  - kanji: 一番
+    hiragana: いちばん
+    english: most / number one
+    romaji: tbd
+  - kanji: より
+    hiragana: より
+    english: than
+    romaji: tbd
+  - kanji: ほう
+    hiragana: ほう
+    english: direction / side
+    romaji: tbd
+  - kanji: 犬
+    hiragana: いぬ
+    english: dog
+    romaji: tbd
+  - kanji: 猫
+    hiragana: ねこ
+    english: cat
+    romaji: tbd
+  - kanji: りんご
+    hiragana: りんご
+    english: apple
+    romaji: tbd
+  - kanji: みかん
+    hiragana: みかん
+    english: orange
+    romaji: tbd
+practiceLines:
+  - kanji: りんごはみかんより赤いです。
+    hiragana: りんごはみかんよりあかいです。
+    english: Apples are redder than oranges.
+    romaji: tbd
+  - kanji: 猫のほうが犬より好きです。
+    hiragana: ねこのほうがいぬよりすきです。
+    english: I like cats more than dogs.
+    romaji: tbd
+  - kanji: クラスで田中さんが一番背が高いです。
+    hiragana: くらすでたなかさんがいちばんせがたかいです。
+    english: Tanaka-san is the tallest in the class.
+    romaji: tbd
+  - kanji: 犬のほうが猫より好きです。
+    hiragana: いぬのほうがねこよりすきです。
+    english: I like dogs more than cats.
+    romaji: tbd
+  - kanji: この本はあの本より面白いです。
     hiragana: このほんはあのほんよりおもしろいです。
     english: This book is more interesting than that book.
-    romaji: kono hon haano hon yori omoshiroi desu.
-  tokens:
-  - id: n4-24-bk-1
-    line:
-      kanji: この本は
-      hiragana: このほんは
-      english: this book (topic)
-      romaji: kono hon ha
-  - id: n4-24-bk-2
-    line:
-      kanji: あの本より
-      hiragana: あのほんより
-      english: than that book
-      romaji: ano hon yori
-  - id: n4-24-bk-3
-    line:
-      kanji: 面白いです。
-      hiragana: おもしろいです。
-      english: is interesting.
-      romaji: omoshiroi desu.
-  - id: n4-24-bk-x
-    line:
-      kanji: 面白くないです。
-      hiragana: おもしろくないです。
-      english: is not interesting.
-      romaji: omoshiroku naidesu.
-  solutionTokenIds:
-  - n4-24-bk-1
-  - n4-24-bk-2
-  - n4-24-bk-3
-  feedback: Correct!
-- id: n4-24-which-choice-2
-  type: multiple_choice
-  prompt: Which phrase means 'Which one is better?'
-  listeningCue:
-    kanji: どちらのほうがいいですか。
+    romaji: tbd
+  - kanji: どちらが好きですか。
+    hiragana: どちらがすきですか。
+    english: Which do you like (of the two)?
+    romaji: tbd
+  - kanji: 日本で一番高い山は富士山です。
+    hiragana: にほんでいちばんたかいやまはふじさんです。
+    english: The highest mountain in Japan is Mt. Fuji.
+    romaji: tbd
+  - kanji: 私は猫が嫌いです。
+    hiragana: わたしはねこがきらいです。
+    english: I dislike cats.
+    romaji: tbd
+  - kanji: 夏は冬より暑いです。
+    hiragana: なつはふゆよりあついです。
+    english: Summer is hotter than winter.
+    romaji: tbd
+  - kanji: どちらのほうがいいですか。
     hiragana: どちらのほうがいいですか。
     english: Which one is better?
-    romaji: dochiranohougaiidesuka.
-  options:
-  - id: n4-24-wh-c-0
-    choice:
+    romaji: tbd
+activities:
+  - id: n4-24-cat-dog-builder
+    type: sentence_builder
+    prompt: Build_ I like cats more than dogs.
+    target:
+      kanji: 猫のほうが犬より好きです。
+      hiragana: ねこのほうがいぬよりすきです。
+      english: I like cats more than dogs.
+      romaji: tbd
+    tokens:
+      - id: n4-24-cd-1
+        line:
+          kanji: 猫の
+          hiragana: ねこの
+          english: cat's
+          romaji: tbd
+      - id: n4-24-cd-2
+        line:
+          kanji: ほうが
+          hiragana: ほうが
+          english: is more
+          romaji: tbd
+      - id: n4-24-cd-3
+        line:
+          kanji: 犬より
+          hiragana: いぬより
+          english: than dogs
+          romaji: tbd
+      - id: n4-24-cd-4
+        line:
+          kanji: 好きです。
+          hiragana: すきです。
+          english: like.
+          romaji: tbd
+      - id: n4-24-cd-x
+        line:
+          kanji: 嫌いです。
+          hiragana: きらいです。
+          english: dislike.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-24-cd-1
+      - n4-24-cd-2
+      - n4-24-cd-3
+      - n4-24-cd-4
+    feedback: Correct!
+  - id: n4-24-apple-orange-choice
+    type: multiple_choice
+    prompt: Which sentence means 'Apples are redder than oranges'?
+    listeningCue:
+      kanji: りんごはみかんより赤いです。
+      hiragana: りんごはみかんよりあかいです。
+      english: Apples are redder than oranges.
+      romaji: tbd
+    options:
+      - id: n4-24-ao-c-0
+        choice:
+          kanji: りんごはみかんより赤いです。
+          hiragana: りんごはみかんよりあかいです。
+          english: Apples are redder than oranges.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-24-ao-c-1
+        choice:
+          kanji: みかんはりんごより赤いです。
+          hiragana: みかんはりんごよりあかいです。
+          english: Oranges are redder than apples.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is the opposite.
+      - id: n4-24-ao-c-2
+        choice:
+          kanji: りんごとみかんは赤いです。
+          hiragana: りんごとみかんはあかいです。
+          english: Apples and oranges are red.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a simple statement of fact.
+  - id: n4-24-fuji-builder
+    type: sentence_builder
+    prompt: Build_ The highest mountain in Japan is Mt. Fuji.
+    target:
+      kanji: 日本で一番高い山は富士山です。
+      hiragana: にほんでいちばんたかいやまはふじさんです。
+      english: The highest mountain in Japan is Mt. Fuji.
+      romaji: tbd
+    tokens:
+      - id: n4-24-fj-1
+        line:
+          kanji: 日本で
+          hiragana: にほんで
+          english: in Japan
+          romaji: tbd
+      - id: n4-24-fj-2
+        line:
+          kanji: 一番高い
+          hiragana: いちばんたかい
+          english: highest
+          romaji: tbd
+      - id: n4-24-fj-3
+        line:
+          kanji: 山は
+          hiragana: やまは
+          english: mountain (topic)
+          romaji: tbd
+      - id: n4-24-fj-4
+        line:
+          kanji: 富士山です。
+          hiragana: ふじさんです。
+          english: is Mt. Fuji.
+          romaji: tbd
+      - id: n4-24-fj-x
+        line:
+          kanji: 富士山でした。
+          hiragana: ふじさんでした。
+          english: was Mt. Fuji.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-24-fj-1
+      - n4-24-fj-2
+      - n4-24-fj-3
+      - n4-24-fj-4
+    feedback: Correct!
+  - id: n4-24-dislike-choice
+    type: multiple_choice
+    prompt: Which sentence means 'I dislike cats'?
+    listeningCue:
+      kanji: 私は猫が嫌いです。
+      hiragana: わたしはねこがきらいです。
+      english: I dislike cats.
+      romaji: tbd
+    options:
+      - id: n4-24-dk-c-0
+        choice:
+          kanji: 私は猫が嫌いです。
+          hiragana: わたしはねこがきらいです。
+          english: I dislike cats.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-24-dk-c-1
+        choice:
+          kanji: 私は猫が好きです。
+          hiragana: わたしはねこがすきです。
+          english: I like cats.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is the opposite.
+      - id: n4-24-dk-c-2
+        choice:
+          kanji: 私は猫を買いました。
+          hiragana: わたしはねこをかいました。
+          english: I bought a cat.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is a statement of action.
+  - id: n4-24-summer-builder
+    type: sentence_builder
+    prompt: Build_ Summer is hotter than winter.
+    target:
+      kanji: 夏は冬より暑いです。
+      hiragana: なつはふゆよりあついです。
+      english: Summer is hotter than winter.
+      romaji: tbd
+    tokens:
+      - id: n4-24-sw-1
+        line:
+          kanji: 夏は
+          hiragana: なつは
+          english: summer (topic)
+          romaji: tbd
+      - id: n4-24-sw-2
+        line:
+          kanji: 冬より
+          hiragana: ふゆより
+          english: than winter
+          romaji: tbd
+      - id: n4-24-sw-3
+        line:
+          kanji: 暑いです。
+          hiragana: あついです。
+          english: is hot.
+          romaji: tbd
+      - id: n4-24-sw-x
+        line:
+          kanji: 寒いです。
+          hiragana: さむいです。
+          english: is cold.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-24-sw-1
+      - n4-24-sw-2
+      - n4-24-sw-3
+    feedback: Correct!
+  - id: n4-24-which-choice
+    type: multiple_choice
+    prompt: If someone asks 'Which do you like, dogs or cats?', how do you say 'I
+      like dogs more than cats'?
+    listeningCue:
+      kanji: 犬のほうが猫より好きです。
+      hiragana: いぬのほうがねこよりすきです。
+      english: I like dogs more than cats.
+      romaji: tbd
+    options:
+      - id: n4-24-wh-c-0
+        choice:
+          kanji: 犬のほうが猫より好きです。
+          hiragana: いぬのほうがねこよりすきです。
+          english: I like dogs more than cats.
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-24-wh-c-1
+        choice:
+          kanji: 猫のほうが犬より好きです。
+          hiragana: ねこのほうがいぬよりすきです。
+          english: I like cats more than dogs.
+          romaji: tbd
+        isCorrect: false
+        feedback: This is the opposite.
+      - id: n4-24-wh-c-2
+        choice:
+          kanji: 犬が好きです。
+          hiragana: いぬがすきです。
+          english: I like dogs.
+          romaji: tbd
+        isCorrect: false
+        feedback: This doesn't make the comparison.
+  - id: n4-24-book-builder
+    type: sentence_builder
+    prompt: Build_ This book is more interesting than that book.
+    target:
+      kanji: この本はあの本より面白いです。
+      hiragana: このほんはあのほんよりおもしろいです。
+      english: This book is more interesting than that book.
+      romaji: tbd
+    tokens:
+      - id: n4-24-bk-1
+        line:
+          kanji: この本は
+          hiragana: このほんは
+          english: this book (topic)
+          romaji: tbd
+      - id: n4-24-bk-2
+        line:
+          kanji: あの本より
+          hiragana: あのほんより
+          english: than that book
+          romaji: tbd
+      - id: n4-24-bk-3
+        line:
+          kanji: 面白いです。
+          hiragana: おもしろいです。
+          english: is interesting.
+          romaji: tbd
+      - id: n4-24-bk-x
+        line:
+          kanji: 面白くないです。
+          hiragana: おもしろくないです。
+          english: is not interesting.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-24-bk-1
+      - n4-24-bk-2
+      - n4-24-bk-3
+    feedback: Correct!
+  - id: n4-24-which-choice-2
+    type: multiple_choice
+    prompt: Which phrase means 'Which one is better?'
+    listeningCue:
       kanji: どちらのほうがいいですか。
       hiragana: どちらのほうがいいですか。
       english: Which one is better?
-      romaji: dochiranohougaiidesuka.
-    isCorrect: true
+      romaji: tbd
+    options:
+      - id: n4-24-wh-c-0
+        choice:
+          kanji: どちらのほうがいいですか。
+          hiragana: どちらのほうがいいですか。
+          english: Which one is better?
+          romaji: tbd
+        isCorrect: true
+        feedback: Correct!
+      - id: n4-24-wh-c-1
+        choice:
+          kanji: どちらが好きですか。
+          hiragana: どちらがすきですか。
+          english: Which do you like?
+          romaji: tbd
+        isCorrect: false
+        feedback: This asks for preference, not quality.
+      - id: n4-24-wh-c-2
+        choice:
+          kanji: どちらですか。
+          hiragana: どちらですか。
+          english: Which is it?
+          romaji: tbd
+        isCorrect: false
+        feedback: This is too simple.
+  - id: n4-24-apple-builder
+    type: sentence_builder
+    prompt: Build_ Apples are redder than oranges.
+    target:
+      kanji: りんごはみかんより赤いです。
+      hiragana: りんごはみかんよりあかいです。
+      english: Apples are redder than oranges.
+      romaji: tbd
+    tokens:
+      - id: n4-24-ap-1
+        line:
+          kanji: りんごは
+          hiragana: りんごは
+          english: apples (topic)
+          romaji: tbd
+      - id: n4-24-ap-2
+        line:
+          kanji: みかんより
+          hiragana: みかんより
+          english: than oranges
+          romaji: tbd
+      - id: n4-24-ap-3
+        line:
+          kanji: 赤いです。
+          hiragana: あかいです。
+          english: are red.
+          romaji: tbd
+      - id: n4-24-ap-x
+        line:
+          kanji: 青いです。
+          hiragana: あおいです。
+          english: are blue.
+          romaji: tbd
+    solutionTokenIds:
+      - n4-24-ap-1
+      - n4-24-ap-2
+      - n4-24-ap-3
     feedback: Correct!
-  - id: n4-24-wh-c-1
-    choice:
-      kanji: どちらが好きですか。
-      hiragana: どちらがすきですか。
-      english: Which do you like?
-      romaji: dochiraga suki desuka.
-    isCorrect: false
-    feedback: This asks for preference, not quality.
-  - id: n4-24-wh-c-2
-    choice:
-      kanji: どちらですか。
-      hiragana: どちらですか。
-      english: Which is it?
-      romaji: dochiradesuka.
-    isCorrect: false
-    feedback: This is too simple.
-- id: n4-24-apple-builder
-  type: sentence_builder
-  prompt: Build_ Apples are redder than oranges.
-  target:
-    kanji: りんごはみかんより赤いです。
-    hiragana: りんごはみかんよりあかいです。
-    english: Apples are redder than oranges.
-    romaji: ringohamikanyori akai desu.
-  tokens:
-  - id: n4-24-ap-1
-    line:
-      kanji: りんごは
-      hiragana: りんごは
-      english: apples (topic)
-      romaji: ringoha
-  - id: n4-24-ap-2
-    line:
-      kanji: みかんより
-      hiragana: みかんより
-      english: than oranges
-      romaji: mikanyori
-  - id: n4-24-ap-3
-    line:
-      kanji: 赤いです。
-      hiragana: あかいです。
-      english: are red.
-      romaji: akai desu.
-  - id: n4-24-ap-x
-    line:
-      kanji: 青いです。
-      hiragana: あおいです。
-      english: are blue.
-      romaji: aoi desu.
-  solutionTokenIds:
-  - n4-24-ap-1
-  - n4-24-ap-2
-  - n4-24-ap-3
-  feedback: Correct!

@@ -12,61 +12,61 @@ grammarPoints = [ "～みたいだ", "～すぎる", "～なければならな�
 [[vocabulary]]
 kanji = "症状"
 hiragana = "しょうじょう"
-romaji = "tbd"
+romaji = "shoujou"
 english = "symptoms"
 
 [[vocabulary]]
 kanji = "診察"
 hiragana = "しんさつ"
-romaji = "tbd"
+romaji = "shinsatsu"
 english = "medical examination"
 
 [[vocabulary]]
 kanji = "処方箋"
 hiragana = "しょほうせん"
-romaji = "tbd"
+romaji = "shohousen"
 english = "prescription"
 
 [[vocabulary]]
 kanji = "痛み"
 hiragana = "いたみ"
-romaji = "tbd"
+romaji = "itami"
 english = "pain"
 
 [[vocabulary]]
 kanji = "発熱"
 hiragana = "はつねつ"
-romaji = "tbd"
+romaji = "hatsunetsu"
 english = "fever"
 
 [[vocabulary]]
 kanji = "吐き気"
 hiragana = "はきけ"
-romaji = "tbd"
+romaji = "hakike"
 english = "nausea"
 
 [[vocabulary]]
 kanji = "薬"
 hiragana = "くすり"
-romaji = "tbd"
+romaji = "kusuri"
 english = "medicine"
 
 [[vocabulary]]
 kanji = "検査"
 hiragana = "けんさ"
-romaji = "tbd"
+romaji = "kensa"
 english = "test/exam"
 
 [[vocabulary]]
 kanji = "病院"
 hiragana = "びょういん"
-romaji = "tbd"
+romaji = "byouin"
 english = "hospital"
 
 [[vocabulary]]
 kanji = "待ち時間"
 hiragana = "まちじかん"
-romaji = "tbd"
+romaji = "machijikan"
 english = "waiting time"
 
 [[activities]]
@@ -82,7 +82,7 @@ prompt = "Choose the correct sentence for (I feel nauseous)."
     [activities.options.choice]
     kanji = "吐き気がします。"
     hiragana = "はきけがします。"
-    romaji = "tbd"
+    romaji = "hakikegashimasu."
     english = "I feel nauseous."
 
   [[activities.options]]
@@ -93,7 +93,7 @@ prompt = "Choose the correct sentence for (I feel nauseous)."
     [activities.options.choice]
     kanji = "吐き気です。"
     hiragana = "はきけです。"
-    romaji = "tbd"
+    romaji = "hakikedesu."
     english = "It is nausea."
 
   [[activities.options]]
@@ -104,7 +104,7 @@ prompt = "Choose the correct sentence for (I feel nauseous)."
     [activities.options.choice]
     kanji = "吐き気があります。"
     hiragana = "はきけがあります。"
-    romaji = "tbd"
+    romaji = "hakikegaarimasu."
     english = "There is nausea."
 
 [[activities]]
@@ -117,7 +117,7 @@ feedback = "Correct."
   [activities.target]
   kanji = "風邪みたいです。"
   hiragana = "かぜみたいです。"
-  romaji = "tbd"
+  romaji = "kazemitaidesu."
   english = "It looks like a cold."
 
   [[activities.tokens]]
@@ -126,7 +126,7 @@ feedback = "Correct."
     [activities.tokens.line]
     kanji = "風邪"
     hiragana = "かぜ"
-    romaji = "tbd"
+    romaji = "kaze"
     english = "cold"
 
   [[activities.tokens]]
@@ -135,7 +135,7 @@ feedback = "Correct."
     [activities.tokens.line]
     kanji = "みたいです。"
     hiragana = "みたいです。"
-    romaji = "tbd"
+    romaji = "mitaidesu."
     english = "looks like."
 
 [[activities]]
@@ -146,19 +146,19 @@ prompt = "Choose the correct particle (Medicine [gap] take)."
   [activities.target]
   kanji = "薬を飲みます。"
   hiragana = "くすりをのみます。"
-  romaji = "tbd"
+  romaji = "kusuri o no mimasu."
   english = "Take medicine."
 
   [activities.beforeGap]
   kanji = "薬"
   hiragana = "くすり"
-  romaji = "tbd"
+  romaji = "kusuri"
   english = "medicine"
 
   [activities.afterGap]
   kanji = "飲みます。"
   hiragana = "のみます。"
-  romaji = "tbd"
+  romaji = "nomimasu."
   english = "take"
 
   [[activities.choices]]
@@ -198,7 +198,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "どのような症状がありますか。"
     hiragana = "どのようなしょうじょうがありますか。"
-    romaji = "donoyouna shoujou gaarimasuka."
+    romaji = "dono younashoujougaarimasuka."
     english = "What symptoms do you have?"
 
     [[activities.nodes.choices]]
@@ -209,7 +209,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "昨日から熱があって、喉が痛いです。"
       hiragana = "きのうからねつがあって、のどがいたいです。"
-      romaji = "kinou kara netsu gaatte , nodo ga itai desu."
+      romaji = "ki no ukaranetsugaatte, nodogaitaidesu."
       english = "I've had a fever since yesterday and my throat hurts."
 
       [activities.nodes.choices.scoreModifier]
@@ -224,7 +224,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "わかりました。喉が痛いです。"
       hiragana = "わかりました。のどがいたいです。"
-      romaji = "wakarimashita. nodo ga itai desu."
+      romaji = "wakarimashita. nodogaitaidesu."
       english = "I understand. My throat hurts."
 
       [activities.nodes.choices.scoreModifier]
@@ -239,7 +239,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "わかりました。一度検査しましょう。"
     hiragana = "わかりました。いちどけんさしましょう。"
-    romaji = "wakarimashita. ichido kensa shimashou."
+    romaji = "wakarimashita. ichidokensashimashou."
     english = "I understand. Let's do a test once."
 
 [[activities]]
@@ -250,13 +250,13 @@ prompt = "Match the term to its definition."
   [[activities.passage]]
   kanji = "薬を飲むための紙です。"
   hiragana = "くすりをのむためのかみです。"
-  romaji = "tbd"
+  romaji = "kusuri o no mutame no kamidesu."
   english = "A paper for taking medicine."
 
   [[activities.passage]]
   kanji = "体の状態を確認する診察です。"
   hiragana = "からだのじょうたいをかくにんするしんさつです。"
-  romaji = "tbd"
+  romaji = "karada no joutai o kakuninsurushinsatsudesu."
   english = "An examination to check the body's condition."
 
   [[activities.questions]]
@@ -266,7 +266,7 @@ prompt = "Match the term to its definition."
     [activities.questions.line]
     kanji = "処方箋"
     hiragana = "しょほうせん"
-    romaji = "tbd"
+    romaji = "shohousen"
     english = "prescription"
 
     [[activities.questions.options]]
@@ -277,7 +277,7 @@ prompt = "Match the term to its definition."
       [activities.questions.options.choice]
       kanji = "薬を飲むための紙です。"
       hiragana = "くすりをのむためのかみです。"
-      romaji = "tbd"
+      romaji = "kusuri o no mutame no kamidesu."
       english = "A paper for taking medicine."
 
     [[activities.questions.options]]
@@ -288,7 +288,7 @@ prompt = "Match the term to its definition."
       [activities.questions.options.choice]
       kanji = "体の状態を確認する診察です。"
       hiragana = "からだのじょうたいをかくにんするしんさつです。"
-      romaji = "tbd"
+      romaji = "karada no joutai o kakuninsurushinsatsudesu."
       english = "An examination to check the body's condition."
 
   [[activities.questions]]
@@ -298,7 +298,7 @@ prompt = "Match the term to its definition."
     [activities.questions.line]
     kanji = "診察"
     hiragana = "しんさつ"
-    romaji = "tbd"
+    romaji = "shinsatsu"
     english = "examination"
 
     [[activities.questions.options]]
@@ -309,7 +309,7 @@ prompt = "Match the term to its definition."
       [activities.questions.options.choice]
       kanji = "薬を飲むための紙です。"
       hiragana = "くすりをのむためのかみです。"
-      romaji = "tbd"
+      romaji = "kusuri o no mutame no kamidesu."
       english = "A paper for taking medicine."
 
     [[activities.questions.options]]
@@ -320,7 +320,7 @@ prompt = "Match the term to its definition."
       [activities.questions.options.choice]
       kanji = "体の状態を確認する診察です。"
       hiragana = "からだのじょうたいをかくにんするしんさつです。"
-      romaji = "tbd"
+      romaji = "karada no joutai o kakuninsurushinsatsudesu."
       english = "An examination to check the body's condition."
 
 [[activities]]
@@ -336,7 +336,7 @@ prompt = "Which sentence means (I ate too much)?"
     [activities.options.choice]
     kanji = "食べすぎました。"
     hiragana = "たべすぎました。"
-    romaji = "tbd"
+    romaji = "tabesugimashita."
     english = "I ate too much."
 
   [[activities.options]]
@@ -347,7 +347,7 @@ prompt = "Which sentence means (I ate too much)?"
     [activities.options.choice]
     kanji = "食べましたすぎる。"
     hiragana = "たべましたすぎる。"
-    romaji = "tbd"
+    romaji = "tabemashitasugiru."
     english = "Ate too much (incorrect grammar)."
 
   [[activities.options]]
@@ -358,7 +358,7 @@ prompt = "Which sentence means (I ate too much)?"
     [activities.options.choice]
     kanji = "食べすぎです。"
     hiragana = "たべすぎです。"
-    romaji = "tbd"
+    romaji = "tabesugidesu."
     english = "It is eating too much."
 
 [[activities]]
@@ -371,7 +371,7 @@ feedback = "Correct."
   [activities.target]
   kanji = "病院へ行かなければならない。"
   hiragana = "びょういんへいかなければならない。"
-  romaji = "tbd"
+  romaji = "byouin e ikanakerebanaranai."
   english = "I must go to the hospital."
 
   [[activities.tokens]]
@@ -380,7 +380,7 @@ feedback = "Correct."
     [activities.tokens.line]
     kanji = "病院へ"
     hiragana = "びょういんへ"
-    romaji = "tbd"
+    romaji = "byouin e"
     english = "to the hospital"
 
   [[activities.tokens]]
@@ -389,7 +389,7 @@ feedback = "Correct."
     [activities.tokens.line]
     kanji = "行かなければならない"
     hiragana = "いかなければならない"
-    romaji = "tbd"
+    romaji = "ikanakerebanaranai"
     english = "must go"
 
 [[activities]]
@@ -400,19 +400,19 @@ prompt = "Choose the correct particle (Explanation [gap] symptoms)."
   [activities.target]
   kanji = "症状の説明をします。"
   hiragana = "しょうじょうのせつめいをします。"
-  romaji = "tbd"
+  romaji = "shoujou no setsumei o shimasu."
   english = "Explain the symptoms."
 
   [activities.beforeGap]
   kanji = "症状"
   hiragana = "しょうじょう"
-  romaji = "tbd"
+  romaji = "shoujou"
   english = "symptoms"
 
   [activities.afterGap]
   kanji = "の説明をします。"
   hiragana = "のせつめいをします。"
-  romaji = "tbd"
+  romaji = "nosetsumei o shimasu."
   english = "explain"
 
   [[activities.choices]]
@@ -452,7 +452,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "待ち時間はどのくらいですか。"
     hiragana = "まちじかんはどのくらいですか。"
-    romaji = "machijikan hadonokuraidesuka."
+    romaji = "machijikan wa donokuraidesuka."
     english = "How long is the waiting time?"
 
     [[activities.nodes.choices]]
@@ -463,7 +463,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "わかりました。待ちます。"
       hiragana = "わかりました。まちます。"
-      romaji = "wakarimashita. machi masu."
+      romaji = "wakarimashita. machimasu."
       english = "I understand. I will wait."
 
       [activities.nodes.choices.scoreModifier]
@@ -478,7 +478,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "わかりました。待ちません。"
       hiragana = "わかりました。まちません。"
-      romaji = "tbd"
+      romaji = "wakarimashita. machimasen."
       english = "I understand. I won't wait."
 
       [activities.nodes.choices.scoreModifier]
@@ -493,7 +493,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "診察まで三十分ほどお待ちください。"
     hiragana = "しんさつまでさんじゅっぷんほどおまちください。"
-    romaji = "shinsatsu made sanjuu fun hodoo machi kudasai."
+    romaji = "shinsatsumadesanjuppunhodoomachikudasai."
     english = "Please wait about 30 minutes until the examination."
 
 [[activities]]
@@ -509,7 +509,7 @@ prompt = "Which sentence means (It looks like a fever)?"
     [activities.options.choice]
     kanji = "熱みたいです。"
     hiragana = "ねつみたいです。"
-    romaji = "tbd"
+    romaji = "netsumitaidesu."
     english = "It looks like a fever."
 
   [[activities.options]]
@@ -520,7 +520,7 @@ prompt = "Which sentence means (It looks like a fever)?"
     [activities.options.choice]
     kanji = "熱はみたいです。"
     hiragana = "ねつはみたいです。"
-    romaji = "tbd"
+    romaji = "netsu wa mitaidesu."
     english = "Fever is like looking."
 
   [[activities.options]]
@@ -531,7 +531,7 @@ prompt = "Which sentence means (It looks like a fever)?"
     [activities.options.choice]
     kanji = "熱みたいに。"
     hiragana = "ねつみたいに。"
-    romaji = "tbd"
+    romaji = "netsumitaini."
     english = "Like a fever."
 
 [[grammarDetails]]
@@ -541,7 +541,7 @@ meaning = "Indicates that something looks like or seems like something else."
   [grammarDetails.example]
   kanji = "風邪みたいです。"
   hiragana = "かぜみたいです。"
-  romaji = "tbd"
+  romaji = "kazemitaidesu."
   english = "It seems like a cold."
 
 [[grammarDetails]]
@@ -551,7 +551,7 @@ meaning = "Indicates that an action or state is excessive."
   [grammarDetails.example]
   kanji = "薬を飲みすぎました。"
   hiragana = "くすりをのみすぎました。"
-  romaji = "tbd"
+  romaji = "kusuri o no misugimashita."
   english = "I took too much medicine."
 
 [[grammarDetails]]
@@ -561,65 +561,65 @@ meaning = "Indicates necessity or obligation."
   [grammarDetails.example]
   kanji = "今日は病院へ行かなければならない。"
   hiragana = "きょうはびょういんへいかなければならない。"
-  romaji = "tbd"
+  romaji = "kyou wa byouin e ikanakerebanaranai."
   english = "I must go to the hospital today."
 
 [[practiceLines]]
 kanji = "お腹が痛いです。"
 hiragana = "おなかがいたいです。"
-romaji = "tbd"
+romaji = "onakagaitaidesu."
 english = "My stomach hurts."
 
 [[practiceLines]]
 kanji = "熱があります。"
 hiragana = "ねつがあります。"
-romaji = "tbd"
+romaji = "netsugaarimasu."
 english = "I have a fever."
 
 [[practiceLines]]
 kanji = "吐き気がします。"
 hiragana = "はきけがします。"
-romaji = "tbd"
+romaji = "hakikegashimasu."
 english = "I feel nauseous."
 
 [[practiceLines]]
 kanji = "薬を飲んでください。"
 hiragana = "くすりをのんでください。"
-romaji = "tbd"
+romaji = "kusuri o no ndekudasai."
 english = "Please take the medicine."
 
 [[practiceLines]]
 kanji = "診察券はありますか。"
 hiragana = "しんさつけんはありますか。"
-romaji = "tbd"
+romaji = "shinsatsuken wa arimasuka."
 english = "Do you have your patient card?"
 
 [[practiceLines]]
 kanji = "症状を教えてください。"
 hiragana = "しょうじょうをおしえてください。"
-romaji = "tbd"
+romaji = "shoujou o oshietekudasai."
 english = "Please tell me your symptoms."
 
 [[practiceLines]]
 kanji = "検査が必要です。"
 hiragana = "けんさが必要です。"
-romaji = "tbd"
+romaji = "kensaga必要desu."
 english = "A test is necessary."
 
 [[practiceLines]]
 kanji = "処方箋をもらえますか。"
 hiragana = "しょほうせんをもらえますか。"
-romaji = "tbd"
+romaji = "shohousen' o moraemasuka."
 english = "Can I get a prescription?"
 
 [[practiceLines]]
 kanji = "喉が痛いです。"
 hiragana = "のどがいたいです。"
-romaji = "tbd"
+romaji = "nodogaitaidesu."
 english = "My throat hurts."
 
 [[practiceLines]]
 kanji = "頭が痛くて、眠れません。"
 hiragana = "あたまがいたくて、ねむれません。"
-romaji = "tbd"
+romaji = "atamagaitakute, nemuremasen."
 english = "My head hurts and I cannot sleep."

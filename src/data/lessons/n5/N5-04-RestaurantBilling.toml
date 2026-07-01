@@ -7,11 +7,12 @@ canDoStatements = [
   "Use ひとつ and ふたつ for simple quantities."
 ]
 culturalNotes = [ "お会計をお願いします is enough to signal that you are ready to pay." ]
+grammarPoints = [ "～をください", "ひとつ / ふたつ" ]
 
 [[vocabulary]]
 kanji = "メニュー"
 hiragana = "めにゅー"
-romaji = "menyuu"
+romaji = "menyuー"
 english = "menu"
 
 [[vocabulary]]
@@ -23,7 +24,7 @@ english = "water"
 [[vocabulary]]
 kanji = "お会計"
 hiragana = "おかいけい"
-romaji = "o kaikei"
+romaji = "okaikei"
 english = "bill; checkout"
 
 [[vocabulary]]
@@ -47,19 +48,19 @@ english = "two items"
 [[vocabulary]]
 kanji = "ラーメン"
 hiragana = "らーめん"
-romaji = "raamen"
+romaji = "raーmen"
 english = "ramen"
 
 [[vocabulary]]
 kanji = "お茶"
 hiragana = "おちゃ"
-romaji = "o cha"
+romaji = "ocha"
 english = "tea"
 
 [[vocabulary]]
 kanji = "何"
 hiragana = "なん"
-romaji = "nani"
+romaji = "nan"
 english = "what"
 
 [[vocabulary]]
@@ -72,157 +73,601 @@ english = "please"
 id = "n5-04-restaurant-bill-request"
 type = "multiple_choice"
 prompt = "Choose the polite phrase to ask the server for the bill."
-options = [ ]
+
+  [[activities.options]]
+  id = "bill-please"
+  isCorrect = true
+  feedback = "Correct. This is a natural restaurant phrase for asking to pay."
+
+    [activities.options.choice]
+    kanji = "お会計をお願いします。"
+    hiragana = "おかいけいをおねがいします。"
+    romaji = "okaikei o onegaishimasu."
+    english = "The bill, please."
+
+  [[activities.options]]
+  id = "water-please"
+  isCorrect = false
+  feedback = "This is polite, but it asks for water rather than the bill."
+
+    [activities.options.choice]
+    kanji = "水をください。"
+    hiragana = "みずをください。"
+    romaji = "mizu o kudasai."
+    english = "Water, please."
+
+  [[activities.options]]
+  id = "two-please"
+  isCorrect = false
+  feedback = "This uses a useful counter pattern, but it does not request checkout."
+
+    [activities.options.choice]
+    kanji = "二つください。"
+    hiragana = "ふたつください。"
+    romaji = "futatsukudasai."
+    english = "Two, please."
+
+  [activities.listeningCue]
+  kanji = "お会計をお願いします。"
+  hiragana = "おかいけいをおねがいします。"
+  romaji = "okaikei o onegaishimasu."
+  english = "The bill, please."
 
 [[activities]]
 id = "n5-04-menu-request-choice"
 type = "multiple_choice"
 prompt = "Choose the phrase for asking for a menu."
-options = [ ]
+
+  [[activities.options]]
+  id = "n5-04-menu-request-choice-correct"
+  isCorrect = true
+  feedback = "Correct. をください is a direct polite request for an item."
+
+    [activities.options.choice]
+    kanji = "メニューをください。"
+    hiragana = "めにゅーをください。"
+    romaji = "menyuー o kudasai."
+    english = "A menu, please."
+
+  [[activities.options]]
+  id = "n5-04-menu-request-choice-distractor-1"
+  isCorrect = false
+  feedback = "This is a good restaurant phrase, but it asks for water."
+
+    [activities.options.choice]
+    kanji = "水を一つください。"
+    hiragana = "みずをひとつください。"
+    romaji = "mizu o hitotsukudasai."
+    english = "One water, please."
+
+  [[activities.options]]
+  id = "n5-04-menu-request-choice-distractor-2"
+  isCorrect = false
+  feedback = "This is for paying at the end of the meal."
+
+    [activities.options.choice]
+    kanji = "お会計をお願いします。"
+    hiragana = "おかいけいをおねがいします。"
+    romaji = "okaikei o onegaishimasu."
+    english = "The bill, please."
+
+  [activities.listeningCue]
+  kanji = "メニューをください。"
+  hiragana = "めにゅーをください。"
+  romaji = "menyuー o kudasai."
+  english = "A menu, please."
 
 [[activities]]
 id = "n5-04-two-water-builder"
 type = "sentence_builder"
-prompt = 'Build_ "Two waters, please."'
-tokens = [ ]
-solutionTokenIds = [ ]
-feedback = ""
+prompt = "Build_ “Two waters, please.”"
+solutionTokenIds = [ "n5-04-water-object", "n5-04-two-counter", "n5-04-kudasai" ]
+feedback = "Great job!"
 
   [activities.target]
-  kanji = ""
-  hiragana = ""
-  romaji = ""
-  english = ""
+  kanji = "水を二つください。"
+  hiragana = "みずをふたつください。"
+  romaji = "mizu o futatsukudasai."
+  english = "Two waters, please."
+
+  [[activities.tokens]]
+  id = "n5-04-water-object"
+
+    [activities.tokens.line]
+    kanji = "水を"
+    hiragana = "みずを"
+    romaji = "mizu o"
+    english = "water"
+
+  [[activities.tokens]]
+  id = "n5-04-two-counter"
+
+    [activities.tokens.line]
+    kanji = "二つ"
+    hiragana = "ふたつ"
+    romaji = "futatsu"
+    english = "two items"
+
+  [[activities.tokens]]
+  id = "n5-04-kudasai"
+
+    [activities.tokens.line]
+    kanji = "ください。"
+    hiragana = "ください。"
+    romaji = "kudasai."
+    english = "please"
+
+  [[activities.tokens]]
+  id = "n5-04-one-counter-distractor"
+
+    [activities.tokens.line]
+    kanji = "一つ"
+    hiragana = "ひとつ"
+    romaji = "hitotsu"
+    english = "one item"
 
 [[activities]]
 id = "n5-04-bill-builder"
 type = "sentence_builder"
-prompt = 'Build_ "The bill, please."'
-tokens = [ ]
-solutionTokenIds = [ ]
-feedback = ""
+prompt = "Build_ “The bill, please.”"
+solutionTokenIds = [ "n5-04-bill-object", "n5-04-bill-please" ]
+feedback = "Great job!"
 
   [activities.target]
-  kanji = ""
-  hiragana = ""
-  romaji = ""
-  english = ""
+  kanji = "お会計をお願いします。"
+  hiragana = "おかいけいをおねがいします。"
+  romaji = "okaikei o onegaishimasu."
+  english = "The bill, please."
+
+  [[activities.tokens]]
+  id = "n5-04-bill-object"
+
+    [activities.tokens.line]
+    kanji = "お会計を"
+    hiragana = "おかいけいを"
+    romaji = "okaikei o"
+    english = "the bill"
+
+  [[activities.tokens]]
+  id = "n5-04-bill-please"
+
+    [activities.tokens.line]
+    kanji = "お願いします。"
+    hiragana = "おねがいします。"
+    romaji = "onegaishimasu."
+    english = "please"
+
+  [[activities.tokens]]
+  id = "n5-04-menu-distractor"
+
+    [activities.tokens.line]
+    kanji = "メニューを"
+    hiragana = "めにゅーを"
+    romaji = "menyuー o"
+    english = "menu"
 
 [[activities]]
 id = "n5-04-one-water-builder"
 type = "sentence_builder"
-prompt = 'Build_ "One water, please."'
-tokens = [ ]
-solutionTokenIds = [ ]
-feedback = ""
+prompt = 'Build_  "One water, please."'
+solutionTokenIds = [ "mizu-o", "hitotsu", "kudasai" ]
+feedback = "Good!"
 
   [activities.target]
-  kanji = ""
-  hiragana = ""
-  romaji = ""
-  english = ""
+  kanji = "水を一つください。"
+  hiragana = "みずをひとつください。"
+  romaji = "mizu o hitotsukudasai."
+  english = "One water, please."
+
+  [[activities.tokens]]
+  id = "mizu-o"
+
+    [activities.tokens.line]
+    kanji = "水を"
+    hiragana = "みずを"
+    romaji = "mizu o"
+    english = "water"
+
+  [[activities.tokens]]
+  id = "hitotsu"
+
+    [activities.tokens.line]
+    kanji = "一つ"
+    hiragana = "ひとつ"
+    romaji = "hitotsu"
+    english = "one item"
+
+  [[activities.tokens]]
+  id = "kudasai"
+
+    [activities.tokens.line]
+    kanji = "ください。"
+    hiragana = "ください。"
+    romaji = "kudasai."
+    english = "please"
 
 [[activities]]
 id = "n5-04-two-menu-builder"
 type = "sentence_builder"
-prompt = 'Build_ "Two menus, please."'
-tokens = [ ]
-solutionTokenIds = [ ]
-feedback = ""
+prompt = 'Build_  "Two menus, please."'
+solutionTokenIds = [ "menyu-o", "futatsu", "kudasai" ]
+feedback = "Great!"
 
   [activities.target]
-  kanji = ""
-  hiragana = ""
-  romaji = ""
-  english = ""
+  kanji = "メニューを二つください。"
+  hiragana = "めにゅーをふたつください。"
+  romaji = "menyuー o futatsukudasai."
+  english = "Two menus, please."
+
+  [[activities.tokens]]
+  id = "menyu-o"
+
+    [activities.tokens.line]
+    kanji = "メニューを"
+    hiragana = "めにゅーを"
+    romaji = "menyuー o"
+    english = "menu"
+
+  [[activities.tokens]]
+  id = "futatsu"
+
+    [activities.tokens.line]
+    kanji = "二つ"
+    hiragana = "ふたつ"
+    romaji = "futatsu"
+    english = "two items"
+
+  [[activities.tokens]]
+  id = "kudasai"
+
+    [activities.tokens.line]
+    kanji = "ください。"
+    hiragana = "ください。"
+    romaji = "kudasai."
+    english = "please"
 
 [[activities]]
 id = "n5-04-water-object-sniper"
 type = "particle_sniper"
 prompt = "Select the correct particle."
-choices = [ ]
 
   [activities.target]
-  kanji = ""
-  hiragana = ""
-  romaji = ""
-  english = ""
+  kanji = "水をください。"
+  hiragana = "みずをください。"
+  romaji = "mizu o kudasai."
+  english = "Water, please."
 
   [activities.beforeGap]
-  kanji = ""
-  hiragana = ""
-  romaji = ""
-  english = ""
+  kanji = "水"
+  hiragana = "みず"
+  romaji = "mizu"
+  english = "water"
 
   [activities.afterGap]
-  kanji = ""
-  hiragana = ""
-  romaji = ""
-  english = ""
+  kanji = "ください。"
+  hiragana = "ください。"
+  romaji = "kudasai."
+  english = "please"
+
+  [[activities.choices]]
+  id = "n5-04-water-object-sniper-0"
+  particle = "を"
+  romaji = "o"
+  isCorrect = true
+  explanation = "を marks the direct object."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n5-04-water-object-sniper-1"
+  particle = "は"
+  romaji = "ha"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n5-04-water-object-sniper-2"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Try again."
 
 [[activities]]
 id = "n5-04-bill-choice"
 type = "multiple_choice"
 prompt = 'Choose the phrase for "The bill, please."'
-options = [ ]
+
+  [[activities.options]]
+  id = "n5-04-bill-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "お会計をお願いします。"
+    hiragana = "おかいけいをおねがいします。"
+    romaji = "okaikei o onegaishimasu."
+    english = "The bill, please."
+
+  [[activities.options]]
+  id = "n5-04-bill-distractor-1"
+  isCorrect = false
+  feedback = "This is for the menu."
+
+    [activities.options.choice]
+    kanji = "メニューをお願いします。"
+    hiragana = "めにゅーをおねがいします。"
+    romaji = "menyuー o onegaishimasu."
+    english = "Menu, please."
+
+  [[activities.options]]
+  id = "n5-04-bill-distractor-2"
+  isCorrect = false
+  feedback = "This is for water."
+
+    [activities.options.choice]
+    kanji = "水をお願いします。"
+    hiragana = "みずをおねがいします。"
+    romaji = "mizu o onegaishimasu."
+    english = "Water, please."
 
 [[activities]]
 id = "n5-04-one-item-builder"
 type = "sentence_builder"
-prompt = 'Build_ "One, please."'
-tokens = [ ]
-solutionTokenIds = [ ]
-feedback = ""
+prompt = 'Build_  "One, please."'
+solutionTokenIds = [ "hitotsu", "kudasai" ]
+feedback = "Good!"
 
   [activities.target]
-  kanji = ""
-  hiragana = ""
-  romaji = ""
-  english = ""
+  kanji = "一つください。"
+  hiragana = "ひとつください。"
+  romaji = "hitotsukudasai."
+  english = "One, please."
+
+  [[activities.tokens]]
+  id = "hitotsu"
+
+    [activities.tokens.line]
+    kanji = "一つ"
+    hiragana = "ひとつ"
+    romaji = "hitotsu"
+    english = "one item"
+
+  [[activities.tokens]]
+  id = "kudasai"
+
+    [activities.tokens.line]
+    kanji = "ください。"
+    hiragana = "ください。"
+    romaji = "kudasai."
+    english = "please"
 
 [[activities]]
 id = "n5-04-counter-sniper"
 type = "particle_sniper"
 prompt = "Select the correct particle."
-choices = [ ]
 
   [activities.target]
-  kanji = ""
-  hiragana = ""
-  romaji = ""
-  english = ""
+  kanji = "これを二つください。"
+  hiragana = "これをふたつください。"
+  romaji = "kore o futatsukudasai."
+  english = "Two of these, please."
 
   [activities.beforeGap]
-  kanji = ""
-  hiragana = ""
-  romaji = ""
-  english = ""
+  kanji = "これ"
+  hiragana = "これ"
+  romaji = "kore"
+  english = "this"
 
   [activities.afterGap]
-  kanji = ""
-  hiragana = ""
-  romaji = ""
-  english = ""
+  kanji = "二つください。"
+  hiragana = "ふたつください。"
+  romaji = "futatsukudasai."
+  english = "two items, please"
+
+  [[activities.choices]]
+  id = "n5-04-counter-sniper-0"
+  particle = "を"
+  romaji = "o"
+  isCorrect = true
+  explanation = "を marks the direct object."
+  feedback = "Correct!"
+
+  [[activities.choices]]
+  id = "n5-04-counter-sniper-1"
+  particle = "は"
+  romaji = "ha"
+  isCorrect = false
+  explanation = "は marks the topic."
+  feedback = "Try again."
+
+  [[activities.choices]]
+  id = "n5-04-counter-sniper-2"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks the subject."
+  feedback = "Try again."
 
 [[activities]]
 id = "n5-04-dialogue-order"
 type = "dialogue_branch"
 prompt = "Order food at a restaurant."
 openingNodeId = "node-start"
-nodes = [ ]
+
+  [[activities.nodes]]
+  id = "node-start"
+  speaker = "Clerk"
+
+    [activities.nodes.line]
+    kanji = "ご注文は何ですか。"
+    hiragana = "ごちゅうもんわなんですか。"
+    romaji = "gochuumonwanandesuka."
+    english = "What is your order?"
+
+    [[activities.nodes.choices]]
+    id = "choice-ramen"
+    feedback = "Good!"
+    nextNodeId = "node-payment"
+
+      [activities.nodes.choices.response]
+      kanji = "ラーメンを一つください。"
+      hiragana = "らーめんをひとつください。"
+      romaji = "raーmen' o hitotsukudasai."
+      english = "One ramen, please."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+    [[activities.nodes.choices]]
+    id = "choice-tea"
+    feedback = "Good!"
+    nextNodeId = "node-payment"
+
+      [activities.nodes.choices.response]
+      kanji = "お茶を二つください。"
+      hiragana = "おちゃをふたつください。"
+      romaji = "ocha o futatsukudasai."
+      english = "Two teas, please."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-payment"
+  speaker = "Clerk"
+
+    [activities.nodes.line]
+    kanji = "お会計をお願いします。"
+    hiragana = "おかいけいをおねがいします。"
+    romaji = "okaikei o onegaishimasu."
+    english = "The bill, please."
+
+    [[activities.nodes.choices]]
+    id = "choice-pay"
+    feedback = "Correct."
+    nextNodeId = "node-end"
+
+      [activities.nodes.choices.response]
+      kanji = "はい、お願いします。"
+      hiragana = "はい、おねがいします。"
+      romaji = "hai, onegaishimasu."
+      english = "Yes, please."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 10
+
+  [[activities.nodes]]
+  id = "node-end"
+  speaker = "Clerk"
+  choices = [ ]
+
+    [activities.nodes.line]
+    kanji = "ありがとうございました。"
+    hiragana = "ありがとうございました。"
+    romaji = "arigatougozaimashita."
+    english = "Thank you very much."
 
 [[activities]]
 id = "n5-04-reading-order"
 type = "reading_matrix"
 prompt = "Read the order slip and answer the question."
-passage = [ ]
-questions = [ ]
+
+  [[activities.passage]]
+  kanji = "ラーメン 1"
+  hiragana = "らーめん 1"
+  romaji = "raーmen 1"
+  english = "Ramen 1"
+
+  [[activities.passage]]
+  kanji = "お茶 2"
+  hiragana = "おちゃ 2"
+  romaji = "ocha 2"
+  english = "Tea 2"
+
+  [[activities.questions]]
+  id = "read-q1"
+  prompt = "How many teas were ordered?"
+
+    [activities.questions.line]
+    kanji = "お茶は何ですか。"
+    hiragana = "おちゃはなんですか。"
+    romaji = "ocha wa nandesuka."
+    english = "How many teas?"
+
+    [[activities.questions.options]]
+    id = "opt-2"
+    isCorrect = true
+    feedback = "Correct!"
+
+      [activities.questions.options.choice]
+      kanji = "二つ"
+      hiragana = "ふたつ"
+      romaji = "futatsu"
+      english = "Two"
+
+    [[activities.questions.options]]
+    id = "opt-1"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "一つ"
+      hiragana = "ひとつ"
+      romaji = "hitotsu"
+      english = "One"
+
+    [[activities.questions.options]]
+    id = "opt-3"
+    isCorrect = false
+    feedback = "Incorrect."
+
+      [activities.questions.options.choice]
+      kanji = "三つ"
+      hiragana = "みっつ"
+      romaji = "mittsu"
+      english = "Three"
 
 [[activities]]
 id = "n5-04-water-choice"
 type = "multiple_choice"
 prompt = 'Choose the sentence that says "Please give me water."'
-options = [ ]
+
+  [[activities.options]]
+  id = "n5-04-water-correct"
+  isCorrect = true
+  feedback = "Correct!"
+
+    [activities.options.choice]
+    kanji = "水をください。"
+    hiragana = "みずをください。"
+    romaji = "mizu o kudasai."
+    english = "Water, please."
+
+  [[activities.options]]
+  id = "n5-04-water-distractor-1"
+  isCorrect = false
+  feedback = "This is for the bill."
+
+    [activities.options.choice]
+    kanji = "お会計をください。"
+    hiragana = "おかいけいをください。"
+    romaji = "okaikei o kudasai."
+    english = "The bill, please."
+
+  [[activities.options]]
+  id = "n5-04-water-distractor-2"
+  isCorrect = false
+  feedback = "This is for the menu."
+
+    [activities.options.choice]
+    kanji = "メニューをください。"
+    hiragana = "めにゅーをください。"
+    romaji = "menyuー o kudasai."
+    english = "Menu, please."
 
 [[grammarDetails]]
 pattern = "～をください"
@@ -231,7 +676,7 @@ meaning = "Politely asks for an item."
   [grammarDetails.example]
   kanji = "メニューをください。"
   hiragana = "めにゅーをください。"
-  romaji = "tbd"
+  romaji = "menyuー o kudasai."
   english = "A menu, please."
 
 [[grammarDetails]]
@@ -241,77 +686,77 @@ meaning = "General counters for one item and two items."
   [grammarDetails.example]
   kanji = "これを二つください。"
   hiragana = "これをふたつください。"
-  romaji = ""
+  romaji = "kore o futatsukudasai."
   english = "Two of these, please."
 
 [[practiceLines]]
 kanji = "メニューをください。"
 hiragana = "めにゅーをください。"
-romaji = "menyuu wokudasai."
+romaji = "menyuー o kudasai."
 english = "A menu, please."
 
 [[practiceLines]]
 kanji = "お会計をお願いします。"
 hiragana = "おかいけいをおねがいします。"
-romaji = "o kaikei woo negai shimasu."
+romaji = "okaikei o onegaishimasu."
 english = "The bill, please."
 
 [[practiceLines]]
 kanji = "水を一つください。"
 hiragana = "みずをひとつください。"
-romaji = "mizu wo hitotsu kudasai."
+romaji = "mizu o hitotsukudasai."
 english = "One water, please."
 
 [[practiceLines]]
 kanji = "メニューを二つください。"
 hiragana = "めにゅーをふたつください。"
-romaji = "menyuu wo futatsu kudasai."
+romaji = "menyuー o futatsukudasai."
 english = "Two menus, please."
 
 [[practiceLines]]
 kanji = "これを一つお願いします。"
 hiragana = "これをひとつおねがいします。"
-romaji = "korewo hitotsu o negai shimasu."
+romaji = "kore o hitotsuonegaishimasu."
 english = "One of these, please."
 
 [[practiceLines]]
 kanji = "これを二つお願いします。"
 hiragana = "これをふたつおねがいします。"
-romaji = "korewo futatsu o negai shimasu."
+romaji = "kore o futatsuonegaishimasu."
 english = "Two of these, please."
 
 [[practiceLines]]
 kanji = "水をお願いします。"
 hiragana = "みずをおねがいします。"
-romaji = "mizu woo negai shimasu."
+romaji = "mizu o onegaishimasu."
 english = "Water, please."
 
 [[practiceLines]]
 kanji = "お会計をお願いします。"
 hiragana = "おかいけいをおねがいします。"
-romaji = "o kaikei woo negai shimasu."
+romaji = "okaikei o onegaishimasu."
 english = "The bill, please."
 
 [[practiceLines]]
 kanji = "何をくださいか。"
 hiragana = "なにをくださいか。"
-romaji = "naniwo kudasaika."
+romaji = "nani o kudasaika."
 english = "What would you like?"
 
 [[practiceLines]]
 kanji = "ラーメンを一つください。"
 hiragana = "らーめんをひとつください。"
-romaji = "raamen wo hitotsu kudasai."
+romaji = "raーmen' o hitotsukudasai."
 english = "One ramen, please."
 
 [[practiceLines]]
 kanji = "お茶を二つください。"
 hiragana = "おちゃをふたつください。"
-romaji = "o cha wo futatsu kudasai."
+romaji = "ocha o futatsukudasai."
 english = "Two teas, please."
 
 [[practiceLines]]
 kanji = "これをお願いします。"
 hiragana = "これをおねがいします。"
-romaji = "korewoo negai shimasu."
+romaji = "kore o onegaishimasu."
 english = "This one, please."

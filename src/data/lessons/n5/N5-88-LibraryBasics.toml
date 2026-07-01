@@ -26,19 +26,19 @@ english = "book"
 [[vocabulary]]
 kanji = "借ります"
 hiragana = "かります"
-romaji = "kari masu"
+romaji = "karimasu"
 english = "to borrow"
 
 [[vocabulary]]
 kanji = "返します"
 hiragana = "かえします"
-romaji = "kaeshi masu"
+romaji = "kaeshimasu"
 english = "to return"
 
 [[vocabulary]]
 kanji = "図書館カード"
 hiragana = "としょかんかーど"
-romaji = "toshokan kaado"
+romaji = "toshokankaーdo"
 english = "library card"
 
 [[vocabulary]]
@@ -50,25 +50,25 @@ english = "return (of items)"
 [[vocabulary]]
 kanji = "読みます"
 hiragana = "よみます"
-romaji = "yomi masu"
+romaji = "yomimasu"
 english = "to read"
 
 [[vocabulary]]
 kanji = "借りる"
 hiragana = "かりる"
-romaji = "kari ru"
+romaji = "kariru"
 english = "to borrow"
 
 [[vocabulary]]
 kanji = "貸します"
 hiragana = "かします"
-romaji = "kashi masu"
+romaji = "kashimasu"
 english = "to lend"
 
 [[vocabulary]]
 kanji = "静かに"
 hiragana = "しずかに"
-romaji = "shizuka ni"
+romaji = "shizukani"
 english = "quietly"
 
 [[vocabulary]]
@@ -96,7 +96,7 @@ prompt = "Which one means (I will borrow a book)?"
     [activities.options.choice]
     kanji = "本を借ります。"
     hiragana = "ほんをかります。"
-    romaji = "hon wo kari masu."
+    romaji = "hon' o karimasu."
     english = "I will borrow a book."
 
   [[activities.options]]
@@ -107,7 +107,7 @@ prompt = "Which one means (I will borrow a book)?"
     [activities.options.choice]
     kanji = "本を返します。"
     hiragana = "ほんをかえします。"
-    romaji = "hon wo kaeshi masu."
+    romaji = "hon' o kaeshimasu."
     english = "I will return the book."
 
   [[activities.options]]
@@ -118,7 +118,7 @@ prompt = "Which one means (I will borrow a book)?"
     [activities.options.choice]
     kanji = "本をします。"
     hiragana = "ほんをします。"
-    romaji = "hon woshimasu."
+    romaji = "hon' o shimasu."
     english = "(Incorrect grammar)"
 
 [[activities]]
@@ -131,7 +131,7 @@ feedback = "Great!"
   [activities.target]
   kanji = "辞書を借ります。"
   hiragana = "じしょをかります。"
-  romaji = "jisho wo kari masu."
+  romaji = "jisho o karimasu."
   english = "I will borrow a dictionary."
 
   [[activities.tokens]]
@@ -140,7 +140,7 @@ feedback = "Great!"
     [activities.tokens.line]
     kanji = "辞書を"
     hiragana = "じしょを"
-    romaji = "jisho wo"
+    romaji = "jisho o"
     english = "dictionary (object marker)"
 
   [[activities.tokens]]
@@ -149,7 +149,7 @@ feedback = "Great!"
     [activities.tokens.line]
     kanji = "借ります。"
     hiragana = "かります。"
-    romaji = "kari masu."
+    romaji = "karimasu."
     english = "to borrow."
 
 [[activities]]
@@ -160,7 +160,7 @@ prompt = "Choose the correct particle for (I will go to the library)."
   [activities.target]
   kanji = "図書館へ行きます。"
   hiragana = "としょかんへいきます。"
-  romaji = "toshokan he iki masu."
+  romaji = "toshokan e ikimasu."
   english = "I will go to the library."
 
   [activities.beforeGap]
@@ -172,13 +172,13 @@ prompt = "Choose the correct particle for (I will go to the library)."
   [activities.afterGap]
   kanji = "行きます。"
   hiragana = "いきます。"
-  romaji = "iki masu."
+  romaji = "ikimasu."
   english = "to go."
 
   [[activities.choices]]
   id = "n5-88-p1-0"
   particle = "へ"
-  romaji = "tbd"
+  romaji = "he"
   isCorrect = true
   explanation = "へ (e) marks the direction."
   feedback = "N/A"
@@ -186,7 +186,7 @@ prompt = "Choose the correct particle for (I will go to the library)."
   [[activities.choices]]
   id = "n5-88-p1-1"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "を (o) marks the object."
   feedback = "N/A"
@@ -194,7 +194,7 @@ prompt = "Choose the correct particle for (I will go to the library)."
   [[activities.choices]]
   id = "n5-88-p1-2"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = false
   explanation = "が (ga) marks the subject."
   feedback = "N/A"
@@ -212,7 +212,7 @@ prompt = "Which one means (I will read a magazine)?"
     [activities.options.choice]
     kanji = "雑誌を読みます。"
     hiragana = "ざっしをよみます。"
-    romaji = "zasshi wo yomi masu."
+    romaji = "zasshi o yomimasu."
     english = "I will read a magazine."
 
   [[activities.options]]
@@ -223,7 +223,7 @@ prompt = "Which one means (I will read a magazine)?"
     [activities.options.choice]
     kanji = "雑誌があります。"
     hiragana = "ざっしがあります。"
-    romaji = "zasshi gaarimasu."
+    romaji = "zasshigaarimasu."
     english = "There is a magazine."
 
   [[activities.options]]
@@ -234,7 +234,7 @@ prompt = "Which one means (I will read a magazine)?"
     [activities.options.choice]
     kanji = "雑誌をします。"
     hiragana = "ざっしをします。"
-    romaji = "zasshi woshimasu."
+    romaji = "zasshi o shimasu."
     english = "(Incorrect grammar)"
 
 [[activities]]
@@ -247,7 +247,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "静かにしてください。"
   hiragana = "しずかにしてください。"
-  romaji = "shizuka nishitekudasai."
+  romaji = "shizukanishitekudasai."
   english = "Please be quiet."
 
   [[activities.tokens]]
@@ -256,7 +256,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "静かに"
     hiragana = "しずかに"
-    romaji = "shizuka ni"
+    romaji = "shizukani"
     english = "quietly"
 
   [[activities.tokens]]
@@ -276,25 +276,25 @@ prompt = "Choose the correct particle for (I will lend a card)."
   [activities.target]
   kanji = "カードを貸します。"
   hiragana = "かーどをかします。"
-  romaji = "kaado wo kashi masu."
+  romaji = "kaーdo o kashimasu."
   english = "I will lend a card."
 
   [activities.beforeGap]
   kanji = "カード"
   hiragana = "かーど"
-  romaji = "kaado"
+  romaji = "kaーdo"
   english = "card"
 
   [activities.afterGap]
   kanji = "を貸します。"
   hiragana = "をかします。"
-  romaji = "wo kashi masu."
+  romaji = "okashimasu."
   english = "lend (object marker)"
 
   [[activities.choices]]
   id = "n5-88-p2-0"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = true
   explanation = "を (o) marks the object."
   feedback = "N/A"
@@ -302,7 +302,7 @@ prompt = "Choose the correct particle for (I will lend a card)."
   [[activities.choices]]
   id = "n5-88-p2-1"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = false
   explanation = "が (ga) marks the subject."
   feedback = "N/A"
@@ -310,7 +310,7 @@ prompt = "Choose the correct particle for (I will lend a card)."
   [[activities.choices]]
   id = "n5-88-p2-2"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = false
   explanation = "に (ni) marks destination."
   feedback = "N/A"
@@ -328,7 +328,7 @@ prompt = "Which one means (Where is the library)?"
     [activities.options.choice]
     kanji = "図書館はどこですか。"
     hiragana = "としょかんはどこですか。"
-    romaji = "toshokan hadokodesuka."
+    romaji = "toshokan wa dokodesuka."
     english = "Where is the library?"
 
   [[activities.options]]
@@ -339,7 +339,7 @@ prompt = "Which one means (Where is the library)?"
     [activities.options.choice]
     kanji = "図書館があります。"
     hiragana = "としょかんがあります。"
-    romaji = "toshokan gaarimasu."
+    romaji = "toshokangaarimasu."
     english = "There is a library."
 
   [[activities.options]]
@@ -350,7 +350,7 @@ prompt = "Which one means (Where is the library)?"
     [activities.options.choice]
     kanji = "図書館をします。"
     hiragana = "としょかんをします。"
-    romaji = "toshokan woshimasu."
+    romaji = "toshokan' o shimasu."
     english = "(Incorrect grammar)"
 
 [[activities]]
@@ -366,7 +366,7 @@ prompt = "Which one means (I will borrow a dictionary)?"
     [activities.options.choice]
     kanji = "辞書を借ります。"
     hiragana = "じしょをかります。"
-    romaji = "jisho wo kari masu."
+    romaji = "jisho o karimasu."
     english = "I will borrow a dictionary."
 
   [[activities.options]]
@@ -377,7 +377,7 @@ prompt = "Which one means (I will borrow a dictionary)?"
     [activities.options.choice]
     kanji = "辞書があります。"
     hiragana = "じしょがあります。"
-    romaji = "jisho gaarimasu."
+    romaji = "jishogaarimasu."
     english = "There is a dictionary."
 
   [[activities.options]]
@@ -388,7 +388,7 @@ prompt = "Which one means (I will borrow a dictionary)?"
     [activities.options.choice]
     kanji = "辞書をします。"
     hiragana = "じしょをします。"
-    romaji = "jisho woshimasu."
+    romaji = "jisho o shimasu."
     english = "(Incorrect grammar)"
 
 [[activities]]
@@ -401,7 +401,7 @@ feedback = "Good job!"
   [activities.target]
   kanji = "雑誌を読みます。"
   hiragana = "ざっしをよみます。"
-  romaji = "zasshi wo yomi masu."
+  romaji = "zasshi o yomimasu."
   english = "I will read a magazine."
 
   [[activities.tokens]]
@@ -410,7 +410,7 @@ feedback = "Good job!"
     [activities.tokens.line]
     kanji = "雑誌を"
     hiragana = "ざっしを"
-    romaji = "zasshi wo"
+    romaji = "zasshi o"
     english = "magazine (object marker)"
 
   [[activities.tokens]]
@@ -419,7 +419,7 @@ feedback = "Good job!"
     [activities.tokens.line]
     kanji = "読みます。"
     hiragana = "よみます。"
-    romaji = "yomi masu."
+    romaji = "yomimasu."
     english = "to read."
 
 [[activities]]
@@ -435,7 +435,7 @@ prompt = "Which one means (I will lend a card)?"
     [activities.options.choice]
     kanji = "カードを貸します。"
     hiragana = "かーどをかします。"
-    romaji = "kaado wo kashi masu."
+    romaji = "kaーdo o kashimasu."
     english = "I will lend a card."
 
   [[activities.options]]
@@ -446,7 +446,7 @@ prompt = "Which one means (I will lend a card)?"
     [activities.options.choice]
     kanji = "カードがあります。"
     hiragana = "かーどがあります。"
-    romaji = "kaado gaarimasu."
+    romaji = "kaーdogaarimasu."
     english = "There is a card."
 
   [[activities.options]]
@@ -457,7 +457,7 @@ prompt = "Which one means (I will lend a card)?"
     [activities.options.choice]
     kanji = "カードをします。"
     hiragana = "かーどをします。"
-    romaji = "kaado woshimasu."
+    romaji = "kaーdo o shimasu."
     english = "(Incorrect grammar)"
 
 [[grammarDetails]]
@@ -467,65 +467,65 @@ meaning = "To borrow (Noun)."
   [grammarDetails.example]
   kanji = "本を借ります。"
   hiragana = "ほんをかります。"
-  romaji = "hon wo kari masu."
+  romaji = "hon' o karimasu."
   english = "I will borrow a book."
 
 [[practiceLines]]
 kanji = "本を借ります。"
 hiragana = "ほんをかります。"
-romaji = "hon wo kari masu."
+romaji = "hon' o karimasu."
 english = "I will borrow a book."
 
 [[practiceLines]]
 kanji = "本を返します。"
 hiragana = "ほんをかえします。"
-romaji = "hon wo kaeshi masu."
+romaji = "hon' o kaeshimasu."
 english = "I will return the book."
 
 [[practiceLines]]
 kanji = "図書館へ行きます。"
 hiragana = "としょかんへいきます。"
-romaji = "toshokan he iki masu."
+romaji = "toshokan e ikimasu."
 english = "I will go to the library."
 
 [[practiceLines]]
 kanji = "辞書を借ります。"
 hiragana = "じしょをかります。"
-romaji = "jisho wo kari masu."
+romaji = "jisho o karimasu."
 english = "I will borrow a dictionary."
 
 [[practiceLines]]
 kanji = "雑誌を読みます。"
 hiragana = "ざっしをよみます。"
-romaji = "zasshi wo yomi masu."
+romaji = "zasshi o yomimasu."
 english = "I will read a magazine."
 
 [[practiceLines]]
 kanji = "図書館カードはどこですか。"
 hiragana = "としょかんかーどはどこですか。"
-romaji = "toshokan kaado hadokodesuka."
+romaji = "toshokankaーdo wa dokodesuka."
 english = "Where is the library card?"
 
 [[practiceLines]]
 kanji = "静かにしてください。"
 hiragana = "しずかにしてください。"
-romaji = "shizuka nishitekudasai."
+romaji = "shizukanishitekudasai."
 english = "Please be quiet."
 
 [[practiceLines]]
 kanji = "本を読みます。"
 hiragana = "ほんをよみます。"
-romaji = "hon wo yomi masu."
+romaji = "hon' o yomimasu."
 english = "I will read a book."
 
 [[practiceLines]]
 kanji = "カードを貸します。"
 hiragana = "かーどをかします。"
-romaji = "kaado wo kashi masu."
+romaji = "kaーdo o kashimasu."
 english = "I will lend a card."
 
 [[practiceLines]]
 kanji = "図書館はどこですか。"
 hiragana = "としょかんはどこですか。"
-romaji = "toshokan hadokodesuka."
+romaji = "toshokan wa dokodesuka."
 english = "Where is the library?"

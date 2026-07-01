@@ -66,7 +66,7 @@ english = "Tokyo"
 [[vocabulary]]
 kanji = "乗ります"
 hiragana = "のります"
-romaji = "nori masu"
+romaji = "norimasu"
 english = "to ride/take"
 
 [[vocabulary]]
@@ -94,7 +94,7 @@ prompt = "Choose the sign that matches a train going to Shinjuku on platform thr
     [activities.options.choice]
     kanji = "三番線 新宿行き"
     hiragana = "さんばんせん しんじゅくいき"
-    romaji = "sanban sen   shinjukuiki ki"
+    romaji = "sanbansen shinjukuiki"
     english = "Platform three, bound for Shinjuku"
 
   [[activities.options]]
@@ -105,7 +105,7 @@ prompt = "Choose the sign that matches a train going to Shinjuku on platform thr
     [activities.options.choice]
     kanji = "二番線 快速"
     hiragana = "にばんせん かいそく"
-    romaji = "niban sen   kaisoku"
+    romaji = "nibansen kaisoku"
     english = "Platform two, rapid train"
 
   [[activities.options]]
@@ -116,13 +116,13 @@ prompt = "Choose the sign that matches a train going to Shinjuku on platform thr
     [activities.options.choice]
     kanji = "改札口はこちらです。"
     hiragana = "かいさつぐちはこちらです。"
-    romaji = "kaisatsuguchi hakochiradesu."
+    romaji = "kaisatsuguchi wa kochiradesu."
     english = "The ticket gate is this way."
 
   [activities.listeningCue]
   kanji = "新宿行きは三番線です。"
   hiragana = "しんじゅくいきはさんばんせんです。"
-  romaji = "shinjukuiki kiha sanban sen desu."
+  romaji = "shinjukuiki wa sanbansendesu."
   english = "The train bound for Shinjuku is on platform three."
 
 [[activities]]
@@ -138,7 +138,7 @@ prompt = "Choose the question for asking where the ticket gate is."
     [activities.options.choice]
     kanji = "改札口はどこですか。"
     hiragana = "かいさつぐちはどこですか。"
-    romaji = "kaisatsuguchi hadokodesuka."
+    romaji = "kaisatsuguchi wa dokodesuka."
     english = "Where is the ticket gate?"
 
   [[activities.options]]
@@ -149,7 +149,7 @@ prompt = "Choose the question for asking where the ticket gate is."
     [activities.options.choice]
     kanji = "切符を買います。"
     hiragana = "きっぷをかいます。"
-    romaji = "kippu wo kai masu."
+    romaji = "kippu o kaimasu."
     english = "I buy a ticket."
 
   [[activities.options]]
@@ -160,13 +160,13 @@ prompt = "Choose the question for asking where the ticket gate is."
     [activities.options.choice]
     kanji = "快速は新宿に行きますか。"
     hiragana = "かいそくはしんじゅくにいきますか。"
-    romaji = "kaisoku ha shinjuku ni iki masuka."
+    romaji = "kaisoku wa shinjukuniikimasuka."
     english = "Does the rapid train go to Shinjuku?"
 
   [activities.listeningCue]
   kanji = "改札口はどこですか。"
   hiragana = "かいさつぐちはどこですか。"
-  romaji = "kaisatsuguchi hadokodesuka."
+  romaji = "kaisatsuguchi wa dokodesuka."
   english = "Where is the ticket gate?"
 
 [[activities]]
@@ -179,7 +179,7 @@ feedback = "Great job!"
   [activities.target]
   kanji = "改札口はどこですか。"
   hiragana = "かいさつぐちはどこですか。"
-  romaji = "kaisatsuguchi hadokodesuka."
+  romaji = "kaisatsuguchi wa dokodesuka."
   english = "Where is the ticket gate?"
 
   [[activities.tokens]]
@@ -188,7 +188,7 @@ feedback = "Great job!"
     [activities.tokens.line]
     kanji = "改札口は"
     hiragana = "かいさつぐちは"
-    romaji = "kaisatsuguchi ha"
+    romaji = "kaisatsuguchi wa"
     english = "the ticket gate"
 
   [[activities.tokens]]
@@ -206,7 +206,7 @@ feedback = "Great job!"
     [activities.tokens.line]
     kanji = "何番線は"
     hiragana = "なんばんせんは"
-    romaji = "nanbansen ha"
+    romaji = "nanbansen wa"
     english = "which platform"
 
 [[activities]]
@@ -217,25 +217,25 @@ prompt = "Choose the particle that marks the destination."
   [activities.target]
   kanji = "快速は新宿に行きますか。"
   hiragana = "かいそくはしんじゅくにいきますか。"
-  romaji = "kaisoku ha shinjuku ni iki masuka."
+  romaji = "kaisoku wa shinjukuniikimasuka."
   english = "Does the rapid train go to Shinjuku?"
 
   [activities.beforeGap]
   kanji = "快速は新宿"
   hiragana = "かいそくはしんじゅく"
-  romaji = "kaisoku ha shinjuku"
+  romaji = "kaisoku wa shinjuku"
   english = "the rapid train to Shinjuku"
 
   [activities.afterGap]
   kanji = "行きますか。"
   hiragana = "いきますか。"
-  romaji = "iki masuka."
+  romaji = "ikimasuka."
   english = "does it go?"
 
   [[activities.choices]]
   id = "n5-05-destination-particle-choice-0"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = true
   explanation = "に marks the destination of 行きます."
   feedback = "N/A"
@@ -243,7 +243,7 @@ prompt = "Choose the particle that marks the destination."
   [[activities.choices]]
   id = "n5-05-destination-particle-choice-1"
   particle = "で"
-  romaji = "tbd"
+  romaji = "de"
   isCorrect = false
   explanation = "で marks where an action happens, but 新宿 is the destination here."
   feedback = "N/A"
@@ -251,7 +251,7 @@ prompt = "Choose the particle that marks the destination."
   [[activities.choices]]
   id = "n5-05-destination-particle-choice-2"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "を marks a direct object, not the destination of 行きます."
   feedback = "N/A"
@@ -266,7 +266,7 @@ feedback = "Good job!"
   [activities.target]
   kanji = "切符を買います。"
   hiragana = "きっぷをかいます。"
-  romaji = "kippu wo kai masu."
+  romaji = "kippu o kaimasu."
   english = "I buy a ticket."
 
   [[activities.tokens]]
@@ -275,7 +275,7 @@ feedback = "Good job!"
     [activities.tokens.line]
     kanji = "切符を"
     hiragana = "きっぷを"
-    romaji = "kippu wo"
+    romaji = "kippu o"
     english = "a ticket"
 
   [[activities.tokens]]
@@ -284,7 +284,7 @@ feedback = "Good job!"
     [activities.tokens.line]
     kanji = "買います。"
     hiragana = "かいます。"
-    romaji = "kai masu."
+    romaji = "kaimasu."
     english = "buy"
 
 [[activities]]
@@ -300,7 +300,7 @@ prompt = 'Choose the sentence that says "Platform three is for Shinjuku."'
     [activities.options.choice]
     kanji = "三番線は新宿行きです。"
     hiragana = "さんばんせんはしんじゅくいきです。"
-    romaji = "sanban sen ha shinjukuiki kidesu."
+    romaji = "sanbansen wa shinjukuikidesu."
     english = "Platform three is for Shinjuku."
 
   [[activities.options]]
@@ -311,7 +311,7 @@ prompt = 'Choose the sentence that says "Platform three is for Shinjuku."'
     [activities.options.choice]
     kanji = "三番線は新宿です。"
     hiragana = "さんばんせんはしんじゅくです。"
-    romaji = "sanban sen ha shinjuku desu."
+    romaji = "sanbansen wa shinjukudesu."
     english = "Platform three is Shinjuku."
 
   [[activities.options]]
@@ -322,7 +322,7 @@ prompt = 'Choose the sentence that says "Platform three is for Shinjuku."'
     [activities.options.choice]
     kanji = "新宿は三番線です。"
     hiragana = "しんじゅくはさんばんせんです。"
-    romaji = "shinjuku ha sanban sen desu."
+    romaji = "shinjuku wa sanbansendesu."
     english = "Shinjuku is platform three."
 
 [[activities]]
@@ -333,7 +333,7 @@ prompt = "Select the particle."
   [activities.target]
   kanji = "東京に行きます。"
   hiragana = "とうきょうにいきます。"
-  romaji = "toukyou ni iki masu."
+  romaji = "toukyouniikimasu."
   english = "I go to Tokyo."
 
   [activities.beforeGap]
@@ -345,13 +345,13 @@ prompt = "Select the particle."
   [activities.afterGap]
   kanji = "行きます。"
   hiragana = "いきます。"
-  romaji = "iki masu."
+  romaji = "ikimasu."
   english = "go"
 
   [[activities.choices]]
   id = "n5-05-destination-sniper-0"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = true
   explanation = "に marks the destination."
   feedback = "Correct!"
@@ -359,7 +359,7 @@ prompt = "Select the particle."
   [[activities.choices]]
   id = "n5-05-destination-sniper-1"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "を marks the direct object."
   feedback = "Try again."
@@ -367,7 +367,7 @@ prompt = "Select the particle."
   [[activities.choices]]
   id = "n5-05-destination-sniper-2"
   particle = "は"
-  romaji = "tbd"
+  romaji = "ha"
   isCorrect = false
   explanation = "は marks the topic."
   feedback = "Try again."
@@ -385,7 +385,7 @@ prompt = "Is this a local train?"
     [activities.options.choice]
     kanji = "これは各駅停車ですか。"
     hiragana = "これはかくえきていしゃですか。"
-    romaji = "koreha kakuekiteisha desuka."
+    romaji = "kore wa kakuekiteishadesuka."
     english = "Is this a local train?"
 
   [[activities.options]]
@@ -396,7 +396,7 @@ prompt = "Is this a local train?"
     [activities.options.choice]
     kanji = "これは快速ですか。"
     hiragana = "これはかいそくですか。"
-    romaji = "koreha kaisoku desuka."
+    romaji = "kore wa kaisokudesuka."
     english = "Is this a rapid train?"
 
   [[activities.options]]
@@ -407,7 +407,7 @@ prompt = "Is this a local train?"
     [activities.options.choice]
     kanji = "これは切符ですか。"
     hiragana = "これはきっぷですか。"
-    romaji = "koreha kippu desuka."
+    romaji = "kore wa kippudesuka."
     english = "Is this a ticket?"
 
 [[activities]]
@@ -420,7 +420,7 @@ feedback = "Good!"
   [activities.target]
   kanji = "駅はどこですか。"
   hiragana = "えきはどこですか。"
-  romaji = "eki hadokodesuka."
+  romaji = "eki wa dokodesuka."
   english = "Where is the station?"
 
   [[activities.tokens]]
@@ -429,7 +429,7 @@ feedback = "Good!"
     [activities.tokens.line]
     kanji = "駅は"
     hiragana = "えきは"
-    romaji = "eki ha"
+    romaji = "eki wa"
     english = "the station"
 
   [[activities.tokens]]
@@ -454,7 +454,7 @@ prompt = "A rapid train, please."
     [activities.options.choice]
     kanji = "快速をお願いします。"
     hiragana = "かいそくをおねがいします。"
-    romaji = "kaisoku woo negai shimasu."
+    romaji = "kaisoku o onegaishimasu."
     english = "A rapid train, please."
 
   [[activities.options]]
@@ -465,7 +465,7 @@ prompt = "A rapid train, please."
     [activities.options.choice]
     kanji = "各駅停車をお願いします。"
     hiragana = "かくえきていしゃをおねがいします。"
-    romaji = "kakuekiteisha woo negai shimasu."
+    romaji = "kakuekiteisha o onegaishimasu."
     english = "A local train, please."
 
   [[activities.options]]
@@ -476,7 +476,7 @@ prompt = "A rapid train, please."
     [activities.options.choice]
     kanji = "切符をお願いします。"
     hiragana = "きっぷをおねがいします。"
-    romaji = "kippu woo negai shimasu."
+    romaji = "kippu o onegaishimasu."
     english = "A ticket, please."
 
 [[activities]]
@@ -489,7 +489,7 @@ feedback = "Nice!"
   [activities.target]
   kanji = "新宿に行きます。"
   hiragana = "しんじゅくにいきます。"
-  romaji = "shinjuku ni iki masu."
+  romaji = "shinjukuniikimasu."
   english = "I go to Shinjuku."
 
   [[activities.tokens]]
@@ -498,7 +498,7 @@ feedback = "Nice!"
     [activities.tokens.line]
     kanji = "新宿に"
     hiragana = "しんじゅくに"
-    romaji = "shinjuku ni"
+    romaji = "shinjukuni"
     english = "to Shinjuku"
 
   [[activities.tokens]]
@@ -507,7 +507,7 @@ feedback = "Nice!"
     [activities.tokens.line]
     kanji = "行きます。"
     hiragana = "いきます。"
-    romaji = "iki masu."
+    romaji = "ikimasu."
     english = "go"
 
 [[activities]]
@@ -523,7 +523,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "すみません、新宿に行きますか。"
     hiragana = "すみません、しんじゅくにいきますか。"
-    romaji = "sumimasen , shinjuku ni iki masuka."
+    romaji = "sumimasen, shinjukuniikimasuka."
     english = "Excuse me, does it go to Shinjuku?"
 
     [[activities.nodes.choices]]
@@ -534,7 +534,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "はい、行きます。"
       hiragana = "はい、いきます。"
-      romaji = "hai , iki masu."
+      romaji = "hai, ikimasu."
       english = "Yes, it goes."
 
       [activities.nodes.choices.scoreModifier]
@@ -549,7 +549,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "いいえ、行きません。"
       hiragana = "いいえ、いきません。"
-      romaji = "iie , iki masen."
+      romaji = "iie, ikimasen."
       english = "No, it doesn't."
 
       [activities.nodes.choices.scoreModifier]
@@ -563,7 +563,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "三番線です。"
     hiragana = "さんばんせんです。"
-    romaji = "sanban sen desu."
+    romaji = "sanbansendesu."
     english = "It's platform three."
 
     [[activities.nodes.choices]]
@@ -600,13 +600,13 @@ prompt = "Read the announcement and answer."
   [[activities.passage]]
   kanji = "次は、新宿です。"
   hiragana = "つぎは、しんじゅくです。"
-  romaji = "tsugi ha , shinjuku desu."
+  romaji = "tsugi wa, shinjukudesu."
   english = "Next is Shinjuku."
 
   [[activities.passage]]
   kanji = "新宿行きです。"
   hiragana = "しんじゅくいきです。"
-  romaji = "shinjukuiki kidesu."
+  romaji = "shinjukuikidesu."
   english = "Bound for Shinjuku."
 
   [[activities.questions]]
@@ -616,7 +616,7 @@ prompt = "Read the announcement and answer."
     [activities.questions.line]
     kanji = "次の駅は何ですか。"
     hiragana = "つぎのえきはなんですか。"
-    romaji = "tsugino eki ha nande suka."
+    romaji = "tsugi no eki wa nandesuka."
     english = "What is the next station?"
 
     [[activities.questions.options]]
@@ -659,7 +659,7 @@ meaning = "Asks where a place or facility is."
   [grammarDetails.example]
   kanji = "改札口はどこですか。"
   hiragana = "かいさつぐちはどこですか。"
-  romaji = "kaisatsuguchi hadokodesuka."
+  romaji = "kaisatsuguchi wa dokodesuka."
   english = "Where is the ticket gate?"
 
 [[grammarDetails]]
@@ -669,65 +669,65 @@ meaning = "Asks whether something goes to a destination."
   [grammarDetails.example]
   kanji = "この電車は新宿に行きますか。"
   hiragana = "このでんしゃはしんじゅくにいきますか。"
-  romaji = "kono densha ha shinjuku ni iki masuka."
+  romaji = "kono densha wa shinjukuniikimasuka."
   english = "Does this train go to Shinjuku?"
 
 [[practiceLines]]
 kanji = "切符を買います。"
 hiragana = "きっぷをかいます。"
-romaji = "kippu wo kai masu."
+romaji = "kippu o kaimasu."
 english = "I buy a ticket."
 
 [[practiceLines]]
 kanji = "快速は新宿に行きますか。"
 hiragana = "かいそくはしんじゅくにいきますか。"
-romaji = "kaisoku ha shinjuku ni iki masuka."
+romaji = "kaisoku wa shinjukuniikimasuka."
 english = "Does the rapid train go to Shinjuku?"
 
 [[practiceLines]]
 kanji = "駅はどこですか。"
 hiragana = "えきはどこですか。"
-romaji = "eki hadokodesuka."
+romaji = "eki wa dokodesuka."
 english = "Where is the station?"
 
 [[practiceLines]]
 kanji = "切符を二つください。"
 hiragana = "きっぷをふたつください。"
-romaji = "kippu wo futatsu kudasai."
+romaji = "kippu o futatsukudasai."
 english = "Two tickets, please."
 
 [[practiceLines]]
 kanji = "快速に乗ります。"
 hiragana = "かいそくにのります。"
-romaji = "kaisoku ni nori masu."
+romaji = "kaisokuni no rimasu."
 english = "I take the rapid train."
 
 [[practiceLines]]
 kanji = "改札口はあそこです。"
 hiragana = "かいさつぐちはあそこです。"
-romaji = "kaisatsuguchi haasokodesu."
+romaji = "kaisatsuguchi wa asokodesu."
 english = "The ticket gate is over there."
 
 [[practiceLines]]
 kanji = "この電車は新宿行きです。"
 hiragana = "このでんしゃはしんじゅくいきです。"
-romaji = "kono densha ha shinjukuiki kidesu."
+romaji = "kono densha wa shinjukuikidesu."
 english = "This train is bound for Shinjuku."
 
 [[practiceLines]]
 kanji = "切符を買います。"
 hiragana = "きっぷをかいます。"
-romaji = "kippu wo kai masu."
+romaji = "kippu o kaimasu."
 english = "I buy a ticket."
 
 [[practiceLines]]
 kanji = "何番線ですか。"
 hiragana = "なんばんせんですか。"
-romaji = "nanbansen desuka."
+romaji = "nanbansendesuka."
 english = "Which platform is it?"
 
 [[practiceLines]]
 kanji = "東京に行きます。"
 hiragana = "とうきょうにいきます。"
-romaji = "toukyou ni iki masu."
+romaji = "toukyouniikimasu."
 english = "I go to Tokyo."

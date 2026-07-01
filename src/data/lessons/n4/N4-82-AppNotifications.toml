@@ -15,61 +15,61 @@ grammarPoints = [ "～ようにします" ]
 [[vocabulary]]
 kanji = "通知"
 hiragana = "つうち"
-romaji = "tbd"
+romaji = "tsuuchi"
 english = "notification"
 
 [[vocabulary]]
 kanji = "設定"
 hiragana = "せってい"
-romaji = "tbd"
+romaji = "settei"
 english = "setting"
 
 [[vocabulary]]
 kanji = "オン"
 hiragana = "おん"
-romaji = "tbd"
+romaji = "on"
 english = "true"
 
 [[vocabulary]]
 kanji = "オフ"
 hiragana = "おふ"
-romaji = "tbd"
+romaji = "ofu"
 english = "false"
 
 [[vocabulary]]
 kanji = "画面"
 hiragana = "がめん"
-romaji = "tbd"
+romaji = "gamen"
 english = "screen"
 
 [[vocabulary]]
 kanji = "確認"
 hiragana = "かくにん"
-romaji = "tbd"
+romaji = "kakunin"
 english = "confirmation"
 
 [[vocabulary]]
 kanji = "変更"
 hiragana = "へんこう"
-romaji = "tbd"
+romaji = "henkou"
 english = "change"
 
 [[vocabulary]]
 kanji = "届く"
 hiragana = "とどく"
-romaji = "tbd"
+romaji = "todoku"
 english = "to arrive"
 
 [[vocabulary]]
 kanji = "鳴る"
 hiragana = "なる"
-romaji = "tbd"
+romaji = "naru"
 english = "to ring/sound"
 
 [[vocabulary]]
 kanji = "消す"
 hiragana = "けす"
-romaji = "tbd"
+romaji = "kesu"
 english = "to turn off"
 
 [[activities]]
@@ -82,7 +82,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "通知をチェックするようにします。"
   hiragana = "つうちをちぇっくするようにします。"
-  romaji = "tbd"
+  romaji = "tsuuchi o chekkusuruyounishimasu."
   english = "I will make sure to check notifications."
 
   [[activities.tokens]]
@@ -91,7 +91,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "通知を"
     hiragana = "つうちを"
-    romaji = "tbd"
+    romaji = "tsuuchi o"
     english = "notifications (object)"
 
   [[activities.tokens]]
@@ -100,7 +100,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "チェックするよう"
     hiragana = "ちぇっくするよう"
-    romaji = "tbd"
+    romaji = "chekkusuruyou"
     english = "to check (effort)"
 
   [[activities.tokens]]
@@ -109,7 +109,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "にします。"
     hiragana = "にします。"
-    romaji = "tbd"
+    romaji = "nishimasu."
     english = "I will make it so."
 
 [[activities]]
@@ -125,7 +125,7 @@ prompt = "Which sentence means 'Should I turn on notifications?'"
     [activities.options.choice]
     kanji = "通知をオンにすべきですか。"
     hiragana = "つうちをおんにすべきですか。"
-    romaji = "tbd"
+    romaji = "tsuuchi o onnisubekidesuka."
     english = "Should I turn on notifications?"
 
   [[activities.options]]
@@ -136,7 +136,7 @@ prompt = "Which sentence means 'Should I turn on notifications?'"
     [activities.options.choice]
     kanji = "通知をオンにします。"
     hiragana = "つうちをおんにします。"
-    romaji = "tbd"
+    romaji = "tsuuchi o onnishimasu."
     english = "I will turn on notifications."
 
   [[activities.options]]
@@ -147,7 +147,7 @@ prompt = "Which sentence means 'Should I turn on notifications?'"
     [activities.options.choice]
     kanji = "通知はオンです。"
     hiragana = "つうちはおんです。"
-    romaji = "tbd"
+    romaji = "tsuuchi wa ondesu."
     english = "Notifications are on."
 
 [[activities]]
@@ -158,25 +158,25 @@ prompt = "Select the correct particle: 'A notification appeared [on] the screen.
   [activities.target]
   kanji = "画面に通知が出ました。"
   hiragana = "がめんにつうちがでました。"
-  romaji = "tbd"
+  romaji = "gamennitsuuchigademashita."
   english = "A notification appeared on the screen."
 
   [activities.beforeGap]
   kanji = "画面"
   hiragana = "がめん"
-  romaji = "tbd"
+  romaji = "gamen"
   english = "screen"
 
   [activities.afterGap]
   kanji = "通知が出ました。"
   hiragana = "つうちがでました。"
-  romaji = "tbd"
+  romaji = "tsuuchigademashita."
   english = "notification appeared."
 
   [[activities.choices]]
   id = "n4-82-sniper-0"
   particle = "に"
-  romaji = "tbd"
+  romaji = "ni"
   isCorrect = true
   explanation = "Correct! に indicates the location/surface where the notification appeared."
   feedback = "Correct!"
@@ -184,7 +184,7 @@ prompt = "Select the correct particle: 'A notification appeared [on] the screen.
   [[activities.choices]]
   id = "n4-82-sniper-1"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "を marks the object of an action."
   feedback = "Try again."
@@ -202,7 +202,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "電話が鳴っています。"
     hiragana = "でんわがなっています。"
-    romaji = "denwa ga natsu teimasu."
+    romaji = "denwaganatteimasu."
     english = "The phone is ringing."
 
     [[activities.nodes.choices]]
@@ -213,7 +213,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "出るようにします。"
       hiragana = "でるようにします。"
-      romaji = "deru younishimasu."
+      romaji = "deruyounishimasu."
       english = "I will make sure to answer."
 
       [activities.nodes.choices.scoreModifier]
@@ -228,7 +228,7 @@ openingNodeId = "node-start"
       [activities.nodes.choices.response]
       kanji = "消すようにします。"
       hiragana = "けすようにします。"
-      romaji = "kesu younishimasu."
+      romaji = "kesuyounishimasu."
       english = "I will make sure to turn it off."
 
       [activities.nodes.choices.scoreModifier]
@@ -243,7 +243,7 @@ openingNodeId = "node-start"
     [activities.nodes.line]
     kanji = "設定を確認してください。"
     hiragana = "せっていをかくにんしてください。"
-    romaji = "settei wo kakuninshi tekudasai."
+    romaji = "settei o kakuninshitekudasai."
     english = "Please check the settings."
 
 [[activities]]
@@ -254,13 +254,13 @@ prompt = "Read the setting change and answer."
   [[activities.passage]]
   kanji = "通知をオフにするようにしました。"
   hiragana = "つうちをおふにするようにしました。"
-  romaji = "tbd"
+  romaji = "tsuuchi o ofunisuruyounishimashita."
   english = "I made an effort to turn off notifications."
 
   [[activities.passage]]
   kanji = "毎日、設定を確認するようにしています。"
   hiragana = "まいにち、せっていをかくにんするようにしています。"
-  romaji = "tbd"
+  romaji = "mainichi, settei o kakuninsuruyounishiteimasu."
   english = "I am making an effort to check the settings every day."
 
   [[activities.questions]]
@@ -270,7 +270,7 @@ prompt = "Read the setting change and answer."
     [activities.questions.line]
     kanji = "通知をどうしましたか。"
     hiragana = "つうちをどうしましたか。"
-    romaji = "tbd"
+    romaji = "tsuuchi o doushimashitaka."
     english = "What did the user do to the notifications?"
 
     [[activities.questions.options]]
@@ -281,7 +281,7 @@ prompt = "Read the setting change and answer."
       [activities.questions.options.choice]
       kanji = "オフにする"
       hiragana = "おふにする"
-      romaji = "tbd"
+      romaji = "ofunisuru"
       english = "Turned them off"
 
     [[activities.questions.options]]
@@ -292,7 +292,7 @@ prompt = "Read the setting change and answer."
       [activities.questions.options.choice]
       kanji = "オンにする"
       hiragana = "おんにする"
-      romaji = "tbd"
+      romaji = "onnisuru"
       english = "Turned them on"
 
 [[activities]]
@@ -305,7 +305,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "通知をオフにするようにします。"
   hiragana = "つうちをおふにするようにします。"
-  romaji = "tbd"
+  romaji = "tsuuchi o ofunisuruyounishimasu."
   english = "I will make sure to turn off notifications."
 
   [[activities.tokens]]
@@ -314,7 +314,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "通知を"
     hiragana = "つうちを"
-    romaji = "tbd"
+    romaji = "tsuuchi o"
     english = "notifications (object)"
 
   [[activities.tokens]]
@@ -323,7 +323,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "オフにするよう"
     hiragana = "おふにするよう"
-    romaji = "tbd"
+    romaji = "ofunisuruyou"
     english = "to turn off (effort)"
 
   [[activities.tokens]]
@@ -332,7 +332,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "にします。"
     hiragana = "にします。"
-    romaji = "tbd"
+    romaji = "nishimasu."
     english = "I will make it so."
 
 [[activities]]
@@ -348,7 +348,7 @@ prompt = "Which sentence means 'A notification has arrived'?"
     [activities.options.choice]
     kanji = "通知が届きました。"
     hiragana = "つうちがとどきました。"
-    romaji = "tbd"
+    romaji = "tsuuchigatodokimashita."
     english = "A notification has arrived."
 
   [[activities.options]]
@@ -359,7 +359,7 @@ prompt = "Which sentence means 'A notification has arrived'?"
     [activities.options.choice]
     kanji = "通知が届きます。"
     hiragana = "つうちがとどきます。"
-    romaji = "tbd"
+    romaji = "tsuuchigatodokimasu."
     english = "A notification will arrive."
 
   [[activities.options]]
@@ -370,7 +370,7 @@ prompt = "Which sentence means 'A notification has arrived'?"
     [activities.options.choice]
     kanji = "通知を届けました。"
     hiragana = "つうちをとどけました。"
-    romaji = "tbd"
+    romaji = "tsuuchi o todokemashita."
     english = "I delivered the notification."
 
 [[activities]]
@@ -383,7 +383,7 @@ feedback = "Correct!"
   [activities.target]
   kanji = "設定を変更するようにします。"
   hiragana = "せっていをへんこうするようにします。"
-  romaji = "tbd"
+  romaji = "settei o e nkousuruyounishimasu."
   english = "I will make sure to change the settings."
 
   [[activities.tokens]]
@@ -392,7 +392,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "設定を"
     hiragana = "せっていを"
-    romaji = "tbd"
+    romaji = "settei o"
     english = "settings (object)"
 
   [[activities.tokens]]
@@ -401,7 +401,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "変更するよう"
     hiragana = "へんこうするよう"
-    romaji = "tbd"
+    romaji = "henkousuruyou"
     english = "to change (effort)"
 
   [[activities.tokens]]
@@ -410,7 +410,7 @@ feedback = "Correct!"
     [activities.tokens.line]
     kanji = "にします。"
     hiragana = "にします。"
-    romaji = "tbd"
+    romaji = "nishimasu."
     english = "I will make it so."
 
 [[activities]]
@@ -421,25 +421,25 @@ prompt = "Select the correct particle: 'The phone [rang]!'"
   [activities.target]
   kanji = "電話が鳴りました。"
   hiragana = "でんわがなりました。"
-  romaji = "tbd"
+  romaji = "denwaganarimashita."
   english = "The phone rang."
 
   [activities.beforeGap]
   kanji = "電話"
   hiragana = "でんわ"
-  romaji = "tbd"
+  romaji = "denwa"
   english = "phone"
 
   [activities.afterGap]
   kanji = "鳴りました。"
   hiragana = "なりました。"
-  romaji = "tbd"
+  romaji = "narimashita."
   english = "rang."
 
   [[activities.choices]]
   id = "n4-82-sniper-0"
   particle = "が"
-  romaji = "tbd"
+  romaji = "ga"
   isCorrect = true
   explanation = "Correct! が marks the subject of the verb."
   feedback = "Correct!"
@@ -447,7 +447,7 @@ prompt = "Select the correct particle: 'The phone [rang]!'"
   [[activities.choices]]
   id = "n4-82-sniper-1"
   particle = "を"
-  romaji = "tbd"
+  romaji = "o"
   isCorrect = false
   explanation = "を marks the object."
   feedback = "Try again."
@@ -465,7 +465,7 @@ prompt = "Which sentence means 'I will make sure to check the screen'?"
     [activities.options.choice]
     kanji = "画面を確認するようにします。"
     hiragana = "がめんをかくにんするようにします。"
-    romaji = "tbd"
+    romaji = "gamen' o kakuninsuruyounishimasu."
     english = "I will make sure to check the screen."
 
   [[activities.options]]
@@ -476,7 +476,7 @@ prompt = "Which sentence means 'I will make sure to check the screen'?"
     [activities.options.choice]
     kanji = "画面を確認します。"
     hiragana = "がめんをかくにんします。"
-    romaji = "tbd"
+    romaji = "gamen' o kakuninshimasu."
     english = "I will check the screen."
 
   [[activities.options]]
@@ -487,7 +487,7 @@ prompt = "Which sentence means 'I will make sure to check the screen'?"
     [activities.options.choice]
     kanji = "画面を確認してください。"
     hiragana = "がめんをかくにんしてください。"
-    romaji = "tbd"
+    romaji = "gamen' o kakuninshitekudasai."
     english = "Please check the screen."
 
 [[grammarDetails]]
@@ -497,65 +497,65 @@ meaning = "to make an effort to... / to ensure that..."
   [grammarDetails.example]
   kanji = "通知をチェックするようにします。"
   hiragana = "つうちをちぇっくするようにします。"
-  romaji = "tbd"
+  romaji = "tsuuchi o chekkusuruyounishimasu."
   english = "I will make sure to check notifications."
 
 [[practiceLines]]
 kanji = "通知をチェックするようにします。"
 hiragana = "つうちをちぇっくするようにします。"
-romaji = "tbd"
+romaji = "tsuuchi o chekkusuruyounishimasu."
 english = "I will make sure to check notifications."
 
 [[practiceLines]]
 kanji = "設定を変更するようにします。"
 hiragana = "せっていをへんこうするようにします。"
-romaji = "tbd"
+romaji = "settei o e nkousuruyounishimasu."
 english = "I will make sure to change the settings."
 
 [[practiceLines]]
 kanji = "音を消すようにします。"
 hiragana = "おとをけすようにします。"
-romaji = "tbd"
+romaji = "oto o kesuyounishimasu."
 english = "I will make sure to turn off the sound."
 
 [[practiceLines]]
 kanji = "通知をオンにします。"
 hiragana = "つうちをおんにします。"
-romaji = "tbd"
+romaji = "tsuuchi o onnishimasu."
 english = "I will turn on notifications."
 
 [[practiceLines]]
 kanji = "通知をオフにします。"
 hiragana = "つうちをおふにします。"
-romaji = "tbd"
+romaji = "tsuuchi o ofunishimasu."
 english = "I will turn off notifications."
 
 [[practiceLines]]
 kanji = "画面を見てください。"
 hiragana = "がめんをみてください。"
-romaji = "tbd"
+romaji = "gamen' o mitekudasai."
 english = "Please look at the screen."
 
 [[practiceLines]]
 kanji = "通知が届きました。"
 hiragana = "つうちがとどきました。"
-romaji = "tbd"
+romaji = "tsuuchigatodokimashita."
 english = "A notification has arrived."
 
 [[practiceLines]]
 kanji = "設定を確認するようにします。"
 hiragana = "せっていをかくにんするようにします。"
-romaji = "tbd"
+romaji = "settei o kakuninsuruyounishimasu."
 english = "I will make sure to check the settings."
 
 [[practiceLines]]
 kanji = "毎日、確認するようにします。"
 hiragana = "まいにち、かくにんするようにします。"
-romaji = "tbd"
+romaji = "mainichi, kakuninsuruyounishimasu."
 english = "I will make sure to check every day."
 
 [[practiceLines]]
 kanji = "画面にエラーが出ました。"
 hiragana = "がめんにえらーがでました。"
-romaji = "tbd"
+romaji = "gamennieraーgademashita."
 english = "An error appeared on the screen."
