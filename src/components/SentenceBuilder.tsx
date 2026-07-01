@@ -79,6 +79,7 @@ export function SentenceBuilder({ activity, display, className = '' }: SentenceB
               kanjiClassName="text-sm font-semibold text-paper-light"
               line={activity.target}
               compact
+              mode="sentence"
               display={display}
               readingClassName="text-[10px] font-semibold uppercase tracking-[0.18em] text-jp-red"
             />
@@ -103,9 +104,10 @@ export function SentenceBuilder({ activity, display, className = '' }: SentenceB
               >
                 <LessonTextBlock
                   englishClassName="block text-xs text-slate-300"
-                  kanjiClassName="block text-base font-semibold"
+                  kanjiClassName="text-base font-semibold"
                   line={token.line}
                   compact
+                  mode="token"
                   display={display}
                   readingClassName="text-[10px] font-semibold uppercase tracking-[0.18em] text-jp-red"
                   romajiClassName="block text-xs text-slate-300"
@@ -132,9 +134,10 @@ export function SentenceBuilder({ activity, display, className = '' }: SentenceB
               >
                 <LessonTextBlock
                   englishClassName="block text-xs text-slate-300"
-                  kanjiClassName="block text-base font-semibold"
+                  kanjiClassName="text-base font-semibold"
                   line={token.line}
                   compact
+                  mode="token"
                   display={display}
                   readingClassName="text-[10px] font-semibold uppercase tracking-[0.18em] text-jp-red"
                   romajiClassName="block text-xs text-slate-400"

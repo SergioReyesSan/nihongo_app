@@ -4,6 +4,7 @@ import { alignReadings, formatKanaReading } from '@/utils/japaneseText'
 interface LessonTextBlockProps {
   line: MatrixLine
   display: TextDisplaySettings
+  mode?: 'sentence' | 'token'
   sentenceClassName?: string
   kanjiClassName?: string
   readingClassName?: string
@@ -15,6 +16,7 @@ interface LessonTextBlockProps {
 export function LessonTextBlock({
   line,
   display,
+  mode = 'sentence',
   sentenceClassName = 'flex flex-wrap items-end gap-x-1 gap-y-2',
   kanjiClassName = 'text-2xl sm:text-3xl font-semibold text-paper-light',
   readingClassName = 'text-[0.65rem] font-medium uppercase tracking-[0.12em] text-jp-red',
@@ -27,22 +29,47 @@ export function LessonTextBlock({
 
   return (
     <div className={spacingClass}>
-      <p className={sentenceClassName}>
-        {chunks.map((chunk) => {
-          if (chunk.type !== 'kanji') {
-            return <span key={chunk.id}>{chunk.text}</span>
-          }
+      {mode === 'sentence' ? (
+        <p className={sentenceClassName}>
+          {chunks.map((chunk) => {
+            if (chunk.type !== 'kanji') {
+              return <span key={chunk.id}>{chunk.text}</span>
+            }
 
-          return (
-            <ruby className={`ruby-position-over ${kanjiClassName}`} key={chunk.id}>
-              {chunk.text}
-              {chunk.reading ? (
-                <rt className={readingClassName}>{formatKanaReading(chunk.reading, display.kanaScript)}</rt>
-              ) : null}
-            </ruby>
-          )
-        })}
-      </p>
+            return (
+              <ruby className={`ruby-position-over ${kanjiClassName}`} key={chunk.id}>
+                {chunk.text}
+                {chunk.reading ? (
+                  <rt className={readingClassName}>{formatKanaReading(chunk.reading, display.kanaScript)}</rt>
+                ) : null}
+              </ruby>
+            )
+          })}
+        </p>
+      ) : (
+        <div className="flex flex-wrap items-center justify-center gap-x-1 gap-y-1 text-center">
+          {chunks.map((chunk) => {
+            if (chunk.type !== 'kanji') {
+              return (
+                <span className="inline-flex flex-col items-center justify-center leading-none" key={chunk.id}>
+                  {chunk.text}
+                </span>
+              )
+            }
+
+            return (
+              <span className="inline-flex flex-col items-center justify-center leading-none" key={chunk.id}>
+                {chunk.reading ? (
+                  <span className={`${readingClassName} block whitespace-nowrap text-center`}>
+                    {formatKanaReading(chunk.reading, display.kanaScript)}
+                  </span>
+                ) : null}
+                <span className={`${kanjiClassName} block whitespace-nowrap text-center`}>{chunk.text}</span>
+              </span>
+            )
+          })}
+        </div>
+      )}
       {display.showRomaji ? <p className={romajiClassName}>{line.romaji}</p> : null}
       {display.showEnglish ? <p className={englishClassName}>{line.english}</p> : null}
     </div>

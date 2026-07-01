@@ -93,6 +93,7 @@ export function DialogueSimulator({ activity, display, className = '' }: Dialogu
                 kanjiClassName="text-2xl font-semibold leading-relaxed text-paper-light"
                 line={currentNode.line}
                 compact
+                mode="sentence"
                 display={display}
                 readingClassName="text-xs font-semibold uppercase tracking-[0.18em] text-jp-red"
               />
@@ -110,6 +111,7 @@ export function DialogueSimulator({ activity, display, className = '' }: Dialogu
                       kanjiClassName="text-lg font-semibold text-paper-light"
                       line={turn.choice.response}
                       compact
+                      mode="token"
                       display={display}
                       readingClassName="text-[10px] font-semibold uppercase tracking-[0.18em] text-jp-red"
                       romajiClassName="text-sm text-slate-400"
@@ -135,9 +137,10 @@ export function DialogueSimulator({ activity, display, className = '' }: Dialogu
                 >
                   <LessonTextBlock
                     englishClassName="text-sm text-slate-300"
-                    kanjiClassName="block text-base font-semibold text-paper-light"
+                    kanjiClassName="text-base font-semibold text-paper-light"
                     line={choice.response}
                     compact
+                    mode="token"
                     display={display}
                     readingClassName="text-[10px] font-semibold uppercase tracking-[0.18em] text-jp-red"
                     romajiClassName="mt-1 block text-xs text-slate-400"
