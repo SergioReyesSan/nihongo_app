@@ -47,31 +47,31 @@ export function LessonTextBlock({
           })}
         </p>
       ) : (
-        <div className="flex flex-wrap items-center justify-center gap-x-1 gap-y-1 text-center">
+        <div className="flex flex-wrap items-start justify-start gap-x-1 gap-y-1 text-left">
           {chunks.map((chunk) => {
             if (chunk.type !== 'kanji') {
               return (
-                <span className="inline-flex flex-col items-center justify-center leading-none" key={chunk.id}>
+                <span className="inline-flex flex-col items-start justify-start leading-none" key={chunk.id}>
                   {chunk.text}
                 </span>
               )
             }
 
             return (
-              <span className="inline-flex flex-col items-center justify-center leading-none" key={chunk.id}>
+              <span className="inline-flex flex-col items-start justify-start leading-none" key={chunk.id}>
                 {chunk.reading ? (
-                  <span className={`${readingClassName} block whitespace-nowrap text-center`}>
+                  <span className={`${readingClassName} block whitespace-nowrap text-left`}>
                     {formatKanaReading(chunk.reading, display.kanaScript)}
                   </span>
                 ) : null}
-                <span className={`${kanjiClassName} block whitespace-nowrap text-center`}>{chunk.text}</span>
+                <span className={`${kanjiClassName} block whitespace-nowrap text-left`}>{chunk.text}</span>
               </span>
             )
           })}
         </div>
       )}
       {display.showRomaji || display.showEnglish ? (
-        <div className="w-full space-y-1 text-center">
+        <div className="w-full space-y-1 text-left">
           {display.showRomaji ? <p className={romajiClassName}>{line.romaji}</p> : null}
           {display.showEnglish ? <p className={englishClassName}>{line.english}</p> : null}
         </div>
