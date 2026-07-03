@@ -335,6 +335,724 @@ prompt = "Choose the advice for a shirt that is too big."
   romaji = "sukoshiookiidesu."
   english = "It is a little big."
 
+[[activities]]
+id = "n4-04-jacket-try-builder"
+type = "sentence_builder"
+prompt = "Build_ I will try on the navy jacket in medium size."
+solutionTokenIds = [
+  "n4-04-jacket-try-1",
+  "n4-04-jacket-try-2",
+  "n4-04-jacket-try-3",
+  "n4-04-jacket-try-4"
+]
+feedback = "Correct. The sentence combines item, color, size, and the try doing pattern."
+
+  [activities.target]
+  kanji = "紺色のジャケットのMサイズを試着してみます。"
+  hiragana = "こんいろのジャケットのエムサイズをしちゃくしてみます。"
+  romaji = "kon'iro no jaketto no emusaizu o shichakushitemimasu."
+  english = "I will try on the navy jacket in medium size."
+
+  [[activities.tokens]]
+  id = "n4-04-jacket-try-1"
+
+    [activities.tokens.line]
+    kanji = "紺色のジャケットの"
+    hiragana = "こんいろのジャケットの"
+    romaji = "kon'iro no jaketto no"
+    english = "of the navy jacket"
+
+  [[activities.tokens]]
+  id = "n4-04-jacket-try-2"
+
+    [activities.tokens.line]
+    kanji = "Mサイズを"
+    hiragana = "エムサイズを"
+    romaji = "emusaizu o"
+    english = "medium size"
+
+  [[activities.tokens]]
+  id = "n4-04-jacket-try-3"
+
+    [activities.tokens.line]
+    kanji = "試着して"
+    hiragana = "しちゃくして"
+    romaji = "shichakushite"
+    english = "try on"
+
+  [[activities.tokens]]
+  id = "n4-04-jacket-try-4"
+
+    [activities.tokens.line]
+    kanji = "みます。"
+    hiragana = "みます。"
+    romaji = "mimasu."
+    english = "try doing"
+
+  [[activities.tokens]]
+  id = "n4-04-jacket-try-x"
+
+    [activities.tokens.line]
+    kanji = "会計して"
+    hiragana = "かいけいして"
+    romaji = "kaikeishite"
+    english = "pay"
+
+[[activities]]
+id = "n4-04-smaller-size-advice-builder"
+type = "sentence_builder"
+prompt = "Build_ Since this shirt is a little big, the smaller size is better."
+solutionTokenIds = [
+  "n4-04-smaller-size-advice-1",
+  "n4-04-smaller-size-advice-2",
+  "n4-04-smaller-size-advice-3"
+]
+feedback = "Good. ほうがいい gives advice after noticing the size problem."
+
+  [activities.target]
+  kanji = "このシャツは少し大きいので小さいサイズのほうがいいです。"
+  hiragana = "このシャツはすこしおおきいのでちいさいサイズのほうがいいです。"
+  romaji = "kono shatsu wa sukoshiookii no dechiisaisaizu no hougaiidesu."
+  english = "Because this shirt is a little big, the smaller size is better."
+
+  [[activities.tokens]]
+  id = "n4-04-smaller-size-advice-1"
+
+    [activities.tokens.line]
+    kanji = "このシャツは少し大きいので"
+    hiragana = "このシャツはすこしおおきいので"
+    romaji = "kono shatsu wa sukoshiookii no de"
+    english = "because this shirt is a little big"
+
+  [[activities.tokens]]
+  id = "n4-04-smaller-size-advice-2"
+
+    [activities.tokens.line]
+    kanji = "小さいサイズのほうが"
+    hiragana = "ちいさいサイズのほうが"
+    romaji = "chiisaisaizu no houga"
+    english = "the smaller size"
+
+  [[activities.tokens]]
+  id = "n4-04-smaller-size-advice-3"
+
+    [activities.tokens.line]
+    kanji = "いいです。"
+    hiragana = "いいです。"
+    romaji = "iidesu."
+    english = "is better"
+
+  [[activities.tokens]]
+  id = "n4-04-smaller-size-advice-x"
+
+    [activities.tokens.line]
+    kanji = "大きいサイズのほうが"
+    hiragana = "おおきいサイズのほうが"
+    romaji = "ookiisaizu no houga"
+    english = "the bigger size"
+
+[[activities]]
+id = "n4-04-color-variant-builder"
+type = "sentence_builder"
+prompt = "Build_ If there is another color, I would like to see the green one."
+solutionTokenIds = [
+  "n4-04-color-variant-1",
+  "n4-04-color-variant-2",
+  "n4-04-color-variant-3"
+]
+feedback = "Nice. 色違いがあれば asks about another color naturally."
+
+  [activities.target]
+  kanji = "色違いがあれば緑のものを見たいです。"
+  hiragana = "いろちがいがあればみどりのものをみたいです。"
+  romaji = "irochigaigaarebamidori no mo no o mitaidesu."
+  english = "If there is another color, I would like to see the green one."
+
+  [[activities.tokens]]
+  id = "n4-04-color-variant-1"
+
+    [activities.tokens.line]
+    kanji = "色違いがあれば"
+    hiragana = "いろちがいがあれば"
+    romaji = "irochigaigaareba"
+    english = "if there is another color"
+
+  [[activities.tokens]]
+  id = "n4-04-color-variant-2"
+
+    [activities.tokens.line]
+    kanji = "緑のものを"
+    hiragana = "みどりのものを"
+    romaji = "midori no mo no o"
+    english = "the green one"
+
+  [[activities.tokens]]
+  id = "n4-04-color-variant-3"
+
+    [activities.tokens.line]
+    kanji = "見たいです。"
+    hiragana = "みたいです。"
+    romaji = "mitaidesu."
+    english = "want to see"
+
+  [[activities.tokens]]
+  id = "n4-04-color-variant-x"
+
+    [activities.tokens.line]
+    kanji = "緑のものに"
+    hiragana = "みどりのものに"
+    romaji = "midori no mo no ni"
+    english = "to the green one"
+
+[[activities]]
+id = "n4-04-fitting-room-before-buy-builder"
+type = "sentence_builder"
+prompt = "Build_ Before buying it, I will try it on in the fitting room."
+solutionTokenIds = [
+  "n4-04-fitting-room-before-buy-1",
+  "n4-04-fitting-room-before-buy-2",
+  "n4-04-fitting-room-before-buy-3"
+]
+feedback = "Correct. 買う前に places the try on step before purchase."
+
+  [activities.target]
+  kanji = "買う前に試着室で着てみます。"
+  hiragana = "かうまえにしちゃくしつできてみます。"
+  romaji = "kaumaenishichakushitsudekitemimasu."
+  english = "Before buying it, I will try it on in the fitting room."
+
+  [[activities.tokens]]
+  id = "n4-04-fitting-room-before-buy-1"
+
+    [activities.tokens.line]
+    kanji = "買う前に"
+    hiragana = "かうまえに"
+    romaji = "kaumaeni"
+    english = "before buying"
+
+  [[activities.tokens]]
+  id = "n4-04-fitting-room-before-buy-2"
+
+    [activities.tokens.line]
+    kanji = "試着室で"
+    hiragana = "しちゃくしつで"
+    romaji = "shichakushitsude"
+    english = "in the fitting room"
+
+  [[activities.tokens]]
+  id = "n4-04-fitting-room-before-buy-3"
+
+    [activities.tokens.line]
+    kanji = "着てみます。"
+    hiragana = "きてみます。"
+    romaji = "kitemimasu."
+    english = "try wearing"
+
+  [[activities.tokens]]
+  id = "n4-04-fitting-room-before-buy-x"
+
+    [activities.tokens.line]
+    kanji = "買ってしまいます。"
+    hiragana = "かってしまいます。"
+    romaji = "katteshimaimasu."
+    english = "unfortunately buy"
+
+[[activities]]
+id = "n4-04-shirt-o-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for the shirt being tried on."
+
+  [activities.target]
+  kanji = "白いシャツを着てみます。"
+  hiragana = "しろいシャツをきてみます。"
+  romaji = "shiroishatsu o kitemimasu."
+  english = "I will try wearing the white shirt."
+
+  [activities.beforeGap]
+  kanji = "白いシャツ"
+  hiragana = "しろいシャツ"
+  romaji = "shiroishatsu"
+  english = "white shirt"
+
+  [activities.afterGap]
+  kanji = "着てみます。"
+  hiragana = "きてみます。"
+  romaji = "kitemimasu."
+  english = "try wearing"
+
+  [[activities.choices]]
+  id = "n4-04-shirt-o-particle-choice-0"
+  particle = "を"
+  romaji = "o"
+  isCorrect = true
+  explanation = "を marks the clothing item being worn or tried on."
+  feedback = "Correct. シャツを着る is the natural pattern."
+
+  [[activities.choices]]
+  id = "n4-04-shirt-o-particle-choice-1"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に can mark a destination, but the shirt is the item worn."
+  feedback = "Use を for the clothing item."
+
+  [[activities.choices]]
+  id = "n4-04-shirt-o-particle-choice-2"
+  particle = "で"
+  romaji = "de"
+  isCorrect = false
+  explanation = "で marks a place or means, not the clothing object."
+  feedback = "The item being worn takes を."
+
+[[activities]]
+id = "n4-04-fitting-room-de-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for trying clothes in the fitting room."
+
+  [activities.target]
+  kanji = "試着室でこの服を着てみます。"
+  hiragana = "しちゃくしつでこのふくをきてみます。"
+  romaji = "shichakushitsudekonofuku o kitemimasu."
+  english = "I will try on these clothes in the fitting room."
+
+  [activities.beforeGap]
+  kanji = "試着室"
+  hiragana = "しちゃくしつ"
+  romaji = "shichakushitsu"
+  english = "fitting room"
+
+  [activities.afterGap]
+  kanji = "この服を着てみます。"
+  hiragana = "このふくをきてみます。"
+  romaji = "kono fuku o kitemimasu."
+  english = "try on these clothes"
+
+  [[activities.choices]]
+  id = "n4-04-fitting-room-de-particle-choice-0"
+  particle = "で"
+  romaji = "de"
+  isCorrect = true
+  explanation = "で marks the place where the action happens."
+  feedback = "Correct. Trying on clothes happens in the fitting room."
+
+  [[activities.choices]]
+  id = "n4-04-fitting-room-de-particle-choice-1"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に would mark a destination or location of existence, not this action location."
+  feedback = "Use で for where you do the action."
+
+  [[activities.choices]]
+  id = "n4-04-fitting-room-de-particle-choice-2"
+  particle = "を"
+  romaji = "o"
+  isCorrect = false
+  explanation = "を would make the fitting room the direct object."
+  feedback = "The clothes take を, not the fitting room."
+
+[[activities]]
+id = "n4-04-color-ga-expanded-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for asking if another color exists."
+
+  [activities.target]
+  kanji = "色違いがありますか。"
+  hiragana = "いろちがいがありますか。"
+  romaji = "irochigaigaarimasuka."
+  english = "Is there another color?"
+
+  [activities.beforeGap]
+  kanji = "色違い"
+  hiragana = "いろちがい"
+  romaji = "irochigai"
+  english = "another color"
+
+  [activities.afterGap]
+  kanji = "ありますか。"
+  hiragana = "ありますか。"
+  romaji = "arimasuka."
+  english = "is there"
+
+  [[activities.choices]]
+  id = "n4-04-color-ga-expanded-particle-choice-0"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = true
+  explanation = "が marks what exists in an あります question."
+  feedback = "Correct. 色違い is the thing whose existence is being asked about."
+
+  [[activities.choices]]
+  id = "n4-04-color-ga-expanded-particle-choice-1"
+  particle = "を"
+  romaji = "o"
+  isCorrect = false
+  explanation = "を marks a direct object, but あります does not use one here."
+  feedback = "Use が with あります."
+
+  [[activities.choices]]
+  id = "n4-04-color-ga-expanded-particle-choice-2"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に marks location or direction, not the item that exists."
+  feedback = "The item itself takes が."
+
+[[activities]]
+id = "n4-04-checkout-e-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for going to checkout after trying clothes."
+
+  [activities.target]
+  kanji = "試着してから会計へ行きます。"
+  hiragana = "しちゃくしてからかいけいへいきます。"
+  romaji = "shichakushitekarakaikei e ikimasu."
+  english = "After trying it on, I go to checkout."
+
+  [activities.beforeGap]
+  kanji = "会計"
+  hiragana = "かいけい"
+  romaji = "kaikei"
+  english = "checkout"
+
+  [activities.afterGap]
+  kanji = "行きます。"
+  hiragana = "いきます。"
+  romaji = "ikimasu."
+  english = "go"
+
+  [[activities.choices]]
+  id = "n4-04-checkout-e-particle-choice-0"
+  particle = "へ"
+  romaji = "e"
+  isCorrect = true
+  explanation = "へ marks the direction or destination of movement."
+  feedback = "Correct. 会計へ行きます means go to checkout."
+
+  [[activities.choices]]
+  id = "n4-04-checkout-e-particle-choice-1"
+  particle = "を"
+  romaji = "o"
+  isCorrect = false
+  explanation = "を would make checkout the direct object."
+  feedback = "行きます needs a destination marker here."
+
+  [[activities.choices]]
+  id = "n4-04-checkout-e-particle-choice-2"
+  particle = "で"
+  romaji = "de"
+  isCorrect = false
+  explanation = "で marks where an action happens, but this sentence is movement toward checkout."
+  feedback = "Use へ for direction."
+
+[[activities]]
+id = "n4-04-try-on-choice-expanded"
+type = "multiple_choice"
+prompt = "Choose the sentence that asks to try on the large black coat."
+
+  [[activities.options]]
+  id = "n4-04-try-on-choice-expanded-correct"
+  isCorrect = true
+  feedback = "Correct. 試着してみてもいいですか asks permission to try it on."
+
+    [activities.options.choice]
+    kanji = "黒いコートの大きいサイズを試着してみてもいいですか。"
+    hiragana = "くろいコートのおおきいサイズをしちゃくしてみてもいいですか。"
+    romaji = "kuroikoーto no ookiisaizu o shichakushitemitemoiidesuka."
+    english = "May I try on the large size of the black coat?"
+
+  [[activities.options]]
+  id = "n4-04-try-on-choice-expanded-distractor-1"
+  isCorrect = false
+  feedback = "This asks about a small size, not a large one."
+
+    [activities.options.choice]
+    kanji = "黒いコートの小さいサイズを試着してみてもいいですか。"
+    hiragana = "くろいコートのちいさいサイズをしちゃくしてみてもいいですか。"
+    romaji = "kuroikoーto no chiisaisaizu o shichakushitemitemoiidesuka."
+    english = "May I try on the small size of the black coat?"
+
+  [[activities.options]]
+  id = "n4-04-try-on-choice-expanded-distractor-2"
+  isCorrect = false
+  feedback = "This asks to pay for the coat, not try it on."
+
+    [activities.options.choice]
+    kanji = "黒いコートの大きいサイズを会計してもいいですか。"
+    hiragana = "くろいコートのおおきいサイズをかいけいしてもいいですか。"
+    romaji = "kuroikoーto no ookiisaizu o kaikeishitemoiidesuka."
+    english = "May I pay for the large size of the black coat?"
+
+[[activities]]
+id = "n4-04-better-size-choice-expanded"
+type = "multiple_choice"
+prompt = "Choose the advice when the pants are too small."
+
+  [[activities.options]]
+  id = "n4-04-better-size-choice-expanded-correct"
+  isCorrect = true
+  feedback = "Correct. If the pants are too small, the larger size is better."
+
+    [activities.options.choice]
+    kanji = "大きいサイズのほうがいいです。"
+    hiragana = "おおきいサイズのほうがいいです。"
+    romaji = "ookiisaizu no hougaiidesu."
+    english = "The larger size is better."
+
+  [[activities.options]]
+  id = "n4-04-better-size-choice-expanded-distractor-1"
+  isCorrect = false
+  feedback = "This recommends the opposite size."
+
+    [activities.options.choice]
+    kanji = "小さいサイズのほうがいいです。"
+    hiragana = "ちいさいサイズのほうがいいです。"
+    romaji = "chiisaisaizu no hougaiidesu."
+    english = "The smaller size is better."
+
+  [[activities.options]]
+  id = "n4-04-better-size-choice-expanded-distractor-2"
+  isCorrect = false
+  feedback = "This recommends a color, not a size."
+
+    [activities.options.choice]
+    kanji = "赤い色のほうがいいです。"
+    hiragana = "あかいいろのほうがいいです。"
+    romaji = "akaiiro no hougaiidesu."
+    english = "The red color is better."
+
+  [activities.listeningCue]
+  kanji = "このズボンは少し小さいです。"
+  hiragana = "このズボンはすこしちいさいです。"
+  romaji = "kono zubon wa sukoshichiisaidesu."
+  english = "These pants are a little small."
+
+[[activities]]
+id = "n4-04-color-request-choice"
+type = "multiple_choice"
+prompt = "Choose the sentence asking whether there is the same shirt in white."
+
+  [[activities.options]]
+  id = "n4-04-color-request-choice-correct"
+  isCorrect = true
+  feedback = "Correct. 白い色違い asks for a white color variation."
+
+    [activities.options.choice]
+    kanji = "同じシャツの白い色違いがありますか。"
+    hiragana = "おなじシャツのしろいいろちがいがありますか。"
+    romaji = "onajishatsu no shiroiirochigaigaarimasuka."
+    english = "Do you have the same shirt in white?"
+
+  [[activities.options]]
+  id = "n4-04-color-request-choice-distractor-1"
+  isCorrect = false
+  feedback = "This asks for a different size, not a different color."
+
+    [activities.options.choice]
+    kanji = "同じシャツの大きいサイズがありますか。"
+    hiragana = "おなじシャツのおおきいサイズがありますか。"
+    romaji = "onajishatsu no ookiisaizugaarimasuka."
+    english = "Do you have the same shirt in a large size?"
+
+  [[activities.options]]
+  id = "n4-04-color-request-choice-distractor-2"
+  isCorrect = false
+  feedback = "This asks for black, not white."
+
+    [activities.options.choice]
+    kanji = "同じシャツの黒い色違いがありますか。"
+    hiragana = "おなじシャツのくろいいろちがいがありますか。"
+    romaji = "onajishatsu no kuroiirochigaigaarimasuka."
+    english = "Do you have the same shirt in black?"
+
+[[activities]]
+id = "n4-04-checkout-after-fitting-choice"
+type = "multiple_choice"
+prompt = "Choose the sentence that says you will pay after trying it on."
+
+  [[activities.options]]
+  id = "n4-04-checkout-after-fitting-choice-correct"
+  isCorrect = true
+  feedback = "Correct. 試着してから marks payment after trying it on."
+
+    [activities.options.choice]
+    kanji = "試着してから会計します。"
+    hiragana = "しちゃくしてからかいけいします。"
+    romaji = "shichakushitekarakaikeishimasu."
+    english = "I will pay after trying it on."
+
+  [[activities.options]]
+  id = "n4-04-checkout-after-fitting-choice-distractor-1"
+  isCorrect = false
+  feedback = "This reverses the order and says trying on happens after payment."
+
+    [activities.options.choice]
+    kanji = "会計してから試着します。"
+    hiragana = "かいけいしてからしちゃくします。"
+    romaji = "kaikeishitekarashichakushimasu."
+    english = "I will try it on after paying."
+
+  [[activities.options]]
+  id = "n4-04-checkout-after-fitting-choice-distractor-2"
+  isCorrect = false
+  feedback = "This says you will leave after trying it on, not pay."
+
+    [activities.options.choice]
+    kanji = "試着してから出口へ行きます。"
+    hiragana = "しちゃくしてからでぐちへいきます。"
+    romaji = "shichakushitekaradeguchi e ikimasu."
+    english = "I will go to the exit after trying it on."
+
+[[activities]]
+id = "n4-04-apparel-reading"
+type = "reading_matrix"
+prompt = "Read the fitting room exchange and answer the detail question."
+
+  [[activities.passage]]
+  kanji = "客は黒いジャケットのMサイズを試着してみました。"
+  hiragana = "きゃくはくろいジャケットのエムサイズをしちゃくしてみました。"
+  romaji = "kyaku wa kuroijaketto no emusaizu o shichakushitemimashita."
+  english = "The customer tried on the black jacket in medium size."
+
+  [[activities.passage]]
+  kanji = "少し小さかったので、店員は大きいサイズのほうがいいと言いました。"
+  hiragana = "すこしちいさかったので、てんいんはおおきいサイズのほうがいいといいました。"
+  romaji = "sukoshichiisakatta no de, ten'in wa ookiisaizu no hougaiitoiimashita."
+  english = "Because it was a little small, the clerk said the larger size was better."
+
+  [[activities.passage]]
+  kanji = "客は色違いも見てから会計へ行きます。"
+  hiragana = "きゃくはいろちがいもみてからかいけいへいきます。"
+  romaji = "kyaku wa irochigaimomitekarakaikei e ikimasu."
+  english = "The customer will also look at another color before going to checkout."
+
+  [[activities.questions]]
+  id = "n4-04-apparel-reading-question"
+  prompt = "What advice did the clerk give?"
+
+    [activities.questions.line]
+    kanji = "店員はどのサイズのほうがいいと言いましたか。"
+    hiragana = "てんいんはどのサイズのほうがいいといいましたか。"
+    romaji = "ten'in wa donosaizu no hougaiitoiimashitaka."
+    english = "Which size did the clerk say was better?"
+
+    [[activities.questions.options]]
+    id = "n4-04-apparel-reading-question-correct"
+    isCorrect = true
+    feedback = "Correct. The clerk recommended the larger size."
+
+      [activities.questions.options.choice]
+      kanji = "大きいサイズのほうがいいです。"
+      hiragana = "おおきいサイズのほうがいいです。"
+      romaji = "ookiisaizu no hougaiidesu."
+      english = "The larger size is better."
+
+    [[activities.questions.options]]
+    id = "n4-04-apparel-reading-question-distractor-1"
+    isCorrect = false
+    feedback = "The medium size was too small."
+
+      [activities.questions.options.choice]
+      kanji = "Mサイズのほうがいいです。"
+      hiragana = "エムサイズのほうがいいです。"
+      romaji = "emusaizu no hougaiidesu."
+      english = "The medium size is better."
+
+    [[activities.questions.options]]
+    id = "n4-04-apparel-reading-question-distractor-2"
+    isCorrect = false
+    feedback = "The passage mentions color variants, but the advice was about size."
+
+      [activities.questions.options.choice]
+      kanji = "色違いのほうがいいです。"
+      hiragana = "いろちがいのほうがいいです。"
+      romaji = "irochigai no hougaiidesu."
+      english = "Another color is better."
+
+[[activities]]
+id = "n4-04-fitting-room-dialogue"
+type = "dialogue_branch"
+prompt = "Choose natural responses in a clothing store fitting room exchange."
+openingNodeId = "n4-04-fitting-room-dialogue-start"
+
+  [[activities.nodes]]
+  id = "n4-04-fitting-room-dialogue-start"
+  speaker = ""
+
+    [activities.nodes.line]
+    kanji = "ご試着なさいますか。"
+    hiragana = "ごしちゃくなさいますか。"
+    romaji = "goshichakunasaimasuka."
+    english = "Would you like to try it on?"
+
+    [[activities.nodes.choices]]
+    id = "n4-04-fitting-room-dialogue-start-correct"
+    feedback = ""
+    nextNodeId = "n4-04-fitting-room-dialogue-size"
+
+      [activities.nodes.choices.response]
+      kanji = "はい、このジャケットを試着してみます。"
+      hiragana = "はい、このジャケットをしちゃくしてみます。"
+      romaji = "hai, kono jaketto o shichakushitemimasu."
+      english = "Yes, I will try on this jacket."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+    [[activities.nodes.choices]]
+    id = "n4-04-fitting-room-dialogue-start-impostor"
+    feedback = ""
+    nextNodeId = "n4-04-fitting-room-dialogue-size"
+
+      [activities.nodes.choices.response]
+      kanji = "はい、このジャケットを置き忘れてしまいました。"
+      hiragana = "はい、このジャケットをおきわすれてしまいました。"
+      romaji = "hai, kono jaketto o okiwasureteshimaimashita."
+      english = "Yes, I unfortunately left this jacket behind."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+  [[activities.nodes]]
+  id = "n4-04-fitting-room-dialogue-size"
+  speaker = ""
+
+    [activities.nodes.line]
+    kanji = "サイズはいかがですか。"
+    hiragana = "サイズはいかがですか。"
+    romaji = "saizu wa ikagadesuka."
+    english = "How is the size?"
+
+    [[activities.nodes.choices]]
+    id = "n4-04-fitting-room-dialogue-size-correct"
+    feedback = ""
+
+      [activities.nodes.choices.response]
+      kanji = "少し小さいので、大きいサイズのほうがいいです。"
+      hiragana = "すこしちいさいので、おおきいサイズのほうがいいです。"
+      romaji = "sukoshichiisai no de, ookiisaizu no hougaiidesu."
+      english = "It is a little small, so the larger size is better."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+    [[activities.nodes.choices]]
+    id = "n4-04-fitting-room-dialogue-size-impostor"
+    feedback = ""
+
+      [activities.nodes.choices.response]
+      kanji = "少し小さいので、小さいサイズのほうがいいです。"
+      hiragana = "すこしちいさいので、ちいさいサイズのほうがいいです。"
+      romaji = "sukoshichiisai no de, chiisaisaizu no hougaiidesu."
+      english = "It is a little small, so the smaller size is better."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
 [[grammarDetails]]
 pattern = "～てみます"
 meaning = "Try doing something."

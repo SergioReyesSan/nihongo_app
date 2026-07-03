@@ -516,6 +516,687 @@ prompt = "Choose the correct comparison for Nara and Kyoto."
   romaji = "kyoutoyorinara no hougachikaidesu."
   english = "Nara is closer than Kyoto."
 
+[[activities]]
+id = "n4-05-hotel-distance-builder"
+type = "sentence_builder"
+prompt = "Build_ Compared with that hotel, this hotel is closer to the station."
+solutionTokenIds = [
+  "n4-05-hotel-distance-1",
+  "n4-05-hotel-distance-2",
+  "n4-05-hotel-distance-3",
+  "n4-05-hotel-distance-4"
+]
+feedback = "Correct. あのホテルより marks the comparison point."
+
+  [activities.target]
+  kanji = "あのホテルよりこのホテルのほうが駅に近いです。"
+  hiragana = "あのホテルよりこのホテルのほうがえきにちかいです。"
+  romaji = "ano hoteruyorikonohoteru no hougaekinichikaidesu."
+  english = "Compared with that hotel, this hotel is closer to the station."
+
+  [[activities.tokens]]
+  id = "n4-05-hotel-distance-1"
+
+    [activities.tokens.line]
+    kanji = "あのホテルより"
+    hiragana = "あのホテルより"
+    romaji = "ano hoteruyori"
+    english = "than that hotel"
+
+  [[activities.tokens]]
+  id = "n4-05-hotel-distance-2"
+
+    [activities.tokens.line]
+    kanji = "このホテルのほうが"
+    hiragana = "このホテルのほうが"
+    romaji = "kono hoteru no houga"
+    english = "this hotel"
+
+  [[activities.tokens]]
+  id = "n4-05-hotel-distance-3"
+
+    [activities.tokens.line]
+    kanji = "駅に"
+    hiragana = "えきに"
+    romaji = "ekini"
+    english = "to the station"
+
+  [[activities.tokens]]
+  id = "n4-05-hotel-distance-4"
+
+    [activities.tokens.line]
+    kanji = "近いです。"
+    hiragana = "ちかいです。"
+    romaji = "chikaidesu."
+    english = "is close"
+
+  [[activities.tokens]]
+  id = "n4-05-hotel-distance-x"
+
+    [activities.tokens.line]
+    kanji = "遠いです。"
+    hiragana = "とおいです。"
+    romaji = "tooidesu."
+    english = "is far"
+
+[[activities]]
+id = "n4-05-camera-price-builder"
+type = "sentence_builder"
+prompt = "Build_ This camera is cheaper than that camera, but that one is newer."
+solutionTokenIds = [
+  "n4-05-camera-price-1",
+  "n4-05-camera-price-2",
+  "n4-05-camera-price-3",
+  "n4-05-camera-price-4"
+]
+feedback = "Good. The sentence compares price first and then adds a contrasting detail."
+
+  [activities.target]
+  kanji = "このカメラはあのカメラより安いですが、あちらのほうが新しいです。"
+  hiragana = "このカメラはあのカメラよりやすいですが、あちらのほうがあたらしいです。"
+  romaji = "kono kamera wa anokamerayoriyasuidesuga, achira no hougaatarashiidesu."
+  english = "This camera is cheaper than that camera, but that one is newer."
+
+  [[activities.tokens]]
+  id = "n4-05-camera-price-1"
+
+    [activities.tokens.line]
+    kanji = "このカメラは"
+    hiragana = "このカメラは"
+    romaji = "kono kamera wa"
+    english = "this camera"
+
+  [[activities.tokens]]
+  id = "n4-05-camera-price-2"
+
+    [activities.tokens.line]
+    kanji = "あのカメラより安いですが、"
+    hiragana = "あのカメラよりやすいですが、"
+    romaji = "ano kamerayoriyasuidesuga,"
+    english = "is cheaper than that camera, but"
+
+  [[activities.tokens]]
+  id = "n4-05-camera-price-3"
+
+    [activities.tokens.line]
+    kanji = "あちらのほうが"
+    hiragana = "あちらのほうが"
+    romaji = "achira no houga"
+    english = "that one"
+
+  [[activities.tokens]]
+  id = "n4-05-camera-price-4"
+
+    [activities.tokens.line]
+    kanji = "新しいです。"
+    hiragana = "あたらしいです。"
+    romaji = "atarashiidesu."
+    english = "is newer"
+
+  [[activities.tokens]]
+  id = "n4-05-camera-price-x"
+
+    [activities.tokens.line]
+    kanji = "古いです。"
+    hiragana = "ふるいです。"
+    romaji = "furuidesu."
+    english = "is older"
+
+[[activities]]
+id = "n4-05-travel-plan-builder"
+type = "sentence_builder"
+prompt = "Build_ For tomorrow, going by train is more convenient than going by bus."
+solutionTokenIds = [
+  "n4-05-travel-plan-1",
+  "n4-05-travel-plan-2",
+  "n4-05-travel-plan-3"
+]
+feedback = "Correct. バスで行くより sets the less convenient comparison."
+
+  [activities.target]
+  kanji = "明日はバスで行くより電車で行くほうが便利です。"
+  hiragana = "あしたはバスでいくよりでんしゃでいくほうがべんりです。"
+  romaji = "ashita wa basudeikuyoridenshadeikuhougabenridesu."
+  english = "For tomorrow, going by train is more convenient than going by bus."
+
+  [[activities.tokens]]
+  id = "n4-05-travel-plan-1"
+
+    [activities.tokens.line]
+    kanji = "明日は"
+    hiragana = "あしたは"
+    romaji = "ashita wa"
+    english = "for tomorrow"
+
+  [[activities.tokens]]
+  id = "n4-05-travel-plan-2"
+
+    [activities.tokens.line]
+    kanji = "バスで行くより"
+    hiragana = "バスでいくより"
+    romaji = "basudeikuyori"
+    english = "than going by bus"
+
+  [[activities.tokens]]
+  id = "n4-05-travel-plan-3"
+
+    [activities.tokens.line]
+    kanji = "電車で行くほうが便利です。"
+    hiragana = "でんしゃでいくほうがべんりです。"
+    romaji = "denshadeikuhougabenridesu."
+    english = "going by train is more convenient"
+
+  [[activities.tokens]]
+  id = "n4-05-travel-plan-x"
+
+    [activities.tokens.line]
+    kanji = "電車で行くより"
+    hiragana = "でんしゃでいくより"
+    romaji = "denshadeikuyori"
+    english = "than going by train"
+
+[[activities]]
+id = "n4-05-lunch-choice-builder"
+type = "sentence_builder"
+prompt = "Build_ I prefer the quiet restaurant over the cheap restaurant."
+solutionTokenIds = [
+  "n4-05-lunch-choice-1",
+  "n4-05-lunch-choice-2",
+  "n4-05-lunch-choice-3"
+]
+feedback = "Nice. This compares two criteria and chooses quietness."
+
+  [activities.target]
+  kanji = "安い店より静かな店のほうが好きです。"
+  hiragana = "やすいみせよりしずかなみせのほうがすきです。"
+  romaji = "yasuimiseyorishizukanamise no hougasukidesu."
+  english = "I prefer the quiet restaurant over the cheap restaurant."
+
+  [[activities.tokens]]
+  id = "n4-05-lunch-choice-1"
+
+    [activities.tokens.line]
+    kanji = "安い店より"
+    hiragana = "やすいみせより"
+    romaji = "yasuimiseyori"
+    english = "than the cheap restaurant"
+
+  [[activities.tokens]]
+  id = "n4-05-lunch-choice-2"
+
+    [activities.tokens.line]
+    kanji = "静かな店のほうが"
+    hiragana = "しずかなみせのほうが"
+    romaji = "shizukanamise no houga"
+    english = "the quiet restaurant"
+
+  [[activities.tokens]]
+  id = "n4-05-lunch-choice-3"
+
+    [activities.tokens.line]
+    kanji = "好きです。"
+    hiragana = "すきです。"
+    romaji = "sukidesu."
+    english = "is preferred"
+
+  [[activities.tokens]]
+  id = "n4-05-lunch-choice-x"
+
+    [activities.tokens.line]
+    kanji = "にぎやかな店のほうが"
+    hiragana = "にぎやかなみせのほうが"
+    romaji = "nigiyakanamise no houga"
+    english = "the lively restaurant"
+
+[[activities]]
+id = "n4-05-yori-expanded-particle"
+type = "particle_sniper"
+prompt = "Choose the comparison particle for comparing two hotels."
+
+  [activities.target]
+  kanji = "あのホテルよりこのホテルのほうが便利です。"
+  hiragana = "あのホテルよりこのホテルのほうがべんりです。"
+  romaji = "ano hoteruyorikonohoteru no hougabenridesu."
+  english = "This hotel is more convenient than that hotel."
+
+  [activities.beforeGap]
+  kanji = "あのホテル"
+  hiragana = "あのホテル"
+  romaji = "ano hoteru"
+  english = "that hotel"
+
+  [activities.afterGap]
+  kanji = "このホテルのほうが便利です。"
+  hiragana = "このホテルのほうがべんりです。"
+  romaji = "kono hoteru no hougabenridesu."
+  english = "this hotel is more convenient"
+
+  [[activities.choices]]
+  id = "n4-05-yori-expanded-particle-choice-0"
+  particle = "より"
+  romaji = "yori"
+  isCorrect = true
+  explanation = "より marks the point being compared against."
+  feedback = "Correct. あのホテル is the comparison point."
+
+  [[activities.choices]]
+  id = "n4-05-yori-expanded-particle-choice-1"
+  particle = "まで"
+  romaji = "made"
+  isCorrect = false
+  explanation = "まで marks an endpoint, not a comparison point."
+  feedback = "This would sound like until that hotel."
+
+  [[activities.choices]]
+  id = "n4-05-yori-expanded-particle-choice-2"
+  particle = "から"
+  romaji = "kara"
+  isCorrect = false
+  explanation = "から marks a starting point, not the comparison standard here."
+  feedback = "Use より for than."
+
+[[activities]]
+id = "n4-05-hou-ga-particle"
+type = "particle_sniper"
+prompt = "Choose the particle after ほう in a comparison sentence."
+
+  [activities.target]
+  kanji = "電車のほうが便利です。"
+  hiragana = "でんしゃのほうがべんりです。"
+  romaji = "densha no hougabenridesu."
+  english = "The train option is more convenient."
+
+  [activities.beforeGap]
+  kanji = "電車のほう"
+  hiragana = "でんしゃのほう"
+  romaji = "densha no hou"
+  english = "the train option"
+
+  [activities.afterGap]
+  kanji = "便利です。"
+  hiragana = "べんりです。"
+  romaji = "benridesu."
+  english = "is convenient"
+
+  [[activities.choices]]
+  id = "n4-05-hou-ga-particle-choice-0"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = true
+  explanation = "が marks the preferred or stronger side with のほう."
+  feedback = "Correct. のほうが is the standard comparison pattern."
+
+  [[activities.choices]]
+  id = "n4-05-hou-ga-particle-choice-1"
+  particle = "を"
+  romaji = "o"
+  isCorrect = false
+  explanation = "を marks a direct object, but this is a comparison statement."
+  feedback = "Use が after のほう."
+
+  [[activities.choices]]
+  id = "n4-05-hou-ga-particle-choice-2"
+  particle = "で"
+  romaji = "de"
+  isCorrect = false
+  explanation = "で marks a place or means, not the comparison side."
+  feedback = "The set phrase is のほうが."
+
+[[activities]]
+id = "n4-05-station-ni-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for saying one hotel is closer to the station."
+
+  [activities.target]
+  kanji = "このホテルのほうが駅に近いです。"
+  hiragana = "このホテルのほうがえきにちかいです。"
+  romaji = "kono hoteru no hougaekinichikaidesu."
+  english = "This hotel is closer to the station."
+
+  [activities.beforeGap]
+  kanji = "駅"
+  hiragana = "えき"
+  romaji = "eki"
+  english = "station"
+
+  [activities.afterGap]
+  kanji = "近いです。"
+  hiragana = "ちかいです。"
+  romaji = "chikaidesu."
+  english = "is close"
+
+  [[activities.choices]]
+  id = "n4-05-station-ni-particle-choice-0"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = true
+  explanation = "に marks the point something is close to."
+  feedback = "Correct. 駅に近い is the natural pattern."
+
+  [[activities.choices]]
+  id = "n4-05-station-ni-particle-choice-1"
+  particle = "を"
+  romaji = "o"
+  isCorrect = false
+  explanation = "を marks a direct object, but close to uses に."
+  feedback = "Use に with 近い."
+
+  [[activities.choices]]
+  id = "n4-05-station-ni-particle-choice-2"
+  particle = "で"
+  romaji = "de"
+  isCorrect = false
+  explanation = "で marks action location, but 近い describes relation to a point."
+  feedback = "The station is the reference point."
+
+[[activities]]
+id = "n4-05-camera-choice"
+type = "multiple_choice"
+prompt = "Choose the sentence that says this camera is cheaper but the other is newer."
+
+  [[activities.options]]
+  id = "n4-05-camera-choice-correct"
+  isCorrect = true
+  feedback = "Correct. It compares price first and newness second."
+
+    [activities.options.choice]
+    kanji = "このカメラはあのカメラより安いですが、あちらのほうが新しいです。"
+    hiragana = "このカメラはあのカメラよりやすいですが、あちらのほうがあたらしいです。"
+    romaji = "kono kamera wa anokamerayoriyasuidesuga, achira no hougaatarashiidesu."
+    english = "This camera is cheaper than that camera, but that one is newer."
+
+  [[activities.options]]
+  id = "n4-05-camera-choice-distractor-1"
+  isCorrect = false
+  feedback = "This says this camera is newer, which reverses the second detail."
+
+    [activities.options.choice]
+    kanji = "このカメラはあのカメラより安くて、こちらのほうが新しいです。"
+    hiragana = "このカメラはあのカメラよりやすくて、こちらのほうがあたらしいです。"
+    romaji = "kono kamera wa anokamerayoriyasukute, kochira no hougaatarashiidesu."
+    english = "This camera is cheaper than that camera, and this one is newer."
+
+  [[activities.options]]
+  id = "n4-05-camera-choice-distractor-2"
+  isCorrect = false
+  feedback = "This says that camera is cheaper, which reverses the price comparison."
+
+    [activities.options.choice]
+    kanji = "このカメラよりあのカメラのほうが安いですが、あちらのほうが新しいです。"
+    hiragana = "このカメラよりあのカメラのほうがやすいですが、あちらのほうがあたらしいです。"
+    romaji = "kono kamerayorianokamera no hougayasuidesuga, achira no hougaatarashiidesu."
+    english = "That camera is cheaper than this camera, but that one is newer."
+
+[[activities]]
+id = "n4-05-hotel-distance-choice"
+type = "multiple_choice"
+prompt = "Choose the option that favors the hotel closer to the station."
+
+  [[activities.options]]
+  id = "n4-05-hotel-distance-choice-correct"
+  isCorrect = true
+  feedback = "Correct. This hotel is chosen because it is closer to the station."
+
+    [activities.options.choice]
+    kanji = "あのホテルよりこのホテルのほうが駅に近いです。"
+    hiragana = "あのホテルよりこのホテルのほうがえきにちかいです。"
+    romaji = "ano hoteruyorikonohoteru no hougaekinichikaidesu."
+    english = "This hotel is closer to the station than that hotel."
+
+  [[activities.options]]
+  id = "n4-05-hotel-distance-choice-distractor-1"
+  isCorrect = false
+  feedback = "This chooses the other hotel."
+
+    [activities.options.choice]
+    kanji = "このホテルよりあのホテルのほうが駅に近いです。"
+    hiragana = "このホテルよりあのホテルのほうがえきにちかいです。"
+    romaji = "kono hoteruyorianohoteru no hougaekinichikaidesu."
+    english = "That hotel is closer to the station than this hotel."
+
+  [[activities.options]]
+  id = "n4-05-hotel-distance-choice-distractor-2"
+  isCorrect = false
+  feedback = "This says this hotel is farther from the station."
+
+    [activities.options.choice]
+    kanji = "あのホテルよりこのホテルのほうが駅から遠いです。"
+    hiragana = "あのホテルよりこのホテルのほうがえきからとおいです。"
+    romaji = "ano hoteruyorikonohoteru no hougaekikaratooidesu."
+    english = "This hotel is farther from the station than that hotel."
+
+  [activities.listeningCue]
+  kanji = "あのホテルよりこのホテルのほうが駅に近いです。"
+  hiragana = "あのホテルよりこのホテルのほうがえきにちかいです。"
+  romaji = "ano hoteruyorikonohoteru no hougaekinichikaidesu."
+  english = "This hotel is closer to the station than that hotel."
+
+[[activities]]
+id = "n4-05-transport-convenience-choice"
+type = "multiple_choice"
+prompt = "Choose the sentence that says train travel is more convenient tomorrow."
+
+  [[activities.options]]
+  id = "n4-05-transport-convenience-choice-correct"
+  isCorrect = true
+  feedback = "Correct. 電車で行くほうが便利です chooses train travel."
+
+    [activities.options.choice]
+    kanji = "明日はバスで行くより電車で行くほうが便利です。"
+    hiragana = "あしたはバスでいくよりでんしゃでいくほうがべんりです。"
+    romaji = "ashita wa basudeikuyoridenshadeikuhougabenridesu."
+    english = "Tomorrow, going by train is more convenient than going by bus."
+
+  [[activities.options]]
+  id = "n4-05-transport-convenience-choice-distractor-1"
+  isCorrect = false
+  feedback = "This says bus travel is more convenient."
+
+    [activities.options.choice]
+    kanji = "明日は電車で行くよりバスで行くほうが便利です。"
+    hiragana = "あしたはでんしゃでいくよりバスでいくほうがべんりです。"
+    romaji = "ashita wa denshadeikuyoribasudeikuhougabenridesu."
+    english = "Tomorrow, going by bus is more convenient than going by train."
+
+  [[activities.options]]
+  id = "n4-05-transport-convenience-choice-distractor-2"
+  isCorrect = false
+  feedback = "This compares price, not convenience."
+
+    [activities.options.choice]
+    kanji = "明日はバスで行くほうが安いです。"
+    hiragana = "あしたはバスでいくほうがやすいです。"
+    romaji = "ashita wa basudeikuhougayasuidesu."
+    english = "Tomorrow, going by bus is cheaper."
+
+[[activities]]
+id = "n4-05-quiet-restaurant-choice"
+type = "multiple_choice"
+prompt = "Choose the preference for a quiet restaurant over a cheap one."
+
+  [[activities.options]]
+  id = "n4-05-quiet-restaurant-choice-correct"
+  isCorrect = true
+  feedback = "Correct. It prefers quietness over low price."
+
+    [activities.options.choice]
+    kanji = "安い店より静かな店のほうが好きです。"
+    hiragana = "やすいみせよりしずかなみせのほうがすきです。"
+    romaji = "yasuimiseyorishizukanamise no hougasukidesu."
+    english = "I prefer the quiet restaurant over the cheap restaurant."
+
+  [[activities.options]]
+  id = "n4-05-quiet-restaurant-choice-distractor-1"
+  isCorrect = false
+  feedback = "This prefers the cheap restaurant."
+
+    [activities.options.choice]
+    kanji = "静かな店より安い店のほうが好きです。"
+    hiragana = "しずかなみせよりやすいみせのほうがすきです。"
+    romaji = "shizukanamiseyoriyasuimise no hougasukidesu."
+    english = "I prefer the cheap restaurant over the quiet restaurant."
+
+  [[activities.options]]
+  id = "n4-05-quiet-restaurant-choice-distractor-2"
+  isCorrect = false
+  feedback = "This chooses liveliness, not quietness."
+
+    [activities.options.choice]
+    kanji = "安い店よりにぎやかな店のほうが好きです。"
+    hiragana = "やすいみせよりにぎやかなみせのほうがすきです。"
+    romaji = "yasuimiseyorinigiyakanamise no hougasukidesu."
+    english = "I prefer the lively restaurant over the cheap restaurant."
+
+[[activities]]
+id = "n4-05-comparison-reading"
+type = "reading_matrix"
+prompt = "Read the comparison notes and answer the decision question."
+
+  [[activities.passage]]
+  kanji = "Aホテルは安いですが、駅から少し遠いです。"
+  hiragana = "エーホテルはやすいですが、えきからすこしとおいです。"
+  romaji = "eーhoteru wa yasuidesuga, ekikarasukoshitooidesu."
+  english = "Hotel A is cheap, but it is a little far from the station."
+
+  [[activities.passage]]
+  kanji = "BホテルはAホテルより高いですが、駅に近くて便利です。"
+  hiragana = "ビーホテルはエーホテルよりたかいですが、えきにちかくてべんりです。"
+  romaji = "biーhoteru wa eーhoteruyoritakaidesuga, ekinichikakutebenridesu."
+  english = "Hotel B is more expensive than Hotel A, but it is close to the station and convenient."
+
+  [[activities.passage]]
+  kanji = "荷物が多いので、Bホテルのほうがいいです。"
+  hiragana = "にもつがおおいので、ビーホテルのほうがいいです。"
+  romaji = "nimotsugaooi no de, biーhoteru no hougaiidesu."
+  english = "Because there is a lot of luggage, Hotel B is better."
+
+  [[activities.questions]]
+  id = "n4-05-comparison-reading-question"
+  prompt = "Why is Hotel B better?"
+
+    [activities.questions.line]
+    kanji = "どうしてBホテルのほうがいいですか。"
+    hiragana = "どうしてビーホテルのほうがいいですか。"
+    romaji = "doushitebiーhoteru no hougaiidesuka."
+    english = "Why is Hotel B better?"
+
+    [[activities.questions.options]]
+    id = "n4-05-comparison-reading-question-correct"
+    isCorrect = true
+    feedback = "Correct. Hotel B is close to the station and convenient."
+
+      [activities.questions.options.choice]
+      kanji = "駅に近くて便利だからです。"
+      hiragana = "えきにちかくてべんりだからです。"
+      romaji = "ekinichikakutebenridakaradesu."
+      english = "Because it is close to the station and convenient."
+
+    [[activities.questions.options]]
+    id = "n4-05-comparison-reading-question-distractor-1"
+    isCorrect = false
+    feedback = "Hotel A is the cheaper hotel."
+
+      [activities.questions.options.choice]
+      kanji = "Aホテルより安いからです。"
+      hiragana = "エーホテルよりやすいからです。"
+      romaji = "eーhoteruyoriyasuikaradesu."
+      english = "Because it is cheaper than Hotel A."
+
+    [[activities.questions.options]]
+    id = "n4-05-comparison-reading-question-distractor-2"
+    isCorrect = false
+    feedback = "The passage says Hotel A is farther from the station."
+
+      [activities.questions.options.choice]
+      kanji = "駅から遠いからです。"
+      hiragana = "えきからとおいからです。"
+      romaji = "ekikaratooikaradesu."
+      english = "Because it is far from the station."
+
+[[activities]]
+id = "n4-05-choice-dialogue"
+type = "dialogue_branch"
+prompt = "Choose natural comparison responses while deciding between two options."
+openingNodeId = "n4-05-choice-dialogue-start"
+
+  [[activities.nodes]]
+  id = "n4-05-choice-dialogue-start"
+  speaker = ""
+
+    [activities.nodes.line]
+    kanji = "AホテルとBホテル、どちらがいいですか。"
+    hiragana = "エーホテルとビーホテル、どちらがいいですか。"
+    romaji = "eーhoterutobiーhoteru, dochiragaiidesuka."
+    english = "Hotel A or Hotel B, which is better?"
+
+    [[activities.nodes.choices]]
+    id = "n4-05-choice-dialogue-start-correct"
+    feedback = ""
+    nextNodeId = "n4-05-choice-dialogue-reason"
+
+      [activities.nodes.choices.response]
+      kanji = "AホテルよりBホテルのほうが便利です。"
+      hiragana = "エーホテルよりビーホテルのほうがべんりです。"
+      romaji = "eーhoteruyoribiーhoteru no hougabenridesu."
+      english = "Hotel B is more convenient than Hotel A."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+    [[activities.nodes.choices]]
+    id = "n4-05-choice-dialogue-start-impostor"
+    feedback = ""
+    nextNodeId = "n4-05-choice-dialogue-reason"
+
+      [activities.nodes.choices.response]
+      kanji = "BホテルよりAホテルのほうが便利です。"
+      hiragana = "ビーホテルよりエーホテルのほうがべんりです。"
+      romaji = "biーhoteruyorieーhoteru no hougabenridesu."
+      english = "Hotel A is more convenient than Hotel B."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+  [[activities.nodes]]
+  id = "n4-05-choice-dialogue-reason"
+  speaker = ""
+
+    [activities.nodes.line]
+    kanji = "どうしてですか。"
+    hiragana = "どうしてですか。"
+    romaji = "doushitedesuka."
+    english = "Why?"
+
+    [[activities.nodes.choices]]
+    id = "n4-05-choice-dialogue-reason-correct"
+    feedback = ""
+
+      [activities.nodes.choices.response]
+      kanji = "駅に近いので、荷物が多いときはBホテルのほうがいいです。"
+      hiragana = "えきにちかいので、にもつがおおいときはビーホテルのほうがいいです。"
+      romaji = "ekinichikai no de, nimotsugaooitoki wa biーhoteru no hougaiidesu."
+      english = "Because it is close to the station, Hotel B is better when we have a lot of luggage."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+    [[activities.nodes.choices]]
+    id = "n4-05-choice-dialogue-reason-impostor"
+    feedback = ""
+
+      [activities.nodes.choices.response]
+      kanji = "駅から遠いので、Bホテルのほうが便利です。"
+      hiragana = "えきからとおいので、ビーホテルのほうがべんりです。"
+      romaji = "ekikaratooi no de, biーhoteru no hougabenridesu."
+      english = "Because it is far from the station, Hotel B is more convenient."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
 [[grammarDetails]]
 pattern = "～より～のほうがいい"
 meaning = "B is better than A."

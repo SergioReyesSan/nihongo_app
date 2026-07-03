@@ -257,6 +257,731 @@ openingNodeId = "n4-dialogue-node-1"
     romaji = "sumimasen, yokuwakarimasen."
     english = "I'm sorry, I don't quite understand."
 
+[[activities]]
+id = "n4-02-before-checkin-luggage-builder"
+type = "sentence_builder"
+prompt = "Build_ May I leave two suitcases before check in?"
+solutionTokenIds = [
+  "n4-02-before-checkin-luggage-1",
+  "n4-02-before-checkin-luggage-2",
+  "n4-02-before-checkin-luggage-3",
+  "n4-02-before-checkin-luggage-4"
+]
+feedback = "Correct. The sentence uses 前に for timing and てもいいですか for permission."
+
+  [activities.target]
+  kanji = "チェックインの前にスーツケースを二つ預けてもいいですか。"
+  hiragana = "ちぇっくいんのまえにスーツケースをふたつあずけてもいいですか。"
+  romaji = "chekkuin no maenisuーtsukeーsu o futatsuazuketemoiidesuka."
+  english = "May I leave two suitcases before check-in?"
+
+  [[activities.tokens]]
+  id = "n4-02-before-checkin-luggage-1"
+
+    [activities.tokens.line]
+    kanji = "チェックインの前に"
+    hiragana = "ちぇっくいんのまえに"
+    romaji = "chekkuin no maeni"
+    english = "before check-in"
+
+  [[activities.tokens]]
+  id = "n4-02-before-checkin-luggage-2"
+
+    [activities.tokens.line]
+    kanji = "スーツケースを二つ"
+    hiragana = "スーツケースをふたつ"
+    romaji = "suーtsukeーsu o futatsu"
+    english = "two suitcases"
+
+  [[activities.tokens]]
+  id = "n4-02-before-checkin-luggage-3"
+
+    [activities.tokens.line]
+    kanji = "預けても"
+    hiragana = "あずけても"
+    romaji = "azuketemo"
+    english = "even if I leave"
+
+  [[activities.tokens]]
+  id = "n4-02-before-checkin-luggage-4"
+
+    [activities.tokens.line]
+    kanji = "いいですか。"
+    hiragana = "いいですか。"
+    romaji = "iidesuka."
+    english = "is it okay"
+
+  [[activities.tokens]]
+  id = "n4-02-before-checkin-luggage-x"
+
+    [activities.tokens.line]
+    kanji = "預けてはいけません。"
+    hiragana = "あずけてはいけません。"
+    romaji = "azukete wa ikemasen."
+    english = "must not leave"
+
+[[activities]]
+id = "n4-02-breakfast-key-builder"
+type = "sentence_builder"
+prompt = "Build_ Please bring your room key when you go to breakfast."
+solutionTokenIds = [
+  "n4-02-breakfast-key-1",
+  "n4-02-breakfast-key-2",
+  "n4-02-breakfast-key-3"
+]
+feedback = "Good. 朝食のときは sets the hotel breakfast situation."
+
+  [activities.target]
+  kanji = "朝食のときは部屋の鍵を持ってきてください。"
+  hiragana = "ちょうしょくのときはへやのかぎをもってきてください。"
+  romaji = "choushoku no toki wa e ya no kagi o mottekitekudasai."
+  english = "Please bring your room key when you go to breakfast."
+
+  [[activities.tokens]]
+  id = "n4-02-breakfast-key-1"
+
+    [activities.tokens.line]
+    kanji = "朝食のときは"
+    hiragana = "ちょうしょくのときは"
+    romaji = "choushoku no toki wa"
+    english = "at breakfast time"
+
+  [[activities.tokens]]
+  id = "n4-02-breakfast-key-2"
+
+    [activities.tokens.line]
+    kanji = "部屋の鍵を"
+    hiragana = "へやのかぎを"
+    romaji = "heya no kagi o"
+    english = "your room key"
+
+  [[activities.tokens]]
+  id = "n4-02-breakfast-key-3"
+
+    [activities.tokens.line]
+    kanji = "持ってきてください。"
+    hiragana = "もってきてください。"
+    romaji = "mottekitekudasai."
+    english = "please bring"
+
+  [[activities.tokens]]
+  id = "n4-02-breakfast-key-x"
+
+    [activities.tokens.line]
+    kanji = "置いてきてください。"
+    hiragana = "おいてきてください。"
+    romaji = "oitekitekudasai."
+    english = "please leave behind"
+
+[[activities]]
+id = "n4-02-bath-photo-rule-builder"
+type = "sentence_builder"
+prompt = "Build_ You must not take photos in the public bath."
+solutionTokenIds = [
+  "n4-02-bath-photo-rule-1",
+  "n4-02-bath-photo-rule-2",
+  "n4-02-bath-photo-rule-3"
+]
+feedback = "Correct. てはいけません expresses a rule against the action."
+
+  [activities.target]
+  kanji = "大浴場で写真を撮ってはいけません。"
+  hiragana = "だいよくじょうでしゃしんをとってはいけません。"
+  romaji = "daiyokujoudeshashin' o totte wa ikemasen."
+  english = "You must not take photos in the public bath."
+
+  [[activities.tokens]]
+  id = "n4-02-bath-photo-rule-1"
+
+    [activities.tokens.line]
+    kanji = "大浴場で"
+    hiragana = "だいよくじょうで"
+    romaji = "daiyokujoude"
+    english = "in the public bath"
+
+  [[activities.tokens]]
+  id = "n4-02-bath-photo-rule-2"
+
+    [activities.tokens.line]
+    kanji = "写真を撮っては"
+    hiragana = "しゃしんをとっては"
+    romaji = "shashin' o totte wa"
+    english = "taking photos"
+
+  [[activities.tokens]]
+  id = "n4-02-bath-photo-rule-3"
+
+    [activities.tokens.line]
+    kanji = "いけません。"
+    hiragana = "いけません。"
+    romaji = "ikemasen."
+    english = "is not allowed"
+
+  [[activities.tokens]]
+  id = "n4-02-bath-photo-rule-x"
+
+    [activities.tokens.line]
+    kanji = "いいです。"
+    hiragana = "いいです。"
+    romaji = "iidesu."
+    english = "is okay"
+
+[[activities]]
+id = "n4-02-room-key-lost-builder"
+type = "sentence_builder"
+prompt = "Build_ If I lose the room key, I will go to the front desk."
+solutionTokenIds = [
+  "n4-02-room-key-lost-1",
+  "n4-02-room-key-lost-2",
+  "n4-02-room-key-lost-3"
+]
+feedback = "Nice. なくしたときは connects the problem with the action."
+
+  [activities.target]
+  kanji = "部屋の鍵をなくしたときはフロントへ行きます。"
+  hiragana = "へやのかぎをなくしたときはフロントへいきます。"
+  romaji = "heya no kagi o nakushitatoki wa furonto e ikimasu."
+  english = "If I lose the room key, I will go to the front desk."
+
+  [[activities.tokens]]
+  id = "n4-02-room-key-lost-1"
+
+    [activities.tokens.line]
+    kanji = "部屋の鍵をなくしたときは"
+    hiragana = "へやのかぎをなくしたときは"
+    romaji = "heya no kagi o nakushitatoki wa"
+    english = "when I lose the room key"
+
+  [[activities.tokens]]
+  id = "n4-02-room-key-lost-2"
+
+    [activities.tokens.line]
+    kanji = "フロントへ"
+    hiragana = "フロントへ"
+    romaji = "furonto e"
+    english = "to the front desk"
+
+  [[activities.tokens]]
+  id = "n4-02-room-key-lost-3"
+
+    [activities.tokens.line]
+    kanji = "行きます。"
+    hiragana = "いきます。"
+    romaji = "ikimasu."
+    english = "go"
+
+  [[activities.tokens]]
+  id = "n4-02-room-key-lost-x"
+
+    [activities.tokens.line]
+    kanji = "朝食へ"
+    hiragana = "ちょうしょくへ"
+    romaji = "choushoku e"
+    english = "to breakfast"
+
+[[activities]]
+id = "n4-02-early-room-permission-builder"
+type = "sentence_builder"
+prompt = "Build_ May I enter the room a little before three?"
+solutionTokenIds = [
+  "n4-02-early-room-permission-1",
+  "n4-02-early-room-permission-2",
+  "n4-02-early-room-permission-3"
+]
+feedback = "Correct. 入ってもいいですか asks permission to enter."
+
+  [activities.target]
+  kanji = "三時の少し前に部屋に入ってもいいですか。"
+  hiragana = "さんじのすこしまえにへやにはいってもいいですか。"
+  romaji = "sanji no sukoshimaeni e yani wa ittemoiidesuka."
+  english = "May I enter the room a little before three?"
+
+  [[activities.tokens]]
+  id = "n4-02-early-room-permission-1"
+
+    [activities.tokens.line]
+    kanji = "三時の少し前に"
+    hiragana = "さんじのすこしまえに"
+    romaji = "sanji no sukoshimaeni"
+    english = "a little before three"
+
+  [[activities.tokens]]
+  id = "n4-02-early-room-permission-2"
+
+    [activities.tokens.line]
+    kanji = "部屋に入っても"
+    hiragana = "へやにはいっても"
+    romaji = "heyani wa ittemo"
+    english = "enter the room"
+
+  [[activities.tokens]]
+  id = "n4-02-early-room-permission-3"
+
+    [activities.tokens.line]
+    kanji = "いいですか。"
+    hiragana = "いいですか。"
+    romaji = "iidesuka."
+    english = "is it okay"
+
+  [[activities.tokens]]
+  id = "n4-02-early-room-permission-x"
+
+    [activities.tokens.line]
+    kanji = "入ってはいけません。"
+    hiragana = "はいってはいけません。"
+    romaji = "haitte wa ikemasen."
+    english = "must not enter"
+
+[[activities]]
+id = "n4-02-luggage-o-expanded-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for leaving luggage at the front desk."
+
+  [activities.target]
+  kanji = "フロントで荷物を預けます。"
+  hiragana = "フロントでにもつをあずけます。"
+  romaji = "furontodenimotsu o azukemasu."
+  english = "I leave my luggage at the front desk."
+
+  [activities.beforeGap]
+  kanji = "荷物"
+  hiragana = "にもつ"
+  romaji = "nimotsu"
+  english = "luggage"
+
+  [activities.afterGap]
+  kanji = "預けます。"
+  hiragana = "あずけます。"
+  romaji = "azukemasu."
+  english = "leave with someone"
+
+  [[activities.choices]]
+  id = "n4-02-luggage-o-expanded-particle-choice-0"
+  particle = "を"
+  romaji = "o"
+  isCorrect = true
+  explanation = "を marks the luggage as what you leave."
+  feedback = "Correct. 荷物 is the direct object of 預けます."
+
+  [[activities.choices]]
+  id = "n4-02-luggage-o-expanded-particle-choice-1"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に can mark a destination or recipient, but not the luggage object here."
+  feedback = "The front desk could take に in another sentence, but 荷物 needs を."
+
+  [[activities.choices]]
+  id = "n4-02-luggage-o-expanded-particle-choice-2"
+  particle = "で"
+  romaji = "de"
+  isCorrect = false
+  explanation = "で marks where the action happens, not the item being left."
+  feedback = "フロントで already marks the place."
+
+[[activities]]
+id = "n4-02-front-de-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for doing check in at the front desk."
+
+  [activities.target]
+  kanji = "フロントでチェックインします。"
+  hiragana = "フロントでちぇっくいんします。"
+  romaji = "furontodechekkuinshimasu."
+  english = "I check in at the front desk."
+
+  [activities.beforeGap]
+  kanji = "フロント"
+  hiragana = "フロント"
+  romaji = "furonto"
+  english = "front desk"
+
+  [activities.afterGap]
+  kanji = "チェックインします。"
+  hiragana = "ちぇっくいんします。"
+  romaji = "chekkuinshimasu."
+  english = "check in"
+
+  [[activities.choices]]
+  id = "n4-02-front-de-particle-choice-0"
+  particle = "で"
+  romaji = "de"
+  isCorrect = true
+  explanation = "で marks the place where the check in action happens."
+  feedback = "Correct. The front desk is the action location."
+
+  [[activities.choices]]
+  id = "n4-02-front-de-particle-choice-1"
+  particle = "を"
+  romaji = "o"
+  isCorrect = false
+  explanation = "を would make the front desk the direct object."
+  feedback = "You are not checking in the front desk itself."
+
+  [[activities.choices]]
+  id = "n4-02-front-de-particle-choice-2"
+  particle = "へ"
+  romaji = "e"
+  isCorrect = false
+  explanation = "へ marks direction, but this sentence focuses on where the action occurs."
+  feedback = "Use へ for going to the front desk, not checking in there."
+
+[[activities]]
+id = "n4-02-room-ni-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for entering the room."
+
+  [activities.target]
+  kanji = "部屋に入ってもいいですか。"
+  hiragana = "へやにはいってもいいですか。"
+  romaji = "heyani wa ittemoiidesuka."
+  english = "May I enter the room?"
+
+  [activities.beforeGap]
+  kanji = "部屋"
+  hiragana = "へや"
+  romaji = "heya"
+  english = "room"
+
+  [activities.afterGap]
+  kanji = "入ってもいいですか。"
+  hiragana = "はいってもいいですか。"
+  romaji = "haittemoiidesuka."
+  english = "may I enter"
+
+  [[activities.choices]]
+  id = "n4-02-room-ni-particle-choice-0"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = true
+  explanation = "に marks the destination or point of entry."
+  feedback = "Correct. 部屋に入る is the natural pattern."
+
+  [[activities.choices]]
+  id = "n4-02-room-ni-particle-choice-1"
+  particle = "で"
+  romaji = "de"
+  isCorrect = false
+  explanation = "で marks where an action happens, but 入る points into a destination."
+  feedback = "For entering a room, use に."
+
+  [[activities.choices]]
+  id = "n4-02-room-ni-particle-choice-2"
+  particle = "を"
+  romaji = "o"
+  isCorrect = false
+  explanation = "を can mark paths with some movement verbs, but 部屋に入る is the target pattern here."
+  feedback = "This lesson is testing 部屋に入る."
+
+[[activities]]
+id = "n4-02-bath-de-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for a rule inside the public bath."
+
+  [activities.target]
+  kanji = "大浴場で走ってはいけません。"
+  hiragana = "だいよくじょうではしってはいけません。"
+  romaji = "daiyokujoude wa shitte wa ikemasen."
+  english = "You must not run in the public bath."
+
+  [activities.beforeGap]
+  kanji = "大浴場"
+  hiragana = "だいよくじょう"
+  romaji = "daiyokujou"
+  english = "public bath"
+
+  [activities.afterGap]
+  kanji = "走ってはいけません。"
+  hiragana = "はしってはいけません。"
+  romaji = "hashitte wa ikemasen."
+  english = "must not run"
+
+  [[activities.choices]]
+  id = "n4-02-bath-de-particle-choice-0"
+  particle = "で"
+  romaji = "de"
+  isCorrect = true
+  explanation = "で marks the place where the prohibited action happens."
+  feedback = "Correct. The rule applies to actions in the public bath."
+
+  [[activities.choices]]
+  id = "n4-02-bath-de-particle-choice-1"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に can mark location of existence or destination, but this is an action location."
+  feedback = "Running is an action, so use で for the place."
+
+  [[activities.choices]]
+  id = "n4-02-bath-de-particle-choice-2"
+  particle = "を"
+  romaji = "o"
+  isCorrect = false
+  explanation = "を would mark a direct object or path, not the rule location."
+  feedback = "The public bath is not the thing being acted on."
+
+[[activities]]
+id = "n4-02-luggage-permission-choice-expanded"
+type = "multiple_choice"
+prompt = "Choose the polite request to leave luggage until check in time."
+
+  [[activities.options]]
+  id = "n4-02-luggage-permission-choice-expanded-correct"
+  isCorrect = true
+  feedback = "Correct. 預けてもいいですか politely asks permission."
+
+    [activities.options.choice]
+    kanji = "チェックインまで荷物を預けてもいいですか。"
+    hiragana = "ちぇっくいんまでにもつをあずけてもいいですか。"
+    romaji = "chekkuinmadenimotsu o azuketemoiidesuka."
+    english = "May I leave my luggage until check-in?"
+
+  [[activities.options]]
+  id = "n4-02-luggage-permission-choice-expanded-distractor-1"
+  isCorrect = false
+  feedback = "This says luggage may not be left."
+
+    [activities.options.choice]
+    kanji = "チェックインまで荷物を預けてはいけません。"
+    hiragana = "ちぇっくいんまでにもつをあずけてはいけません。"
+    romaji = "chekkuinmadenimotsu o azukete wa ikemasen."
+    english = "You must not leave luggage until check-in."
+
+  [[activities.options]]
+  id = "n4-02-luggage-permission-choice-expanded-distractor-2"
+  isCorrect = false
+  feedback = "This asks to leave the room key, not luggage."
+
+    [activities.options.choice]
+    kanji = "チェックインまで鍵を預けてもいいですか。"
+    hiragana = "ちぇっくいんまでかぎをあずけてもいいですか。"
+    romaji = "chekkuinmadekagi o azuketemoiidesuka."
+    english = "May I leave the key until check-in?"
+
+[[activities]]
+id = "n4-02-breakfast-time-choice"
+type = "multiple_choice"
+prompt = "Choose the answer that says breakfast starts at seven and ends at nine."
+
+  [[activities.options]]
+  id = "n4-02-breakfast-time-choice-correct"
+  isCorrect = true
+  feedback = "Correct. 七時から九時まで gives the full time range."
+
+    [activities.options.choice]
+    kanji = "朝食は七時から九時までです。"
+    hiragana = "ちょうしょくはしちじからくじまでです。"
+    romaji = "choushoku wa shichijikarakujimadedesu."
+    english = "Breakfast is from seven to nine."
+
+  [[activities.options]]
+  id = "n4-02-breakfast-time-choice-distractor-1"
+  isCorrect = false
+  feedback = "This reverses the start and end times."
+
+    [activities.options.choice]
+    kanji = "朝食は九時から七時までです。"
+    hiragana = "ちょうしょくはくじからしちじまでです。"
+    romaji = "choushoku wa kujikarashichijimadedesu."
+    english = "Breakfast is from nine to seven."
+
+  [[activities.options]]
+  id = "n4-02-breakfast-time-choice-distractor-2"
+  isCorrect = false
+  feedback = "This gives only the start time."
+
+    [activities.options.choice]
+    kanji = "朝食は七時からです。"
+    hiragana = "ちょうしょくはしちじからです。"
+    romaji = "choushoku wa shichijikaradesu."
+    english = "Breakfast starts at seven."
+
+  [activities.listeningCue]
+  kanji = "朝食は七時から九時までです。"
+  hiragana = "ちょうしょくはしちじからくじまでです。"
+  romaji = "choushoku wa shichijikarakujimadedesu."
+  english = "Breakfast is from seven to nine."
+
+[[activities]]
+id = "n4-02-bath-rule-choice"
+type = "multiple_choice"
+prompt = "Choose the sentence that says photos are not allowed in the public bath."
+
+  [[activities.options]]
+  id = "n4-02-bath-rule-choice-correct"
+  isCorrect = true
+  feedback = "Correct. 撮ってはいけません states the prohibition."
+
+    [activities.options.choice]
+    kanji = "大浴場で写真を撮ってはいけません。"
+    hiragana = "だいよくじょうでしゃしんをとってはいけません。"
+    romaji = "daiyokujoudeshashin' o totte wa ikemasen."
+    english = "You must not take photos in the public bath."
+
+  [[activities.options]]
+  id = "n4-02-bath-rule-choice-distractor-1"
+  isCorrect = false
+  feedback = "This asks permission instead of stating the rule."
+
+    [activities.options.choice]
+    kanji = "大浴場で写真を撮ってもいいですか。"
+    hiragana = "だいよくじょうでしゃしんをとってもいいですか。"
+    romaji = "daiyokujoudeshashin' o tottemoiidesuka."
+    english = "May I take photos in the public bath?"
+
+  [[activities.options]]
+  id = "n4-02-bath-rule-choice-distractor-2"
+  isCorrect = false
+  feedback = "This prohibits running, not taking photos."
+
+    [activities.options.choice]
+    kanji = "大浴場で走ってはいけません。"
+    hiragana = "だいよくじょうではしってはいけません。"
+    romaji = "daiyokujoude wa shitte wa ikemasen."
+    english = "You must not run in the public bath."
+
+[[activities]]
+id = "n4-02-key-problem-choice"
+type = "multiple_choice"
+prompt = "Choose what to say when you cannot find your room key."
+
+  [[activities.options]]
+  id = "n4-02-key-problem-choice-correct"
+  isCorrect = true
+  feedback = "Correct. 鍵が見つかりません clearly explains the problem."
+
+    [activities.options.choice]
+    kanji = "部屋の鍵が見つかりません。"
+    hiragana = "へやのかぎがみつかりません。"
+    romaji = "heya no kagigamitsukarimasen."
+    english = "I cannot find my room key."
+
+  [[activities.options]]
+  id = "n4-02-key-problem-choice-distractor-1"
+  isCorrect = false
+  feedback = "This says you found the key."
+
+    [activities.options.choice]
+    kanji = "部屋の鍵が見つかりました。"
+    hiragana = "へやのかぎがみつかりました。"
+    romaji = "heya no kagigamitsukarimashita."
+    english = "I found my room key."
+
+  [[activities.options]]
+  id = "n4-02-key-problem-choice-distractor-2"
+  isCorrect = false
+  feedback = "This talks about breakfast, not the key."
+
+    [activities.options.choice]
+    kanji = "朝食の場所が見つかりません。"
+    hiragana = "ちょうしょくのばしょがみつかりません。"
+    romaji = "choushoku no bashogamitsukarimasen."
+    english = "I cannot find the breakfast place."
+
+[[activities]]
+id = "n4-02-room-entry-choice"
+type = "multiple_choice"
+prompt = "Choose the polite way to ask if early room entry is allowed."
+
+  [[activities.options]]
+  id = "n4-02-room-entry-choice-correct"
+  isCorrect = true
+  feedback = "Correct. 入ってもいいですか asks permission politely."
+
+    [activities.options.choice]
+    kanji = "少し早く部屋に入ってもいいですか。"
+    hiragana = "すこしはやくへやにはいってもいいですか。"
+    romaji = "sukoshi wa yaku e yani wa ittemoiidesuka."
+    english = "May I enter the room a little early?"
+
+  [[activities.options]]
+  id = "n4-02-room-entry-choice-distractor-1"
+  isCorrect = false
+  feedback = "This says early entry is not allowed."
+
+    [activities.options.choice]
+    kanji = "少し早く部屋に入ってはいけません。"
+    hiragana = "すこしはやくへやにはいってはいけません。"
+    romaji = "sukoshi wa yaku e yani wa itte wa ikemasen."
+    english = "You must not enter the room a little early."
+
+  [[activities.options]]
+  id = "n4-02-room-entry-choice-distractor-2"
+  isCorrect = false
+  feedback = "This asks about leaving luggage, not entering the room."
+
+    [activities.options.choice]
+    kanji = "少し早く荷物を預けてもいいですか。"
+    hiragana = "すこしはやくにもつをあずけてもいいですか。"
+    romaji = "sukoshi wa yakunimotsu o azuketemoiidesuka."
+    english = "May I leave my luggage a little early?"
+
+[[activities]]
+id = "n4-02-hotel-reading-matrix"
+type = "reading_matrix"
+prompt = "Read the hotel notice and answer the rule question."
+
+  [[activities.passage]]
+  kanji = "チェックインは三時からです。"
+  hiragana = "ちぇっくいんはさんじからです。"
+  romaji = "chekkuin wa sanjikaradesu."
+  english = "Check-in starts at three."
+
+  [[activities.passage]]
+  kanji = "三時の前でもフロントで荷物を預けてもいいです。"
+  hiragana = "さんじのまえでもフロントでにもつをあずけてもいいです。"
+  romaji = "sanji no maedemofurontodenimotsu o azuketemoiidesu."
+  english = "Even before three, you may leave luggage at the front desk."
+
+  [[activities.passage]]
+  kanji = "大浴場で写真を撮ってはいけません。"
+  hiragana = "だいよくじょうでしゃしんをとってはいけません。"
+  romaji = "daiyokujoudeshashin' o totte wa ikemasen."
+  english = "You must not take photos in the public bath."
+
+  [[activities.questions]]
+  id = "n4-02-hotel-reading-question"
+  prompt = "What is not allowed in the public bath?"
+
+    [activities.questions.line]
+    kanji = "大浴場で何をしてはいけませんか。"
+    hiragana = "だいよくじょうでなにをしてはいけませんか。"
+    romaji = "daiyokujoudenani o shite wa ikemasenka."
+    english = "What must you not do in the public bath?"
+
+    [[activities.questions.options]]
+    id = "n4-02-hotel-reading-question-correct"
+    isCorrect = true
+    feedback = "Correct. The notice says photos are not allowed."
+
+      [activities.questions.options.choice]
+      kanji = "写真を撮ってはいけません。"
+      hiragana = "しゃしんをとってはいけません。"
+      romaji = "shashin' o totte wa ikemasen."
+      english = "You must not take photos."
+
+    [[activities.questions.options]]
+    id = "n4-02-hotel-reading-question-distractor-1"
+    isCorrect = false
+    feedback = "The notice allows leaving luggage at the front desk."
+
+      [activities.questions.options.choice]
+      kanji = "荷物を預けてはいけません。"
+      hiragana = "にもつをあずけてはいけません。"
+      romaji = "nimotsu o azukete wa ikemasen."
+      english = "You must not leave luggage."
+
+    [[activities.questions.options]]
+    id = "n4-02-hotel-reading-question-distractor-2"
+    isCorrect = false
+    feedback = "The notice says check in starts at three, not that breakfast is forbidden."
+
+      [activities.questions.options.choice]
+      kanji = "朝食を食べてはいけません。"
+      hiragana = "ちょうしょくをたべてはいけません。"
+      romaji = "choushoku o tabete wa ikemasen."
+      english = "You must not eat breakfast."
+
 [[grammarDetails]]
 pattern = "～てもいいですか"
 meaning = "Asks permission to do something."

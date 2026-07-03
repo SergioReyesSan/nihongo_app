@@ -187,6 +187,762 @@ prompt = "Choose the line that reports a regrettable lost item."
   romaji = "doushimashitaka."
   english = "What happened?"
 
+[[activities]]
+id = "n4-03-brown-wallet-line-builder"
+type = "sentence_builder"
+prompt = "Build_ I unfortunately left a brown wallet on the Yamanote line."
+solutionTokenIds = [
+  "n4-03-brown-wallet-line-1",
+  "n4-03-brown-wallet-line-2",
+  "n4-03-brown-wallet-line-3",
+  "n4-03-brown-wallet-line-4"
+]
+feedback = "Correct. The sentence gives color, item, train line, and regrettable completion."
+
+  [activities.target]
+  kanji = "茶色い財布を山手線に置き忘れてしまいました。"
+  hiragana = "ちゃいろいさいふをやまのてせんにおきわすれてしまいました。"
+  romaji = "chairoisaifu o yama no tesenniokiwasureteshimaimashita."
+  english = "I unfortunately left a brown wallet on the Yamanote line."
+
+  [[activities.tokens]]
+  id = "n4-03-brown-wallet-line-1"
+
+    [activities.tokens.line]
+    kanji = "茶色い財布を"
+    hiragana = "ちゃいろいさいふを"
+    romaji = "chairoisaifu o"
+    english = "a brown wallet"
+
+  [[activities.tokens]]
+  id = "n4-03-brown-wallet-line-2"
+
+    [activities.tokens.line]
+    kanji = "山手線に"
+    hiragana = "やまのてせんに"
+    romaji = "yama no tesenni"
+    english = "on the Yamanote line"
+
+  [[activities.tokens]]
+  id = "n4-03-brown-wallet-line-3"
+
+    [activities.tokens.line]
+    kanji = "置き忘れて"
+    hiragana = "おきわすれて"
+    romaji = "okiwasurete"
+    english = "left behind"
+
+  [[activities.tokens]]
+  id = "n4-03-brown-wallet-line-4"
+
+    [activities.tokens.line]
+    kanji = "しまいました。"
+    hiragana = "しまいました。"
+    romaji = "shimaimashita."
+    english = "unfortunately did"
+
+  [[activities.tokens]]
+  id = "n4-03-brown-wallet-line-x"
+
+    [activities.tokens.line]
+    kanji = "置き忘れたいです。"
+    hiragana = "おきわすれたいです。"
+    romaji = "okiwasuretaidesu."
+    english = "want to leave behind"
+
+[[activities]]
+id = "n4-03-card-inside-wallet-builder"
+type = "sentence_builder"
+prompt = "Build_ My student card is inside the wallet."
+solutionTokenIds = [
+  "n4-03-card-inside-wallet-1",
+  "n4-03-card-inside-wallet-2",
+  "n4-03-card-inside-wallet-3"
+]
+feedback = "Good. 入っています describes the current state of something being inside."
+
+  [activities.target]
+  kanji = "財布の中に学生証が入っています。"
+  hiragana = "さいふのなかにがくせいしょうがはいっています。"
+  romaji = "saifu no nakanigakuseishouga wa itteimasu."
+  english = "My student card is inside the wallet."
+
+  [[activities.tokens]]
+  id = "n4-03-card-inside-wallet-1"
+
+    [activities.tokens.line]
+    kanji = "財布の中に"
+    hiragana = "さいふのなかに"
+    romaji = "saifu no nakani"
+    english = "inside the wallet"
+
+  [[activities.tokens]]
+  id = "n4-03-card-inside-wallet-2"
+
+    [activities.tokens.line]
+    kanji = "学生証が"
+    hiragana = "がくせいしょうが"
+    romaji = "gakuseishouga"
+    english = "student card"
+
+  [[activities.tokens]]
+  id = "n4-03-card-inside-wallet-3"
+
+    [activities.tokens.line]
+    kanji = "入っています。"
+    hiragana = "はいっています。"
+    romaji = "haitteimasu."
+    english = "is inside"
+
+  [[activities.tokens]]
+  id = "n4-03-card-inside-wallet-x"
+
+    [activities.tokens.line]
+    kanji = "入れています。"
+    hiragana = "いれています。"
+    romaji = "ireteimasu."
+    english = "am putting in"
+
+[[activities]]
+id = "n4-03-square-bag-builder"
+type = "sentence_builder"
+prompt = "Build_ The lost item is a square blue bag."
+solutionTokenIds = [
+  "n4-03-square-bag-1",
+  "n4-03-square-bag-2",
+  "n4-03-square-bag-3"
+]
+feedback = "Nice. The sentence gives shape and color before identifying the item."
+
+  [activities.target]
+  kanji = "忘れ物は四角い青いバッグです。"
+  hiragana = "わすれものはしかくいあおいバッグです。"
+  romaji = "wasuremo no wa shikakuiaoibaggudesu."
+  english = "The lost item is a square blue bag."
+
+  [[activities.tokens]]
+  id = "n4-03-square-bag-1"
+
+    [activities.tokens.line]
+    kanji = "忘れ物は"
+    hiragana = "わすれものは"
+    romaji = "wasuremo no wa"
+    english = "the lost item"
+
+  [[activities.tokens]]
+  id = "n4-03-square-bag-2"
+
+    [activities.tokens.line]
+    kanji = "四角い青い"
+    hiragana = "しかくいあおい"
+    romaji = "shikakuiaoi"
+    english = "square and blue"
+
+  [[activities.tokens]]
+  id = "n4-03-square-bag-3"
+
+    [activities.tokens.line]
+    kanji = "バッグです。"
+    hiragana = "バッグです。"
+    romaji = "baggudesu."
+    english = "is a bag"
+
+  [[activities.tokens]]
+  id = "n4-03-square-bag-x"
+
+    [activities.tokens.line]
+    kanji = "丸い赤い"
+    hiragana = "まるいあかい"
+    romaji = "maruiakai"
+    english = "round and red"
+
+[[activities]]
+id = "n4-03-station-counter-builder"
+type = "sentence_builder"
+prompt = "Build_ I will explain the color and shape at the lost property counter."
+solutionTokenIds = [
+  "n4-03-station-counter-1",
+  "n4-03-station-counter-2",
+  "n4-03-station-counter-3"
+]
+feedback = "Correct. 色と形を marks the details being explained."
+
+  [activities.target]
+  kanji = "忘れ物センターで色と形を説明します。"
+  hiragana = "わすれものセンターでいろとかたちをせつめいします。"
+  romaji = "wasuremo no sentaーdeirotokatachi o setsumeishimasu."
+  english = "I will explain the color and shape at the lost property counter."
+
+  [[activities.tokens]]
+  id = "n4-03-station-counter-1"
+
+    [activities.tokens.line]
+    kanji = "忘れ物センターで"
+    hiragana = "わすれものセンターで"
+    romaji = "wasuremo no sentaーde"
+    english = "at the lost property counter"
+
+  [[activities.tokens]]
+  id = "n4-03-station-counter-2"
+
+    [activities.tokens.line]
+    kanji = "色と形を"
+    hiragana = "いろとかたちを"
+    romaji = "irotokatachi o"
+    english = "color and shape"
+
+  [[activities.tokens]]
+  id = "n4-03-station-counter-3"
+
+    [activities.tokens.line]
+    kanji = "説明します。"
+    hiragana = "せつめいします。"
+    romaji = "setsumeishimasu."
+    english = "explain"
+
+  [[activities.tokens]]
+  id = "n4-03-station-counter-x"
+
+    [activities.tokens.line]
+    kanji = "色と形に"
+    hiragana = "いろとかたちに"
+    romaji = "irotokatachini"
+    english = "to color and shape"
+
+[[activities]]
+id = "n4-03-wallet-o-particle-expanded"
+type = "particle_sniper"
+prompt = "Choose the particle for the item you unfortunately left behind."
+
+  [activities.target]
+  kanji = "財布を置き忘れてしまいました。"
+  hiragana = "さいふをおきわすれてしまいました。"
+  romaji = "saifu o okiwasureteshimaimashita."
+  english = "I unfortunately left my wallet behind."
+
+  [activities.beforeGap]
+  kanji = "財布"
+  hiragana = "さいふ"
+  romaji = "saifu"
+  english = "wallet"
+
+  [activities.afterGap]
+  kanji = "置き忘れてしまいました。"
+  hiragana = "おきわすれてしまいました。"
+  romaji = "okiwasureteshimaimashita."
+  english = "unfortunately left behind"
+
+  [[activities.choices]]
+  id = "n4-03-wallet-o-particle-expanded-choice-0"
+  particle = "を"
+  romaji = "o"
+  isCorrect = true
+  explanation = "を marks 財布 as the thing that was left behind."
+  feedback = "Correct. The wallet is the direct object of 置き忘れる."
+
+  [[activities.choices]]
+  id = "n4-03-wallet-o-particle-expanded-choice-1"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に marks where something is left, not the item itself."
+  feedback = "Use に for 電車に or 駅に, not for 財布 here."
+
+  [[activities.choices]]
+  id = "n4-03-wallet-o-particle-expanded-choice-2"
+  particle = "で"
+  romaji = "de"
+  isCorrect = false
+  explanation = "で marks an action location, not the lost object."
+  feedback = "The wallet is the object, so を is needed."
+
+[[activities]]
+id = "n4-03-line-ni-particle-expanded"
+type = "particle_sniper"
+prompt = "Choose the particle for the train line where the bag was left."
+
+  [activities.target]
+  kanji = "バッグを中央線に置き忘れました。"
+  hiragana = "バッグをちゅうおうせんにおきわすれました。"
+  romaji = "baggu o chuuousenniokiwasuremashita."
+  english = "I left my bag on the Chuo line."
+
+  [activities.beforeGap]
+  kanji = "中央線"
+  hiragana = "ちゅうおうせん"
+  romaji = "chuuousen"
+  english = "Chuo line"
+
+  [activities.afterGap]
+  kanji = "置き忘れました。"
+  hiragana = "おきわすれました。"
+  romaji = "okiwasuremashita."
+  english = "left behind"
+
+  [[activities.choices]]
+  id = "n4-03-line-ni-particle-expanded-choice-0"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = true
+  explanation = "に marks the place where the bag was left."
+  feedback = "Correct. 中央線に gives the place where it remains."
+
+  [[activities.choices]]
+  id = "n4-03-line-ni-particle-expanded-choice-1"
+  particle = "を"
+  romaji = "o"
+  isCorrect = false
+  explanation = "を would make the train line the direct object."
+  feedback = "The bag already takes を."
+
+  [[activities.choices]]
+  id = "n4-03-line-ni-particle-expanded-choice-2"
+  particle = "から"
+  romaji = "kara"
+  isCorrect = false
+  explanation = "から marks where something starts from, not where it was left."
+  feedback = "Use から for a source point."
+
+[[activities]]
+id = "n4-03-inside-ni-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for saying something is inside the wallet."
+
+  [activities.target]
+  kanji = "財布の中にカードが入っています。"
+  hiragana = "さいふのなかにカードがはいっています。"
+  romaji = "saifu no nakanikaーdoga wa itteimasu."
+  english = "A card is inside the wallet."
+
+  [activities.beforeGap]
+  kanji = "財布の中"
+  hiragana = "さいふのなか"
+  romaji = "saifu no naka"
+  english = "inside the wallet"
+
+  [activities.afterGap]
+  kanji = "カードが入っています。"
+  hiragana = "カードがはいっています。"
+  romaji = "kaーdoga wa itteimasu."
+  english = "a card is inside"
+
+  [[activities.choices]]
+  id = "n4-03-inside-ni-particle-choice-0"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = true
+  explanation = "に marks the location where the card exists."
+  feedback = "Correct. 中に入っています is the natural state description."
+
+  [[activities.choices]]
+  id = "n4-03-inside-ni-particle-choice-1"
+  particle = "を"
+  romaji = "o"
+  isCorrect = false
+  explanation = "を marks a direct object, but the card is existing inside."
+  feedback = "The card is marked later with が."
+
+  [[activities.choices]]
+  id = "n4-03-inside-ni-particle-choice-2"
+  particle = "で"
+  romaji = "de"
+  isCorrect = false
+  explanation = "で marks where an action happens, not the state of being inside."
+  feedback = "Use に for the location of existence."
+
+[[activities]]
+id = "n4-03-shape-o-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for explaining the shape of the lost item."
+
+  [activities.target]
+  kanji = "忘れ物の形を説明します。"
+  hiragana = "わすれもののかたちをせつめいします。"
+  romaji = "wasuremo no no katachi o setsumeishimasu."
+  english = "I will explain the shape of the lost item."
+
+  [activities.beforeGap]
+  kanji = "忘れ物の形"
+  hiragana = "わすれもののかたち"
+  romaji = "wasuremo no no katachi"
+  english = "shape of the lost item"
+
+  [activities.afterGap]
+  kanji = "説明します。"
+  hiragana = "せつめいします。"
+  romaji = "setsumeishimasu."
+  english = "explain"
+
+  [[activities.choices]]
+  id = "n4-03-shape-o-particle-choice-0"
+  particle = "を"
+  romaji = "o"
+  isCorrect = true
+  explanation = "を marks the detail being explained."
+  feedback = "Correct. 形 is the direct object of 説明します."
+
+  [[activities.choices]]
+  id = "n4-03-shape-o-particle-choice-1"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に would point toward a target, not the detail explained."
+  feedback = "The detail itself takes を."
+
+  [[activities.choices]]
+  id = "n4-03-shape-o-particle-choice-2"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks a subject, but 説明します needs the explained item as an object."
+  feedback = "Use を with 説明します."
+
+[[activities]]
+id = "n4-03-regret-choice-expanded"
+type = "multiple_choice"
+prompt = "Choose the sentence that naturally reports an unfortunate forgotten item."
+
+  [[activities.options]]
+  id = "n4-03-regret-choice-expanded-correct"
+  isCorrect = true
+  feedback = "Correct. 置き忘れてしまいました reports an unfortunate completed mistake."
+
+    [activities.options.choice]
+    kanji = "電車に傘を置き忘れてしまいました。"
+    hiragana = "でんしゃにかさをおきわすれてしまいました。"
+    romaji = "denshanikasa o okiwasureteshimaimashita."
+    english = "I unfortunately left my umbrella on the train."
+
+  [[activities.options]]
+  id = "n4-03-regret-choice-expanded-distractor-1"
+  isCorrect = false
+  feedback = "This says the speaker wants to leave the umbrella behind."
+
+    [activities.options.choice]
+    kanji = "電車に傘を置き忘れたいです。"
+    hiragana = "でんしゃにかさをおきわすれたいです。"
+    romaji = "denshanikasa o okiwasuretaidesu."
+    english = "I want to leave my umbrella on the train."
+
+  [[activities.options]]
+  id = "n4-03-regret-choice-expanded-distractor-2"
+  isCorrect = false
+  feedback = "This describes an ongoing action, not a lost item report."
+
+    [activities.options.choice]
+    kanji = "電車で傘を置いています。"
+    hiragana = "でんしゃでかさをおいています。"
+    romaji = "denshadekasa o oiteimasu."
+    english = "I am putting down an umbrella on the train."
+
+  [activities.listeningCue]
+  kanji = "電車に傘を置き忘れてしまいました。"
+  hiragana = "でんしゃにかさをおきわすれてしまいました。"
+  romaji = "denshanikasa o okiwasureteshimaimashita."
+  english = "I unfortunately left my umbrella on the train."
+
+[[activities]]
+id = "n4-03-state-description-choice"
+type = "multiple_choice"
+prompt = "Choose the sentence that describes the current state of the wallet."
+
+  [[activities.options]]
+  id = "n4-03-state-description-choice-correct"
+  isCorrect = true
+  feedback = "Correct. 入っています describes what is currently inside."
+
+    [activities.options.choice]
+    kanji = "財布の中にカードが入っています。"
+    hiragana = "さいふのなかにカードがはいっています。"
+    romaji = "saifu no nakanikaーdoga wa itteimasu."
+    english = "A card is inside the wallet."
+
+  [[activities.options]]
+  id = "n4-03-state-description-choice-distractor-1"
+  isCorrect = false
+  feedback = "入れています focuses on someone putting it in, not just the state."
+
+    [activities.options.choice]
+    kanji = "財布の中にカードを入れています。"
+    hiragana = "さいふのなかにカードをいれています。"
+    romaji = "saifu no nakanikaーdo o ireteimasu."
+    english = "Someone is putting a card into the wallet."
+
+  [[activities.options]]
+  id = "n4-03-state-description-choice-distractor-2"
+  isCorrect = false
+  feedback = "This says the card is outside the wallet."
+
+    [activities.options.choice]
+    kanji = "財布の外にカードがあります。"
+    hiragana = "さいふのそとにカードがあります。"
+    romaji = "saifu no sotonikaーdogaarimasu."
+    english = "A card is outside the wallet."
+
+[[activities]]
+id = "n4-03-color-shape-choice"
+type = "multiple_choice"
+prompt = "Choose the report that says the item is a small round red pouch."
+
+  [[activities.options]]
+  id = "n4-03-color-shape-choice-correct"
+  isCorrect = true
+  feedback = "Correct. 小さい丸い赤いポーチ gives size, shape, color, and item."
+
+    [activities.options.choice]
+    kanji = "忘れ物は小さい丸い赤いポーチです。"
+    hiragana = "わすれものはちいさいまるいあかいポーチです。"
+    romaji = "wasuremo no wa chiisaimaruiakaipoーchidesu."
+    english = "The lost item is a small round red pouch."
+
+  [[activities.options]]
+  id = "n4-03-color-shape-choice-distractor-1"
+  isCorrect = false
+  feedback = "This changes the shape to square."
+
+    [activities.options.choice]
+    kanji = "忘れ物は小さい四角い赤いポーチです。"
+    hiragana = "わすれものはちいさいしかくいあかいポーチです。"
+    romaji = "wasuremo no wa chiisaishikakuiakaipoーchidesu."
+    english = "The lost item is a small square red pouch."
+
+  [[activities.options]]
+  id = "n4-03-color-shape-choice-distractor-2"
+  isCorrect = false
+  feedback = "This changes the color to blue."
+
+    [activities.options.choice]
+    kanji = "忘れ物は小さい丸い青いポーチです。"
+    hiragana = "わすれものはちいさいまるいあおいポーチです。"
+    romaji = "wasuremo no wa chiisaimaruiaoipoーchidesu."
+    english = "The lost item is a small round blue pouch."
+
+[[activities]]
+id = "n4-03-line-detail-choice"
+type = "multiple_choice"
+prompt = "Choose the sentence that gives the route detail clearly."
+
+  [[activities.options]]
+  id = "n4-03-line-detail-choice-correct"
+  isCorrect = true
+  feedback = "Correct. 何線に gives the line where the item was left."
+
+    [activities.options.choice]
+    kanji = "たぶん中央線に置き忘れました。"
+    hiragana = "たぶんちゅうおうせんにおきわすれました。"
+    romaji = "tabunchuuousenniokiwasuremashita."
+    english = "I probably left it on the Chuo line."
+
+  [[activities.options]]
+  id = "n4-03-line-detail-choice-distractor-1"
+  isCorrect = false
+  feedback = "This gives a station, not the train line."
+
+    [activities.options.choice]
+    kanji = "たぶん新宿駅で買いました。"
+    hiragana = "たぶんしんじゅくえきでかいました。"
+    romaji = "tabunshinjukuekidekaimashita."
+    english = "I probably bought it at Shinjuku Station."
+
+  [[activities.options]]
+  id = "n4-03-line-detail-choice-distractor-2"
+  isCorrect = false
+  feedback = "This says where the speaker went, not where the item was left."
+
+    [activities.options.choice]
+    kanji = "たぶん中央線で帰りました。"
+    hiragana = "たぶんちゅうおうせんでかえりました。"
+    romaji = "tabunchuuousendekaerimashita."
+    english = "I probably went home by the Chuo line."
+
+[[activities]]
+id = "n4-03-counter-response-choice"
+type = "multiple_choice"
+prompt = "Choose the best first response at a lost property counter."
+
+  [[activities.options]]
+  id = "n4-03-counter-response-choice-correct"
+  isCorrect = true
+  feedback = "Correct. This clearly reports the problem and asks for help."
+
+    [activities.options.choice]
+    kanji = "すみません、財布を電車に置き忘れてしまいました。"
+    hiragana = "すみません、さいふをでんしゃにおきわすれてしまいました。"
+    romaji = "sumimasen, saifu o denshaniokiwasureteshimaimashita."
+    english = "Excuse me, I unfortunately left my wallet on the train."
+
+  [[activities.options]]
+  id = "n4-03-counter-response-choice-distractor-1"
+  isCorrect = false
+  feedback = "This asks where the station is, not about a lost item."
+
+    [activities.options.choice]
+    kanji = "すみません、駅はどこですか。"
+    hiragana = "すみません、えきはどこですか。"
+    romaji = "sumimasen, eki wa dokodesuka."
+    english = "Excuse me, where is the station?"
+
+  [[activities.options]]
+  id = "n4-03-counter-response-choice-distractor-2"
+  isCorrect = false
+  feedback = "This asks to buy a wallet, not report a lost one."
+
+    [activities.options.choice]
+    kanji = "すみません、財布を買いたいです。"
+    hiragana = "すみません、さいふをかいたいです。"
+    romaji = "sumimasen, saifu o kaitaidesu."
+    english = "Excuse me, I want to buy a wallet."
+
+[[activities]]
+id = "n4-03-lost-property-reading"
+type = "reading_matrix"
+prompt = "Read the lost item report and answer the detail question."
+
+  [[activities.passage]]
+  kanji = "昨日の夜、山手線に茶色い財布を置き忘れてしまいました。"
+  hiragana = "きのうのよる、やまのてせんにちゃいろいさいふをおきわすれてしまいました。"
+  romaji = "ki no u no yoru, yama no tesennichairoisaifu o okiwasureteshimaimashita."
+  english = "Last night, I unfortunately left a brown wallet on the Yamanote line."
+
+  [[activities.passage]]
+  kanji = "財布の中に学生証とカードが入っています。"
+  hiragana = "さいふのなかにがくせいしょうとカードがはいっています。"
+  romaji = "saifu no nakanigakuseishoutokaーdoga wa itteimasu."
+  english = "A student card and a card are inside the wallet."
+
+  [[activities.passage]]
+  kanji = "形は四角くて、駅の忘れ物センターで説明しました。"
+  hiragana = "かたちはしかくくて、えきのわすれものセンターでせつめいしました。"
+  romaji = "katachi wa shikakukute, eki no wasuremo no sentaーdesetsumeishimashita."
+  english = "The shape is square, and I explained it at the station lost property counter."
+
+  [[activities.questions]]
+  id = "n4-03-lost-property-reading-question"
+  prompt = "What is inside the wallet?"
+
+    [activities.questions.line]
+    kanji = "財布の中に何が入っていますか。"
+    hiragana = "さいふのなかになにがはいっていますか。"
+    romaji = "saifu no nakaninaniga wa itteimasuka."
+    english = "What is inside the wallet?"
+
+    [[activities.questions.options]]
+    id = "n4-03-lost-property-reading-question-correct"
+    isCorrect = true
+    feedback = "Correct. The report mentions a student card and a card."
+
+      [activities.questions.options.choice]
+      kanji = "学生証とカードが入っています。"
+      hiragana = "がくせいしょうとカードがはいっています。"
+      romaji = "gakuseishoutokaーdoga wa itteimasu."
+      english = "A student card and a card are inside."
+
+    [[activities.questions.options]]
+    id = "n4-03-lost-property-reading-question-distractor-1"
+    isCorrect = false
+    feedback = "Brown describes the wallet color, not what is inside."
+
+      [activities.questions.options.choice]
+      kanji = "茶色い財布が入っています。"
+      hiragana = "ちゃいろいさいふがはいっています。"
+      romaji = "chairoisaifuga wa itteimasu."
+      english = "A brown wallet is inside."
+
+    [[activities.questions.options]]
+    id = "n4-03-lost-property-reading-question-distractor-2"
+    isCorrect = false
+    feedback = "The Yamanote line is where it was left, not what is inside."
+
+      [activities.questions.options.choice]
+      kanji = "山手線が入っています。"
+      hiragana = "やまのてせんがはいっています。"
+      romaji = "yama no tesenga wa itteimasu."
+      english = "The Yamanote line is inside."
+
+[[activities]]
+id = "n4-03-lost-counter-dialogue"
+type = "dialogue_branch"
+prompt = "Choose clear responses at the station lost property counter."
+openingNodeId = "n4-03-lost-counter-dialogue-start"
+
+  [[activities.nodes]]
+  id = "n4-03-lost-counter-dialogue-start"
+  speaker = ""
+
+    [activities.nodes.line]
+    kanji = "どうしましたか。"
+    hiragana = "どうしましたか。"
+    romaji = "doushimashitaka."
+    english = "What happened?"
+
+    [[activities.nodes.choices]]
+    id = "n4-03-lost-counter-dialogue-start-correct"
+    feedback = ""
+    nextNodeId = "n4-03-lost-counter-dialogue-detail"
+
+      [activities.nodes.choices.response]
+      kanji = "財布を電車に置き忘れてしまいました。"
+      hiragana = "さいふをでんしゃにおきわすれてしまいました。"
+      romaji = "saifu o denshaniokiwasureteshimaimashita."
+      english = "I unfortunately left my wallet on the train."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+    [[activities.nodes.choices]]
+    id = "n4-03-lost-counter-dialogue-start-impostor"
+    feedback = ""
+    nextNodeId = "n4-03-lost-counter-dialogue-detail"
+
+      [activities.nodes.choices.response]
+      kanji = "財布を電車で買いました。"
+      hiragana = "さいふをでんしゃでかいました。"
+      romaji = "saifu o denshadekaimashita."
+      english = "I bought a wallet on the train."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+  [[activities.nodes]]
+  id = "n4-03-lost-counter-dialogue-detail"
+  speaker = ""
+
+    [activities.nodes.line]
+    kanji = "どんな財布ですか。"
+    hiragana = "どんなさいふですか。"
+    romaji = "donnasaifudesuka."
+    english = "What kind of wallet is it?"
+
+    [[activities.nodes.choices]]
+    id = "n4-03-lost-counter-dialogue-detail-correct"
+    feedback = ""
+
+      [activities.nodes.choices.response]
+      kanji = "茶色くて四角い財布で、中に学生証が入っています。"
+      hiragana = "ちゃいろくてしかくいさいふで、なかにがくせいしょうがはいっています。"
+      romaji = "chairokuteshikakuisaifude, nakanigakuseishouga wa itteimasu."
+      english = "It is a brown square wallet, and a student card is inside."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+    [[activities.nodes.choices]]
+    id = "n4-03-lost-counter-dialogue-detail-impostor"
+    feedback = ""
+
+      [activities.nodes.choices.response]
+      kanji = "新しい財布を買いたいです。"
+      hiragana = "あたらしいさいふをかいたいです。"
+      romaji = "atarashiisaifu o kaitaidesu."
+      english = "I want to buy a new wallet."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
 [[grammarDetails]]
 pattern = "～てしまいました"
 meaning = "Expresses regrettable completion."

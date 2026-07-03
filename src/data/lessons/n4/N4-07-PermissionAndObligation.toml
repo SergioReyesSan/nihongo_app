@@ -541,6 +541,708 @@ prompt = "Which is the correct way to say 'must'?"
   romaji = "kisoku o mamoranakerebanarimasen."
   english = "You must follow the rules."
 
+[[activities]]
+id = "n4-07-library-card-builder"
+type = "sentence_builder"
+prompt = "Build_ You must show your library card at the reception desk."
+solutionTokenIds = [
+  "n4-07-library-card-1",
+  "n4-07-library-card-2",
+  "n4-07-library-card-3"
+]
+feedback = "Correct. 見せなければなりません expresses an obligation."
+
+  [activities.target]
+  kanji = "受付で図書カードを見せなければなりません。"
+  hiragana = "うけつけでとしょカードをみせなければなりません。"
+  romaji = "uketsukedetoshokaーdo o misenakerebanarimasen."
+  english = "You must show your library card at the reception desk."
+
+  [[activities.tokens]]
+  id = "n4-07-library-card-1"
+
+    [activities.tokens.line]
+    kanji = "受付で"
+    hiragana = "うけつけで"
+    romaji = "uketsukede"
+    english = "at the reception desk"
+
+  [[activities.tokens]]
+  id = "n4-07-library-card-2"
+
+    [activities.tokens.line]
+    kanji = "図書カードを見せ"
+    hiragana = "としょカードをみせ"
+    romaji = "toshokaーdo o mise"
+    english = "show the library card"
+
+  [[activities.tokens]]
+  id = "n4-07-library-card-3"
+
+    [activities.tokens.line]
+    kanji = "なければなりません。"
+    hiragana = "なければなりません。"
+    romaji = "nakerebanarimasen."
+    english = "must"
+
+  [[activities.tokens]]
+  id = "n4-07-library-card-x"
+
+    [activities.tokens.line]
+    kanji = "見せてもいいですか。"
+    hiragana = "みせてもいいですか。"
+    romaji = "misetemoiidesuka."
+    english = "may I show"
+
+[[activities]]
+id = "n4-07-museum-photo-builder"
+type = "sentence_builder"
+prompt = "Build_ May I take photos in this museum room?"
+solutionTokenIds = [
+  "n4-07-museum-photo-1",
+  "n4-07-museum-photo-2",
+  "n4-07-museum-photo-3"
+]
+feedback = "Good. 撮ってもいいですか asks permission politely."
+
+  [activities.target]
+  kanji = "この展示室で写真を撮ってもいいですか。"
+  hiragana = "このてんじしつでしゃしんをとってもいいですか。"
+  romaji = "kono tenjishitsudeshashin' o tottemoiidesuka."
+  english = "May I take photos in this museum room?"
+
+  [[activities.tokens]]
+  id = "n4-07-museum-photo-1"
+
+    [activities.tokens.line]
+    kanji = "この展示室で"
+    hiragana = "このてんじしつで"
+    romaji = "kono tenjishitsude"
+    english = "in this exhibition room"
+
+  [[activities.tokens]]
+  id = "n4-07-museum-photo-2"
+
+    [activities.tokens.line]
+    kanji = "写真を撮っても"
+    hiragana = "しゃしんをとっても"
+    romaji = "shashin' o tottemo"
+    english = "take photos"
+
+  [[activities.tokens]]
+  id = "n4-07-museum-photo-3"
+
+    [activities.tokens.line]
+    kanji = "いいですか。"
+    hiragana = "いいですか。"
+    romaji = "iidesuka."
+    english = "is it okay"
+
+  [[activities.tokens]]
+  id = "n4-07-museum-photo-x"
+
+    [activities.tokens.line]
+    kanji = "撮ってはいけません。"
+    hiragana = "とってはいけません。"
+    romaji = "totte wa ikemasen."
+    english = "must not take"
+
+[[activities]]
+id = "n4-07-airport-liquid-builder"
+type = "sentence_builder"
+prompt = "Build_ You must put liquids in a small bag."
+solutionTokenIds = [
+  "n4-07-airport-liquid-1",
+  "n4-07-airport-liquid-2",
+  "n4-07-airport-liquid-3"
+]
+feedback = "Correct. 入れなければなりません states a required action."
+
+  [activities.target]
+  kanji = "液体は小さい袋に入れなければなりません。"
+  hiragana = "えきたいはちいさいふくろにいれなければなりません。"
+  romaji = "ekitai wa chiisaifukuroniirenakerebanarimasen."
+  english = "You must put liquids in a small bag."
+
+  [[activities.tokens]]
+  id = "n4-07-airport-liquid-1"
+
+    [activities.tokens.line]
+    kanji = "液体は"
+    hiragana = "えきたいは"
+    romaji = "ekitai wa"
+    english = "liquids"
+
+  [[activities.tokens]]
+  id = "n4-07-airport-liquid-2"
+
+    [activities.tokens.line]
+    kanji = "小さい袋に入れ"
+    hiragana = "ちいさいふくろにいれ"
+    romaji = "chiisaifukuroniire"
+    english = "put in a small bag"
+
+  [[activities.tokens]]
+  id = "n4-07-airport-liquid-3"
+
+    [activities.tokens.line]
+    kanji = "なければなりません。"
+    hiragana = "なければなりません。"
+    romaji = "nakerebanarimasen."
+    english = "must"
+
+  [[activities.tokens]]
+  id = "n4-07-airport-liquid-x"
+
+    [activities.tokens.line]
+    kanji = "入れてはいけません。"
+    hiragana = "いれてはいけません。"
+    romaji = "irete wa ikemasen."
+    english = "must not put"
+
+[[activities]]
+id = "n4-07-hallway-phone-builder"
+type = "sentence_builder"
+prompt = "Build_ You must not talk on the phone in this hallway."
+solutionTokenIds = [
+  "n4-07-hallway-phone-1",
+  "n4-07-hallway-phone-2",
+  "n4-07-hallway-phone-3"
+]
+feedback = "Correct. 話してはいけません states the prohibition."
+
+  [activities.target]
+  kanji = "この廊下で電話で話してはいけません。"
+  hiragana = "このろうかででんわではなしてはいけません。"
+  romaji = "kono roukadedenwade wa nashite wa ikemasen."
+  english = "You must not talk on the phone in this hallway."
+
+  [[activities.tokens]]
+  id = "n4-07-hallway-phone-1"
+
+    [activities.tokens.line]
+    kanji = "この廊下で"
+    hiragana = "このろうかで"
+    romaji = "kono roukade"
+    english = "in this hallway"
+
+  [[activities.tokens]]
+  id = "n4-07-hallway-phone-2"
+
+    [activities.tokens.line]
+    kanji = "電話で話しては"
+    hiragana = "でんわではなしては"
+    romaji = "denwade wa nashite wa"
+    english = "talking on the phone"
+
+  [[activities.tokens]]
+  id = "n4-07-hallway-phone-3"
+
+    [activities.tokens.line]
+    kanji = "いけません。"
+    hiragana = "いけません。"
+    romaji = "ikemasen."
+    english = "is not allowed"
+
+  [[activities.tokens]]
+  id = "n4-07-hallway-phone-x"
+
+    [activities.tokens.line]
+    kanji = "話してもいいですか。"
+    hiragana = "はなしてもいいですか。"
+    romaji = "hanashitemoiidesuka."
+    english = "may I talk"
+
+[[activities]]
+id = "n4-07-reception-de-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for where you show a card."
+
+  [activities.target]
+  kanji = "受付でカードを見せなければなりません。"
+  hiragana = "うけつけでカードをみせなければなりません。"
+  romaji = "uketsukedekaーdo o misenakerebanarimasen."
+  english = "You must show the card at reception."
+
+  [activities.beforeGap]
+  kanji = "受付"
+  hiragana = "うけつけ"
+  romaji = "uketsuke"
+  english = "reception"
+
+  [activities.afterGap]
+  kanji = "カードを見せなければなりません。"
+  hiragana = "カードをみせなければなりません。"
+  romaji = "kaーdo o misenakerebanarimasen."
+  english = "must show the card"
+
+  [[activities.choices]]
+  id = "n4-07-reception-de-particle-choice-0"
+  particle = "で"
+  romaji = "de"
+  isCorrect = true
+  explanation = "で marks the place where the action happens."
+  feedback = "Correct. Showing the card happens at reception."
+
+  [[activities.choices]]
+  id = "n4-07-reception-de-particle-choice-1"
+  particle = "を"
+  romaji = "o"
+  isCorrect = false
+  explanation = "を would make reception the direct object."
+  feedback = "カード is the object, not 受付."
+
+  [[activities.choices]]
+  id = "n4-07-reception-de-particle-choice-2"
+  particle = "へ"
+  romaji = "e"
+  isCorrect = false
+  explanation = "へ marks direction, but this sentence focuses on the action place."
+  feedback = "Use で for where you show it."
+
+[[activities]]
+id = "n4-07-card-o-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for the card that must be shown."
+
+  [activities.target]
+  kanji = "カードを見せなければなりません。"
+  hiragana = "カードをみせなければなりません。"
+  romaji = "kaーdo o misenakerebanarimasen."
+  english = "You must show the card."
+
+  [activities.beforeGap]
+  kanji = "カード"
+  hiragana = "カード"
+  romaji = "kaーdo"
+  english = "card"
+
+  [activities.afterGap]
+  kanji = "見せなければなりません。"
+  hiragana = "みせなければなりません。"
+  romaji = "misenakerebanarimasen."
+  english = "must show"
+
+  [[activities.choices]]
+  id = "n4-07-card-o-particle-choice-0"
+  particle = "を"
+  romaji = "o"
+  isCorrect = true
+  explanation = "を marks the item being shown."
+  feedback = "Correct. カード is the direct object of 見せる."
+
+  [[activities.choices]]
+  id = "n4-07-card-o-particle-choice-1"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に could mark the person shown to, not the card."
+  feedback = "The card itself needs を."
+
+  [[activities.choices]]
+  id = "n4-07-card-o-particle-choice-2"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks a subject, but 見せる takes an object."
+  feedback = "Use を for what you show."
+
+[[activities]]
+id = "n4-07-bag-ni-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for the bag where liquids must go."
+
+  [activities.target]
+  kanji = "液体を袋に入れなければなりません。"
+  hiragana = "えきたいをふくろにいれなければなりません。"
+  romaji = "ekitai o fukuroniirenakerebanarimasen."
+  english = "You must put liquids in a bag."
+
+  [activities.beforeGap]
+  kanji = "袋"
+  hiragana = "ふくろ"
+  romaji = "fukuro"
+  english = "bag"
+
+  [activities.afterGap]
+  kanji = "入れなければなりません。"
+  hiragana = "いれなければなりません。"
+  romaji = "irenakerebanarimasen."
+  english = "must put in"
+
+  [[activities.choices]]
+  id = "n4-07-bag-ni-particle-choice-0"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = true
+  explanation = "に marks the destination or container."
+  feedback = "Correct. 袋に入れる means put into a bag."
+
+  [[activities.choices]]
+  id = "n4-07-bag-ni-particle-choice-1"
+  particle = "を"
+  romaji = "o"
+  isCorrect = false
+  explanation = "を would make the bag the object being put."
+  feedback = "液体 is what is put in."
+
+  [[activities.choices]]
+  id = "n4-07-bag-ni-particle-choice-2"
+  particle = "で"
+  romaji = "de"
+  isCorrect = false
+  explanation = "で can mark a tool or place, but 入れる points into a container."
+  feedback = "Use に with 入れる."
+
+[[activities]]
+id = "n4-07-hallway-de-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for the hallway where phone calls are prohibited."
+
+  [activities.target]
+  kanji = "廊下で電話してはいけません。"
+  hiragana = "ろうかででんわしてはいけません。"
+  romaji = "roukadedenwashite wa ikemasen."
+  english = "You must not talk on the phone in the hallway."
+
+  [activities.beforeGap]
+  kanji = "廊下"
+  hiragana = "ろうか"
+  romaji = "rouka"
+  english = "hallway"
+
+  [activities.afterGap]
+  kanji = "電話してはいけません。"
+  hiragana = "でんわしてはいけません。"
+  romaji = "denwashite wa ikemasen."
+  english = "must not phone"
+
+  [[activities.choices]]
+  id = "n4-07-hallway-de-particle-choice-0"
+  particle = "で"
+  romaji = "de"
+  isCorrect = true
+  explanation = "で marks the place where the prohibited action happens."
+  feedback = "Correct. Phone calls are the action in the hallway."
+
+  [[activities.choices]]
+  id = "n4-07-hallway-de-particle-choice-1"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に marks destination or existence location, not the action place here."
+  feedback = "Use で for action location."
+
+  [[activities.choices]]
+  id = "n4-07-hallway-de-particle-choice-2"
+  particle = "を"
+  romaji = "o"
+  isCorrect = false
+  explanation = "を would make the hallway an object."
+  feedback = "The hallway is where the action happens."
+
+[[activities]]
+id = "n4-07-museum-permission-choice"
+type = "multiple_choice"
+prompt = "Choose the polite way to ask whether photos are allowed in the exhibition room."
+
+  [[activities.options]]
+  id = "n4-07-museum-permission-choice-correct"
+  isCorrect = true
+  feedback = "Correct. 撮ってもいいですか asks permission."
+
+    [activities.options.choice]
+    kanji = "この展示室で写真を撮ってもいいですか。"
+    hiragana = "このてんじしつでしゃしんをとってもいいですか。"
+    romaji = "kono tenjishitsudeshashin' o tottemoiidesuka."
+    english = "May I take photos in this exhibition room?"
+
+  [[activities.options]]
+  id = "n4-07-museum-permission-choice-distractor-1"
+  isCorrect = false
+  feedback = "This states prohibition instead of asking permission."
+
+    [activities.options.choice]
+    kanji = "この展示室で写真を撮ってはいけません。"
+    hiragana = "このてんじしつでしゃしんをとってはいけません。"
+    romaji = "kono tenjishitsudeshashin' o totte wa ikemasen."
+    english = "You must not take photos in this exhibition room."
+
+  [[activities.options]]
+  id = "n4-07-museum-permission-choice-distractor-2"
+  isCorrect = false
+  feedback = "This asks whether seeing photos is allowed, not taking them."
+
+    [activities.options.choice]
+    kanji = "この展示室で写真を見てもいいですか。"
+    hiragana = "このてんじしつでしゃしんをみてもいいですか。"
+    romaji = "kono tenjishitsudeshashin' o mitemoiidesuka."
+    english = "May I look at photos in this exhibition room?"
+
+[[activities]]
+id = "n4-07-liquid-obligation-choice"
+type = "multiple_choice"
+prompt = "Choose the rule that says liquids must go in a small bag."
+
+  [[activities.options]]
+  id = "n4-07-liquid-obligation-choice-correct"
+  isCorrect = true
+  feedback = "Correct. 入れなければなりません expresses obligation."
+
+    [activities.options.choice]
+    kanji = "液体は小さい袋に入れなければなりません。"
+    hiragana = "えきたいはちいさいふくろにいれなければなりません。"
+    romaji = "ekitai wa chiisaifukuroniirenakerebanarimasen."
+    english = "You must put liquids in a small bag."
+
+  [[activities.options]]
+  id = "n4-07-liquid-obligation-choice-distractor-1"
+  isCorrect = false
+  feedback = "This says liquids must not be put in the bag."
+
+    [activities.options.choice]
+    kanji = "液体は小さい袋に入れてはいけません。"
+    hiragana = "えきたいはちいさいふくろにいれてはいけません。"
+    romaji = "ekitai wa chiisaifukuroniirete wa ikemasen."
+    english = "You must not put liquids in a small bag."
+
+  [[activities.options]]
+  id = "n4-07-liquid-obligation-choice-distractor-2"
+  isCorrect = false
+  feedback = "This asks permission instead of stating a rule."
+
+    [activities.options.choice]
+    kanji = "液体を小さい袋に入れてもいいですか。"
+    hiragana = "えきたいをちいさいふくろにいれてもいいですか。"
+    romaji = "ekitai o chiisaifukuroniiretemoiidesuka."
+    english = "May I put liquids in a small bag?"
+
+[[activities]]
+id = "n4-07-phone-prohibition-choice"
+type = "multiple_choice"
+prompt = "Choose the rule that prohibits phone calls in the hallway."
+
+  [[activities.options]]
+  id = "n4-07-phone-prohibition-choice-correct"
+  isCorrect = true
+  feedback = "Correct. 電話してはいけません prohibits phone calls."
+
+    [activities.options.choice]
+    kanji = "廊下で電話してはいけません。"
+    hiragana = "ろうかででんわしてはいけません。"
+    romaji = "roukadedenwashite wa ikemasen."
+    english = "You must not talk on the phone in the hallway."
+
+  [[activities.options]]
+  id = "n4-07-phone-prohibition-choice-distractor-1"
+  isCorrect = false
+  feedback = "This says phone calls are required."
+
+    [activities.options.choice]
+    kanji = "廊下で電話しなければなりません。"
+    hiragana = "ろうかででんわしなければなりません。"
+    romaji = "roukadedenwashinakerebanarimasen."
+    english = "You must talk on the phone in the hallway."
+
+  [[activities.options]]
+  id = "n4-07-phone-prohibition-choice-distractor-2"
+  isCorrect = false
+  feedback = "This asks permission instead of stating prohibition."
+
+    [activities.options.choice]
+    kanji = "廊下で電話してもいいですか。"
+    hiragana = "ろうかででんわしてもいいですか。"
+    romaji = "roukadedenwashitemoiidesuka."
+    english = "May I talk on the phone in the hallway?"
+
+[[activities]]
+id = "n4-07-card-rule-choice"
+type = "multiple_choice"
+prompt = "Choose the sentence that says a card must be shown at reception."
+
+  [[activities.options]]
+  id = "n4-07-card-rule-choice-correct"
+  isCorrect = true
+  feedback = "Correct. The sentence gives the place and required action."
+
+    [activities.options.choice]
+    kanji = "受付でカードを見せなければなりません。"
+    hiragana = "うけつけでカードをみせなければなりません。"
+    romaji = "uketsukedekaーdo o misenakerebanarimasen."
+    english = "You must show the card at reception."
+
+  [[activities.options]]
+  id = "n4-07-card-rule-choice-distractor-1"
+  isCorrect = false
+  feedback = "This says showing the card is not allowed."
+
+    [activities.options.choice]
+    kanji = "受付でカードを見せてはいけません。"
+    hiragana = "うけつけでカードをみせてはいけません。"
+    romaji = "uketsukedekaーdo o misete wa ikemasen."
+    english = "You must not show the card at reception."
+
+  [[activities.options]]
+  id = "n4-07-card-rule-choice-distractor-2"
+  isCorrect = false
+  feedback = "This asks if showing a card is okay."
+
+    [activities.options.choice]
+    kanji = "受付でカードを見せてもいいですか。"
+    hiragana = "うけつけでカードをみせてもいいですか。"
+    romaji = "uketsukedekaーdo o misetemoiidesuka."
+    english = "May I show the card at reception?"
+
+[[activities]]
+id = "n4-07-rules-reading"
+type = "reading_matrix"
+prompt = "Read the public facility rules and answer the question."
+
+  [[activities.passage]]
+  kanji = "この建物では、受付でカードを見せなければなりません。"
+  hiragana = "このたてものでは、うけつけでカードをみせなければなりません。"
+  romaji = "kono tatemo no de wa, uketsukedekaーdo o misenakerebanarimasen."
+  english = "In this building, you must show a card at reception."
+
+  [[activities.passage]]
+  kanji = "展示室で写真を撮ってもいいですが、廊下で電話してはいけません。"
+  hiragana = "てんじしつでしゃしんをとってもいいですが、ろうかででんわしてはいけません。"
+  romaji = "tenjishitsudeshashin' o tottemoiidesuga, roukadedenwashite wa ikemasen."
+  english = "You may take photos in the exhibition room, but you must not talk on the phone in the hallway."
+
+  [[activities.passage]]
+  kanji = "規則を守らなければなりません。"
+  hiragana = "きそくをまもらなければなりません。"
+  romaji = "kisoku o mamoranakerebanarimasen."
+  english = "You must follow the rules."
+
+  [[activities.questions]]
+  id = "n4-07-rules-reading-question"
+  prompt = "What is not allowed in the hallway?"
+
+    [activities.questions.line]
+    kanji = "廊下で何をしてはいけませんか。"
+    hiragana = "ろうかでなにをしてはいけませんか。"
+    romaji = "roukadenani o shite wa ikemasenka."
+    english = "What must you not do in the hallway?"
+
+    [[activities.questions.options]]
+    id = "n4-07-rules-reading-question-correct"
+    isCorrect = true
+    feedback = "Correct. Phone calls are prohibited in the hallway."
+
+      [activities.questions.options.choice]
+      kanji = "電話してはいけません。"
+      hiragana = "でんわしてはいけません。"
+      romaji = "denwashite wa ikemasen."
+      english = "You must not talk on the phone."
+
+    [[activities.questions.options]]
+    id = "n4-07-rules-reading-question-distractor-1"
+    isCorrect = false
+    feedback = "Photos are allowed in the exhibition room."
+
+      [activities.questions.options.choice]
+      kanji = "写真を撮ってはいけません。"
+      hiragana = "しゃしんをとってはいけません。"
+      romaji = "shashin' o totte wa ikemasen."
+      english = "You must not take photos."
+
+    [[activities.questions.options]]
+    id = "n4-07-rules-reading-question-distractor-2"
+    isCorrect = false
+    feedback = "Showing a card is required, not prohibited."
+
+      [activities.questions.options.choice]
+      kanji = "カードを見せてはいけません。"
+      hiragana = "カードをみせてはいけません。"
+      romaji = "kaーdo o misete wa ikemasen."
+      english = "You must not show a card."
+
+[[activities]]
+id = "n4-07-rules-dialogue"
+type = "dialogue_branch"
+prompt = "Choose natural responses when asking about public facility rules."
+openingNodeId = "n4-07-rules-dialogue-start"
+
+  [[activities.nodes]]
+  id = "n4-07-rules-dialogue-start"
+  speaker = ""
+
+    [activities.nodes.line]
+    kanji = "この展示室で写真を撮ってもいいですか。"
+    hiragana = "このてんじしつでしゃしんをとってもいいですか。"
+    romaji = "kono tenjishitsudeshashin' o tottemoiidesuka."
+    english = "May I take photos in this exhibition room?"
+
+    [[activities.nodes.choices]]
+    id = "n4-07-rules-dialogue-start-correct"
+    feedback = ""
+    nextNodeId = "n4-07-rules-dialogue-hallway"
+
+      [activities.nodes.choices.response]
+      kanji = "はい、写真を撮ってもいいです。"
+      hiragana = "はい、しゃしんをとってもいいです。"
+      romaji = "hai, shashin' o tottemoiidesu."
+      english = "Yes, you may take photos."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+    [[activities.nodes.choices]]
+    id = "n4-07-rules-dialogue-start-impostor"
+    feedback = ""
+    nextNodeId = "n4-07-rules-dialogue-hallway"
+
+      [activities.nodes.choices.response]
+      kanji = "はい、写真を撮らなければなりません。"
+      hiragana = "はい、しゃしんをとらなければなりません。"
+      romaji = "hai, shashin' o toranakerebanarimasen."
+      english = "Yes, you must take photos."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+  [[activities.nodes]]
+  id = "n4-07-rules-dialogue-hallway"
+  speaker = ""
+
+    [activities.nodes.line]
+    kanji = "廊下で電話してもいいですか。"
+    hiragana = "ろうかででんわしてもいいですか。"
+    romaji = "roukadedenwashitemoiidesuka."
+    english = "May I talk on the phone in the hallway?"
+
+    [[activities.nodes.choices]]
+    id = "n4-07-rules-dialogue-hallway-correct"
+    feedback = ""
+
+      [activities.nodes.choices.response]
+      kanji = "いいえ、廊下で電話してはいけません。"
+      hiragana = "いいえ、ろうかででんわしてはいけません。"
+      romaji = "iie, roukadedenwashite wa ikemasen."
+      english = "No, you must not talk on the phone in the hallway."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+    [[activities.nodes.choices]]
+    id = "n4-07-rules-dialogue-hallway-impostor"
+    feedback = ""
+
+      [activities.nodes.choices.response]
+      kanji = "いいえ、廊下で電話しなければなりません。"
+      hiragana = "いいえ、ろうかででんわしなければなりません。"
+      romaji = "iie, roukadedenwashinakerebanarimasen."
+      english = "No, you must talk on the phone in the hallway."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
 [[grammarDetails]]
 pattern = "～てもいいですか"
 meaning = "May I...? (Asking for permission)"

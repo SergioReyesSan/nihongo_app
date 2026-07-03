@@ -579,6 +579,661 @@ prompt = "Choose the particle: I'll go [ ] it's sunny."
   explanation = "に is a destination marker."
   feedback = "N/A"
 
+[[activities]]
+id = "n4-08-meeting-delay-builder"
+type = "sentence_builder"
+prompt = "Build_ Because the train was delayed, I will be ten minutes late for the meeting."
+solutionTokenIds = [
+  "n4-08-meeting-delay-1",
+  "n4-08-meeting-delay-2",
+  "n4-08-meeting-delay-3"
+]
+feedback = "Correct. ので sounds appropriate for explaining a delay politely."
+
+  [activities.target]
+  kanji = "電車が遅れているので、会議に十分遅れます。"
+  hiragana = "でんしゃがおくれているので、かいぎにじゅっぷんおくれます。"
+  romaji = "denshagaokureteiru no de, kaiginijuppun'okuremasu."
+  english = "Because the train is delayed, I will be ten minutes late for the meeting."
+
+  [[activities.tokens]]
+  id = "n4-08-meeting-delay-1"
+
+    [activities.tokens.line]
+    kanji = "電車が遅れているので、"
+    hiragana = "でんしゃがおくれているので、"
+    romaji = "denshagaokureteiru no de,"
+    english = "because the train is delayed"
+
+  [[activities.tokens]]
+  id = "n4-08-meeting-delay-2"
+
+    [activities.tokens.line]
+    kanji = "会議に十分"
+    hiragana = "かいぎにじゅっぷん"
+    romaji = "kaiginijuppun"
+    english = "ten minutes for the meeting"
+
+  [[activities.tokens]]
+  id = "n4-08-meeting-delay-3"
+
+    [activities.tokens.line]
+    kanji = "遅れます。"
+    hiragana = "おくれます。"
+    romaji = "okuremasu."
+    english = "will be late"
+
+  [[activities.tokens]]
+  id = "n4-08-meeting-delay-x"
+
+    [activities.tokens.line]
+    kanji = "早く着きます。"
+    hiragana = "はやくつきます。"
+    romaji = "hayakutsukimasu."
+    english = "will arrive early"
+
+[[activities]]
+id = "n4-08-no-reservation-builder"
+type = "sentence_builder"
+prompt = "Build_ Because I did not make a reservation, I cannot enter now."
+solutionTokenIds = [
+  "n4-08-no-reservation-1",
+  "n4-08-no-reservation-2",
+  "n4-08-no-reservation-3"
+]
+feedback = "Good. 予約しなかったので gives the reason for the result."
+
+  [activities.target]
+  kanji = "予約しなかったので、今は入れません。"
+  hiragana = "よやくしなかったので、いまははいれません。"
+  romaji = "yoyakushinakatta no de, ima wa wa iremasen."
+  english = "Because I did not make a reservation, I cannot enter now."
+
+  [[activities.tokens]]
+  id = "n4-08-no-reservation-1"
+
+    [activities.tokens.line]
+    kanji = "予約しなかったので、"
+    hiragana = "よやくしなかったので、"
+    romaji = "yoyakushinakatta no de,"
+    english = "because I did not reserve"
+
+  [[activities.tokens]]
+  id = "n4-08-no-reservation-2"
+
+    [activities.tokens.line]
+    kanji = "今は"
+    hiragana = "いまは"
+    romaji = "ima wa"
+    english = "now"
+
+  [[activities.tokens]]
+  id = "n4-08-no-reservation-3"
+
+    [activities.tokens.line]
+    kanji = "入れません。"
+    hiragana = "はいれません。"
+    romaji = "hairemasen."
+    english = "cannot enter"
+
+  [[activities.tokens]]
+  id = "n4-08-no-reservation-x"
+
+    [activities.tokens.line]
+    kanji = "入ります。"
+    hiragana = "はいります。"
+    romaji = "hairimasu."
+    english = "enter"
+
+[[activities]]
+id = "n4-08-phone-battery-builder"
+type = "sentence_builder"
+prompt = "Build_ Because my phone battery died, I could not contact you."
+solutionTokenIds = [
+  "n4-08-phone-battery-1",
+  "n4-08-phone-battery-2",
+  "n4-08-phone-battery-3"
+]
+feedback = "Correct. The cause is the dead battery, and the result is no contact."
+
+  [activities.target]
+  kanji = "携帯の電池がなくなったので、連絡できませんでした。"
+  hiragana = "けいたいのでんちがなくなったので、れんらくできませんでした。"
+  romaji = "keitai no denchiganakunatta no de, renrakudekimasendeshita."
+  english = "Because my phone battery died, I could not contact you."
+
+  [[activities.tokens]]
+  id = "n4-08-phone-battery-1"
+
+    [activities.tokens.line]
+    kanji = "携帯の電池が"
+    hiragana = "けいたいのでんちが"
+    romaji = "keitai no denchiga"
+    english = "my phone battery"
+
+  [[activities.tokens]]
+  id = "n4-08-phone-battery-2"
+
+    [activities.tokens.line]
+    kanji = "なくなったので、"
+    hiragana = "なくなったので、"
+    romaji = "nakunatta no de,"
+    english = "because it died"
+
+  [[activities.tokens]]
+  id = "n4-08-phone-battery-3"
+
+    [activities.tokens.line]
+    kanji = "連絡できませんでした。"
+    hiragana = "れんらくできませんでした。"
+    romaji = "renrakudekimasendeshita."
+    english = "could not contact"
+
+  [[activities.tokens]]
+  id = "n4-08-phone-battery-x"
+
+    [activities.tokens.line]
+    kanji = "連絡しました。"
+    hiragana = "れんらくしました。"
+    romaji = "renrakushimashita."
+    english = "contacted"
+
+[[activities]]
+id = "n4-08-rain-event-builder"
+type = "sentence_builder"
+prompt = "Build_ Because it will rain tomorrow, the event has been canceled."
+solutionTokenIds = [
+  "n4-08-rain-event-1",
+  "n4-08-rain-event-2",
+  "n4-08-rain-event-3"
+]
+feedback = "Nice. 雨が降るので gives an expected cause."
+
+  [activities.target]
+  kanji = "明日は雨が降るので、イベントは中止です。"
+  hiragana = "あしたはあめがふるので、イベントはちゅうしです。"
+  romaji = "ashita wa amegafuru no de, ibento wa chuushidesu."
+  english = "Because it will rain tomorrow, the event is canceled."
+
+  [[activities.tokens]]
+  id = "n4-08-rain-event-1"
+
+    [activities.tokens.line]
+    kanji = "明日は雨が降るので、"
+    hiragana = "あしたはあめがふるので、"
+    romaji = "ashita wa amegafuru no de,"
+    english = "because it will rain tomorrow"
+
+  [[activities.tokens]]
+  id = "n4-08-rain-event-2"
+
+    [activities.tokens.line]
+    kanji = "イベントは"
+    hiragana = "イベントは"
+    romaji = "ibento wa"
+    english = "the event"
+
+  [[activities.tokens]]
+  id = "n4-08-rain-event-3"
+
+    [activities.tokens.line]
+    kanji = "中止です。"
+    hiragana = "ちゅうしです。"
+    romaji = "chuushidesu."
+    english = "is canceled"
+
+  [[activities.tokens]]
+  id = "n4-08-rain-event-x"
+
+    [activities.tokens.line]
+    kanji = "始まります。"
+    hiragana = "はじまります。"
+    romaji = "hajimarimasu."
+    english = "will start"
+
+[[activities]]
+id = "n4-08-delay-node-particle"
+type = "particle_sniper"
+prompt = "Choose the reason marker for a polite delay explanation."
+
+  [activities.target]
+  kanji = "電車が遅れているので、会議に遅れます。"
+  hiragana = "でんしゃがおくれているので、かいぎにおくれます。"
+  romaji = "denshagaokureteiru no de, kaiginiokuremasu."
+  english = "Because the train is delayed, I will be late for the meeting."
+
+  [activities.beforeGap]
+  kanji = "電車が遅れている"
+  hiragana = "でんしゃがおくれている"
+  romaji = "denshagaokureteiru"
+  english = "the train is delayed"
+
+  [activities.afterGap]
+  kanji = "会議に遅れます。"
+  hiragana = "かいぎにおくれます。"
+  romaji = "kaiginiokuremasu."
+  english = "will be late for the meeting"
+
+  [[activities.choices]]
+  id = "n4-08-delay-node-particle-choice-0"
+  particle = "ので"
+  romaji = "node"
+  isCorrect = true
+  explanation = "ので sounds polite and explanatory in an apology or report."
+  feedback = "Correct. ので fits the polite context."
+
+  [[activities.choices]]
+  id = "n4-08-delay-node-particle-choice-1"
+  particle = "を"
+  romaji = "o"
+  isCorrect = false
+  explanation = "を marks an object, not a reason."
+  feedback = "Use a reason connector here."
+
+  [[activities.choices]]
+  id = "n4-08-delay-node-particle-choice-2"
+  particle = "まで"
+  romaji = "made"
+  isCorrect = false
+  explanation = "まで marks until, not because."
+  feedback = "This sentence needs a cause connector."
+
+[[activities]]
+id = "n4-08-rain-kara-particle"
+type = "particle_sniper"
+prompt = "Choose the casual reason marker for rain causing cancellation."
+
+  [activities.target]
+  kanji = "雨だから、今日は行きません。"
+  hiragana = "あめだから、きょうはいきません。"
+  romaji = "amedakara, kyou wa ikimasen."
+  english = "Because it is raining, I will not go today."
+
+  [activities.beforeGap]
+  kanji = "雨だ"
+  hiragana = "あめだ"
+  romaji = "ameda"
+  english = "it is rain"
+
+  [activities.afterGap]
+  kanji = "今日は行きません。"
+  hiragana = "きょうはいきません。"
+  romaji = "kyou wa ikimasen."
+  english = "will not go today"
+
+  [[activities.choices]]
+  id = "n4-08-rain-kara-particle-choice-0"
+  particle = "から"
+  romaji = "kara"
+  isCorrect = true
+  explanation = "だから connects a noun or na adjective reason to the result."
+  feedback = "Correct. 雨だから gives the reason."
+
+  [[activities.choices]]
+  id = "n4-08-rain-kara-particle-choice-1"
+  particle = "ので"
+  romaji = "node"
+  isCorrect = false
+  explanation = "雨なので is possible, but the sentence start is 雨だ, so から completes だから."
+  feedback = "The prompt is looking for だから."
+
+  [[activities.choices]]
+  id = "n4-08-rain-kara-particle-choice-2"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks subject or contrast, not because."
+  feedback = "Use から after だ."
+
+[[activities]]
+id = "n4-08-cold-node-particle"
+type = "particle_sniper"
+prompt = "Choose the reason marker for asking to close the window."
+
+  [activities.target]
+  kanji = "寒いので、窓を閉めてもいいですか。"
+  hiragana = "さむいので、まどをしめてもいいですか。"
+  romaji = "samui no de, mado o shimetemoiidesuka."
+  english = "Because it is cold, may I close the window?"
+
+  [activities.beforeGap]
+  kanji = "寒い"
+  hiragana = "さむい"
+  romaji = "samui"
+  english = "cold"
+
+  [activities.afterGap]
+  kanji = "窓を閉めてもいいですか。"
+  hiragana = "まどをしめてもいいですか。"
+  romaji = "mado o shimetemoiidesuka."
+  english = "may I close the window"
+
+  [[activities.choices]]
+  id = "n4-08-cold-node-particle-choice-0"
+  particle = "ので"
+  romaji = "node"
+  isCorrect = true
+  explanation = "ので gives a polite reason before asking permission."
+  feedback = "Correct. It softens the request."
+
+  [[activities.choices]]
+  id = "n4-08-cold-node-particle-choice-1"
+  particle = "より"
+  romaji = "yori"
+  isCorrect = false
+  explanation = "より marks comparison, not cause."
+  feedback = "This is not a comparison sentence."
+
+  [[activities.choices]]
+  id = "n4-08-cold-node-particle-choice-2"
+  particle = "を"
+  romaji = "o"
+  isCorrect = false
+  explanation = "を marks an object, not a reason."
+  feedback = "Use a reason connector."
+
+[[activities]]
+id = "n4-08-meeting-delay-choice"
+type = "multiple_choice"
+prompt = "Choose the polite explanation for being ten minutes late to a meeting."
+
+  [[activities.options]]
+  id = "n4-08-meeting-delay-choice-correct"
+  isCorrect = true
+  feedback = "Correct. ので is polite and the result matches the delay."
+
+    [activities.options.choice]
+    kanji = "電車が遅れているので、会議に十分遅れます。"
+    hiragana = "でんしゃがおくれているので、かいぎにじゅっぷんおくれます。"
+    romaji = "denshagaokureteiru no de, kaiginijuppun'okuremasu."
+    english = "Because the train is delayed, I will be ten minutes late for the meeting."
+
+  [[activities.options]]
+  id = "n4-08-meeting-delay-choice-distractor-1"
+  isCorrect = false
+  feedback = "This says the meeting is delayed, not the train."
+
+    [activities.options.choice]
+    kanji = "会議が遅れているので、電車に十分遅れます。"
+    hiragana = "かいぎがおくれているので、でんしゃにじゅっぷんおくれます。"
+    romaji = "kaigigaokureteiru no de, denshanijuppun'okuremasu."
+    english = "Because the meeting is delayed, I will be ten minutes late for the train."
+
+  [[activities.options]]
+  id = "n4-08-meeting-delay-choice-distractor-2"
+  isCorrect = false
+  feedback = "This says arrival will be early, the opposite result."
+
+    [activities.options.choice]
+    kanji = "電車が遅れているので、会議に早く着きます。"
+    hiragana = "でんしゃがおくれているので、かいぎにはやくつきます。"
+    romaji = "denshagaokureteiru no de, kaigini wa yakutsukimasu."
+    english = "Because the train is delayed, I will arrive early for the meeting."
+
+[[activities]]
+id = "n4-08-reservation-result-choice"
+type = "multiple_choice"
+prompt = "Choose the sentence where no reservation causes inability to enter."
+
+  [[activities.options]]
+  id = "n4-08-reservation-result-choice-correct"
+  isCorrect = true
+  feedback = "Correct. The reason and result are logically connected."
+
+    [activities.options.choice]
+    kanji = "予約しなかったので、今は入れません。"
+    hiragana = "よやくしなかったので、いまははいれません。"
+    romaji = "yoyakushinakatta no de, ima wa wa iremasen."
+    english = "Because I did not make a reservation, I cannot enter now."
+
+  [[activities.options]]
+  id = "n4-08-reservation-result-choice-distractor-1"
+  isCorrect = false
+  feedback = "This says the speaker reserved, so the result does not match."
+
+    [activities.options.choice]
+    kanji = "予約したので、今は入れません。"
+    hiragana = "よやくしたので、いまははいれません。"
+    romaji = "yoyakushita no de, ima wa wa iremasen."
+    english = "Because I made a reservation, I cannot enter now."
+
+  [[activities.options]]
+  id = "n4-08-reservation-result-choice-distractor-2"
+  isCorrect = false
+  feedback = "This says the speaker can enter."
+
+    [activities.options.choice]
+    kanji = "予約しなかったので、今入れます。"
+    hiragana = "よやくしなかったので、いまはいれます。"
+    romaji = "yoyakushinakatta no de, ima wa iremasu."
+    english = "Because I did not make a reservation, I can enter now."
+
+[[activities]]
+id = "n4-08-phone-battery-choice"
+type = "multiple_choice"
+prompt = "Choose the reason that explains why the speaker could not contact someone."
+
+  [[activities.options]]
+  id = "n4-08-phone-battery-choice-correct"
+  isCorrect = true
+  feedback = "Correct. The phone battery problem causes the communication problem."
+
+    [activities.options.choice]
+    kanji = "携帯の電池がなくなったので、連絡できませんでした。"
+    hiragana = "けいたいのでんちがなくなったので、れんらくできませんでした。"
+    romaji = "keitai no denchiganakunatta no de, renrakudekimasendeshita."
+    english = "Because my phone battery died, I could not contact you."
+
+  [[activities.options]]
+  id = "n4-08-phone-battery-choice-distractor-1"
+  isCorrect = false
+  feedback = "This says the speaker could contact someone."
+
+    [activities.options.choice]
+    kanji = "携帯の電池がなくなったので、連絡できました。"
+    hiragana = "けいたいのでんちがなくなったので、れんらくできました。"
+    romaji = "keitai no denchiganakunatta no de, renrakudekimashita."
+    english = "Because my phone battery died, I could contact you."
+
+  [[activities.options]]
+  id = "n4-08-phone-battery-choice-distractor-2"
+  isCorrect = false
+  feedback = "This explains a late train, not a failed contact."
+
+    [activities.options.choice]
+    kanji = "電車が止まったので、連絡できませんでした。"
+    hiragana = "でんしゃがとまったので、れんらくできませんでした。"
+    romaji = "denshagatomatta no de, renrakudekimasendeshita."
+    english = "Because the train stopped, I could not contact you."
+
+[[activities]]
+id = "n4-08-cancellation-choice"
+type = "multiple_choice"
+prompt = "Choose the sentence that says rain tomorrow causes the event cancellation."
+
+  [[activities.options]]
+  id = "n4-08-cancellation-choice-correct"
+  isCorrect = true
+  feedback = "Correct. The future rain is the reason for cancellation."
+
+    [activities.options.choice]
+    kanji = "明日は雨が降るので、イベントは中止です。"
+    hiragana = "あしたはあめがふるので、イベントはちゅうしです。"
+    romaji = "ashita wa amegafuru no de, ibento wa chuushidesu."
+    english = "Because it will rain tomorrow, the event is canceled."
+
+  [[activities.options]]
+  id = "n4-08-cancellation-choice-distractor-1"
+  isCorrect = false
+  feedback = "This says the event starts because of rain."
+
+    [activities.options.choice]
+    kanji = "明日は雨が降るので、イベントは始まります。"
+    hiragana = "あしたはあめがふるので、イベントははじまります。"
+    romaji = "ashita wa amegafuru no de, ibento wa wa jimarimasu."
+    english = "Because it will rain tomorrow, the event will start."
+
+  [[activities.options]]
+  id = "n4-08-cancellation-choice-distractor-2"
+  isCorrect = false
+  feedback = "This gives no clear cause."
+
+    [activities.options.choice]
+    kanji = "イベントは中止ですが、明日は雨が降ります。"
+    hiragana = "イベントはちゅうしですが、あしたはあめがふります。"
+    romaji = "ibento wa chuushidesuga, ashita wa amegafurimasu."
+    english = "The event is canceled, but it will rain tomorrow."
+
+[[activities]]
+id = "n4-08-cause-reading"
+type = "reading_matrix"
+prompt = "Read the delay message and answer the cause question."
+
+  [[activities.passage]]
+  kanji = "すみません。電車が遅れているので、会議に十分遅れます。"
+  hiragana = "すみません。でんしゃがおくれているので、かいぎにじゅっぷんおくれます。"
+  romaji = "sumimasen. denshagaokureteiru no de, kaiginijuppun'okuremasu."
+  english = "I am sorry. Because the train is delayed, I will be ten minutes late for the meeting."
+
+  [[activities.passage]]
+  kanji = "携帯の電池もなくなったので、さっき連絡できませんでした。"
+  hiragana = "けいたいのでんちもなくなったので、さっきれんらくできませんでした。"
+  romaji = "keitai no denchimonakunatta no de, sakkirenrakudekimasendeshita."
+  english = "Because my phone battery also died, I could not contact you earlier."
+
+  [[activities.passage]]
+  kanji = "駅に着いたら、すぐ電話します。"
+  hiragana = "えきについたら、すぐでんわします。"
+  romaji = "ekinitsuitara, sugudenwashimasu."
+  english = "When I arrive at the station, I will call right away."
+
+  [[activities.questions]]
+  id = "n4-08-cause-reading-question"
+  prompt = "Why could the speaker not contact someone earlier?"
+
+    [activities.questions.line]
+    kanji = "どうしてさっき連絡できませんでしたか。"
+    hiragana = "どうしてさっきれんらくできませんでしたか。"
+    romaji = "doushitesakkirenrakudekimasendeshitaka."
+    english = "Why could the speaker not contact someone earlier?"
+
+    [[activities.questions.options]]
+    id = "n4-08-cause-reading-question-correct"
+    isCorrect = true
+    feedback = "Correct. The phone battery died."
+
+      [activities.questions.options.choice]
+      kanji = "携帯の電池がなくなったからです。"
+      hiragana = "けいたいのでんちがなくなったからです。"
+      romaji = "keitai no denchiganakunattakaradesu."
+      english = "Because the phone battery died."
+
+    [[activities.questions.options]]
+    id = "n4-08-cause-reading-question-distractor-1"
+    isCorrect = false
+    feedback = "The train delay explains being late, not the failed contact."
+
+      [activities.questions.options.choice]
+      kanji = "電車が遅れているからです。"
+      hiragana = "でんしゃがおくれているからです。"
+      romaji = "denshagaokureteirukaradesu."
+      english = "Because the train is delayed."
+
+    [[activities.questions.options]]
+    id = "n4-08-cause-reading-question-distractor-2"
+    isCorrect = false
+    feedback = "The speaker says they will call after arriving."
+
+      [activities.questions.options.choice]
+      kanji = "駅に着いたからです。"
+      hiragana = "えきについたからです。"
+      romaji = "ekinitsuitakaradesu."
+      english = "Because they arrived at the station."
+
+[[activities]]
+id = "n4-08-delay-dialogue"
+type = "dialogue_branch"
+prompt = "Choose clear cause and effect explanations in a delay conversation."
+openingNodeId = "n4-08-delay-dialogue-start"
+
+  [[activities.nodes]]
+  id = "n4-08-delay-dialogue-start"
+  speaker = ""
+
+    [activities.nodes.line]
+    kanji = "どうして会議に遅れますか。"
+    hiragana = "どうしてかいぎにおくれますか。"
+    romaji = "doushitekaiginiokuremasuka."
+    english = "Why will you be late for the meeting?"
+
+    [[activities.nodes.choices]]
+    id = "n4-08-delay-dialogue-start-correct"
+    feedback = ""
+    nextNodeId = "n4-08-delay-dialogue-contact"
+
+      [activities.nodes.choices.response]
+      kanji = "電車が遅れているので、十分遅れます。"
+      hiragana = "でんしゃがおくれているので、じゅっぷんおくれます。"
+      romaji = "denshagaokureteiru no de, juppun'okuremasu."
+      english = "Because the train is delayed, I will be ten minutes late."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+    [[activities.nodes.choices]]
+    id = "n4-08-delay-dialogue-start-impostor"
+    feedback = ""
+    nextNodeId = "n4-08-delay-dialogue-contact"
+
+      [activities.nodes.choices.response]
+      kanji = "会議が遅れているので、電車に遅れます。"
+      hiragana = "かいぎがおくれているので、でんしゃにおくれます。"
+      romaji = "kaigigaokureteiru no de, denshaniokuremasu."
+      english = "Because the meeting is delayed, I will be late for the train."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+  [[activities.nodes]]
+  id = "n4-08-delay-dialogue-contact"
+  speaker = ""
+
+    [activities.nodes.line]
+    kanji = "さっき連絡できましたか。"
+    hiragana = "さっきれんらくできましたか。"
+    romaji = "sakkirenrakudekimashitaka."
+    english = "Were you able to contact us earlier?"
+
+    [[activities.nodes.choices]]
+    id = "n4-08-delay-dialogue-contact-correct"
+    feedback = ""
+
+      [activities.nodes.choices.response]
+      kanji = "携帯の電池がなくなったので、連絡できませんでした。"
+      hiragana = "けいたいのでんちがなくなったので、れんらくできませんでした。"
+      romaji = "keitai no denchiganakunatta no de, renrakudekimasendeshita."
+      english = "Because my phone battery died, I could not contact you."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+    [[activities.nodes.choices]]
+    id = "n4-08-delay-dialogue-contact-impostor"
+    feedback = ""
+
+      [activities.nodes.choices.response]
+      kanji = "携帯の電池がなくなったので、連絡できました。"
+      hiragana = "けいたいのでんちがなくなったので、れんらくできました。"
+      romaji = "keitai no denchiganakunatta no de, renrakudekimashita."
+      english = "Because my phone battery died, I could contact you."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
 [[grammarDetails]]
 pattern = "～から"
 meaning = "Because (subjective/personal reason)."

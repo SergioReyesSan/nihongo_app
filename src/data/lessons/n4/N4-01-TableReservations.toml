@@ -373,6 +373,838 @@ prompt = "Choose the natural way to say 'We are 4 people'."
   romaji = "yonindesu."
   english = "We are four people."
 
+[[activities]]
+id = "n4-01-arrive-before-party-builder"
+type = "sentence_builder"
+prompt = "Build_ Before the group arrives, I will confirm the reservation name and seat type."
+solutionTokenIds = [
+  "n4-01-arrive-before-party-1",
+  "n4-01-arrive-before-party-2",
+  "n4-01-arrive-before-party-3",
+  "n4-01-arrive-before-party-4"
+]
+feedback = "Good. The order links the arrival timing with the confirmation action."
+
+  [activities.target]
+  kanji = "みんなが着く前に予約の名前と席を確認します。"
+  hiragana = "みんながつくまえによやくのなまえとせきをかくにんします。"
+  romaji = "minnagatsukumaeniyoyaku no namaetoseki o kakuninshimasu."
+  english = "Before everyone arrives, I will confirm the reservation name and seats."
+
+  [[activities.tokens]]
+  id = "n4-01-arrive-before-party-1"
+
+    [activities.tokens.line]
+    kanji = "みんなが着く前に"
+    hiragana = "みんながつくまえに"
+    romaji = "minnagatsukumaeni"
+    english = "before everyone arrives"
+
+  [[activities.tokens]]
+  id = "n4-01-arrive-before-party-2"
+
+    [activities.tokens.line]
+    kanji = "予約の名前と"
+    hiragana = "よやくのなまえと"
+    romaji = "yoyaku no namaeto"
+    english = "the reservation name and"
+
+  [[activities.tokens]]
+  id = "n4-01-arrive-before-party-3"
+
+    [activities.tokens.line]
+    kanji = "席を"
+    hiragana = "せきを"
+    romaji = "seki o"
+    english = "the seats"
+
+  [[activities.tokens]]
+  id = "n4-01-arrive-before-party-4"
+
+    [activities.tokens.line]
+    kanji = "確認します。"
+    hiragana = "かくにんします。"
+    romaji = "kakuninshimasu."
+    english = "confirm"
+
+  [[activities.tokens]]
+  id = "n4-01-arrive-before-party-x"
+
+    [activities.tokens.line]
+    kanji = "席に"
+    hiragana = "せきに"
+    romaji = "sekini"
+    english = "to the seat"
+
+[[activities]]
+id = "n4-01-drink-plan-after-seated-builder"
+type = "sentence_builder"
+prompt = "Build_ After sitting down, we will decide whether to add all you can drink."
+solutionTokenIds = [
+  "n4-01-drink-plan-after-seated-1",
+  "n4-01-drink-plan-after-seated-2",
+  "n4-01-drink-plan-after-seated-3",
+  "n4-01-drink-plan-after-seated-4"
+]
+feedback = "Nice. 座ってから places the decision after being seated."
+
+  [activities.target]
+  kanji = "席に座ってから飲み放題を付けるか決めます。"
+  hiragana = "せきにすわってからのみほうだいをつけるかきめます。"
+  romaji = "sekinisuwattekara no mihoudai o tsukerukakimemasu."
+  english = "After sitting down, we will decide whether to add all-you-can-drink."
+
+  [[activities.tokens]]
+  id = "n4-01-drink-plan-after-seated-1"
+
+    [activities.tokens.line]
+    kanji = "席に座ってから"
+    hiragana = "せきにすわってから"
+    romaji = "sekinisuwattekara"
+    english = "after sitting at the seats"
+
+  [[activities.tokens]]
+  id = "n4-01-drink-plan-after-seated-2"
+
+    [activities.tokens.line]
+    kanji = "飲み放題を"
+    hiragana = "のみほうだいを"
+    romaji = "nomihoudai o"
+    english = "all-you-can-drink"
+
+  [[activities.tokens]]
+  id = "n4-01-drink-plan-after-seated-3"
+
+    [activities.tokens.line]
+    kanji = "付けるか"
+    hiragana = "つけるか"
+    romaji = "tsukeruka"
+    english = "whether to add"
+
+  [[activities.tokens]]
+  id = "n4-01-drink-plan-after-seated-4"
+
+    [activities.tokens.line]
+    kanji = "決めます。"
+    hiragana = "きめます。"
+    romaji = "kimemasu."
+    english = "decide"
+
+  [[activities.tokens]]
+  id = "n4-01-drink-plan-after-seated-x"
+
+    [activities.tokens.line]
+    kanji = "飲み放題に"
+    hiragana = "のみほうだいに"
+    romaji = "nomihoudaini"
+    english = "to all-you-can-drink"
+
+[[activities]]
+id = "n4-01-late-friend-notice-builder"
+type = "sentence_builder"
+prompt = "Build_ When one friend is late, I will tell the clerk first."
+solutionTokenIds = [
+  "n4-01-late-friend-notice-1",
+  "n4-01-late-friend-notice-2",
+  "n4-01-late-friend-notice-3"
+]
+feedback = "Correct. 一人遅れるときは sets the condition for what you tell staff."
+
+  [activities.target]
+  kanji = "一人遅れるときは先に店員さんに伝えます。"
+  hiragana = "ひとりおくれるときはさきにてんいんさんにつたえます。"
+  romaji = "hitoriokurerutoki wa sakiniten'insannitsutaemasu."
+  english = "When one person will be late, I will tell the clerk first."
+
+  [[activities.tokens]]
+  id = "n4-01-late-friend-notice-1"
+
+    [activities.tokens.line]
+    kanji = "一人遅れるときは"
+    hiragana = "ひとりおくれるときは"
+    romaji = "hitoriokurerutoki wa"
+    english = "when one person will be late"
+
+  [[activities.tokens]]
+  id = "n4-01-late-friend-notice-2"
+
+    [activities.tokens.line]
+    kanji = "先に店員さんに"
+    hiragana = "さきにてんいんさんに"
+    romaji = "sakiniten'insanni"
+    english = "to the clerk first"
+
+  [[activities.tokens]]
+  id = "n4-01-late-friend-notice-3"
+
+    [activities.tokens.line]
+    kanji = "伝えます。"
+    hiragana = "つたえます。"
+    romaji = "tsutaemasu."
+    english = "tell"
+
+  [[activities.tokens]]
+  id = "n4-01-late-friend-notice-x"
+
+    [activities.tokens.line]
+    kanji = "店員さんを"
+    hiragana = "てんいんさんを"
+    romaji = "ten'insan' o"
+    english = "the clerk as an object"
+
+[[activities]]
+id = "n4-01-seat-change-request-builder"
+type = "sentence_builder"
+prompt = "Build_ If the table is narrow, I will ask whether another seat is available."
+solutionTokenIds = [
+  "n4-01-seat-change-request-1",
+  "n4-01-seat-change-request-2",
+  "n4-01-seat-change-request-3",
+  "n4-01-seat-change-request-4"
+]
+feedback = "Correct. The sentence politely asks about a different seat."
+
+  [activities.target]
+  kanji = "席が狭いときは別の席があるか聞きます。"
+  hiragana = "せきがせまいときはべつのせきがあるかききます。"
+  romaji = "sekigasemaitoki wa betsu no sekigaarukakikimasu."
+  english = "When the seats are cramped, I will ask whether there are other seats."
+
+  [[activities.tokens]]
+  id = "n4-01-seat-change-request-1"
+
+    [activities.tokens.line]
+    kanji = "席が狭いときは"
+    hiragana = "せきがせまいときは"
+    romaji = "sekigasemaitoki wa"
+    english = "when the seats are cramped"
+
+  [[activities.tokens]]
+  id = "n4-01-seat-change-request-2"
+
+    [activities.tokens.line]
+    kanji = "別の席が"
+    hiragana = "べつのせきが"
+    romaji = "betsu no sekiga"
+    english = "other seats"
+
+  [[activities.tokens]]
+  id = "n4-01-seat-change-request-3"
+
+    [activities.tokens.line]
+    kanji = "あるか"
+    hiragana = "あるか"
+    romaji = "aruka"
+    english = "whether there are"
+
+  [[activities.tokens]]
+  id = "n4-01-seat-change-request-4"
+
+    [activities.tokens.line]
+    kanji = "聞きます。"
+    hiragana = "ききます。"
+    romaji = "kikimasu."
+    english = "ask"
+
+  [[activities.tokens]]
+  id = "n4-01-seat-change-request-x"
+
+    [activities.tokens.line]
+    kanji = "別の席を"
+    hiragana = "べつのせきを"
+    romaji = "betsu no seki o"
+    english = "other seats as object"
+
+[[activities]]
+id = "n4-01-course-confirm-builder"
+type = "sentence_builder"
+prompt = "Build_ Before ordering drinks, we will confirm the course."
+solutionTokenIds = [
+  "n4-01-course-confirm-1",
+  "n4-01-course-confirm-2",
+  "n4-01-course-confirm-3"
+]
+feedback = "Good. 前に marks what happens before ordering drinks."
+
+  [activities.target]
+  kanji = "飲み物を頼む前にコースを確認します。"
+  hiragana = "のみものをたのむまえにコースをかくにんします。"
+  romaji = "nomimo no o ta no mumaenikoーsu o kakuninshimasu."
+  english = "Before ordering drinks, we will confirm the course."
+
+  [[activities.tokens]]
+  id = "n4-01-course-confirm-1"
+
+    [activities.tokens.line]
+    kanji = "飲み物を頼む前に"
+    hiragana = "のみものをたのむまえに"
+    romaji = "nomimo no o ta no mumaeni"
+    english = "before ordering drinks"
+
+  [[activities.tokens]]
+  id = "n4-01-course-confirm-2"
+
+    [activities.tokens.line]
+    kanji = "コースを"
+    hiragana = "コースを"
+    romaji = "koーsu o"
+    english = "the course"
+
+  [[activities.tokens]]
+  id = "n4-01-course-confirm-3"
+
+    [activities.tokens.line]
+    kanji = "確認します。"
+    hiragana = "かくにんします。"
+    romaji = "kakuninshimasu."
+    english = "confirm"
+
+  [[activities.tokens]]
+  id = "n4-01-course-confirm-x"
+
+    [activities.tokens.line]
+    kanji = "コースで"
+    hiragana = "コースで"
+    romaji = "koーsude"
+    english = "by the course"
+
+[[activities]]
+id = "n4-01-name-o-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for confirming the reservation name."
+
+  [activities.target]
+  kanji = "予約の名前を確認します。"
+  hiragana = "よやくのなまえをかくにんします。"
+  romaji = "yoyaku no namae o kakuninshimasu."
+  english = "I confirm the reservation name."
+
+  [activities.beforeGap]
+  kanji = "予約の名前"
+  hiragana = "よやくのなまえ"
+  romaji = "yoyaku no namae"
+  english = "reservation name"
+
+  [activities.afterGap]
+  kanji = "確認します。"
+  hiragana = "かくにんします。"
+  romaji = "kakuninshimasu."
+  english = "confirm"
+
+  [[activities.choices]]
+  id = "n4-01-name-o-particle-choice-0"
+  particle = "を"
+  romaji = "o"
+  isCorrect = true
+  explanation = "を marks the reservation name as the thing being confirmed."
+  feedback = "Correct. The name is the direct object of 確認します."
+
+  [[activities.choices]]
+  id = "n4-01-name-o-particle-choice-1"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に would point to a target or destination, not the item being confirmed."
+  feedback = "Close, but the name itself is what you confirm."
+
+  [[activities.choices]]
+  id = "n4-01-name-o-particle-choice-2"
+  particle = "で"
+  romaji = "de"
+  isCorrect = false
+  explanation = "で marks a place or method, not the reservation name."
+  feedback = "This would sound like a means or place marker."
+
+[[activities]]
+id = "n4-01-clerk-ni-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for telling the clerk that one person is late."
+
+  [activities.target]
+  kanji = "店員さんに一人遅れると伝えます。"
+  hiragana = "てんいんさんにひとりおくれるとつたえます。"
+  romaji = "ten'insannihitoriokurerutotsutaemasu."
+  english = "I tell the clerk that one person will be late."
+
+  [activities.beforeGap]
+  kanji = "店員さん"
+  hiragana = "てんいんさん"
+  romaji = "ten'insan"
+  english = "clerk"
+
+  [activities.afterGap]
+  kanji = "一人遅れると伝えます。"
+  hiragana = "ひとりおくれるとつたえます。"
+  romaji = "hitoriokurerutotsutaemasu."
+  english = "tell that one person will be late"
+
+  [[activities.choices]]
+  id = "n4-01-clerk-ni-particle-choice-0"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = true
+  explanation = "に marks the person receiving the information."
+  feedback = "Correct. The clerk is the recipient of the message."
+
+  [[activities.choices]]
+  id = "n4-01-clerk-ni-particle-choice-1"
+  particle = "を"
+  romaji = "o"
+  isCorrect = false
+  explanation = "を would make the clerk the direct object, which does not fit 伝えます here."
+  feedback = "This changes the clerk into the object rather than the listener."
+
+  [[activities.choices]]
+  id = "n4-01-clerk-ni-particle-choice-2"
+  particle = "で"
+  romaji = "de"
+  isCorrect = false
+  explanation = "で marks a place or means, not the person being told."
+  feedback = "Use で for where or how something happens."
+
+[[activities]]
+id = "n4-01-seat-ga-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for saying another seat is available."
+
+  [activities.target]
+  kanji = "別の席がありますか。"
+  hiragana = "べつのせきがありますか。"
+  romaji = "betsu no sekigaarimasuka."
+  english = "Is there another seat?"
+
+  [activities.beforeGap]
+  kanji = "別の席"
+  hiragana = "べつのせき"
+  romaji = "betsu no seki"
+  english = "another seat"
+
+  [activities.afterGap]
+  kanji = "ありますか。"
+  hiragana = "ありますか。"
+  romaji = "arimasuka."
+  english = "is there"
+
+  [[activities.choices]]
+  id = "n4-01-seat-ga-particle-choice-0"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = true
+  explanation = "が marks what exists in an あります question."
+  feedback = "Correct. が marks the thing whose existence is being asked about."
+
+  [[activities.choices]]
+  id = "n4-01-seat-ga-particle-choice-1"
+  particle = "を"
+  romaji = "o"
+  isCorrect = false
+  explanation = "を marks a direct object, but あります is not taking an object here."
+  feedback = "あります needs the existing thing marked with が."
+
+  [[activities.choices]]
+  id = "n4-01-seat-ga-particle-choice-2"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に can mark location, but it does not mark the seat that exists."
+  feedback = "Use に for where something exists, not what exists."
+
+[[activities]]
+id = "n4-01-smoking-vs-nonsmoking-choice"
+type = "multiple_choice"
+prompt = "Choose the answer that requests non smoking seats for a group of five."
+
+  [[activities.options]]
+  id = "n4-01-smoking-vs-nonsmoking-choice-correct"
+  isCorrect = true
+  feedback = "Correct. 五人で禁煙席 asks for non smoking seats for five people."
+
+    [activities.options.choice]
+    kanji = "五人で禁煙席をお願いします。"
+    hiragana = "ごにんできんえんせきをおねがいします。"
+    romaji = "gonindekin'enseki o onegaishimasu."
+    english = "For five people, non-smoking seats please."
+
+  [[activities.options]]
+  id = "n4-01-smoking-vs-nonsmoking-choice-distractor-1"
+  isCorrect = false
+  feedback = "This is close, but 喫煙席 asks for smoking seats."
+
+    [activities.options.choice]
+    kanji = "五人で喫煙席をお願いします。"
+    hiragana = "ごにんできつえんせきをおねがいします。"
+    romaji = "gonindekitsuenseki o onegaishimasu."
+    english = "For five people, smoking seats please."
+
+  [[activities.options]]
+  id = "n4-01-smoking-vs-nonsmoking-choice-distractor-2"
+  isCorrect = false
+  feedback = "This changes the group size to four people."
+
+    [activities.options.choice]
+    kanji = "四人で禁煙席をお願いします。"
+    hiragana = "よにんできんえんせきをおねがいします。"
+    romaji = "yonindekin'enseki o onegaishimasu."
+    english = "For four people, non-smoking seats please."
+
+  [activities.listeningCue]
+  kanji = "五人で禁煙席をお願いします。"
+  hiragana = "ごにんできんえんせきをおねがいします。"
+  romaji = "gonindekin'enseki o onegaishimasu."
+  english = "For five people, non-smoking seats please."
+
+[[activities]]
+id = "n4-01-reservation-name-choice"
+type = "multiple_choice"
+prompt = "Choose the natural answer when staff asks for the reservation name."
+
+  [[activities.options]]
+  id = "n4-01-reservation-name-choice-correct"
+  isCorrect = true
+  feedback = "Correct. 名前 is answered with the reservation name."
+
+    [activities.options.choice]
+    kanji = "田中の名前で予約しています。"
+    hiragana = "たなかのなまえでよやくしています。"
+    romaji = "tanaka no namaedeyoyakushiteimasu."
+    english = "The reservation is under the name Tanaka."
+
+  [[activities.options]]
+  id = "n4-01-reservation-name-choice-distractor-1"
+  isCorrect = false
+  feedback = "This answers the number of people, not the reservation name."
+
+    [activities.options.choice]
+    kanji = "五人で予約しています。"
+    hiragana = "ごにんでよやくしています。"
+    romaji = "gonindeyoyakushiteimasu."
+    english = "I have a reservation for five people."
+
+  [[activities.options]]
+  id = "n4-01-reservation-name-choice-distractor-2"
+  isCorrect = false
+  feedback = "This asks for a seat but does not give the reservation name."
+
+    [activities.options.choice]
+    kanji = "禁煙席をお願いします。"
+    hiragana = "きんえんせきをおねがいします。"
+    romaji = "kin'enseki o onegaishimasu."
+    english = "A non-smoking seat please."
+
+  [activities.listeningCue]
+  kanji = "ご予約のお名前をお願いします。"
+  hiragana = "ごよやくのおなまえをおねがいします。"
+  romaji = "goyoyaku no onamae o onegaishimasu."
+  english = "May I have the name for the reservation?"
+
+[[activities]]
+id = "n4-01-drink-option-choice"
+type = "multiple_choice"
+prompt = "Choose the sentence that says the group will decide the drink plan after seeing the menu."
+
+  [[activities.options]]
+  id = "n4-01-drink-option-choice-correct"
+  isCorrect = true
+  feedback = "Correct. メニューを見てから means after seeing the menu."
+
+    [activities.options.choice]
+    kanji = "メニューを見てから飲み放題を決めます。"
+    hiragana = "メニューをみてからのみほうだいをきめます。"
+    romaji = "menyuー o mitekara no mihoudai o kimemasu."
+    english = "We will decide on all-you-can-drink after looking at the menu."
+
+  [[activities.options]]
+  id = "n4-01-drink-option-choice-distractor-1"
+  isCorrect = false
+  feedback = "This says before seeing the menu, which reverses the timing."
+
+    [activities.options.choice]
+    kanji = "メニューを見る前に飲み放題を決めます。"
+    hiragana = "メニューをみるまえにのみほうだいをきめます。"
+    romaji = "menyuー o mirumaeni no mihoudai o kimemasu."
+    english = "We will decide on all-you-can-drink before looking at the menu."
+
+  [[activities.options]]
+  id = "n4-01-drink-option-choice-distractor-2"
+  isCorrect = false
+  feedback = "This confirms seats, not the drink plan."
+
+    [activities.options.choice]
+    kanji = "メニューを見てから席を確認します。"
+    hiragana = "メニューをみてからせきをかくにんします。"
+    romaji = "menyuー o mitekaraseki o kakuninshimasu."
+    english = "After seeing the menu, we will confirm the seats."
+
+[[activities]]
+id = "n4-01-delayed-member-choice"
+type = "multiple_choice"
+prompt = "Choose the clearest way to tell staff that one person will arrive later."
+
+  [[activities.options]]
+  id = "n4-01-delayed-member-choice-correct"
+  isCorrect = true
+  feedback = "Correct. あとで来ます clearly says the person will come later."
+
+    [activities.options.choice]
+    kanji = "一人はあとで来ます。"
+    hiragana = "ひとりはあとできます。"
+    romaji = "hitori wa atodekimasu."
+    english = "One person will come later."
+
+  [[activities.options]]
+  id = "n4-01-delayed-member-choice-distractor-1"
+  isCorrect = false
+  feedback = "This says one person already went home."
+
+    [activities.options.choice]
+    kanji = "一人はもう帰りました。"
+    hiragana = "ひとりはもうかえりました。"
+    romaji = "hitori wa moukaerimashita."
+    english = "One person already went home."
+
+  [[activities.options]]
+  id = "n4-01-delayed-member-choice-distractor-2"
+  isCorrect = false
+  feedback = "This changes the number of late people."
+
+    [activities.options.choice]
+    kanji = "二人はあとで来ます。"
+    hiragana = "ふたりはあとできます。"
+    romaji = "futari wa atodekimasu."
+    english = "Two people will come later."
+
+  [activities.listeningCue]
+  kanji = "一人はあとで来ます。"
+  hiragana = "ひとりはあとできます。"
+  romaji = "hitori wa atodekimasu."
+  english = "One person will come later."
+
+[[activities]]
+id = "n4-01-course-count-choice"
+type = "multiple_choice"
+prompt = "Choose the response that confirms two courses and all you can drink."
+
+  [[activities.options]]
+  id = "n4-01-course-count-choice-correct"
+  isCorrect = true
+  feedback = "Correct. 二つのコース and 飲み放題 are both included."
+
+    [activities.options.choice]
+    kanji = "二つのコースと飲み放題でお願いします。"
+    hiragana = "ふたつのコースとのみほうだいでおねがいします。"
+    romaji = "futatsu no koーsuto no mihoudaideonegaishimasu."
+    english = "Two courses and all-you-can-drink please."
+
+  [[activities.options]]
+  id = "n4-01-course-count-choice-distractor-1"
+  isCorrect = false
+  feedback = "This changes two courses to one course."
+
+    [activities.options.choice]
+    kanji = "一つのコースと飲み放題でお願いします。"
+    hiragana = "ひとつのコースとのみほうだいでおねがいします。"
+    romaji = "hitotsu no koーsuto no mihoudaideonegaishimasu."
+    english = "One course and all-you-can-drink please."
+
+  [[activities.options]]
+  id = "n4-01-course-count-choice-distractor-2"
+  isCorrect = false
+  feedback = "This asks for two courses but leaves out all you can drink."
+
+    [activities.options.choice]
+    kanji = "二つのコースだけでお願いします。"
+    hiragana = "ふたつのコースだけでおねがいします。"
+    romaji = "futatsu no koーsudakedeonegaishimasu."
+    english = "Just two courses please."
+
+[[activities]]
+id = "n4-01-table-location-choice"
+type = "multiple_choice"
+prompt = "Choose the sentence that asks whether the table near the window is available."
+
+  [[activities.options]]
+  id = "n4-01-table-location-choice-correct"
+  isCorrect = true
+  feedback = "Correct. 窓の近くの席 asks about a seat near the window."
+
+    [activities.options.choice]
+    kanji = "窓の近くの席は空いていますか。"
+    hiragana = "まどのちかくのせきはあいていますか。"
+    romaji = "madonochikaku no seki wa aiteimasuka."
+    english = "Is the seat near the window available?"
+
+  [[activities.options]]
+  id = "n4-01-table-location-choice-distractor-1"
+  isCorrect = false
+  feedback = "This asks about the entrance, not the window."
+
+    [activities.options.choice]
+    kanji = "入口の近くの席は空いていますか。"
+    hiragana = "いりぐちのちかくのせきはあいていますか。"
+    romaji = "iriguchi no chikaku no seki wa aiteimasuka."
+    english = "Is the seat near the entrance available?"
+
+  [[activities.options]]
+  id = "n4-01-table-location-choice-distractor-2"
+  isCorrect = false
+  feedback = "This asks whether the window itself is open."
+
+    [activities.options.choice]
+    kanji = "窓は開いていますか。"
+    hiragana = "まどはあいていますか。"
+    romaji = "mado wa aiteimasuka."
+    english = "Is the window open?"
+
+[[activities]]
+id = "n4-01-reservation-reading-matrix"
+type = "reading_matrix"
+prompt = "Read the reservation note and answer the detail question."
+
+  [[activities.passage]]
+  kanji = "田中さんは七時に五人で居酒屋を予約しました。"
+  hiragana = "たなかさんはしちじにごにんでいざかやをよやくしました。"
+  romaji = "tanakasan wa shichijinigonindeizakaya o yoyakushimashita."
+  english = "Tanaka reserved an izakaya for five people at seven."
+
+  [[activities.passage]]
+  kanji = "一人は仕事のあとで来るので、先に四人で席に座ります。"
+  hiragana = "ひとりはしごとのあとでくるので、さきによにんでせきにすわります。"
+  romaji = "hitori wa shigoto no atodekuru no de, sakiniyonindesekinisuwarimasu."
+  english = "Because one person will come after work, four people will sit down first."
+
+  [[activities.passage]]
+  kanji = "禁煙席で、飲み放題はメニューを見てから決めます。"
+  hiragana = "きんえんせきで、のみほうだいはメニューをみてからきめます。"
+  romaji = "kin'ensekide, nomihoudai wa menyuー o mitekarakimemasu."
+  english = "It is a non-smoking seat, and they will decide on all-you-can-drink after seeing the menu."
+
+  [[activities.questions]]
+  id = "n4-01-reservation-reading-question"
+  prompt = "What will the group decide after seeing the menu?"
+
+    [activities.questions.line]
+    kanji = "メニューを見てから何を決めますか。"
+    hiragana = "メニューをみてからなにをきめますか。"
+    romaji = "menyuー o mitekaranani o kimemasuka."
+    english = "What will they decide after seeing the menu?"
+
+    [[activities.questions.options]]
+    id = "n4-01-reservation-reading-question-correct"
+    isCorrect = true
+    feedback = "Correct. The note says 飲み放題 is decided after seeing the menu."
+
+      [activities.questions.options.choice]
+      kanji = "飲み放題を決めます。"
+      hiragana = "のみほうだいをきめます。"
+      romaji = "nomihoudai o kimemasu."
+      english = "They will decide on all-you-can-drink."
+
+    [[activities.questions.options]]
+    id = "n4-01-reservation-reading-question-distractor-1"
+    isCorrect = false
+    feedback = "They already have non smoking seats."
+
+      [activities.questions.options.choice]
+      kanji = "禁煙席を決めます。"
+      hiragana = "きんえんせきをきめます。"
+      romaji = "kin'enseki o kimemasu."
+      english = "They will decide on non-smoking seats."
+
+    [[activities.questions.options]]
+    id = "n4-01-reservation-reading-question-distractor-2"
+    isCorrect = false
+    feedback = "The reservation time is already seven."
+
+      [activities.questions.options.choice]
+      kanji = "予約の時間を決めます。"
+      hiragana = "よやくのじかんをきめます。"
+      romaji = "yoyaku no jikan' o kimemasu."
+      english = "They will decide the reservation time."
+
+[[activities]]
+id = "n4-01-arrival-dialogue"
+type = "dialogue_branch"
+prompt = "Choose polite responses while confirming a group reservation."
+openingNodeId = "n4-01-arrival-dialogue-start"
+
+  [[activities.nodes]]
+  id = "n4-01-arrival-dialogue-start"
+  speaker = ""
+
+    [activities.nodes.line]
+    kanji = "いらっしゃいませ。ご予約のお名前をお願いします。"
+    hiragana = "いらっしゃいませ。ごよやくのおなまえをおねがいします。"
+    romaji = "irasshaimase. goyoyaku no onamae o onegaishimasu."
+    english = "Welcome. May I have the reservation name?"
+
+    [[activities.nodes.choices]]
+    id = "n4-01-arrival-dialogue-start-correct"
+    feedback = ""
+    nextNodeId = "n4-01-arrival-dialogue-seat"
+
+      [activities.nodes.choices.response]
+      kanji = "田中の名前で七時に予約しています。"
+      hiragana = "たなかのなまえでしちじによやくしています。"
+      romaji = "tanaka no namaedeshichijiniyoyakushiteimasu."
+      english = "I have a reservation under Tanaka at seven."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+    [[activities.nodes.choices]]
+    id = "n4-01-arrival-dialogue-start-impostor"
+    feedback = ""
+    nextNodeId = "n4-01-arrival-dialogue-seat"
+
+      [activities.nodes.choices.response]
+      kanji = "五人で禁煙席をお願いします。"
+      hiragana = "ごにんできんえんせきをおねがいします。"
+      romaji = "gonindekin'enseki o onegaishimasu."
+      english = "For five people, non-smoking seats please."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+  [[activities.nodes]]
+  id = "n4-01-arrival-dialogue-seat"
+  speaker = ""
+
+    [activities.nodes.line]
+    kanji = "五名様ですね。お席は禁煙でよろしいですか。"
+    hiragana = "ごめいさまですね。おせきはきんえんでよろしいですか。"
+    romaji = "gomeisamadesune. oseki wa kin'endeyoroshiidesuka."
+    english = "Five people, correct. Is non-smoking seating all right?"
+
+    [[activities.nodes.choices]]
+    id = "n4-01-arrival-dialogue-seat-correct"
+    feedback = ""
+
+      [activities.nodes.choices.response]
+      kanji = "はい、禁煙席でお願いします。"
+      hiragana = "はい、きんえんせきでおねがいします。"
+      romaji = "hai, kin'ensekideonegaishimasu."
+      english = "Yes, non-smoking seats please."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+    [[activities.nodes.choices]]
+    id = "n4-01-arrival-dialogue-seat-impostor"
+    feedback = ""
+
+      [activities.nodes.choices.response]
+      kanji = "いいえ、飲み放題でお願いします。"
+      hiragana = "いいえ、のみほうだいでおねがいします。"
+      romaji = "iie, nomihoudaideonegaishimasu."
+      english = "No, all-you-can-drink please."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
 [[grammarDetails]]
 pattern = "～てから"
 meaning = "After doing one action, another action follows."

@@ -540,6 +540,708 @@ feedback = "Well done!"
     romaji = "nakushimashita."
     english = "lost."
 
+[[activities]]
+id = "n4-06-ticket-forgot-builder"
+type = "sentence_builder"
+prompt = "Build_ I unfortunately forgot the ticket at home."
+solutionTokenIds = [
+  "n4-06-ticket-forgot-1",
+  "n4-06-ticket-forgot-2",
+  "n4-06-ticket-forgot-3"
+]
+feedback = "Correct. 家に marks where the ticket was left, and てしまいました adds regret."
+
+  [activities.target]
+  kanji = "チケットを家に忘れてしまいました。"
+  hiragana = "チケットをいえにわすれてしまいました。"
+  romaji = "chiketto o ieniwasureteshimaimashita."
+  english = "I unfortunately forgot the ticket at home."
+
+  [[activities.tokens]]
+  id = "n4-06-ticket-forgot-1"
+
+    [activities.tokens.line]
+    kanji = "チケットを"
+    hiragana = "チケットを"
+    romaji = "chiketto o"
+    english = "the ticket"
+
+  [[activities.tokens]]
+  id = "n4-06-ticket-forgot-2"
+
+    [activities.tokens.line]
+    kanji = "家に忘れて"
+    hiragana = "いえにわすれて"
+    romaji = "ieniwasurete"
+    english = "forgot at home"
+
+  [[activities.tokens]]
+  id = "n4-06-ticket-forgot-3"
+
+    [activities.tokens.line]
+    kanji = "しまいました。"
+    hiragana = "しまいました。"
+    romaji = "shimaimashita."
+    english = "unfortunately did"
+
+  [[activities.tokens]]
+  id = "n4-06-ticket-forgot-x"
+
+    [activities.tokens.line]
+    kanji = "忘れたいです。"
+    hiragana = "わすれたいです。"
+    romaji = "wasuretaidesu."
+    english = "want to forget"
+
+[[activities]]
+id = "n4-06-message-mistake-builder"
+type = "sentence_builder"
+prompt = "Build_ I should have checked the message before sending it."
+solutionTokenIds = [
+  "n4-06-message-mistake-1",
+  "n4-06-message-mistake-2",
+  "n4-06-message-mistake-3"
+]
+feedback = "Good. 確認すればよかった expresses regret about not checking."
+
+  [activities.target]
+  kanji = "送る前にメッセージを確認すればよかった。"
+  hiragana = "おくるまえにメッセージをかくにんすればよかった。"
+  romaji = "okurumaenimesseーji o kakuninsurebayokatta."
+  english = "I should have checked the message before sending it."
+
+  [[activities.tokens]]
+  id = "n4-06-message-mistake-1"
+
+    [activities.tokens.line]
+    kanji = "送る前に"
+    hiragana = "おくるまえに"
+    romaji = "okurumaeni"
+    english = "before sending"
+
+  [[activities.tokens]]
+  id = "n4-06-message-mistake-2"
+
+    [activities.tokens.line]
+    kanji = "メッセージを確認すれば"
+    hiragana = "メッセージをかくにんすれば"
+    romaji = "messeーji o kakuninsureba"
+    english = "if I had checked the message"
+
+  [[activities.tokens]]
+  id = "n4-06-message-mistake-3"
+
+    [activities.tokens.line]
+    kanji = "よかった。"
+    hiragana = "よかった。"
+    romaji = "yokatta."
+    english = "it would have been good"
+
+  [[activities.tokens]]
+  id = "n4-06-message-mistake-x"
+
+    [activities.tokens.line]
+    kanji = "確認します。"
+    hiragana = "かくにんします。"
+    romaji = "kakuninshimasu."
+    english = "will check"
+
+[[activities]]
+id = "n4-06-wrong-station-builder"
+type = "sentence_builder"
+prompt = "Build_ I accidentally got off at the wrong station."
+solutionTokenIds = [
+  "n4-06-wrong-station-1",
+  "n4-06-wrong-station-2",
+  "n4-06-wrong-station-3"
+]
+feedback = "Correct. 間違った駅で gives the accidental place, and しまいました marks regret."
+
+  [activities.target]
+  kanji = "間違った駅で降りてしまいました。"
+  hiragana = "まちがったえきでおりてしまいました。"
+  romaji = "machigattaekideoriteshimaimashita."
+  english = "I accidentally got off at the wrong station."
+
+  [[activities.tokens]]
+  id = "n4-06-wrong-station-1"
+
+    [activities.tokens.line]
+    kanji = "間違った駅で"
+    hiragana = "まちがったえきで"
+    romaji = "machigattaekide"
+    english = "at the wrong station"
+
+  [[activities.tokens]]
+  id = "n4-06-wrong-station-2"
+
+    [activities.tokens.line]
+    kanji = "降りて"
+    hiragana = "おりて"
+    romaji = "orite"
+    english = "got off"
+
+  [[activities.tokens]]
+  id = "n4-06-wrong-station-3"
+
+    [activities.tokens.line]
+    kanji = "しまいました。"
+    hiragana = "しまいました。"
+    romaji = "shimaimashita."
+    english = "unfortunately did"
+
+  [[activities.tokens]]
+  id = "n4-06-wrong-station-x"
+
+    [activities.tokens.line]
+    kanji = "降りればよかった。"
+    hiragana = "おりればよかった。"
+    romaji = "orirebayokatta."
+    english = "should have got off"
+
+[[activities]]
+id = "n4-06-alarm-regret-builder"
+type = "sentence_builder"
+prompt = "Build_ I should have set the alarm earlier."
+solutionTokenIds = [
+  "n4-06-alarm-regret-1",
+  "n4-06-alarm-regret-2",
+  "n4-06-alarm-regret-3"
+]
+feedback = "Nice. すればよかった shows regret about a past preparation."
+
+  [activities.target]
+  kanji = "もっと早くアラームをセットすればよかった。"
+  hiragana = "もっとはやくアラームをセットすればよかった。"
+  romaji = "motto wa yakuaraーmu o settosurebayokatta."
+  english = "I should have set the alarm earlier."
+
+  [[activities.tokens]]
+  id = "n4-06-alarm-regret-1"
+
+    [activities.tokens.line]
+    kanji = "もっと早く"
+    hiragana = "もっとはやく"
+    romaji = "motto wa yaku"
+    english = "earlier"
+
+  [[activities.tokens]]
+  id = "n4-06-alarm-regret-2"
+
+    [activities.tokens.line]
+    kanji = "アラームをセットすれば"
+    hiragana = "アラームをセットすれば"
+    romaji = "araーmu o settosureba"
+    english = "if I had set the alarm"
+
+  [[activities.tokens]]
+  id = "n4-06-alarm-regret-3"
+
+    [activities.tokens.line]
+    kanji = "よかった。"
+    hiragana = "よかった。"
+    romaji = "yokatta."
+    english = "it would have been good"
+
+  [[activities.tokens]]
+  id = "n4-06-alarm-regret-x"
+
+    [activities.tokens.line]
+    kanji = "セットしてしまいました。"
+    hiragana = "セットしてしまいました。"
+    romaji = "settoshiteshimaimashita."
+    english = "unfortunately set"
+
+[[activities]]
+id = "n4-06-ticket-o-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for the ticket that was forgotten."
+
+  [activities.target]
+  kanji = "チケットを忘れてしまいました。"
+  hiragana = "チケットをわすれてしまいました。"
+  romaji = "chiketto o wasureteshimaimashita."
+  english = "I unfortunately forgot the ticket."
+
+  [activities.beforeGap]
+  kanji = "チケット"
+  hiragana = "チケット"
+  romaji = "chiketto"
+  english = "ticket"
+
+  [activities.afterGap]
+  kanji = "忘れてしまいました。"
+  hiragana = "わすれてしまいました。"
+  romaji = "wasureteshimaimashita."
+  english = "unfortunately forgot"
+
+  [[activities.choices]]
+  id = "n4-06-ticket-o-particle-choice-0"
+  particle = "を"
+  romaji = "o"
+  isCorrect = true
+  explanation = "を marks the thing that was forgotten."
+  feedback = "Correct. チケット is the object of 忘れる."
+
+  [[activities.choices]]
+  id = "n4-06-ticket-o-particle-choice-1"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に can mark where something was forgotten, not the item."
+  feedback = "Use に for 家に or 電車に."
+
+  [[activities.choices]]
+  id = "n4-06-ticket-o-particle-choice-2"
+  particle = "で"
+  romaji = "de"
+  isCorrect = false
+  explanation = "で marks an action location, not the forgotten object."
+  feedback = "The forgotten item needs を."
+
+[[activities]]
+id = "n4-06-home-ni-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for where the ticket was forgotten."
+
+  [activities.target]
+  kanji = "チケットを家に忘れてしまいました。"
+  hiragana = "チケットをいえにわすれてしまいました。"
+  romaji = "chiketto o ieniwasureteshimaimashita."
+  english = "I unfortunately forgot the ticket at home."
+
+  [activities.beforeGap]
+  kanji = "家"
+  hiragana = "いえ"
+  romaji = "ie"
+  english = "home"
+
+  [activities.afterGap]
+  kanji = "忘れてしまいました。"
+  hiragana = "わすれてしまいました。"
+  romaji = "wasureteshimaimashita."
+  english = "unfortunately forgot"
+
+  [[activities.choices]]
+  id = "n4-06-home-ni-particle-choice-0"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = true
+  explanation = "に marks where the forgotten item ended up being left."
+  feedback = "Correct. 家に忘れる is natural for leaving something at home."
+
+  [[activities.choices]]
+  id = "n4-06-home-ni-particle-choice-1"
+  particle = "を"
+  romaji = "o"
+  isCorrect = false
+  explanation = "を would make home the object, but the ticket is the object."
+  feedback = "The place takes に."
+
+  [[activities.choices]]
+  id = "n4-06-home-ni-particle-choice-2"
+  particle = "から"
+  romaji = "kara"
+  isCorrect = false
+  explanation = "から marks a starting point, not where the item was left."
+  feedback = "Use に for the left-behind location."
+
+[[activities]]
+id = "n4-06-station-de-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for getting off at the wrong station."
+
+  [activities.target]
+  kanji = "間違った駅で降りてしまいました。"
+  hiragana = "まちがったえきでおりてしまいました。"
+  romaji = "machigattaekideoriteshimaimashita."
+  english = "I accidentally got off at the wrong station."
+
+  [activities.beforeGap]
+  kanji = "間違った駅"
+  hiragana = "まちがったえき"
+  romaji = "machigattaeki"
+  english = "wrong station"
+
+  [activities.afterGap]
+  kanji = "降りてしまいました。"
+  hiragana = "おりてしまいました。"
+  romaji = "oriteshimaimashita."
+  english = "accidentally got off"
+
+  [[activities.choices]]
+  id = "n4-06-station-de-particle-choice-0"
+  particle = "で"
+  romaji = "de"
+  isCorrect = true
+  explanation = "で marks the place where the action happened."
+  feedback = "Correct. The getting off happened at the wrong station."
+
+  [[activities.choices]]
+  id = "n4-06-station-de-particle-choice-1"
+  particle = "を"
+  romaji = "o"
+  isCorrect = false
+  explanation = "を can mark a path, but here the station is the action location."
+  feedback = "Use で for where the mistake happened."
+
+  [[activities.choices]]
+  id = "n4-06-station-de-particle-choice-2"
+  particle = "へ"
+  romaji = "e"
+  isCorrect = false
+  explanation = "へ marks direction, not where the accidental action occurred."
+  feedback = "This is not movement toward the station."
+
+[[activities]]
+id = "n4-06-message-o-particle"
+type = "particle_sniper"
+prompt = "Choose the particle for checking a message."
+
+  [activities.target]
+  kanji = "メッセージを確認すればよかった。"
+  hiragana = "メッセージをかくにんすればよかった。"
+  romaji = "messeーji o kakuninsurebayokatta."
+  english = "I should have checked the message."
+
+  [activities.beforeGap]
+  kanji = "メッセージ"
+  hiragana = "メッセージ"
+  romaji = "messeーji"
+  english = "message"
+
+  [activities.afterGap]
+  kanji = "確認すればよかった。"
+  hiragana = "かくにんすればよかった。"
+  romaji = "kakuninsurebayokatta."
+  english = "should have checked"
+
+  [[activities.choices]]
+  id = "n4-06-message-o-particle-choice-0"
+  particle = "を"
+  romaji = "o"
+  isCorrect = true
+  explanation = "を marks the message as what should have been checked."
+  feedback = "Correct. 確認する takes the checked thing with を."
+
+  [[activities.choices]]
+  id = "n4-06-message-o-particle-choice-1"
+  particle = "に"
+  romaji = "ni"
+  isCorrect = false
+  explanation = "に points to a target or time, not the checked item here."
+  feedback = "The message itself takes を."
+
+  [[activities.choices]]
+  id = "n4-06-message-o-particle-choice-2"
+  particle = "が"
+  romaji = "ga"
+  isCorrect = false
+  explanation = "が marks a subject, but 確認すれば needs an object."
+  feedback = "Use を for the checked object."
+
+[[activities]]
+id = "n4-06-ticket-regret-choice"
+type = "multiple_choice"
+prompt = "Choose the sentence that reports regrettably forgetting the ticket at home."
+
+  [[activities.options]]
+  id = "n4-06-ticket-regret-choice-correct"
+  isCorrect = true
+  feedback = "Correct. 忘れてしまいました adds the regrettable accident nuance."
+
+    [activities.options.choice]
+    kanji = "チケットを家に忘れてしまいました。"
+    hiragana = "チケットをいえにわすれてしまいました。"
+    romaji = "chiketto o ieniwasureteshimaimashita."
+    english = "I unfortunately forgot the ticket at home."
+
+  [[activities.options]]
+  id = "n4-06-ticket-regret-choice-distractor-1"
+  isCorrect = false
+  feedback = "This says the speaker wants to forget the ticket."
+
+    [activities.options.choice]
+    kanji = "チケットを家に忘れたいです。"
+    hiragana = "チケットをいえにわすれたいです。"
+    romaji = "chiketto o ieniwasuretaidesu."
+    english = "I want to forget the ticket at home."
+
+  [[activities.options]]
+  id = "n4-06-ticket-regret-choice-distractor-2"
+  isCorrect = false
+  feedback = "This is simple past and lacks the regret nuance."
+
+    [activities.options.choice]
+    kanji = "チケットを家に忘れました。"
+    hiragana = "チケットをいえにわすれました。"
+    romaji = "chiketto o ieniwasuremashita."
+    english = "I forgot the ticket at home."
+
+[[activities]]
+id = "n4-06-should-have-called-choice"
+type = "multiple_choice"
+prompt = "Choose the sentence that means I should have called the station."
+
+  [[activities.options]]
+  id = "n4-06-should-have-called-choice-correct"
+  isCorrect = true
+  feedback = "Correct. 電話すればよかった expresses regret about not calling."
+
+    [activities.options.choice]
+    kanji = "駅に電話すればよかった。"
+    hiragana = "えきにでんわすればよかった。"
+    romaji = "ekinidenwasurebayokatta."
+    english = "I should have called the station."
+
+  [[activities.options]]
+  id = "n4-06-should-have-called-choice-distractor-1"
+  isCorrect = false
+  feedback = "This says the speaker will call from now."
+
+    [activities.options.choice]
+    kanji = "駅に電話します。"
+    hiragana = "えきにでんわします。"
+    romaji = "ekinidenwashimasu."
+    english = "I will call the station."
+
+  [[activities.options]]
+  id = "n4-06-should-have-called-choice-distractor-2"
+  isCorrect = false
+  feedback = "This reports that the call happened, not regret about not calling."
+
+    [activities.options.choice]
+    kanji = "駅に電話しました。"
+    hiragana = "えきにでんわしました。"
+    romaji = "ekinidenwashimashita."
+    english = "I called the station."
+
+[[activities]]
+id = "n4-06-wrong-station-choice"
+type = "multiple_choice"
+prompt = "Choose the sentence that says the speaker accidentally got off at the wrong station."
+
+  [[activities.options]]
+  id = "n4-06-wrong-station-choice-correct"
+  isCorrect = true
+  feedback = "Correct. 降りてしまいました shows the accidental regret."
+
+    [activities.options.choice]
+    kanji = "間違った駅で降りてしまいました。"
+    hiragana = "まちがったえきでおりてしまいました。"
+    romaji = "machigattaekideoriteshimaimashita."
+    english = "I accidentally got off at the wrong station."
+
+  [[activities.options]]
+  id = "n4-06-wrong-station-choice-distractor-1"
+  isCorrect = false
+  feedback = "This says the speaker should have got off there."
+
+    [activities.options.choice]
+    kanji = "間違った駅で降りればよかった。"
+    hiragana = "まちがったえきでおりればよかった。"
+    romaji = "machigattaekideorirebayokatta."
+    english = "I should have got off at the wrong station."
+
+  [[activities.options]]
+  id = "n4-06-wrong-station-choice-distractor-2"
+  isCorrect = false
+  feedback = "This says the station itself was mistaken, not the speaker getting off there."
+
+    [activities.options.choice]
+    kanji = "駅を間違えました。"
+    hiragana = "えきをまちがえました。"
+    romaji = "eki o machigaemashita."
+    english = "I mistook the station."
+
+[[activities]]
+id = "n4-06-alarm-choice"
+type = "multiple_choice"
+prompt = "Choose the regret sentence about not setting the alarm earlier."
+
+  [[activities.options]]
+  id = "n4-06-alarm-choice-correct"
+  isCorrect = true
+  feedback = "Correct. もっと早く and すればよかった give the regret clearly."
+
+    [activities.options.choice]
+    kanji = "もっと早くアラームをセットすればよかった。"
+    hiragana = "もっとはやくアラームをセットすればよかった。"
+    romaji = "motto wa yakuaraーmu o settosurebayokatta."
+    english = "I should have set the alarm earlier."
+
+  [[activities.options]]
+  id = "n4-06-alarm-choice-distractor-1"
+  isCorrect = false
+  feedback = "This says the alarm was set regrettably, not that it should have been set."
+
+    [activities.options.choice]
+    kanji = "アラームをセットしてしまいました。"
+    hiragana = "アラームをセットしてしまいました。"
+    romaji = "araーmu o settoshiteshimaimashita."
+    english = "I unfortunately set the alarm."
+
+  [[activities.options]]
+  id = "n4-06-alarm-choice-distractor-2"
+  isCorrect = false
+  feedback = "This talks about coming earlier, not setting the alarm."
+
+    [activities.options.choice]
+    kanji = "もっと早く来ればよかった。"
+    hiragana = "もっとはやくくればよかった。"
+    romaji = "motto wa yakukurebayokatta."
+    english = "I should have come earlier."
+
+[[activities]]
+id = "n4-06-regret-reading"
+type = "reading_matrix"
+prompt = "Read the accident report and answer the regret question."
+
+  [[activities.passage]]
+  kanji = "朝、アラームをセットしなかったので、起きるのが遅くなりました。"
+  hiragana = "あさ、アラームをセットしなかったので、おきるのがおそくなりました。"
+  romaji = "asa, araーmu o settoshinakatta no de, okiru no gaosokunarimashita."
+  english = "In the morning, because I did not set the alarm, I woke up late."
+
+  [[activities.passage]]
+  kanji = "急いで駅へ行きましたが、電車に遅れてしまいました。"
+  hiragana = "いそいでえきへいきましたが、でんしゃにおくれてしまいました。"
+  romaji = "isoideeki e ikimashitaga, denshaniokureteshimaimashita."
+  english = "I hurried to the station, but I was late for the train."
+
+  [[activities.passage]]
+  kanji = "もっと早くアラームをセットすればよかったです。"
+  hiragana = "もっとはやくアラームをセットすればよかったです。"
+  romaji = "motto wa yakuaraーmu o settosurebayokattadesu."
+  english = "I should have set the alarm earlier."
+
+  [[activities.questions]]
+  id = "n4-06-regret-reading-question"
+  prompt = "What does the speaker regret?"
+
+    [activities.questions.line]
+    kanji = "何をすればよかったですか。"
+    hiragana = "なにをすればよかったですか。"
+    romaji = "nani o surebayokattadesuka."
+    english = "What should the speaker have done?"
+
+    [[activities.questions.options]]
+    id = "n4-06-regret-reading-question-correct"
+    isCorrect = true
+    feedback = "Correct. The speaker says they should have set the alarm earlier."
+
+      [activities.questions.options.choice]
+      kanji = "もっと早くアラームをセットすればよかったです。"
+      hiragana = "もっとはやくアラームをセットすればよかったです。"
+      romaji = "motto wa yakuaraーmu o settosurebayokattadesu."
+      english = "They should have set the alarm earlier."
+
+    [[activities.questions.options]]
+    id = "n4-06-regret-reading-question-distractor-1"
+    isCorrect = false
+    feedback = "The speaker hurried to the station, but this is not the stated regret."
+
+      [activities.questions.options.choice]
+      kanji = "駅へ急げばよかったです。"
+      hiragana = "えきへいそげばよかったです。"
+      romaji = "eki e isogebayokattadesu."
+      english = "They should have hurried to the station."
+
+    [[activities.questions.options]]
+    id = "n4-06-regret-reading-question-distractor-2"
+    isCorrect = false
+    feedback = "Forgetting a ticket is not in this passage."
+
+      [activities.questions.options.choice]
+      kanji = "チケットを持ってくればよかったです。"
+      hiragana = "チケットをもってくればよかったです。"
+      romaji = "chiketto o mottekurebayokattadesu."
+      english = "They should have brought the ticket."
+
+[[activities]]
+id = "n4-06-accident-dialogue"
+type = "dialogue_branch"
+prompt = "Choose responses that explain a regretful accident."
+openingNodeId = "n4-06-accident-dialogue-start"
+
+  [[activities.nodes]]
+  id = "n4-06-accident-dialogue-start"
+  speaker = ""
+
+    [activities.nodes.line]
+    kanji = "どうして遅れましたか。"
+    hiragana = "どうしておくれましたか。"
+    romaji = "doushiteokuremashitaka."
+    english = "Why were you late?"
+
+    [[activities.nodes.choices]]
+    id = "n4-06-accident-dialogue-start-correct"
+    feedback = ""
+    nextNodeId = "n4-06-accident-dialogue-regret"
+
+      [activities.nodes.choices.response]
+      kanji = "間違った駅で降りてしまいました。"
+      hiragana = "まちがったえきでおりてしまいました。"
+      romaji = "machigattaekideoriteshimaimashita."
+      english = "I accidentally got off at the wrong station."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+    [[activities.nodes.choices]]
+    id = "n4-06-accident-dialogue-start-impostor"
+    feedback = ""
+    nextNodeId = "n4-06-accident-dialogue-regret"
+
+      [activities.nodes.choices.response]
+      kanji = "間違った駅で降りたいです。"
+      hiragana = "まちがったえきでおりたいです。"
+      romaji = "machigattaekideoritaidesu."
+      english = "I want to get off at the wrong station."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+  [[activities.nodes]]
+  id = "n4-06-accident-dialogue-regret"
+  speaker = ""
+
+    [activities.nodes.line]
+    kanji = "大変でしたね。次はどうしますか。"
+    hiragana = "たいへんでしたね。つぎはどうしますか。"
+    romaji = "tai e ndeshitane. tsugi wa doushimasuka."
+    english = "That must have been rough. What will you do next time?"
+
+    [[activities.nodes.choices]]
+    id = "n4-06-accident-dialogue-regret-correct"
+    feedback = ""
+
+      [activities.nodes.choices.response]
+      kanji = "駅の名前をよく確認すればよかったです。"
+      hiragana = "えきのなまえをよくかくにんすればよかったです。"
+      romaji = "eki no namae o yokukakuninsurebayokattadesu."
+      english = "I should have checked the station name carefully."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
+    [[activities.nodes.choices]]
+    id = "n4-06-accident-dialogue-regret-impostor"
+    feedback = ""
+
+      [activities.nodes.choices.response]
+      kanji = "駅の名前を忘れてしまいたいです。"
+      hiragana = "えきのなまえをわすれてしまいたいです。"
+      romaji = "eki no namae o wasureteshimaitaidesu."
+      english = "I want to end up forgetting the station name."
+
+      [activities.nodes.choices.scoreModifier]
+      hearts = 0
+      xp = 0
+
 [[grammarDetails]]
 pattern = "～てしまいました"
 meaning = "Accidental or regrettable completion of an action."
